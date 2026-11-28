@@ -1,0 +1,433 @@
+{
+  "chapter": "zaciname",
+  "articles": [
+    {
+      "id": "ukladani-hry",
+      "title": "Ukládání hry: 15 slotů, autosave a past v prologu",
+      "summary": "Jak a kdy se dá v GTA VI uložit, proč nespoléhat na autosave a jak si rozvrhnout sloty, když se mise nedají opakovat.",
+      "tags": ["ukladani", "zacatecnik", "nastaveni"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Ruční uložení najdeš v pauze: Options (PS5) / Menu (Xbox) → Game → Save Game. Tamtéž je Load Game. K dispozici je 15 ručních slotů a k tomu jeden samostatný slot pro autosave."},
+        {"type": "steps", "items": [
+          "Otevři pauzu tlačítkem Options / Menu.",
+          "Přejdi na záložku Game.",
+          "Zvol Save Game a vyber prázdný slot (nebo přepiš starý).",
+          "Načtení: stejná záložka → Load Game → autosave nebo ruční pozice."
+        ]},
+        {"type": "list", "items": [
+          "Během mise se uložit nedá – volba je zašedlá. Funguje jen ve volném hraní.",
+          "Neuložíš ani během policejní honičky (když máš hvězdy).",
+          "Autosave proběhne hlavně po dokončení příběhových misí a části vedlejších aktivit, ne průběžně. Neukládá se v boji ani při pádu.",
+          "Prolog má ruční ukládání zamčené. Odemkne se až v Jasonově domě u přístavu (obvykle po první práci pro Briana). Pád hry v prologu tě vrátí na jeho začátek – proto ho dohraj vcelku.",
+          "Zapnutí cheatů vypíná ukládání i trofeje pro danou relaci."
+        ]},
+        {"type": "warn", "text": "Hra nemá opakování misí ani výběr kapitol. Dokončenou příběhovou misi ani úkoly Strangers and Freaks už znovu nespustíš – Retry Checkpoint platí jen pro aktuální pokus."},
+        {"type": "warn", "text": "Když načteš starší ruční pozici, přepíše se i autosave. Než cokoli staršího načteš, ulož aktuální stav do volného slotu, jinak novější postup ztratíš."},
+        {"type": "tip", "text": "Osvědčený systém: 10 slotů vyhraď na začátek a konec každé z pěti kapitol, zbylých 5 střídej při běžném hraní (po každé misi jiný slot)."},
+        {"type": "p", "text": "Část hráčů hlásila po vydání nespolehlivý autosave a ztrátu postupu. Rockstar 23. 11. 2026 vydal patch 01.002.002, který opravoval chybu autosave, ale ruční ukládání po každé větší misi je pořád nejbezpečnější."},
+        {"type": "tip", "text": "Spánek v posteli v úkrytu posune čas na ráno (7:00), poledne (12:30), večer (18:00) nebo noc (0:01). Herní den trvá zhruba 2 h 24 min reálného času."}
+      ],
+      "sources": [
+        {"title": "GamerFuzion – GTA 6 How to Save: 15 Slots, No Mission Replay", "url": "https://www.gamerfuzion.com/gta-6-how-to-save-manual-save-slots-mission-replay/"},
+        {"title": "VGC – Here's how GTA 6 autosave works", "url": "https://www.videogameschronicle.com/guide/gta-6-psa-heres-how-gta-6-autosave-works/"},
+        {"title": "outputlag – GTA 6 Beginner Tips", "url": "https://outputlag.com/guides/gta-6-beginner-tips/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "nastaveni-pred-hranim",
+      "title": "Nastavení, která změnit hned na začátku",
+      "summary": "Konkrétní hodnoty pro motion blur, kameru, míření a HUD, aby hra na 30 fps působila ostřeji a líp se ovládala.",
+      "tags": ["nastaveni", "zacatecnik", "ovladani"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Grafické režimy (výkon/kvalita) hra nemá, takže nastavení ovlivní hlavně čitelnost obrazu a pocit z ovládání, ne snímkovou frekvenci."},
+        {"type": "table", "head": ["Volba", "Výchozí", "Doporučení"], "rows": [
+          ["Motion Blur Strength", "3 (škála 0–10)", "0 pro nejostřejší obraz; 1–3, pokud ti 30 fps připadá trhané"],
+          ["Camera Shake", "zapnuto", "Off"],
+          ["Camera Bob", "–", "0–2"],
+          ["Targeting", "Partial", "Partial (Lock-On = nejvíc pomoci, Free Aim = žádná)"],
+          ["Aim Assist Strength", "–", "4 (maximum)"],
+          ["Look Sensitivity", "7", "7–10 podle chuti, kamera je výchozí dost pomalá"],
+          ["Aim Sensitivity", "–", "6; pokud přestřeluješ cíle, o stupeň níž"],
+          ["Movement Speed", "–", "Run nebo Jog – nemusíš pořád mačkat páčku"],
+          ["Minimap", "Dynamic", "Always On (UI → Navigation)"],
+          ["Subtitles", "Mission Only", "On, velikost Medium/Large s pozadím"]
+        ]},
+        {"type": "list", "items": [
+          "Stick Deadzones: nejnižší hodnota, při které ovladač ještě nedriftuje (výchozí 4).",
+          "Camera Height: Medium; ve vozidle High, pokud ti provoz zakrývá výhled.",
+          "Reduced Vehicle Damage: zapni, pokud nechceš platit tolik za opravy.",
+          "Crash Camera a Kill Camera: sniž četnost, pokud tě ruší v akci.",
+          "Projectile Arc: zapni, pokud ti nejdou granáty."
+        ]},
+        {"type": "tip", "text": "Na televizi zapni herní režim (Game Mode/ALLM) a vypni vyhlazování pohybu (TruMotion, Motionflow apod.). HDR kalibruj nejdřív v konzoli a pak v záložce Display ve hře."},
+        {"type": "warn", "text": "120 Hz výstup ani VRR snímky nepřidají – hra je na všech konzolích uzamčená na 30 fps."}
+      ],
+      "sources": [
+        {"title": "fdaytalk – Best GTA 6 Settings for PS5, PS5 Pro and Xbox Series X|S", "url": "https://www.fdaytalk.com/best-gta-6-settings/"},
+        {"title": "outputlag – GTA 6 Beginner Tips", "url": "https://outputlag.com/guides/gta-6-beginner-tips/"},
+        {"title": "The Tab – 37 helpful GTA 6 tips", "url": "https://thetab.com/2026/11/27/37-helpful-gta-6-tips-i-wish-i-knew-from-the-start-and-you-will-too"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "vykon-fps-konzole",
+      "title": "Výkon na PS5, PS5 Pro a Xboxech: 30 fps všude",
+      "summary": "Jaké rozlišení a snímkovou frekvenci má GTA VI na každé konzoli a kde hra nejvíc padá pod 30 fps.",
+      "tags": ["vykon", "ps5", "xbox", "technika"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Rockstar potvrdil, že všechny konzole cílí na 30 fps. Režim 40 ani 60 fps neexistuje a v nastavení není volba rozlišení ani snímkovací frekvence."},
+        {"type": "table", "head": ["Konzole", "Vnitřní rozlišení", "Upscaling", "Reálný výkon"], "rows": [
+          ["PS5 Pro", "1440p", "PSSR, výsledek blízký 4K", "Téměř stabilních 30 fps; krátké propady k 24 fps jen při masivních explozích. Jediná verze s ray-traced stíny."],
+          ["PS5", "1440p", "TAA od Rockstaru", "Kolísá mezi 30 a vysokými 20 i při běžné jízdě městem, v náročných scénách až k nízkým 20."],
+          ["Xbox Series X", "1440p", "TAA od Rockstaru", "Podobně jako PS5; o něco plynulejší pocit díky 120Hz VRR kontejneru."],
+          ["Xbox Series S", "720p", "FSR 4 na ~1080p", "Většinou 25–28 fps, při explozích kolem 20. Horší osvětlení, stíny i textury, znatelný pop-in."]
+        ]},
+        {"type": "p", "text": "Všechny verze mají ray-traced globální osvětlení a odrazy. Digital Foundry hrál na PS5 Pro přes 50 hodin bez propadu mimo zátěžové testy (ničení aut granátometem)."},
+        {"type": "tip", "text": "Pokud ti 30 fps připadá trhané, nech motion blur na 1–3 – část přechodů tím zjemníš. Na Series S sniž i Camera Shake a Camera Bob."},
+        {"type": "warn", "text": "VRR na PS5 nepomůže – zabírá až od 48 fps, kam se hra nedostane."}
+      ],
+      "sources": [
+        {"title": "VGC – GTA 6 base PS5 performance analysis", "url": "https://www.videogameschronicle.com/news/gta-6-base-ps5-performance-analysis-shows-struggle-to-maintain-30-fps-at-all-times/"},
+        {"title": "Dexerto – GTA 6's PS5 Pro upgrade is bigger than you might expect", "url": "https://www.dexerto.com/gta/gta-6s-ps5-pro-upgrade-is-bigger-than-you-might-expect-3429387"},
+        {"title": "TechPowerUp – GTA 6 reportedly plays best on PS5 Pro, Xbox Series S struggles", "url": "https://www.techpowerup.com/355004/gta-6-reportedly-plays-best-on-ps5-pro-xbox-series-s-struggles"},
+        {"title": "PC Gamer – GTA 6 stable 30 fps on PS5 Pro", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-looks-gorgeous-and-seeing-it-run-at-a-stable-30-fps-on-ageing-ps5-pro-hardware-makes-me-hopeful-for-pc-performance/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "velikost-instalace",
+      "title": "Kolik místa GTA VI zabere: zhruba 210 GB",
+      "summary": "Velikost instalace na PS5 a Xboxu, proč krabicovka nestačí a jak se připravit na Series S.",
+      "tags": ["instalace", "technika", "ps5", "xbox"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "list", "items": [
+          "PS5 a PS5 Pro: 210 GB podle údajů z PlayStation Store (počítej s rezervou až ~212 GB).",
+          "Xbox Series X i S: kolem 210 GB podle listingu v Xbox Store.",
+          "Hra musí běžet z interního SSD (nebo kompatibilního rozšíření), klasický externí disk nestačí.",
+          "Fyzická edice obsahuje jen kód ke stažení – celá hra se na disk nevejde, takže se stahuje vždy."
+        ]},
+        {"type": "warn", "text": "Na Series S s 512GB diskem je využitelných jen asi 364 GB, takže GTA VI zabere víc než polovinu. Uvolni místo předem."},
+        {"type": "tip", "text": "Velikost poroste s patchi – nech si aspoň 20–30 GB rezervy navíc."}
+      ],
+      "sources": [
+        {"title": "Dexerto – GTA 6 file size revealed", "url": "https://dexerto.com/gta/gta-6-file-size-revealed-and-players-may-want-to-start-clearing-storage-space-3422258"},
+        {"title": "Out of Games – GTA 6 file sizes by console", "url": "https://outof.games/realms/gta/guides/639-gta-6-could-take-over-half-your-xbox-series-s-storage-full-file-sizes-by-console/"},
+        {"title": "Of Zen and Computing – GTA 6 Download Size 210 GB", "url": "https://www.ofzenandcomputing.com/gta-6-download-size-revealed-to-be-210-gb-on-ps5/"},
+        {"title": "GamesRadar – GTA 6 GB size", "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-gb-size/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "edice-standard-vs-ultimate",
+      "title": "Standard vs. Ultimate Edition: co dostaneš a kdy se to odemkne",
+      "summary": "Obsah obou edic, pre-order bonus a přesně ve které kapitole se bonusy z Ultimate Edition objeví – včetně těch, o které na konci kapitoly 1 přijdeš.",
+      "tags": ["edice", "zacatecnik", "bonusy"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "table", "head": ["Edice", "Cena", "Obsah"], "rows": [
+          ["Standard", "79,99 USD / 69,99 GBP", "Základní hra + 1 měsíc GTA+"],
+          ["Ultimate", "99,99 USD / 89,99 GBP", "Vše ze Standard + Ultimate balíček (auta, garáž, zbraně, obchody, aktivity)"],
+          ["Pre-order bonus", "zdarma k předobjednávce", "Vintage Vice City pack: oblečení, '55 Vapid Stanier v garáži Shore Court (Ocean Beach), vzor palem na zbraně"]
+        ]},
+        {"type": "p", "text": "Hra ti dá vědět, když se bonus odemkne. Ultimate obsah se dá dokoupit i samostatně."},
+        {"type": "table", "head": ["Bonus z Ultimate Edition", "Kdy se odemkne"], "rows": [
+          ["Dinka Enduro + Crest Kayak (vozidla u Jasonova domu)", "Od začátku, ale použitelné jen v kapitole 1"],
+          ["Ganado Retro Build", "Jen kapitola 1, po misi Just A Scratch"],
+          ["Gravírovaná pistole Jasona (Girardi ES9)", "Od začátku"],
+          ["Gravírovaná pistole Lucie (Klose K17)", "Kapitola 2"],
+          ["Revolvery Hawk & Little Morgan", "Kapitola 2, v libovolném obchodě se zbraněmi"],
+          ["Rideout Customs, One-Eyed Willie's, Stock 305, Electric Fang Tattoo", "Kapitola 1"],
+          ["Sara's Unisex Salon", "Účesy od kapitoly 1, signature styly od kapitoly 2"],
+          ["Ptt Youngin$ Compound (gang v Southside)", "Kapitola 1 – stačí kolem projet a přidá se na mapu"],
+          ["'67 Vapid Dominator Buggy + Paradise Garage (Watson Bay)", "Kapitola 2, po vedlejší misi pro Wymana (nastartovat auto na parkovišti motelu)"],
+          ["Classic Car Collection (renovace aut pro Wymana)", "Kapitola 2, začíná SMS"],
+          ["Vice City Style oblečení", "Kapitola 4, v šatníku"],
+          ["Člun Shitzu Squalo", "Kapitola 4, molo Washington Beach"],
+          ["'95 Grotti Cheetah", "Kapitola 5, u úkrytu"]
+        ]},
+        {"type": "warn", "text": "Dinka Enduro, Crest Kayak i Ganado Retro Build si užij v kapitole 1 – s jejím koncem (mise Tourist Trap) o ně přijdeš."},
+        {"type": "p", "text": "Ultimate přidává hlavně kosmetiku, jednu garáž a pár aktivit navíc. Příběhové mise neodemyká."}
+      ],
+      "sources": [
+        {"title": "PC Gamer – GTA 6 pre-order editions explained", "url": "https://pcgamer.com/games/grand-theft-auto/gta-6-pre-order-editions-standard-ultimate/"},
+        {"title": "VGC – How to claim your Ultimate Edition benefits", "url": "https://www.videogameschronicle.com/guide/gta-6-ultimate-edition-how-to-claim-your-ultimate-edition-benefits-in-gta-6/"},
+        {"title": "outputlag – GTA 6 Beginner Tips", "url": "https://outputlag.com/guides/gta-6-beginner-tips/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "ovladani-triky",
+      "title": "Ovládací triky, které hra pořádně nevysvětlí",
+      "summary": "Užitečné kombinace tlačítek pro řízení, boj a pohyb – od jízdy podle předpisů po přepínání postav.",
+      "tags": ["ovladani", "zacatecnik", "triky"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "table", "head": ["Akce", "PS5", "Xbox"], "rows": [
+          ["Focus (zvýraznění peněz, kořisti, interakcí)", "L3 + R3", "obě páčky naráz"],
+          ["Schovat / tasit zbraň", "L1", "LB"],
+          ["Přepnout Jason ↔ Lucia (po misi Breakfast Run)", "podržet D-pad vpravo + R1", "podržet D-pad vpravo + RB"],
+          ["Rychlý WAiNK sken auta", "podržet D-pad nahoru", "podržet D-pad nahoru"],
+          ["Pohled z první osoby", "držet L2 + kliknout R3", "držet LT + kliknout RS"],
+          ["Skrčit se v autě před policií", "podržet Kolečko", "podržet B"],
+          ["Vystoupit a nechat běžet motor", "2× Trojúhelník", "2× Y"],
+          ["Přesednout dozadu", "podržet Trojúhelník", "podržet Y"],
+          ["Jízda rychlostí limitu", "R2 napůl (za odpor triggeru)", "RT napůl"],
+          ["Blinkr (protijedoucí tě pustí)", "D-pad vlevo/vpravo", "D-pad vlevo/vpravo"],
+          ["Odstrčit nepřítele", "L2 + R2", "LT + RT"],
+          ["Troubit", "kliknout levou páčku", "kliknout levou páčku"]
+        ]},
+        {"type": "list", "items": [
+          "Barvy ve Focusu: zelená = peníze, fialová = drogy, červená = zbraně/výbušniny/nepřátelé, bílá = interakce.",
+          "Převrácené auto postavíš tak, že vystoupíš a zatlačíš (Čtverec/X přidá sílu).",
+          "Dveřmi auta můžeš srazit chodce (Čtverec/X), na motorce kopnout.",
+          "Řekni parťákovi, ať řídí, a sedni do jiného auta – pojede za tebou.",
+          "Hit markery: bílá = zásah, žlutá = vyřazený, ale živý, červená = mrtvý."
+        ]},
+        {"type": "tip", "text": "Tasená zbraň na ulici = kolemjdoucí volají policii. Mezi akcemi zbraň schovej (L1/LB)."}
+      ],
+      "sources": [
+        {"title": "The Tab – 37 helpful GTA 6 tips", "url": "https://thetab.com/2026/11/27/37-helpful-gta-6-tips-i-wish-i-knew-from-the-start-and-you-will-too"},
+        {"title": "outputlag – GTA 6 Beginner Tips", "url": "https://outputlag.com/guides/gta-6-beginner-tips/"},
+        {"title": "Beebom – All Apps on GTA 6 Phone", "url": "https://beebom.com/all-gta-6-phone-apps/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "prvni-hodiny-priority",
+      "title": "Prvních pár hodin: co udělat v kapitole 1",
+      "summary": "Priority pro Leonida Keys, aby ti nic neuteklo a neplýtval jsi časem na věci, o které na konci kapitoly přijdeš.",
+      "tags": ["zacatecnik", "kapitola-1", "priority"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "steps", "items": [
+          "Dohraj prolog vcelku – nejde v něm ručně ukládat.",
+          "V nastavení vypni motion blur a uprav citlivost (viz článek o nastavení).",
+          "Trénuj denně u Jasonova domu: síla (max. zdraví) a kardio (max. výdrž) mají denní strop, takže krátce každý den je lepší než jednou dlouho.",
+          "Po misi Buck Me si zřiď účet BuckMe a peníze ukládej – hotovost při smrti nebo zatčení ztratíš.",
+          "Zkontroluj schránku u Jasonova domu – výplaty od Briana a Donnieho často chodí tam.",
+          "Udělej vedlejší úkol Shirley's Rum (u liquor store) – vynese pár tisíc a po kapitole 1 zmizí.",
+          "Kup dlouhou zbraň v Chuck's Tackle & Shot (Key Lento) během Gear Up – bez ní se může zaseknout navazující hovor.",
+          "Skenuj aplikací WAiNK každé auto a zvíře – počítá se to do sbírek a ušetříš si pozdější dohánění.",
+          "Před misí Tourist Trap (konec kapitoly 1) ulož do nového slotu."
+        ]},
+        {"type": "warn", "text": "Hotovost u sebe i peníze ve skrýši pod podlahou do kapitoly 2 nepřejdou. Před koncem kapitoly je utrať. Přenese se jen to, co uložíš na BuckMe Family Savings (z toho ale vybírat nejde)."},
+        {"type": "tip", "text": "Lucijina meditace na balkoně (ráno po misi Down to Earth, zkontroluj kuchyni a přijmi volitelný úkol) je dostupná jen v kapitole 1 a podle návodů souvisí s trofejí Positive Mental Attitude."},
+        {"type": "p", "text": "Úkoly s ikonou přesýpacích hodin vyprší, pokud z nich odejdeš. Úkoly od Shirley a peníze ve Jasonově skrýši s koncem kapitoly 1 zmizí natrvalo; většina ostatního obsahu na 100 % zůstává dostupná i po titulcích."}
+      ],
+      "sources": [
+        {"title": "outputlag – GTA 6 Beginner Tips", "url": "https://outputlag.com/guides/gta-6-beginner-tips/"},
+        {"title": "Game Checklists – GTA 6 Beginner Tips", "url": "https://game-checklists.com/gta6/guides/beginner-tips/"},
+        {"title": "GamerFuzion – GTA 6 How to Save", "url": "https://www.gamerfuzion.com/gta-6-how-to-save-manual-save-slots-mission-replay/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "safehouse-a-osobni-auto",
+      "title": "Úkryty, skrýš a osobní auto",
+      "summary": "Které safehousy hra dává, k čemu slouží skrýš pod podlahou a proč je osobní vozidlo tvůj nejcennější majetek.",
+      "tags": ["safehouse", "zacatecnik", "vozidla"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Úkryty (safehouses) se v GTA VI nekupují – dostáváš je postupně příběhem. Slouží ke spánku (posun času, doplnění zdraví a výdrže), převlékání a ukládání věcí."},
+        {"type": "table", "head": ["Úkryt", "Kdy"], "rows": [
+          ["Leonida Keys Safehouse (Jasonův dům, Key Lento)", "Od začátku kapitoly 1 (pronajímá Brian)"],
+          ["Starlet Motel (Port Gellhorn)", "Začátek kapitoly 2"],
+          ["Bayside Safehouse (Catalan Boulevard, Vice City)", "Kapitola 3"],
+          ["The Y Hotel (Ocean Beach)", "Kapitola 4"],
+          ["Pegassi Towers Residence (Tequesta Retreat)", "Kapitola 5"]
+        ]},
+        {"type": "list", "items": [
+          "Skrýš pod podlahou v Jasonově ložnici chrání peníze i věci před ztrátou při smrti a zatčení. Utratit je ale musíš až po vyzvednutí.",
+          "Osobní vozidlo (v kapitole 1 Ganado) funguje jako kůň z RDR2: v kufru vozí dlouhé zbraně, náhradní oblečení (až 5 kusů) a tašky s kořistí.",
+          "Po misi Just a Scratch zavolej Joeymu (Coastal Auto Care) z kontaktů – Ganado ti zdarma přiveze opravené, i když se potopilo.",
+          "Úkryty nepřidávají místa v garáži. Ukradené auto zůstane jen na místě před aktuálním úkrytem; aby bylo tvoje, musíš ho registrovat a dát do garáže."
+        ]},
+        {"type": "warn", "text": "Respray Ganada od Joeyho je zdarma jen jednou – barvu vybírej s rozmyslem."},
+        {"type": "tip", "text": "V Jasonově domě jsou čtyři opravy zdarma (schody, střecha, zábradlí, zeď). Zlepšují vztah s Lucií."}
+      ],
+      "sources": [
+        {"title": "GTABase – GTA 6 Properties & Safehouses", "url": "https://gtabase.com/gta-6/properties/"},
+        {"title": "GamesFuze – How to avoid losing money when you die", "url": "https://gamesfuze.com/guides/gta-6-how-to-avoid-losing-money-when-you-die/"},
+        {"title": "Game Checklists – GTA 6 Beginner Tips", "url": "https://game-checklists.com/gta6/guides/beginner-tips/"},
+        {"title": "outputlag – GTA 6 Beginner Tips", "url": "https://outputlag.com/guides/gta-6-beginner-tips/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "zdravi-vydrz-fitness",
+      "title": "Zdraví, výdrž a trénink: Strength, Cardio, Focus",
+      "summary": "Jak se léčit, jak si trvale zvýšit maximální zdraví a výdrž a proč trénovat každý den kousek.",
+      "tags": ["zdravi", "fitness", "zacatecnik"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "table", "head": ["Statistika", "Co zvyšuje", "Jak trénovat"], "rows": [
+          ["Strength", "Maximální zdraví", "Posilovna, domácí gym u Jasonova domu, bench press, deadlift, shyby"],
+          ["Cardio", "Maximální výdrž (stamina)", "Běh, plavání, kolo, kajak, trenažér, boxovací pytel"],
+          ["Focus", "Délku zpomalení času / Focus módu", "Rybaření (cca 10 bodů za úlovek), basketbal, golf, kulečník, meditace"]
+        ]},
+        {"type": "list", "items": [
+          "Síla a kardio mají denní strop – trénuj krátce každý den. Focus strop nemá.",
+          "Každá postava trénuje zvlášť.",
+          "Protein (shake z lednice nebo tyčinky v kuchyni) zkracuje čekání na další trénink; pak se vyspi v posteli.",
+          "Když tréninky dlouho vynecháváš, můžeš spadnout o úroveň a přijít o část maximálního zdraví.",
+          "Unavená postava trénuje hůř – odpočinek je součást systému."
+        ]},
+        {"type": "p", "text": "Léčení: nejrychlejší je lék Zombix (koupíš v obchodech, najdeš po světě, použiješ z loadout menu). Pomáhá i jídlo a pití nebo spánek v úkrytu. Výdrž doplní proteinové tyčinky, limonády a spánek. Adrenalin dočasně doplní zdraví i výdrž."},
+        {"type": "tip", "text": "Káva nebo čaj zrychlí obnovu Focusu. Používání Focusu mimo boj lištu nevyčerpává."},
+        {"type": "p", "text": "Aplikace Fitness v telefonu ukazuje statistiky, kalorie i tělesnou kondici. Přejídání a junk food postavu ztloustnou, málo jídla ji zhubne."}
+      ],
+      "sources": [
+        {"title": "Insider Gaming – How fitness works in GTA 6", "url": "https://insider-gaming.com/how-fitness-works-gta-6-strength-cardio-focus/"},
+        {"title": "Gfinity – GTA 6: How to Increase Health", "url": "https://www.gfinityesports.com/article/gta-6-how-to-increase-health"},
+        {"title": "Game Checklists – GTA 6 Beginner Tips", "url": "https://game-checklists.com/gta6/guides/beginner-tips/"},
+        {"title": "outputlag – GTA 6 Beginner Tips", "url": "https://outputlag.com/guides/gta-6-beginner-tips/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "telefon-aplikace",
+      "title": "Telefon a aplikace: co je k čemu",
+      "summary": "Přehled aplikací v telefonu Jasona a Lucie, kdy se odemknou a které z nich budeš používat nejčastěji.",
+      "tags": ["telefon", "aplikace", "zacatecnik"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Telefon vytáhneš šipkou nahoru na D-padu. Podržením stejné šipky rovnou skenuješ auto přes WAiNK."},
+        {"type": "table", "head": ["Aplikace", "K čemu", "Odemčení"], "rows": [
+          ["WAiNK", "Sken aut: zámky, alarm, tracker, prodejní cena, cena registrace", "Od začátku"],
+          ["Contacts", "Volání postavám, Paradise Taxi, Joey (opravy auta)", "Od začátku"],
+          ["Fitness", "Síla, kardio, focus, kalorie", "Od začátku"],
+          ["WhatUp", "Zprávy mezi postavami", "Od začátku"],
+          ["Camera / Snapmatic / Gallery", "Fotky; Snapmatic jen prohlížení (nahrávat nejde)", "Od začátku"],
+          ["Settings", "Vzhled telefonu; zde se objeví i upgrady jako key cloner nebo policejní skener", "Od začátku"],
+          ["BuckMe", "Bankovní účet, Family Savings, ATM Finder", "Mise Buck Me (kapitola 1)"],
+          ["RydeMe", "Objednání odvozu a rychlé cestování", "Krátce po misi Buck Me"],
+          ["Scooter Bros", "Za poplatek přiveze tvoje osobní auto", "Mosesova linka, kapitola 2"],
+          ["Vice City Real Estate", "Nákup garáží", "Po misi Daily Driver, kapitola 2"]
+        ]},
+        {"type": "tip", "text": "WAiNK před krádeží: zjistíš, jestli má auto tracker (Moses takové nevezme) a kolik stojí registrace versus prodej."}
+      ],
+      "sources": [
+        {"title": "Beebom – All Apps on GTA 6 Phone and Their Uses", "url": "https://beebom.com/all-gta-6-phone-apps/"},
+        {"title": "GTABase – How to fast travel in GTA 6", "url": "https://www.gtabase.com/gta-6/articles/how-to-fast-travel-in-gta-6"},
+        {"title": "outputlag – GTA 6 Beginner Tips", "url": "https://outputlag.com/guides/gta-6-beginner-tips/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "cestovani-taxi-auto-drive",
+      "title": "Rychlé cestování: Paradise Taxi, RydeMe a Auto Drive",
+      "summary": "GTA VI nemá klasické fast travel menu. Takhle se po Leonidě přesuneš rychle nebo bez řízení.",
+      "tags": ["cestovani", "zacatecnik", "vozidla"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "table", "head": ["Způsob", "Odemčení", "Platba", "Poznámka"], "rows": [
+          ["Paradise Taxi", "Po první misi Gone Fishing", "Hotovost", "Telefon → Contacts → All Contacts → Paradise Taxi, nebo mávni na ulici"],
+          ["RydeMe", "Krátce po misi Buck Me", "Z účtu BuckMe, cena roste s délkou", "Když není volný řidič, zavolej Paradise Taxi"],
+          ["Auto Drive", "Od začátku (nastavení)", "Zdarma", "Řídí AI, dodržuje předpisy"]
+        ]},
+        {"type": "p", "text": "Přeskočení jízdy v taxi i RydeMe: podrž L2/LT a stiskni Trojúhelník/Y. Stojí to 100 USD navíc a posune to herní čas."},
+        {"type": "steps", "items": [
+          "Auto Drive: Settings → Gameplay → Auto Drive nastav na Unrestricted.",
+          "Na mapě polož waypoint.",
+          "Ve vozidle podrž D-pad dolů a stiskni Options/Menu (filmová kamera).",
+          "Lehce přidej plyn (R2/RT), až se objeví výzva, a podrž Kolečko/B.",
+          "R2/RT zrychlí, L2/LT zpomalí; filmovou kameru vypneš podržením D-padu dolů."
+        ]},
+        {"type": "list", "items": [
+          "Taxi ani RydeMe nedojedou na izolovaná místa (odlehlé ostrůvky, hluboké bažiny). Přesuň se na pevninu nebo most.",
+          "Auto Drive funguje i na lodi; AI ale staví na červenou a jede pomalejší trasou.",
+          "Když jedete ve dvou, můžeš řízení předat parťákovi; jako spolujezdec ho popoženeš (podržet D-pad vpravo + Čtverec/X)."
+        ]},
+        {"type": "tip", "text": "Auto Drive je zároveň dobrý způsob, jak se nenápadně pohybovat – AI neporušuje předpisy, takže na sebe nepřitahuješ policii."}
+      ],
+      "sources": [
+        {"title": "GTABase – How to fast travel in GTA 6", "url": "https://www.gtabase.com/gta-6/articles/how-to-fast-travel-in-gta-6"},
+        {"title": "Beebom – How to Auto-Drive in GTA 6", "url": "https://beebom.com/how-to-auto-drive-in-gta-6/"},
+        {"title": "Game Checklists – GTA 6 Beginner Tips", "url": "https://game-checklists.com/gta6/guides/beginner-tips/"},
+        {"title": "outputlag – GTA 6 Beginner Tips", "url": "https://outputlag.com/guides/gta-6-beginner-tips/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "policie-hvezdy-criminal-profile",
+      "title": "Policie, hvězdy a Criminal Profile",
+      "summary": "Co znamenají barvy hvězd a zón pátrání, jak se nejrychleji ztratit a proč se vyplácí nezabíjet.",
+      "tags": ["policie", "hledanost", "zacatecnik"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "table", "head": ["Ukazatel", "Význam"], "rows": [
+          ["Modrá zóna pátrání", "Policie s tebou zločin nespojuje"],
+          ["Červená zóna pátrání", "Policie ví, že jsi to byl ty"],
+          ["Bíle ohraničené hvězdy", "Ví se o zločinu, ne o pachateli"],
+          ["Plné bílé hvězdy", "Ví, že jsi to byl ty, a vyšetřuje"],
+          ["Šedé hvězdy", "Hledají tě, ale ztratili tě z očí"],
+          ["Červeně ohraničené hvězdy", "Neodpovídáš popisu podezřelého"],
+          ["Plné červené hvězdy", "Vysoká pohotovost, hledají někoho podle tvého popisu"]
+        ]},
+        {"type": "steps", "items": [
+          "Opusť zónu pátrání.",
+          "Převleč se (náhradní oblečení v kufru auta).",
+          "Přestříkej nebo vyměň auto.",
+          "Schovej zbraň; v autě se můžeš skrčit (podržet Kolečko/B)."
+        ]},
+        {"type": "tip", "text": "Hráči hlásí, že nejrychlejší únik je sjet autem z mostu do vody – auto po dopadu nevybuchne a policie tě ztratí. Osobní vozidlo ti Joey vrátí, i když se potopí."},
+        {"type": "p", "text": "Criminal Profile má pět stupňů: Professional, Hardened, Violent, Psycho a Irredeemable. Zabíjení civilistů, policistů i zvířat tě posouvá dolů. Takedowny a střelba do končetin tě drží na Professional."},
+        {"type": "warn", "text": "Na stupni Psycho se už nemůžeš vzdát a Irredeemable je pro danou postavu trvalý. Před řáděním si ulož do zvláštního slotu."},
+        {"type": "p", "text": "Od dvou hvězd policisté používají tasery na dálku – po zásahu přiběhnou dva a nasadí pouta. Psa zaženeš střelbou k jeho nohám, na hlídací psy fungují pamlsky z obchodu."}
+      ],
+      "sources": [
+        {"title": "The Tab – 37 helpful GTA 6 tips", "url": "https://thetab.com/2026/11/27/37-helpful-gta-6-tips-i-wish-i-knew-from-the-start-and-you-will-too"},
+        {"title": "outputlag – GTA 6 Beginner Tips", "url": "https://outputlag.com/guides/gta-6-beginner-tips/"},
+        {"title": "Game Checklists – GTA 6 Beginner Tips", "url": "https://game-checklists.com/gta6/guides/beginner-tips/"},
+        {"title": "Insider Gaming – How fitness works in GTA 6", "url": "https://insider-gaming.com/how-fitness-works-gta-6-strength-cardio-focus/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "caste-chyby-zacatecniku",
+      "title": "Nejčastější chyby začátečníků",
+      "summary": "Věci, kvůli kterým hráči v prvních dnech přicházeli o peníze, zbraně a postup – a jak se jim vyhnout.",
+      "tags": ["zacatecnik", "chyby", "tipy"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "list", "items": [
+          "Nosit u sebe hodně hotovosti. Při smrti nebo zatčení ji celou ztratíš (maximum v peněžence je 20 000 USD).",
+          "Spoléhat na autosave. Ukládá málo a po vydání byl nespolehlivý – ukládej ručně po každé větší misi.",
+          "Načíst starou pozici bez zálohy. Přepíše se i autosave.",
+          "Spoléhat na zbraně sebrané nepřátelům. Jsou 'Unowned' – po smrti nebo zatčení zmizí. Ulož je do kufru auta nebo kupuj v Ammu-Nation (vlastní zbraně si vyzvedneš ze skříňky v kterémkoli obchodě).",
+          "Farmit peníze v kapitole 1. Hotovost i skrýš do kapitoly 2 nepřejdou.",
+          "Chodit s tasenou zbraní. Lidé volají policii.",
+          "Zbytečně zabíjet. Kazí to Criminal Profile, Irredeemable je trvalý.",
+          "Vynechat trénink. Denní stropy znamenají, že dohnat to později trvá dlouho.",
+          "Neskenovat auta a zvířata. Do sbírek je pak musíš hledat znovu."
+        ]},
+        {"type": "warn", "text": "Hra má jen omezenou zásobu munice na zbraň (pár stovek nábojů). Na začátku, kdy je málo peněz, se vyplatí plížení a takedowny."}
+      ],
+      "sources": [
+        {"title": "outputlag – GTA 6 Beginner Tips", "url": "https://outputlag.com/guides/gta-6-beginner-tips/"},
+        {"title": "The Tab – 37 helpful GTA 6 tips", "url": "https://thetab.com/2026/11/27/37-helpful-gta-6-tips-i-wish-i-knew-from-the-start-and-you-will-too"},
+        {"title": "Game Checklists – GTA 6 Beginner Tips", "url": "https://game-checklists.com/gta6/guides/beginner-tips/"},
+        {"title": "VGC – Here's how GTA 6 autosave works", "url": "https://www.videogameschronicle.com/guide/gta-6-psa-heres-how-gta-6-autosave-works/"}
+      ],
+      "updated": "2026-11-28"
+    }
+  ]
+}

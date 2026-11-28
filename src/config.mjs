@@ -1,0 +1,27 @@
+// Jediné místo pro nastavení webu gta6fanpage.com.
+// null = prvek se nezobrazí. TODO = doplní Matěj.
+
+export const site = {
+  name: 'GTA6 Fanpage',
+  url: process.env.SITE_URL || 'https://www.gta6fanpage.com',
+  lang: 'cs',
+  locale: 'cs_CZ',
+  themeColor: '#15122B',
+  updated: '2026-11-28',
+  releaseDate: '2026-11-19', // GTA VI vyšlo 19. 11. 2026 (PS5, Xbox Series X|S)
+};
+
+// Stripe Payment Links (Stripe → Payment Links → vytvořit odkaz). Dokud je null, tlačítko ukáže „brzy“.
+export const support = {
+  oneTime: null, // TODO např. 'https://buy.stripe.com/xxxx' – jednorázová podpora (zákazník volí částku)
+  monthly: null, // TODO např. 'https://buy.stripe.com/yyyy' – měsíční podpora
+  email: null,   // TODO kontaktní e-mail webu (např. ahoj@gta6fanpage.com)
+};
+
+// Chatbot: na Webglobe běží /api/chat.php (klíč v api/config.php, mimo Git).
+// Bez klíče chatbot odpovídá z návodů (vyhledávání + úryvky).
+// Na Vercelu běží api/chat.js (/api/chat), na klasickém PHP hostingu server-php/chat.php (/api/chat.php).
+export const chat = { endpoint: process.env.VERCEL ? '/api/chat' : '/api/chat.php' };
+
+// Kapitoly = „sjezdy“ na dálnici Leonidy. Pořadí = doporučené čtení. Názvy jsou v src/i18n.mjs (CH).
+export const chapterIds = ['zaciname', 'penize', 'pribeh', 'mapa', 'vozidla', 'zbrane', 'policie', 'tajemstvi', 'novinky'];

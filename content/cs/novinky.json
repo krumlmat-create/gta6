@@ -1,0 +1,233 @@
+{
+  "chapter": "novinky",
+  "articles": [
+    {
+      "id": "gta-vi-vyslo-zakladni-fakta",
+      "title": "GTA VI je venku: základní fakta o vydání",
+      "summary": "Kdy hra vyšla, na čem se hraje, kolik stojí a co bylo potřeba udělat před prvním spuštěním.",
+      "tags": ["vydani", "konzole", "zacatecnik"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Grand Theft Auto VI vyšlo celosvětově 19. listopadu 2026, a to pouze na PlayStation 5 a Xbox Series X|S. V Novém Zélandu se kvůli časovému pásmu dalo hrát už 18. listopadu večer. Verze pro PC zatím oznámena není."},
+        {"type": "table", "head": ["Položka", "Stav"], "rows": [
+          ["Datum vydání", "19. 11. 2026"],
+          ["Platformy", "PS5 (vč. PS5 Pro), Xbox Series X|S"],
+          ["Cena (USA)", "Standard 80 USD, Ultimate 100 USD"],
+          ["Hodnocení Metacritic (kritici)", "99"],
+          ["Online multiplayer", "při vydání není"]
+        ]},
+        {"type": "warn", "text": "Na PS5 je ke spuštění hry povinná systémová aktualizace 26.07-14.23.00 (vyšla 17. listopadu). Předstažení hry ji samo nenainstaluje – zkontroluj ji v Nastavení → Systém → Systémový software."},
+        {"type": "p", "text": "V den vydání měla síť PlayStation Network několik hodin potíže s přihlašováním a spouštěním online funkcí, což souviselo s obrovským náporem hráčů. Do dopoledne se situace uklidnila."},
+        {"type": "tip", "text": "Pokud ti hra při prvním spuštění hlásí chybu, nejdřív ověř, že máš nejnovější firmware konzole i nejnovější aktualizaci hry (aktuálně 01.002.002)."}
+      ],
+      "sources": [
+        {"title": "Rockstar Newswire – Grand Theft Auto VI Now Available", "url": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available"},
+        {"title": "FOX 5 NY – GTA VI pulls in estimated $1.84 billion by release day", "url": "https://www.fox5ny.com/news/gta-vi-pulls-estimated-1-84-billion-release-day-more-than-double-gta-vs-launch-record"},
+        {"title": "Beebom – GTA 6 Patch Notes and Updates Tracker", "url": "https://beebom.com/gta-6-patch-notes-updates-tracker/"},
+        {"title": "SDxCentral – PlayStation Network struggles with GTA VI launch traffic", "url": "https://www.sdxcentral.com/news/playstation-network-struggles-with-gta-vi-launch-traffic/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "prodeje-a-rekordy",
+      "title": "Prodeje a rekordy: 3,79 miliardy dolarů za první den",
+      "summary": "Oficiální čísla od Take-Two a odhady analytiků – co je potvrzené a co jen odhad.",
+      "tags": ["prodeje", "rekordy", "take-two"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Vydavatel Take-Two 20. listopadu oznámil, že GTA VI vydělalo během prvního dne (do konce 19. 11.) podle firemních odhadů 3,79 miliardy dolarů v maloobchodních tržbách. Podle Take-Two jde o největší start jakéhokoli zábavního produktu v historii, včetně filmů. Ještě před vydáním se prodalo 32,5 milionu kusů."},
+        {"type": "table", "head": ["Údaj", "Hodnota", "Zdroj"], "rows": [
+          ["Tržby za 1. den", "3,79 mld. USD", "Take-Two (oficiálně)"],
+          ["Prodáno před vydáním", "32,5 mil. kusů", "Take-Two (oficiálně)"],
+          ["Prodáno za 1. týden", "cca 53 mil. kusů (odhad)", "Alinea Analytics"],
+          ["Podíl PS5 na prodejích", "cca 75 %", "Sensor Tower, Alinea (odhad)"],
+          ["GTA V pro srovnání", "11,2 mil. kusů a 815,7 mil. USD za 24 h (2013)", "Guinness / dobové údaje"]
+        ]},
+        {"type": "p", "text": "Analytická firma Alinea Analytics 27. listopadu odhadla prodeje za první týden na zhruba 53 milionů kopií a 4,7 miliardy dolarů. Take-Two tato čísla nepotvrdilo, proto je ber jako odhad. Podle stejného zdroje má už asi 7 milionů hráčů nahráno přes 50 hodin."},
+        {"type": "tip", "text": "Údaj 3,79 miliardy je vlastní odhad maloobchodních tržeb od vydavatele, nikoli počet hráčů. Další oficiální údaje se dají čekat ve čtvrtletní zprávě Take-Two."}
+      ],
+      "sources": [
+        {"title": "Take-Two – Grand Theft Auto VI Shatters Entertainment Box Office Records", "url": "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records"},
+        {"title": "Make Tech Easier – Alinea Analytics: GTA 6 53 million first week", "url": "https://maketecheasier.com/alinea-analytics-gta-6-53-million-first-week/"},
+        {"title": "FOX 5 NY – Sensor Tower odhady k vydání", "url": "https://www.fox5ny.com/news/gta-vi-pulls-estimated-1-84-billion-release-day-more-than-double-gta-vs-launch-record"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "aktualizace-01-002-002",
+      "title": "Aktualizace 01.002.002: co opravuje první patch po vydání",
+      "summary": "Přehled všech dosavadních aktualizací GTA VI a konkrétní seznam oprav z patche z 23. listopadu.",
+      "tags": ["patch", "aktualizace", "opravy"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Rockstar vydal 23. listopadu 2026 první aktualizaci po vydání s oficiálním seznamem změn. Dvě předchozí aktualizace (13. a 16. listopadu) vyšly ještě před vydáním a poznámky k nim Rockstar nezveřejnil."},
+        {"type": "table", "head": ["Verze", "Datum", "Velikost PS5 / Xbox", "Poznámky"], "rows": [
+          ["01.002.000", "13. 11. 2026", "cca 1,07 GB / cca 2,2 GB", "předvydání, bez poznámek"],
+          ["01.002.001", "16. 11. 2026", "cca 603 MB / cca 1,6 GB", "předvydání, bez poznámek"],
+          ["01.002.002", "23. 11. 2026", "cca 604 MB / cca 1,6 GB", "první oficiální opravy"]
+        ]},
+        {"type": "list", "items": [
+          "opravy několika pádů hry",
+          "počasí, které se dlouho neměnilo, se už má střídat normálně",
+          "oprava chybného automatického ukládání",
+          "telefonáty, které se nespustily – včetně hovorů posouvajících příběh nebo odemykajících mise",
+          "nemožnost zbavit se hledanosti (Wanted Level)",
+          "nefunkční činka na mrtvý tah (deadlift) v posilovně",
+          "parťák, který neodevzdal tašku s lupem, takže ji nešlo prodat překupníkovi (fence)"
+        ]},
+        {"type": "tip", "text": "Pokud ti mise nešla odemknout, protože nezazvonil telefon, nainstaluj patch a nahraj poslední uložení – hovor by se měl spustit znovu."},
+        {"type": "warn", "text": "Aktualizace se šíří postupně ve vlnách, takže ji nemusíš mít hned všichni ve stejnou hodinu. Verzi hry ověříš v knihovně konzole (Informace o hře)."}
+      ],
+      "sources": [
+        {"title": "Beebom – GTA 6 Patch Notes and Updates Tracker", "url": "https://beebom.com/gta-6-patch-notes-updates-tracker/"},
+        {"title": "Complex – Rockstar Games Announces GTA VI Updates, Including a Fix for Weather Issue", "url": "https://www.complex.com/pop-culture/a/tracewilliamcowen/gta-vi-updates-announced"},
+        {"title": "Red Bull – GTA 6 updates patch notes", "url": "https://www.redbull.com/au-en/gta-6-updates-patch-notes"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "jak-neprijit-o-postup-ukladani",
+      "title": "Jak nepřijít o postup: ukládání v GTA VI",
+      "summary": "Automatické ukládání nepokrývá volné hraní. Ukážeme, jak a kdy ukládat ručně, aby ti nezmizely hodiny hraní.",
+      "tags": ["ukladani", "zacatecnik", "chyby"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Automatické ukládání se v GTA VI spouští hlavně po dokončení příběhových misí a větších vedlejších úkolů. Sbírání předmětů, úpravy aut nebo náhodné události ve světě se spolehlivě neukládají. Někteří hráči tak po vypnutí konzole přišli o šest i více hodin. Patch 01.002.002 opravil chybu, kdy se autosave občas vůbec nespustil nebo zmizel, ale samotné pravidlo „ukládá se jen po misích“ zůstává."},
+        {"type": "steps", "items": [
+          "Otevři pauzu (Options na PS5, Menu na Xboxu).",
+          "Přejdi do záložky Game.",
+          "Vyber Save Game a zvol pozici pro uložení."
+        ]},
+        {"type": "list", "items": [
+          "ukládej po každé dokončené misi a před vyražením na průzkum",
+          "ukládej vždy před vypnutím konzole",
+          "střídej aspoň dvě pozice, ať máš zálohu, kdyby se jedna poškodila",
+          "když se vpravo dole točí ikona ukládání, nevypínej hru, dokud nezmizí"
+        ]},
+        {"type": "warn", "text": "Ručně uložit nejde během mise, boje, honičky, některých cutscén a při jakékoli hledanosti – stačí i jedna hvězda. Nejdřív se zbav policie, pak ukládej."}
+      ],
+      "sources": [
+        {"title": "GIGA – Speichern in GTA 6: Wer diesen Fehler macht, kann etliche Stunden verlieren", "url": "https://www.giga.de/games/speichern-in-gta-6-wer-diesen-fehler-macht-kann-etliche-stunden-spielfortschritt-verlieren--01M7T3PNN14EX5ASCBY3K02JQM"},
+        {"title": "Beebom – GTA 6 Patch Notes and Updates Tracker", "url": "https://beebom.com/gta-6-patch-notes-updates-tracker/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "zname-chyby-a-obchvaty",
+      "title": "Známé chyby a jak je obejít",
+      "summary": "Které problémy hráči hlásí i po patchi 01.002.002 a co s nimi dělat, než přijde další oprava.",
+      "tags": ["chyby", "opravy", "tipy"],
+      "spoiler": false,
+      "status": "hlaseno",
+      "body": [
+        {"type": "p", "text": "Většina vážných chyb z prvních dní (pády, nefunkční telefonáty, nemožnost setřást policii) byla opravena v patchi z 23. listopadu. Část hráčů ale dál hlásí drobnější problémy. Oficiální potvrzení od Rockstaru k nim zatím není."},
+        {"type": "table", "head": ["Problém", "Co zkusit"], "rows": [
+          ["Počasí se na PS5 opět „zasekne“ (hlášeno i po 01.002.002)", "Přespi v úkrytu nebo nahraj uložení – změna času obvykle počasí rozhýbe."],
+          ["Předměty visí ve vzduchu po přepnutí mezi Jasonem a Lucií", "Popojdi kus dál a vrať se, aby se oblast znovu načetla."],
+          ["Chodci narážejí do zdí", "Odejdi z místa, hra oblast po chvíli přenačte."],
+          ["Oblečení se po cutscéně nebo rychlé jízdě načítá pomalu", "Počkej pár vteřin, textury se dotáhnou samy."],
+          ["Mise se neodemkla, protože nezazvonil telefon", "Nainstaluj 01.002.002 a nahraj poslední uložení."]
+        ]},
+        {"type": "tip", "text": "Při 30 snímcích za sekundu může obraz působit trhaně. Zapni na televizi herní režim (Game Mode), vypni vyhlazování pohybu (motion smoothing) a nastav konzoli na nativní rozlišení televize."},
+        {"type": "warn", "text": "Chybu nahlas přes Rockstar Support – čím víc hlášení, tím dřív se oprava dostane do dalšího patche."}
+      ],
+      "sources": [
+        {"title": "PlanetGTA6 – GTA 6 news (hlášení o chybě počasí po patchi)", "url": "https://www.planetgta6.com/en/news/"},
+        {"title": "OfZenAndComputing – GTA 6 Bugs Tracker", "url": "https://www.ofzenandcomputing.com/gta-6-bugs-tracker-all-bugs-weve-spotted-so-far/"},
+        {"title": "Beebom – GTA 6 Patch Notes and Updates Tracker", "url": "https://beebom.com/gta-6-patch-notes-updates-tracker/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "vykon-30-fps-ps5-pro",
+      "title": "Výkon: 30 FPS na všech konzolích, PS5 Pro s bonusy",
+      "summary": "Jaký snímkový cíl hra má, co navíc nabízí PS5 Pro a proč nečekat 60 FPS režim.",
+      "tags": ["vykon", "ps5-pro", "grafika"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Rockstar ještě před vydáním potvrdil, že GTA VI míří na 30 snímků za sekundu na PS5 i Xbox Series X|S a režim 60 FPS při vydání nenabízí. Platí to i pro PS5 Pro."},
+        {"type": "list", "items": [
+          "PS5 Pro navíc dostává upscaling PSSR (PlayStation Spectral Super Resolution)",
+          "PS5 Pro má jako jediná stíny počítané pomocí ray tracingu",
+          "ostatní konzole mají stejný snímkový cíl 30 FPS"
+        ]},
+        {"type": "tip", "text": "Pro plynulejší dojem nastav televizi do herního režimu a vypni veškeré „vylepšování“ obrazu – snížíš tím odezvu ovladače."}
+      ],
+      "sources": [
+        {"title": "Insider Gaming – Rockstar confirms 30 FPS on console, PS5 Pro features", "url": "https://insider-gaming.com/rockstar-games-confirms-30-fps-on-console-all-ps5-pro-features/"},
+        {"title": "Beebom – GTA 6 Officially Targets 30 FPS on PS5 and Xbox", "url": "https://beebom.com/gta-6-officially-targets-30-fps-on-ps5-and-xbox-confirms-rockstar/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "gta-online-stav",
+      "title": "GTA Online a multiplayer: jaký je stav",
+      "summary": "GTA VI vyšlo jen jako hra pro jednoho hráče. Co víme o online režimu a co se děje s GTA Online z GTA V.",
+      "tags": ["online", "multiplayer"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "GTA VI vyšlo bez online multiplayeru. Rockstar hru popisuje jako zážitek pro jednoho hráče a datum ani okno pro online režim zatím oficiálně neoznámil."},
+        {"type": "p", "text": "Šéf Take-Two Strauss Zelnick potvrdil, že dosavadní GTA Online (z GTA V) bude i po vydání GTA VI dál podporováno a zůstane v prodeji."},
+        {"type": "warn", "text": "Na internetu se objevují „neoficiální multiplayer módy“ a „pozvánky do bety GTA VI Online“. Na konzolích nic takového neexistuje – nestahuj nic z neověřených odkazů a nikomu nedávej přihlašovací údaje k PSN, Xboxu ani Rockstar účtu."},
+        {"type": "tip", "text": "Oficiální oznámení o online režimu se objeví na Rockstar Newswire – tam sleduj novinky jako první."}
+      ],
+      "sources": [
+        {"title": "GGRecon – GTA 6 is single-player only at launch, with no online yet", "url": "https://www.ggrecon.com/articles/gta-6-single-player-no-online-at-launch/"},
+        {"title": "Wccftech – Zelnick on GTA Online and PC port", "url": "https://wccftech.com/gta-6-november-19-date-holds-take-two-beats-earnings-zelnick-pc-port/"},
+        {"title": "Rockstar Newswire", "url": "https://www.rockstargames.com/newswire"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "pc-verze-stav",
+      "title": "GTA VI na PC: zatím nic oznámeno",
+      "summary": "Verze pro počítače neexistuje ani nemá datum. Co k tomu řekl Take-Two a proč se vyhnout „PC stažením“.",
+      "tags": ["pc", "platformy"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Rockstar uvádí jako platformy GTA VI pouze PS5 a Xbox Series X|S. PC verze nebyla ke 28. listopadu 2026 oznámena a nemá žádné datum."},
+        {"type": "p", "text": "Šéf Take-Two Strauss Zelnick opakovaně řekl, že PC je pro firmu stále důležitější a že většina jejich velkých her se časem dostane na všechny platformy. Konkrétně o PC verzi GTA VI ale nic neoznámil. U předchozích her (GTA V, Red Dead Redemption 2) vycházela PC verze s odstupem zhruba jednoho roku a víc – jde však jen o historické srovnání, ne o slib."},
+        {"type": "warn", "text": "Jakékoli „GTA 6 PC download“, „crack“ nebo „PC beta“ jsou podvod a často obsahují malware. Oficiální PC verze neexistuje."}
+      ],
+      "sources": [
+        {"title": "All Things How – GTA 6 PC release date", "url": "https://allthings.how/gta-6-pc-release-date/"},
+        {"title": "Wccftech – Zelnick stays coy on the inevitable PC port", "url": "https://wccftech.com/gta-6-november-19-date-holds-take-two-beats-earnings-zelnick-pc-port/"},
+        {"title": "Rockstar Newswire – Grand Theft Auto VI Now Available", "url": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "co-prijde-hudba-a-dalsi-obsah",
+      "title": "Co nás čeká: soundtrack, Original Score a další obsah",
+      "summary": "Oznámené hudební vydání k GTA VI a přehled toho, co Rockstar zatím (ne)potvrdil.",
+      "tags": ["hudba", "obsah", "planovane"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Hned po vydání vyšlo album s licencovanými skladbami ze hry a 23. listopadu Rockstar překvapivě přidal rozšířenou edici GTA VI: The Album (Deluxe Edition)."},
+        {"type": "p", "text": "Na 11. prosince 2026 je ohlášen Grand Theft Auto VI: Original Score – původní hudba ze hry, kterou složilo duo Justice. Vyjde digitálně na streamovacích službách i fyzicky (2CD a dvě varianty trojitého vinylu). Obsahuje 30 skladeb plus digitální bonusy, celkem kolem tří hodin hudby."},
+        {"type": "table", "head": ["Co", "Stav"], "rows": [
+          ["GTA VI: The Album (Deluxe Edition)", "vyšlo 23. 11. 2026"],
+          ["GTA VI: Original Score (Justice)", "ohlášeno na 11. 12. 2026"],
+          ["Příběhové DLC", "neoznámeno"],
+          ["Online režim", "neoznámeno"],
+          ["PC verze", "neoznámeno"]
+        ]},
+        {"type": "tip", "text": "Další herní aktualizace Rockstar dopředu neohlašuje – vycházejí obvykle bez předchozího oznámení a poznámky se objeví na Rockstar Support."}
+      ],
+      "sources": [
+        {"title": "Game Rant – December 11 is suddenly an exciting day for GTA 6 players", "url": "https://gamerant.com/gta-6-original-score-release-december-11-2026"},
+        {"title": "Rockstar Newswire – Grand Theft Auto VI: The Album (Deluxe Edition)", "url": "https://www.rockstargames.com/newswire/article/178ok8411a55o5/grand-theft-auto-vi-the-album-deluxe-edition"},
+        {"title": "Complex – GTA VI updates announced", "url": "https://www.complex.com/pop-culture/a/tracewilliamcowen/gta-vi-updates-announced"}
+      ],
+      "updated": "2026-11-28"
+    }
+  ]
+}

@@ -1,0 +1,433 @@
+{
+  "chapter": "zaciname",
+  "articles": [
+    {
+      "id": "ukladani-hry",
+      "title": "How to save in GTA 6: 15 slots, autosave and the prologue trap",
+      "summary": "How and when you can save in GTA 6, why you shouldn't trust autosave, and how to plan your slots when missions can't be replayed.",
+      "tags": ["ukladani", "zacatecnik", "nastaveni"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Manual saves live in the pause menu: Options (PS5) / Menu (Xbox) → Game → Save Game. Load Game is right there too. You get 15 manual slots plus one separate autosave slot."},
+        {"type": "steps", "items": [
+          "Pause the game with Options / Menu.",
+          "Go to the Game tab.",
+          "Pick Save Game and choose an empty slot (or overwrite an old one).",
+          "To load: same tab → Load Game → pick the autosave or a manual save."
+        ]},
+        {"type": "list", "items": [
+          "You can't save during a mission – the option is greyed out. It only works in free roam.",
+          "You can't save during a police chase either (while you have stars).",
+          "Autosave mostly kicks in after story missions and some side activities, not continuously. It doesn't save during combat or when the game crashes.",
+          "Manual saving is locked during the prologue. It unlocks at Jason's house by the harbor (usually after your first job for Brian). A crash in the prologue sends you back to the very start – so play it in one sitting.",
+          "Turning on cheats disables saving and trophies for that session."
+        ]},
+        {"type": "warn", "text": "There's no mission replay and no chapter select. Once you finish a story mission or a Strangers and Freaks task, it's gone for good – Retry Checkpoint only applies to your current attempt."},
+        {"type": "warn", "text": "Loading an older manual save also overwrites your autosave. Before you load anything older, save your current progress to a free slot or you'll lose it."},
+        {"type": "tip", "text": "A system that works: reserve 10 slots for the start and end of each of the five chapters, and rotate the other 5 during normal play (a different slot after every mission)."},
+        {"type": "p", "text": "After launch, some players reported unreliable autosaves and lost progress. Rockstar released patch 01.002.002 on November 23, 2026 to fix the autosave bug, but manually saving after every major mission is still the safest bet."},
+        {"type": "tip", "text": "Sleeping in a safehouse bed skips time to morning (7:00), noon (12:30), evening (18:00) or night (0:01). An in-game day lasts roughly 2 hours 24 minutes of real time."}
+      ],
+      "sources": [
+        {"title": "GamerFuzion – GTA 6 How to Save: 15 Slots, No Mission Replay", "url": "https://www.gamerfuzion.com/gta-6-how-to-save-manual-save-slots-mission-replay/"},
+        {"title": "VGC – Here's how GTA 6 autosave works", "url": "https://www.videogameschronicle.com/guide/gta-6-psa-heres-how-gta-6-autosave-works/"},
+        {"title": "outputlag – GTA 6 Beginner Tips", "url": "https://outputlag.com/guides/gta-6-beginner-tips/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "nastaveni-pred-hranim",
+      "title": "Best GTA 6 settings to change right away",
+      "summary": "Exact values for motion blur, camera, aiming and HUD to make the 30 fps game look sharper and feel better to play.",
+      "tags": ["nastaveni", "zacatecnik", "ovladani"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "There are no graphics modes (performance/quality), so settings mostly affect image clarity and how the controls feel, not frame rate."},
+        {"type": "table", "head": ["Setting", "Default", "Recommended"], "rows": [
+          ["Motion Blur Strength", "3 (scale 0–10)", "0 for the sharpest image; 1–3 if 30 fps feels choppy"],
+          ["Camera Shake", "On", "Off"],
+          ["Camera Bob", "–", "0–2"],
+          ["Targeting", "Partial", "Partial (Lock-On = most assistance, Free Aim = none)"],
+          ["Aim Assist Strength", "–", "4 (max)"],
+          ["Look Sensitivity", "7", "7–10 to taste – the default camera is pretty slow"],
+          ["Aim Sensitivity", "–", "6; drop it a notch if you keep overshooting targets"],
+          ["Movement Speed", "–", "Run or Jog – no need to keep holding the stick"],
+          ["Minimap", "Dynamic", "Always On (UI → Navigation)"],
+          ["Subtitles", "Mission Only", "On, Medium/Large size with background"]
+        ]},
+        {"type": "list", "items": [
+          "Stick Deadzones: the lowest value where your controller doesn't drift yet (default is 4).",
+          "Camera Height: Medium; High in vehicles if traffic blocks your view.",
+          "Reduced Vehicle Damage: turn it on if you don't want to pay as much for repairs.",
+          "Crash Camera and Kill Camera: lower the frequency if they get in the way of the action.",
+          "Projectile Arc: turn it on if you're struggling with grenades."
+        ]},
+        {"type": "tip", "text": "On your TV, enable Game Mode/ALLM and turn off motion smoothing (TruMotion, Motionflow, etc.). Calibrate HDR on the console first, then in the in-game Display tab."},
+        {"type": "warn", "text": "120Hz output and VRR won't add frames – the game is locked to 30 fps on every console."}
+      ],
+      "sources": [
+        {"title": "fdaytalk – Best GTA 6 Settings for PS5, PS5 Pro and Xbox Series X|S", "url": "https://www.fdaytalk.com/best-gta-6-settings/"},
+        {"title": "outputlag – GTA 6 Beginner Tips", "url": "https://outputlag.com/guides/gta-6-beginner-tips/"},
+        {"title": "The Tab – 37 helpful GTA 6 tips", "url": "https://thetab.com/2026/11/27/37-helpful-gta-6-tips-i-wish-i-knew-from-the-start-and-you-will-too"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "vykon-fps-konzole",
+      "title": "GTA 6 performance on PS5, PS5 Pro and Xbox: 30 fps everywhere",
+      "summary": "The resolution and frame rate GTA 6 runs at on each console, and where it dips furthest below 30 fps.",
+      "tags": ["vykon", "ps5", "xbox", "technika"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Rockstar has confirmed that every console targets 30 fps. There's no 40 or 60 fps mode, and no resolution or frame rate option in the settings."},
+        {"type": "table", "head": ["Console", "Internal resolution", "Upscaling", "Real-world performance"], "rows": [
+          ["PS5 Pro", "1440p", "PSSR, close-to-4K result", "Near-locked 30 fps; brief dips to 24 fps only during massive explosions. The only version with ray-traced shadows."],
+          ["PS5", "1440p", "Rockstar's TAA", "Fluctuates between 30 and the high 20s even when just driving around town, down to the low 20s in demanding scenes."],
+          ["Xbox Series X", "1440p", "Rockstar's TAA", "Similar to PS5; feels slightly smoother thanks to the 120Hz VRR container."],
+          ["Xbox Series S", "720p", "FSR 4 to ~1080p", "Mostly 25–28 fps, around 20 during explosions. Worse lighting, shadows and textures, with noticeable pop-in."]
+        ]},
+        {"type": "p", "text": "Every version has ray-traced global illumination and reflections. Digital Foundry played over 50 hours on PS5 Pro without drops outside of stress tests (blowing up cars with a grenade launcher)."},
+        {"type": "tip", "text": "If 30 fps feels choppy, leave motion blur at 1–3 – it smooths out some of the transitions. On Series S, also lower Camera Shake and Camera Bob."},
+        {"type": "warn", "text": "VRR won't help on PS5 – it only kicks in from 48 fps, which the game never reaches."}
+      ],
+      "sources": [
+        {"title": "VGC – GTA 6 base PS5 performance analysis", "url": "https://www.videogameschronicle.com/news/gta-6-base-ps5-performance-analysis-shows-struggle-to-maintain-30-fps-at-all-times/"},
+        {"title": "Dexerto – GTA 6's PS5 Pro upgrade is bigger than you might expect", "url": "https://www.dexerto.com/gta/gta-6s-ps5-pro-upgrade-is-bigger-than-you-might-expect-3429387"},
+        {"title": "TechPowerUp – GTA 6 reportedly plays best on PS5 Pro, Xbox Series S struggles", "url": "https://www.techpowerup.com/355004/gta-6-reportedly-plays-best-on-ps5-pro-xbox-series-s-struggles"},
+        {"title": "PC Gamer – GTA 6 stable 30 fps on PS5 Pro", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-looks-gorgeous-and-seeing-it-run-at-a-stable-30-fps-on-ageing-ps5-pro-hardware-makes-me-hopeful-for-pc-performance/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "velikost-instalace",
+      "title": "GTA 6 file size: around 210 GB",
+      "summary": "Install size on PS5 and Xbox, why the boxed copy isn't enough, and how to prepare on Series S.",
+      "tags": ["instalace", "technika", "ps5", "xbox"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "list", "items": [
+          "PS5 and PS5 Pro: 210 GB according to the PlayStation Store (allow headroom up to ~212 GB).",
+          "Xbox Series X and S: around 210 GB according to the Xbox Store listing.",
+          "The game has to run from the internal SSD (or a compatible expansion) – a regular external drive won't cut it.",
+          "The physical edition only contains a download code – the full game doesn't fit on a disc, so you'll always be downloading it."
+        ]},
+        {"type": "warn", "text": "On a 512GB Series S only about 364 GB is usable, so GTA 6 takes up more than half of it. Clear space ahead of time."},
+        {"type": "tip", "text": "The size will grow with patches – keep at least 20–30 GB of extra headroom."}
+      ],
+      "sources": [
+        {"title": "Dexerto – GTA 6 file size revealed", "url": "https://dexerto.com/gta/gta-6-file-size-revealed-and-players-may-want-to-start-clearing-storage-space-3422258"},
+        {"title": "Out of Games – GTA 6 file sizes by console", "url": "https://outof.games/realms/gta/guides/639-gta-6-could-take-over-half-your-xbox-series-s-storage-full-file-sizes-by-console/"},
+        {"title": "Of Zen and Computing – GTA 6 Download Size 210 GB", "url": "https://www.ofzenandcomputing.com/gta-6-download-size-revealed-to-be-210-gb-on-ps5/"},
+        {"title": "GamesRadar – GTA 6 GB size", "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-gb-size/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "edice-standard-vs-ultimate",
+      "title": "GTA 6 Standard vs Ultimate Edition: what you get and when it unlocks",
+      "summary": "What's in both editions, the pre-order bonus, and exactly which chapter each Ultimate Edition bonus shows up in – including the ones you lose at the end of Chapter 1.",
+      "tags": ["edice", "zacatecnik", "bonusy"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "table", "head": ["Edition", "Price", "Contents"], "rows": [
+          ["Standard", "$79.99 / £69.99", "Base game + 1 month of GTA+"],
+          ["Ultimate", "$99.99 / £89.99", "Everything in Standard + the Ultimate pack (cars, garage, weapons, shops, activities)"],
+          ["Pre-order bonus", "Free with pre-order", "Vintage Vice City pack: clothing, a '55 Vapid Stanier in the Shore Court garage (Ocean Beach), palm tree weapon finish"]
+        ]},
+        {"type": "p", "text": "The game lets you know when a bonus unlocks. The Ultimate content can also be bought separately."},
+        {"type": "table", "head": ["Ultimate Edition bonus", "When it unlocks"], "rows": [
+          ["Dinka Enduro + Crest Kayak (vehicles at Jason's house)", "From the start, but only usable in Chapter 1"],
+          ["Ganado Retro Build", "Chapter 1 only, after the mission Just A Scratch"],
+          ["Jason's engraved pistol (Girardi ES9)", "From the start"],
+          ["Lucia's engraved pistol (Klose K17)", "Chapter 2"],
+          ["Hawk & Little Morgan revolvers", "Chapter 2, at any gun store"],
+          ["Rideout Customs, One-Eyed Willie's, Stock 305, Electric Fang Tattoo", "Chapter 1"],
+          ["Sara's Unisex Salon", "Haircuts from Chapter 1, signature styles from Chapter 2"],
+          ["Ptt Youngin$ Compound (Southside gang)", "Chapter 1 – just drive past and it gets added to the map"],
+          ["'67 Vapid Dominator Buggy + Paradise Garage (Watson Bay)", "Chapter 2, after a side mission for Wyman (start the car in the motel parking lot)"],
+          ["Classic Car Collection (restoring cars for Wyman)", "Chapter 2, starts with a text message"],
+          ["Vice City Style clothing", "Chapter 4, in the wardrobe"],
+          ["Shitzu Squalo boat", "Chapter 4, Washington Beach pier"],
+          ["'95 Grotti Cheetah", "Chapter 5, at the safehouse"]
+        ]},
+        {"type": "warn", "text": "Enjoy the Dinka Enduro, Crest Kayak and Ganado Retro Build while you can in Chapter 1 – you lose them when it ends (the mission Tourist Trap)."},
+        {"type": "p", "text": "Ultimate mostly adds cosmetics, one garage and a few extra activities. It doesn't unlock any story missions."}
+      ],
+      "sources": [
+        {"title": "PC Gamer – GTA 6 pre-order editions explained", "url": "https://pcgamer.com/games/grand-theft-auto/gta-6-pre-order-editions-standard-ultimate/"},
+        {"title": "VGC – How to claim your Ultimate Edition benefits", "url": "https://www.videogameschronicle.com/guide/gta-6-ultimate-edition-how-to-claim-your-ultimate-edition-benefits-in-gta-6/"},
+        {"title": "outputlag – GTA 6 Beginner Tips", "url": "https://outputlag.com/guides/gta-6-beginner-tips/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "ovladani-triky",
+      "title": "GTA 6 control tricks the game doesn't properly explain",
+      "summary": "Handy button combos for driving, combat and movement – from obeying the speed limit to switching characters.",
+      "tags": ["ovladani", "zacatecnik", "triky"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "table", "head": ["Action", "PS5", "Xbox"], "rows": [
+          ["Focus (highlights cash, loot, interactions)", "L3 + R3", "Both sticks at once"],
+          ["Holster / draw weapon", "L1", "LB"],
+          ["Switch Jason ↔ Lucia (after the mission Breakfast Run)", "Hold D-pad right + R1", "Hold D-pad right + RB"],
+          ["Quick WAiNK car scan", "Hold D-pad up", "Hold D-pad up"],
+          ["First-person view", "Hold L2 + click R3", "Hold LT + click RS"],
+          ["Duck in your car to hide from police", "Hold Circle", "Hold B"],
+          ["Get out and leave the engine running", "Double-tap Triangle", "Double-tap Y"],
+          ["Move to the back seat", "Hold Triangle", "Hold Y"],
+          ["Drive at the speed limit", "R2 halfway (up to the trigger resistance)", "RT halfway"],
+          ["Turn signal (oncoming traffic lets you through)", "D-pad left/right", "D-pad left/right"],
+          ["Shove an enemy", "L2 + R2", "LT + RT"],
+          ["Honk", "Click left stick", "Click left stick"]
+        ]},
+        {"type": "list", "items": [
+          "Focus colors: green = cash, purple = drugs, red = weapons/explosives/enemies, white = interactions.",
+          "To flip an overturned car, get out and push it (Square/X adds force).",
+          "You can knock pedestrians down with your car door (Square/X), or kick them off a motorcycle.",
+          "Tell your partner to drive and hop in another car – they'll follow you.",
+          "Hit markers: white = hit, yellow = down but alive, red = dead."
+        ]},
+        {"type": "tip", "text": "Weapon drawn in the street = bystanders call the cops. Holster between fights (L1/LB)."}
+      ],
+      "sources": [
+        {"title": "The Tab – 37 helpful GTA 6 tips", "url": "https://thetab.com/2026/11/27/37-helpful-gta-6-tips-i-wish-i-knew-from-the-start-and-you-will-too"},
+        {"title": "outputlag – GTA 6 Beginner Tips", "url": "https://outputlag.com/guides/gta-6-beginner-tips/"},
+        {"title": "Beebom – All Apps on GTA 6 Phone", "url": "https://beebom.com/all-gta-6-phone-apps/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "prvni-hodiny-priority",
+      "title": "Your first hours in GTA 6: what to do in Chapter 1",
+      "summary": "Priorities for the Leonida Keys so you don't miss anything – or waste time on stuff you'll lose when the chapter ends.",
+      "tags": ["zacatecnik", "kapitola-1", "priority"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "steps", "items": [
+          "Play the prologue in one sitting – you can't save manually during it.",
+          "Turn off motion blur and adjust sensitivity in the settings (see our settings guide).",
+          "Train daily at Jason's house: strength (max health) and cardio (max stamina) have a daily cap, so a little every day beats one long session.",
+          "After the mission Buck Me, open a BuckMe account and bank your money – you lose your cash when you die or get busted.",
+          "Check the mailbox at Jason's house – payouts from Brian and Donnie often land there.",
+          "Do the Shirley's Rum side job (at the liquor store) – it pays a few thousand and disappears after Chapter 1.",
+          "Buy a long gun at Chuck's Tackle & Shot (Key Lento) during Gear Up – without one, the follow-up phone call can get stuck.",
+          "Scan every car and animal with the WAiNK app – they count toward collections and save you backtracking later.",
+          "Save to a new slot before the mission Tourist Trap (end of Chapter 1)."
+        ]},
+        {"type": "warn", "text": "The cash on you and the money in the floor stash don't carry over to Chapter 2. Spend it before the chapter ends. Only what you put into BuckMe Family Savings carries over (but you can't withdraw from it)."},
+        {"type": "tip", "text": "Lucia's balcony meditation (the morning after the mission Down to Earth – check the kitchen and accept the optional task) is only available in Chapter 1 and, according to guides, is tied to the Positive Mental Attitude trophy."},
+        {"type": "p", "text": "Tasks with an hourglass icon expire if you walk away from them. Shirley's jobs and the money in Jason's stash vanish for good at the end of Chapter 1; most other 100% content stays available even after the credits."}
+      ],
+      "sources": [
+        {"title": "outputlag – GTA 6 Beginner Tips", "url": "https://outputlag.com/guides/gta-6-beginner-tips/"},
+        {"title": "Game Checklists – GTA 6 Beginner Tips", "url": "https://game-checklists.com/gta6/guides/beginner-tips/"},
+        {"title": "GamerFuzion – GTA 6 How to Save", "url": "https://www.gamerfuzion.com/gta-6-how-to-save-manual-save-slots-mission-replay/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "safehouse-a-osobni-auto",
+      "title": "GTA 6 safehouses, the stash and your personal vehicle",
+      "summary": "Which safehouses the game gives you, what the floor stash is for, and why your personal vehicle is your most valuable asset.",
+      "tags": ["safehouse", "zacatecnik", "vozidla"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "You don't buy safehouses in GTA 6 – the story hands them to you over time. They're for sleeping (skipping time, restoring health and stamina), changing clothes and storing stuff."},
+        {"type": "table", "head": ["Safehouse", "When"], "rows": [
+          ["Leonida Keys Safehouse (Jason's house, Key Lento)", "From the start of Chapter 1 (rented from Brian)"],
+          ["Starlet Motel (Port Gellhorn)", "Start of Chapter 2"],
+          ["Bayside Safehouse (Catalan Boulevard, Vice City)", "Chapter 3"],
+          ["The Y Hotel (Ocean Beach)", "Chapter 4"],
+          ["Pegassi Towers Residence (Tequesta Retreat)", "Chapter 5"]
+        ]},
+        {"type": "list", "items": [
+          "The floor stash in Jason's bedroom protects your money and items from being lost when you die or get busted. You do have to pick them up before you can spend them, though.",
+          "Your personal vehicle (the Ganado in Chapter 1) works like the horse in RDR2: its trunk carries long guns, spare outfits (up to 5) and loot bags.",
+          "After the mission Just a Scratch, call Joey (Coastal Auto Care) from your contacts – he'll bring your Ganado back repaired for free, even if it sank.",
+          "Safehouses don't add garage space. A stolen car only stays in the spot outside your current safehouse; to make it yours, you have to register it and put it in a garage."
+        ]},
+        {"type": "warn", "text": "Joey only resprays the Ganado for free once – choose your color carefully."},
+        {"type": "tip", "text": "Jason's house has four free repairs (stairs, roof, railing, wall). They improve your relationship with Lucia."}
+      ],
+      "sources": [
+        {"title": "GTABase – GTA 6 Properties & Safehouses", "url": "https://gtabase.com/gta-6/properties/"},
+        {"title": "GamesFuze – How to avoid losing money when you die", "url": "https://gamesfuze.com/guides/gta-6-how-to-avoid-losing-money-when-you-die/"},
+        {"title": "Game Checklists – GTA 6 Beginner Tips", "url": "https://game-checklists.com/gta6/guides/beginner-tips/"},
+        {"title": "outputlag – GTA 6 Beginner Tips", "url": "https://outputlag.com/guides/gta-6-beginner-tips/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "zdravi-vydrz-fitness",
+      "title": "GTA 6 health, stamina and training: Strength, Cardio, Focus",
+      "summary": "How to heal, how to permanently raise your max health and stamina, and why a little training every day is the way to go.",
+      "tags": ["zdravi", "fitness", "zacatecnik"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "table", "head": ["Stat", "What it raises", "How to train"], "rows": [
+          ["Strength", "Max health", "Gym, home gym at Jason's house, bench press, deadlift, pull-ups"],
+          ["Cardio", "Max stamina", "Running, swimming, cycling, kayaking, exercise machines, punching bag"],
+          ["Focus", "Duration of slow-mo / Focus mode", "Fishing (about 10 points per catch), basketball, golf, pool, meditation"]
+        ]},
+        {"type": "list", "items": [
+          "Strength and cardio have a daily cap – train a little every day. Focus has no cap.",
+          "Each character trains separately.",
+          "Protein (shakes from the fridge or bars in the kitchen) cuts the wait until your next workout; then sleep in a bed.",
+          "If you skip training for a long time, you can drop a level and lose some of your max health.",
+          "A tired character trains less effectively – rest is part of the system."
+        ]},
+        {"type": "p", "text": "Healing: the fastest option is Zombix medicine (buy it in stores, find it around the world, use it from the loadout menu). Food, drinks and sleeping in a safehouse also help. Protein bars, sodas and sleep restore stamina. Adrenaline temporarily tops up both health and stamina."},
+        {"type": "tip", "text": "Coffee or tea speeds up Focus regeneration. Using Focus outside of combat doesn't drain the bar."},
+        {"type": "p", "text": "The Fitness app on your phone shows your stats, calories and body condition. Overeating and junk food make your character put on weight; not eating enough makes them slim down."}
+      ],
+      "sources": [
+        {"title": "Insider Gaming – How fitness works in GTA 6", "url": "https://insider-gaming.com/how-fitness-works-gta-6-strength-cardio-focus/"},
+        {"title": "Gfinity – GTA 6: How to Increase Health", "url": "https://www.gfinityesports.com/article/gta-6-how-to-increase-health"},
+        {"title": "Game Checklists – GTA 6 Beginner Tips", "url": "https://game-checklists.com/gta6/guides/beginner-tips/"},
+        {"title": "outputlag – GTA 6 Beginner Tips", "url": "https://outputlag.com/guides/gta-6-beginner-tips/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "telefon-aplikace",
+      "title": "GTA 6 phone apps: what each one does",
+      "summary": "Every app on Jason and Lucia's phones, when they unlock, and which ones you'll use most.",
+      "tags": ["telefon", "aplikace", "zacatecnik"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Press up on the D-pad to pull out your phone. Hold the same button to jump straight into a WAiNK car scan."},
+        {"type": "table", "head": ["App", "What it's for", "Unlocks"], "rows": [
+          ["WAiNK", "Car scans: locks, alarm, tracker, sale price, registration cost", "From the start"],
+          ["Contacts", "Calling characters, Paradise Taxi, Joey (car repairs)", "From the start"],
+          ["Fitness", "Strength, cardio, focus, calories", "From the start"],
+          ["WhatUp", "Messages between characters", "From the start"],
+          ["Camera / Snapmatic / Gallery", "Photos; Snapmatic is view-only (no uploads)", "From the start"],
+          ["Settings", "Phone appearance; upgrades like the key cloner or police scanner also show up here", "From the start"],
+          ["BuckMe", "Bank account, Family Savings, ATM Finder", "Mission Buck Me (Chapter 1)"],
+          ["RydeMe", "Book rides and fast travel", "Shortly after the mission Buck Me"],
+          ["Scooter Bros", "Delivers your personal vehicle for a fee", "Moses storyline, Chapter 2"],
+          ["Vice City Real Estate", "Buying garages", "After the mission Daily Driver, Chapter 2"]
+        ]},
+        {"type": "tip", "text": "WAiNK before you steal: check whether the car has a tracker (Moses won't take those) and how registration compares to the sale price."}
+      ],
+      "sources": [
+        {"title": "Beebom – All Apps on GTA 6 Phone and Their Uses", "url": "https://beebom.com/all-gta-6-phone-apps/"},
+        {"title": "GTABase – How to fast travel in GTA 6", "url": "https://www.gtabase.com/gta-6/articles/how-to-fast-travel-in-gta-6"},
+        {"title": "outputlag – GTA 6 Beginner Tips", "url": "https://outputlag.com/guides/gta-6-beginner-tips/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "cestovani-taxi-auto-drive",
+      "title": "How to fast travel in GTA 6: Paradise Taxi, RydeMe and Auto Drive",
+      "summary": "GTA 6 has no classic fast travel menu. Here's how to get around Leonida quickly – or without driving at all.",
+      "tags": ["cestovani", "zacatecnik", "vozidla"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "table", "head": ["Method", "Unlocks", "Payment", "Notes"], "rows": [
+          ["Paradise Taxi", "After the first mission Gone Fishing", "Cash", "Phone → Contacts → All Contacts → Paradise Taxi, or hail one on the street"],
+          ["RydeMe", "Shortly after the mission Buck Me", "From your BuckMe account; price rises with distance", "If no driver is available, call Paradise Taxi"],
+          ["Auto Drive", "From the start (settings)", "Free", "AI drives and obeys traffic laws"]
+        ]},
+        {"type": "p", "text": "To skip a taxi or RydeMe ride: hold L2/LT and press Triangle/Y. It costs an extra $100 and advances the in-game clock."},
+        {"type": "steps", "items": [
+          "Auto Drive: set Settings → Gameplay → Auto Drive to Unrestricted.",
+          "Drop a waypoint on the map.",
+          "In a vehicle, hold D-pad down and press Options/Menu (cinematic camera).",
+          "Feather the throttle (R2/RT) when the prompt appears, then hold Circle/B.",
+          "R2/RT speeds up, L2/LT slows down; hold D-pad down to turn off the cinematic camera."
+        ]},
+        {"type": "list", "items": [
+          "Taxis and RydeMe can't reach isolated spots (remote islets, deep swamps). Head to the mainland or a bridge.",
+          "Auto Drive works on boats too; the AI does stop at red lights and takes a slower route, though.",
+          "When you're riding together, you can hand driving over to your partner; as a passenger you can tell them to speed up (hold D-pad right + Square/X)."
+        ]},
+        {"type": "tip", "text": "Auto Drive is also a great way to keep a low profile – the AI doesn't break traffic laws, so you won't draw police attention."}
+      ],
+      "sources": [
+        {"title": "GTABase – How to fast travel in GTA 6", "url": "https://www.gtabase.com/gta-6/articles/how-to-fast-travel-in-gta-6"},
+        {"title": "Beebom – How to Auto-Drive in GTA 6", "url": "https://beebom.com/how-to-auto-drive-in-gta-6/"},
+        {"title": "Game Checklists – GTA 6 Beginner Tips", "url": "https://game-checklists.com/gta6/guides/beginner-tips/"},
+        {"title": "outputlag – GTA 6 Beginner Tips", "url": "https://outputlag.com/guides/gta-6-beginner-tips/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "policie-hvezdy-criminal-profile",
+      "title": "GTA 6 wanted level guide: stars, search zones and Criminal Profile",
+      "summary": "What the star and search zone colors mean, the fastest way to lose the cops, and why it pays not to kill.",
+      "tags": ["policie", "hledanost", "zacatecnik"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "table", "head": ["Indicator", "Meaning"], "rows": [
+          ["Blue search zone", "Police haven't linked the crime to you"],
+          ["Red search zone", "Police know it was you"],
+          ["White-outlined stars", "The crime is known, the suspect isn't"],
+          ["Solid white stars", "They know it was you and are investigating"],
+          ["Grey stars", "They're looking for you but have lost sight of you"],
+          ["Red-outlined stars", "You don't match the suspect description"],
+          ["Solid red stars", "High alert – they're looking for someone matching your description"]
+        ]},
+        {"type": "steps", "items": [
+          "Leave the search zone.",
+          "Change clothes (spare outfits in your trunk).",
+          "Respray or swap your car.",
+          "Holster your weapon; in a car you can duck down (hold Circle/B)."
+        ]},
+        {"type": "tip", "text": "Players report that the fastest escape is driving off a bridge into the water – the car doesn't explode on impact and the cops lose you. Joey will bring your personal vehicle back even if it sinks."},
+        {"type": "p", "text": "Criminal Profile has five tiers: Professional, Hardened, Violent, Psycho and Irredeemable. Killing civilians, cops and animals pushes you down the scale. Takedowns and shooting limbs keep you at Professional."},
+        {"type": "warn", "text": "At Psycho you can no longer surrender, and Irredeemable is permanent for that character. Save to a separate slot before going on a rampage."},
+        {"type": "p", "text": "From two stars, cops use long-range tasers – once you're hit, two of them run over and cuff you. Scare off a dog by shooting at its feet; store-bought treats work on guard dogs."}
+      ],
+      "sources": [
+        {"title": "The Tab – 37 helpful GTA 6 tips", "url": "https://thetab.com/2026/11/27/37-helpful-gta-6-tips-i-wish-i-knew-from-the-start-and-you-will-too"},
+        {"title": "outputlag – GTA 6 Beginner Tips", "url": "https://outputlag.com/guides/gta-6-beginner-tips/"},
+        {"title": "Game Checklists – GTA 6 Beginner Tips", "url": "https://game-checklists.com/gta6/guides/beginner-tips/"},
+        {"title": "Insider Gaming – How fitness works in GTA 6", "url": "https://insider-gaming.com/how-fitness-works-gta-6-strength-cardio-focus/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "caste-chyby-zacatecniku",
+      "title": "Biggest GTA 6 beginner mistakes (and how to avoid them)",
+      "summary": "The things that cost players money, weapons and progress in the first days – and how to dodge them.",
+      "tags": ["zacatecnik", "chyby", "tipy"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "list", "items": [
+          "Carrying lots of cash. You lose all of it when you die or get busted (your wallet maxes out at $20,000).",
+          "Trusting autosave. It saves rarely and was unreliable after launch – save manually after every major mission.",
+          "Loading an old save without a backup. It overwrites your autosave too.",
+          "Relying on weapons picked up from enemies. They're 'Unowned' – they disappear when you die or get busted. Stash them in your trunk or buy from Ammu-Nation (you can collect your owned weapons from the locker at any store).",
+          "Grinding money in Chapter 1. Your cash and stash don't carry over to Chapter 2.",
+          "Walking around with your gun out. People call the cops.",
+          "Killing for no reason. It tanks your Criminal Profile, and Irredeemable is permanent.",
+          "Skipping training. Daily caps mean catching up later takes ages.",
+          "Not scanning cars and animals. You'll have to hunt them down again for collections."
+        ]},
+        {"type": "warn", "text": "Ammo per weapon is limited (a few hundred rounds). Early on, when money is tight, stealth and takedowns pay off."}
+      ],
+      "sources": [
+        {"title": "outputlag – GTA 6 Beginner Tips", "url": "https://outputlag.com/guides/gta-6-beginner-tips/"},
+        {"title": "The Tab – 37 helpful GTA 6 tips", "url": "https://thetab.com/2026/11/27/37-helpful-gta-6-tips-i-wish-i-knew-from-the-start-and-you-will-too"},
+        {"title": "Game Checklists – GTA 6 Beginner Tips", "url": "https://game-checklists.com/gta6/guides/beginner-tips/"},
+        {"title": "VGC – Here's how GTA 6 autosave works", "url": "https://www.videogameschronicle.com/guide/gta-6-psa-heres-how-gta-6-autosave-works/"}
+      ],
+      "updated": "2026-11-28"
+    }
+  ]
+}

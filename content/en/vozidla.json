@@ -1,0 +1,284 @@
+{
+  "chapter": "vozidla",
+  "articles": [
+    {
+      "id": "nejrychlejsi-auta",
+      "title": "Fastest cars in GTA 6: top 10 by speed stat",
+      "summary": "Which cars have the highest top speed in the game, why rankings differ between sites, and where to find the best ones. A table of the top cars by their in-game garage Speed rating.",
+      "tags": ["auta", "rychlost", "tier-list", "superauta"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "GTA 6 doesn't show real top speeds in mph or km/h. Every ranking is based on the Speed rating (0–10) in the in-game vehicle log, which also lists Acceleration and Handling. Nobody has reliably published measured speeds yet, so be wary of sites quoting exact figures."},
+        {"type": "p", "text": "The key is telling base models apart from their named variants (e.g. Seaspray Emerus or Andrew Node's Thrax). A variant is a separate car with its own stats and is often faster than the base. That's why one site says the Progen Emerus is the fastest and another says it's the Truffade Thrax: both are right, they just count differently."},
+        {"type": "table", "head": ["Car", "Class", "Speed (/10)", "Notes"], "rows": [
+          ["Truffade Andrew Node's Thrax", "Super", "9.2", "Fastest car in the game; unique variant, see our rare cars guide"],
+          ["Progen Emerus (Seaspray, Black Widow, Honeycomb variants)", "Super", "8.9", "Variants spawn without an alarm; best handling"],
+          ["Truffade Thrax (base)", "Super", "8.7", "Costs $100,000 in-game; understeers in corners"],
+          ["Grotti Status RSX", "Super", "8.7", "Itali RSX variant"],
+          ["Pegassi Dante's Vitello", "Super", "8.6", "Vitello variant"],
+          ["Pfister Class Act Comet", "Sports", "8.5", "Fastest car outside the supercar class"],
+          ["Progen Emerus (base)", "Super", "8.3", "Fastest base model; tops 9 when fully upgraded"],
+          ["Bravado Devil's Rope Gauntlet", "Muscle", "8.3", "Fastest muscle car"],
+          ["Pegassi Vitello (base)", "Super", "8.2", "Has an alarm and Advanced tracker, so you'll need the Key Cloner"],
+          ["Übermacht Burning Cypher", "Coupe", "8.0", "Fastest coupe"]
+        ]},
+        {"type": "list", "items": [
+          "Fastest in other classes (Speed): Lagoon Schafter sedan 7.6, '96 Infernus sports classic 7.1, Charred Toros SUV 6.8, Smuggler Caracara pickup 5.9.",
+          "Worth a mention from A tier: the Piccia Furia (often seen cruising around Peacock Estates), Pfister Comet S2 (7.7) and Grotti Itali RSX (7.5, copes better with dirt roads).",
+          "The Granforma Zorrusso has the best off-road handling of any supercar."
+        ]},
+        {"type": "tip", "text": "For everyday driving around Vice City, the Emerus often beats the Thrax: it's only a touch slower but far more planted in corners."},
+        {"type": "warn", "text": "The databases are still being filled in (dozens of cars are missing ratings), so the order may shift slightly. And the Speed stat isn't the same thing as a real top speed."}
+      ],
+      "sources": [
+        {"title": "Dexerto – GTA 6 Fastest Cars", "url": "https://www.dexerto.com/wikis/gta-6/fastest-cars/"},
+        {"title": "Tracker.gg – GTA 6 Fastest Cars", "url": "https://tracker.gg/gta6/articles/gta-6-fastest-cars"},
+        {"title": "GTABase – GTA 6 Fastest Cars Ranked", "url": "https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed"},
+        {"title": "Power Up Gaming – GTA 6 Car Tier List", "url": "https://powerupgaming.co.uk/2026/11/25/gta-6-car-tier-list-fastest-vehicles-ranked-wpdts-month-name-wpdts-year/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "motorky-letadla-vrtulniky",
+      "title": "Fastest bikes in GTA 6, plus where to find your first plane and helicopter",
+      "summary": "Motorcycles ranked by Speed stat, and the exact spots where you can steal a plane and a helicopter as early as Chapter 1.",
+      "tags": ["motorky", "letadla", "vrtulniky", "zacatecnik"],
+      "spoiler": false,
+      "status": "hlaseno",
+      "body": [
+        {"type": "p", "text": "Bikes work the same way as cars: they're ranked by the Speed rating in the vehicle log, and named variants tend to be faster than the base model."},
+        {"type": "table", "head": ["Motorcycle", "Speed (/10)", "Notes"], "rows": [
+          ["Principe Burnished Alvino", "7.6", "Fastest variant"],
+          ["Principe Emilio's Lectro", "7.4", "Lectro variant"],
+          ["Nagasaki SFB 1000", "7.1", "Fastest regular sports bike, very durable"],
+          ["Nagasaki Smokescreen Carbon RS", "7.0", "Carbon RS variant"],
+          ["Principe Alvino V1", "6.9", "Ranked No. 1 in Dexerto's overall motorcycle tier list"]
+        ]},
+        {"type": "p", "text": "There's no reliable speed ranking for boats and planes yet, just lists. The game includes 10 types of plane (e.g. Mammoth Dodo, Bottcher Duster, Buckingham Volatus) and a range of helicopters, including the Buckingham Maverick and Sea Sparrow."},
+        {"type": "steps", "items": [
+          "Helicopter and seaplane: from Jason's house in Key Lento, drive about 4 km southwest along the Sunbelt Highway (Route 1), across Abismo Key to Southwind (near the Mile Zero Air Station military base).",
+          "Where the concrete barrier on your right ends, turn right into the parking lot for SBW (Sherwin Boatworks) and Chicki's Tiki Bar.",
+          "Mammoth Dodo seaplanes sit in the small hangar on the right (and by the pier). Head straight east from the entrance to find an open gate leading to the pier with a Buckingham Maverick helicopter.",
+          "Bottcher Duster biplane: after the Gone Fishing mission, drive north from Jason's house towards Hamlet; it's parked at a small airfield off Boundary Road in Mariana County (about 1.4 km from the house)."
+        ]},
+        {"type": "tip", "text": "Flying over unexplored areas reveals the map, so grabbing a plane early pays off. Call Paradise Taxi for a quick ride there."},
+        {"type": "warn", "text": "The fighter jet at Mile Zero Air Station is faster, but stealing it will quickly crank your wanted level all the way up to six stars."}
+      ],
+      "sources": [
+        {"title": "GTABase – GTA 6 Fastest Motorcycles", "url": "https://www.gtabase.com/articles/gta-6/gta-6-fastest-motorcycles-ranked-list-by-top-speed"},
+        {"title": "Dexerto – GTA 6 Vehicle Tier Lists", "url": "https://www.dexerto.com/wikis/gta-6/vehicle-tier-lists/"},
+        {"title": "PC Gamer – Where to find your first plane and helicopter", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/"},
+        {"title": "Beebom – How to Get a Plane Early in GTA 6", "url": "https://beebom.com/how-to-get-plane-in-gta-6/"},
+        {"title": "GTABase – GTA 6 Helicopters List", "url": "https://www.gtabase.com/gta-6/vehicles/best-helicopters/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "jak-krast-auta",
+      "title": "How to steal cars in GTA 6: WAiNK, Slim Jim and Key Cloner",
+      "summary": "GTA 6 no longer lets you steal any car with one button press. Here's how the tools work, when you unlock them, and how the minigames play out.",
+      "tags": ["auta", "kradez", "zacatecnik", "nastroje"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Car theft in GTA 6 depends on the vehicle's security. Older cars are easy to break into, while modern keyless cars need a special tool you only get later in the story. You can still drag a driver out of their car (carjacking) at any time, though."},
+        {"type": "list", "items": [
+          "WAiNK (phone app) – unlocked during a Chapter 1 mission. It scans a car and shows its security type, the tool you need, its sale price and its registration cost. Hold up on the D-pad to open your phone, then hold R1/RB to scan.",
+          "Smashing the window – the fastest option, but noisy and it sharply raises your chances of getting a wanted level.",
+          "Slim Jim – you get it in Chapter 2 during a mission with Moses (playing as Lucia). It opens the doors and trunk of older cars without modern electronics; opening the trunk won't trigger the alarm.",
+          "Key Cloner – earned in Chapter 3 during a mission for Randy where you steal a Granforma Zorrusso. It unlocks and starts keyless cars that can't be hotwired."
+        ]},
+        {"type": "steps", "items": [
+          "Scan the car with WAiNK to find out which tool you need.",
+          "Stand by the driver's door and press the interact button.",
+          "Choose Slim Jim or Clone Key.",
+          "Use the right stick to find the sweet spot – push towards the highlighted section of the arc until the meter fills. On pricier cars the target zone is smaller or moves."
+        ]},
+        {"type": "tip", "text": "The Slim Jim is slower but silent. If you don't want the cops on your tail, it's a better bet than smashing a window."},
+        {"type": "warn", "text": "Even a stolen car can have a tracker that gives you away to the police. Always scan a luxury car before stealing it – see our guide to trackers and registration."}
+      ],
+      "sources": [
+        {"title": "PC Gamer – How to clone keys in GTA 6", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-clone-keys/"},
+        {"title": "Gamer Guides – GTA VI Vehicles", "url": "https://www.gamerguides.com/grand-theft-auto-vi/guide/vehicles"},
+        {"title": "GamesRadar – GTA 6 how to steal cars", "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-how-to-steal-cars/"},
+        {"title": "GTABase – GTA 6 Car Stealing Guide", "url": "https://www.gtabase.com/articles/gta-6/gta-6-car-stealing-guide-how-to-steal-sell-keep-vehicles"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "trackery-a-registrace",
+      "title": "GTA 6 trackers and registration: how to keep a stolen car",
+      "summary": "What yellow and red trackers mean, where and when you can register a car as your own, and why it's worth doing.",
+      "tags": ["auta", "trackery", "registrace", "pay-n-spray"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "An unregistered stolen car is only temporary: if you wreck it, die, get busted or leave it outside a safehouse, it's gone for good, along with everything in its trunk. A registered (personal) car can always be recovered, and you can mod it."},
+        {"type": "table", "head": ["Tracker", "What it does", "How to deal with it"], "rows": [
+          ["No tracker", "Nothing", "Register it with Moses in Port Gellhorn"],
+          ["Standard (yellow)", "Doesn't reveal your location, but blocks modding until you register the car", "Register it at Pay 'n' Spray (from Chapter 3, after meeting Randy)"],
+          ["Advanced (red)", "Reports your location to the police when you're driving slowly or stopped", "Keep your speed up (highways are ideal); Pay 'n' Spray only registers these after Randy's '64 Declasse Mamba GT mission"]
+        ]},
+        {"type": "steps", "items": [
+          "Registration unlocks in Chapter 2 during a mission with Moses as Lucia; your first registration is free.",
+          "Moses only takes cars without a tracker and will turn down any car stolen too close to his shop.",
+          "You need to lose the cops before driving into a Pay 'n' Spray.",
+          "Registration cost depends on the car's value – over $20,000 for expensive sports cars (e.g. Vitello $43,750, Andrew Node's Thrax $70,000).",
+          "For Advanced trackers: a job to steal a '64 Declasse Mamba GT in Leaf Links appears on Randy's Wish List. Once you deliver it, Randy calls to say Pay 'n' Spray will now take cars with Advanced trackers too."
+        ]},
+        {"type": "tip", "text": "You can temporarily park a stolen car in a garage you've bought before you're able to register it. A garage isn't a substitute for registration, though."},
+        {"type": "warn", "text": "Registration fees come out of your BuckMe account. Major upgrades at a mod shop also require a bank account, which you get in the Chapter 1 mission Buck Me!."}
+      ],
+      "sources": [
+        {"title": "Shacknews – How to disable vehicle trackers in GTA 6", "url": "https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6"},
+        {"title": "KeenGamer – GTA VI How to Register Personal Cars", "url": "https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/"},
+        {"title": "Gamer Guides – GTA VI Vehicles", "url": "https://www.gamerguides.com/grand-theft-auto-vi/guide/vehicles"},
+        {"title": "GTABase – GTA 6 Car Stealing Guide", "url": "https://www.gtabase.com/articles/gta-6/gta-6-car-stealing-guide-how-to-steal-sell-keep-vehicles"},
+        {"title": "Power Up Gaming – GTA 6 Car Tier List", "url": "https://powerupgaming.co.uk/2026/11/25/gta-6-car-tier-list-fastest-vehicles-ranked-wpdts-month-name-wpdts-year/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "prodej-aut",
+      "title": "How to sell stolen cars in GTA 6: Moses, Pay 'n' Spray and Randy",
+      "summary": "Who buys which cars, roughly how much you'll get, the daily limits, and what to watch out for with your BuckMe account.",
+      "tags": ["auta", "penize", "prodej", "randy"],
+      "spoiler": false,
+      "status": "hlaseno",
+      "body": [
+        {"type": "p", "text": "The tracker type decides who'll buy the car. Scan it with the WAiNK app to find out – it'll also show an estimated sale price."},
+        {"type": "table", "head": ["Buyer", "Unlock", "What they take", "Payout (approx.)"], "rows": [
+          ["Moses Watkins (Watkins Auto Parts, Port Gellhorn)", "Chapter 2", "Only cars with no tracker", "approx. $1,000–3,000"],
+          ["Pay 'n' Spray (all over Leonida)", "Sales from Chapter 3", "Standard tracker; Advanced only after the Mamba GT mission", "approx. $2,500–4,000+"],
+          ["Randy (exotic car fence)", "Chapter 3, mission Clonin' Keys, Makin' Gs", "Wish List cars, even with Advanced trackers", "approx. $30,000–35,000 per car"]
+        ]},
+        {"type": "list", "items": [
+          "According to the community, Pay 'n' Spray buys three stolen cars per in-game day; the limit resets the next day.",
+          "You get a bonus for cars in good condition. You can repair them at a gas station before selling.",
+          "You can't sell during a police chase.",
+          "Moses texts you orders for 7 cars; complete them all and you get his Emperor Sultan.",
+          "You can bulk-sell your registered cars at Pay 'n' Spray via the Stored Vehicles tab.",
+          "Selling $200,000 worth of cars counts towards 100% completion."
+        ]},
+        {"type": "warn", "text": "Car money goes into your BuckMe account, which has a cap ($15,000 at the start, raised through Family Savings levels). Cash on hand is capped at $20,000. Before a big sale, check how much room you've got left in your account."},
+        {"type": "tip", "text": "Randy's Wish List is the fastest way to make money from cars in the first half of the game – one car for him earns more than ten sales to Moses."}
+      ],
+      "sources": [
+        {"title": "Izoate – How to Sell Stolen Cars in GTA 6", "url": "https://www.izoate.com/blog/how-to-sell-stolen-cars-in-gta-6-match-all-3-trackers-to-the-right-buyers/"},
+        {"title": "Shacknews – How to disable vehicle trackers in GTA 6", "url": "https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6"},
+        {"title": "KeenGamer – GTA VI How to Register Personal Cars", "url": "https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "garaze-a-uskladneni",
+      "title": "GTA 6 garages, safehouses and getting your car back",
+      "summary": "How many garages are in the game, what they cost, where to buy them, and how to recover a destroyed or impounded car.",
+      "tags": ["auta", "garaze", "safehouse", "nemovitosti"],
+      "spoiler": false,
+      "status": "hlaseno",
+      "body": [
+        {"type": "p", "text": "Safehouses can't be bought – they unlock through the story (Jason's house after the Chapter 1 mission Gone Fishing). Garages are bought through the Vice City Real Estate app, which unlocks in Chapter 2, or on-site. The number of registered cars you can own is limited by your garage space."},
+        {"type": "table", "head": ["Garage", "Price", "Area"], "rows": [
+          ["Port Gellhorn Station Garage", "free (from Moses)", "Port Gellhorn"],
+          ["Paradise Garage", "free (from Wyman)", "Watson Bay"],
+          ["Mitchel Auto Center", "$4,000", "Kelly County"],
+          ["Persistence Road Garage", "$9,500", "Leonard County"],
+          ["7th Avenue Garage", "$12,000", "Vice-Dale County, near the airport"],
+          ["Store 'N' Bolt", "$16,800", "Ambrosia"],
+          ["Wyatt Motors", "$21,600", "Ambrosia, next to Pay 'n' Spray"],
+          ["Vela Rota Drive Garage", "$30,000", "Capri"],
+          ["Bonita Court Garage", "$34,000", "Washington Island"],
+          ["Atlantic Court Garage", "$40,000", "Ocean Beach"]
+        ]},
+        {"type": "list", "items": [
+          "There are no garages for sale in Lummox County.",
+          "Scooter Bros (an app unlocked by Moses) will deliver a registered car to you for a fee. For a higher fee, they'll also restore a destroyed or impounded personal car.",
+          "Joey at Coastal Auto Care does the same if you call him – he'll repair or return your personal car.",
+          "Impounded cars show up on the map under Personal; you can steal yours back from the impound lot, but you risk drawing police attention.",
+          "A car trunk holds a few duffel bags, vans and trucks hold a lot more, and motorcycles hold none."
+        ]},
+        {"type": "warn", "text": "Restoring a car through Scooter Bros doesn't guarantee you'll get back any loot bags or items that were in the trunk."}
+      ],
+      "sources": [
+        {"title": "XboxPlay – GTA 6 All Garage Locations & Prices", "url": "https://xboxplay.games/gta-6/gta-6-all-garage-locations-prices-full-map-guide-77414"},
+        {"title": "GTABoom – GTA 6 Safehouses, Garages and Personal Storage", "url": "https://www.gtaboom.com/gta-6-safehouses-garages-and-personal-storage-d312"},
+        {"title": "KeenGamer – GTA VI How to Register Personal Cars", "url": "https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/"},
+        {"title": "DTGRE – GTA 6 missing weapons, stash bags, trunk & impound", "url": "https://www.dtgre.com/2026/11/gta-6-missing-weapons-stash-bags-trunk-impound.html"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "tuning-a-mod-shopy",
+      "title": "GTA 6 car customization and repairs: all 14 mod shops",
+      "summary": "Where to mod your car, what each mod shop specializes in, what you need for major upgrades, and how to fix your car fast.",
+      "tags": ["auta", "tuning", "mod-shop", "opravy"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Leonida has 14 mod shops, each specializing in a different style. They appear on the map automatically once you uncover the area (orange car icon, filter via Map > Vehicles > Mod Shops). The first one is Coastal Auto Care in Key Lento."},
+        {"type": "table", "head": ["Mod shop", "County", "Specialty"], "rows": [
+          ["Coastal Auto Care", "Mariana", "Retro"],
+          ["Capri Classic", "Mariana", "American muscle cars"],
+          ["Two Wheel Fury Motorsport", "Vice-Dale", "Sports bikes"],
+          ["Euroform Automotive", "Vice-Dale", "Luxury cars"],
+          ["Vice Auto Customs", "Vice-Dale", "Tuner / street racing"],
+          ["Lowballers Customs", "Vice-Dale", "Lowriders"],
+          ["Vice Vinyl", "Vice-Dale", "Decals and liveries"],
+          ["Stockyard Speedshop", "Vice-Dale", "Hot rods"],
+          ["Rideout Customs", "Vice-Dale", "Donks (Ultimate Edition only)"],
+          ["Whisler Motorsport", "Kelly", "Race cars"],
+          ["Dirt Merchants", "Kelly", "Dirt bikes"],
+          ["Wasteland Off-Road", "Kelly", "Off-road"],
+          ["One-Eyed Willie's Auto Shop", "Leonard", "Off-road, hand-painted liveries (Ultimate Edition only)"],
+          ["Ledford Motorcycle Workshop", "Lummox", "Choppers and classic American bikes"]
+        ]},
+        {"type": "list", "items": [
+          "You can only mod registered (personal) cars; a car with a Standard tracker has to be registered first.",
+          "Bigger upgrades (e.g. Engine Upgrade Stage 2, liveries, camper shell) require the bank account from the Chapter 1 mission Buck Me!.",
+          "Standout vehicles (named variants) have unique parts. Remove them at a mod shop and they're gone for good.",
+          "Repairs: mod shop = full repair; Pay 'n' Spray = quick fix and respray (also helps you lose the cops); gas station = minor patch-up to keep the car running; Joey over the phone for a fee."
+        ]},
+        {"type": "warn", "text": "Think twice before swapping parts on a standout car – you can't restore its original look or bonus stats."}
+      ],
+      "sources": [
+        {"title": "PowerPyx – GTA 6 All Mod Shops", "url": "https://www.powerpyx.com/gta-6-all-mod-shops/"},
+        {"title": "MetaForge – How to repair your car in GTA 6", "url": "https://metaforge.app/gta-6/how-to-repair-your-car-gta-6"},
+        {"title": "GTABase – GTA 6 Car Stealing Guide", "url": "https://www.gtabase.com/articles/gta-6/gta-6-car-stealing-guide-how-to-steal-sell-keep-vehicles"},
+        {"title": "Gfinity – GTA 6 Car Customization and Vehicle Mod Shops Explained", "url": "https://www.gfinityesports.com/article/gta-6-car-customization-and-vehicle-mod-shops-explained"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "vzacna-auta",
+      "title": "Rare and unique cars in GTA 6: where to find them",
+      "summary": "Exact locations and missions for the fastest Thrax, a cheap Emerus, the Coquette D10, the Mamba GT and the Ultimate Edition bonus cars.",
+      "tags": ["auta", "vzacna-auta", "lokace", "ultimate-edition"],
+      "spoiler": false,
+      "status": "hlaseno",
+      "body": [
+        {"type": "list", "items": [
+          "Truffade Andrew Node's Thrax (Speed 9.2, fastest car) – the No Flusher side quest in Vice Beach leads you to it; the car sits in Andrew Node's garage on Starfish Island (Chapter 3). No alarm or tracker, so you don't need the Key Cloner. Registration: $70,000.",
+          "Truffade Thrax (base) – the community farms it from a trailer near Boone Speedway in Hamlet.",
+          "Progen Emerus – rarely appears in traffic; its special variants spawn unlocked and without an alarm (registration $29,900, sells for around $33,000).",
+          "Granforma Zorrusso – appears in the mission Clonin' Keys, Makin' Gs near Hathaway Apartments (Chapter 3).",
+          "Invetero Coquette D10 – a Randy's Wish List job: a red container on the west docks at the Chatfield construction yard on Waxman Island.",
+          "'64 Declasse Mamba GT – a Randy's Wish List job in Leaf Links; delivering it unlocks selling cars with Advanced trackers.",
+          "Emperor Sultan – Moses' reward for completing all 7 of his orders.",
+          "Piccia Furia – often cruises around Peacock Estates and NINE1NINE."
+        ]},
+        {"type": "p", "text": "Ultimate Edition owners also get: a Dinka Enduro and a kayak at Jason's safehouse (Chapter 1), the '67 Vapid Dominator Buggy at Paradise Garage (Chapter 2, via Wyman), the Classic Car Collection after you pick up the buggy, a Shitzu Squalo boat at the Washington Beach pier (Chapter 4) and a '95 Grotti Cheetah in the underground garage at Pegassi Residences in Tequesta Retreat (Chapter 5)."},
+        {"type": "tip", "text": "Before you go after a rare car, scan it with WAiNK – it shows the tracker and registration cost, so you'll know whether you've got enough in your account."}
+      ],
+      "sources": [
+        {"title": "Power Up Gaming – GTA 6 Car Tier List", "url": "https://powerupgaming.co.uk/2026/11/25/gta-6-car-tier-list-fastest-vehicles-ranked-wpdts-month-name-wpdts-year/"},
+        {"title": "GTABase – GTA 6 Fastest Cars Ranked", "url": "https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed"},
+        {"title": "Shacknews – How to disable vehicle trackers in GTA 6", "url": "https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6"},
+        {"title": "GTABoom – GTA 6 Ultimate Edition Unlock Guide", "url": "https://www.gtaboom.com/gta-6-ultimate-edition-unlock-guide-5081"},
+        {"title": "Izoate – How to Sell Stolen Cars in GTA 6", "url": "https://www.izoate.com/blog/how-to-sell-stolen-cars-in-gta-6-match-all-3-trackers-to-the-right-buyers/"}
+      ],
+      "updated": "2026-11-28"
+    }
+  ]
+}

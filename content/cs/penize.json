@@ -1,0 +1,379 @@
+{
+  "chapter": "penize",
+  "articles": [
+    {
+      "id": "jak-funguji-penize",
+      "title": "Jak fungují peníze: hotovost, skrýš, BuckMe a Family Savings",
+      "summary": "Kde peníze držet, o co přijdeš při smrti a zatčení a proč se nedá všechno platit z kapsy.",
+      "tags": ["penize", "zacatecnik", "buckme"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "table", "head": ["Kde jsou peníze", "Limit", "Při smrti / zatčení", "Poznámka"], "rows": [
+          ["Hotovost (pocket cash)", "20 000 USD na postavu", "Ztratíš všechno", "V obchodech platíš hotově jen do cca 1 000 USD"],
+          ["Skrýš pod podlahou (Jasonova ložnice)", "–", "V bezpečí", "Platí jen v kapitole 1, do další kapitoly nepřejde"],
+          ["BuckMe Checking", "Roste s příběhem", "Strhne se malý poplatek", "Nákupy nad 1 000 USD jdou jen přes BuckMe"],
+          ["Family Savings", "Cíle až do 2 mil. USD", "Nedá se ztratit", "Vybrat ani utratit nejde, ale zvyšuje limity a dává slevy"]
+        ]},
+        {"type": "steps", "items": [
+          "Účet získáš v misi Buck Me (kapitola 1): Fleeca v Key Lento tě kvůli špatné bonitě odmítne a pošle tě do aplikace BuckMe (bonus 100 USD).",
+          "Hotovost na účet vkládáš jen přes bankomat – v aplikaci převod z kapsy nejde.",
+          "Nejbližší bankomat ukáže ATM Finder v aplikaci BuckMe.",
+          "Část peněz průběžně posílej do Family Savings – zvedá to limit checkingu."
+        ]},
+        {"type": "warn", "text": "Když checking dosáhne limitu, nové platby (včetně prodeje aut) zůstanou viset jako pending, dokud neuvolníš místo nebo ti příběh limit nezvedne. Rockstar to potvrzuje na své podpoře."},
+        {"type": "list", "items": [
+          "Kořist z loupeží (drogy, šperky, označené bankovky) není hotovost – nosíš ji v taškách a musíš ji prodat u překupníka.",
+          "Výplaty za mise od Briana a Donnieho často chodí do schránky u Jasonova domu.",
+          "Některé mise (např. Afternoon Delight, Girl's Trip) platí rovnou na BuckMe.",
+          "Hra občas zpomalí příběh, dokud nenasbíráš určitou částku – jakoukoli metodou."
+        ]},
+        {"type": "tip", "text": "Před každou riskantní akcí zajdi k bankomatu a nech si u sebe jen pár stovek na drobné nákupy."}
+      ],
+      "sources": [
+        {"title": "eGamers – GTA 6 BuckMe guide", "url": "https://egamers.io/gta-6-buckme-guide-how-family-savings-checking-limits-and-perks-work/"},
+        {"title": "GamesFuze – How to avoid losing money when you die", "url": "https://gamesfuze.com/guides/gta-6-how-to-avoid-losing-money-when-you-die/"},
+        {"title": "GTABase – How to make money in GTA 6", "url": "https://www.gtabase.com/articles/gta-6/how-to-make-money-in-gta-6-full-money-making-guide"},
+        {"title": "Rockstar Support – Cannot put any more money in my BuckMe account", "url": "https://support.rockstargames.com/articles/5hSbxodEFeNbU1wARy1p4X/cannot-put-any-more-money-in-my-buckme-account-in-grand-theft-auto-vi"},
+        {"title": "Stack Archive – GTA 6 Money Guide", "url": "https://stack-archive.com/blog/gta-6-money-guide-buckme-family-savings-2026/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "buckme-limity-family-savings",
+      "title": "BuckMe limity a stupně Family Savings",
+      "summary": "Kolik je potřeba naspořit pro vyšší limit účtu a jaké slevy tím získáš – hlavně 20 % na garáže.",
+      "tags": ["penize", "buckme", "sporeni"],
+      "spoiler": false,
+      "status": "hlaseno",
+      "body": [
+        {"type": "p", "text": "Peníze ve Family Savings jsou pro obě postavy společné a nikdy je nevybereš. Za dosažení cílů ale dostaneš vyšší limit checkingu a slevy. Každá postava má svůj vlastní checking účet."},
+        {"type": "table", "head": ["Naspořeno ve Family Savings", "Limit checkingu", "Bonus"], "rows": [
+          ["5 000 USD", "15 000 USD", "–"],
+          ["10 000 USD", "100 000 USD", "20 % sleva na RydeMe"],
+          ["100 000 USD (BuckMe Gold)", "500 000 USD", "20 % sleva na všechny garáže"],
+          ["Začátek kapitoly 4 (BuckMe Premium)", "2 000 000 USD", "10 % sleva na polepy (liveries)"]
+        ]},
+        {"type": "p", "text": "Maximální cíl pro úkol Save for the Future je 2 miliony USD. Úkol zůstává otevřený celou hru."},
+        {"type": "tip", "text": "Než začneš kupovat garáže (celkem kolem 196 000 USD), nasyp do Family Savings 100 000 USD. Sleva 20 % ti ušetří zhruba 40 000 USD."},
+        {"type": "warn", "text": "Přesné částky jednotlivých stupňů pocházejí z prvních průchodů a jeden zdroj upozorňuje, že se mohou lišit. Potvrzený je princip: limity rostou s příběhem a se spořením."}
+      ],
+      "sources": [
+        {"title": "eGamers – GTA 6 BuckMe guide", "url": "https://egamers.io/gta-6-buckme-guide-how-family-savings-checking-limits-and-perks-work/"},
+        {"title": "GTABase – GTA 6 Properties & Safehouses", "url": "https://gtabase.com/gta-6/properties/"},
+        {"title": "PowerPyx – GTA 6 money guide", "url": "https://www.powerpyx.com/?p=370489"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "penize-podle-kapitol",
+      "title": "Nejlepší výdělky podle kapitol",
+      "summary": "Co se v které kapitole vyplatí nejvíc – od drobných loupeží v Keys po bankovní trezory za 200 000 USD.",
+      "tags": ["penize", "pruvodce", "kapitoly"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "table", "head": ["Kapitola", "Nejlepší metoda", "Výnos", "Odemčení"], "rows": [
+          ["1", "Nefarmit – jen vedlejší úkoly, obchody, gang operace, závody", "stovky až pár tisíc", "Hotovost na konci kapitoly propadne"],
+          ["2", "Prodej aut Mosesovi", "cca 1 000–5 000 USD/auto", "Mise Moses (Port Gellhorn)"],
+          ["2", "Demolition Derby (Ambrosia Raceway)", "3 800–6 300 USD/výhra", "Na závodišti, opakovatelné"],
+          ["2", "Lov pro Breta (Lummox County, jen Jason)", "stovky až tisíce, kanec 2 500 USD", "Kapitola 2"],
+          ["2–3", "Okrádání zločinců při činu", "1 000–15 000 USD", "Průběžně při průzkumu"],
+          ["3", "Klenotnictví", "10 000–25 000 USD", "Yasmani's Jewelry Jobs"],
+          ["3", "Randyho Wish List (18 superaut)", "30 000+ USD/auto", "Clonin' Keys, Makin' GS"],
+          ["3", "Pay 'n' Spray – auta se Standard Trackerem", "cca 4 000 USD/auto", "Kapitola 3"],
+          ["4", "Pilot Pete – shozy kokainu", "10 000–20 000 USD", "Seznámení v kap. 3, práce od kap. 4"],
+          ["4 / po příběhu", "Trezory velkých bank", "až 200 000–205 000 USD", "That's Where The Money Is… (konec kap. 4)"]
+        ]},
+        {"type": "p", "text": "Na konci kapitoly 3 navíc automaticky dostaneš 120 000 USD z příběhu."},
+        {"type": "tip", "text": "Po dokončení příběhu je nejrychlejší opakovat trezory: zhruba 100 000–200 000 USD za pět minut práce."},
+        {"type": "p", "text": "Cheat na 250 000 USD se odemkne až po dohrání příběhu (v telefonu: drž L1/LB a zadej R1/RB, nahoru, vpravo, dolů, vlevo, nahoru, vlevo, dolů, vpravo). Do konce relace ale vypne trofeje a ukládání."}
+      ],
+      "sources": [
+        {"title": "PC Gamer – GTA 6: The fastest ways to make money", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"},
+        {"title": "Insider Gaming – GTA 6 money making", "url": "https://insider-gaming.com/gta-6-money-making/"},
+        {"title": "PowerPyx – GTA 6 money guide", "url": "https://www.powerpyx.com/?p=370489"},
+        {"title": "GamerFuzion – GTA 6 Money Guide", "url": "https://www.gamerfuzion.com/gta-6-money-guide-how-to-make-money-fast/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "penize-kapitola-1",
+      "title": "Peníze v kapitole 1: co dělat a co ne",
+      "summary": "Proč v Leonida Keys nefarmit, kam s penězi před koncem kapitoly a které jednorázové příležitosti neminout.",
+      "tags": ["penize", "kapitola-1", "zacatecnik"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "warn", "text": "Hotovost u sebe i peníze ve skrýši pod podlahou se do kapitoly 2 nepřenesou. Farmit v kapitole 1 je ztráta času. Přejde jen to, co pošleš do BuckMe Family Savings."},
+        {"type": "list", "items": [
+          "Shirley's Rum: u liquor store obejdi levou zeď na dvorek, vyřiď stráže (mají jen pistole) a promluv si s papouškem. Vynese to zhruba 1 300 USD a podle dalších návodů ještě asi tolik v sejfu v zadní místnosti. Po kapitole 1 úkol zmizí.",
+          "Brianova lockup (kód 7700): prodej drog, šperků a označených bankovek; Brian platí později přes schránku nebo skrýš.",
+          "Donnie (trailer): druhý překupník v Keys, rovněž přes drop box.",
+          "Potápění za pokladem pro Kentona (po Island Dreams): první vrak kolem 1 400 USD, místa jsou fialové truhly na mapě.",
+          "Drobné loupeže obchodů, gang operace (žlutá ikona) a závody."
+        ]},
+        {"type": "steps", "items": [
+          "Utrať, co máš – oblečení, dlouhá zbraň v Chuck's Tackle & Shot, vybavení.",
+          "Zbytek pošli do Family Savings (zvedne ti to limity účtu).",
+          "Před misí Tourist Trap ulož do nového slotu."
+        ]},
+        {"type": "tip", "text": "Ve Focus módu (L3 + R3) svítí peníze zeleně – rychle tak najdeš hotovost i u vraků lodí a na střechách."}
+      ],
+      "sources": [
+        {"title": "outputlag – GTA 6 Beginner Tips", "url": "https://outputlag.com/guides/gta-6-beginner-tips/"},
+        {"title": "Game Checklists – GTA 6 Beginner Tips", "url": "https://game-checklists.com/gta6/guides/beginner-tips/"},
+        {"title": "PowerPyx – GTA 6 money guide", "url": "https://www.powerpyx.com/?p=370489"},
+        {"title": "PC Gamer – GTA 6 fence locations", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fence-locations/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "loupeze-prehled",
+      "title": "Loupeže: všechny typy od obchodů po banky",
+      "summary": "Přehled stupňů loupeží, co k nim potřebuješ, kolik vynesou a jak se vyhnout policii.",
+      "tags": ["penize", "loupeze", "pruvodce"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Všechny loupeže najdeš na mapě v záložce Robberies. Po najetí na cíl vidíš úroveň zabezpečení a odhad lupu."},
+        {"type": "table", "head": ["Typ", "Počet", "Odemčení", "Výnos / poznámka"], "rows": [
+          ["Stick Ups (večerky, fast food, liquor store)", "91", "Od začátku", "Malé částky, slabá reakce policie"],
+          ["Gang Operations", "39", "Od začátku", "Hotovost ze sejfu + drogy na prodej; tvrdé přestřelky"],
+          ["Zastavárny (Smash 'N' Grab)", "součást 35", "Po misi Coffee Break (kap. 2)", "Vitríny + sejf; prodavači střílejí"],
+          ["Klenotnictví (Smash 'N' Grab)", "součást 35", "Yasmani's Jewelry Jobs (kap. 3)", "10 000–25 000 USD"],
+          ["Payday Loans", "7", "Credit Check (kap. 3)", "Označené bankovky, nutný Dye Pack Jammer"],
+          ["Malé banky", "14", "Credit Check (kap. 3)", "Kasa + sejf, označené bankovky"],
+          ["Velké banky – trezor", "8", "That's Where The Money Is… (kap. 4)", "Až ~205 000 USD, vždy 4 hvězdy"],
+          ["Obrněné vozy", "–", "–", "Úspěšný útěk = trofej A Classic Blitz Play"],
+          ["Bankomaty (vytržení navijákem)", "–", "Podle návodů zhruba od kap. 3", "Označené bankovky, hlučné a pomalé"]
+        ]},
+        {"type": "list", "items": [
+          "Snap Gun (z příběhu): tiše otevře zámky zadních dveří a malé sejfy bez spuštění alarmu.",
+          "Dye Pack Jammer (mise Credit Check, kap. 3): bez něj ti označené bankovky z bank a Payday Loans vybuchnou, když se vzdálíš od budovy.",
+          "Kódy k sejfům jsou pokaždé jiné – najdeš je u stráže, na lístečku nebo na monitoru (pomůže Focus).",
+          "Alarmový panel bývá bílá krabice na zdi v zadní místnosti. Vypni ho dřív, než začneš rozbíjet vitríny.",
+          "Kamery s ikonou mráčku posílají záznam do cloudu – ten nezničíš, střílej je hned."
+        ]},
+        {"type": "tip", "text": "U obchodu vyřaď prodavače místo zabití – nezavolá policii a nezhoršíš si Criminal Profile. Zničit záznam z kamer znamená, že tě policie neidentifikuje."},
+        {"type": "warn", "text": "Bankomat se vytrhává vozidlem s navijákem (namontuješ v tuningu nebo ukradneš pracovní vůz), pak ho táhneš po silnici, dokud nevypadnou kazety. Je to hlasité, pomalé a policie jede hned – PC Gamer to nedoporučuje."}
+      ],
+      "sources": [
+        {"title": "AlcastHQ – GTA 6 Robberies", "url": "https://alcasthq.com/gta-6-robberies/"},
+        {"title": "GTABase – How to make money in GTA 6", "url": "https://www.gtabase.com/articles/gta-6/how-to-make-money-in-gta-6-full-money-making-guide"},
+        {"title": "VGC – How to make money in GTA 6", "url": "https://www.videogameschronicle.com/guide/how-to-make-money-in-gta-6/"},
+        {"title": "PC Gamer – GTA 6: The fastest ways to make money", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"},
+        {"title": "PPE.pl – Vytrhávání bankomatů v GTA 6", "url": "https://www.ppe.pl/poradniki/432031/gta-6-wyrywanie-i-okradanie-bankomatow-ze-sciany-pojazd-z-wyciagarka-dzwig-gdzie-jest.html"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "bankovni-trezory",
+      "title": "Trezory velkých bank: nejlepší peníze ve hře",
+      "summary": "Jak odemknout a provést loupež trezoru za až 205 000 USD a jak ji bezpečně opakovat po příběhu.",
+      "tags": ["penize", "loupeze", "endgame"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Trezory se odemknou volitelnou misí That's Where The Money Is… (Wait at the Cafe) na konci kapitoly 4, ještě před závěrečnou linkou příběhu. Funguje jako tutoriál."},
+        {"type": "steps", "items": [
+          "Najdi na silnici bezpečnostní (obrněný) vůz, nebo si u Yasmaniho kup tip za 10 000 USD (nejdřív musíš pro něj vykrást 2 Payday Loans).",
+          "Jeď za vozem k bance a dostaň se dovnitř nebo zadem na pozici dřív, než dorazí.",
+          "Jakmile stráž otevře trezor, jdi za ní, seber hotovost a rozbij bezpečnostní schránky.",
+          "Uteč, než se trezor znovu zamkne – vždy dostaneš 4 hvězdy.",
+          "Ujížděj na rychlé motorce a pak vyměň vozidlo, ať tě nepoznají."
+        ]},
+        {"type": "table", "head": ["Údaj", "Hodnota"], "rows": [
+          ["Počet velkých bank", "8"],
+          ["Výnos", "až 200 000–205 000 USD na loupež"],
+          ["Hledanost", "okamžitě 4 hvězdy"],
+          ["Po příběhu", "cca 100 000–200 000 USD za ~5 minut"],
+          ["Odevzdání lupu", "u Yasmaniho nebo v garáži, kde si ho vyzvedne"]
+        ]},
+        {"type": "tip", "text": "Než začneš sledovat vůz, naplánuj si únikovou trasu a připrav druhé auto o pár bloků dál."},
+        {"type": "warn", "text": "Mise se odemyká těsně před bodem, odkud se příběh řítí ke konci. Pokud chceš farmit před finále, udělej si předtím ruční uložení."}
+      ],
+      "sources": [
+        {"title": "PowerPyx – GTA 6 money guide", "url": "https://www.powerpyx.com/?p=370489"},
+        {"title": "Insider Gaming – GTA 6 money making", "url": "https://insider-gaming.com/gta-6-money-making/"},
+        {"title": "AlcastHQ – GTA 6 Robberies", "url": "https://alcasthq.com/gta-6-robberies/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "prodej-aut",
+      "title": "Prodej a registrace aut: Moses, Pay 'n' Spray a Randy",
+      "summary": "Komu prodávat kradená auta podle trackeru a ceny, jak funguje cooldown a kdy se vyplatí auto registrovat.",
+      "tags": ["penize", "vozidla", "auta"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "table", "head": ["Kupec", "Kde / odemčení", "Co bere", "Cena"], "rows": [
+          ["Moses", "Watkins Auto Parts, Port Gellhorn; mise Moses (kap. 2)", "Starší, nenápadná auta BEZ trackeru", "cca 1 000–5 000 USD"],
+          ["Pay 'n' Spray", "Kapitola 3", "Auta se Standard Trackerem", "cca 4 000 USD"],
+          ["Randy", "Balsero, Vice City; Clonin' Keys, Makin' GS (kap. 3)", "18 superaut z Wish Listu, v perfektním stavu", "30 000+ USD"]
+        ]},
+        {"type": "list", "items": [
+          "Před krádeží auto naskenuj aplikací WAiNK: uvidíš tracker, prodejní cenu i cenu registrace (bývá několikanásobkem prodejní).",
+          "Moses mezi prodeji potřebuje pauzu (uvádí se asi 2 minuty; spánek v úkrytu ji prý ukončí).",
+          "Auta ukradená moc blízko jeho dílny odmítne – kradi na hlavní silnici v Port Gellhorn.",
+          "Moses ti sám ukazuje, kde stojí auta, která chce. Randy označuje zaparkovaná superauta a další místa pošle přes aplikaci Reminders.",
+          "Pay 'n' Spray umí prodat všechna auta uložená v garáži najednou."
+        ]},
+        {"type": "p", "text": "Registrace: auto, které chceš vlastnit, registruješ u Mosese (kap. 2) nebo v Pay 'n' Spray a uložíš do garáže. První Lucijino auto je zdarma. Příklad z praxe: Vapid Firebug Dominator se prodá za 6 950 USD, registrace stojí 2 950 USD."},
+        {"type": "warn", "text": "Bez volné garáže auto registrovat nemůžeš. První garáž v Port Gellhorn dostaneš po misi Daily Driver."}
+      ],
+      "sources": [
+        {"title": "PC Gamer – GTA 6: The fastest ways to make money", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"},
+        {"title": "Insider Gaming – GTA 6 money making", "url": "https://insider-gaming.com/gta-6-money-making/"},
+        {"title": "PowerPyx – GTA 6 money guide", "url": "https://www.powerpyx.com/?p=370489"},
+        {"title": "VGC – How to make money in GTA 6", "url": "https://www.videogameschronicle.com/guide/how-to-make-money-in-gta-6/"},
+        {"title": "GTA Boss – GTA 6 businesses", "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-businesses"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "paseraci-a-tasky",
+      "title": "Překupníci (fences) a tašky s kořistí",
+      "summary": "Kde prodat drogy, šperky a označené bankovky, kolik tašek uneseš a jak o lup nepřijít.",
+      "tags": ["penize", "paseraci", "loupeze"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "table", "head": ["Překupník", "Kde", "Odemčení", "Výplata"], "rows": [
+          ["Brian", "Key Lento (lockup, kód 7700)", "Lab Fees (kap. 1)", "Drop box, platba později"],
+          ["Donnie", "Key Lento (trailer)", "Clean Up After Donnie (kap. 1)", "Drop box"],
+          ["Dunk", "Port Gellhorn", "Slam Dunk (kap. 2)", "Drop box v kufru jeho auta"],
+          ["Tyrone", "La Perle, Vice City", "Here, Kitty Kitty (kap. 3)", "Okamžitě v bytě"],
+          ["Yasmani", "Little Cuba, Vice City", "Boobie Time (kap. 3)", "Okamžitě v obchodě"]
+        ]},
+        {"type": "p", "text": "Každý překupník platí jinak za drogy, šperky a označené bankovky. Najeď na něj kurzorem na mapě a uvidíš, za co dává nejvíc."},
+        {"type": "list", "items": [
+          "Kořist se při loupeži sama ukládá do tašky. Každá postava unese 2 tašky – druhá zabere ruku a omezí střelbu.",
+          "Tašku předáš parťákovi přes podržení D-padu vpravo.",
+          "Do kufru se vejdou 2–6 tašek podle vozidla (na motorku ne).",
+          "Tašky v osobním autě jsou v bezpečí, dokud auto nezničíš nebo neodtáhnou. V garáži jsou v bezpečí vždy.",
+          "Po dvou Payday Loans pro Yasmaniho můžeš nechávat zboží v garáži k vyzvednutí – za vyšší poplatek.",
+          "Prodej můžeš poslat přes parťáka, dostaneš ale méně."
+        ]},
+        {"type": "warn", "text": "Když tě s taškou zabijí nebo zatknou, skoro jistě ji ztratíš. Na mapě uvidíš, jestli tam ještě leží."}
+      ],
+      "sources": [
+        {"title": "PC Gamer – GTA 6 fence locations", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fence-locations/"},
+        {"title": "Shacknews – How stash bags work in GTA 6", "url": "https://www.shacknews.com/article/151417/how-stash-bags-work-gta6"},
+        {"title": "outputlag – GTA 6 Beginner Tips", "url": "https://outputlag.com/guides/gta-6-beginner-tips/"},
+        {"title": "GTABase – How to make money in GTA 6", "url": "https://www.gtabase.com/articles/gta-6/how-to-make-money-in-gta-6-full-money-making-guide"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "vedlejsi-prijmy",
+      "title": "Vedlejší příjmy: derby, lov, závody a Pilot Pete",
+      "summary": "Legálnější a opakovatelné zdroje peněz mimo loupeže – kolik vynesou a kdy se odemknou.",
+      "tags": ["penize", "aktivity", "vedlejsi"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "list", "items": [
+          "Demolition Derby (Ambrosia Raceway): 3 800–6 300 USD za výhru, opakovatelné. Pronájem auta stojí pár stovek. Oválná trať platí přes 3 000 USD.",
+          "Lov pro Breta (Lummox County, kap. 2, jen Jason): odměny rostou s postupem, legendární zvířata platí víc. Kanec vynesl 2 500 USD. Menší trofeje Bret vykoupí z kufru, když zaparkuješ před jeho budovou.",
+          "Závody: 40 lokací. Zaplatíš startovné a pronájem, ale výhra je v zisku.",
+          "Pilot Pete (seznámení v kap. 3, pravidelné práce od kap. 4): časované shozy kokainu po Leonidě za 10 000–20 000 USD. Rozhoduje efektivní trasa.",
+          "Okrádání zločinců při činu (přepadení, výměny drog v docích, prchající zloději): 1 000–15 000 USD, nejlépe v kap. 2–3. Pozor, pozornost policie se přesune na tebe."
+        ]},
+        {"type": "tip", "text": "Derby a lov se hodí v kapitole 2, kdy ještě nemáš přístup ke klenotnictvím a Randymu."}
+      ],
+      "sources": [
+        {"title": "PC Gamer – GTA 6: The fastest ways to make money", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"},
+        {"title": "GamerFuzion – GTA 6 Money Guide", "url": "https://www.gamerfuzion.com/gta-6-money-guide-how-to-make-money-fast/"},
+        {"title": "Insider Gaming – GTA 6 money making", "url": "https://insider-gaming.com/gta-6-money-making/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "garaze-a-nemovitosti",
+      "title": "Byznysy a nemovitosti: co se dá koupit (spoiler: jen garáže)",
+      "summary": "GTA VI v příběhu nemá kupovatelné byznysy s pasivním příjmem. Tady je seznam garáží, ceny a ty zdarma.",
+      "tags": ["penize", "nemovitosti", "garaze"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Na rozdíl od GTA Online tu nekoupíš žádný byznys s pasivním příjmem ani dům či byt. Úkryty dostáváš příběhem. Jediná nemovitost na prodej jsou garáže v aplikaci Vice City Real Estate (od mise Daily Driver, kap. 2)."},
+        {"type": "table", "head": ["Garáž", "Oblast", "Cena"], "rows": [
+          ["Mitchell Auto Center", "Kelly County", "5 000 USD"],
+          ["Persistence Road Garage", "Belville", "9 500 USD"],
+          ["7th Avenue Garage", "Salton", "15 000 USD"],
+          ["Store n' Bolt", "Ambrosia", "16 800 USD"],
+          ["Wyatt Motors", "Allied Crystal", "27 000 USD"],
+          ["Vela Rota Drive Garage", "Capri", "30 000 USD"],
+          ["Bonita Court Garage", "Vice Beach", "42 500 USD"],
+          ["Atlantic Court Garage", "Ocean Beach", "50 000 USD"]
+        ]},
+        {"type": "list", "items": [
+          "Všech 8 dohromady stojí kolem 196 000 USD a odemkne trofej Little Boxes.",
+          "S BuckMe Gold (100 000 USD ve Family Savings) máš na garáže 20 % slevu.",
+          "Zdarma z příběhu: Port Gellhorn Station (Daily Driver), Thompson Court (Company Cars), Del Rio Boulevard v La Perle (kód 92665 z Vanessina laptopu, kap. 3), Domestic Timbers (Randyho linka), Southside Storage (za všech pět murálů 1010).",
+          "Edice: Paradise Garage (Ultimate), Shore Court (pre-order), Crosstown (aktivní GTA+, od kap. 3).",
+          "Každé místo v garáži = jedno registrované auto."
+        ]},
+        {"type": "tip", "text": "Příjem bez byznysu: prodej kořisti překupníkům, kradených aut a sbírkových předmětů (např. karty) v zastavárnách."}
+      ],
+      "sources": [
+        {"title": "GTABase – GTA 6 Properties & Safehouses", "url": "https://gtabase.com/gta-6/properties/"},
+        {"title": "GTA Boss – GTA 6 businesses", "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-businesses"},
+        {"title": "GTABase – How to make money in GTA 6", "url": "https://www.gtabase.com/articles/gta-6/how-to-make-money-in-gta-6-full-money-making-guide"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "pribehove-heisty",
+      "title": "Příběhové heisty: přehled přípravných misí",
+      "summary": "Které dva velké heisty tě v příběhu čekají, ve které kapitole a jaké přípravy jim předcházejí.",
+      "tags": ["heisty", "pribeh", "mise"],
+      "spoiler": true,
+      "status": "hlaseno",
+      "body": [
+        {"type": "warn", "text": "Spoilery: názvy misí a cíle heistů v kapitolách 3 a 4."},
+        {"type": "table", "head": ["Heist", "Kapitola", "Přípravné mise", "Finále"], "rows": [
+          ["The Cartel Heist – Sinfrontera National Bank", "3", "Sinfrontera National Bank → Security Expert → Heist Planning → Safe Word (Lucia se učí otevírat sejf) → Hidden Charges (výbušniny)", "The Cartel Heist"],
+          ["Airport Heist – VCIA", "4", "Too Much Baggage → Fully Catered (krádež cateringového vozu) → Heist Plans in Place", "VCIA Takedown, poté Tie Up Loose Ends"]
+        ]},
+        {"type": "p", "text": "Oba heisty děláš s Jasonem a Lucií a crew Raula Bautisty. Mimo ně máš k dispozici opakovatelné loupeže (banky, klenotnictví, trezory), které jsou na příběhu nezávislé a slouží jako hlavní zdroj peněz."},
+        {"type": "tip", "text": "Před finální misí každého heistu si ulož do samostatného slotu – mise se nedají opakovat."}
+      ],
+      "sources": [
+        {"title": "GTABase – GTA 6 heists explained", "url": "https://www.gtabase.com/articles/gta-6/gta-6-heists-explained-every-big-score-confirmed-so-far"},
+        {"title": "GamerFuzion – GTA 6 How to Save", "url": "https://www.gamerfuzion.com/gta-6-how-to-save-manual-save-slots-mission-replay/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "co-se-nevyplati",
+      "title": "Co se nevyplatí: metody, které jen žerou čas",
+      "summary": "Způsoby výdělku, které hráči i návody označují za slabé nebo riskantní, a čím je nahradit.",
+      "tags": ["penize", "tipy", "chyby"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "table", "head": ["Metoda", "Proč ne", "Místo toho"], "rows": [
+          ["Farmení v kapitole 1", "Hotovost a skrýš na konci kapitoly propadnou", "Utratit, zbytek do Family Savings"],
+          ["Přepadávání lidí na ulici", "Maximálně pár stovek", "Stick Ups v obchodech"],
+          ["Kufry aut a schránky na střechách", "Většinou drobné", "Sbírat jen mimochodem"],
+          ["Potápění za pokladem / vraky lodí", "Pomalé, občas jen trocha drog", "Derby nebo prodej aut"],
+          ["Vytrhávání bankomatů", "Hlučné, pomalé, rychlá policie", "Payday Loans s Dye Pack Jammerem"],
+          ["Moses jako hlavní příjem", "Nízké ceny a cooldown", "Randyho Wish List od kap. 3"],
+          ["Cheat na 250 000 USD", "Do konce relace vypne trofeje a ukládání", "Trezory po příběhu"]
+        ]},
+        {"type": "warn", "text": "Velké množství hotovosti u sebe při riskantní akci je nejčastější způsob, jak o peníze přijít. Před loupeží vždy vklad do bankomatu."},
+        {"type": "p", "text": "Gang operace a zastavárny vynášejí slušně, ale počítej s tvrdou přestřelkou – pokud hraješ na Professional profil, chce to plížení a takedowny."}
+      ],
+      "sources": [
+        {"title": "PC Gamer – GTA 6: The fastest ways to make money", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"},
+        {"title": "Insider Gaming – GTA 6 money making", "url": "https://insider-gaming.com/gta-6-money-making/"},
+        {"title": "PowerPyx – GTA 6 money guide", "url": "https://www.powerpyx.com/?p=370489"},
+        {"title": "GamerFuzion – GTA 6 Money Guide", "url": "https://www.gamerfuzion.com/gta-6-money-guide-how-to-make-money-fast/"}
+      ],
+      "updated": "2026-11-28"
+    }
+  ]
+}

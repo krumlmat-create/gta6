@@ -1,0 +1,1222 @@
+{
+  "chapter": "tajemstvi",
+  "articles": [
+    {
+      "id": "sberatelske-predmety-prehled-100",
+      "title": "GTA 6 collectibles and 100% completion: exactly what you need to do",
+      "summary": "The game has roughly 3,000 collectible and tracked items, but for 100% you usually only need some of them. A clear table of requirements and where to track your progress.",
+      "tags": [
+        "sberatelske-predmety",
+        "100-procent",
+        "checklist"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "p",
+          "text": "Track your progress in Map > Progress (Progress Database / Collections). Some subcategories only show up once you find the first item of that type. For 100% (and the A Long Road trophy), you don't need everything in most categories – you just have to hit the threshold."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Category",
+            "Needed for 100%",
+            "Total in game"
+          ],
+          "rows": [
+            [
+              "Collectible Card Sets",
+              "15 sets",
+              "18 sets / 480 cards"
+            ],
+            [
+              "WAiNK Locations",
+              "100",
+              "108"
+            ],
+            [
+              "Cocaine Flamingos",
+              "100",
+              "125"
+            ],
+            [
+              "Meditation Spots",
+              "15",
+              "18"
+            ],
+            [
+              "Underwater Discoveries",
+              "33",
+              "33"
+            ],
+            [
+              "Kenton Sets",
+              "5",
+              "7"
+            ],
+            [
+              "Magazines, Books & Comics",
+              "30",
+              "34"
+            ],
+            [
+              "Discovered Styles",
+              "70",
+              "79"
+            ],
+            [
+              "Unique Playlists",
+              "2",
+              "2"
+            ],
+            [
+              "Stunts",
+              "300",
+              "397"
+            ],
+            [
+              "Basketball Hoops",
+              "90",
+              "100"
+            ],
+            [
+              "Shooting Range Gold Medals",
+              "42",
+              "42"
+            ],
+            [
+              "Drone Time Trials",
+              "42",
+              "42"
+            ],
+            [
+              "Bret's Target Decks",
+              "15",
+              "15"
+            ],
+            [
+              "Unique Races won",
+              "30",
+              "40"
+            ],
+            [
+              "Challenges",
+              "70",
+              "80"
+            ],
+            [
+              "Base Model Vehicles scanned",
+              "200",
+              "277"
+            ],
+            [
+              "Standard Issue Weapons found",
+              "50",
+              "66"
+            ],
+            [
+              "Animals studied",
+              "100",
+              "255"
+            ],
+            [
+              "Gang Operations",
+              "39",
+              "39"
+            ],
+            [
+              "Optional Tasks",
+              "100",
+              "–"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Other requirements include heists (22 Bank Jobs, 7 Payday Loans, 8 vaults, 50 of 91 Stick Ups) and turnover with fences (e.g., $250,000 from Marked Bills, $200,000 from vehicles)."
+        },
+        {
+          "type": "tip",
+          "text": "According to PowerPyx, nothing needed for 100% is permanently missable – you can mop everything up in free roam after the story. Gang operations reset, but the wait is long."
+        },
+        {
+          "type": "warn",
+          "text": "The numbers are still being nailed down in the first days after launch. For example, the same site lists magazines as 27 in one place and 34 in its checklist; the requirement for narcotics sold is $100,000 in one place and $200,000 in another."
+        }
+      ],
+      "sources": [
+        {
+          "title": "PowerPyx – GTA 6 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "title": "PowerPyx – GTA 6 Collectible Guide",
+          "url": "https://www.powerpyx.com/gta-6-collectible-guide/"
+        },
+        {
+          "title": "Sixth Star Guides – GTA 6 Collectibles",
+          "url": "https://sixthstarguides.com/gta-6-collectibles/"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "collectible-cards",
+      "title": "GTA 6 Collectible Cards: all 18 sets and where to find them",
+      "summary": "How collectible cards work, where they usually turn up, how many sets you need for trophies, and how much they fetch at a pawn shop.",
+      "tags": [
+        "sberatelske-predmety",
+        "karty",
+        "trofeje",
+        "penize"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "p",
+          "text": "There are 18 sets with 480 cards in total. Color variants (bronze/silver/gold, red/blue/purple) count as separate cards."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Indoors, cards usually sit on tables and counters or are pinned to walls.",
+            "Outdoors, look in yellow phone boxes on walls and in toolboxes.",
+            "Cards can't be bought – there's a finite number of them in the world."
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "Goal",
+            "Reward"
+          ],
+          "rows": [
+            [
+              "3 complete sets",
+              "Don't Touch My Deck trophy (Silver)"
+            ],
+            [
+              "15 complete sets (min. 372 cards)",
+              "category completed for 100% / A Long Road"
+            ],
+            [
+              "all 24 Vice City Flamingos cards",
+              "unlocks the Bubblegum filter (after beating the story)"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Sets: Vice City Flamingos, Vice City Narcos, Vice City Manatees, Vice City Club De Fútbol, Liberty City Swingers, Liberty City Penetrators, Liberty City Wrath, Los Santos Corkers, Los Santos Panic, Los Santos Pounders, Backyard Wrestling, America's Next Top Hooker, Delights Dancers, Jack of Hearts Dancers, Nine1Nine Dancers, The Legends of Ratface, Right Wing: America's Hero, and Ed Comics Universe."
+        },
+        {
+          "type": "tip",
+          "text": "You can sell cards at any Pawn Shop for anywhere from about $20 to over $1,000 depending on rarity. A sold card stays in your Collections list, so selling won't cost you progress. Duplicates don't count toward a set again, but you can sell those too."
+        }
+      ],
+      "sources": [
+        {
+          "title": "PowerPyx – GTA 6 All Collectible Card Sets Locations",
+          "url": "https://www.powerpyx.com/?p=372970"
+        },
+        {
+          "title": "GTABase – GTA 6 Trophy list",
+          "url": "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series"
+        },
+        {
+          "title": "Red Bull – GTA 6 cheat codes",
+          "url": "https://www.redbull.com/gb-en/gta-6-cheat-codes"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "waink-skenovani",
+      "title": "GTA 6 WAiNK guide: scanning locations, cars, animals, and street art",
+      "summary": "The WAiNK phone app is used to collect 108 locations and discover cars and weapons. How to scan, how to tell a target is nearby, and which categories don't count.",
+      "tags": [
+        "sberatelske-predmety",
+        "waink",
+        "telefon",
+        "trofeje"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "p",
+          "text": "There are 108 WAiNK locations: 31 Landmarks, 35 Curiosities, 23 Sculptures, 4 Peewees billboards, and 15 No Flusher graffiti tags on the ground in towns. 100 scans are enough for both the You WAiNKer! trophy (Silver) and 100%."
+        },
+        {
+          "type": "steps",
+          "items": [
+            "When you're near a scannable spot, the controller vibrates strongly, a sound plays, and a notification pops up in the bottom right.",
+            "Hold up on the D-pad – the scanning app opens on your phone.",
+            "Find the WAiNK icon (a starburst) on the object and scan it."
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Vehicles: scanning \"discovers\" them even if you never drive them. 100 discovered = Whip It Good trophy, 200 base models = a 100% requirement.",
+            "Animals are \"studied\" with Binoculars – 100 of 255 for 100%.",
+            "AHOL Street Art (112 pieces) and 1010 Murals (5) are scanned the same way, but they have their own section and don't count toward the 100 WAiNK locations.",
+            "Scanning a car also tells you whether it has a tracker or keyless ignition."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Locations are always outdoors. When you feel a strong vibration on the street, stop and look around – there's almost always something to scan nearby."
+        }
+      ],
+      "sources": [
+        {
+          "title": "PowerPyx – GTA 6 All WAiNK Scan Locations",
+          "url": "https://www.powerpyx.com/?p=374045"
+        },
+        {
+          "title": "Kotaku – 32 spoiler-free tips",
+          "url": "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
+        },
+        {
+          "title": "WePlayVI – All collectibles and rewards",
+          "url": "https://weplayvi.com/gta-6/guides/all-collectibles-and-rewards"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "cocaine-flamingos",
+      "title": "GTA 6 Cocaine Flamingos: how to spot them and what they drop",
+      "summary": "Plastic flamingos with hidden cocaine – 125 of them across Leonida. How to tell the real ones from the fakes and what you get for them.",
+      "tags": [
+        "sberatelske-predmety",
+        "flamingos",
+        "penize"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "p",
+          "text": "Cocaine Flamingos are lawn flamingos with a hidden packet of cocaine. There are 125 in total; you need to destroy 100 for 100%."
+        },
+        {
+          "type": "list",
+          "items": [
+            "A real flamingo has a black-and-white beak. Ones with a black-and-yellow beak don't count and can't be destroyed.",
+            "Shoot the flamingo's body – a packet of cocaine drops out and it counts toward your total.",
+            "You can sell the cocaine to a fence, but it's not required for progress.",
+            "Progress: Progress > Collections > Exploration > Cocaine Flamingos (the section appears after your first find).",
+            "Bonus reward: destroying 50 flamingos unlocks the Inflatable Flamingo cheat, usable after beating the story."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "A good place to start is Belpoint island in Mariana County – there's a cluster of them on its southeastern side, including one by a burning dumpster on the beach."
+        },
+        {
+          "type": "warn",
+          "text": "Shooting in public can bring the cops. In town, check for witnesses before you fire."
+        }
+      ],
+      "sources": [
+        {
+          "title": "PowerPyx – GTA 6 All Cocaine Flamingo Locations",
+          "url": "https://www.powerpyx.com/?p=373486"
+        },
+        {
+          "title": "Sixth Star Guides – GTA 6 Collectibles",
+          "url": "https://sixthstarguides.com/gta-6-collectibles/"
+        },
+        {
+          "title": "Red Bull – GTA 6 cheat codes",
+          "url": "https://www.redbull.com/gb-en/gta-6-cheat-codes"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "meditace",
+      "title": "GTA 6 meditation spots: all 18 meditations and the one missable",
+      "summary": "Where to meditate, why you should do it with both characters, and what to watch out for in Chapter 1 for the Positive Mental Attitude trophy.",
+      "tags": [
+        "sberatelske-predmety",
+        "meditace",
+        "trofeje",
+        "missable"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "p",
+          "text": "There are 18 meditations across 10 locations – each spot can be completed by both Jason and Lucia, and each character counts separately. You need 15 for 100%; for the Positive Mental Attitude trophy, you have to complete every spot. A purple icon shows up when you're near one; on the map, use the Exploration > Meditate Around Leonida filter."
+        },
+        {
+          "type": "warn",
+          "text": "Missable: in Chapter 1, Lucia goes out to meditate on the balcony of Jason's house in the morning. Talk to her in the kitchen, follow her, and choose Accept. According to PowerPyx, this meditation doesn't count toward the trophy and can be replaced by the \"Learn to Meditate Together\" task in Chapter 2, but other guides aren't so sure – better to do it and then save."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Location",
+            "County"
+          ],
+          "rows": [
+            [
+              "sandbar off the west coast of Capri",
+              "Mariana"
+            ],
+            [
+              "wooden pier by the lookout tower in Buckskin Swamp",
+              "Kelly"
+            ],
+            [
+              "Emerald River bank near Camp Moonflower",
+              "Kelly"
+            ],
+            [
+              "railroad tracks over the highway in Manifest Canyon",
+              "Kelly"
+            ],
+            [
+              "water wheel by the ruined paper mill in southern Moreau",
+              "Lummox"
+            ],
+            [
+              "tower above the mine in Mount Kalaga National Park",
+              "Lummox"
+            ],
+            [
+              "waterfall overlook northwest of Tallaloko",
+              "Lummox"
+            ],
+            [
+              "rock on the beach east of Waning Sands",
+              "Leonard"
+            ],
+            [
+              "stone circle on the summit of Mount Kalaga (appears last)",
+              "Lummox"
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Meditating with both characters is only possible from the mission Coffee Break in Chapter 2. After that, visit each spot twice. Doing 50 extra meditations unlocks the Fast Forward filter."
+        }
+      ],
+      "sources": [
+        {
+          "title": "PowerPyx – GTA 6 Meditation Spots",
+          "url": "https://www.powerpyx.com/?p=370569"
+        },
+        {
+          "title": "KeenGamer – GTA 6 Trophy Guide & Platinum Roadmap",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/"
+        },
+        {
+          "title": "Red Bull – GTA 6 cheat codes",
+          "url": "https://www.redbull.com/gb-en/gta-6-cheat-codes"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "vedlejsi-aktivity-kenton-bret",
+      "title": "GTA 6 side activities: Kenton's diving, Bret's hunts, stunts, and more",
+      "summary": "A rundown of side activities that count toward 100% and trophies – from treasure diving to hunting to drones and shooting ranges.",
+      "tags": [
+        "aktivity",
+        "lov",
+        "potapeni",
+        "penize",
+        "trofeje"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "p",
+          "text": "Kenton offers diving jobs around the Keys from as early as Chapter 1. It's one of the best sources of money early on. There are 33 Underwater Discoveries (you need all of them for 100%) and 7 Kenton Sets (5 are enough). The Metal Detector is used for searching underwater. After Chapter 1, Kenton is temporarily unavailable, but he comes back later – you won't miss anything."
+        },
+        {
+          "type": "p",
+          "text": "Bret Vogel hands out hunting tasks (Bret's Target Decks, 15 in total). They start after the mission Veteran Hunted in Chapter 2 and can only be triggered by Jason."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Animals have to be in Good or Pristine condition – aim for the red spots shown in Focus mode.",
+            "Rain makes animals disappear; if it's raining, sleep until the next day.",
+            "You can't carry large animals (e.g., a wild boar) – photograph them and Bret will collect them.",
+            "Rewards: the Wartham W-22 rifle, money (roughly $900 to $7,250 per deck), and the Killtelligence hunting outfit. The Shrewsbury SMS-01 sniper rifle unlocks at Ammu-Nation after Bret's 9th task."
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "Activity",
+            "Count",
+            "Trophy"
+          ],
+          "rows": [
+            [
+              "Stunts (jumps, flying under bridges, knife flights, BASE jumps)",
+              "397",
+              "Cunning Stunts (250)"
+            ],
+            [
+              "Drone Race Time Trials (Top Fun)",
+              "42 at 14 locations",
+              "Top Fun – win at every location"
+            ],
+            [
+              "Shooting ranges (14 ranges)",
+              "42 gold medals",
+              "The Shootist – gold in all of them"
+            ],
+            [
+              "Unique Races",
+              "40",
+              "Earn Cash, Not Kudos (20 different wins)"
+            ],
+            [
+              "Arcade games",
+              "4",
+              "Stick Fiddler (beat one)"
+            ],
+            [
+              "Fishing",
+              "35 species",
+              "Baited My Tackle (beat Cal)"
+            ],
+            [
+              "Pool, mini golf, basketball",
+              "7 opponents / 3 courses / 100 hoops",
+              "Master of None (try every type of activity)"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "PowerPyx – GTA 6 Collectible Guide",
+          "url": "https://www.powerpyx.com/gta-6-collectible-guide/"
+        },
+        {
+          "title": "PowerPyx – Bret's Target Decks",
+          "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/"
+        },
+        {
+          "title": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "title": "PowerPyx – How to Get Sniper Rifle",
+          "url": "https://www.powerpyx.com/?p=373620"
+        },
+        {
+          "title": "GTABase – GTA 6 Trophy list",
+          "url": "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series"
+        },
+        {
+          "title": "Playday – Equipment and gadgets in GTA 6",
+          "url": "https://playday.one/2026/11/18/equipment-and-gadgets-in-gta-6/"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "ufo-easter-egg",
+      "title": "GTA 6 UFO easter egg: alien abduction (The Truth Is Out There trophy)",
+      "summary": "GTA 6's most famous easter egg: a nighttime UFO encounter near the Starlet Motel in Kelly County. Exact steps and requirements.",
+      "tags": [
+        "easter-egg",
+        "ufo",
+        "trofeje"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "p",
+          "text": "The UFO encounter unlocks the hidden trophy The Truth Is Out There (Bronze). You need to have Chapter 2 unlocked and show up at night."
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Drive to the road in the wooded area near the Starlet Motel in Kelly County (near Port Gellhorn).",
+            "Arrive after 2:00 a.m. in-game time, and alone.",
+            "Look for a car parked on the shoulder with flashing lights and open doors. If it's not there, drive away and come back.",
+            "Follow the trail of scattered clothes from the car into the woods – you'll hear static and see a blue light in the sky.",
+            "The UFO drops off an abducted woman and flies away. Talk to her (Triangle/Y) and offer to help.",
+            "Head back to her car by the road – the UFO returns and abducts you.",
+            "You wake up three days later with what looks like an implant in your neck. The trophy is yours."
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "The event isn't guaranteed – the spawn is partly random. Sources differ on the exact location (PowerPyx: the road northwest of the Starlet Motel; Beebom: rural woods east of Port Gellhorn near the Starlet Motel)."
+        },
+        {
+          "type": "tip",
+          "text": "Players report that as Lucia you can even get inside the ship, where there are hatching eggs – an obvious nod to Alien. So far, only one source confirms this detail."
+        }
+      ],
+      "sources": [
+        {
+          "title": "PowerPyx – GTA 6 UFO Aliens Easter Egg Location",
+          "url": "https://www.powerpyx.com/?p=375488"
+        },
+        {
+          "title": "Beebom – GTA 6 UFO Location",
+          "url": "https://beebom.com/gta-6-ufo-location-trophy-guide/"
+        },
+        {
+          "title": "Omelete – Jogadores já encontraram alienígenas e Pé-Grande",
+          "url": "https://www.omelete.com.br/gta-6/gta-6-jogadores-ja-encontraram-alienigenas-e-pe-grande"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "bigfoot-mr-mangrove",
+      "title": "GTA 6 Bigfoot / Mr. Mangrove: swamp encounter and Kirk's questline",
+      "summary": "Leonida's Bigfoot (the Skunk Ape) can be found freely in the swamps and in a Strangers & Freaks series. How to find him and what the final choice gets you. Contains side-story spoilers.",
+      "tags": [
+        "easter-egg",
+        "bigfoot",
+        "strangers-and-freaks",
+        "spoiler"
+      ],
+      "spoiler": true,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "p",
+          "text": "Free-roam encounter: drive along the road south of Hamlet (Mariana County). Bigfoot is eating a deer carcass here, then runs off into the swamp. Chase him to an effigy surrounded by green mist. Breathe in the mist and you'll pass out, Bigfoot will look you over, and you'll wake up a short distance away."
+        },
+        {
+          "type": "p",
+          "text": "Kirk's questline (Strangers & Freaks) starts at Cottonmouth Lake in Mariana County from Chapter 2 and has three parts:"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Search for the Skunk Ape",
+            "Search for Tree Effigies",
+            "Help Kirk Find Mr. Mangrove – Kirk texts you after a few days; it's played at night. At the start, you get the unique Mister Mangrove Laird 350 tranquilizer rifle."
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "SPOILER: In the finale, you choose who to shoot. Shoot Mr. Mangrove and you get $10,000 via BuckMe. Shoot Kirk or don't shoot at all and you get no money, and Kirk dies. Either way, the mission counts toward the Strangers & Freaks trophy, and the choice has no long-term consequences."
+        },
+        {
+          "type": "tip",
+          "text": "Want the money? Shoot Mr. Mangrove. You keep the tranquilizer rifle from the start of the mission either way."
+        }
+      ],
+      "sources": [
+        {
+          "title": "PowerPyx – Help Kirk Find Mr. Mangrove",
+          "url": "https://www.powerpyx.com/gta-6-help-kirk-find-mr-mangrove/"
+        },
+        {
+          "title": "PowerPyx – Bigfoot / Sasquatch Easter Egg",
+          "url": "https://www.powerpyx.com/?p=373600"
+        },
+        {
+          "title": "Dread Central – GTA VI Bigfoot horror mystery",
+          "url": "https://www.dreadcentral.com/news/598338/gta-vi-has-a-full-blown-bigfoot-horror-mystery-hidden-in-its-swamps/"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "dalsi-easter-eggy",
+      "title": "More GTA 6 easter eggs: Dexter's apartment, the conspiracy house, and the tower egg",
+      "summary": "Three verified hidden details players found in the first few days: a nod to the TV series Dexter, the garage of a man who knows he lives in a video game, and a literal \"Easter egg.\"",
+      "tags": [
+        "easter-egg",
+        "secrets",
+        "vice-city"
+      ],
+      "spoiler": false,
+      "status": "hlaseno",
+      "body": [
+        {
+          "type": "p",
+          "text": "Dexter's apartment: in the Trinity Apartments complex on the Washington Island waterfront (Vice Beach). You can walk up to the apartment door, but not go inside. On the roof, you'll find a \"kit\" – a knife, duct tape, rope, and a syringe. Moored nearby is a Lure Predator L35P boat resembling Dexter's \"Slice of Life,\" and you can take it. Rockstar hasn't officially confirmed the building."
+        },
+        {
+          "type": "p",
+          "text": "The conspiracy theorist's house: in Bellville (Leonard County) stands a house whose photo was already hanging on a bar wall in GTA San Andreas Definitive Edition back in 2021. In the garage is the hideout of a man who believes he lives in a video game – his notes mention identical NPCs, empty interiors, being unable to leave Leonida, and two people, \"J and L,\" to whom the rules of the world don't apply."
+        },
+        {
+          "type": "p",
+          "text": "The tower egg: a player climbed a radio/communications tower (taking about seven minutes), found a bird's nest with colorful eggs at the top, and threw one down. A short cutscene plays in which the egg lands on the windshield of a passing car. The exact tower hasn't been confirmed yet."
+        },
+        {
+          "type": "tip",
+          "text": "The hidden trophy In The Beginning… (\"cocktail with a view\" on Ocean Beach) also appears to be tied to a small easter egg – the exact trigger hasn't been verified yet."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Dexerto – Players find Dexter's apartment",
+          "url": "https://www.dexerto.com/gta/gta-6-players-find-dexters-apartment-serial-killer-kit-and-can-even-steal-his-boat-3429888/"
+        },
+        {
+          "title": "TheWrap – Dexter Morgan apartment easter egg",
+          "url": "https://www.thewrap.com/culture-lifestyle/culture/gta-6-dexter-morgan-apartment-easter-egg/"
+        },
+        {
+          "title": "Dexerto – San Andreas screenshot house",
+          "url": "https://www.dexerto.com/gta/gta-6-screenshot-hidden-in-san-andreas-back-in-2021-was-real-and-the-house-has-a-dark-secret-3429837/"
+        },
+        {
+          "title": "IBTimes – Literal easter egg from a tower",
+          "url": "https://www.ibtimes.co.uk/gta-6-player-discovers-literal-easter-egg-leonida-1833342"
+        },
+        {
+          "title": "KeenGamer – Trophy guide",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "skryte-nastroje-vybaveni",
+      "title": "Useful gear in GTA 6: parachute, mask, Slim Jim, Snap Gun, and Key Cloner",
+      "summary": "Where to get the key tools for thieves and explorers – what you buy at Ammu-Nation, what you get through the story, and what each piece of gear is for.",
+      "tags": [
+        "vybaveni",
+        "padak",
+        "kradeze-aut",
+        "loupeze"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "table",
+          "head": [
+            "Gear",
+            "How to get it",
+            "What it's for"
+          ],
+          "rows": [
+            [
+              "Parachute Bag (parachute)",
+              "Ammu-Nation (the first one is in Key Lento, on the back left wall; or from the clerk in the Equipment section), crates on the roofs of some skyscrapers, the summit of Mount Kalaga",
+              "deploy with X/A in free fall; shares an item wheel slot with body armor"
+            ],
+            [
+              "Masks",
+              "bandana at Ammu-Nation; heist masks in the mission Credit Check (Chapter 3)",
+              "hides your face from the police and cameras"
+            ],
+            [
+              "Slim Jim",
+              "from Moses in Chapter 2 (mission Moses)",
+              "quietly unlocks a car, disables the alarm, and opens the trunk"
+            ],
+            [
+              "Snap Gun",
+              "from Yasmani in Chapter 3 after the mission Dubious Provenance",
+              "quietly picks mechanical door locks"
+            ],
+            [
+              "Key Cloner (app)",
+              "in Chapter 3 during the task Steal the Zorruso for Randy",
+              "unlocks and starts cars with keyless ignition"
+            ],
+            [
+              "Metal Detector",
+              "–",
+              "finds metal objects, even underwater (Kenton's treasures)"
+            ],
+            [
+              "Dye Pack Jammer",
+              "–",
+              "disables exploding dye packs – required for banks and payday loan stores"
+            ],
+            [
+              "Headphones",
+              "electronics stores",
+              "radio, playlists, and podcasts while on foot"
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Equip the parachute via the item wheel: hold L1/LT, switch to Items, and select Parachute.",
+            "You only buy the parachute once; after using it, grab it again from the rack at Ammu-Nation.",
+            "The Slim Jim, Snap Gun, and Key Cloner all have a minigame: use the left stick to find the \"sweet spot\" (with the Snap Gun, then hold the right trigger until the meter fills)."
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "The Snap Gun doesn't disable the alarm on its own. If you want to shut the alarm off completely, open the back door to the office and turn it off there. Smashed display cases, kicked-in doors, or a store employee will still set it off."
+        },
+        {
+          "type": "tip",
+          "text": "The Slim Jim is worth using even when you're not stealing the car – trunks often contain weapons, drugs, or cash. Smashing the window is almost always the worse option."
+        }
+      ],
+      "sources": [
+        {
+          "title": "PowerPyx – How to Get Parachute",
+          "url": "https://www.powerpyx.com/?p=370481"
+        },
+        {
+          "title": "PC Gamer – How to get a parachute",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-parachute-how-to-get/"
+        },
+        {
+          "title": "PC Gamer – How to get a slim jim",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-slim-jim/"
+        },
+        {
+          "title": "Shacknews – How to get the Slim Jim",
+          "url": "https://www.shacknews.com/article/151411/how-get-slim-jim-gta6"
+        },
+        {
+          "title": "PC Gamer – How to get a snap gun",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-snap-gun/"
+        },
+        {
+          "title": "PC Gamer – How to clone keys",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-clone-keys/"
+        },
+        {
+          "title": "Destructoid – How to get the Key Cloner",
+          "url": "https://www.destructoid.com/how-to-get-the-key-cloner-and-steal-any-car-in-gta-6/"
+        },
+        {
+          "title": "GamerBlurb – Where to get a mask",
+          "url": "https://gamerblurb.com/articles/gta-6-where-to-get-a-mask"
+        },
+        {
+          "title": "Playday – Equipment and gadgets in GTA 6",
+          "url": "https://playday.one/2026/11/18/equipment-and-gadgets-in-gta-6/"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "tajna-vozidla-a-zbrane",
+      "title": "Rare vehicles and unique weapons in GTA 6: where to get them",
+      "summary": "The fighter jet and tank from the military base, locked sniper rifles, a unique tranquilizer rifle, and exclusive cars. What's worth hunting down and how.",
+      "tags": [
+        "vozidla",
+        "zbrane",
+        "secrets"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "list",
+          "items": [
+            "Hauners P-996 Lazer (fighter jet) and Hauners Rhino (tank) – Mile Zero Air Station in the southern Keys; the best way in is jumping the mound on the southeast side. You can keep the jet after you escape.",
+            "Airliner – can be stolen at Vice City International Airport; gets you 4 stars instantly and is tied to the hidden trophy Catch Me If You Can.",
+            "Mister Mangrove Laird 350 – a unique tranquilizer rifle from Kirk's mission Help Kirk Find Mr. Mangrove.",
+            "Shrewsbury SMS-01 ($2,150) – a sniper rifle that expanded Ammu-Nation stores only start selling after Bret's 9th hunting task.",
+            "Wartham W-22 – the reward for Bret's first hunting deck.",
+            "Wyman's Cars (5 vehicles) – Ultimate Edition owners only."
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "Sniper rifle",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Fortune & Son Laird 350",
+              "$950"
+            ],
+            [
+              "Shrewsbury SM-69",
+              "$1,850"
+            ],
+            [
+              "Shrewsbury SMS-01",
+              "$2,150 (locked behind Bret)"
+            ],
+            [
+              "Fairview FF-SR",
+              "$2,950"
+            ],
+            [
+              "Fairview FF-50",
+              "$3,975"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "After beating the story, cheats can also spawn vehicles like the Rhino Tank, P-996 Lazer, Bravado Banshee, or Progen Emerus – but each one requires completing a certain group of challenges (see the cheats article)."
+        },
+        {
+          "type": "warn",
+          "text": "Military vehicles have a tracker. Flying the jet summons enemy fighters, so it's no good for exploring the map."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Beebom – GTA 6 Military Base Location",
+          "url": "https://beebom.com/gta-6-military-base-location/"
+        },
+        {
+          "title": "Destructoid – How to steal a fighter jet",
+          "url": "https://www.destructoid.com/how-to-steal-a-fighter-jet-from-the-military-base-in-gta-6/"
+        },
+        {
+          "title": "PowerPyx – How to Get Sniper Rifle",
+          "url": "https://www.powerpyx.com/?p=373620"
+        },
+        {
+          "title": "PowerPyx – Help Kirk Find Mr. Mangrove",
+          "url": "https://www.powerpyx.com/gta-6-help-kirk-find-mr-mangrove/"
+        },
+        {
+          "title": "PowerPyx – GTA 6 Collectible Guide",
+          "url": "https://www.powerpyx.com/gta-6-collectible-guide/"
+        },
+        {
+          "title": "Insider Gaming – Fastest 6-star wanted level",
+          "url": "https://insider-gaming.com/fastest-6-star-wanted-level-gta-6-escape"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "cheaty",
+      "title": "GTA 6 cheats: how to unlock and enter them",
+      "summary": "Cheats are locked until the end of the story, and each one is tied to an in-game challenge. How to enter them, what they disable, and a list of verified codes.",
+      "tags": [
+        "cheaty",
+        "po-pribehu",
+        "trofeje"
+      ],
+      "spoiler": false,
+      "status": "hlaseno",
+      "body": [
+        {
+          "type": "p",
+          "text": "There are 61 cheats in the game. They only become available after you beat the main story – after the credits, a Cheats tab appears in the Progress menu. On top of that, most cheats require completing a challenge (the game counts what you did before finishing the story, too)."
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Open your phone (D-pad up).",
+            "On PS5, hold L1 and press R1; on Xbox, hold LB and press RB.",
+            "Enter the sequence on the D-pad. The codes are the same on both consoles; phone numbers like in GTA V don't work."
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "An active cheat blocks saving and disables trophies/achievements for that play session. Save before using one."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Cheat",
+            "Code",
+            "Requirement"
+          ],
+          "rows": [
+            [
+              "$250,000",
+              "up, right, down, left, up, left, down, right",
+              "beat the story"
+            ],
+            [
+              "Unlimited Focus",
+              "down, up, up, down, up, down, up, down, up, right",
+              "beat the story"
+            ],
+            [
+              "Body Armor",
+              "down, up, left, up, up, up, up, up, down, down",
+              "100 workouts"
+            ],
+            [
+              "Max Ammo",
+              "down, up, right, down, left, left, up, up, down, left",
+              "25 bronze medals at shooting ranges"
+            ],
+            [
+              "Raise Wanted Level",
+              "left, down, right, down, up, right, up",
+              "shake a 3-star wanted level 50 times"
+            ],
+            [
+              "Raise Heat Level",
+              "left, down, right, down, up, down, up",
+              "shake a 3-star wanted level 25 times"
+            ],
+            [
+              "Cycle Weather",
+              "down, right, up, down, right, up, right",
+              "beat the story"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "There's no cheat to lower your wanted level. Many codes (e.g., Parachute, No Fall Damage, most vehicles) haven't been published yet – the unlock requirement is known, but the sequence is still being tracked down."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Red Bull – GTA 6 cheat codes",
+          "url": "https://www.redbull.com/gb-en/gta-6-cheat-codes"
+        },
+        {
+          "title": "Red Bull – GTA 6 wanted and heat levels",
+          "url": "https://www.redbull.com/gb-en/gta-6-wanted-heat-levels"
+        },
+        {
+          "title": "KeenGamer – Trophy guide",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "trofeje-prehled",
+      "title": "GTA 6 trophies and achievements: full overview and platinum roadmap",
+      "summary": "55 trophies, nothing online, and one potentially missable. How to plan your playthrough so the platinum takes as little time as possible.",
+      "tags": [
+        "trofeje",
+        "achievementy",
+        "platina",
+        "100-procent"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "p",
+          "text": "GTA 6 has 55 trophies: 1 Platinum (Vice Got a Price!), 2 Gold, 6 Silver, and 46 Bronze; on Xbox, 55 achievements worth 1,000 G. 28 trophies are hidden (mostly story-related). None of them are earned online. KeenGamer rates the platinum's difficulty at 4/10 and roughly 200 hours."
+        },
+        {
+          "type": "list",
+          "items": [
+            "The game has 15 manual save slots, but no mission replay or New Game Plus – a single playthrough is enough.",
+            "The toughest trophy: A Long Road (Gold) for 100% completion.",
+            "Potentially missable: Positive Mental Attitude – in Chapter 1, do Lucia's meditation on the balcony.",
+            "Cheats disable trophies and saving for that session."
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Story and key side content (about 60–80 hours): scan cars with WAiNK and study animals with binoculars as you go, and save manually at the start and end of each chapter.",
+            "100% (about 100 hours): heists (39 gang operations, 22 bank jobs, 7 payday loans, 8 vaults), collectibles, stunts, and challenges per the checklist. Save the 8 big vaults for the mission \"That's Where The Money Is…\" in Chapter 4.",
+            "Wrapping up character storylines (about 10–20 hours): the final missions for Andy, Kenton, Billy, Randy, and Tyron, the 8 Strangers & Freaks series, and any remaining meditations."
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "Trophy",
+            "Requirement"
+          ],
+          "rows": [
+            [
+              "Cunning Stunts (Silver)",
+              "250 stunts"
+            ],
+            [
+              "The Shootist (Silver)",
+              "gold at every shooting range"
+            ],
+            [
+              "Maximum Withdrawal (Silver)",
+              "rob 5 vaults and escape"
+            ],
+            [
+              "Strangers & Freaks (Silver)",
+              "8 side character series"
+            ],
+            [
+              "Don't Touch My Deck (Silver)",
+              "3 complete card sets"
+            ],
+            [
+              "You WAiNKer! (Silver)",
+              "100 WAiNK locations"
+            ],
+            [
+              "Whip It Good",
+              "discover 100 vehicles"
+            ],
+            [
+              "Dime on the Dollar",
+              "launder $250,000 from Marked Bills"
+            ],
+            [
+              "Little Boxes",
+              "buy all garages"
+            ],
+            [
+              "On the Spot",
+              "register 10 vehicles in the Scooter Bros app"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "GTABase – GTA 6 Trophy list",
+          "url": "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series"
+        },
+        {
+          "title": "KeenGamer – Trophy guide & platinum roadmap",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/"
+        },
+        {
+          "title": "Insider Gaming – Complete GTA 6 trophy list",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "zaludne-trofeje",
+      "title": "Tricky and hidden GTA 6 trophies: what to watch out for",
+      "summary": "Trophies that are easy to overlook or need a specific approach – from escaping 4 stars as a duo to a heist without being spotted.",
+      "tags": [
+        "trofeje",
+        "achievementy",
+        "tipy"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "table",
+          "head": [
+            "Trophy",
+            "What to do",
+            "Tip"
+          ],
+          "rows": [
+            [
+              "Hot Together",
+              "shake a 4-star wanted level with your partner and escape",
+              "break line of sight and swap cars – the police know your vehicle and that they're looking for a pair"
+            ],
+            [
+              "Retail Therapy",
+              "rob 3 stores in a row with your partner without losing your wanted level",
+              "pick three nearby stores in advance and drive fast"
+            ],
+            [
+              "Sneakthief",
+              "rob a jewelry store without being detected",
+              "mask, Snap Gun on the back door, and disable the alarm in the office"
+            ],
+            [
+              "A Classic Blitz Play",
+              "hold up an armored truck and escape",
+              "–"
+            ],
+            [
+              "Pest Control",
+              "rob every gang's illegal operation",
+              "tied to gang operations"
+            ],
+            [
+              "Gunslinger",
+              "5 kills in a single Combat Focus",
+              "–"
+            ],
+            [
+              "Catch Me If You Can (hidden)",
+              "an \"unscheduled departure\" from VCIA",
+              "steal a departing airliner; expect 4 stars"
+            ],
+            [
+              "Challenging Tank (hidden)",
+              "take out enemies from a tank",
+              "Rhino tank at Mile Zero Air Station"
+            ],
+            [
+              "The Truth Is Out There (hidden)",
+              "witness a strange event",
+              "UFO near the Starlet Motel after 2:00 a.m."
+            ],
+            [
+              "Actions Speak Louder (hidden)",
+              "500 decisions that change your Criminal Profile",
+              "pops naturally as you play"
+            ],
+            [
+              "Personal Best (hidden)",
+              "max Strength on both characters",
+              "gyms and workouts"
+            ],
+            [
+              "Capital Offense (hidden)",
+              "drive a car out of a dealership",
+              "exact trigger not yet verified"
+            ],
+            [
+              "In The Beginning… (hidden)",
+              "a cocktail with a view on Ocean Beach",
+              "exact trigger not yet verified"
+            ],
+            [
+              "Bad Luck, I Guess (hidden)",
+              "\"Second time's the charm\" – succeed on the second try",
+              "exact trigger not yet verified"
+            ]
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "For Capital Offense, In The Beginning…, and Bad Luck, I Guess, none of the major guides have confirmed the exact method yet. GTABase describes Ten Pin vaguely as \"knocking people down with a melee drive-by attack,\" while Insider Gaming links it to bowling – both versions are just interpretations of the description so far."
+        },
+        {
+          "type": "tip",
+          "text": "Save manually before trophies that require lots of killing or a high wanted level – mass violence shifts your Criminal Profile, and the Irredeemable state is irreversible."
+        }
+      ],
+      "sources": [
+        {
+          "title": "GTABase – GTA 6 Trophy list",
+          "url": "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series"
+        },
+        {
+          "title": "KeenGamer – Trophy guide & platinum roadmap",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/"
+        },
+        {
+          "title": "Insider Gaming – Complete GTA 6 trophy list",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/"
+        },
+        {
+          "title": "PC Gamer – How to get a snap gun",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-snap-gun/"
+        },
+        {
+          "title": "Insider Gaming – All criminal profiles explained",
+          "url": "https://insider-gaming.com/all-criminal-profiles-explained-gta-6/"
+        }
+      ],
+      "updated": "2026-11-28"
+    }
+  ]
+}

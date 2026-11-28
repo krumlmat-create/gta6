@@ -1,0 +1,324 @@
+{
+  "chapter": "pribeh",
+  "articles": [
+    {
+      "id": "jason-a-lucia",
+      "title": "Jason Duval and Lucia Caminos: who are GTA 6's protagonists?",
+      "summary": "Spoiler-free: where Jason and Lucia come from and how playing as two characters works.",
+      "tags": ["postavy", "jason", "lucia", "bez-spoileru"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "GTA 6 has two protagonists who are a couple. You can switch between them at any time in free roam; in missions the game sometimes decides who you play as, and some missions are exclusive to one of them."},
+        {"type": "list", "items": [
+          "Jason Duval (voiced by Dylan Rourke) – grew up surrounded by grifters and criminals. He joined the army to escape that life, but it didn't stick. At the start of the game he lives in the Leonida Keys (Key Lento) and works for local smugglers.",
+          "Lucia Caminos (voiced by Manni L. Perez) – the series' first female protagonist of the modern era. She ended up in prison trying to take care of her family, and according to Rockstar she got out mostly through luck."
+        ]},
+        {"type": "p", "text": "Both characters share purchased weapons, but each has their own weapon mods, clothing and criminal profile. Their relationship depends on how well you play as both of them – not just one."},
+        {"type": "tip", "text": "Don't neglect your time as Lucia. The relationship and criminal profile are tracked separately for each character and affect the ending."}
+      ],
+      "sources": [
+        {"title": "PC Gamer – GTA 6 characters", "url": "https://pcgamer.com/games/action/grand-theft-auto/gta6-characters"},
+        {"title": "GTABase – GTA 6 Characters Guide", "url": "https://gtabase.com/gta-6/characters"},
+        {"title": "PC Gamer – GTA 6 romance guide", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-romance-jason-lucia/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "vedlejsi-postavy",
+      "title": "GTA 6 side characters and mission givers you need to know",
+      "summary": "Spoiler-free: who Cal, Brian, Boobie, Dre'Quan and Raul are, and which Strangers hand out side missions and perks.",
+      "tags": ["postavy", "npc", "bez-spoileru", "vedlejsi-mise"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "table", "head": ["Character", "Who they are"], "rows": [
+          ["Cal Hampton", "Jason's friend and Brian's associate; listens in on Coast Guard radio at home and digs around online"],
+          ["Brian Heder", "Jason's landlord, a veteran drug smuggler from the Keys' glory days; runs a boatyard, and his wife Lori helps him with the drugs"],
+          ["Boobie Ike", "Vice City businessman – real estate, a recording studio and a strip club"],
+          ["Dre'Quan Priest", "More hustler than gangster; runs his own label, Only Raw Records"],
+          ["Real Dimez", "Rap duo Bae-Luxe and Roxy, friends since high school, signed to Only Raw"],
+          ["Raul Bautista", "Seasoned bank robber on the lookout for new talent"]
+        ]},
+        {"type": "list", "items": [
+          "Moses Watkins (Port Gellhorn, Chapter 2) – car registration, the Slim Jim, car orders.",
+          "Randy (Chapter 3) – exotic car fence, Wish List, Key Cloner.",
+          "Wyman – where Ultimate Edition owners pick up the Dominator Buggy; gives you Paradise Garage.",
+          "Joey (Coastal Auto Care) – repairs and delivers your personal car over the phone.",
+          "Shirley – Jason's neighbor in Key Lento, two optional missions in Chapter 1.",
+          "Yasmani – offers robberies from Chapter 3, including jewelry store jobs.",
+          "Pilot Pete – air drops for Jason from Chapter 4.",
+          "Abe Gonzalez – lawyer at Lucretia Law Group in Vice City.",
+          "More Strangers & Freaks: Tyrone, Billy, Kenton, Kirk the hunter, Freddie the prepper, Rita the fortune teller."
+        ]},
+        {"type": "warn", "text": "Online guides also list characters whose mere introduction gives away the plot. If you want to play spoiler-free, skip any character lists marked as spoilers."}
+      ],
+      "sources": [
+        {"title": "PC Gamer – GTA 6 characters", "url": "https://pcgamer.com/games/action/grand-theft-auto/gta6-characters"},
+        {"title": "GTABase – GTA 6 Characters Guide", "url": "https://gtabase.com/gta-6/characters"},
+        {"title": "KeenGamer – GTA VI How to Register Personal Cars", "url": "https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "kapitoly-a-pocet-misi",
+      "title": "GTA 6 story structure: 5 chapters and over 90 missions",
+      "summary": "How many chapters and missions the game has, how they're split up, and what moving on to the next chapter means.",
+      "tags": ["pribeh", "kapitoly", "mise", "bez-spoileru"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "The story is split into five chapters, Red Dead Redemption 2-style. Chapters 1 to 3 gradually move you across the map of Leonida towards Vice City. You can track your progress in the Story Recap section of the pause menu."},
+        {"type": "table", "head": ["Chapter", "Title", "Main missions"], "rows": [
+          ["1", "Just Like Paradise", "22"],
+          ["2", "Paradise Lost", "11–13"],
+          ["3", "Tits, Ass, Drug Money", "26–27"],
+          ["4", "Vice City, Baby", "25"],
+          ["5", "Top of the World, Ma", "7"]
+        ]},
+        {"type": "p", "text": "There are 91 required missions. Some sites say 93 or 94 because they count optional missions (e.g. Thrillbillies and Twist Wrist, Smash, Grab from Billy in Chapter 2, or Litter Labs in Chapter 3)."},
+        {"type": "warn", "text": "A chapter's final mission takes you straight into the next one. Some side content may no longer be available after that, so wrap up anything you've got on the go before the chapter ends."}
+      ],
+      "sources": [
+        {"title": "GamesRadar – All GTA 6 missions and chapters", "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/"},
+        {"title": "G2A News – GTA 6 mission list", "url": "https://www.g2a.com/news/gta-6-news/gta-6-mission-and-chapter-list/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "delka-hry",
+      "title": "How long is GTA 6?",
+      "summary": "How many hours the main story takes, how long it runs with side activities, and what there is to do after the credits.",
+      "tags": ["pribeh", "delka", "bez-spoileru"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "list", "items": [
+          "Main story: roughly 60–80 hours if you focus on missions; both HowLongToBeat and a Rockstar developer put it at around 80 hours.",
+          "Slower playthrough with exploration: Kotaku's reviewer reached the final mission after about 90 hours.",
+          "100% and side activities: significantly longer, but there's no exact figure yet."
+        ]},
+        {"type": "p", "text": "For comparison, GTA 5's main story takes about 32 hours and Red Dead Redemption 2's about 51 hours. That makes GTA 6 Rockstar's longest story game."},
+        {"type": "p", "text": "Once you finish, you can carry on in free roam: complete the map, go for 100% and tackle challenges that unlock cheats. The world doesn't progress any further story-wise, though."}
+      ],
+      "sources": [
+        {"title": "Dexerto – GTA 6 time to beat", "url": "https://www.dexerto.com/wikis/gta-6/time-to-beat/"},
+        {"title": "G2A News – GTA 6 mission list", "url": "https://www.g2a.com/news/gta-6-news/gta-6-mission-and-chapter-list/"},
+        {"title": "Kotaku – You can keep playing GTA 6 after the credits", "url": "https://kotaku.com/yes-you-can-keep-playing-gta-6-after-the-credits-roll-and-dont-worry-thats-not-a-spoiler-2000756333"},
+        {"title": "GamesRadar – How long is GTA 6", "url": "https://www.gamesradar.com/games/grand-theft-auto/how-long-is-gta-6-about-80-hours-according-to-one-rockstar-devs-playthrough/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "ukladani-a-zmeskatelne-mise",
+      "title": "GTA 6 saves, mission replay and missable content",
+      "summary": "Why you can't replay missions, how to make the most of your 15 manual saves, and which missions you can miss for good.",
+      "tags": ["pribeh", "ukladani", "missables", "bez-spoileru"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "list", "items": [
+          "At launch, completed missions can't be replayed and there's no chapter select.",
+          "There's only one autosave, which is overwritten after every mission.",
+          "You get 15 manual save slots."
+        ]},
+        {"type": "steps", "items": [
+          "Save manually at the start and end of every chapter, each in its own slot.",
+          "Make a separate save before the game's finale too – the choices you make there decide the ending.",
+          "Time-limited optional missions have an hourglass icon (e.g. Race Against Yago in Chapter 3, This is a Free Call From… in Chapter 4). Miss the window and you normally can't go back to them.",
+          "Missing a time-limited mission doesn't block the story, trophies or the 100% checklist."
+        ]},
+        {"type": "tip", "text": "According to the trophy documentation, Billy's missions remain available even after you finish the story."}
+      ],
+      "sources": [
+        {"title": "G2A News – GTA 6 mission list", "url": "https://www.g2a.com/news/gta-6-news/gta-6-mission-and-chapter-list/"},
+        {"title": "GamesRadar – All GTA 6 missions and chapters", "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/"},
+        {"title": "GTABase – GTA 6 Endings Explained", "url": "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "vztah-jason-lucia",
+      "title": "Jason and Lucia's relationship in GTA 6: how to improve it",
+      "summary": "The four relationship levels, what raises and lowers it, and why it matters.",
+      "tags": ["pribeh", "vztah", "volby", "bez-spoileru"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "table", "head": ["Level", "Name"], "rows": [
+          ["1/4", "Running on Empty"],
+          ["2/4", "Partners in Crime"],
+          ["3/4", "Crazy in Love"],
+          ["4/4", "Hot Together"]
+        ]},
+        {"type": "p", "text": "The relationship starts out strong in Chapter 1, but reaching 4/4 takes time. Every improvement is signaled by a sound cue and a +♥ icon on the right of the screen."},
+        {"type": "list", "items": [
+          "Raises it: holding hands, falling asleep together, greeting each other, food and gifts for your partner, dancing at a club, pulling off crimes together, deposits into your joint BuckMe savings, replying to texts and sending selfies.",
+          "Lowers it: failing a joint mission, ignoring your partner for a long time, certain mission decisions your partner disagrees with, and hitting your partner with a car.",
+          "Leaving your partner in the lurch during a mission hurts the relationship."
+        ]},
+        {"type": "warn", "text": "Your relationship level is one of the main factors that decide the ending. A poor relationship leads to worse endings."}
+      ],
+      "sources": [
+        {"title": "PC Gamer – GTA 6 romance guide", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-romance-jason-lucia/"},
+        {"title": "GTABase – GTA 6 Endings Explained", "url": "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained"},
+        {"title": "GTABase – Bricked Up mission", "url": "https://www.gtabase.com/gta-6/missions/bricked-up"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "kriminalni-profil",
+      "title": "GTA 6 criminal profile explained: from Professional to Irredeemable",
+      "summary": "How the game rates your violence, what your profile affects, and how to avoid the permanent Irredeemable tier.",
+      "tags": ["pribeh", "kriminalni-profil", "volby", "bez-spoileru"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "The criminal profile is the successor to Red Dead Redemption 2's honor system. Violence a mission requires, or self-defense, doesn't count. Your profile shifts based on whether you consistently go further than you need to. Jason and Lucia each have their own profile; view it on the map (L1/LB, Jason & Lucia tab) or by holding right on the D-pad."},
+        {"type": "table", "head": ["Tier", "What defines it"], "rows": [
+          ["Professional", "Efficient crimes, minimal violence, stealth, non-lethal takedowns"],
+          ["Hardened", "Lethal force only when necessary, few civilian casualties"],
+          ["Violent", "Frequent killing, including civilians and cops"],
+          ["Psycho", "Excessive violence, attacks on innocents and animals"],
+          ["Irredeemable", "Extreme violence beyond Psycho – permanent"]
+        ]},
+        {"type": "list", "items": [
+          "Improves it: clean robberies that don't escalate, non-lethal takedowns, feeding and petting animals, throwing away litter.",
+          "Worsens it: needless violence, killing witnesses, civilians and cops, attacking the defenseless, killing pets.",
+          "Your profile affects how aggressive the police are, Focus recharge and the ending.",
+          "With a Psycho or Irredeemable profile, you can't surrender to the police."
+        ]},
+        {"type": "warn", "text": "A cracking Psycho icon warns that you're close to Irredeemable. There's no coming back from that – the only way out is loading an older save."}
+      ],
+      "sources": [
+        {"title": "Dexerto – GTA 6 Criminal Profile System", "url": "https://www.dexerto.com/wikis/gta-6/criminal-profile-system/"},
+        {"title": "GamesRadar – GTA 6's criminal profile", "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-criminal-profile-will-track-how-heinous-your-crimes-are-just-like-red-dead-redemption-2s-honor-system/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "ultimate-edition-odemykani",
+      "title": "GTA 6 Ultimate Edition: when each bonus unlocks",
+      "summary": "All the Ultimate Edition bonuses by chapter, where to find them and how to activate them.",
+      "tags": ["ultimate-edition", "bonusy", "kapitoly", "bez-spoileru"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "You don't get the Ultimate Edition bonuses straight away. They unlock gradually by chapter, and the game flags each one with a notification. First, check in the PlayStation or Xbox store that your account owns the Ultimate Edition Upgrade (if you have a physical copy, redeem the code first)."},
+        {"type": "table", "head": ["Chapter", "Bonus", "Where / how"], "rows": [
+          ["1", "Jason's personal pistol variants", "Ammu-Nation, as soon as you're controlling Jason"],
+          ["1", "Dinka Enduro and Crest kayak", "At Jason's safehouse"],
+          ["1", "Ganado Retro Build", "Coastal Auto Care in Key Lento (after the mission Just A Scratch)"],
+          ["1", "Rideout Customs and One-Eyed Willie's mod shops", "Found while exploring"],
+          ["1", "Stock 305 (clothing), Electric Fang (tattoos)", "Stockyard"],
+          ["1", "Sara's Unisex Salon", "Signature hairstyles only from Chapter 2"],
+          ["1", "PTT Youngin$ Compound", "Illegal Goods Store in Southside"],
+          ["2", "Morgan revolvers (Hawk & Little)", "Weapon locker at Ammu-Nation"],
+          ["2", "Lucia's personal pistol variants", "Ammu-Nation, once you have full control of Lucia"],
+          ["2", "'67 Vapid Dominator Buggy", "Via Wyman; the car waits at Paradise Garage (Watson Bay)"],
+          ["2", "Classic Car Collection", "Wyman texts you after you pick up the buggy"],
+          ["4", "Vice City styles and Goodtime Gear", "Wardrobe and the Special section in stores"],
+          ["4", "Shitzu Squalo boat (with a crate of explosives)", "Washington Beach pier"],
+          ["5", "'95 Grotti Cheetah", "Underground garage at Pegassi Residences, Tequesta Retreat"]
+        ]},
+        {"type": "p", "text": "You'll find Vice City merch on the mannequins at The Wonder Whale in Key Lento. The Vintage Vice City Pack ('55 Vapid Stanier) is a separate bonus; if you're eligible, it appears in Chapter 3 in the map index under Exploration."},
+        {"type": "warn", "text": "Sources disagree on exactly what triggers the Dominator Buggy: one says visiting the Mud Club, the other says helping Wyman jump-start a car in a motel parking lot."}
+      ],
+      "sources": [
+        {"title": "GTABoom – GTA 6 Ultimate Edition Unlock Guide", "url": "https://www.gtaboom.com/gta-6-ultimate-edition-unlock-guide-5081"},
+        {"title": "Dexerto – How to get Ultimate Edition content", "url": "https://www.dexerto.com/wikis/gta-6/how-to-get-ultimate-edition-content/"},
+        {"title": "XboxPlay – GTA 6 All Garage Locations & Prices", "url": "https://xboxplay.games/gta-6/gta-6-all-garage-locations-prices-full-map-guide-77414"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "nejtezsi-mise-kapitoly-1-3",
+      "title": "Hardest GTA 6 missions in Chapters 1–3: tips and strategies",
+      "summary": "SPOILERS: step-by-step strategies for Tourist Trap, Discharge Time, Bricked Up and prepping for The Cartel Heist.",
+      "tags": ["mise", "navod", "tipy", "spoiler"],
+      "spoiler": true,
+      "status": "hlaseno",
+      "body": [
+        {"type": "p", "text": "This selection is based on community rankings of the hardest missions and walkthroughs. Mission names and how they play out reveal plot details."},
+        {"type": "steps", "items": [
+          "Tourist Trap (Chapter 1): save to a separate slot before accepting the mission. During the final boat escape, don't oversteer at high speed – keep your turns gentle.",
+          "Discharge Time (Chapter 1, the chapter's final mission): in the hospital section you shoot as Jason from a wheelchair – it's very easy to die, so use Focus. If Jason falls out, crawl to your weapon. During the ambulance chase, shoot out car tires – the wrecks crash into other pursuers.",
+          "Company Property (Chapter 3): follow Pete instead of clearing every enemy, and fire short bursts in Lucia's truck section. Keeping the cargo safe affects later missions.",
+          "Hidden Charges (Chapter 3): check how many charges you have before heading out, plant as many as you can, make use of the two-character split, and get out fast once they're planted.",
+          "Safe Word (Chapter 3): safe-cracking practice – when the drill meter nears the danger zone, ease off and move the cable in small steps.",
+          "The Cartel Heist (Chapter 3): difficulty depends on your prep. Save the cargo in Company Property, plant as many charges as possible in Hidden Charges, and practice the safe in Safe Word. The escape has multiple phases – don't let up until the mission is genuinely over."
+        ]},
+        {"type": "steps", "items": [
+          "Bricked Up (Chapter 3, given by Boobie Ike): park outside the red zone near Venture Apartments in Rockridge, or your car gets towed.",
+          "In the very first room, grab the red bag at the end of the table – it holds Boobie's bricks. It earns you a Professional bonus and $3,500.",
+          "You only have pistols, so pick up long guns from the cops; on the dark third floor, a gun with a flashlight comes in handy.",
+          "Watch the side doors. If the elevator gets stuck, keep pressing the button until the doors open.",
+          "After escaping through the window, take Lucia to the south parking lot, grab a car and drive back under the window for Jason – don't leave him there, it'll hurt your relationship.",
+          "Get out of the search area and drive to Jack of Hearts, where Boobie is waiting."
+        ]},
+        {"type": "tip", "text": "Bring armor and Adrenaline to every tough firefight, and top up your loadout at your car's trunk before the mission."}
+      ],
+      "sources": [
+        {"title": "That Love Podcast – 10 Hardest GTA 6 Missions", "url": "https://www.thatlovepodcast.com/post/10-hardest-gta-6-missions-ranked-how-to-beat-them/"},
+        {"title": "VGC – GTA 6 Discharge Time Mission Walkthrough", "url": "https://www.videogameschronicle.com/guide/gta-6-discharge-time-mission-walkthrough/"},
+        {"title": "GTABase – Bricked Up mission", "url": "https://www.gtabase.com/gta-6/missions/bricked-up"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "nejtezsi-mise-kapitoly-4-5",
+      "title": "Hardest GTA 6 missions in Chapters 4–5: tips and strategies",
+      "summary": "SPOILERS: how to beat Adventures in Babysitting, VCIA Takedown and Protective Custody.",
+      "tags": ["mise", "navod", "tipy", "spoiler"],
+      "spoiler": true,
+      "status": "hlaseno",
+      "body": [
+        {"type": "p", "text": "Heads up: this article spoils missions from the second half of the game, including the finale."},
+        {"type": "steps", "items": [
+          "Adventures in Babysitting (Chapter 4): stick close to Andrés and prioritize the enemies threatening him, not the distant ones. For helicopters, wait until the rocket launcher locks on. Pick up stronger weapons from fallen enemies.",
+          "VCIA Takedown (Chapter 4): the finale of a long run of airport prep missions. Finish all the prep missions first, complete objectives in exactly the right order, use the prescribed route and vehicle, and avoid unnecessary shootouts.",
+          "Protective Custody (Chapter 5): a huge shootout with the police where control switches between Jason and Lucia. After each switch, read the new objective first, move from cover to cover and don't run into the open. Pick your weapon based on distance."
+        ]},
+        {"type": "warn", "text": "The end of Protective Custody features choices that decide the ending. Before starting the mission, make a manual save in a separate slot – see our endings guide."}
+      ],
+      "sources": [
+        {"title": "That Love Podcast – 10 Hardest GTA 6 Missions", "url": "https://www.thatlovepodcast.com/post/10-hardest-gta-6-missions-ranked-how-to-beat-them/"},
+        {"title": "PC Gamer – Every GTA 6 ending and how to get it", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/"},
+        {"title": "GTABase – GTA 6 Endings Explained", "url": "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "konce-hry",
+      "title": "GTA 6 endings explained: what affects them and how to get the best one",
+      "summary": "SPOILERS: the four factors that decide the ending, how to get the best ending, and how to see the others.",
+      "tags": ["pribeh", "konce", "volby", "spoiler"],
+      "spoiler": true,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "GTA 6 has multiple endings that differ significantly. Guides disagree on the exact number (GTABase says 8, PC Gamer 9 including two variants), but they agree on what determines the ending."},
+        {"type": "list", "items": [
+          "Jason and Lucia's relationship – you need 4/4 Hot Together for the best ending. With a poor relationship, the couple splits up in the finale and the game takes a different, worse path.",
+          "Family Savings – only money deposited into your joint savings counts (it can't be withdrawn). The key thresholds are $500,000 and $2,000,000.",
+          "Both characters' criminal profiles – Professional is ideal; Violent or worse leads to a bad ending.",
+          "Finale choices – at the end of the mission Protective Custody: Shoot (kill Méndez) or Take Deal; then, depending on the branch, choices such as Swim for It / No Surrender and pressing Exit."
+        ]},
+        {"type": "steps", "items": [
+          "Best ending: keep your relationship at Hot Together.",
+          "Save $2,000,000 in Family Savings.",
+          "Keep both profiles at Professional.",
+          "At the end of Protective Custody, choose Shoot.",
+          "Then choose Swim for It and press Exit."
+        ]},
+        {"type": "tip", "text": "After the credits, the finale marker stays on the map and you can replay it. For the best ending, just top up Family Savings to $2,000,000 in free roam and replay the finale. Endings that require a poor relationship or a violent profile need an older save or a new playthrough."},
+        {"type": "warn", "text": "Make a manual save in a separate slot before the finale – the single autosave is overwritten after the mission, and missions can't be replayed."}
+      ],
+      "sources": [
+        {"title": "GTABase – GTA 6 Endings Explained", "url": "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained"},
+        {"title": "PC Gamer – Every GTA 6 ending and how to get it", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/"},
+        {"title": "Kotaku – You can keep playing GTA 6 after the credits", "url": "https://kotaku.com/yes-you-can-keep-playing-gta-6-after-the-credits-roll-and-dont-worry-thats-not-a-spoiler-2000756333"}
+      ],
+      "updated": "2026-11-28"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "gta6fanpage",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "preview": "PREVIEW=1 node src/build.mjs",
+    "qa": "node qa.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource/overpass": "^5.3.0"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "private": true
+}

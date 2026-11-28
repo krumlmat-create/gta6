@@ -1,0 +1,1222 @@
+{
+  "chapter": "tajemstvi",
+  "articles": [
+    {
+      "id": "sberatelske-predmety-prehled-100",
+      "title": "Sběratelské předměty a 100 %: co přesně musíte splnit",
+      "summary": "Ve hře jsou zhruba 3 000 sběratelných a sledovaných položek, ale pro 100 % většinou stačí jen část. Přehledná tabulka požadavků a kde sledovat postup.",
+      "tags": [
+        "sberatelske-predmety",
+        "100-procent",
+        "checklist"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "p",
+          "text": "Postup sledujete v menu Map > Progress (Progress Database / Collections). Některé podkategorie se zobrazí až ve chvíli, kdy najdete první předmět daného typu. Pro 100 % (a trofej A Long Road) u většiny kategorií nemusíte mít všechno – stačí dosáhnout limitu."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Kategorie",
+            "Potřeba pro 100 %",
+            "Celkem ve hře"
+          ],
+          "rows": [
+            [
+              "Collectible Card Sets",
+              "15 sad",
+              "18 sad / 480 karet"
+            ],
+            [
+              "WAiNK Locations",
+              "100",
+              "108"
+            ],
+            [
+              "Cocaine Flamingos",
+              "100",
+              "125"
+            ],
+            [
+              "Meditation Spots",
+              "15",
+              "18"
+            ],
+            [
+              "Underwater Discoveries",
+              "33",
+              "33"
+            ],
+            [
+              "Kenton Sets",
+              "5",
+              "7"
+            ],
+            [
+              "Magazines, Books & Comics",
+              "30",
+              "34"
+            ],
+            [
+              "Discovered Styles",
+              "70",
+              "79"
+            ],
+            [
+              "Unique Playlists",
+              "2",
+              "2"
+            ],
+            [
+              "Stunts",
+              "300",
+              "397"
+            ],
+            [
+              "Basketball Hoops",
+              "90",
+              "100"
+            ],
+            [
+              "Shooting Range Gold Medals",
+              "42",
+              "42"
+            ],
+            [
+              "Drone Time Trials",
+              "42",
+              "42"
+            ],
+            [
+              "Bret's Target Decks",
+              "15",
+              "15"
+            ],
+            [
+              "Unique Races won",
+              "30",
+              "40"
+            ],
+            [
+              "Challenges",
+              "70",
+              "80"
+            ],
+            [
+              "Base Model Vehicles scanned",
+              "200",
+              "277"
+            ],
+            [
+              "Standard Issue Weapons found",
+              "50",
+              "66"
+            ],
+            [
+              "Animals studied",
+              "100",
+              "255"
+            ],
+            [
+              "Gang Operations",
+              "39",
+              "39"
+            ],
+            [
+              "Optional Tasks",
+              "100",
+              "–"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Mezi další požadavky patří loupeže (22 Bank Jobs, 7 Payday Loans, 8 trezorů, 50 z 91 Stick Ups) a obrat u překupníků (např. 250 000 $ z Marked Bills, 200 000 $ za vozidla)."
+        },
+        {
+          "type": "tip",
+          "text": "Podle PowerPyx není pro 100 % nic trvale promeškatelné – vše lze dodělat ve volné hře po příběhu. Gangové operace se obnovují, ale čekání je dlouhé."
+        },
+        {
+          "type": "warn",
+          "text": "Počty se v prvních dnech po vydání ještě upřesňují. Například u časopisů uvádí stejný web na jednom místě 27 a v checklistu 34 kusů; požadavek na prodané narkotikum je jednou 100 000 $, jinde 200 000 $."
+        }
+      ],
+      "sources": [
+        {
+          "title": "PowerPyx – GTA 6 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "title": "PowerPyx – GTA 6 Collectible Guide",
+          "url": "https://www.powerpyx.com/gta-6-collectible-guide/"
+        },
+        {
+          "title": "Sixth Star Guides – GTA 6 Collectibles",
+          "url": "https://sixthstarguides.com/gta-6-collectibles/"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "collectible-cards",
+      "title": "Sběratelské karty (Collectible Cards): 18 sad a kde je hledat",
+      "summary": "Jak fungují sběratelské karty, kde typicky leží, kolik sad potřebujete na trofeje a kolik za ně dostanete v zastavárně.",
+      "tags": [
+        "sberatelske-predmety",
+        "karty",
+        "trofeje",
+        "penize"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "p",
+          "text": "Ve hře je 18 sad s celkem 480 kartami. Barevné varianty (bronzová/stříbrná/zlatá, červená/modrá/fialová) se počítají jako samostatné karty."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Uvnitř budov leží karty obvykle na stolech a pultech nebo jsou připíchnuté na zdi.",
+            "Venku je hledejte ve žlutých telefonních skříňkách na zdech a v bednách na nářadí.",
+            "Karty nejde získat nákupem – jejich počet ve světě je konečný."
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "Cíl",
+            "Odměna"
+          ],
+          "rows": [
+            [
+              "3 kompletní sady",
+              "trofej Don't Touch My Deck (Silver)"
+            ],
+            [
+              "15 kompletních sad (min. 372 karet)",
+              "splněná kategorie pro 100 % / A Long Road"
+            ],
+            [
+              "všech 24 karet Vice City Flamingos",
+              "odemkne filtr Bubblegum (po dohrání příběhu)"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Sady: Vice City Flamingos, Vice City Narcos, Vice City Manatees, Vice City Club De Fútbol, Liberty City Swingers, Liberty City Penetrators, Liberty City Wrath, Los Santos Corkers, Los Santos Panic, Los Santos Pounders, Backyard Wrestling, America's Next Top Hooker, Delights Dancers, Jack of Hearts Dancers, Nine1Nine Dancers, The Legends of Ratface, Right Wing: America's Hero a Ed Comics Universe."
+        },
+        {
+          "type": "tip",
+          "text": "Karty můžete prodat v kterékoli zastavárně (Pawn Shop) za zhruba 20 až přes 1 000 $ podle vzácnosti. Prodaná karta vám v seznamu Collections zůstane, takže prodejem o postup nepřijdete. Duplikáty se do sady znovu nepočítají, ale prodat je jde také."
+        }
+      ],
+      "sources": [
+        {
+          "title": "PowerPyx – GTA 6 All Collectible Card Sets Locations",
+          "url": "https://www.powerpyx.com/?p=372970"
+        },
+        {
+          "title": "GTABase – GTA 6 Trophy list",
+          "url": "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series"
+        },
+        {
+          "title": "Red Bull – GTA 6 cheat codes",
+          "url": "https://www.redbull.com/gb-en/gta-6-cheat-codes"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "waink-skenovani",
+      "title": "WAiNK: skenování míst, aut, zvířat a pouličního umění",
+      "summary": "Aplikace WAiNK v telefonu slouží ke sbírání 108 lokací, objevování aut a zbraní. Jak skenovat, jak poznat blízký cíl a které kategorie se nepočítají.",
+      "tags": [
+        "sberatelske-predmety",
+        "waink",
+        "telefon",
+        "trofeje"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "p",
+          "text": "WAiNK lokací je 108: 31 Landmarks, 35 Curiosities, 23 Sculptures, 4 billboardy Peewees a 15 sprejerských značek No Flusher na zemi ve městech. Pro trofej You WAiNKer! (Silver) i pro 100 % stačí 100 skenů."
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Když jste u skenovatelného místa, ovladač výrazně zavibruje, ozve se zvuk a vpravo dole naskočí upozornění.",
+            "Podržte D-pad nahoru – otevře se skenovací aplikace v telefonu.",
+            "Najděte na objektu ikonu WAiNK (hvězdicový záblesk) a naskenujte ho."
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Vozidla: naskenováním je „objevíte“ i bez řízení. 100 objevených = trofej Whip It Good, 200 základních modelů = požadavek na 100 %.",
+            "Zvířata se „studují“ dalekohledem (Binoculars) – 100 z 255 pro 100 %.",
+            "AHOL Street Art (112 kusů) a 1010 Murals (5) se skenují stejně, ale mají vlastní sekci a do 100 WAiNK lokací se nepočítají.",
+            "Skenem auta zjistíte i to, zda má tracker nebo bezklíčové zapalování."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Lokace jsou vždy venku. Když na ulici cítíte silnou vibraci, zastavte a rozhlédněte se – skoro vždy je poblíž něco k naskenování."
+        }
+      ],
+      "sources": [
+        {
+          "title": "PowerPyx – GTA 6 All WAiNK Scan Locations",
+          "url": "https://www.powerpyx.com/?p=374045"
+        },
+        {
+          "title": "Kotaku – 32 spoiler-free tips",
+          "url": "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
+        },
+        {
+          "title": "WePlayVI – All collectibles and rewards",
+          "url": "https://weplayvi.com/gta-6/guides/all-collectibles-and-rewards"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "cocaine-flamingos",
+      "title": "Cocaine Flamingos: jak je poznat a co z nich padá",
+      "summary": "Plastoví plameňáci s ukrytým kokainem – 125 kusů po celé Leonidě. Jak rozeznat pravé od falešných a co za ně dostanete.",
+      "tags": [
+        "sberatelske-predmety",
+        "flamingos",
+        "penize"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "p",
+          "text": "Cocaine Flamingos jsou zahradní plameňáci s ukrytým balíčkem kokainu. Celkem jich je 125, pro 100 % stačí zničit 100."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Pravý plameňák má černobílý zobák. Kusy s černo-žlutým zobákem se nepočítají a nejdou zničit.",
+            "Prostřelte tělo plameňáka – vypadne balíček kokainu a kus se započítá.",
+            "Kokain můžete prodat překupníkovi (fence), pro postup to ale není nutné.",
+            "Postup: Progress > Collections > Exploration > Cocaine Flamingos (sekce se objeví po prvním nálezu).",
+            "Odměna navíc: 50 zničených plameňáků odemkne cheat na nafukovacího plameňáka (Inflatable Flamingo), použitelný po dohrání příběhu."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Dobré místo pro začátek je ostrov Belpoint v Mariana County – na jeho jihovýchodní části je jich několik pohromadě, včetně jednoho u hořícího kontejneru na pláži."
+        },
+        {
+          "type": "warn",
+          "text": "Střelba na veřejnosti může přivolat policii. Ve městě se před výstřelem rozhlédněte po svědcích."
+        }
+      ],
+      "sources": [
+        {
+          "title": "PowerPyx – GTA 6 All Cocaine Flamingo Locations",
+          "url": "https://www.powerpyx.com/?p=373486"
+        },
+        {
+          "title": "Sixth Star Guides – GTA 6 Collectibles",
+          "url": "https://sixthstarguides.com/gta-6-collectibles/"
+        },
+        {
+          "title": "Red Bull – GTA 6 cheat codes",
+          "url": "https://www.redbull.com/gb-en/gta-6-cheat-codes"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "meditace",
+      "title": "Meditační místa: 18 meditací a jediná promeškatelná věc",
+      "summary": "Kde meditovat, proč to dělat oběma postavami a na co si dát pozor v Kapitole 1 kvůli trofeji Positive Mental Attitude.",
+      "tags": [
+        "sberatelske-predmety",
+        "meditace",
+        "trofeje",
+        "missable"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "p",
+          "text": "Meditací je 18 na 10 místech – každé místo lze splnit Jasonem i Lucií a každá postava se počítá zvlášť. Pro 100 % stačí 15, pro trofej Positive Mental Attitude musíte splnit všechna místa. V blízkosti se místo ukáže fialovou ikonou; na mapě je filtr Exploration > Meditate Around Leonida."
+        },
+        {
+          "type": "warn",
+          "text": "Promeškatelné: v Kapitole 1 jde Lucia ráno na balkon Jasonova domu meditovat. Promluvte s ní v kuchyni, následujte ji a zvolte Accept. Podle PowerPyx se tato meditace do trofeje nepočítá a lze ji nahradit úkolem „Learn to Meditate Together“ v Kapitole 2, jiné návody si tím ale jisté nejsou – raději ji splňte a pak uložte."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Místo",
+            "Okres"
+          ],
+          "rows": [
+            [
+              "písečná mělčina u západního pobřeží Capri",
+              "Mariana"
+            ],
+            [
+              "dřevěné molo u vyhlídkové věže v Buckskin Swamp",
+              "Kelly"
+            ],
+            [
+              "břeh Emerald River u Camp Moonflower",
+              "Kelly"
+            ],
+            [
+              "koleje přes dálnici v Manifest Canyon",
+              "Kelly"
+            ],
+            [
+              "vodní kolo u zbořené papírny v jižním Moreau",
+              "Lummox"
+            ],
+            [
+              "věž nad dolem v Mount Kalaga National Park",
+              "Lummox"
+            ],
+            [
+              "vyhlídka na vodopád severozápadně od Tallaloko",
+              "Lummox"
+            ],
+            [
+              "skála na pláži východně od Waning Sands",
+              "Leonard"
+            ],
+            [
+              "kamenný kruh na vrcholu Mount Kalaga (objeví se až nakonec)",
+              "Lummox"
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Meditace oběma postavami jde až od mise Coffee Break v Kapitole 2. Pak každé místo navštivte dvakrát. 50 meditací navíc odemkne filtr Fast Forward."
+        }
+      ],
+      "sources": [
+        {
+          "title": "PowerPyx – GTA 6 Meditation Spots",
+          "url": "https://www.powerpyx.com/?p=370569"
+        },
+        {
+          "title": "KeenGamer – GTA 6 Trophy Guide & Platinum Roadmap",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/"
+        },
+        {
+          "title": "Red Bull – GTA 6 cheat codes",
+          "url": "https://www.redbull.com/gb-en/gta-6-cheat-codes"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "vedlejsi-aktivity-kenton-bret",
+      "title": "Vedlejší aktivity: Kentonovo potápění, Bretův lov, stunty a další",
+      "summary": "Přehled vedlejších činností, které se počítají do 100 % i do trofejí – od potápění pro poklady přes lov až po drony a střelnice.",
+      "tags": [
+        "aktivity",
+        "lov",
+        "potapeni",
+        "penize",
+        "trofeje"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "p",
+          "text": "Kenton nabízí potápěčské zakázky v okolí Keys už od Kapitoly 1. Je to jeden z nejlepších zdrojů peněz na začátku. Underwater Discoveries je 33 (pro 100 % potřebujete všechny) a Kenton Sets 7 (stačí 5). Na hledání pod vodou slouží Metal Detector. Po Kapitole 1 je Kenton dočasně nedostupný, ale později se vrací – nic nepropásnete."
+        },
+        {
+          "type": "p",
+          "text": "Bret Vogel zadává lovecké úkoly (Bret's Target Decks, celkem 15). Začnou po misi Veteran Hunted v Kapitole 2 a spouští je jen Jason."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Zvířata musí být ve stavu Good nebo Pristine – miřte na červená místa zobrazená ve Focus módu.",
+            "Déšť způsobuje mizení zvířat; když prší, přespěte do dalšího dne.",
+            "Velká zvířata (např. divočák) neodnesete – vyfotíte je a Bret si je vyzvedne.",
+            "Odměny: puška Wartham W-22, peníze (zhruba 900 až 7 250 $ za balíček) a lovecký outfit Killtelligence. Odstřelovačka Shrewsbury SMS-01 se v Ammu-Nation odemkne po 9. Bretově úkolu."
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "Aktivita",
+            "Počet",
+            "Trofej"
+          ],
+          "rows": [
+            [
+              "Stunts (skoky, průlety pod mosty, knife flights, BASE jumpy)",
+              "397",
+              "Cunning Stunts (250)"
+            ],
+            [
+              "Drone Race Time Trials (Top Fun)",
+              "42 na 14 místech",
+              "Top Fun – výhra na každém místě"
+            ],
+            [
+              "Střelnice (14 střelnic)",
+              "42 zlatých medailí",
+              "The Shootist – zlato ve všech"
+            ],
+            [
+              "Unique Races",
+              "40",
+              "Earn Cash, Not Kudos (20 různých výher)"
+            ],
+            [
+              "Arkádové hry",
+              "4",
+              "Stick Fiddler (dohrát jednu)"
+            ],
+            [
+              "Rybaření",
+              "35 druhů",
+              "Baited My Tackle (porazit Cala)"
+            ],
+            [
+              "Pool, minigolf, basketbal",
+              "7 soupeřů / 3 hřiště / 100 košů",
+              "Master of None (vyzkoušet každý typ aktivity)"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "PowerPyx – GTA 6 Collectible Guide",
+          "url": "https://www.powerpyx.com/gta-6-collectible-guide/"
+        },
+        {
+          "title": "PowerPyx – Bret's Target Decks",
+          "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/"
+        },
+        {
+          "title": "PowerPyx – 100% Completion Checklist",
+          "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+        },
+        {
+          "title": "PowerPyx – How to Get Sniper Rifle",
+          "url": "https://www.powerpyx.com/?p=373620"
+        },
+        {
+          "title": "GTABase – GTA 6 Trophy list",
+          "url": "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series"
+        },
+        {
+          "title": "Playday – Equipment and gadgets in GTA 6",
+          "url": "https://playday.one/2026/11/18/equipment-and-gadgets-in-gta-6/"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "ufo-easter-egg",
+      "title": "UFO a únos mimozemšťany (trofej The Truth Is Out There)",
+      "summary": "Nejznámější easter egg GTA VI: noční setkání s UFO u Starlet Motel v Kelly County. Přesný postup a podmínky.",
+      "tags": [
+        "easter-egg",
+        "ufo",
+        "trofeje"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "p",
+          "text": "Setkání s UFO odemkne skrytou trofej The Truth Is Out There (Bronze). Potřebujete mít odemčenou Kapitolu 2 a dorazit v noci."
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Jeďte na silnici v lesnaté oblasti u Starlet Motel v Kelly County (u Port Gellhorn).",
+            "Přijeďte po 2:00 herního času a sami.",
+            "Hledejte u krajnice zaparkované auto s blikajícími světly a otevřenými dveřmi. Pokud tam není, odjeďte a vraťte se.",
+            "Jděte od auta po stopě rozházeného oblečení do lesa – uslyšíte šum a uvidíte modré světlo na obloze.",
+            "UFO pustí unesenou ženu a odletí. Promluvte s ní (Triangle/Y) a nabídněte pomoc.",
+            "Vraťte se k jejímu autu u silnice – UFO se vrátí a unese vás.",
+            "Probudíte se o tři dny později s něčím, co vypadá jako implantát v krku. Trofej je vaše."
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "Událost není garantovaná – spawn je částečně náhodný. Zdroje se liší v popisu přesného místa (PowerPyx: silnice severozápadně od Starlet Motel; Beebom: venkovský les východně od Port Gellhorn u Starlet Motel)."
+        },
+        {
+          "type": "tip",
+          "text": "Hráči hlásí, že s Lucií se dá dostat i dovnitř lodi, kde jsou líhnoucí se vajíčka – zjevná pocta filmu Vetřelec. Tento detail zatím potvrzuje jen jeden zdroj."
+        }
+      ],
+      "sources": [
+        {
+          "title": "PowerPyx – GTA 6 UFO Aliens Easter Egg Location",
+          "url": "https://www.powerpyx.com/?p=375488"
+        },
+        {
+          "title": "Beebom – GTA 6 UFO Location",
+          "url": "https://beebom.com/gta-6-ufo-location-trophy-guide/"
+        },
+        {
+          "title": "Omelete – Jogadores já encontraram alienígenas e Pé-Grande",
+          "url": "https://www.omelete.com.br/gta-6/gta-6-jogadores-ja-encontraram-alienigenas-e-pe-grande"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "bigfoot-mr-mangrove",
+      "title": "Bigfoot / Mr. Mangrove: setkání v bažinách a Kirkova série úkolů",
+      "summary": "Leonidský Bigfoot (Skunk Ape) se dá potkat volně v bažinách i v sérii Strangers & Freaks. Jak ho najít a co přinese finální volba. Obsahuje spoilery k vedlejší linii.",
+      "tags": [
+        "easter-egg",
+        "bigfoot",
+        "strangers-and-freaks",
+        "spoiler"
+      ],
+      "spoiler": true,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "p",
+          "text": "Volné setkání: jeďte po silnici jižně od Hamletu (Mariana County). Bigfoot tu žere mršinu jelena, pak uteče do bažiny. Pronásledujte ho k idolu (effigy) obklopenému zelenou mlhou. Když se mlhy nadýcháte, omdlíte, Bigfoot si vás prohlédne a probudíte se kousek opodál."
+        },
+        {
+          "type": "p",
+          "text": "Kirkova linie (Strangers & Freaks) začíná u Cottonmouth Lake v Mariana County od Kapitoly 2 a má tři části:"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Search for the Skunk Ape",
+            "Search for Tree Effigies",
+            "Help Kirk Find Mr. Mangrove – Kirk vám po pár dnech napíše; hraje se v noci. Na začátku dostanete unikátní uspávací pušku Mister Mangrove Laird 350."
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "SPOILER: Ve finále volíte, koho zastřelíte. Když zastřelíte Mr. Mangrove, dostanete 10 000 $ přes BuckMe. Když zastřelíte Kirka nebo nestřílíte, peníze nedostanete a Kirk zemře. Mise se v každém případě započítá do trofeje Strangers & Freaks a volba nemá dlouhodobé důsledky."
+        },
+        {
+          "type": "tip",
+          "text": "Chcete peníze? Střílejte na Mr. Mangrove. Uspávací puška z úvodu mise vám zůstane v každém případě."
+        }
+      ],
+      "sources": [
+        {
+          "title": "PowerPyx – Help Kirk Find Mr. Mangrove",
+          "url": "https://www.powerpyx.com/gta-6-help-kirk-find-mr-mangrove/"
+        },
+        {
+          "title": "PowerPyx – Bigfoot / Sasquatch Easter Egg",
+          "url": "https://www.powerpyx.com/?p=373600"
+        },
+        {
+          "title": "Dread Central – GTA VI Bigfoot horror mystery",
+          "url": "https://www.dreadcentral.com/news/598338/gta-vi-has-a-full-blown-bigfoot-horror-mystery-hidden-in-its-swamps/"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "dalsi-easter-eggy",
+      "title": "Další easter eggy: Dexterův byt, dům konspirátora a vajíčko z věže",
+      "summary": "Tři ověřené skryté detaily, které hráči našli v prvních dnech: odkaz na seriál Dexter, garáž muže, který ví, že žije ve hře, a doslovné „velikonoční vajíčko“.",
+      "tags": [
+        "easter-egg",
+        "secrets",
+        "vice-city"
+      ],
+      "spoiler": false,
+      "status": "hlaseno",
+      "body": [
+        {
+          "type": "p",
+          "text": "Dexterův byt: v komplexu Trinity Apartments na nábřeží Washington Island (Vice Beach). Ke dveřím bytu dojdete, dovnitř ale ne. Na střeše najdete „sadu“ – nůž, lepicí pásku, provaz a injekční stříkačku. Poblíž kotví člun Lure Predator L35P připomínající Dexterův „Slice of Life“ a můžete si ho vzít. Rockstar budovu oficiálně nepotvrdil."
+        },
+        {
+          "type": "p",
+          "text": "Dům konspirátora: v Bellville (Leonard County) stojí dům, jehož fotka visela už v roce 2021 na zdi baru v GTA San Andreas Definitive Edition. V garáži je úkryt muže, který věří, že žije ve videohře – jeho poznámky zmiňují identické NPC, prázdné interiéry, nemožnost opustit Leonidu i dva lidi „J a L“, na které pravidla světa neplatí."
+        },
+        {
+          "type": "p",
+          "text": "Vajíčko z věže: hráč vylezl (asi sedm minut) na rádiovou/komunikační věž, nahoře našel ptačí hnízdo s barevnými vajíčky a jedno hodil dolů. Spustí se krátká scéna, kde vajíčko dopadne na čelní sklo projíždějícího auta. Přesná věž zatím není potvrzená."
+        },
+        {
+          "type": "tip",
+          "text": "Skrytá trofej In The Beginning… („cocktail with a view“ na Ocean Beach) je zřejmě také vázaná na drobný easter egg – přesný spouštěč zatím není ověřený."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Dexerto – Players find Dexter's apartment",
+          "url": "https://www.dexerto.com/gta/gta-6-players-find-dexters-apartment-serial-killer-kit-and-can-even-steal-his-boat-3429888/"
+        },
+        {
+          "title": "TheWrap – Dexter Morgan apartment easter egg",
+          "url": "https://www.thewrap.com/culture-lifestyle/culture/gta-6-dexter-morgan-apartment-easter-egg/"
+        },
+        {
+          "title": "Dexerto – San Andreas screenshot house",
+          "url": "https://www.dexerto.com/gta/gta-6-screenshot-hidden-in-san-andreas-back-in-2021-was-real-and-the-house-has-a-dark-secret-3429837/"
+        },
+        {
+          "title": "IBTimes – Literal easter egg from a tower",
+          "url": "https://www.ibtimes.co.uk/gta-6-player-discovers-literal-easter-egg-leonida-1833342"
+        },
+        {
+          "title": "KeenGamer – Trophy guide",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "skryte-nastroje-vybaveni",
+      "title": "Užitečné vybavení: padák, maska, Slim Jim, Snap Gun a Key Cloner",
+      "summary": "Kde získat klíčové nástroje pro zloděje a průzkumníky – co se kupuje v Ammu-Nation a co dostanete v příběhu, a k čemu které vybavení slouží.",
+      "tags": [
+        "vybaveni",
+        "padak",
+        "kradeze-aut",
+        "loupeze"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "table",
+          "head": [
+            "Vybavení",
+            "Jak získat",
+            "K čemu"
+          ],
+          "rows": [
+            [
+              "Parachute Bag (padák)",
+              "Ammu-Nation (první je v Key Lento, vzadu na levé stěně; nebo u prodavače v sekci Equipment), krabice na střechách některých mrakodrapů, vrchol Mount Kalaga",
+              "otevřete X/A ve volném pádu; v item wheelu sdílí slot s neprůstřelnou vestou"
+            ],
+            [
+              "Masks",
+              "šátek (bandana) v Ammu-Nation; loupežné masky v misi Credit Check (Kapitola 3)",
+              "skryje obličej před policií a kamerami"
+            ],
+            [
+              "Slim Jim",
+              "od Mosese v Kapitole 2 (mise Moses)",
+              "tiše odemkne auto, vypne alarm a zpřístupní kufr"
+            ],
+            [
+              "Snap Gun",
+              "od Yasmaniho v Kapitole 3 po misi Dubious Provenance",
+              "tiché odemykání mechanických zámků dveří"
+            ],
+            [
+              "Key Cloner (aplikace)",
+              "v Kapitole 3 během úkolu Steal the Zorruso for Randy",
+              "odemkne a nastartuje auta s bezklíčovým zapalováním"
+            ],
+            [
+              "Metal Detector",
+              "–",
+              "hledání kovových předmětů, i pod vodou (Kentonovy poklady)"
+            ],
+            [
+              "Dye Pack Jammer",
+              "–",
+              "vyřadí explodující barvicí balíčky – nutný pro banky a payday loan obchody"
+            ],
+            [
+              "Headphones",
+              "obchody s elektronikou",
+              "rádio, playlisty a podcasty při chůzi"
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Padák nasadíte přes item wheel: podržte L1/LT, přepněte na Items a zvolte Parachute.",
+            "Padák kupujete jen jednou; po použití ho znovu vyberte ze stojanu v Ammu-Nation.",
+            "Slim Jim, Snap Gun i Key Cloner mají minihru: levou páčkou najděte „sweet spot“ (u Snap Gunu pak držte pravý trigger, dokud se ukazatel nenaplní)."
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "Snap Gun sám nevypne alarm. Pokud chcete alarm vypnout úplně, otevřete zadní dveře do kanceláře a vypněte ho tam. Rozbité vitríny, vykopnuté dveře nebo zaměstnanec obchodu ho spustí i tak."
+        },
+        {
+          "type": "tip",
+          "text": "Slim Jim se vyplatí i bez krádeže auta – kufry často obsahují zbraně, drogy nebo hotovost. Rozbít okno je skoro vždy horší volba."
+        }
+      ],
+      "sources": [
+        {
+          "title": "PowerPyx – How to Get Parachute",
+          "url": "https://www.powerpyx.com/?p=370481"
+        },
+        {
+          "title": "PC Gamer – How to get a parachute",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-parachute-how-to-get/"
+        },
+        {
+          "title": "PC Gamer – How to get a slim jim",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-slim-jim/"
+        },
+        {
+          "title": "Shacknews – How to get the Slim Jim",
+          "url": "https://www.shacknews.com/article/151411/how-get-slim-jim-gta6"
+        },
+        {
+          "title": "PC Gamer – How to get a snap gun",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-snap-gun/"
+        },
+        {
+          "title": "PC Gamer – How to clone keys",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-clone-keys/"
+        },
+        {
+          "title": "Destructoid – How to get the Key Cloner",
+          "url": "https://www.destructoid.com/how-to-get-the-key-cloner-and-steal-any-car-in-gta-6/"
+        },
+        {
+          "title": "GamerBlurb – Where to get a mask",
+          "url": "https://gamerblurb.com/articles/gta-6-where-to-get-a-mask"
+        },
+        {
+          "title": "Playday – Equipment and gadgets in GTA 6",
+          "url": "https://playday.one/2026/11/18/equipment-and-gadgets-in-gta-6/"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "tajna-vozidla-a-zbrane",
+      "title": "Vzácná vozidla a unikátní zbraně: kde je získat",
+      "summary": "Stíhačka a tank z vojenské základny, zamčené odstřelovačky, unikátní uspávací puška a exkluzivní auta. Co stojí za to sehnat a jak.",
+      "tags": [
+        "vozidla",
+        "zbrane",
+        "secrets"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "list",
+          "items": [
+            "Hauners P-996 Lazer (stíhačka) a Hauners Rhino (tank) – Mile Zero Air Station na jihu Keys; nejlépe se dovnitř dostanete skokem přes val na jihovýchodě. Stíhačku si po útěku můžete nechat.",
+            "Dopravní letadlo – lze ukrást na Vice City International Airport; okamžitě dává 4 hvězdy a souvisí se skrytou trofejí Catch Me If You Can.",
+            "Mister Mangrove Laird 350 – unikátní uspávací puška z Kirkovy mise Help Kirk Find Mr. Mangrove.",
+            "Shrewsbury SMS-01 (2 150 $) – odstřelovačka, kterou expanded Ammu-Nation začne prodávat až po 9. loveckém úkolu pro Breta.",
+            "Wartham W-22 – odměna za první Bretův lovecký balíček.",
+            "Wyman's Cars (5 vozů) – jen pro majitele Ultimate Edition."
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "Odstřelovačka",
+            "Cena"
+          ],
+          "rows": [
+            [
+              "Fortune & Son Laird 350",
+              "950 $"
+            ],
+            [
+              "Shrewsbury SM-69",
+              "1 850 $"
+            ],
+            [
+              "Shrewsbury SMS-01",
+              "2 150 $ (zamčená za Bretem)"
+            ],
+            [
+              "Fairview FF-SR",
+              "2 950 $"
+            ],
+            [
+              "Fairview FF-50",
+              "3 975 $"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Po dohrání příběhu lze cheaty spawnovat i vozidla jako Rhino Tank, P-996 Lazer, Bravado Banshee nebo Progen Emerus – každé ale vyžaduje splnit určitou skupinu výzev (viz článek o cheatech)."
+        },
+        {
+          "type": "warn",
+          "text": "Vojenská vozidla mají tracker. Létání se stíhačkou přivolá nepřátelské stíhačky, takže na průzkum mapy se nehodí."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Beebom – GTA 6 Military Base Location",
+          "url": "https://beebom.com/gta-6-military-base-location/"
+        },
+        {
+          "title": "Destructoid – How to steal a fighter jet",
+          "url": "https://www.destructoid.com/how-to-steal-a-fighter-jet-from-the-military-base-in-gta-6/"
+        },
+        {
+          "title": "PowerPyx – How to Get Sniper Rifle",
+          "url": "https://www.powerpyx.com/?p=373620"
+        },
+        {
+          "title": "PowerPyx – Help Kirk Find Mr. Mangrove",
+          "url": "https://www.powerpyx.com/gta-6-help-kirk-find-mr-mangrove/"
+        },
+        {
+          "title": "PowerPyx – GTA 6 Collectible Guide",
+          "url": "https://www.powerpyx.com/gta-6-collectible-guide/"
+        },
+        {
+          "title": "Insider Gaming – Fastest 6-star wanted level",
+          "url": "https://insider-gaming.com/fastest-6-star-wanted-level-gta-6-escape"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "cheaty",
+      "title": "Cheaty v GTA VI: jak se odemykají a jak je zadat",
+      "summary": "Cheaty jsou zamčené až do konce příběhu a každý je navázaný na herní výzvu. Jak je zadat, co vypnou a seznam ověřených kódů.",
+      "tags": [
+        "cheaty",
+        "po-pribehu",
+        "trofeje"
+      ],
+      "spoiler": false,
+      "status": "hlaseno",
+      "body": [
+        {
+          "type": "p",
+          "text": "Ve hře je 61 cheatů. Zpřístupní se až po dohrání hlavního příběhu – po titulcích se v menu Progress objeví záložka Cheats. Většina cheatů navíc vyžaduje splnit výzvu (hra započítá i to, co jste udělali před dohráním)."
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Otevřete telefon (D-pad nahoru).",
+            "Na PS5 podržte L1 a stiskněte R1, na Xboxu podržte LB a stiskněte RB.",
+            "Zadejte sekvenci na D-padu. Kódy jsou na obou konzolích stejné; telefonní čísla jako v GTA V nefungují."
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "Aktivní cheat zablokuje ukládání a vypne trofeje/achievementy pro danou herní relaci. Před použitím uložte."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Cheat",
+            "Kód",
+            "Podmínka"
+          ],
+          "rows": [
+            [
+              "$250,000",
+              "nahoru, doprava, dolů, doleva, nahoru, doleva, dolů, doprava",
+              "dohrát příběh"
+            ],
+            [
+              "Unlimited Focus",
+              "dolů, nahoru, nahoru, dolů, nahoru, dolů, nahoru, dolů, nahoru, doprava",
+              "dohrát příběh"
+            ],
+            [
+              "Body Armor",
+              "dolů, nahoru, doleva, nahoru, nahoru, nahoru, nahoru, nahoru, dolů, dolů",
+              "100 tréninků (workouts)"
+            ],
+            [
+              "Max Ammo",
+              "dolů, nahoru, doprava, dolů, doleva, doleva, nahoru, nahoru, dolů, doleva",
+              "25 bronzových medailí na střelnicích"
+            ],
+            [
+              "Raise Wanted Level",
+              "doleva, dolů, doprava, dolů, nahoru, doprava, nahoru",
+              "50× setřást 3hvězdičkovou hledanost"
+            ],
+            [
+              "Raise Heat Level",
+              "doleva, dolů, doprava, dolů, nahoru, dolů, nahoru",
+              "25× setřást 3hvězdičkovou hledanost"
+            ],
+            [
+              "Cycle Weather",
+              "dolů, doprava, nahoru, dolů, doprava, nahoru, doprava",
+              "dohrát příběh"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Cheat na snížení hledanosti ve hře není. Řada kódů (např. Parachute, No Fall Damage, většina vozidel) zatím nebyla zveřejněna – podmínka odemčení je známá, ale sekvence se teprve dohledává."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Red Bull – GTA 6 cheat codes",
+          "url": "https://www.redbull.com/gb-en/gta-6-cheat-codes"
+        },
+        {
+          "title": "Red Bull – GTA 6 wanted and heat levels",
+          "url": "https://www.redbull.com/gb-en/gta-6-wanted-heat-levels"
+        },
+        {
+          "title": "KeenGamer – Trophy guide",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "trofeje-prehled",
+      "title": "Trofeje a achievementy: přehled a plán na platinu",
+      "summary": "55 trofejí, žádné online, jedna potenciálně promeškatelná. Jak rozložit hru, aby platina zabrala co nejméně času.",
+      "tags": [
+        "trofeje",
+        "achievementy",
+        "platina",
+        "100-procent"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "p",
+          "text": "GTA VI má 55 trofejí: 1 Platinum (Vice Got a Price!), 2 Gold, 6 Silver a 46 Bronze; na Xboxu 55 achievementů za 1 000 G. 28 trofejí je skrytých (většinou příběhové). Žádná se neplní online. Náročnost platiny odhaduje KeenGamer na 4/10 a zhruba 200 hodin."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Hra má 15 ručních slotů pro uložení, ale žádné opakování misí ani New Game Plus – stačí jedno hraní.",
+            "Nejnáročnější trofej: A Long Road (Gold) za 100 % dokončení.",
+            "Potenciálně promeškatelná: Positive Mental Attitude – v Kapitole 1 splňte Luciinu meditaci na balkoně.",
+            "Cheaty vypnou trofeje i ukládání pro danou relaci."
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Příběh a klíčové vedlejšáky (asi 60–80 h): průběžně skenujte auta WAiNKem a studujte zvířata dalekohledem, na začátku a konci každé kapitoly ručně uložte.",
+            "100 % (asi 100 h): loupeže (39 gangových operací, 22 bank jobs, 7 payday loans, 8 trezorů), sběratelské předměty, stunty a výzvy podle checklistu. 8 velkých trezorů si nechte na misi „That's Where The Money Is…“ v Kapitole 4.",
+            "Dokončení linií postav (asi 10–20 h): poslední mise pro Andyho, Kentona, Billyho, Randyho a Tyrona, 8 sérií Strangers & Freaks a zbylé meditace."
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "Trofej",
+            "Požadavek"
+          ],
+          "rows": [
+            [
+              "Cunning Stunts (Silver)",
+              "250 stuntů"
+            ],
+            [
+              "The Shootist (Silver)",
+              "zlato na všech střelnicích"
+            ],
+            [
+              "Maximum Withdrawal (Silver)",
+              "vykrást 5 trezorů a utéct"
+            ],
+            [
+              "Strangers & Freaks (Silver)",
+              "8 sérií vedlejších postav"
+            ],
+            [
+              "Don't Touch My Deck (Silver)",
+              "3 kompletní sady karet"
+            ],
+            [
+              "You WAiNKer! (Silver)",
+              "100 WAiNK lokací"
+            ],
+            [
+              "Whip It Good",
+              "objevit 100 vozidel"
+            ],
+            [
+              "Dime on the Dollar",
+              "vyprat 250 000 $ z Marked Bills"
+            ],
+            [
+              "Little Boxes",
+              "koupit všechny garáže"
+            ],
+            [
+              "On the Spot",
+              "registrovat 10 vozidel v aplikaci Scooter Bros"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "GTABase – GTA 6 Trophy list",
+          "url": "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series"
+        },
+        {
+          "title": "KeenGamer – Trophy guide & platinum roadmap",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/"
+        },
+        {
+          "title": "Insider Gaming – Complete GTA 6 trophy list",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "zaludne-trofeje",
+      "title": "Záludné a skryté trofeje: na co si dát pozor",
+      "summary": "Trofeje, které se snadno přehlédnou nebo vyžadují specifický postup – od úteku ze 4 hvězd ve dvou po loupež bez odhalení.",
+      "tags": [
+        "trofeje",
+        "achievementy",
+        "tipy"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "table",
+          "head": [
+            "Trofej",
+            "Co udělat",
+            "Tip"
+          ],
+          "rows": [
+            [
+              "Hot Together",
+              "s partnerem setřást 4hvězdičkovou hledanost a utéct",
+              "zlomte přímou viditelnost a vyměňte auto – policie zná vaše vozidlo i to, že hledá dvojici"
+            ],
+            [
+              "Retail Therapy",
+              "s partnerem vykrást 3 obchody za sebou, aniž byste se zbavili hledanosti",
+              "vyberte si tři blízké obchody předem a jeďte rychle"
+            ],
+            [
+              "Sneakthief",
+              "vykrást klenotnictví bez odhalení",
+              "maska, Snap Gun na zadní dveře a vypnutí alarmu v kanceláři"
+            ],
+            [
+              "A Classic Blitz Play",
+              "přepadnout obrněný vůz a utéct",
+              "–"
+            ],
+            [
+              "Pest Control",
+              "vykrást nelegální operaci každého gangu",
+              "souvisí s gangovými operacemi"
+            ],
+            [
+              "Gunslinger",
+              "5 zabitých v jednom Combat Focusu",
+              "–"
+            ],
+            [
+              "Catch Me If You Can (skrytá)",
+              "„neplánovaný odlet“ z VCIA",
+              "ukradněte odlétající dopravní letadlo; počítejte se 4 hvězdami"
+            ],
+            [
+              "Challenging Tank (skrytá)",
+              "likvidace nepřátel z tanku",
+              "tank Rhino na Mile Zero Air Station"
+            ],
+            [
+              "The Truth Is Out There (skrytá)",
+              "být svědkem podivné události",
+              "UFO u Starlet Motel po 2:00"
+            ],
+            [
+              "Actions Speak Louder (skrytá)",
+              "500 rozhodnutí měnících Criminal Profile",
+              "plní se samo během hraní"
+            ],
+            [
+              "Personal Best (skrytá)",
+              "maximální Strength u obou postav",
+              "posilovny a tréninky"
+            ],
+            [
+              "Capital Offense (skrytá)",
+              "vyrazit autem z autosalonu",
+              "přesný spouštěč zatím neověřen"
+            ],
+            [
+              "In The Beginning… (skrytá)",
+              "koktejl s výhledem na Ocean Beach",
+              "přesný spouštěč zatím neověřen"
+            ],
+            [
+              "Bad Luck, I Guess (skrytá)",
+              "„Second time's the charm“ – uspět na druhý pokus",
+              "přesný spouštěč zatím neověřen"
+            ]
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "U trofejí Capital Offense, In The Beginning… a Bad Luck, I Guess zatím žádný z velkých průvodců nepotvrdil přesný postup. Ten Pin popisuje GTABase obecně jako „sražení lidí melee drive-by útokem“, Insider Gaming ji spojuje s bowlingem – obě verze jsou zatím jen výklad popisu."
+        },
+        {
+          "type": "tip",
+          "text": "Před trofejemi, kde je potřeba hodně zabíjet nebo dosáhnout vysoké hledanosti, ručně uložte – masivní násilí posouvá Criminal Profile a stav Irredeemable je nevratný."
+        }
+      ],
+      "sources": [
+        {
+          "title": "GTABase – GTA 6 Trophy list",
+          "url": "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series"
+        },
+        {
+          "title": "KeenGamer – Trophy guide & platinum roadmap",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/"
+        },
+        {
+          "title": "Insider Gaming – Complete GTA 6 trophy list",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/"
+        },
+        {
+          "title": "PC Gamer – How to get a snap gun",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-snap-gun/"
+        },
+        {
+          "title": "Insider Gaming – All criminal profiles explained",
+          "url": "https://insider-gaming.com/all-criminal-profiles-explained-gta-6/"
+        }
+      ],
+      "updated": "2026-11-28"
+    }
+  ]
+}

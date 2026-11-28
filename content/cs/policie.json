@@ -1,0 +1,258 @@
+{
+  "chapter": "policie",
+  "articles": [
+    {
+      "id": "jak-funguje-hledanost",
+      "title": "Jak funguje hledanost: hvězdy, stavy a Heat",
+      "summary": "GTA VI má šest hvězd, policie reaguje jen na nahlášené zločiny a nezobrazuje se na minimapě. Co znamenají jednotlivé stavy hvězd a proč policie „nezapomíná“.",
+      "tags": ["policie", "hledanost", "zacatecnik", "heat"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Hledanost má šest hvězd (v GTA V jich bylo pět). Roste s délkou honičky a s mírou násilí a ničení. Klíčová změna: policie zasahuje jen tehdy, když zločin někdo viděl a nahlásil, zachytila ho kamera nebo spustil alarm. Když utečete bez odhalení, hvězdy nedostanete."},
+        {"type": "table", "head": ["Stav", "Co znamená"], "rows": [
+          ["Cops Responding", "zločin byl nahlášen, policie jede na místo – rychlým odchodem se jí můžete úplně vyhnout"],
+          ["Suspect Unknown (prázdné hvězdy)", "policie ví o incidentu, ale nezná vaši identitu"],
+          ["In Pursuit", "policie vás vidí a ví, kdo jste"],
+          ["Visual Lost (blikající hvězdy)", "ztratili vás z očí, ale prohledávají okolí; když opustíte oblast nepozorováni, hledanost zmizí"],
+          ["Heat", "po setřesení zůstává kolem posledního známého místa označená oblast, kde policie dál hlídkuje"]
+        ]},
+        {"type": "p", "text": "Pod hvězdami se zobrazují ikony toho, co o vás policie ví (obličej, oblečení, zbraň, vozidlo, partner, kamery). Rockstar North (Rob Nelson) potvrdil, že policie má mít „trvalejší paměť“: kdo se v Heat oblasti objeví se stejným autem nebo oblečením, může být znovu poznán, i když hvězdy už zmizely."},
+        {"type": "list", "items": [
+          "Policisté nejsou vidět na minimapě – ukážou se jen ve Focus módu (L3+R3 / LS+RS), a to i přes zdi.",
+          "Spoléhat se na vyhýbání „zorným kuželům“ hlídek jako dřív už nefunguje.",
+          "Návrat na místo činu nebo další zločin v Heat oblasti hledanost obnoví."
+        ]},
+        {"type": "tip", "text": "Při jedné hvězdě můžete situaci často zažehnat: nevytahujte zbraň, podržte levý trigger k zaměření na policistu a zvolte možnost uklidnit situaci (defuse). Ne vždy to vyjde."}
+      ],
+      "sources": [
+        {"title": "GTABase – GTA 6 wanted level explained", "url": "https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide"},
+        {"title": "Dexerto – Wanted System explained", "url": "https://www.dexerto.com/wikis/gta-6/wanted-system-explained/"},
+        {"title": "GamesRadar+ – Rockstar boss on GTA 6 police", "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-boss-says-gta-6s-police-can-be-harder-to-shake-off-than-before-but-its-fun-because-it-forces-you-to-think-more/"},
+        {"title": "Kotaku – 32 spoiler-free tips", "url": "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "co-o-vas-policie-vi",
+      "title": "Co o vás policie ví: ikony popisu a jak je smazat",
+      "summary": "Policie si pamatuje váš obličej, oblečení, auto, zbraň i to, že jste ve dvou. Ke každé ikoně konkrétní způsob, jak ji zrušit.",
+      "tags": ["policie", "heat", "prevleky", "hledanost"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "table", "head": ["Ikona", "Co policie ví", "Jak ji zrušit"], "rows": [
+          ["Appearance / Identity", "váš obličej a popis", "maska nasazená před zločinem (po něm ji sundejte z dohledu), jiné doplňky (brýle, čepice), nový účes"],
+          ["Outfit / Clothing", "co máte na sobě", "převlékněte se – náhradní outfit mějte v kufru osobního auta, oblečení lze i ukrást v některých obchodech"],
+          ["Vehicle", "vaše auto", "vyměňte auto nebo ho přelakujte v Pay 'n' Spray (některá auta podle trackeru odmítne)"],
+          ["Weapon", "viditelnou zbraň", "schovejte ji – pistoli lze skrýt, dlouhé zbraně musíte zahodit nebo uložit do kufru"],
+          ["Partner / Couple", "že hledají dvojici", "rozdělte Jasona a Lucii"],
+          ["CCTV", "záznam z místní kamery", "zničte záznam přímo na místě"],
+          ["Cloud CCTV", "záznam uložený v cloudu", "zničit nejde, po čase se spustí alarm – na takových místech mějte masku od začátku"]
+        ]},
+        {"type": "p", "text": "Podezření budí i krev na oblečení a vybuchlé barvicí balíčky (dye packs) z peněz. Krev smyjete sprchou v safehouse."},
+        {"type": "tip", "text": "Nejrychlejší kombinace po loupeži: zmizet z dohledu, svléknout masku, převléknout se z kufru a odjet jiným autem. Tím zrušíte většinu ikon najednou."},
+        {"type": "warn", "text": "Smazáním ikon nezmizí Heat oblast. Dokud se nevychladí, policisté vás v ní poznají rychleji – raději ji na chvíli opusťte."}
+      ],
+      "sources": [
+        {"title": "GTABase – GTA 6 wanted level explained", "url": "https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide"},
+        {"title": "Red Bull – GTA 6 wanted and heat levels", "url": "https://www.redbull.com/gb-en/gta-6-wanted-heat-levels"},
+        {"title": "Dexerto – Wanted System explained", "url": "https://www.dexerto.com/wikis/gta-6/wanted-system-explained/"},
+        {"title": "Kotaku – 32 spoiler-free tips", "url": "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "criminal-profile",
+      "title": "Criminal Profile: od profesionála po Irredeemable",
+      "summary": "Kriminální profil sleduje, jak násilně hrajete. Pět stupňů, co je posouvá, co ovlivňují (Focus, kapitulace, konec hry) a proč se vyhnout nevratnému stavu.",
+      "tags": ["policie", "criminal-profile", "konec-hry", "focus"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Criminal Profile je obdoba systému cti z Red Dead Redemption 2. Jason a Lucia mají každý vlastní profil, ale když jsou spolu, ovlivňují se navzájem. Profil zobrazíte v menu Jason & Lucia (TOUCH-PAD / VIEW), rychle na HUDu podržením D-pad doprava."},
+        {"type": "table", "head": ["Stupeň", "Typické chování"], "rows": [
+          ["Professional", "čisté akce bez zbytečného násilí, ideálně potichu"],
+          ["Hardened", "síla úměrná situaci, zabíjí nepřátele, ale ne nevinné"],
+          ["Violent", "útočí na civilisty i policii, ignoruje nesmrtící možnosti"],
+          ["Psycho", "extrémní násilí, zabíjení civilistů, policistů i zvířat"],
+          ["Irredeemable", "konečný a nevratný stav po dlouhodobém nevybíravém násilí"]
+        ]},
+        {"type": "list", "items": [
+          "Směrem k Professional: vyhýbat se násilí, zůstat neodhalen, minimum ničení, zneškodňovat bez zabití (střelba do nesmrtelných míst).",
+          "Směrem k Violent/Psycho: zabíjení policistů, útoky na prchající nebo bezbranné civilisty, zabíjení domácích zvířat.",
+          "Bez vlivu: výhrůžky a sebeobrana.",
+          "Drobné plusy: pohlazení psa nebo kočky a vyhození odpadku do koše dávají body chování."
+        ]},
+        {"type": "table", "head": ["Co profil ovlivňuje", "Detail"], "rows": [
+          ["Doplňování Focusu", "Professional/Hardened za promyšlené a nesmrtící akce, Violent/Psycho za headshoty"],
+          ["Kapitulace", "s profilem Psycho se už nemůžete vzdát policii"],
+          ["Příběh a konec", "profil má vliv na průběh některých scén a na to, jaký konec uvidíte"]
+        ]},
+        {"type": "warn", "text": "Irredeemable je trvalý. Na hranici vás varuje prasklá ikona u profilu Psycho – to je poslední varování. Před masakrem nebo honbou za šesti hvězdami ručně uložte."}
+      ],
+      "sources": [
+        {"title": "GTABase – Criminal Profile explained", "url": "https://www.gtabase.com/articles/gta-6/gta-6-criminal-profile-explained-professional-to-psycho"},
+        {"title": "Insider Gaming – All criminal profiles explained", "url": "https://insider-gaming.com/all-criminal-profiles-explained-gta-6/"},
+        {"title": "Kotaku – 32 spoiler-free tips", "url": "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"},
+        {"title": "PC Gamer – How to reach 6 stars", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-six-stars/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "jak-setrast-policii",
+      "title": "Jak setřást policii: ověřené taktiky",
+      "summary": "Konkrétní postupy, jak se zbavit hvězd – od schování v zaparkovaném autě po střelbu na vrtulník. Co funguje a čemu se vyhnout.",
+      "tags": ["policie", "hledanost", "utek", "tipy"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "steps", "items": [
+          "Utečte dřív, než policie dorazí – ve stavu Cops Responding stačí zmizet z místa.",
+          "Zlomte přímou viditelnost: uličky, ploty, žebříky, nezamčené dveře, lesy a křoví. Přes kapotu auta přeskočíte tlačítkem X/A.",
+          "Schovejte se: šipka na mapě ukáže „hidden“ nebo „location known“. Ve stojícím autě se přikrčíte podržením Circle/B – funguje to i po naskočení do cizího zaparkovaného auta.",
+          "Zrušte ikony popisu: převlečení z kufru, jiné auto nebo přelakování, schovaná zbraň, rozdělení Jasona a Lucie.",
+          "Nechte hvězdy dobíhat (blikají) a opusťte prohledávanou oblast. Pak se Heat oblasti vyhýbejte, dokud nevychladne."
+        ]},
+        {"type": "list", "items": [
+          "Nad tři hvězdy je výhodnější opustit auto a pokračovat pěšky úzkými uličkami, kam vozy nevjedou.",
+          "Vrtulníky: střelbou je donutíte se stáhnout (míří se na zadní rotor).",
+          "Psovodi (K9) vás stopují vytrvale – s nimi je schovávání méně spolehlivé.",
+          "Místo zabíjení policistů střílejte do pneumatik, do vest nebo kryjte palbou – zabíjení zvyšuje odezvu i posouvá Criminal Profile k Violent.",
+          "Pay 'n' Spray je nejrychlejší způsob, jak v autě shodit sledování vozidla."
+        ]},
+        {"type": "warn", "text": "Policisté nejsou na minimapě. Bez Focusu (L3+R3 / LS+RS) snadno vběhnete přímo do hlídky."},
+        {"type": "tip", "text": "Pro trofej Hot Together musíte setřást 4 hvězdy s partnerem. Nejspolehlivější je ztratit je z dohledu, vyměnit auto a převléknout se z kufru."}
+      ],
+      "sources": [
+        {"title": "GTABase – GTA 6 wanted level explained", "url": "https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide"},
+        {"title": "Red Bull – GTA 6 wanted and heat levels", "url": "https://www.redbull.com/gb-en/gta-6-wanted-heat-levels"},
+        {"title": "Beebom – How to lose cops in GTA 6", "url": "https://beebom.com/gta-6-how-to-lose-cops-avoid-arrest/"},
+        {"title": "Metaforge – Pay 'n' Spray locations", "url": "https://metaforge.app/gta-6/gta-6-pay-n-spray-locations-how-to-lose-the-cops"},
+        {"title": "Insider Gaming – Fastest 6-star wanted level", "url": "https://insider-gaming.com/fastest-6-star-wanted-level-gta-6-escape"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "masky-a-prevleky",
+      "title": "Masky a převleky: jak zůstat neidentifikovaný",
+      "summary": "Kde vzít masku, kdy ji nasadit a jak využít kufr auta jako šatník. Převlek je v GTA VI nejrychlejší cesta, jak policii zmást.",
+      "tags": ["policie", "masky", "prevleky", "loupeze"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "list", "items": [
+          "Nejdostupnější maska je šátek (bandana) z Ammu-Nation.",
+          "Loupežné masky dostanete v misi Credit Check (Kapitola 3) – u Andrey v plánovací místnosti si vyberete jednu ze dvou sad.",
+          "Masku nasadíte přes inventář: podržte L1/LT, přepněte na Items (R1/RT) a zvolte masku v horním slotu."
+        ]},
+        {"type": "steps", "items": [
+          "Nasaďte masku ještě před vstupem na místo činu – nasazení až po záznamu kamerou nepomůže.",
+          "Po akci se dostaňte z dohledu a masku sundejte.",
+          "Převlékněte se do náhradního oblečení z kufru osobního vozidla.",
+          "Pokud policie zná i vaše auto, odjeďte jiným nebo ho přelakujte."
+        ]},
+        {"type": "tip", "text": "Do kufrů Jasonova i Luciina auta si uložte záložní oblečení a dlouhé zbraně. Převlečení je podle Kotaku jeden z nejrychlejších způsobů, jak policii ztratit."},
+        {"type": "warn", "text": "Maska sama hledanost nesmaže a nezaručí, že vás nepoznají – funguje hlavně v kombinaci s převlečením a jiným autem. Kamery s cloudovým záznamem nejde zničit, tam je maska od začátku jediná ochrana."}
+      ],
+      "sources": [
+        {"title": "GamerBlurb – Where to get a mask", "url": "https://gamerblurb.com/articles/gta-6-where-to-get-a-mask"},
+        {"title": "GTABase – GTA 6 wanted level explained", "url": "https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide"},
+        {"title": "Kotaku – 32 spoiler-free tips", "url": "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"},
+        {"title": "Beebom – How to lose cops in GTA 6", "url": "https://beebom.com/gta-6-how-to-lose-cops-avoid-arrest/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "sest-hvezd",
+      "title": "Šest hvězd: jak k nim dojít a proč z nich není úniku",
+      "summary": "Nejvyšší hledanost přivolá armádu a nedá se setřást. Jak se k ní nejrychleji dostat, co od ní čekat a co tím riskujete.",
+      "tags": ["policie", "sest-hvezd", "armada", "hledanost"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Na šesti hvězdách vás honí policie i armáda a hledanost ani Heat už nejde ztratit. Pronásledování skončí jedině zatčením nebo smrtí. Při pěti hvězdách už nasazují tank."},
+        {"type": "steps", "items": [
+          "Jeďte na Mile Zero Air Station (jih Leonida Keys).",
+          "Vniknete skokem přes hliněný val u plotu na jihovýchodě (nebo seskokem padákem).",
+          "Najděte řadu tanků Rhino v pravé dolní části základny a jeden ukradněte.",
+          "Ničte ostatní tanky a vozidla, dokud nenaskočí šestá hvězda."
+        ]},
+        {"type": "list", "items": [
+          "Krádež dopravního letadla na VCIA dává okamžitě 4 hvězdy.",
+          "Cheat Raise Wanted Level (po příběhu) dostane hledanost jen na 5 hvězd, ne na 6.",
+          "Přežít 6 minut se šesti hvězdami odemkne filtr Migraine (cheat po dohrání příběhu)."
+        ]},
+        {"type": "warn", "text": "Hromadné zabíjení policistů a vojáků výrazně posune Criminal Profile a může vést k nevratnému stavu Irredeemable, který ovlivní příběh. Před pokusem si ručně uložte hru, zvlášť pokud ještě nemáte dohraný příběh."}
+      ],
+      "sources": [
+        {"title": "PC Gamer – How to reach 6 stars", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-six-stars/"},
+        {"title": "Insider Gaming – Fastest 6-star wanted level", "url": "https://insider-gaming.com/fastest-6-star-wanted-level-gta-6-escape"},
+        {"title": "Red Bull – GTA 6 wanted and heat levels", "url": "https://www.redbull.com/gb-en/gta-6-wanted-heat-levels"},
+        {"title": "Red Bull – GTA 6 cheat codes", "url": "https://www.redbull.com/gb-en/gta-6-cheat-codes"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "busted-vs-wasted",
+      "title": "Busted vs. Wasted: o co přijdete po zatčení a smrti",
+      "summary": "Smrt i zatčení stojí hotovost v kapse a sebrané zbraně. Co si ponecháte, kde vlastní zbraně najdete a jak riziko snížit.",
+      "tags": ["policie", "smrt", "zatceni", "penize", "zacatecnik"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "table", "head": ["Co", "Ztratíte?"], "rows": [
+          ["hotovost u sebe", "ano, celou, plus malý poplatek přes BuckMe"],
+          ["peníze v bance", "ne, jsou v bezpečí"],
+          ["zbraně sebrané nepřátelům nebo ze země (neowned)", "ano, natrvalo"],
+          ["vlastní (owned) zbraně", "ne – vyzvednete je v kufru osobního auta nebo ve skříňce v Ammu-Nation"],
+          ["stash bagy s lupem", "nejspíš ano, i s obsahem (týká se i tašek v kufru, pokud po loupeži neutečete)"]
+        ]},
+        {"type": "steps", "items": [
+          "Před riskantní akcí uložte hotovost na účet přes ATM.",
+          "Sebrané zbraně, které chcete mít natrvalo, si ve vozidle přidejte do loadoutu.",
+          "Před otevřením skříňky v Ammu-Nation musíte zahodit neowned zbraně, jinak se neotevře."
+        ]},
+        {"type": "warn", "text": "Místo respawnu se ve zdrojích liší: předpremiérová zpráva (Vandal) uváděla nemocnici po smrti a policejní stanici po zatčení, recenzenti po vydání (The Nerd Stash, Metaforge) popisují respawn na bezpečném místě nedaleko místa smrti. Při misích se pokračuje od checkpointu."},
+        {"type": "tip", "text": "Auto zabavené policií vrátí aplikace Scooter Bros za poplatek. Předplatné Scooter Bros Premium (12 500 $) dává tři bezplatná použití za herní den."}
+      ],
+      "sources": [
+        {"title": "GTABase – GTA 6 wanted level explained", "url": "https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide"},
+        {"title": "Metaforge – What happens when you die in GTA 6", "url": "https://metaforge.app/gta-6/what-happens-when-you-die-gta-6"},
+        {"title": "The Nerd Stash – Death and arrest in GTA 6", "url": "https://thenerdstash.com/?p=889782"},
+        {"title": "Vandal – Penalizaciones al morir o ser arrestado", "url": "https://vandal.elespanol.com/noticia/2026270007/asi-te-penalizara-gta-6-si-te-arrestan-o-mueres-en-combate-adios-a-tus-armas-y-a-una-buena-suma-de-dinero/"},
+        {"title": "Kotaku – 32 spoiler-free tips", "url": "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "kradena-auta-trackery",
+      "title": "Kradená auta a trackery: proč vás policie najde i bez svědků",
+      "summary": "Standardní a pokročilé trackery rozhodují o tom, jestli vás policie vystopuje. Jak je poznat, jak s nimi jezdit a kdy je Pay 'n' Spray začne řešit.",
+      "tags": ["policie", "vozidla", "trackery", "kradeze-aut"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "table", "head": ["Tracker", "Co dělá", "Jak na něj"], "rows": [
+          ["Standardní", "nehlásí polohu, ale zakáže úpravy v mod shopu, dokud auto nezaregistrujete", "setřeste policii a auto zaregistrujte v Pay 'n' Spray (od Kapitoly 3 po setkání s Randym)"],
+          ["Pokročilý (červená ikona vlevo dole)", "posílá policii vaši polohu, když jedete pomalu", "držte vysokou rychlost (ideálně dálnice); zaregistrovat nebo prodat ho jde až po splnění Randyho seznamu a doručení '64 Declasse Mamba GT"]
+        ]},
+        {"type": "list", "items": [
+          "Před krádeží auto naskenujte aplikací WAiNK (podržte D-pad nahoru) – uvidíte typ trackeru i bezklíčové zapalování.",
+          "Některá auta mají vzdálený alarm, který po klonování klíče přivolá policii.",
+          "Pay 'n' Spray některá auta podle trackeru odmítne přelakovat.",
+          "Na začátku hry se aut s pokročilým trackerem raději vyhněte – jejich odstranění je drahé a odemkne se až později."
+        ]},
+        {"type": "tip", "text": "Slim Jim (Kapitola 2) otevře auto i kufr bez alarmu a Key Cloner (Kapitola 3) nastartuje bezklíčová auta. Tichý přístup znamená méně svědků, a tím i méně hvězd."}
+      ],
+      "sources": [
+        {"title": "Shacknews – How to disable vehicle trackers", "url": "https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6"},
+        {"title": "PC Gamer – How to clone keys", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-clone-keys/"},
+        {"title": "Kotaku – 32 spoiler-free tips", "url": "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"},
+        {"title": "Destructoid – How to get the Key Cloner", "url": "https://www.destructoid.com/how-to-get-the-key-cloner-and-steal-any-car-in-gta-6/"},
+        {"title": "GTABase – GTA 6 wanted level explained", "url": "https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide"}
+      ],
+      "updated": "2026-11-28"
+    }
+  ]
+}

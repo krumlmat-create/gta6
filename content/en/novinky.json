@@ -1,0 +1,233 @@
+{
+  "chapter": "novinky",
+  "articles": [
+    {
+      "id": "gta-vi-vyslo-zakladni-fakta",
+      "title": "GTA 6 is out: the key release facts",
+      "summary": "When it launched, what it runs on, how much it costs and what you needed to do before booting it up for the first time.",
+      "tags": ["vydani", "konzole", "zacatecnik"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Grand Theft Auto VI launched worldwide on November 19, 2026, exclusively on PlayStation 5 and Xbox Series X|S. Thanks to the time zone, New Zealand players could jump in on the evening of November 18. A PC version hasn't been announced yet."},
+        {"type": "table", "head": ["Item", "Status"], "rows": [
+          ["Release date", "November 19, 2026"],
+          ["Platforms", "PS5 (incl. PS5 Pro), Xbox Series X|S"],
+          ["Price (US)", "Standard $80, Ultimate $100"],
+          ["Metacritic score (critics)", "99"],
+          ["Online multiplayer", "Not available at launch"]
+        ]},
+        {"type": "warn", "text": "On PS5, system update 26.07-14.23.00 (released November 17) is required to launch the game. Pre-loading the game doesn't install it for you – check under Settings → System → System Software."},
+        {"type": "p", "text": "On launch day, PlayStation Network had several hours of trouble with sign-ins and online features, linked to the massive rush of players. Things had settled down by mid-morning."},
+        {"type": "tip", "text": "If the game throws an error the first time you launch it, start by making sure you have the latest console firmware and the latest game update (currently 01.002.002)."}
+      ],
+      "sources": [
+        {"title": "Rockstar Newswire – Grand Theft Auto VI Now Available", "url": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available"},
+        {"title": "FOX 5 NY – GTA VI pulls in estimated $1.84 billion by release day", "url": "https://www.fox5ny.com/news/gta-vi-pulls-estimated-1-84-billion-release-day-more-than-double-gta-vs-launch-record"},
+        {"title": "Beebom – GTA 6 Patch Notes and Updates Tracker", "url": "https://beebom.com/gta-6-patch-notes-updates-tracker/"},
+        {"title": "SDxCentral – PlayStation Network struggles with GTA VI launch traffic", "url": "https://www.sdxcentral.com/news/playstation-network-struggles-with-gta-vi-launch-traffic/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "prodeje-a-rekordy",
+      "title": "GTA 6 sales and records: $3.79 billion on day one",
+      "summary": "Official numbers from Take-Two and analyst estimates – what's confirmed and what's just an estimate.",
+      "tags": ["prodeje", "rekordy", "take-two"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "On November 20, publisher Take-Two announced that GTA 6 generated an estimated $3.79 billion in retail sales on its first day (through the end of November 19), based on company estimates. According to Take-Two, that's the biggest launch of any entertainment product in history, movies included. 32.5 million units had been sold before release."},
+        {"type": "table", "head": ["Metric", "Value", "Source"], "rows": [
+          ["Day-one revenue", "$3.79 billion", "Take-Two (official)"],
+          ["Sold before release", "32.5 million units", "Take-Two (official)"],
+          ["Sold in week one", "About 53 million units (estimate)", "Alinea Analytics"],
+          ["PS5 share of sales", "About 75%", "Sensor Tower, Alinea (estimate)"],
+          ["GTA V for comparison", "11.2 million units and $815.7 million in 24 hours (2013)", "Guinness / contemporary figures"]
+        ]},
+        {"type": "p", "text": "On November 27, analytics firm Alinea Analytics estimated first-week sales at roughly 53 million copies and $4.7 billion. Take-Two hasn't confirmed these figures, so treat them as an estimate. According to the same source, around 7 million players have already logged more than 50 hours."},
+        {"type": "tip", "text": "The $3.79 billion figure is the publisher's own estimate of retail sales, not a player count. Expect more official numbers in Take-Two's quarterly report."}
+      ],
+      "sources": [
+        {"title": "Take-Two – Grand Theft Auto VI Shatters Entertainment Box Office Records", "url": "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records"},
+        {"title": "Make Tech Easier – Alinea Analytics: GTA 6 53 million first week", "url": "https://maketecheasier.com/alinea-analytics-gta-6-53-million-first-week/"},
+        {"title": "FOX 5 NY – Sensor Tower odhady k vydání", "url": "https://www.fox5ny.com/news/gta-vi-pulls-estimated-1-84-billion-release-day-more-than-double-gta-vs-launch-record"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "aktualizace-01-002-002",
+      "title": "GTA 6 update 01.002.002: what the first post-launch patch fixes",
+      "summary": "Every GTA 6 update so far, plus the full list of fixes in the November 23 patch.",
+      "tags": ["patch", "aktualizace", "opravy"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "On November 23, 2026, Rockstar released the first post-launch update with official patch notes. The two previous updates (November 13 and 16) came out before release, and Rockstar didn't publish notes for them."},
+        {"type": "table", "head": ["Version", "Date", "Size PS5 / Xbox", "Notes"], "rows": [
+          ["01.002.000", "November 13, 2026", "About 1.07 GB / about 2.2 GB", "Pre-release, no notes"],
+          ["01.002.001", "November 16, 2026", "About 603 MB / about 1.6 GB", "Pre-release, no notes"],
+          ["01.002.002", "November 23, 2026", "About 604 MB / about 1.6 GB", "First official fixes"]
+        ]},
+        {"type": "list", "items": [
+          "Fixes for several crashes",
+          "Weather that stayed the same for long stretches should now cycle normally",
+          "Fix for broken autosaves",
+          "Phone calls that didn't trigger – including calls that advance the story or unlock missions",
+          "Being unable to shake a Wanted Level",
+          "The deadlift bar at the gym not working",
+          "Your partner not handing over a loot bag, so it couldn't be sold to a fence"
+        ]},
+        {"type": "tip", "text": "If a mission wouldn't unlock because a phone call never came, install the patch and load your last save – the call should trigger again."},
+        {"type": "warn", "text": "The update is rolling out gradually in waves, so not everyone will get it at the same time. You can check your game version in your console library (Game Info)."}
+      ],
+      "sources": [
+        {"title": "Beebom – GTA 6 Patch Notes and Updates Tracker", "url": "https://beebom.com/gta-6-patch-notes-updates-tracker/"},
+        {"title": "Complex – Rockstar Games Announces GTA VI Updates, Including a Fix for Weather Issue", "url": "https://www.complex.com/pop-culture/a/tracewilliamcowen/gta-vi-updates-announced"},
+        {"title": "Red Bull – GTA 6 updates patch notes", "url": "https://www.redbull.com/au-en/gta-6-updates-patch-notes"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "jak-neprijit-o-postup-ukladani",
+      "title": "How not to lose progress in GTA 6: saving explained",
+      "summary": "Autosave doesn't cover free roam. Here's how and when to save manually so hours of play don't vanish.",
+      "tags": ["ukladani", "zacatecnik", "chyby"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "GTA 6 autosaves mainly after you finish story missions and bigger side quests. Collectibles, car mods and random world events aren't reliably saved. Some players lost six hours or more after switching off their console. Patch 01.002.002 fixed a bug where autosave sometimes didn't trigger at all or disappeared, but the basic rule – it only saves after missions – still stands."},
+        {"type": "steps", "items": [
+          "Pause the game (Options on PS5, Menu on Xbox).",
+          "Go to the Game tab.",
+          "Select Save Game and pick a save slot."
+        ]},
+        {"type": "list", "items": [
+          "Save after every completed mission and before heading out to explore",
+          "Always save before turning off your console",
+          "Rotate at least two slots so you have a backup if one gets corrupted",
+          "When the save icon is spinning in the bottom right, don't quit until it's gone"
+        ]},
+        {"type": "warn", "text": "You can't save manually during a mission, combat, a chase, some cutscenes, or with any wanted level – even one star. Lose the cops first, then save."}
+      ],
+      "sources": [
+        {"title": "GIGA – Speichern in GTA 6: Wer diesen Fehler macht, kann etliche Stunden verlieren", "url": "https://www.giga.de/games/speichern-in-gta-6-wer-diesen-fehler-macht-kann-etliche-stunden-spielfortschritt-verlieren--01M7T3PNN14EX5ASCBY3K02JQM"},
+        {"title": "Beebom – GTA 6 Patch Notes and Updates Tracker", "url": "https://beebom.com/gta-6-patch-notes-updates-tracker/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "zname-chyby-a-obchvaty",
+      "title": "GTA 6 known bugs and workarounds",
+      "summary": "The problems players are still reporting after patch 01.002.002 – and what to do until the next fix arrives.",
+      "tags": ["chyby", "opravy", "tipy"],
+      "spoiler": false,
+      "status": "hlaseno",
+      "body": [
+        {"type": "p", "text": "Most of the serious bugs from the first few days (crashes, broken phone calls, being unable to shake the cops) were fixed in the November 23 patch. Some players are still reporting smaller issues, though. Rockstar hasn't officially acknowledged them yet."},
+        {"type": "table", "head": ["Issue", "What to try"], "rows": [
+          ["Weather gets 'stuck' again on PS5 (reported even after 01.002.002)", "Sleep at a safehouse or load a save – a time change usually gets the weather moving."],
+          ["Objects floating in midair after switching between Jason and Lucia", "Walk a bit further away and come back so the area reloads."],
+          ["Pedestrians walking into walls", "Leave the area – the game reloads it after a while."],
+          ["Clothing loads slowly after a cutscene or high-speed driving", "Wait a few seconds – the textures will pop in on their own."],
+          ["Mission didn't unlock because a phone call never came", "Install 01.002.002 and load your last save."]
+        ]},
+        {"type": "tip", "text": "At 30 frames per second, the picture can feel choppy. Turn on Game Mode on your TV, switch off motion smoothing and set your console to your TV's native resolution."},
+        {"type": "warn", "text": "Report bugs through Rockstar Support – the more reports, the sooner a fix makes it into the next patch."}
+      ],
+      "sources": [
+        {"title": "PlanetGTA6 – GTA 6 news (hlášení o chybě počasí po patchi)", "url": "https://www.planetgta6.com/en/news/"},
+        {"title": "OfZenAndComputing – GTA 6 Bugs Tracker", "url": "https://www.ofzenandcomputing.com/gta-6-bugs-tracker-all-bugs-weve-spotted-so-far/"},
+        {"title": "Beebom – GTA 6 Patch Notes and Updates Tracker", "url": "https://beebom.com/gta-6-patch-notes-updates-tracker/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "vykon-30-fps-ps5-pro",
+      "title": "GTA 6 performance: 30 fps on every console, PS5 Pro gets extras",
+      "summary": "The game's frame rate target, what the PS5 Pro adds, and why you shouldn't hold out for a 60 fps mode.",
+      "tags": ["vykon", "ps5-pro", "grafika"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Rockstar confirmed before launch that GTA 6 targets 30 frames per second on PS5 and Xbox Series X|S, with no 60 fps mode at launch. That goes for PS5 Pro too."},
+        {"type": "list", "items": [
+          "PS5 Pro also gets PSSR (PlayStation Spectral Super Resolution) upscaling",
+          "PS5 Pro is the only version with ray-traced shadows",
+          "Every other console has the same 30 fps target"
+        ]},
+        {"type": "tip", "text": "For a smoother feel, put your TV in Game Mode and turn off all picture 'enhancements' – it cuts controller latency."}
+      ],
+      "sources": [
+        {"title": "Insider Gaming – Rockstar confirms 30 FPS on console, PS5 Pro features", "url": "https://insider-gaming.com/rockstar-games-confirms-30-fps-on-console-all-ps5-pro-features/"},
+        {"title": "Beebom – GTA 6 Officially Targets 30 FPS on PS5 and Xbox", "url": "https://beebom.com/gta-6-officially-targets-30-fps-on-ps5-and-xbox-confirms-rockstar/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "gta-online-stav",
+      "title": "GTA 6 Online and multiplayer: where things stand",
+      "summary": "GTA 6 launched as a single-player game only. Here's what we know about an online mode and what's happening with GTA V's GTA Online.",
+      "tags": ["online", "multiplayer"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "GTA 6 launched without online multiplayer. Rockstar describes the game as a single-player experience and hasn't officially announced a date or window for an online mode."},
+        {"type": "p", "text": "Take-Two CEO Strauss Zelnick confirmed that the existing GTA Online (from GTA V) will continue to be supported after GTA 6's release and will stay on sale."},
+        {"type": "warn", "text": "'Unofficial multiplayer mods' and 'GTA 6 Online beta invites' are popping up online. Nothing like that exists on consoles – don't download anything from unverified links, and never hand over your PSN, Xbox or Rockstar account login to anyone."},
+        {"type": "tip", "text": "Any official online mode announcement will land on the Rockstar Newswire first – that's the place to watch."}
+      ],
+      "sources": [
+        {"title": "GGRecon – GTA 6 is single-player only at launch, with no online yet", "url": "https://www.ggrecon.com/articles/gta-6-single-player-no-online-at-launch/"},
+        {"title": "Wccftech – Zelnick on GTA Online and PC port", "url": "https://wccftech.com/gta-6-november-19-date-holds-take-two-beats-earnings-zelnick-pc-port/"},
+        {"title": "Rockstar Newswire", "url": "https://www.rockstargames.com/newswire"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "pc-verze-stav",
+      "title": "GTA 6 on PC: nothing announced yet",
+      "summary": "There's no PC version and no release date. Here's what Take-Two has said, and why you should steer clear of 'PC downloads'.",
+      "tags": ["pc", "platformy"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Rockstar lists only PS5 and Xbox Series X|S as GTA 6 platforms. As of November 28, 2026, a PC version hasn't been announced and has no date."},
+        {"type": "p", "text": "Take-Two CEO Strauss Zelnick has said repeatedly that PC is increasingly important to the company and that most of its big games eventually come to all platforms. He hasn't announced anything specific about a GTA 6 PC version, though. Previous games (GTA V, Red Dead Redemption 2) got their PC versions roughly a year or more later – but that's just historical precedent, not a promise."},
+        {"type": "warn", "text": "Any 'GTA 6 PC download', 'crack' or 'PC beta' is a scam and often contains malware. There is no official PC version."}
+      ],
+      "sources": [
+        {"title": "All Things How – GTA 6 PC release date", "url": "https://allthings.how/gta-6-pc-release-date/"},
+        {"title": "Wccftech – Zelnick stays coy on the inevitable PC port", "url": "https://wccftech.com/gta-6-november-19-date-holds-take-two-beats-earnings-zelnick-pc-port/"},
+        {"title": "Rockstar Newswire – Grand Theft Auto VI Now Available", "url": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "co-prijde-hudba-a-dalsi-obsah",
+      "title": "What's next for GTA 6: soundtrack, Original Score and more",
+      "summary": "The announced GTA 6 music releases, plus a rundown of what Rockstar has (and hasn't) confirmed so far.",
+      "tags": ["hudba", "obsah", "planovane"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "An album of the game's licensed tracks dropped right at launch, and on November 23 Rockstar surprise-released an expanded edition, GTA VI: The Album (Deluxe Edition)."},
+        {"type": "p", "text": "Grand Theft Auto VI: Original Score – the game's original music, composed by the duo Justice – is slated for December 11, 2026. It's coming digitally to streaming services and physically (2CD and two triple-vinyl variants). It features 30 tracks plus digital bonuses, around three hours of music in total."},
+        {"type": "table", "head": ["What", "Status"], "rows": [
+          ["GTA VI: The Album (Deluxe Edition)", "Released November 23, 2026"],
+          ["GTA VI: Original Score (Justice)", "Announced for December 11, 2026"],
+          ["Story DLC", "Not announced"],
+          ["Online mode", "Not announced"],
+          ["PC version", "Not announced"]
+        ]},
+        {"type": "tip", "text": "Rockstar doesn't announce game updates in advance – they usually drop without warning, and the notes appear on Rockstar Support."}
+      ],
+      "sources": [
+        {"title": "Game Rant – December 11 is suddenly an exciting day for GTA 6 players", "url": "https://gamerant.com/gta-6-original-score-release-december-11-2026"},
+        {"title": "Rockstar Newswire – Grand Theft Auto VI: The Album (Deluxe Edition)", "url": "https://www.rockstargames.com/newswire/article/178ok8411a55o5/grand-theft-auto-vi-the-album-deluxe-edition"},
+        {"title": "Complex – GTA VI updates announced", "url": "https://www.complex.com/pop-culture/a/tracewilliamcowen/gta-vi-updates-announced"}
+      ],
+      "updated": "2026-11-28"
+    }
+  ]
+}

@@ -1,0 +1,379 @@
+{
+  "chapter": "penize",
+  "articles": [
+    {
+      "id": "jak-funguji-penize",
+      "title": "How money works in GTA 6: cash, stash, BuckMe and Family Savings",
+      "summary": "Where to keep your money, what you lose when you die or get busted, and why you can't pay for everything out of pocket.",
+      "tags": ["penize", "zacatecnik", "buckme"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "table", "head": ["Where the money is", "Limit", "On death / arrest", "Notes"], "rows": [
+          ["Pocket cash", "$20,000 per character", "You lose all of it", "Stores only take cash for purchases up to about $1,000"],
+          ["Floor stash (Jason's bedroom)", "–", "Safe", "Chapter 1 only – doesn't carry over to the next chapter"],
+          ["BuckMe Checking", "Grows with the story", "A small fee is deducted", "Purchases over $1,000 go through BuckMe only"],
+          ["Family Savings", "Goals up to $2 million", "Can't be lost", "Can't be withdrawn or spent, but raises limits and gives discounts"]
+        ]},
+        {"type": "steps", "items": [
+          "You get your account in the mission Buck Me (Chapter 1): Fleeca in Key Lento turns you down for bad credit and points you to the BuckMe app ($100 bonus).",
+          "Cash can only be deposited at an ATM – the app doesn't let you transfer from your pocket.",
+          "ATM Finder in the BuckMe app shows the nearest ATM.",
+          "Keep moving some money into Family Savings – it raises your checking limit."
+        ]},
+        {"type": "warn", "text": "Once checking hits its limit, new payments (including car sales) sit as pending until you free up room or the story raises your limit. Rockstar confirms this on its support site."},
+        {"type": "list", "items": [
+          "Heist loot (drugs, jewelry, marked bills) isn't cash – you carry it in bags and have to sell it to a fence.",
+          "Mission payouts from Brian and Donnie often land in the mailbox at Jason's house.",
+          "Some missions (e.g. Afternoon Delight, Girl's Trip) pay straight into BuckMe.",
+          "The game sometimes holds back the story until you've earned a certain amount – by any method."
+        ]},
+        {"type": "tip", "text": "Before any risky job, hit an ATM and keep just a few hundred on you for small purchases."}
+      ],
+      "sources": [
+        {"title": "eGamers – GTA 6 BuckMe guide", "url": "https://egamers.io/gta-6-buckme-guide-how-family-savings-checking-limits-and-perks-work/"},
+        {"title": "GamesFuze – How to avoid losing money when you die", "url": "https://gamesfuze.com/guides/gta-6-how-to-avoid-losing-money-when-you-die/"},
+        {"title": "GTABase – How to make money in GTA 6", "url": "https://www.gtabase.com/articles/gta-6/how-to-make-money-in-gta-6-full-money-making-guide"},
+        {"title": "Rockstar Support – Cannot put any more money in my BuckMe account", "url": "https://support.rockstargames.com/articles/5hSbxodEFeNbU1wARy1p4X/cannot-put-any-more-money-in-my-buckme-account-in-grand-theft-auto-vi"},
+        {"title": "Stack Archive – GTA 6 Money Guide", "url": "https://stack-archive.com/blog/gta-6-money-guide-buckme-family-savings-2026/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "buckme-limity-family-savings",
+      "title": "GTA 6 BuckMe limits and Family Savings tiers",
+      "summary": "How much you need to save for a higher account limit and the discounts it gets you – especially 20% off garages.",
+      "tags": ["penize", "buckme", "sporeni"],
+      "spoiler": false,
+      "status": "hlaseno",
+      "body": [
+        {"type": "p", "text": "Family Savings is shared between both characters and you can never withdraw it. Hitting savings goals does get you a higher checking limit and discounts, though. Each character has their own checking account."},
+        {"type": "table", "head": ["Saved in Family Savings", "Checking limit", "Bonus"], "rows": [
+          ["$5,000", "$15,000", "–"],
+          ["$10,000", "$100,000", "20% off RydeMe"],
+          ["$100,000 (BuckMe Gold)", "$500,000", "20% off all garages"],
+          ["Start of Chapter 4 (BuckMe Premium)", "$2,000,000", "10% off liveries"]
+        ]},
+        {"type": "p", "text": "The top goal for the Save for the Future task is $2 million. The task stays open for the whole game."},
+        {"type": "tip", "text": "Before you start buying garages (around $196,000 in total), put $100,000 into Family Savings. The 20% discount saves you roughly $40,000."},
+        {"type": "warn", "text": "The exact tier amounts come from early playthroughs, and one source warns they may vary. What's confirmed is the principle: limits grow with the story and with your savings."}
+      ],
+      "sources": [
+        {"title": "eGamers – GTA 6 BuckMe guide", "url": "https://egamers.io/gta-6-buckme-guide-how-family-savings-checking-limits-and-perks-work/"},
+        {"title": "GTABase – GTA 6 Properties & Safehouses", "url": "https://gtabase.com/gta-6/properties/"},
+        {"title": "PowerPyx – GTA 6 money guide", "url": "https://www.powerpyx.com/?p=370489"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "penize-podle-kapitol",
+      "title": "Best ways to make money in GTA 6, chapter by chapter",
+      "summary": "What pays best in each chapter – from small-time robberies in the Keys to $200,000 bank vaults.",
+      "tags": ["penize", "pruvodce", "kapitoly"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "table", "head": ["Chapter", "Best method", "Payout", "Unlock"], "rows": [
+          ["1", "Don't grind – just side jobs, stores, gang operations, races", "Hundreds to a few thousand", "Cash is forfeited at the end of the chapter"],
+          ["2", "Selling cars to Moses", "About $1,000–5,000 per car", "Mission Moses (Port Gellhorn)"],
+          ["2", "Demolition Derby (Ambrosia Raceway)", "$3,800–6,300 per win", "At the raceway, repeatable"],
+          ["2", "Hunting for Bret (Lummox County, Jason only)", "Hundreds to thousands, boar $2,500", "Chapter 2"],
+          ["2–3", "Robbing criminals mid-crime", "$1,000–15,000", "Ongoing while exploring"],
+          ["3", "Jewelry stores", "$10,000–25,000", "Yasmani's Jewelry Jobs"],
+          ["3", "Randy's Wish List (18 supercars)", "$30,000+ per car", "Clonin' Keys, Makin' GS"],
+          ["3", "Pay 'n' Spray – cars with a Standard Tracker", "About $4,000 per car", "Chapter 3"],
+          ["4", "Pilot Pete – cocaine drops", "$10,000–20,000", "Introduced in Ch. 3, jobs from Ch. 4"],
+          ["4 / post-story", "Big bank vaults", "Up to $200,000–205,000", "That's Where The Money Is… (end of Ch. 4)"]
+        ]},
+        {"type": "p", "text": "At the end of Chapter 3 you also automatically get $120,000 from the story."},
+        {"type": "tip", "text": "Once the story is done, repeating vault jobs is the fastest money: roughly $100,000–200,000 for five minutes' work."},
+        {"type": "p", "text": "The $250,000 cheat only unlocks after you beat the story (on your phone: hold L1/LB and enter R1/RB, up, right, down, left, up, left, down, right). It disables trophies and saving for the rest of the session, though."}
+      ],
+      "sources": [
+        {"title": "PC Gamer – GTA 6: The fastest ways to make money", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"},
+        {"title": "Insider Gaming – GTA 6 money making", "url": "https://insider-gaming.com/gta-6-money-making/"},
+        {"title": "PowerPyx – GTA 6 money guide", "url": "https://www.powerpyx.com/?p=370489"},
+        {"title": "GamerFuzion – GTA 6 Money Guide", "url": "https://www.gamerfuzion.com/gta-6-money-guide-how-to-make-money-fast/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "penize-kapitola-1",
+      "title": "Money in GTA 6 Chapter 1: dos and don'ts",
+      "summary": "Why you shouldn't grind in the Leonida Keys, where to put your money before the chapter ends, and which one-time opportunities not to miss.",
+      "tags": ["penize", "kapitola-1", "zacatecnik"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "warn", "text": "The cash on you and the money in the floor stash don't carry over to Chapter 2. Grinding in Chapter 1 is a waste of time. Only what you send to BuckMe Family Savings carries over."},
+        {"type": "list", "items": [
+          "Shirley's Rum: at the liquor store, go around the left wall into the yard, take out the guards (they only have pistols) and talk to the parrot. It pays about $1,300, and according to other guides there's roughly the same again in the safe in the back room. The job disappears after Chapter 1.",
+          "Brian's lockup (code 7700): sells drugs, jewelry and marked bills; Brian pays later via the mailbox or stash.",
+          "Donnie (trailer): the second fence in the Keys, also via drop box.",
+          "Treasure diving for Kenton (after Island Dreams): the first wreck pays around $1,400; the spots are purple chests on the map.",
+          "Small store robberies, gang operations (yellow icon) and races."
+        ]},
+        {"type": "steps", "items": [
+          "Spend what you have – clothes, a long gun at Chuck's Tackle & Shot, gear.",
+          "Send the rest to Family Savings (it raises your account limits).",
+          "Save to a new slot before the mission Tourist Trap."
+        ]},
+        {"type": "tip", "text": "In Focus mode (L3 + R3), cash glows green – a quick way to find money around boat wrecks and on rooftops."}
+      ],
+      "sources": [
+        {"title": "outputlag – GTA 6 Beginner Tips", "url": "https://outputlag.com/guides/gta-6-beginner-tips/"},
+        {"title": "Game Checklists – GTA 6 Beginner Tips", "url": "https://game-checklists.com/gta6/guides/beginner-tips/"},
+        {"title": "PowerPyx – GTA 6 money guide", "url": "https://www.powerpyx.com/?p=370489"},
+        {"title": "PC Gamer – GTA 6 fence locations", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fence-locations/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "loupeze-prehled",
+      "title": "GTA 6 robberies: every type from stores to banks",
+      "summary": "All robbery tiers, what you need for each, how much they pay and how to stay off the police radar.",
+      "tags": ["penize", "loupeze", "pruvodce"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Every robbery is listed on the map under the Robberies tab. Hover over a target to see its security level and estimated take."},
+        {"type": "table", "head": ["Type", "Count", "Unlock", "Payout / notes"], "rows": [
+          ["Stick Ups (convenience stores, fast food, liquor stores)", "91", "From the start", "Small amounts, light police response"],
+          ["Gang Operations", "39", "From the start", "Safe cash + drugs to sell; heavy firefights"],
+          ["Pawn shops (Smash 'N' Grab)", "Part of 35", "After the mission Coffee Break (Ch. 2)", "Display cases + safe; clerks shoot back"],
+          ["Jewelry stores (Smash 'N' Grab)", "Part of 35", "Yasmani's Jewelry Jobs (Ch. 3)", "$10,000–25,000"],
+          ["Payday Loans", "7", "Credit Check (Ch. 3)", "Marked bills, Dye Pack Jammer required"],
+          ["Small banks", "14", "Credit Check (Ch. 3)", "Register + safe, marked bills"],
+          ["Big banks – vault", "8", "That's Where The Money Is… (Ch. 4)", "Up to ~$205,000, always 4 stars"],
+          ["Armored trucks", "–", "–", "A successful getaway = the A Classic Blitz Play trophy"],
+          ["ATMs (ripped out with a winch)", "–", "Roughly from Ch. 3, according to guides", "Marked bills, loud and slow"]
+        ]},
+        {"type": "list", "items": [
+          "Snap Gun (from the story): quietly opens back-door locks and small safes without tripping the alarm.",
+          "Dye Pack Jammer (mission Credit Check, Ch. 3): without it, marked bills from banks and Payday Loans explode once you get away from the building.",
+          "Safe codes change every time – find them on a guard, a sticky note or a monitor (Focus helps).",
+          "The alarm panel is usually a white box on the wall in the back room. Disable it before you start smashing display cases.",
+          "Cameras with a cloud icon upload footage to the cloud – you can't destroy that, so shoot them right away."
+        ]},
+        {"type": "tip", "text": "In stores, knock out the clerk instead of killing them – they won't call the cops and your Criminal Profile stays clean. Destroying the camera footage means the police can't identify you."},
+        {"type": "warn", "text": "You rip out an ATM with a winch-equipped vehicle (fit one at a tuning shop or steal a work truck), then drag it down the road until the cassettes fall out. It's loud, slow and the cops show up immediately – PC Gamer doesn't recommend it."}
+      ],
+      "sources": [
+        {"title": "AlcastHQ – GTA 6 Robberies", "url": "https://alcasthq.com/gta-6-robberies/"},
+        {"title": "GTABase – How to make money in GTA 6", "url": "https://www.gtabase.com/articles/gta-6/how-to-make-money-in-gta-6-full-money-making-guide"},
+        {"title": "VGC – How to make money in GTA 6", "url": "https://www.videogameschronicle.com/guide/how-to-make-money-in-gta-6/"},
+        {"title": "PC Gamer – GTA 6: The fastest ways to make money", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"},
+        {"title": "PPE.pl – Vytrhávání bankomatů v GTA 6", "url": "https://www.ppe.pl/poradniki/432031/gta-6-wyrywanie-i-okradanie-bankomatow-ze-sciany-pojazd-z-wyciagarka-dzwig-gdzie-jest.html"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "bankovni-trezory",
+      "title": "GTA 6 bank vault robberies: the best money in the game",
+      "summary": "How to unlock and pull off a vault job worth up to $205,000 – and how to repeat it safely after the story.",
+      "tags": ["penize", "loupeze", "endgame"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Vaults unlock through the optional mission That's Where The Money Is… (Wait at the Cafe) at the end of Chapter 4, before the final stretch of the story. It works as a tutorial."},
+        {"type": "steps", "items": [
+          "Find a security (armored) truck on the road, or buy a tip from Yasmani for $10,000 (you first need to rob 2 Payday Loans for him).",
+          "Follow the truck to the bank and get inside, or round the back into position, before it arrives.",
+          "Once the guard opens the vault, follow them in, grab the cash and smash the safety deposit boxes.",
+          "Get out before the vault locks again – you always get 4 stars.",
+          "Escape on a fast motorcycle, then switch vehicles so they don't recognize you."
+        ]},
+        {"type": "table", "head": ["Stat", "Value"], "rows": [
+          ["Number of big banks", "8"],
+          ["Payout", "Up to $200,000–205,000 per robbery"],
+          ["Wanted level", "Instant 4 stars"],
+          ["Post-story", "About $100,000–200,000 in ~5 minutes"],
+          ["Dropping off the loot", "At Yasmani's, or in a garage where he collects it"]
+        ]},
+        {"type": "tip", "text": "Before you start tailing the truck, plan your escape route and stash a second car a few blocks away."},
+        {"type": "warn", "text": "The mission unlocks right before the point where the story barrels toward the ending. If you want to farm before the finale, make a manual save first."}
+      ],
+      "sources": [
+        {"title": "PowerPyx – GTA 6 money guide", "url": "https://www.powerpyx.com/?p=370489"},
+        {"title": "Insider Gaming – GTA 6 money making", "url": "https://insider-gaming.com/gta-6-money-making/"},
+        {"title": "AlcastHQ – GTA 6 Robberies", "url": "https://alcasthq.com/gta-6-robberies/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "prodej-aut",
+      "title": "Selling and registering cars in GTA 6: Moses, Pay 'n' Spray and Randy",
+      "summary": "Who to sell stolen cars to based on tracker and price, how the cooldown works, and when it's worth registering a car.",
+      "tags": ["penize", "vozidla", "auta"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "table", "head": ["Buyer", "Where / unlock", "What they take", "Price"], "rows": [
+          ["Moses", "Watkins Auto Parts, Port Gellhorn; mission Moses (Ch. 2)", "Older, low-key cars WITHOUT a tracker", "About $1,000–5,000"],
+          ["Pay 'n' Spray", "Chapter 3", "Cars with a Standard Tracker", "About $4,000"],
+          ["Randy", "Balsero, Vice City; Clonin' Keys, Makin' GS (Ch. 3)", "18 supercars from the Wish List, in perfect condition", "$30,000+"]
+        ]},
+        {"type": "list", "items": [
+          "Scan the car with WAiNK before stealing it: you'll see the tracker, the sale price and the registration cost (usually several times the sale price).",
+          "Moses needs a break between sales (reportedly around 2 minutes; sleeping at a safehouse supposedly resets it).",
+          "He refuses cars stolen too close to his shop – steal them on the main road in Port Gellhorn.",
+          "Moses shows you where the cars he wants are parked. Randy marks parked supercars and sends more locations via the Reminders app.",
+          "Pay 'n' Spray can sell every car stored in your garage at once."
+        ]},
+        {"type": "p", "text": "Registration: register a car you want to keep at Moses (Ch. 2) or Pay 'n' Spray and store it in a garage. Lucia's first car is free. Real-world example: a Vapid Firebug Dominator sells for $6,950, while registering it costs $2,950."},
+        {"type": "warn", "text": "You can't register a car without a free garage space. You get your first garage in Port Gellhorn after the mission Daily Driver."}
+      ],
+      "sources": [
+        {"title": "PC Gamer – GTA 6: The fastest ways to make money", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"},
+        {"title": "Insider Gaming – GTA 6 money making", "url": "https://insider-gaming.com/gta-6-money-making/"},
+        {"title": "PowerPyx – GTA 6 money guide", "url": "https://www.powerpyx.com/?p=370489"},
+        {"title": "VGC – How to make money in GTA 6", "url": "https://www.videogameschronicle.com/guide/how-to-make-money-in-gta-6/"},
+        {"title": "GTA Boss – GTA 6 businesses", "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-businesses"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "paseraci-a-tasky",
+      "title": "GTA 6 fence locations and loot bags",
+      "summary": "Where to sell drugs, jewelry and marked bills, how many bags you can carry, and how not to lose your haul.",
+      "tags": ["penize", "paseraci", "loupeze"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "table", "head": ["Fence", "Where", "Unlock", "Payout"], "rows": [
+          ["Brian", "Key Lento (lockup, code 7700)", "Lab Fees (Ch. 1)", "Drop box, paid later"],
+          ["Donnie", "Key Lento (trailer)", "Clean Up After Donnie (Ch. 1)", "Drop box"],
+          ["Dunk", "Port Gellhorn", "Slam Dunk (Ch. 2)", "Drop box in his car's trunk"],
+          ["Tyrone", "La Perle, Vice City", "Here, Kitty Kitty (Ch. 3)", "Instantly at his apartment"],
+          ["Yasmani", "Little Cuba, Vice City", "Boobie Time (Ch. 3)", "Instantly at his store"]
+        ]},
+        {"type": "p", "text": "Each fence pays different rates for drugs, jewelry and marked bills. Hover over them on the map to see what they pay most for."},
+        {"type": "list", "items": [
+          "Loot goes into a bag automatically during a robbery. Each character can carry 2 bags – the second takes up a hand and limits your shooting.",
+          "Hand a bag to your partner by holding D-pad right.",
+          "A trunk holds 2–6 bags depending on the vehicle (none on a motorcycle).",
+          "Bags in your personal vehicle are safe unless the car gets destroyed or towed. In a garage they're always safe.",
+          "After two Payday Loans for Yasmani, you can leave goods in a garage for pickup – for a higher fee.",
+          "You can have your partner make the sale, but you'll get less."
+        ]},
+        {"type": "warn", "text": "If you die or get busted with a bag, you'll almost certainly lose it. The map shows whether it's still lying there."}
+      ],
+      "sources": [
+        {"title": "PC Gamer – GTA 6 fence locations", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fence-locations/"},
+        {"title": "Shacknews – How stash bags work in GTA 6", "url": "https://www.shacknews.com/article/151417/how-stash-bags-work-gta6"},
+        {"title": "outputlag – GTA 6 Beginner Tips", "url": "https://outputlag.com/guides/gta-6-beginner-tips/"},
+        {"title": "GTABase – How to make money in GTA 6", "url": "https://www.gtabase.com/articles/gta-6/how-to-make-money-in-gta-6-full-money-making-guide"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "vedlejsi-prijmy",
+      "title": "GTA 6 side income: derby, hunting, races and Pilot Pete",
+      "summary": "Cleaner, repeatable money-makers outside of robberies – what they pay and when they unlock.",
+      "tags": ["penize", "aktivity", "vedlejsi"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "list", "items": [
+          "Demolition Derby (Ambrosia Raceway): $3,800–6,300 per win, repeatable. Renting a car costs a few hundred. The oval track pays over $3,000.",
+          "Hunting for Bret (Lummox County, Ch. 2, Jason only): rewards scale as you progress, and legendary animals pay more. A boar fetched $2,500. Bret buys smaller trophies straight from your trunk if you park outside his building.",
+          "Races: 40 locations. You pay an entry fee and rental, but a win puts you in profit.",
+          "Pilot Pete (introduced in Ch. 3, regular jobs from Ch. 4): timed cocaine drops across Leonida for $10,000–20,000. An efficient route is everything.",
+          "Robbing criminals mid-crime (muggings, drug deals at the docks, fleeing thieves): $1,000–15,000, best in Ch. 2–3. Heads up – police attention shifts to you."
+        ]},
+        {"type": "tip", "text": "Derby and hunting are ideal in Chapter 2, before you have access to jewelry stores and Randy."}
+      ],
+      "sources": [
+        {"title": "PC Gamer – GTA 6: The fastest ways to make money", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"},
+        {"title": "GamerFuzion – GTA 6 Money Guide", "url": "https://www.gamerfuzion.com/gta-6-money-guide-how-to-make-money-fast/"},
+        {"title": "Insider Gaming – GTA 6 money making", "url": "https://insider-gaming.com/gta-6-money-making/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "garaze-a-nemovitosti",
+      "title": "GTA 6 businesses and properties: what you can buy (spoiler: just garages)",
+      "summary": "GTA 6's story mode has no buyable businesses with passive income. Here's the list of garages, their prices and the free ones.",
+      "tags": ["penize", "nemovitosti", "garaze"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Unlike GTA Online, you can't buy any passive-income business, house or apartment here. Safehouses come from the story. The only property for sale is garages in the Vice City Real Estate app (from the mission Daily Driver, Ch. 2)."},
+        {"type": "table", "head": ["Garage", "Area", "Price"], "rows": [
+          ["Mitchell Auto Center", "Kelly County", "$5,000"],
+          ["Persistence Road Garage", "Belville", "$9,500"],
+          ["7th Avenue Garage", "Salton", "$15,000"],
+          ["Store n' Bolt", "Ambrosia", "$16,800"],
+          ["Wyatt Motors", "Allied Crystal", "$27,000"],
+          ["Vela Rota Drive Garage", "Capri", "$30,000"],
+          ["Bonita Court Garage", "Vice Beach", "$42,500"],
+          ["Atlantic Court Garage", "Ocean Beach", "$50,000"]
+        ]},
+        {"type": "list", "items": [
+          "All 8 together cost around $196,000 and unlock the Little Boxes trophy.",
+          "With BuckMe Gold ($100,000 in Family Savings) you get 20% off garages.",
+          "Free from the story: Port Gellhorn Station (Daily Driver), Thompson Court (Company Cars), Del Rio Boulevard in La Perle (code 92665 from Vanessa's laptop, Ch. 3), Domestic Timbers (Randy's storyline), Southside Storage (for all five 1010 murals).",
+          "Editions: Paradise Garage (Ultimate), Shore Court (pre-order), Crosstown (active GTA+, from Ch. 3).",
+          "Each garage space = one registered car."
+        ]},
+        {"type": "tip", "text": "Income without businesses: sell loot to fences, plus stolen cars and collectibles (e.g. cards) at pawn shops."}
+      ],
+      "sources": [
+        {"title": "GTABase – GTA 6 Properties & Safehouses", "url": "https://gtabase.com/gta-6/properties/"},
+        {"title": "GTA Boss – GTA 6 businesses", "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-businesses"},
+        {"title": "GTABase – How to make money in GTA 6", "url": "https://www.gtabase.com/articles/gta-6/how-to-make-money-in-gta-6-full-money-making-guide"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "pribehove-heisty",
+      "title": "GTA 6 story heists: every setup mission",
+      "summary": "The two big heists waiting for you in the story, which chapter they're in, and the setup missions that lead up to them.",
+      "tags": ["heisty", "pribeh", "mise"],
+      "spoiler": true,
+      "status": "hlaseno",
+      "body": [
+        {"type": "warn", "text": "Spoilers: mission names and heist targets in Chapters 3 and 4."},
+        {"type": "table", "head": ["Heist", "Chapter", "Setup missions", "Finale"], "rows": [
+          ["The Cartel Heist – Sinfrontera National Bank", "3", "Sinfrontera National Bank → Security Expert → Heist Planning → Safe Word (Lucia learns to crack a safe) → Hidden Charges (explosives)", "The Cartel Heist"],
+          ["Airport Heist – VCIA", "4", "Too Much Baggage → Fully Catered (stealing a catering truck) → Heist Plans in Place", "VCIA Takedown, then Tie Up Loose Ends"]
+        ]},
+        {"type": "p", "text": "You pull off both heists as Jason and Lucia with Raul Bautista's crew. Outside of them, you have repeatable robberies (banks, jewelry stores, vaults) that are independent of the story and serve as your main source of money."},
+        {"type": "tip", "text": "Save to a separate slot before each heist's finale – missions can't be replayed."}
+      ],
+      "sources": [
+        {"title": "GTABase – GTA 6 heists explained", "url": "https://www.gtabase.com/articles/gta-6/gta-6-heists-explained-every-big-score-confirmed-so-far"},
+        {"title": "GamerFuzion – GTA 6 How to Save", "url": "https://www.gamerfuzion.com/gta-6-how-to-save-manual-save-slots-mission-replay/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "co-se-nevyplati",
+      "title": "GTA 6 money methods that aren't worth it",
+      "summary": "Money-making methods that players and guides call weak or risky – and what to do instead.",
+      "tags": ["penize", "tipy", "chyby"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "table", "head": ["Method", "Why not", "Do this instead"], "rows": [
+          ["Grinding in Chapter 1", "Cash and stash are forfeited at the end of the chapter", "Spend it, put the rest in Family Savings"],
+          ["Mugging people on the street", "A few hundred at most", "Stick Ups in stores"],
+          ["Car trunks and rooftop boxes", "Mostly pocket change", "Only grab them in passing"],
+          ["Treasure diving / boat wrecks", "Slow, sometimes just a few drugs", "Derby or selling cars"],
+          ["Ripping out ATMs", "Loud, slow, fast police response", "Payday Loans with the Dye Pack Jammer"],
+          ["Moses as your main income", "Low prices and a cooldown", "Randy's Wish List from Ch. 3"],
+          ["The $250,000 cheat", "Disables trophies and saving for the rest of the session", "Vault jobs after the story"]
+        ]},
+        {"type": "warn", "text": "Carrying a big wad of cash into a risky job is the most common way to lose money. Always hit an ATM before a robbery."},
+        {"type": "p", "text": "Gang operations and pawn shops pay decently, but expect a heavy firefight – if you're keeping a Professional profile, you'll need stealth and takedowns."}
+      ],
+      "sources": [
+        {"title": "PC Gamer – GTA 6: The fastest ways to make money", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"},
+        {"title": "Insider Gaming – GTA 6 money making", "url": "https://insider-gaming.com/gta-6-money-making/"},
+        {"title": "PowerPyx – GTA 6 money guide", "url": "https://www.powerpyx.com/?p=370489"},
+        {"title": "GamerFuzion – GTA 6 Money Guide", "url": "https://www.gamerfuzion.com/gta-6-money-guide-how-to-make-money-fast/"}
+      ],
+      "updated": "2026-11-28"
+    }
+  ]
+}

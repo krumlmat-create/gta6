@@ -1,0 +1,619 @@
+{
+  "chapter": "policie",
+  "articles": [
+    {
+      "id": "jak-funguje-hledanost",
+      "title": "GTA 6 wanted level explained: stars, statuses, and Heat",
+      "summary": "GTA 6 has six stars, the cops only respond to reported crimes, and they don't show up on the minimap. What each star status means and why the police \"don't forget.\"",
+      "tags": [
+        "policie",
+        "hledanost",
+        "zacatecnik",
+        "heat"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "p",
+          "text": "The wanted level goes up to six stars (GTA V had five). It climbs the longer a chase lasts and the more violence and destruction you cause. The big change: the police only step in if someone saw and reported the crime, a camera caught it, or an alarm went off. Get away undetected and you won't get any stars."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Status",
+            "What it means"
+          ],
+          "rows": [
+            [
+              "Cops Responding",
+              "the crime has been reported and the police are on their way – leave quickly and you can avoid them entirely"
+            ],
+            [
+              "Suspect Unknown (empty stars)",
+              "the police know about the incident but not who you are"
+            ],
+            [
+              "In Pursuit",
+              "the police can see you and know who you are"
+            ],
+            [
+              "Visual Lost (flashing stars)",
+              "they've lost sight of you but are searching the area; leave it unseen and the wanted level disappears"
+            ],
+            [
+              "Heat",
+              "after you shake them, a marked zone stays around your last known location where the police keep patrolling"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Icons below the stars show what the police know about you (face, clothing, weapon, vehicle, partner, cameras). Rockstar North (Rob Nelson) confirmed the police are meant to have a \"more persistent memory\": if you show up in a Heat zone in the same car or outfit, you can be recognized again even after the stars are gone."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Cops aren't shown on the minimap – they only appear in Focus mode (L3+R3 / LS+RS), even through walls.",
+            "Relying on dodging patrols' \"vision cones\" like in the old days no longer works.",
+            "Returning to the scene of the crime or committing another crime in a Heat zone brings the wanted level back."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "At one star, you can often talk your way out: don't draw a weapon, hold the left trigger to target the officer, and choose the option to defuse the situation. It doesn't always work."
+        }
+      ],
+      "sources": [
+        {
+          "title": "GTABase – GTA 6 wanted level explained",
+          "url": "https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide"
+        },
+        {
+          "title": "Dexerto – Wanted System explained",
+          "url": "https://www.dexerto.com/wikis/gta-6/wanted-system-explained/"
+        },
+        {
+          "title": "GamesRadar+ – Rockstar boss on GTA 6 police",
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-boss-says-gta-6s-police-can-be-harder-to-shake-off-than-before-but-its-fun-because-it-forces-you-to-think-more/"
+        },
+        {
+          "title": "Kotaku – 32 spoiler-free tips",
+          "url": "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "co-o-vas-policie-vi",
+      "title": "What the cops know about you in GTA 6: description icons and how to clear them",
+      "summary": "The police remember your face, outfit, car, weapon, and even that you're a duo. Here's exactly how to clear each icon.",
+      "tags": [
+        "policie",
+        "heat",
+        "prevleky",
+        "hledanost"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "table",
+          "head": [
+            "Icon",
+            "What the police know",
+            "How to clear it"
+          ],
+          "rows": [
+            [
+              "Appearance / Identity",
+              "your face and description",
+              "a mask put on before the crime (take it off out of sight afterward), different accessories (glasses, hat), a new haircut"
+            ],
+            [
+              "Outfit / Clothing",
+              "what you're wearing",
+              "change clothes – keep a spare outfit in the trunk of your personal car; you can also steal clothes from some stores"
+            ],
+            [
+              "Vehicle",
+              "your car",
+              "swap cars or respray it at Pay 'n' Spray (it will refuse some cars depending on the tracker)"
+            ],
+            [
+              "Weapon",
+              "a visible weapon",
+              "put it away – pistols can be concealed, long guns have to be dropped or stowed in the trunk"
+            ],
+            [
+              "Partner / Couple",
+              "that they're looking for a pair",
+              "split up Jason and Lucia"
+            ],
+            [
+              "CCTV",
+              "footage from a local camera",
+              "destroy the footage on-site"
+            ],
+            [
+              "Cloud CCTV",
+              "footage stored in the cloud",
+              "can't be destroyed, and an alarm goes off after a while – wear a mask from the start at places like these"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Blood on your clothes and exploded dye packs from cash also raise suspicion. A shower at a safehouse washes the blood off."
+        },
+        {
+          "type": "tip",
+          "text": "The fastest combo after a heist: get out of sight, ditch the mask, change into the outfit from your trunk, and drive off in a different car. That clears most icons in one go."
+        },
+        {
+          "type": "warn",
+          "text": "Clearing the icons doesn't remove the Heat zone. Until it cools down, cops there will recognize you faster – better to leave it for a while."
+        }
+      ],
+      "sources": [
+        {
+          "title": "GTABase – GTA 6 wanted level explained",
+          "url": "https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide"
+        },
+        {
+          "title": "Red Bull – GTA 6 wanted and heat levels",
+          "url": "https://www.redbull.com/gb-en/gta-6-wanted-heat-levels"
+        },
+        {
+          "title": "Dexerto – Wanted System explained",
+          "url": "https://www.dexerto.com/wikis/gta-6/wanted-system-explained/"
+        },
+        {
+          "title": "Kotaku – 32 spoiler-free tips",
+          "url": "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "criminal-profile",
+      "title": "GTA 6 Criminal Profile explained: from Professional to Irredeemable",
+      "summary": "The Criminal Profile tracks how violently you play. The five tiers, what moves the needle, what they affect (Focus, surrendering, the ending), and why you should avoid the point of no return.",
+      "tags": [
+        "policie",
+        "criminal-profile",
+        "konec-hry",
+        "focus"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "p",
+          "text": "The Criminal Profile is the game's equivalent of the honor system in Red Dead Redemption 2. Jason and Lucia each have their own profile, but when they're together, they affect each other. You can view your profile in the Jason & Lucia menu (TOUCH-PAD / VIEW), or check it quickly on the HUD by holding right on the D-pad."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Tier",
+            "Typical behavior"
+          ],
+          "rows": [
+            [
+              "Professional",
+              "clean jobs with no needless violence, ideally done quietly"
+            ],
+            [
+              "Hardened",
+              "force proportional to the situation; kills enemies, but not innocents"
+            ],
+            [
+              "Violent",
+              "attacks civilians and police, ignores non-lethal options"
+            ],
+            [
+              "Psycho",
+              "extreme violence, killing civilians, cops, and animals"
+            ],
+            [
+              "Irredeemable",
+              "the final, irreversible state after prolonged indiscriminate violence"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Toward Professional: avoid violence, stay undetected, keep destruction to a minimum, take people down without killing them (shoot non-lethal areas).",
+            "Toward Violent/Psycho: killing cops, attacking fleeing or defenseless civilians, killing pets.",
+            "No effect: threats and self-defense.",
+            "Small bonuses: petting a dog or cat and throwing trash in a bin earn behavior points."
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "What the profile affects",
+            "Details"
+          ],
+          "rows": [
+            [
+              "Focus refill",
+              "Professional/Hardened for calculated and non-lethal actions, Violent/Psycho for headshots"
+            ],
+            [
+              "Surrendering",
+              "with a Psycho profile, you can no longer surrender to the police"
+            ],
+            [
+              "Story and ending",
+              "the profile affects how some scenes play out and which ending you see"
+            ]
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "Irredeemable is permanent. When you're on the edge, a cracked icon next to the Psycho profile warns you – that's your final warning. Save manually before a rampage or a six-star chase."
+        }
+      ],
+      "sources": [
+        {
+          "title": "GTABase – Criminal Profile explained",
+          "url": "https://www.gtabase.com/articles/gta-6/gta-6-criminal-profile-explained-professional-to-psycho"
+        },
+        {
+          "title": "Insider Gaming – All criminal profiles explained",
+          "url": "https://insider-gaming.com/all-criminal-profiles-explained-gta-6/"
+        },
+        {
+          "title": "Kotaku – 32 spoiler-free tips",
+          "url": "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
+        },
+        {
+          "title": "PC Gamer – How to reach 6 stars",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-six-stars/"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "jak-setrast-policii",
+      "title": "How to lose the cops in GTA 6: proven tactics",
+      "summary": "Step-by-step ways to shed your stars – from hiding in a parked car to shooting at the helicopter. What works and what to avoid.",
+      "tags": [
+        "policie",
+        "hledanost",
+        "utek",
+        "tipy"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "steps",
+          "items": [
+            "Get away before the police arrive – in the Cops Responding state, all you need to do is leave the scene.",
+            "Break line of sight: alleys, fences, ladders, unlocked doors, woods, and bushes. Vault over a car hood with X/A.",
+            "Hide: the arrow on the map shows \"hidden\" or \"location known.\" In a stationary car, hold Circle/B to duck – it even works after jumping into someone else's parked car.",
+            "Clear your description icons: change from your trunk, switch cars or respray, put your weapon away, split up Jason and Lucia.",
+            "Let the stars run down (they flash) and leave the search area. Then stay out of the Heat zone until it cools off."
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Above three stars, it's better to ditch the car and continue on foot through narrow alleys that vehicles can't get into.",
+            "Helicopters: shoot at them to force them to back off (aim for the tail rotor).",
+            "K9 units track you relentlessly – hiding is less reliable with them around.",
+            "Instead of killing cops, shoot tires or vests, or lay down suppressing fire – killing ramps up the response and pushes your Criminal Profile toward Violent.",
+            "Pay 'n' Spray is the fastest way to shake vehicle tracking while in a car."
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "Cops aren't on the minimap. Without Focus (L3+R3 / LS+RS), it's easy to run straight into a patrol."
+        },
+        {
+          "type": "tip",
+          "text": "For the Hot Together trophy, you have to shake 4 stars with your partner. The most reliable method is breaking line of sight, swapping cars, and changing from your trunk."
+        }
+      ],
+      "sources": [
+        {
+          "title": "GTABase – GTA 6 wanted level explained",
+          "url": "https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide"
+        },
+        {
+          "title": "Red Bull – GTA 6 wanted and heat levels",
+          "url": "https://www.redbull.com/gb-en/gta-6-wanted-heat-levels"
+        },
+        {
+          "title": "Beebom – How to lose cops in GTA 6",
+          "url": "https://beebom.com/gta-6-how-to-lose-cops-avoid-arrest/"
+        },
+        {
+          "title": "Metaforge – Pay 'n' Spray locations",
+          "url": "https://metaforge.app/gta-6/gta-6-pay-n-spray-locations-how-to-lose-the-cops"
+        },
+        {
+          "title": "Insider Gaming – Fastest 6-star wanted level",
+          "url": "https://insider-gaming.com/fastest-6-star-wanted-level-gta-6-escape"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "masky-a-prevleky",
+      "title": "Masks and disguises in GTA 6: how to stay unidentified",
+      "summary": "Where to get a mask, when to put it on, and how to use your car's trunk as a wardrobe. In GTA 6, a disguise is the fastest way to throw off the cops.",
+      "tags": [
+        "policie",
+        "masky",
+        "prevleky",
+        "loupeze"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "list",
+          "items": [
+            "The easiest mask to get is a bandana from Ammu-Nation.",
+            "You get heist masks in the mission Credit Check (Chapter 3) – pick one of two sets from Andrea in the planning room.",
+            "To put on a mask, go through your inventory: hold L1/LT, switch to Items (R1/RT), and select the mask in the top slot."
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Put the mask on before you enter the scene – putting it on after a camera has caught you won't help.",
+            "After the job, get out of sight and take the mask off.",
+            "Change into the spare outfit from your personal vehicle's trunk.",
+            "If the police also know your car, leave in a different one or respray it."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Stash backup outfits and long guns in the trunks of both Jason's and Lucia's cars. According to Kotaku, changing clothes is one of the fastest ways to lose the cops."
+        },
+        {
+          "type": "warn",
+          "text": "A mask alone won't clear your wanted level or guarantee you won't be recognized – it works best combined with a change of clothes and a different car. Cloud-recording cameras can't be destroyed, so wearing a mask from the start is your only protection there."
+        }
+      ],
+      "sources": [
+        {
+          "title": "GamerBlurb – Where to get a mask",
+          "url": "https://gamerblurb.com/articles/gta-6-where-to-get-a-mask"
+        },
+        {
+          "title": "GTABase – GTA 6 wanted level explained",
+          "url": "https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide"
+        },
+        {
+          "title": "Kotaku – 32 spoiler-free tips",
+          "url": "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
+        },
+        {
+          "title": "Beebom – How to lose cops in GTA 6",
+          "url": "https://beebom.com/gta-6-how-to-lose-cops-avoid-arrest/"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "sest-hvezd",
+      "title": "Six stars in GTA 6: how to get there and why there's no escape",
+      "summary": "The highest wanted level calls in the military and can't be shaken. The fastest way to reach it, what to expect, and what you're risking.",
+      "tags": [
+        "policie",
+        "sest-hvezd",
+        "armada",
+        "hledanost"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "p",
+          "text": "At six stars, both the police and the military are after you, and you can no longer lose the wanted level or the Heat. The chase only ends with your arrest or death. At five stars, they already deploy a tank."
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Head to Mile Zero Air Station (southern Leonida Keys).",
+            "Get in by jumping the dirt mound by the southeast fence (or by parachuting in).",
+            "Find the row of Rhino tanks in the lower-right part of the base and steal one.",
+            "Destroy the other tanks and vehicles until the sixth star kicks in."
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Stealing an airliner at VCIA gets you 4 stars instantly.",
+            "The Raise Wanted Level cheat (post-story) only takes you to 5 stars, not 6.",
+            "Surviving 6 minutes at six stars unlocks the Migraine filter (a cheat available after beating the story)."
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "Mass-killing cops and soldiers pushes your Criminal Profile hard and can lead to the irreversible Irredeemable state, which affects the story. Save manually before you try this, especially if you haven't finished the story yet."
+        }
+      ],
+      "sources": [
+        {
+          "title": "PC Gamer – How to reach 6 stars",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-six-stars/"
+        },
+        {
+          "title": "Insider Gaming – Fastest 6-star wanted level",
+          "url": "https://insider-gaming.com/fastest-6-star-wanted-level-gta-6-escape"
+        },
+        {
+          "title": "Red Bull – GTA 6 wanted and heat levels",
+          "url": "https://www.redbull.com/gb-en/gta-6-wanted-heat-levels"
+        },
+        {
+          "title": "Red Bull – GTA 6 cheat codes",
+          "url": "https://www.redbull.com/gb-en/gta-6-cheat-codes"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "busted-vs-wasted",
+      "title": "Busted vs. Wasted in GTA 6: what you lose when you're arrested or killed",
+      "summary": "Both death and arrest cost you the cash in your pocket and any weapons you've picked up. What you keep, where to find your own weapons, and how to reduce the risk.",
+      "tags": [
+        "policie",
+        "smrt",
+        "zatceni",
+        "penize",
+        "zacatecnik"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "table",
+          "head": [
+            "What",
+            "Do you lose it?"
+          ],
+          "rows": [
+            [
+              "cash on hand",
+              "yes, all of it, plus a small fee via BuckMe"
+            ],
+            [
+              "money in the bank",
+              "no, it's safe"
+            ],
+            [
+              "weapons taken from enemies or picked up off the ground (non-owned)",
+              "yes, permanently"
+            ],
+            [
+              "your own (owned) weapons",
+              "no – pick them up from your personal car's trunk or the locker at Ammu-Nation"
+            ],
+            [
+              "stash bags with loot",
+              "most likely yes, contents included (this also applies to bags in your trunk if you don't escape after a heist)"
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Before a risky job, deposit your cash into your account at an ATM.",
+            "Add any picked-up weapons you want to keep permanently to your loadout at your vehicle.",
+            "Before opening the locker at Ammu-Nation, you have to drop any non-owned weapons, or it won't open."
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "Sources differ on where you respawn: a pre-release report (Vandal) said the hospital after death and the police station after arrest, while post-launch reviewers (The Nerd Stash, Metaforge) describe respawning at a safe spot near where you died. During missions, you continue from a checkpoint."
+        },
+        {
+          "type": "tip",
+          "text": "The Scooter Bros app will return a car impounded by the police for a fee. A Scooter Bros Premium subscription ($12,500) gives you three free uses per in-game day."
+        }
+      ],
+      "sources": [
+        {
+          "title": "GTABase – GTA 6 wanted level explained",
+          "url": "https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide"
+        },
+        {
+          "title": "Metaforge – What happens when you die in GTA 6",
+          "url": "https://metaforge.app/gta-6/what-happens-when-you-die-gta-6"
+        },
+        {
+          "title": "The Nerd Stash – Death and arrest in GTA 6",
+          "url": "https://thenerdstash.com/?p=889782"
+        },
+        {
+          "title": "Vandal – Penalizaciones al morir o ser arrestado",
+          "url": "https://vandal.elespanol.com/noticia/2026270007/asi-te-penalizara-gta-6-si-te-arrestan-o-mueres-en-combate-adios-a-tus-armas-y-a-una-buena-suma-de-dinero/"
+        },
+        {
+          "title": "Kotaku – 32 spoiler-free tips",
+          "url": "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "kradena-auta-trackery",
+      "title": "Stolen cars and trackers in GTA 6: why the cops find you even without witnesses",
+      "summary": "Standard and advanced trackers decide whether the police can track you down. How to spot them, how to drive with them, and when Pay 'n' Spray will deal with them.",
+      "tags": [
+        "policie",
+        "vozidla",
+        "trackery",
+        "kradeze-aut"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "table",
+          "head": [
+            "Tracker",
+            "What it does",
+            "How to handle it"
+          ],
+          "rows": [
+            [
+              "Standard",
+              "doesn't report your location, but blocks mod shop upgrades until you register the car",
+              "lose the cops and register the car at Pay 'n' Spray (from Chapter 3, after meeting Randy)"
+            ],
+            [
+              "Advanced (red icon, bottom left)",
+              "sends your location to the police when you drive slowly",
+              "keep your speed up (highways are ideal); you can only register or sell it after completing Randy's list and delivering the '64 Declasse Mamba GT"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Before stealing a car, scan it with the WAiNK app (hold up on the D-pad) – you'll see the tracker type and whether it has keyless ignition.",
+            "Some cars have a remote alarm that calls the police after you clone the key.",
+            "Pay 'n' Spray will refuse to respray some cars depending on the tracker.",
+            "Early in the game, it's best to avoid cars with advanced trackers – removing them is expensive and only unlocks later."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "The Slim Jim (Chapter 2) opens a car and its trunk without triggering the alarm, and the Key Cloner (Chapter 3) starts keyless cars. A quiet approach means fewer witnesses, and therefore fewer stars."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Shacknews – How to disable vehicle trackers",
+          "url": "https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6"
+        },
+        {
+          "title": "PC Gamer – How to clone keys",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-clone-keys/"
+        },
+        {
+          "title": "Kotaku – 32 spoiler-free tips",
+          "url": "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
+        },
+        {
+          "title": "Destructoid – How to get the Key Cloner",
+          "url": "https://www.destructoid.com/how-to-get-the-key-cloner-and-steal-any-car-in-gta-6/"
+        },
+        {
+          "title": "GTABase – GTA 6 wanted level explained",
+          "url": "https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide"
+        }
+      ],
+      "updated": "2026-11-28"
+    }
+  ]
+}

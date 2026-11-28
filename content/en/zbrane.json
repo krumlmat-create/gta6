@@ -1,0 +1,208 @@
+{
+  "chapter": "zbrane",
+  "articles": [
+    {
+      "id": "nejlepsi-zbrane-podle-faze",
+      "title": "Best weapons in GTA 6 by game stage and what to buy first",
+      "summary": "The order to buy guns in, from your first shotgun to the rocket launcher, the best weapon in each class, and approximate Ammu-Nation prices.",
+      "tags": ["zbrane", "nakup", "zacatecnik", "tier-list"],
+      "spoiler": false,
+      "status": "hlaseno",
+      "body": [
+        {"type": "p", "text": "Weapons have four stats (Damage, Accuracy, Handling, Range, each out of 10). Sniper rifles dominate on combined stats – nine of Dexerto's top 10 out of 136 weapons are snipers (led by the Fincredible Laird 350), plus one tactical rifle (Black Eagle Import M306 TMR). For everyday fighting in the city, though, an assault rifle and a shotgun are more practical."},
+        {"type": "steps", "items": [
+          "Chapter 1, mission Gear Up: buy the Moreland 850 at Chuck's Tackle & Shot in Key Lento – it costs $350 instead of $700 during the mission.",
+          "For a backup pistol, the Girardi ES9 or Klose K17 will do the job.",
+          "Once you've opened your account in the mission Buck Me!, buy the Duke 556 assault rifle ($1,450) – an all-round main weapon for most of the game.",
+          "Laird 350 ($950) – the cheapest sniper rifle, sold only at Expanded stores.",
+          "When the heist money rolls in: the Fairview FF-50 ($3,975) for long range.",
+          "Finally, heavy weapons: the Hillinger Boomer grenade launcher ($12,000) and Hauners H-AT rocket launcher ($16,000), mainly for stopping vehicles and helicopters."
+        ]},
+        {"type": "table", "head": ["Class", "Recommended weapon", "Price"], "rows": [
+          ["Pistol", "Kalinga .50", "unverified"],
+          ["Shotgun", "Shrewsbury Drifter", "$1,150"],
+          ["Assault rifle", "Duke 556", "$1,450"],
+          ["Long rifle", "Wortham W-14", "$1,400"],
+          ["Sniper rifle", "Fairview FF-50", "$3,975"],
+          ["Budget sniper", "Fortune & Son Laird 350", "$950"],
+          ["Grenade launcher", "Hillinger Boomer", "$12,000"],
+          ["Rocket launcher", "Hauners H-AT", "$16,000"]
+        ]},
+        {"type": "list", "items": [
+          "Unique variants: the Gutterball Moreland 850 from the Kingpin Bowling job, and the Shrewsbury SMS-01 after Bret's ninth hunting trip.",
+          "You'll also find unique weapons (gold icon) while exploring Leonida; they can't be modified, but both characters can use them."
+        ]},
+        {"type": "warn", "text": "Prices come mostly from a single detailed guide and may vary during play (mission discounts, and spending in a store unlocks more stock)."}
+      ],
+      "sources": [
+        {"title": "MetaForge – Best Weapons in GTA 6", "url": "https://metaforge.app/gta-6/best-weapons-gta-6"},
+        {"title": "Dexerto – GTA 6 Best Weapons Tier List", "url": "https://www.dexerto.com/wikis/gta-6/best-weapons/"},
+        {"title": "Insider Gaming – GTA 6 Full Weapons Guide", "url": "https://insider-gaming.com/gta-6-full-weapons-guide-types-and-how-to-buy/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "ammu-nation",
+      "title": "GTA 6 Ammu-Nation guide: store types, stock and weapon mods",
+      "summary": "There are 24 gun stores in the game across four categories. Where to buy sniper rifles and heavy weapons, what the weapon locker is for, and how to mod your guns.",
+      "tags": ["zbrane", "ammu-nation", "obchody", "upravy"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Gun stores appear on the map automatically once you uncover an area. They sell weapons, ammo, body armor and parachutes, and each one also stocks at least one unique weapon variant. Hover over a store's icon to see what it offers: a T-shirt icon = clothing, a locker = weapon locker, a fish = fishing rods."},
+        {"type": "table", "head": ["Type", "Count", "Examples", "Notes"], "rows": [
+          ["Expanded", "6", "Woodhatch, Big Shots (Hamlet), Phil's Ammu-Nation (Vice City), Black Eagle, Iron & Oak, Prestige Firearms", "The only places to buy sniper rifles, machine guns, grenade launchers, rocket launchers and their ammo"],
+          ["Standard", "15", "Barrage Gun Supply, Vice City Firearms, Gellhorn Outfitters, Tactical Outlet Guns", "Regular stock"],
+          ["Hunting", "2", "Guns Aplenty!, Rusty Willis Jr. Hunting Supplies", "Hunting gear"],
+          ["Limited", "1", "Chuck's Tackle & Shot (Key Lento)", "The first store in the game, limited selection"]
+        ]},
+        {"type": "list", "items": [
+          "A gun you buy is yours (light blue icon) and both Jason and Lucia can access it; mods and attachments are tracked separately for each character, though.",
+          "Mods: grip, magazine, scope, muzzle device and tactical attachments. You can remove the suppressor and flashlight in the field; everything else only at Ammu-Nation.",
+          "The more you spend at a store, the more stock unlocks; bigger stores also offer more mods.",
+          "Ammo, armor and explosives bought at Ammu-Nation are automatically moved to your personal car's trunk.",
+          "Weapon locker (green locker): Manage Weapons (Triangle/Y) shows whether a gun is on you (Visible) or in your trunk (In Trunk)."
+        ]},
+        {"type": "tip", "text": "The tropical wraps for linking your account are found at Ammu-Nation under Modify > Cosmetics > Wraps."}
+      ],
+      "sources": [
+        {"title": "PowerPyx – GTA 6 All Ammu-Nation Locations", "url": "https://www.powerpyx.com/?p=371141"},
+        {"title": "Insider Gaming – GTA 6 Full Weapons Guide", "url": "https://insider-gaming.com/gta-6-full-weapons-guide-types-and-how-to-buy/"},
+        {"title": "MetaForge – Best Weapons in GTA 6", "url": "https://metaforge.app/gta-6/best-weapons-gta-6"},
+        {"title": "DTGRE – GTA 6 missing weapons, stash bags, trunk & impound", "url": "https://www.dtgre.com/2026/11/gta-6-missing-weapons-stash-bags-trunk-impound.html"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "zbrane-po-smrti",
+      "title": "What happens to your weapons in GTA 6 when you die or get busted",
+      "summary": "Which guns you lose when you die and which you keep, how to get them back, and why the icon color matters.",
+      "tags": ["zbrane", "smrt", "wasted", "zacatecnik"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "table", "head": ["Weapon type", "Icon", "After death / arrest"], "rows": [
+          ["Owned (bought at Ammu-Nation)", "light blue", "Not lost for good, but you have to go and pick it up"],
+          ["Non-owned (taken from enemies or picked up off the ground)", "white", "Lost for good; can't be owned or modified"],
+          ["Unique", "gold", "Yours to keep, can't be modified, usable by both characters"]
+        ]},
+        {"type": "list", "items": [
+          "When you die (Wasted), you lose the cash you're carrying, pay a small fee from your BuckMe account and lose any non-owned weapons. Money in your account and your stash stays put.",
+          "If you die in a car carrying loot bags (stash bags), you lose them and everything inside.",
+          "An unregistered car's trunk is emptied when you die or get busted."
+        ]},
+        {"type": "steps", "items": [
+          "Open your personal car's trunk (Triangle/Y) – your long guns are in there.",
+          "Hold L1/LB for your loadout and use left/right on the D-pad to scroll through stored weapons.",
+          "If your car isn't nearby, head to the weapon locker at any Ammu-Nation. You'll need to drop all non-owned weapons before it opens."
+        ]},
+        {"type": "tip", "text": "Like a gun you took off an enemy? Buy the same model at Ammu-Nation. Stashing a non-owned weapon in your trunk doesn't make it yours."}
+      ],
+      "sources": [
+        {"title": "MetaForge – What happens when you die in GTA 6", "url": "https://metaforge.app/gta-6/what-happens-when-you-die-gta-6"},
+        {"title": "DTGRE – GTA 6 missing weapons, stash bags, trunk & impound", "url": "https://www.dtgre.com/2026/11/gta-6-missing-weapons-stash-bags-trunk-impound.html"},
+        {"title": "Insider Gaming – GTA 6 Full Weapons Guide", "url": "https://insider-gaming.com/gta-6-full-weapons-guide-types-and-how-to-buy/"},
+        {"title": "GTABase – GTA 6 Car Stealing Guide", "url": "https://www.gtabase.com/articles/gta-6/gta-6-car-stealing-guide-how-to-steal-sell-keep-vehicles"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "loadout-a-noseni-zbrani",
+      "title": "GTA 6 loadout explained: how many guns you can carry and how people react",
+      "summary": "The two-pistol, two-long-gun limit, the role of your car's trunk, and why the cops can stop you even when you're not shooting.",
+      "tags": ["zbrane", "loadout", "policie", "mechaniky"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Unlike GTA 5, you no longer carry an entire arsenal in your pocket. Each character only has a limited loadout on them; the rest stays in your personal car's trunk or in a weapon locker at Ammu-Nation."},
+        {"type": "list", "items": [
+          "Two concealed sidearms (pistols) and two long guns.",
+          "Only one long gun can be slung on your back; you have to hold the other in your hands.",
+          "You can put long guns in any car's trunk temporarily, but only your personal car holds your full loadout permanently.",
+          "Jason and Lucia can pass weapons to each other."
+        ]},
+        {"type": "list", "items": [
+          "A rifle on your back mostly won't bother anyone.",
+          "A gun in your hand scares people off, and the police may warn you.",
+          "A gun raised and ready to fire in both hands escalates things up to a wanted level.",
+          "You have a moment before carrying a gun triggers a wanted level – holster it or drop it."
+        ]},
+        {"type": "tip", "text": "Check your loadout at your car's trunk before a heist. Mid-mission, you often can't get to the supplies in your trunk."}
+      ],
+      "sources": [
+        {"title": "GTABoom – GTA 6 drops default lock-on, limits guns, sprint on L3", "url": "https://www.gtaboom.com/gta-6-drops-default-lock-on-limits-guns-sprint-l3-204b"},
+        {"title": "MetaForge – Best Weapons in GTA 6", "url": "https://metaforge.app/gta-6/best-weapons-gta-6"},
+        {"title": "MetaForge – What happens when you die in GTA 6", "url": "https://metaforge.app/gta-6/what-happens-when-you-die-gta-6"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "mireni-a-nastaveni",
+      "title": "Best aim settings in GTA 6: targeting modes, Focus and controller setup",
+      "summary": "How the aiming modes work, what Focus does, what the hit marker colors mean, and which controller settings to pick.",
+      "tags": ["boj", "mireni", "nastaveni", "zacatecnik"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "The default aiming in GTA 6 is free aim with light snapping – far less automatic than in GTA 5. Enemies don't show up on the radar, so you have to spot them yourself."},
+        {"type": "list", "items": [
+          "Lock-On – automatically aims at the nearest target. For beginners and casual play.",
+          "Partial – slows the reticle near a target but doesn't lock on. The best compromise.",
+          "Free Aim – no assistance."
+        ]},
+        {"type": "table", "head": ["Setting", "Recommended (Partial)"], "rows": [
+          ["Targeting", "Partial"],
+          ["Aim Assist Strength", "4"],
+          ["Horizontal/Vertical Aim Sensitivity", "8"],
+          ["Look Sensitivity", "8–9"],
+          ["Look / Aim Acceleration", "7"],
+          ["Aim Response Curve", "Precision"],
+          ["Quick Draw", "On (in all modes)"],
+          ["Cover Selection", "Camera & Movement"]
+        ]},
+        {"type": "list", "items": [
+          "Focus slows down time and highlights lethal spots in red and incapacitating spots in yellow.",
+          "Hit marker colors: white = hit, yellow = incapacitated, red = kill.",
+          "Cover is on R1, sprint is a click of L3, and you swap shoulders with left on the D-pad.",
+          "Quick Draw: hold L2/LT and immediately press R2/RT."
+        ]},
+        {"type": "tip", "text": "If a corner or wall is blocking your view, try swapping shoulders first – it's quicker than changing the camera."},
+        {"type": "warn", "text": "Don't copy your sensitivity values over from GTA 5 – the scales are different. Change one setting at a time and test it."}
+      ],
+      "sources": [
+        {"title": "KeenGamer – GTA 6 Best Aim Settings", "url": "https://www.keengamer.com/articles/guides/gta-6-best-aim-settings-for-better-accuracy-and-combat/"},
+        {"title": "GTABoom – GTA 6 drops default lock-on, limits guns, sprint on L3", "url": "https://www.gtaboom.com/gta-6-drops-default-lock-on-limits-guns-sprint-l3-204b"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "zdravi-vesty-a-boj-zblizka",
+      "title": "GTA 6 health, body armor, Adrenaline and melee combat",
+      "summary": "How to heal, where to buy armor, what Adrenaline is for, and how blocking and parrying work in melee combat.",
+      "tags": ["boj", "zdravi", "brneni", "melee"],
+      "spoiler": false,
+      "status": "hlaseno",
+      "body": [
+        {"type": "list", "items": [
+          "Body Armor – $250 at Ammu-Nation (at the same counter as the parachute).",
+          "Zombix – full heal; buy it at grocery stores or find it around Leonida. Keep some in your loadout.",
+          "Food and drinks with a health icon restore HP; the rest only temporarily extend your health bar.",
+          "Adrenaline – temporarily boosts your max health and reduces incoming damage. Ideal for tough firefights.",
+          "Sleeping at a safehouse restores health.",
+          "Passive regeneration only partly refills your health when you avoid taking hits for a while."
+        ]},
+        {"type": "p", "text": "Melee combat features a held block and a timed parry. You can also crouch while moving and strafing."},
+        {"type": "tip", "text": "Your criminal profile affects Focus too: characters with a Professional or Hardened profile recharge it with non-lethal takedowns, while Violent and Psycho recharge it with headshots. More in the Story section's criminal profile guide."},
+        {"type": "warn", "text": "With a Psycho or Irredeemable profile, you can't surrender to the police – a shootout with the cops can only end with you escaping or dying."}
+      ],
+      "sources": [
+        {"title": "Dexerto – GTA 6 Body Armor", "url": "https://www.dexerto.com/wikis/gta-6/equipment/body-armor/"},
+        {"title": "Gfinity – GTA 6: How to Heal", "url": "https://www.gfinityesports.com/article/gta-6-how-to-heal"},
+        {"title": "GTABoom – GTA 6 drops default lock-on, limits guns, sprint on L3", "url": "https://www.gtaboom.com/gta-6-drops-default-lock-on-limits-guns-sprint-l3-204b"},
+        {"title": "Dexerto – GTA 6 Criminal Profile System", "url": "https://www.dexerto.com/wikis/gta-6/criminal-profile-system/"},
+        {"title": "MetaForge – Best Weapons in GTA 6", "url": "https://metaforge.app/gta-6/best-weapons-gta-6"}
+      ],
+      "updated": "2026-11-28"
+    }
+  ]
+}

@@ -1,0 +1,655 @@
+{
+  "chapter": "mapa",
+  "articles": [
+    {
+      "id": "leonida-prehled-regionu",
+      "title": "GTA 6 map: every Leonida county and region explained",
+      "summary": "How the state of Leonida is carved up, which counties you'll find on the map, and what to expect in each. The perfect starting point before you head out exploring.",
+      "tags": [
+        "mapa",
+        "leonida",
+        "regiony",
+        "zacatecnik"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "p",
+          "text": "Leonida is the game's take on Florida, split into five counties plus the Leonida Keys island chain in the south. Rockstar released an official downloadable map on launch day (November 19, 2026). It's the biggest map in the series' history – flying across the whole state takes several minutes, and uncovering all of it takes hours."
+        },
+        {
+          "type": "table",
+          "head": [
+            "County / area",
+            "Location",
+            "Key places",
+            "Vibe"
+          ],
+          "rows": [
+            [
+              "Vice-Dale County",
+              "southeast",
+              "Vice City, Ocean Beach, Washington Beach, Vice City International Airport (VCIA), Rialto Islands",
+              "dense metropolis, home to most of the action, shops, and heists"
+            ],
+            [
+              "Leonard County",
+              "northeast",
+              "Waning Sands, Bellville, Lake Leonida, Vinewood Beach",
+              "suburbs, farms, outlet mall"
+            ],
+            [
+              "Kelly County",
+              "west / central",
+              "Port Gellhorn, Ambrosia, Starlet Motel, Manifest Canyon, Wild Hog Point",
+              "run-down coastal town, refinery, biker gang, race circuits"
+            ],
+            [
+              "Lummox County",
+              "north",
+              "Mount Kalaga National Park, Millport, Tallaloko, Grayson, Moreau",
+              "mountains, forests, hunting, fishing, off-roading"
+            ],
+            [
+              "Mariana County",
+              "south (mainland)",
+              "Grassrivers, Watson Bay, Hamlet, Capri",
+              "swamps, airboats, rural small towns"
+            ],
+            [
+              "Leonida Keys",
+              "southernmost islands",
+              "Key Lento, Mile Zero Air Station, Gambit Bay",
+              "where the game begins, diving, military base"
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Hold down on the D-pad to slow time and see nearby points of interest and missions – you can mark them for GPS right there."
+        },
+        {
+          "type": "warn",
+          "text": "Sources disagree on which county a few places belong to: PC Gamer lists Capri under Kelly County, while PowerPyx and SVG put it in Mariana County. PC Gamer places Ambrosia in Leonard County, SVG in Kelly County. When navigating, go by the place name on the map, not the county."
+        }
+      ],
+      "sources": [
+        {
+          "title": "PC Gamer – Charting the GTA 6 map",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta6-map"
+        },
+        {
+          "title": "SVG – GTA 6 Map Guide: Key Locations And Secrets Across Leonida",
+          "url": "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+        },
+        {
+          "title": "Kotaku – 32 spoiler-free tips",
+          "url": "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "vice-city-a-vice-dale",
+      "title": "Vice City and Vice-Dale County in GTA 6: neighborhoods and what's there",
+      "summary": "A guide to the game's main city – neighborhoods, the airport, beaches, gun stores, and Pay 'n' Spray. Where Vice City has the most work and where to shop.",
+      "tags": [
+        "mapa",
+        "vice-city",
+        "lokace"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "p",
+          "text": "Vice-Dale County is the densest part of the map and hosts most of the heists, races, and gang operations. Vice City itself is made up of several neighborhoods modeled on real-life Miami."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Downtown – skyscrapers, the NINE1NINE nightclub, and the city center.",
+            "Ocean Beach and Washington Beach – the beachfront promenade, hotels, gyms, and tourists. Ocean Beach is also home to Ammu-Nation Prestige Firearms, which has an expanded inventory.",
+            "Little Cuba, La Perle (the game's Little Haiti), Stockyard, Salton, Bayside, Crosstown – residential and commercial districts; Stockyard hosts car meets.",
+            "Rialto Islands – wealthy islands (Vespucci, Starfish, Dalton Island, Leaf Links) lined with luxury villas.",
+            "Vice City International Airport (VCIA) – where you can steal a plane (careful: hijacking an airliner gets you 4 stars instantly).",
+            "Hamlet – on the county's southern edge, M7 gang territory; home to Ammu-Nation Big Shots, which has an expanded inventory."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Vice-Dale has 10 of the game's 19 Pay 'n' Spray locations (including Downtown, Salton, La Perle, Stockyard, Ocean Beach, Washington Beach, and Hamlet). The city is also where you'll find most of the expanded Ammu-Nation stores (Phil's, Iron & Oak, Prestige Firearms, and Black Eagle northwest of the city), which also sell sniper rifles."
+        },
+        {
+          "type": "tip",
+          "text": "City activities pay out right from the start: Drone Trials, street races, car thefts for Randy, and gang stashes (San4San, Guardia Brothers) are all concentrated here."
+        }
+      ],
+      "sources": [
+        {
+          "title": "SVG – GTA 6 Map Guide",
+          "url": "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+        },
+        {
+          "title": "PowerPyx – How to Get Sniper Rifle (Ammu-Nation locations)",
+          "url": "https://www.powerpyx.com/?p=373620"
+        },
+        {
+          "title": "Metaforge – Pay 'n' Spray locations",
+          "url": "https://metaforge.app/gta-6/gta-6-pay-n-spray-locations-how-to-lose-the-cops"
+        },
+        {
+          "title": "Insider Gaming – Fastest 6-star wanted level",
+          "url": "https://insider-gaming.com/fastest-6-star-wanted-level-gta-6-escape"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "leonida-keys-a-mariana",
+      "title": "Leonida Keys and Mariana County in GTA 6: islands and swamps",
+      "summary": "Where the game begins, what the southern islands and the Grassrivers swamps have to offer, and why they're worth coming back to later.",
+      "tags": [
+        "mapa",
+        "leonida-keys",
+        "mariana",
+        "lokace"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "p",
+          "text": "The game begins in Key Lento in the Leonida Keys, where Jason's house is. Free roam opens up after you finish the mission Gone Fishing. The entire south is accessible from the start via bridges from the mainland."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Key Lento – the islands' main drag, with shops, bars, and your first Ammu-Nation (parachutes are on the back left wall).",
+            "Mile Zero Air Station (Goose Key, southwest corner of the map) – a military base with tanks, fighter jets, and helicopters. Going in means an instant firefight and a high wanted level.",
+            "The sea around the Keys – wrecks and underwater finds for Kenton's diving jobs; early in Chapter 1, they're a solid source of cash.",
+            "Grassrivers – the game's Everglades, swampland with airboats and alligators.",
+            "Watson Bay – a Louisiana-inspired town with clothing stores.",
+            "Hamlet – M7 gang territory, Ammu-Nation Big Shots.",
+            "Capri – a wealthy town in the west and a heist target; home to Ammu-Nation Woodhatch, which has an expanded inventory.",
+            "Cottonmouth Lake – the starting point for Kirk's Mr. Mangrove questline (from Chapter 2)."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "There's a biplane (crop duster) at the airfield near Key Lento – the best aircraft for uncovering the map. The other airfield with one is in Mariana County, by Boundary Road."
+        },
+        {
+          "type": "warn",
+          "text": "Be careful going into the water – there are alligators in the swamps and along the coast."
+        }
+      ],
+      "sources": [
+        {
+          "title": "SVG – GTA 6 Map Guide",
+          "url": "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+        },
+        {
+          "title": "Beebom – GTA 6 Military Base Location",
+          "url": "https://beebom.com/gta-6-military-base-location/"
+        },
+        {
+          "title": "PowerPyx – How to Get Parachute",
+          "url": "https://www.powerpyx.com/?p=370481"
+        },
+        {
+          "title": "Beebom – How to Remove Map Fog",
+          "url": "https://beebom.com/how-to-remove-map-fog-in-gta-6/"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "kelly-leonard-lummox",
+      "title": "Kelly, Leonard, and Lummox County in GTA 6: countryside, mountains, and Port Gellhorn",
+      "summary": "What's out there beyond Vice City – Port Gellhorn, Ambrosia, Mount Kalaga, and the northern forests. Where to hunt, race, and meditate.",
+      "tags": [
+        "mapa",
+        "port-gellhorn",
+        "mount-kalaga",
+        "lokace"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "p",
+          "text": "The northern and western half of the map is sparser, but it packs the most side content: race circuits, hunting, meditation, and several easter eggs."
+        },
+        {
+          "type": "table",
+          "head": [
+            "County",
+            "Places",
+            "What to do there"
+          ],
+          "rows": [
+            [
+              "Kelly County",
+              "Port Gellhorn, Ambrosia, Starlet Motel, Manifest Canyon, Wild Hog Point, Draper Island",
+              "Gellhorn Raceway and Thrillbilly Mud Club (races), off-roading, an airfield with a crop duster in the middle of the map, car thefts for Moses, UFO easter egg near the Starlet Motel"
+            ],
+            [
+              "Leonard County",
+              "Waning Sands, Bellville, Lake Leonida, Leith River, Vinewood Beach",
+              "outlet mall in Waning Sands, Frontier Adventure Golf mini golf, Drone Trials, The Final Chapter gang stashes, the conspiracy theorist's house in Bellville"
+            ],
+            [
+              "Lummox County",
+              "Mount Kalaga National Park, Millport, Tallaloko, Moreau, Grayson, Kalaga Reservoir",
+              "hunting for Bret, fishing, kayaking, cycling and off-road races, climbing Mount Kalaga"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "A free parachute sits on the highest peak of Mount Kalaga.",
+            "The stone circle on the summit of Mount Kalaga is the final meditation spot – it only appears once you've done all the others.",
+            "Pay 'n' Spray outside Vice City: Port Gellhorn, Ambrosia (Kelly), Waning Sands (Leonard), Grayson and Millport (Lummox)."
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "Neither Paradise Taxi nor RydeMe will take you anywhere without a road (deep swamps, remote islets). For the mountains and forests, plan on your own car or a plane."
+        }
+      ],
+      "sources": [
+        {
+          "title": "SVG – GTA 6 Map Guide",
+          "url": "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+        },
+        {
+          "title": "PC Gamer – Charting the GTA 6 map",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta6-map"
+        },
+        {
+          "title": "PC Gamer – How to get a parachute",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-parachute-how-to-get/"
+        },
+        {
+          "title": "PowerPyx – Meditation spots",
+          "url": "https://www.powerpyx.com/?p=370569"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "odkryti-mapy-mlha",
+      "title": "How to uncover the whole GTA 6 map fast (The Goodtime State trophy)",
+      "summary": "The map is covered in fog and clears in segments. The fastest method is flying a biplane over it – it takes about 4–5 hours and unlocks a trophy.",
+      "tags": [
+        "mapa",
+        "mlha",
+        "trofeje",
+        "letadla"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "p",
+          "text": "Unexplored areas are covered by fog on the map. The fog doesn't clear in a circle around your character – the map is divided into segments, and flying into one for a moment uncovers the whole thing. Fully uncovering the map unlocks the trophy/achievement The Goodtime State (\"Explore all of Leonida\")."
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Finish the mission Gone Fishing – this opens up free roam (possible as early as Chapter 1).",
+            "Call Paradise Taxi (Contacts on your phone) to the airfield near Key Lento, or to the airfield in Mariana County by Boundary Road.",
+            "Hop into the Bottcher Duster biplane (crop duster).",
+            "Turn on the fuel gauge above the minimap in the UI settings.",
+            "Sweep one region at a time; as soon as the gauge turns yellow, land at the nearest airfield.",
+            "Once the south is cleared, refuel or grab a fresh plane at the airfield in Kelly County in the middle of the map."
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "Don't use military jets: they have a tracker that sends enemy fighters after you, and they burn through fuel faster. When the fuel runs out, the plane goes down."
+        },
+        {
+          "type": "tip",
+          "text": "The game rarely autosaves while you're flying – save manually. Crop dusters respawn at the airfields."
+        }
+      ],
+      "sources": [
+        {
+          "title": "PowerPyx – How to Unfog the Map Fast",
+          "url": "https://www.powerpyx.com/?p=370487"
+        },
+        {
+          "title": "Beebom – How to Remove Map Fog in GTA 6",
+          "url": "https://beebom.com/how-to-remove-map-fog-in-gta-6/"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "rychle-cestovani",
+      "title": "GTA 6 fast travel: Paradise Taxi and RydeMe",
+      "summary": "GTA 6 doesn't have traditional fast travel from the map. You get around by taxi or through the RydeMe app – when they unlock, what they cost, and how to skip the ride.",
+      "tags": [
+        "mapa",
+        "fast-travel",
+        "zacatecnik",
+        "telefon"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "p",
+          "text": "There's no teleporting across the map. Instead, you order a ride, and you can pay extra to skip it."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Service",
+            "Unlocks",
+            "Payment",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Paradise Taxi",
+              "after the first mission, Gone Fishing",
+              "cash on hand",
+              "call via Contacts or hail a cab on the street; will also take you to unexplored (fogged) areas"
+            ],
+            [
+              "RydeMe (app)",
+              "after the mission BuckMe, when Lucia opens a bank account",
+              "from your bank account; longer ride = higher fare",
+              "destination: current safehouse, map marker, or a new location"
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Open your phone (D-pad up) and pick RydeMe, or call Paradise Taxi.",
+            "Choose a destination – a safehouse, a waypoint, or \"New Destination\" to pick a spot on the map.",
+            "Get in (if you can't see the car, check the minimap).",
+            "To skip the ride, hold L2/LT and press Triangle/Y. Skipping costs an extra $100 and advances the in-game clock."
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "The destination has to be reachable by car. If the taxi can't get to your spot, the ride is canceled. If no RydeMe driver is available, call Paradise Taxi."
+        },
+        {
+          "type": "tip",
+          "text": "Take a cab to an Ammu-Nation or to an airfield with a plane – it's the fastest way to get a parachute and start uncovering the map."
+        }
+      ],
+      "sources": [
+        {
+          "title": "VGC – GTA 6 fast travel explained",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-fast-travel-explained-how-to-fast-travel-in-gta-6/"
+        },
+        {
+          "title": "GTABase – How to fast travel in GTA 6",
+          "url": "https://www.gtabase.com/gta-6/articles/how-to-fast-travel-in-gta-6"
+        },
+        {
+          "title": "Kotaku – 32 spoiler-free tips",
+          "url": "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "interiery-kam-vstoupit",
+      "title": "GTA 6 interiors: how to spot buildings you can enter",
+      "summary": "The map color-codes accessible buildings, and Focus mode shows which doors you can open and which are alarmed.",
+      "tags": [
+        "mapa",
+        "interiery",
+        "focus",
+        "zacatecnik"
+      ],
+      "spoiler": false,
+      "status": "hlaseno",
+      "body": [
+        {
+          "type": "p",
+          "text": "You can walk into far more buildings in Leonida than in GTA V – shops, bars, gyms, barbershops, banks, pawn shops, and plenty of apartments. Not every building is accessible, though, and some interiors only open up as part of activities or the story."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Indicator",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "dark blue building on the map",
+              "has an accessible entrance or interior (sometimes just a garage, a shop, or a hallway)"
+            ],
+            [
+              "light blue building",
+              "usually inaccessible"
+            ],
+            [
+              "white line on the minimap",
+              "entrance door – shows up when you're close"
+            ],
+            [
+              "white door in Focus mode",
+              "you can go in"
+            ],
+            [
+              "red door in Focus mode",
+              "the door is alarmed"
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Open the map, find a dark blue building, and set a waypoint.",
+            "At the building, activate Focus (L3+R3 on PS5, LS+RS on Xbox).",
+            "Steer clear of doors marked red unless you want to trip the alarm."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Most clothing stores and barbershops have items you can't get anywhere else – they're worth checking out."
+        },
+        {
+          "type": "warn",
+          "text": "Some doors and gates can be shot open, but the noise and damage draw attention and can raise your wanted level."
+        }
+      ],
+      "sources": [
+        {
+          "title": "GameRiv – How to find buildings you can enter using the map",
+          "url": "https://gameriv.com/gta-6-how-to-find-buildings-you-can-enter-using-the-map/"
+        },
+        {
+          "title": "Kotaku – 32 spoiler-free tips",
+          "url": "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
+        },
+        {
+          "title": "GTABase – Wanted level explained",
+          "url": "https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "mile-zero-air-station",
+      "title": "GTA 6 Mile Zero Air Station: fighter jet, tank, and how to get inside",
+      "summary": "The military base in the southern Keys is the only place to quickly get your hands on a P-996 Lazer jet or a Rhino tank. Here's how to break in and get out.",
+      "tags": [
+        "mapa",
+        "vozidla",
+        "armada",
+        "hledanost"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "p",
+          "text": "Mile Zero Air Station sits on Goose Key in the southwest corner of the map (Mariana County, southeast of Key Lento). It's accessible right after the mission Gone Fishing."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Vehicle",
+            "Type"
+          ],
+          "rows": [
+            [
+              "Hauners P-996 Lazer",
+              "fighter jet (missiles + machine guns), in the hangars"
+            ],
+            [
+              "Hauners Rhino",
+              "tank, a row of tanks in the lower-right part of the base"
+            ],
+            [
+              "Hauners APC",
+              "armored personnel carrier"
+            ],
+            [
+              "Botticher Buzzard",
+              "helicopter"
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Take the southern access road to the southeast corner of the base.",
+            "Find the large dirt mound by the barbed-wire fence (Mile Zero Air Station South Stunt Jump).",
+            "Build up speed and jump the fence – you'll land inside and skip the fight at the main gate.",
+            "Head for the hangars (jet) or the row of tanks. To get into the jet, grab the edge by the cockpit.",
+            "Get off the base as fast as you can – soldiers open fire immediately."
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "Driving through the main gate means a firefight with soldiers and armored vehicles. Wrecking things in a tank is the fastest route to six stars, which you can't escape – save manually before you visit."
+        },
+        {
+          "type": "tip",
+          "text": "Driving the tank also counts toward the hidden trophy Challenging Tank (taking out enemies from a tank)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Beebom – GTA 6 Military Base Location",
+          "url": "https://beebom.com/gta-6-military-base-location/"
+        },
+        {
+          "title": "Destructoid – How to steal a fighter jet",
+          "url": "https://www.destructoid.com/how-to-steal-a-fighter-jet-from-the-military-base-in-gta-6/"
+        },
+        {
+          "title": "Insider Gaming – Fastest 6-star wanted level",
+          "url": "https://insider-gaming.com/fastest-6-star-wanted-level-gta-6-escape"
+        }
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "sluzby-na-mape",
+      "title": "Key places on the GTA 6 map: Ammu-Nation, Pay 'n' Spray, and safehouses",
+      "summary": "Where to buy weapons and gear, where to respray your car, and where to save. A rundown of the services you'll use most.",
+      "tags": [
+        "mapa",
+        "obchody",
+        "ammu-nation",
+        "zacatecnik"
+      ],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {
+          "type": "p",
+          "text": "Ammu-Nation stores show their inventory tier on the map: limited, standard, hunting, or expanded. Sniper rifles are only sold at stores with an expanded inventory."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Expanded Ammu-Nation",
+            "Location"
+          ],
+          "rows": [
+            [
+              "Big Shots",
+              "Hamlet"
+            ],
+            [
+              "Woodhatch",
+              "Capri"
+            ],
+            [
+              "Phil's",
+              "Vice City"
+            ],
+            [
+              "Iron & Oak",
+              "Vice City"
+            ],
+            [
+              "Prestige Firearms",
+              "Ocean Beach, Vice City"
+            ],
+            [
+              "Black Eagle",
+              "northwest of Vice City"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Ammu-Nation stores with a T-shirt icon also sell clothing and gear – you'll find parachutes (Parachute Bag) on a rack, and bandanas work as a mask.",
+            "Ammu-Nation also has a weapon locker where you can pick up your own weapons after dying or getting arrested.",
+            "Pay 'n' Spray: 19 locations (4 in Mariana, 10 in Vice-Dale, 1 in Leonard, 2 in Kelly, 2 in Lummox). It offers repairs, resprays, and later registration of stolen cars. You first come across it in the mission Unwanted Attention (Peyton's Scrapyard).",
+            "Repairs at gas stations tend to be cheaper than through the Scooter Bros app."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "You don't buy safehouses like in GTA V – you get them gradually through the story. The first is Jason's house in Key Lento (Chapter 1 only), followed by the Starlet Motel in Kelly County. You can shower at a safehouse – it washes off blood, which makes the cops suspicious. Garages for extra cars can be bought later."
+        },
+        {
+          "type": "warn",
+          "text": "The list of expanded stores comes from PowerPyx, which says \"5 stores\" in its text but lists six. Check a store's tier directly on the map."
+        }
+      ],
+      "sources": [
+        {
+          "title": "PowerPyx – How to Get Sniper Rifle",
+          "url": "https://www.powerpyx.com/?p=373620"
+        },
+        {
+          "title": "Metaforge – Pay 'n' Spray locations",
+          "url": "https://metaforge.app/gta-6/gta-6-pay-n-spray-locations-how-to-lose-the-cops"
+        },
+        {
+          "title": "Insider Gaming – When do you get a new safehouse",
+          "url": "https://insider-gaming.com/when-do-you-get-new-safehouse-gta-6-explained/"
+        },
+        {
+          "title": "GTABase – Wanted level explained",
+          "url": "https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide"
+        },
+        {
+          "title": "Kotaku – 32 spoiler-free tips",
+          "url": "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
+        }
+      ],
+      "updated": "2026-11-28"
+    }
+  ]
+}

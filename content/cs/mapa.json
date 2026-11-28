@@ -1,0 +1,272 @@
+{
+  "chapter": "mapa",
+  "articles": [
+    {
+      "id": "leonida-prehled-regionu",
+      "title": "Leonida: přehled okresů a regionů",
+      "summary": "Jak je rozdělený stát Leonida, které okresy (counties) najdete na mapě a co v každém čekat. Ideální výchozí bod, než se pustíte do průzkumu.",
+      "tags": ["mapa", "leonida", "regiony", "zacatecnik"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Leonida je fiktivní obdoba Floridy a dělí se na pět okresů (counties) plus řetěz ostrovů Leonida Keys na jihu. Rockstar v den vydání (19. 11. 2026) zveřejnil oficiální mapu ke stažení. Mapa je největší v historii série – přelet celého státu letadlem zabere několik minut a kompletní odkrytí mapy zabere hodiny."},
+        {"type": "table", "head": ["Okres / oblast", "Poloha", "Hlavní místa", "Charakter"], "rows": [
+          ["Vice-Dale County", "jihovýchod", "Vice City, Ocean Beach, Washington Beach, Vice City International Airport (VCIA), Rialto Islands", "hustá metropole, většina akce, obchodů a loupeží"],
+          ["Leonard County", "severovýchod", "Waning Sands, Bellville, Lake Leonida, Vinewood Beach", "předměstí, farmy, outletové centrum"],
+          ["Kelly County", "západ / střed", "Port Gellhorn, Ambrosia, Starlet Motel, Manifest Canyon, Wild Hog Point", "zaostalé pobřežní městečko, rafinerie, motorkářský gang, závodní okruhy"],
+          ["Lummox County", "sever", "Mount Kalaga National Park, Millport, Tallaloko, Grayson, Moreau", "hory, lesy, lov, rybaření, off-road"],
+          ["Mariana County", "jih (pevnina)", "Grassrivers, Watson Bay, Hamlet, Capri", "bažiny, vzducholodě (airboats), venkovská městečka"],
+          ["Leonida Keys", "nejjižnější ostrovy", "Key Lento, Mile Zero Air Station, Gambit Bay", "začátek hry, potápění, vojenská základna"]
+        ]},
+        {"type": "tip", "text": "Podržením D-pad dolů zpomalíte čas a uvidíte body zájmu a mise v okolí – můžete si je rovnou označit pro GPS."},
+        {"type": "warn", "text": "Zdroje se rozcházejí v přiřazení několika míst k okresům: Capri je v PC Gameru uvedeno pod Kelly County, PowerPyx a SVG ho řadí do Mariana County. Ambrosia je podle PC Gameru v Leonard County, podle SVG v Kelly County. Při navigaci se řiďte názvem místa na mapě, ne okresem."}
+      ],
+      "sources": [
+        {"title": "PC Gamer – Charting the GTA 6 map", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta6-map"},
+        {"title": "SVG – GTA 6 Map Guide: Key Locations And Secrets Across Leonida", "url": "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"},
+        {"title": "Kotaku – 32 spoiler-free tips", "url": "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "vice-city-a-vice-dale",
+      "title": "Vice City a Vice-Dale County: čtvrti a co v nich najdete",
+      "summary": "Průvodce hlavním městem hry – čtvrti, letiště, pláže, obchody se zbraněmi a Pay 'n' Spray. Kde je ve Vice City nejvíc práce a kde nakupovat.",
+      "tags": ["mapa", "vice-city", "lokace"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Vice-Dale County je nejhustší část mapy a odehrává se tu většina loupeží, závodů a gangových operací. Samotné Vice City tvoří několik čtvrtí, které odpovídají skutečnému Miami."},
+        {"type": "list", "items": [
+          "Downtown – mrakodrapy, noční klub NINE1NINE a centrum města.",
+          "Ocean Beach a Washington Beach – plážová promenáda, hotely, posilovny a turisté. Na Ocean Beach je i Ammu-Nation Prestige Firearms s rozšířenou nabídkou.",
+          "Little Cuba, La Perle (obdoba Little Haiti), Stockyard, Salton, Bayside, Crosstown – obytné a obchodní čtvrti; ve Stockyardu se pořádají srazy aut.",
+          "Rialto Islands – bohaté ostrovy (Vespucci, Starfish, Dalton Island, Leaf Links) s luxusními vilami.",
+          "Vice City International Airport (VCIA) – místo, kde lze ukrást letadlo (pozor, únos dopravního letadla dává rovnou 4 hvězdy).",
+          "Hamlet – na jižním okraji okresu, území gangu M7; je tu Ammu-Nation Big Shots s rozšířenou nabídkou."
+        ]},
+        {"type": "p", "text": "Ve Vice-Dale je 10 z celkových 19 Pay 'n' Spray (mj. Downtown, Salton, La Perle, Stockyard, Ocean Beach, Washington Beach, Hamlet). Ve městě najdete i většinu Ammu-Nation s rozšířenou nabídkou (Phil's, Iron & Oak, Prestige Firearms, Black Eagle severozápadně od města), kde se prodávají i odstřelovačky."},
+        {"type": "tip", "text": "Na městských aktivitách se dá vydělat hned od začátku: Drone Trials, pouliční závody, krádeže aut pro Randyho a gangové skrýše (San4San, Guardia Brothers) jsou soustředěné právě tady."}
+      ],
+      "sources": [
+        {"title": "SVG – GTA 6 Map Guide", "url": "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"},
+        {"title": "PowerPyx – How to Get Sniper Rifle (Ammu-Nation locations)", "url": "https://www.powerpyx.com/?p=373620"},
+        {"title": "Metaforge – Pay 'n' Spray locations", "url": "https://metaforge.app/gta-6/gta-6-pay-n-spray-locations-how-to-lose-the-cops"},
+        {"title": "Insider Gaming – Fastest 6-star wanted level", "url": "https://insider-gaming.com/fastest-6-star-wanted-level-gta-6-escape"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "leonida-keys-a-mariana",
+      "title": "Leonida Keys a Mariana County: ostrovy a bažiny",
+      "summary": "Kde hra začíná, co nabízí jižní ostrovy a bažiny Grassrivers a proč se sem vyplatí vracet i později.",
+      "tags": ["mapa", "leonida-keys", "mariana", "lokace"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Hra začíná v Key Lento na Leonida Keys, kde stojí Jasonův dům. Volný pohyb se otevře po dokončení mise Gone Fishing. Celý jih je dostupný hned od začátku přes mosty z pevniny."},
+        {"type": "list", "items": [
+          "Key Lento – hlavní silnice ostrovů s obchody, bary a prvním Ammu-Nation (padáky jsou tu vzadu na levé stěně).",
+          "Mile Zero Air Station (Goose Key, jihozápadní roh mapy) – vojenská základna s tanky, stíhačkami a vrtulníky. Vstup znamená okamžitou přestřelku a vysokou hledanost.",
+          "Moře kolem Keys – vraky a podvodní nálezy pro Kentonovy potápěčské zakázky; časně v Kapitole 1 jsou slušným zdrojem peněz.",
+          "Grassrivers – obdoba Everglades, bažiny s airboaty a aligátory.",
+          "Watson Bay – městečko inspirované Louisianou, obchody s oblečením.",
+          "Hamlet – území gangu M7, Ammu-Nation Big Shots.",
+          "Capri – bohaté městečko na západě, cíl loupeží; je tu Ammu-Nation Woodhatch s rozšířenou nabídkou.",
+          "Cottonmouth Lake – startovní místo Kirkovy série úkolů o Mr. Mangrove (od Kapitoly 2)."
+        ]},
+        {"type": "tip", "text": "U letiště poblíž Key Lento stojí dvouplošník (crop duster) – nejlepší letadlo pro odkrytí mapy. Druhé letiště s ním je v Mariana County u Boundary Road."},
+        {"type": "warn", "text": "Do vody vstupujte opatrně – v bažinách i u pobřeží jsou aligátoři."}
+      ],
+      "sources": [
+        {"title": "SVG – GTA 6 Map Guide", "url": "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"},
+        {"title": "Beebom – GTA 6 Military Base Location", "url": "https://beebom.com/gta-6-military-base-location/"},
+        {"title": "PowerPyx – How to Get Parachute", "url": "https://www.powerpyx.com/?p=370481"},
+        {"title": "Beebom – How to Remove Map Fog", "url": "https://beebom.com/how-to-remove-map-fog-in-gta-6/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "kelly-leonard-lummox",
+      "title": "Kelly, Leonard a Lummox County: venkov, hory a Port Gellhorn",
+      "summary": "Co najdete mimo Vice City – Port Gellhorn, Ambrosia, Mount Kalaga a severní lesy. Kde lovit, závodit a meditovat.",
+      "tags": ["mapa", "port-gellhorn", "mount-kalaga", "lokace"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Severní a západní polovina mapy je řidší, ale nabízí nejvíc vedlejšího obsahu: závodní okruhy, lov, meditace a několik easter eggů."},
+        {"type": "table", "head": ["Okres", "Místa", "Co tam dělat"], "rows": [
+          ["Kelly County", "Port Gellhorn, Ambrosia, Starlet Motel, Manifest Canyon, Wild Hog Point, Draper Island", "Gellhorn Raceway a Thrillbilly Mud Club (závody), off-road, letiště s crop dusterem uprostřed mapy, krádeže aut pro Mosese, UFO easter egg u Starlet Motel"],
+          ["Leonard County", "Waning Sands, Bellville, Lake Leonida, Leith River, Vinewood Beach", "outlet ve Waning Sands, minigolf Frontier Adventure Golf, Drone Trials, skrýše gangu The Final Chapter, dům konspirátora v Bellville"],
+          ["Lummox County", "Mount Kalaga National Park, Millport, Tallaloko, Moreau, Grayson, Kalaga Reservoir", "lov pro Breta, rybaření, kajak, cyklistické a off-road závody, výstup na Mount Kalaga"]
+        ]},
+        {"type": "list", "items": [
+          "Na nejvyšším vrcholu Mount Kalaga leží volně dostupný padák.",
+          "Kamenný kruh na vrcholu Mount Kalaga je poslední meditační místo – zobrazí se až po dokončení všech ostatních.",
+          "Pay 'n' Spray mimo Vice City: Port Gellhorn, Ambrosia (Kelly), Waning Sands (Leonard), Grayson a Millport (Lummox)."
+        ]},
+        {"type": "warn", "text": "Paradise Taxi ani RydeMe vás nedovezou na místa bez silnice (hluboké bažiny, odlehlé ostrůvky). Do hor a lesů počítejte s vlastním vozem nebo letadlem."}
+      ],
+      "sources": [
+        {"title": "SVG – GTA 6 Map Guide", "url": "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"},
+        {"title": "PC Gamer – Charting the GTA 6 map", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta6-map"},
+        {"title": "PC Gamer – How to get a parachute", "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-parachute-how-to-get/"},
+        {"title": "PowerPyx – Meditation spots", "url": "https://www.powerpyx.com/?p=370569"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "odkryti-mapy-mlha",
+      "title": "Jak rychle odkrýt celou mapu (trofej The Goodtime State)",
+      "summary": "Mapa je zahalená mlhou a odkrývá se po segmentech. Nejrychlejší metoda je přelet dvouplošníkem – zabere asi 4–5 hodin a odemkne trofej.",
+      "tags": ["mapa", "mlha", "trofeje", "letadla"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Neprozkoumané oblasti jsou na mapě zakryté mlhou. Mapa se neodkrývá v kruhu kolem postavy, ale je rozdělená na segmenty – stačí do segmentu na chvíli vletět a odkryje se celý. Úplné odkrytí odemkne trofej/achievement The Goodtime State („Explore all of Leonida“)."},
+        {"type": "steps", "items": [
+          "Dokončete misi Gone Fishing – tím se otevře volný pohyb (jde to už v Kapitole 1).",
+          "Zavolejte Paradise Taxi (Contacts v telefonu) k letišti u Key Lento, případně k letišti v Mariana County u Boundary Road.",
+          "Nasedněte do dvouplošníku Bottcher Duster (crop duster).",
+          "V nastavení UI si zapněte ukazatel paliva nad minimapou.",
+          "Proletujte jeden region po druhém; jakmile ukazatel zežloutne, přistaňte na nejbližším letišti.",
+          "Po vyčištění jihu doplňte palivo nebo si vezměte nový letoun na letišti v Kelly County uprostřed mapy."
+        ]},
+        {"type": "warn", "text": "Nepoužívejte vojenské stíhačky: mají tracker, který na vás pošle nepřátelské stíhačky, a rychleji spotřebují palivo. Když palivo dojde, letadlo spadne."},
+        {"type": "tip", "text": "Během létání se ukládá automaticky jen zřídka – ukládejte ručně. Crop dustery se na letištích znovu objevují."}
+      ],
+      "sources": [
+        {"title": "PowerPyx – How to Unfog the Map Fast", "url": "https://www.powerpyx.com/?p=370487"},
+        {"title": "Beebom – How to Remove Map Fog in GTA 6", "url": "https://beebom.com/how-to-remove-map-fog-in-gta-6/"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "rychle-cestovani",
+      "title": "Rychlé cestování: Paradise Taxi a RydeMe",
+      "summary": "GTA VI nemá klasický fast travel z mapy. Cestuje se taxíkem nebo přes aplikaci RydeMe – kdy se odemknou, kolik stojí a jak jízdu přeskočit.",
+      "tags": ["mapa", "fast-travel", "zacatecnik", "telefon"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Teleport přes mapu ve hře není. Místo toho si objednáte odvoz a jízdu můžete za příplatek přeskočit."},
+        {"type": "table", "head": ["Služba", "Odemčení", "Platba", "Poznámka"], "rows": [
+          ["Paradise Taxi", "po první misi Gone Fishing", "hotovost u sebe", "zavolejte přes Contacts nebo mávněte na taxi na ulici; doveze i do neodkrytých (zamlžených) oblastí"],
+          ["RydeMe (aplikace)", "po misi BuckMe, kdy si Lucia založí bankovní účet", "z bankovního účtu, delší jízda = vyšší cena", "cíl: aktuální safehouse, značka na mapě nebo nové místo"]
+        ]},
+        {"type": "steps", "items": [
+          "Otevřete telefon (D-pad nahoru) a zvolte RydeMe nebo zavolejte Paradise Taxi.",
+          "Vyberte cíl – safehouse, waypoint, nebo „New Destination“ a vyberte bod na mapě.",
+          "Nastupte (pokud auto nevidíte, podívejte se na minimapu).",
+          "Pro přeskočení jízdy podržte L2/LT a stiskněte Triangle/Y. Přeskočení stojí 100 $ navíc a posune herní čas."
+        ]},
+        {"type": "warn", "text": "Cíl musí být dosažitelný autem. Pokud se taxi nemůže dostat na vaše místo, jízda se zruší. Když není volný řidič RydeMe, zavolejte Paradise Taxi."},
+        {"type": "tip", "text": "Taxíkem se nechte dovézt k Ammu-Nation nebo k letišti s letadlem – je to nejrychlejší cesta k padáku a k odkrývání mapy."}
+      ],
+      "sources": [
+        {"title": "VGC – GTA 6 fast travel explained", "url": "https://www.videogameschronicle.com/guide/gta-6-fast-travel-explained-how-to-fast-travel-in-gta-6/"},
+        {"title": "GTABase – How to fast travel in GTA 6", "url": "https://www.gtabase.com/gta-6/articles/how-to-fast-travel-in-gta-6"},
+        {"title": "Kotaku – 32 spoiler-free tips", "url": "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "interiery-kam-vstoupit",
+      "title": "Interiéry: jak poznat budovy, do kterých se dá vejít",
+      "summary": "Mapa barevně odlišuje přístupné budovy a Focus mód ukazuje, které dveře jdou otevřít a které jsou pod alarmem.",
+      "tags": ["mapa", "interiery", "focus", "zacatecnik"],
+      "spoiler": false,
+      "status": "hlaseno",
+      "body": [
+        {"type": "p", "text": "Do budov se v Leonidě dá vstupovat mnohem častěji než v GTA V – obchody, bary, posilovny, kadeřnictví, banky, zastavárny i řada bytů. Ne každá budova je ale přístupná a některé interiéry se otevřou až v rámci aktivit nebo příběhu."},
+        {"type": "table", "head": ["Indikátor", "Význam"], "rows": [
+          ["tmavě modrá budova na mapě", "má přístupný vchod nebo interiér (někdy jen garáž, obchod nebo chodbu)"],
+          ["světle modrá budova", "zpravidla nepřístupná"],
+          ["bílá čára na minimapě", "vstupní dveře – ukáže se, když jste blízko"],
+          ["bílé dveře ve Focus módu", "lze vejít"],
+          ["červené dveře ve Focus módu", "dveře jsou pod alarmem"]
+        ]},
+        {"type": "steps", "items": [
+          "Otevřete mapu a najděte tmavě modrou budovu, nastavte waypoint.",
+          "U budovy aktivujte Focus (L3+R3 na PS5, LS+RS na Xboxu).",
+          "Vyhněte se červeně označeným dveřím, pokud nechcete spustit alarm."
+        ]},
+        {"type": "tip", "text": "Většina obchodů s oblečením a kadeřnictví má položky, které nejsou k dostání nikde jinde – vyplatí se je projít."},
+        {"type": "warn", "text": "Některé dveře a brány lze otevřít střelbou, ale hluk a poškození přilákají pozornost a mohou zvednout hledanost."}
+      ],
+      "sources": [
+        {"title": "GameRiv – How to find buildings you can enter using the map", "url": "https://gameriv.com/gta-6-how-to-find-buildings-you-can-enter-using-the-map/"},
+        {"title": "Kotaku – 32 spoiler-free tips", "url": "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"},
+        {"title": "GTABase – Wanted level explained", "url": "https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "mile-zero-air-station",
+      "title": "Mile Zero Air Station: stíhačka, tank a jak se dostat dovnitř",
+      "summary": "Vojenská základna na jihu Keys je jediné místo, kde rychle seženete stíhačku P-996 Lazer nebo tank Rhino. Návod, jak vniknout a utéct.",
+      "tags": ["mapa", "vozidla", "armada", "hledanost"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Mile Zero Air Station leží na Goose Key v jihozápadním rohu mapy (Mariana County, jihovýchodně od Key Lento). Je dostupná hned po misi Gone Fishing."},
+        {"type": "table", "head": ["Vozidlo", "Typ"], "rows": [
+          ["Hauners P-996 Lazer", "stíhačka (rakety + kulomety), v hangárech"],
+          ["Hauners Rhino", "tank, řada tanků v pravé dolní části základny"],
+          ["Hauners APC", "obrněný transportér"],
+          ["Botticher Buzzard", "vrtulník"]
+        ]},
+        {"type": "steps", "items": [
+          "Přijeďte po jižní přístupové silnici k jihovýchodnímu rohu základny.",
+          "Najděte velký hliněný val u plotu s ostnatým drátem (Mile Zero Air Station South Stunt Jump).",
+          "Rozjeďte se a přeskočte plot – přistanete uvnitř a vyhnete se boji u hlavní brány.",
+          "Zamiřte k hangárům (jet) nebo k řadě tanků. Do stíhačky nastoupíte chycením za hranu u kokpitu.",
+          "Co nejdřív opusťte základnu – vojáci střílejí okamžitě."
+        ]},
+        {"type": "warn", "text": "Vjezd hlavní bránou znamená přestřelku s vojáky a obrněnci. Ničení v tanku je nejrychlejší cesta k šesti hvězdám, ze kterých se nedá utéct – před návštěvou ručně uložte."},
+        {"type": "tip", "text": "Jízda v tanku plní i skrytou trofej Challenging Tank (likvidace nepřátel z tanku)."}
+      ],
+      "sources": [
+        {"title": "Beebom – GTA 6 Military Base Location", "url": "https://beebom.com/gta-6-military-base-location/"},
+        {"title": "Destructoid – How to steal a fighter jet", "url": "https://www.destructoid.com/how-to-steal-a-fighter-jet-from-the-military-base-in-gta-6/"},
+        {"title": "Insider Gaming – Fastest 6-star wanted level", "url": "https://insider-gaming.com/fastest-6-star-wanted-level-gta-6-escape"}
+      ],
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "sluzby-na-mape",
+      "title": "Důležitá místa na mapě: Ammu-Nation, Pay 'n' Spray a safehouse",
+      "summary": "Kde nakupovat zbraně a vybavení, kde přelakovat auto a kde se ukládá. Přehled služeb, které budete používat nejčastěji.",
+      "tags": ["mapa", "obchody", "ammu-nation", "zacatecnik"],
+      "spoiler": false,
+      "status": "potvrzeno",
+      "body": [
+        {"type": "p", "text": "Ammu-Nation má na mapě vyznačenou úroveň nabídky: limited, standard, hunting nebo expanded. Odstřelovací pušky prodávají jen obchody s rozšířenou nabídkou (expanded)."},
+        {"type": "table", "head": ["Expanded Ammu-Nation", "Kde"], "rows": [
+          ["Big Shots", "Hamlet"],
+          ["Woodhatch", "Capri"],
+          ["Phil's", "Vice City"],
+          ["Iron & Oak", "Vice City"],
+          ["Prestige Firearms", "Ocean Beach, Vice City"],
+          ["Black Eagle", "severozápadně od Vice City"]
+        ]},
+        {"type": "list", "items": [
+          "Ammu-Nation se symbolem trička prodává i oblečení a vybavení – padáky (Parachute Bag) najdete na stojanu, šátky (bandana) poslouží jako maska.",
+          "Ammu-Nation má i skříňku na zbraně (weapon locker), kde si vyzvednete vlastní zbraně po smrti nebo zatčení.",
+          "Pay 'n' Spray: 19 poboček (4 Mariana, 10 Vice-Dale, 1 Leonard, 2 Kelly, 2 Lummox). Nabízí opravu, přelakování a později registraci kradených aut. Poprvé se s ním setkáte v misi Unwanted Attention (Peyton's Scrapyard).",
+          "Opravy u benzinových pump bývají levnější než přes aplikaci Scooter Bros."
+        ]},
+        {"type": "p", "text": "Safehouse se ve hře nekupují jako v GTA V – dostáváte je postupně příběhem. Prvním je Jasonův dům v Key Lento (jen Kapitola 1), poté Starlet Motel v Kelly County. V safehouse se můžete osprchovat – sprcha smyje krev, která u policie budí podezření. Garáže pro další auta lze dokoupit později."},
+        {"type": "warn", "text": "Seznam expanded obchodů pochází z PowerPyx, který v textu uvádí „5 obchodů“, ale vyjmenovává šest. Ověřte si úroveň obchodu přímo na mapě."}
+      ],
+      "sources": [
+        {"title": "PowerPyx – How to Get Sniper Rifle", "url": "https://www.powerpyx.com/?p=373620"},
+        {"title": "Metaforge – Pay 'n' Spray locations", "url": "https://metaforge.app/gta-6/gta-6-pay-n-spray-locations-how-to-lose-the-cops"},
+        {"title": "Insider Gaming – When do you get a new safehouse", "url": "https://insider-gaming.com/when-do-you-get-new-safehouse-gta-6-explained/"},
+        {"title": "GTABase – Wanted level explained", "url": "https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide"},
+        {"title": "Kotaku – 32 spoiler-free tips", "url": "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"}
+      ],
+      "updated": "2026-11-28"
+    }
+  ]
+}
