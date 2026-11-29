@@ -32,7 +32,10 @@ await pg.click('th[data-sort="num"]'); out.push('sorted first: ' + (await pg.$ev
 // kvíz
 await pg.goto(U('/quiz/index.html')); await pg.click('[data-q-start]'); await pg.click('.quiz__opts button'); out.push('quiz exp: ' + ((await pg.textContent('.quiz__exp')) || '').slice(0, 60));
 // mapa
-await pg.goto(U('/map/index.html')); await pg.click('.lmap__r[data-region="kelly-county"]'); out.push('map panel: ' + ((await pg.textContent('[data-map-panel] h3')) || ''));
+await pg.goto(U('/map/index.html')); await pg.waitForSelector('[data-imap].is-ready'); await pg.click('[data-preset="coll"]'); await pg.click('.arow[data-area]'); out.push('map panel: ' + ((await pg.textContent('.imap__list h2')) || '') + ', items ' + (await pg.$$eval('.imap__list .mi', (e) => e.length)));
+// cheaty a 100 %
+await pg.goto(U('/cheats/index.html')); await pg.click('[data-f-chip="cat"][data-v="filter"]'); out.push('cheats filters: ' + (await pg.$$eval('.chc:not([hidden])', (e) => e.length)));
+await pg.goto(U('/100-percent-checklist/index.html')); await pg.check('[data-trk="h100:story"]'); await pg.waitForTimeout(100); out.push('100% after story: ' + (await pg.textContent('[data-h100-ring] span')));
 // spoilery
 await pg.goto(U('/missions/index.html')); const hiddenSp = await pg.$$eval('tr.sp-hidden', (e) => e.length); out.push('spoiler rows blurred: ' + hiddenSp);
 // motiv

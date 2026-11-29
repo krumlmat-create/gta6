@@ -46,3 +46,7 @@ Sledovaní konkurenti:
 4. **Další jazyky:** SK, DE, PL.
    - Stačí přidat slovník do `src/i18n.mjs` a pole `<jazyk>` do obsahu.
 5. **Sporné údaje sjednocovat.** Každý den projít „reported“ položky, které už mají 2+ zdroje, a povýšit je na „confirmed“.
+
+
+## Aktualizace 29. 11. 2026: GTABase
+Podrobný rozbor GTABase (mapa, cheaty, 100 %, databáze) a matice pokrytí je v `research/gtabase_mapa.md`. Mapa má nově 1 204 míst ve 33 vrstvách a funkce, které GTABase dává jen ve VIP (vlastní značky bez limitu, profily hraní), zdarma.

@@ -20,18 +20,26 @@ python3 tools/dedupe.py              # sloučí duplicitní návody (mapa duplic
   - Nový jazyk znamená doplnit `T`, `CH`, `SEG` a pole `<jazyk>` v obsahu.
 - **`src/build.mjs`** – generátor všech stránek:
   - návody, kapitoly, mise, vozidla, zbraně, postavy, gangy, mapa, zvířata, trofeje, sběratelské, cheaty, rádia, časová osa, hra, FAQ, slovníček;
-  - nástroje: porovnání, můj postup, kvíz, Jaká postava jsi?, peníze za hodinu;
+  - nástroje: porovnání, můj postup, checklist na 100 % (`/100-percent-checklist/`), kvíz, Jaká postava jsi?, peníze za hodinu;
+  - interaktivní mapa (`/map/`, `/cs/mapa/`) a stránka každé vrstvy s odškrtávacím seznamem;
+  - cheaty: všech 61 kódů s výzvami, přepínač PS5/Xbox, kopírování, procvičení, odškrtávání;
   - herci a hlasy, trailery, co je nového, videa, tvůrci, podpora;
   - sekce Striptýzové kluby a noční život (`/strip-clubs/`, `/cs/striptyzove-kluby/`): rozcestník a stránka každého klubu;
   - vyhledávací index, PWA, sitemap.
 - **`src/clubs.mjs`** – data sekce Striptýzové kluby: kluby, mise, noční život, videa, FAQ a zdroje. Jen obsah o hře, žádní skuteční lidé ani screenshoty z cizích webů. Návod `gta-6-strip-clubs-locations-access` nemá vlastní stránku, vede na tuto sekci.
 - **`src/persona.mjs`** – otázky kvízu Jaká postava jsi? Jen z předstartovních oficiálních popisů, bez spoilerů.
+- **`src/mapdata.mjs`** – data mapy: oblasti (souřadnice na vlastní schematické mapě), vrstvy, rychlé sady a načítání `content/map/*.tsv`.
+  - Id položky je `<vrstva>-<hash>` a nesmí se měnit (navázané nalezené, oblíbené a poznámky uživatelů). Build hlídá duplicity a neznámé oblasti.
 - **`src/art.mjs`** – vlastní SVG grafika: hero Vice City, motivy kapitol, schematická mapa, neonová tabule klubů. Žádné assety Rockstaru.
 - **`src/assets/`**
   - `site.css` – design systém, tmavý a světlý motiv.
-  - `site.js` – hledání, chat, spoilery podle postupu, trackery, porovnání, kvízy, mapa.
+  - `site.js` – hledání, chat, spoilery podle postupu, trackery, porovnání, kvízy.
+  - `map.js` – interaktivní mapa: vrstvy, rychlé sady, filtry, profily hraní, oblíbené, poznámky, vlastní značky, záloha (soubor i kód), odkaz `#i=<id>`, celá obrazovka, zkratky.
+  - `cheats.js` – přepínač PS5/Xbox, kopírování a procvičení kódu; `hundred.js` – vážený odhad 100 % a doplnění z mapy.
 - **`content/guides/*.json`** – návody `{ "articles": [...] }`, schéma v `content/guides/SCHEMA.md`.
 - **`content/db/*.json`** – databáze, schéma v `content/db/SCHEMA.md`:
+  - `cheats.json` – 61 cheatů (kód `U/D/L/R`, kategorie, odemčení); generuje se ověřením ve 3 zdrojích;
+  - `completion.json` – požadavky na 100 % s váhami;
   - `money.json` – peníze za hodinu;
   - `videos.json` a `media-core.json` – videa, tvůrci a komunity.
 - **`content/changelog.json`** – záznamy pro stránku „Co je nového“ (`{date, en, cs}`). Denní úloha sem přidává, co změnila.
@@ -41,6 +49,7 @@ python3 tools/dedupe.py              # sloučí duplicitní návody (mapa duplic
 - **`server-php/chat.php`** – stejný chatbot pro klasický PHP hosting. Kopíruje se do `dist/api/` jen bez Vercelu.
 - **`research/`**
   - `konkurence_v2.md` – srovnání s konkurencí a další kroky.
+  - `gtabase_mapa.md` – rozbor GTABase (mapa, cheaty, 100 %, databáze) a matice pokrytí.
   - `titles_index.tsv` – seznam všech návodů pro kontrolu duplicit.
 
 ## Spoilery
