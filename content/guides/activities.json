@@ -5293,8 +5293,8 @@
        "cs": "Jídlo a pití dávají dočasné bonusy; obchody s alkoholem prodávají lihoviny a svačiny (14 obchodů, každý lze vykrást za $100-3,000)."
       },
       {
-       "en": "Dancing at a club and drinking with your partner raise the relationship; frequent solo strip club visits lower it.",
-       "cs": "Tanec v klubu a pití s partnerem zvyšují vztah; časté samostatné návštěvy striptýzových klubů ho snižují."
+       "en": "Dancing at a club and drinking with your partner raise the relationship; post-launch guides say strip club visits don't count against it.",
+       "cs": "Tanec v klubu a pití s partnerem zvyšují vztah; průvodci po vydání uvádějí, že návštěvy striptýzových klubů ho nesnižují."
       },
       {
        "en": "Over-drinking makes you wasted, which hurts aim and balance; plan fights and driving accordingly.",
@@ -5311,6 +5311,7 @@
     }
    ],
    "related": [
+    "gta-6-strip-clubs-locations-access",
     "pool-opponents-all-7-locations-gta-6",
     "gta-6-date-night-activities-and-its-a-date-mission"
    ],
@@ -5332,7 +5333,7 @@
      "url": "https://www.gtabase.com/gta-6/missions/its-a-date"
     }
    ],
-   "updated": "2026-11-28"
+   "updated": "2026-11-29"
   },
   {
    "id": "gta-6-date-night-activities-and-its-a-date-mission",
@@ -8789,6 +8790,232 @@
     }
    ],
    "updated": "2026-11-28"
+  },
+  {
+   "id": "gta-6-strip-clubs-locations-access",
+   "chapter": "aktivity",
+   "kind": "list",
+   "status": "confirmed",
+   "spoiler": false,
+   "updated": "2026-11-29",
+   "slug": {
+    "en": "gta-6-strip-clubs-locations",
+    "cs": "striptyzove-kluby-gta-6"
+   },
+   "title": {
+    "en": "GTA 6 strip clubs: all 3 locations, access and what you can do",
+    "cs": "Striptýzové kluby v GTA 6: všechna 3 místa, přístup a co se tam dá dělat"
+   },
+   "summary": {
+    "en": "Where NINE1NINE, Jack of Hearts and Delights Cabaret are, which ones are open from the start, what a private dance costs and whether visits affect Jason and Lucia's relationship.",
+    "cs": "Kde najdeš NINE1NINE, Jack of Hearts a Delights Cabaret, které jsou otevřené od začátku, kolik stojí soukromý tanec a jestli návštěvy ovlivňují vztah Jasona a Lucie."
+   },
+   "tags": [
+    "strip club",
+    "striptyz",
+    "nightlife",
+    "nocni zivot",
+    "jack of hearts",
+    "nine1nine",
+    "delights cabaret",
+    "vice city",
+    "port gellhorn"
+   ],
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Launch-day guides agree on three strip clubs in Leonida: two in Vice City and one in Port Gellhorn. Two are open from the start; Jack of Hearts opens with the story.",
+      "cs": "Průvodci z prvních dnů po vydání se shodují na třech striptýzových klubech v Leonidě: dva jsou ve Vice City, jeden v Port Gellhornu. Dva jsou otevřené od začátku, Jack of Hearts se otevře až s příběhem."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Club",
+       "cs": "Klub"
+      },
+      {
+       "en": "Where",
+       "cs": "Kde"
+      },
+      {
+       "en": "Access",
+       "cs": "Přístup"
+      },
+      {
+       "en": "Good to know",
+       "cs": "Dobré vědět"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "NINE1NINE",
+        "cs": "NINE1NINE"
+       },
+       {
+        "en": "Vice City, south of Crosstown",
+        "cs": "Vice City, jižně od Crosstownu"
+       },
+       {
+        "en": "Open from the start",
+        "cs": "Otevřeno od začátku"
+       },
+       {
+        "en": "Nightclub and strip club in one; the nearest open club early on",
+        "cs": "Noční a striptýzový klub v jednom; na začátku nejbližší otevřený klub"
+       }
+      ],
+      [
+       {
+        "en": "Jack of Hearts",
+        "cs": "Jack of Hearts"
+       },
+       {
+        "en": "Vice City, north of Crosstown (one guide places the entrance on Mirimar Drive)",
+        "cs": "Vice City, severně od Crosstownu (jeden průvodce uvádí vchod na Mirimar Drive)"
+       },
+       {
+        "en": "After the Chapter 3 story mission Welcome to Vice City",
+        "cs": "Po příběhové misi 3. kapitoly Welcome to Vice City"
+       },
+       {
+        "en": "Boobie Ike's club; Dre'Quan runs his label from here, so several missions start inside",
+        "cs": "Klub Boobieho Ikea; Dre'Quan odsud řídí svůj label, takže tu začíná několik misí"
+       }
+      ],
+      [
+       {
+        "en": "Delights Cabaret",
+        "cs": "Delights Cabaret"
+       },
+       {
+        "en": "Port Gellhorn",
+        "cs": "Port Gellhorn"
+       },
+       {
+        "en": "Open from the start",
+        "cs": "Otevřeno od začátku"
+       },
+       {
+        "en": "The only club outside Vice City",
+        "cs": "Jediný klub mimo Vice City"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What you can do inside",
+      "cs": "Co se dá dělat uvnitř"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Buy drinks, watch the stage show and tip the performers.",
+       "cs": "Koupit si pití, sledovat vystoupení na pódiu a dávat tanečnicím dýška."
+      },
+      {
+       "en": "Book a private dance for $300 – two guides list the same price.",
+       "cs": "Objednat soukromý tanec za $300 – stejnou cenu uvádějí dva průvodci."
+      },
+      {
+       "en": "Go as Jason, as Lucia or as a couple: both protagonists can visit, also together.",
+       "cs": "Jít za Jasona, za Lucii nebo ve dvou: klub můžou navštívit obě postavy, i spolu."
+      },
+      {
+       "en": "Nothing goes beyond dances: GTA 6 dropped prostitution, and tipping does not unlock a relationship with any dancer.",
+       "cs": "Nic nejde dál než tanec: GTA 6 vypustilo prostituci a dýška neodemknou vztah s žádnou tanečnicí."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Does it affect Jason and Lucia's relationship?",
+      "cs": "Ovlivní to vztah Jasona a Lucie?"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Post-launch guides say no: visits and private dances don't count as cheating and don't lower the relationship. A pre-launch report claimed that frequent visits would cause problems, but no guide written after release confirms it.",
+      "cs": "Průvodci po vydání tvrdí, že ne: návštěvy ani soukromé tance se nepočítají jako nevěra a vztah nesnižují. Jedna zpráva před vydáním tvrdila, že časté návštěvy budou dělat problémy, žádný průvodce psaný po vydání to ale nepotvrzuje."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Missions and collectibles",
+      "cs": "Mise a sběratelské předměty"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Jack of Hearts is the hub of Dre'Quan's and Boobie's Chapter 3 missions: Welcome to Vice City, Dealer's Choice, Top Billing, Boobie Time and Ride or Die. Fresh Evidence later starts in Dre'Quan's office here.",
+       "cs": "Jack of Hearts je centrem misí Dre'Quana a Boobieho ve 3. kapitole: Welcome to Vice City, Dealer's Choice, Top Billing, Boobie Time a Ride or Die. Později tu v Dre'Quanově kanceláři začíná i Fresh Evidence."
+      },
+      {
+       "en": "Collectible cards include the sets Jack of Hearts Dancers, Delights Dancers and Nine1Nine Dancers – see the collectible cards guide.",
+       "cs": "Mezi sběratelskými kartami jsou sady Jack of Hearts Dancers, Delights Dancers a Nine1Nine Dancers – viz návod ke sběratelským kartám."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Jack of Hearts door locked? You haven't reached Welcome to Vice City yet. NINE1NINE, south of Crosstown, is the nearest club that is already open.",
+      "cs": "Dveře Jack of Hearts zamčené? Ještě jsi nedošel k misi Welcome to Vice City. Nejbližší už otevřený klub je NINE1NINE jižně od Crosstownu."
+     }
+    }
+   ],
+   "related": [
+    "mission-welcome-to-vice-city",
+    "mission-dealers-choice",
+    "mission-top-billing",
+    "mission-boobie-time",
+    "mission-ride-or-die",
+    "gta-6-bars-and-nightlife-venues-where-to-drink-and-play",
+    "gta-6-collectible-cards-all-18-sets",
+    "jason-and-lucia-s-relationship-in-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "Beebom – All GTA 6 strip club locations",
+     "url": "https://beebom.com/gta-6-strip-club-locations/"
+    },
+    {
+     "title": "GamerBlurb – GTA 6 strip club location guide",
+     "url": "https://gamerblurb.com/articles/gta-6-strip-club-location-guide"
+    },
+    {
+     "title": "GAMES.GG – GTA 6 strip club locations",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/gta-6-all-strip-club-locations/"
+    },
+    {
+     "title": "Playnews – GTA 6 strip clubs: NINE1NINE and Jack of Hearts",
+     "url": "https://www.playnews.gg/en/guides/gta-6-strip-clubs-where-to-find-the-nine1nine-and-the-jack-of-hearts-and-what-to-do-inside"
+    },
+    {
+     "title": "GAMES.GG – Can Jason cheat on Lucia in GTA 6?",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/can-jason-cheat-on-lucia-in-gta-6/"
+    },
+    {
+     "title": "esports.gg – Does Lucia cheat on Jason in GTA 6?",
+     "url": "https://esports.gg/guides/grand-theft-auto-6/does-lucia-cheat-on-jason-in-gta-6/"
+    },
+    {
+     "title": "EGW – Strip clubs in GTA 6: how many, where and what you can do",
+     "url": "https://egw.news/gaming/news/38578/strip-clubs-in-gta-6-how-many-where-to-find-and-wh-S-0259B9d"
+    }
+   ]
   }
  ]
 }

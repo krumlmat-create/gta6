@@ -135,7 +135,7 @@ for (const lang of LANGS) {
       case 'list': return `<ul>${(b.items || []).map((i) => `<li>${esc(tx(i))}</li>`).join('')}</ul>`;
       case 'tip': return `<aside class="note"><strong>${t.tip}</strong><p>${esc(tx(b.text))}</p></aside>`;
       case 'warn': return `<aside class="note note--warn"><strong>${t.warn}</strong><p>${esc(tx(b.text))}</p></aside>`;
-      case 'table': return `<div class="tbl"><table><thead><tr>${(b.head || []).map((h) => `<th>${esc(tx(h))}</th>`).join('')}</tr></thead><tbody>${(b.rows || []).map((r) => `<tr>${r.map((c) => `<td>${esc(tx(c))}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+      case 'table': { const hd = (b.head || []).map((h) => tx(h)); return `<div class="tbl${hd.length >= 3 ? ' tbl--stack' : ''}"><table><thead><tr>${hd.map((h) => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${(b.rows || []).map((r) => `<tr>${r.map((c, i) => `<td${hd[i] ? ` data-label="${esc(hd[i])}"` : ''}>${esc(tx(c))}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`; }
       case 'video': return /^[A-Za-z0-9_-]{11}$/.test(b.youtubeId || '') ? yt({ youtubeId: b.youtubeId, title: b.title || 'Video', creator: b.creator }) : '';
       default: return b.text ? `<p>${esc(tx(b.text))}</p>` : '';
     }

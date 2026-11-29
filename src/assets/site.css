@@ -619,3 +619,14 @@ tr.is-done td .name{text-decoration:line-through}
 /* světlý motiv: hlavička nad tmavým hero na úvodu zůstává světlá, slunečná čísla tmavší kvůli kontrastu */
 :root[data-theme=light] .home .top:not(.is-solid){--bg:#140B2E;--bg-2:#1C1040;--ink:#FFF4EC;--ink-2:#D9CCE8;--ink-3:#A797C2;--line:rgba(255,236,246,.12);--line-2:rgba(255,236,246,.22);--card:rgba(255,255,255,.04);--card-hi:rgba(255,255,255,.07);color:#FFF4EC}
 :root[data-theme=light] .mtop__n,:root[data-theme=light] .pv-cash,:root[data-theme=light] .trl__meta time{color:#B4500C}
+
+/* tabulky v návodech: na mobilu se 3+ sloupci jako karty (popisek z hlavičky) */
+@media (max-width:600px){
+  .tbl--stack{overflow:visible;border:0;background:none}
+  .tbl--stack thead{display:none}
+  .tbl--stack table,.tbl--stack tbody,.tbl--stack tr{display:block;width:100%}
+  .tbl--stack tr{border:1px solid var(--line);border-radius:var(--r);background:var(--card);padding:10px 14px;margin-bottom:10px}
+  .tbl--stack td{display:grid;grid-template-columns:minmax(84px,34%) 1fr;gap:10px;border:0;padding:4px 0;font-size:15px}
+  .tbl--stack td::before{content:attr(data-label);color:var(--ink-3);font-size:13px}
+  .tbl--stack td:first-child{font-weight:750}
+}
