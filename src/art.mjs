@@ -109,3 +109,34 @@ export function leonidaMap(regions = []) {
 ${Object.entries(shapes).map(([id, s]) => `<a class="lmap__r" data-region="${id}" href="#${id}"${known.size && !known.has(id) ? ' aria-disabled="true"' : ''}><path d="${s.d}"/><text x="${s.lx}" y="${s.ly}" text-anchor="middle">${id.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase()).replace('Vice Dale', 'Vice-Dale')}</text></a>`).join('')}
 </svg>`;
 }
+
+// Sekce Striptýzové kluby: svislá klubová tabule se třemi neonovými cedulemi (vlastní ilustrace, žádné assety Rockstaru).
+// id s předponou cb- kvůli kolizím s ostatními SVG na stránce.
+const CB_NEON = { cyan: '#3DF2FF', rose: '#FF2D8A', red: '#FF4B4B' };
+const cbSign = (c, y) => {
+  const col = CB_NEON[c.neon] || CB_NEON.rose, x = 80, w = 480, cx = x + w / 2;
+  const label = c.id === 'delights-cabaret' ? `<text x="${cx}" y="${y + 66}" text-anchor="middle" class="sg-script" fill="none" stroke="${col}" stroke-width="2.4">Delights</text><text x="${cx}" y="${y + 94}" text-anchor="middle" class="sg-small" fill="${col}">CABARET</text>`
+    : c.id === 'jack-of-hearts' ? `<path d="M${cx - 150} ${y + 58} c-22 -16 -32 -26 -32 -37 a16 16 0 0 1 32 -7 a16 16 0 0 1 32 7 c0 11 -10 21 -32 37z" fill="none" stroke="${col}" stroke-width="3"/><text x="${cx + 26}" y="${y + 52}" text-anchor="middle" class="sg-mid" fill="none" stroke="${col}" stroke-width="2">JACK OF</text><text x="${cx + 26}" y="${y + 90}" text-anchor="middle" class="sg-mid" fill="none" stroke="${col}" stroke-width="2">HEARTS</text>`
+    : `<text x="${cx}" y="${y + 76}" text-anchor="middle" class="sg-big" fill="none" stroke="${col}" stroke-width="2.6">${c.name}</text>`;
+  return `<g class="sg sg--${c.neon}" filter="url(#cb-glow)"><rect x="${x}" y="${y}" width="${w}" height="112" rx="16" fill="rgba(10,2,14,.6)" stroke="${col}" stroke-opacity=".6" stroke-width="2.5"/>${label}</g>`;
+};
+export const clubBoard = (clubs) => `<svg viewBox="0 0 640 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+<defs>
+ <linearGradient id="cb-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0E0313"/><stop offset=".6" stop-color="#2A0A32"/><stop offset="1" stop-color="#4A0F3E"/></linearGradient>
+ <radialGradient id="cb-ball" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#FFF6FB"/><stop offset=".45" stop-color="#C9B2D6"/><stop offset="1" stop-color="#4B3360"/></radialGradient>
+ <pattern id="cb-facets" width="11" height="11" patternUnits="userSpaceOnUse"><path d="M0 0H11V11" fill="none" stroke="#1B0A24" stroke-opacity=".55" stroke-width="1.2"/></pattern>
+ <filter id="cb-glow" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <linearGradient id="cb-beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE7F3" stop-opacity=".3"/><stop offset="1" stop-color="#FFE7F3" stop-opacity="0"/></linearGradient>
+ <symbol id="cb-palm" viewBox="0 0 120 300"><path d="M62 300 C58 220 56 150 64 70" stroke="#0B0210" stroke-width="9" fill="none"/><path d="M64 70 C30 50 10 60 0 80 C26 66 44 66 64 74 M64 70 C96 46 116 54 120 74 C98 64 82 64 64 74 M64 70 C40 30 20 22 8 26 C30 36 48 52 64 72 M64 70 C84 26 104 18 116 22 C96 34 80 50 64 72 M64 70 C62 36 56 14 46 4 C60 22 64 44 66 72" stroke="#0B0210" stroke-width="7" fill="none" stroke-linecap="round"/></symbol>
+</defs>
+<rect width="640" height="720" fill="url(#cb-sky)"/>
+${Array.from({ length: 30 }, (_, i) => `<circle cx="${(i * 149) % 640}" cy="${(i * 61) % 260}" r="${i % 5 ? 1 : 1.6}" fill="#FFE7F3" opacity="${0.25 + (i % 4) * 0.15}"/>`).join('')}
+<polygon points="320,78 170,720 280,720" fill="url(#cb-beam)" class="beam"/><polygon points="320,78 380,720 500,720" fill="url(#cb-beam)" class="beam beam--2"/>
+<line x1="320" y1="0" x2="320" y2="44" stroke="#C9B2D6" stroke-width="2"/><circle cx="320" cy="78" r="34" fill="url(#cb-ball)"/><circle cx="320" cy="78" r="34" fill="url(#cb-facets)"/>
+<g fill="#13041A">${[[0, 430, 110, 290], [100, 470, 90, 250], [450, 450, 90, 270], [530, 410, 110, 310]].map(([x, y, w, h]) => `<rect x="${x}" y="${y}" width="${w}" height="${h}"/>`).join('')}</g>
+<g fill="#FF9BCB" opacity=".5">${Array.from({ length: 22 }, (_, i) => { const xs = [14, 112, 462, 548][i % 4]; return `<rect x="${xs + (i * 13) % 70}" y="${460 + (i * 37) % 220}" width="6" height="9"/>`; }).join('')}</g>
+<rect x="72" y="150" width="496" height="520" rx="22" fill="#12041A" stroke="#3a1844" stroke-width="2"/>
+${clubs.slice(0, 3).map((c, i) => cbSign(c, 172 + i * 146)).join('')}
+<rect x="0" y="672" width="640" height="48" fill="#0B0210"/><path d="M0 690 H640" stroke="#FF2D8A" stroke-opacity=".35" stroke-width="2" stroke-dasharray="28 22"/>
+<use href="#cb-palm" x="-24" y="400" width="120" height="300"/><use href="#cb-palm" x="548" y="390" width="120" height="310"/>
+</svg>`;

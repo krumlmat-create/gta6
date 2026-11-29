@@ -15,16 +15,18 @@ python3 tools/dedupe.py              # sloučí duplicitní návody (mapa duplic
 ```
 
 ## Struktura
-- **`src/config.mjs`** – doména, datum vydání, Stripe odkazy, e-mail.
+- **`src/config.mjs`** – doména, datum vydání, Stripe odkazy, e-mail, Instagram webu (`social.instagram`; dokud je `null`, odkaz se nezobrazí).
 - **`src/i18n.mjs`** – jazyky, URL segmenty, kapitoly a všechny texty rozhraní.
   - Nový jazyk znamená doplnit `T`, `CH`, `SEG` a pole `<jazyk>` v obsahu.
 - **`src/build.mjs`** – generátor všech stránek:
   - návody, kapitoly, mise, vozidla, zbraně, postavy, gangy, mapa, zvířata, trofeje, sběratelské, cheaty, rádia, časová osa, hra, FAQ, slovníček;
   - nástroje: porovnání, můj postup, kvíz, Jaká postava jsi?, peníze za hodinu;
   - herci a hlasy, trailery, co je nového, videa, tvůrci, podpora;
+  - sekce Striptýzové kluby a noční život (`/strip-clubs/`, `/cs/striptyzove-kluby/`): rozcestník a stránka každého klubu;
   - vyhledávací index, PWA, sitemap.
+- **`src/clubs.mjs`** – data sekce Striptýzové kluby: kluby, mise, noční život, videa, FAQ a zdroje. Jen obsah o hře, žádní skuteční lidé ani screenshoty z cizích webů. Návod `gta-6-strip-clubs-locations-access` nemá vlastní stránku, vede na tuto sekci.
 - **`src/persona.mjs`** – otázky kvízu Jaká postava jsi? Jen z předstartovních oficiálních popisů, bez spoilerů.
-- **`src/art.mjs`** – vlastní SVG grafika: hero Vice City, motivy kapitol, schematická mapa. Žádné assety Rockstaru.
+- **`src/art.mjs`** – vlastní SVG grafika: hero Vice City, motivy kapitol, schematická mapa, neonová tabule klubů. Žádné assety Rockstaru.
 - **`src/assets/`**
   - `site.css` – design systém, tmavý a světlý motiv.
   - `site.js` – hledání, chat, spoilery podle postupu, trackery, porovnání, kvízy, mapa.
@@ -52,6 +54,7 @@ Položky se `"spoiler": true` se skryjí podle nastaveného postupu příběhem 
 3. Vercel → Settings → **Environment Variables**: `ANTHROPIC_API_KEY` (klíč z console.anthropic.com). Bez klíče chatbot odpovídá úryvky z webu.
 4. Vercel → Settings → **Domains**: přidat `gta6fanpage.com` a `www.gta6fanpage.com`. Vercel ukáže DNS záznamy.
 5. Webglobe → DNS domény: nastavit záznamy přesně podle Vercelu. Obvykle je to `A` pro `@` a `CNAME` pro `www`.
+6. Doména `gta6stripclub.com`: ve Vercelu → Domains přidat `gta6stripclub.com` i `www.gta6stripclub.com` (bez přesměrování v UI) a ve Webglobe nastavit jejich DNS stejně podle Vercelu. Přesměrování na `/strip-clubs/` (a `/cs/…` na `/cs/striptyzove-kluby/`) zařídí `vercel.json`.
 
 Hesla a klíče nikdy nepatří do kódu. Klíče jdou do Environment Variables na Vercelu.
 

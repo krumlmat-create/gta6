@@ -25,3 +25,9 @@ export const chat = { endpoint: process.env.VERCEL ? '/api/chat' : '/api/chat.ph
 
 // Kapitoly = „sjezdy“ na dálnici Leonidy. Pořadí = doporučené čtení. Názvy jsou v src/i18n.mjs (CH).
 export const chapterIds = ['zaciname', 'penize', 'pribeh', 'mapa', 'vozidla', 'zbrane', 'policie', 'tajemstvi', 'novinky'];
+
+// Sociální sítě webu. null = odkaz se nezobrazí. Instagram: jen název účtu (bez @), např. 'gta6fanpage'.
+// Zobrazí se v hlavičce, šuplíku, patičce, na stránce Podpořit a na konci každého návodu.
+export const social = {
+  instagram: null, // TODO název Instagramu webu o GTA
+};

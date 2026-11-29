@@ -9,6 +9,10 @@
     { "source": "/(.*)", "headers": [{ "key": "X-Content-Type-Options", "value": "nosniff" }, { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }] }
   ],
   "redirects": [
+    { "source": "/cs/:path*", "has": [{ "type": "host", "value": "gta6stripclub.com" }], "destination": "https://www.gta6fanpage.com/cs/striptyzove-kluby/", "permanent": true },
+    { "source": "/cs/:path*", "has": [{ "type": "host", "value": "www.gta6stripclub.com" }], "destination": "https://www.gta6fanpage.com/cs/striptyzove-kluby/", "permanent": true },
+    { "source": "/:path*", "has": [{ "type": "host", "value": "gta6stripclub.com" }], "destination": "https://www.gta6fanpage.com/strip-clubs/", "permanent": true },
+    { "source": "/:path*", "has": [{ "type": "host", "value": "www.gta6stripclub.com" }], "destination": "https://www.gta6fanpage.com/strip-clubs/", "permanent": true },
     { "source": "/:path*", "has": [{ "type": "host", "value": "gta6fanpage.com" }], "destination": "https://www.gta6fanpage.com/:path*", "permanent": true }
   ]
 }
