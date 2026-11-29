@@ -1,0 +1,1925 @@
+{
+ "updated": "2026-11-29",
+ "articles": [
+  {
+   "id": "gta-6-safe-codes-reported-list-and-why-most-are-random",
+   "chapter": "penize",
+   "kind": "list",
+   "title": {
+    "en": "GTA 6 safe codes: the four reported combinations and why most are random",
+    "cs": "GTA 6 kódy k trezorům: čtyři hlášené kombinace a proč je většina náhodná"
+   },
+   "summary": {
+    "en": "Only four fixed safe codes are published, all from one outlet. Three other guides say robbery codes are random and change on every robbery.",
+    "cs": "Zveřejněné jsou jen čtyři pevné kódy a všechny pocházejí z jednoho webu. Tři další návody tvrdí, že kódy při loupežích jsou náhodné a mění se."
+   },
+   "tags": [
+    "safe",
+    "codes",
+    "robbery",
+    "combination"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Beebom lists four combinations. Nobody else confirms them, and it does not say what is inside each safe or how the codes were found. Treat the table as unverified and try the code before you waste time hunting for notes.",
+      "cs": "Beebom uvádí čtyři kombinace. Nikdo jiný je nepotvrzuje a web neříká, co je v kterém trezoru ani jak se k kódům přišlo. Tabulku ber jako neověřenou a kód nejdřív zkus, než začneš hledat lístky."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Location",
+       "cs": "Místo"
+      },
+      {
+       "en": "Code",
+       "cs": "Kód"
+      },
+      {
+       "en": "Status",
+       "cs": "Stav"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Brian's Lockup",
+        "cs": "Brian's Lockup"
+       },
+       {
+        "en": "7700",
+        "cs": "7700"
+       },
+       {
+        "en": "Reported, one source",
+        "cs": "Hlášeno, jeden zdroj"
+       }
+      ],
+      [
+       {
+        "en": "Moonstone Boutique, back room",
+        "cs": "Moonstone Boutique, zadní místnost"
+       },
+       {
+        "en": "0420",
+        "cs": "0420"
+       },
+       {
+        "en": "Reported, one source",
+        "cs": "Hlášeno, jeden zdroj"
+       }
+      ],
+      [
+       {
+        "en": "Cottonmouth Lake, trailer safe",
+        "cs": "Cottonmouth Lake, trezor v přívěsu"
+       },
+       {
+        "en": "44017",
+        "cs": "44017"
+       },
+       {
+        "en": "Reported, one source",
+        "cs": "Hlášeno, jeden zdroj"
+       }
+      ],
+      [
+       {
+        "en": "Nova Auto Junkyard",
+        "cs": "Nova Auto Junkyard"
+       },
+       {
+        "en": "7777",
+        "cs": "7777"
+       },
+       {
+        "en": "Reported, one source",
+        "cs": "Hlášeno, jeden zdroj"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Sources disagree on whether codes are fixed",
+      "cs": "Zdroje se neshodnou, zda jsou kódy pevné"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "PlayNews and XboxPlay say flatly that robbery codes are random and that robbing the same shop twice gives a different code. GamesFuze says the same for open-world robberies and adds that story missions use fixed codes. PC Gamer is more careful: many are fixed, some seem random. A code list from another player's game may therefore simply not work in yours.",
+      "cs": "PlayNews a XboxPlay jasně píší, že kódy při loupežích jsou náhodné a při druhé loupeži stejné prodejny dostaneš jiný. GamesFuze říká totéž o loupežích ve volném světě a dodává, že příběhové mise mají kódy pevné. PC Gamer je opatrnější: mnoho kódů je pevných, některé působí náhodně. Seznam z cizí hry proto u tebe nemusí fungovat."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Finding the code yourself",
+      "cs": "Jak kód najít sám"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Search back offices, storage rooms, desks and notice boards for a note; check knocked-out guards, especially in banks. Press L3 + R3 for Focus to highlight objects.",
+       "cs": "Prohledej kanceláře, sklady, stoly a nástěnky kvůli lístku; zkontroluj omráčené stráže, hlavně v bankách. Focus (L3 + R3) zvýrazní předměty."
+      },
+      {
+       "en": "Aim at a cashier or owner and pick the Threaten or Safe Code? prompt. If one will not talk, try another employee.",
+       "cs": "Zamiř na pokladního nebo majitele a vyber Threaten nebo Safe Code?. Když jeden nemluví, zkus dalšího zaměstnance."
+      },
+      {
+       "en": "Before the robbery, the map entry of a business shows whether it has a safe, its security level and rough value of goods. The code you find shows in the lower right corner when you interact with the safe.",
+       "cs": "Před loupeží ukáže záznam podniku na mapě, zda má trezor, úroveň zabezpečení a hrubou hodnotu zboží. Nalezený kód se při interakci s trezorem zobrazí vpravo dole."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "No code: small safes can be lockpicked, padlocked boxes open with the Snap Gun, and most safes can be blown, which is loud and, per Beebom, hurts your criminal profile. Full method in the linked how-to.",
+      "cs": "Bez kódu: malé trezory jdou vypáčit, bedny s visacím zámkem otevře Snap Gun a většinu trezorů lze vyhodit, což je hlučné a podle Beebomu to škodí kriminálnímu profilu. Celý postup je v odkazovaném návodu."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Not the same thing: the HQ door code mentioned in our video-based secrets guide is a door keypad, not a safe.",
+      "cs": "Nejde o totéž: kód ke dveřím HQ z našeho návodu podle videí je klávesnice u dveří, ne trezor."
+     }
+    }
+   ],
+   "related": [
+    "how-crack-a-safe-gta-6",
+    "mission-safe-word",
+    "gta-6-robberies-every-type-from-stores",
+    "vid-robbery-tricks-scouting-marked-bills-atms"
+   ],
+   "sources": [
+    {
+     "title": "Beebom: How to Get Safe Codes in GTA 6",
+     "url": "https://beebom.com/gta-6-safe-codes/"
+    },
+    {
+     "title": "PC Gamer: How to get safe codes in GTA 6",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-safe-codes-combinations/"
+    },
+    {
+     "title": "PlayNews: GTA 6 Safe Codes",
+     "url": "https://www.playnews.gg/en/guides/gta-6-safe-codes-where-to-find-them-and-what-to-do-without-them"
+    },
+    {
+     "title": "XboxPlay: GTA 6 safe codes",
+     "url": "https://xboxplay.games/gta-6/gta-6-safe-codes-robberies-guide-all-combinations-77421"
+    },
+    {
+     "title": "GamesFuze: How to unlock safes when robbing stores",
+     "url": "https://gamesfuze.com/guides/gta-6-how-to-unlock-safes-when-robbing-stores/"
+    }
+   ],
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "gta-6-weather-storms-and-how-to-unlock-hurricanes",
+   "chapter": "mapa",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 weather and hurricanes: storm types, effects and how to unlock them",
+    "cs": "Počasí a hurikány v GTA 6: druhy bouří, dopady a jak je odemknout"
+   },
+   "summary": {
+    "en": "Weather in Leonida is local and persistent, but hurricanes only start after you finish Freddie's hidden bunker mission. Guides disagree on the reward and on what staying does.",
+    "cs": "Počasí v Leonidě je lokální a trvalé, ale hurikány se spustí až po dokončení Freddieho skryté mise v bunkru. Návody se rozcházejí v odměně i v tom, co dělá volba zůstat."
+   },
+   "tags": [
+    "weather",
+    "hurricane",
+    "storm",
+    "freddie",
+    "bunker"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": "medium",
+   "time": {
+    "en": "20 min",
+    "cs": "20 min"
+   },
+   "body": [
+    {
+     "type": "h",
+     "text": {
+      "en": "Everyday weather",
+      "cs": "Běžné počasí"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Weather is local: a storm can sit over Pelican Valley while a nearby area stays dry, and clouds move across the map. Wet ground and puddles linger after rain.",
+       "cs": "Počasí je lokální: bouře může viset nad Pelican Valley, zatímco o kousek dál je sucho, a mraky se po mapě pohybují. Po dešti zůstávají mokré povrchy a kaluže."
+      },
+      {
+       "en": "Reported types: rain, tropical storms with lightning, sea fog, morning mist. Heavy night rain in the Keys cuts visibility, and a storm over the swamp makes alligators hard to spot.",
+       "cs": "Hlášené druhy: déšť, tropické bouře s blesky, mořská mlha, ranní mlha. Silný noční déšť v Keys snižuje dohlednost a bouře nad bažinou ztěžuje vidět aligátory."
+      },
+      {
+       "en": "Wind is simulated: buildings and islands block it, and it ripples water and moves debris and hair. Aircraft in severe weather get turbulence and can take light damage if you stay too long. Citizens look for shelter.",
+       "cs": "Vítr je simulovaný: budovy a ostrovy ho blokují, čeří vodu a hýbe odpadky a vlasy. Letadla v silném počasí zažívají turbulence a při delším pobytu mohou utrpět lehké poškození. Lidé hledají úkryt."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "These points come from Rockstar interviews (Game Informer, Edge) plus GTABase and GamesRadar write-ups. Rockstar has not published numbers on storm frequency.",
+      "cs": "Tyto body vycházejí z rozhovorů s Rockstarem (Game Informer, Edge) a z textů GTABase a GamesRadar. Rockstar nezveřejnil žádná čísla o četnosti bouří."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Hurricanes: locked behind a side mission",
+      "cs": "Hurikány: zamčené za vedlejší misí"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Hurricanes do not appear in normal play. The unlock is the hidden Strangers & Freaks mission Retest Freddie's Defenses, available in any chapter as Jason or Lucia. It has no map marker.",
+      "cs": "Hurikány se v normální hře neobjeví. Odemkne je skrytá mise Retest Freddie's Defenses ze Strangers & Freaks, dostupná v kterékoli kapitole za Jasona i Lucii. Na mapě není označená."
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Go to Freddie's fenced compound on the north shore of Lake Leonida, North Leonard County. The gate intercom only sends you away.",
+       "cs": "Jeď k Freddieho oplocenému areálu na severním břehu Lake Leonida v North Leonard County. Domofon u brány tě jen pošle pryč."
+      },
+      {
+       "en": "On the east side push the orange shipping container off the hatch with the bulldozer, take the tunnel, and cross the yard. Use Focus for mines and shoot the drones.",
+       "cs": "Na východní straně posuň buldozerem oranžový kontejner z poklopu, projdi tunelem a přejdi dvůr. Focus ukáže miny, drony sestřel."
+      },
+      {
+       "en": "Talk to Freddie through the bunker intercom. He asks you to come back after upgrading. Wait for his text, which takes a few in-game days and may only arrive near North Leonard County.",
+       "cs": "Promluv s Freddiem přes interkom u bunkru. Požádá tě, ať se vrátíš po vylepšení obrany. Počkej na jeho zprávu, která přijde za pár herních dní a možná jen poblíž North Leonard County."
+      },
+      {
+       "en": "Return with an automatic weapon. Use the water tower in the northeast to get over the fence, cross the denser minefield and drones, and open the bunker door.",
+       "cs": "Vrať se s automatickou zbraní. Přes plot se dostaneš z vodárenské věže na severovýchodě, projdi hustším minovým polem a drony a otevři dveře bunkru."
+      },
+      {
+       "en": "When the hurricane warning shows on Freddie's screen, choose Leave or Stay.",
+       "cs": "Když se na Freddieho obrazovce objeví varování před hurikánem, zvol Leave nebo Stay."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where sources disagree",
+      "cs": "V čem se zdroje rozcházejí"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Detail",
+       "cs": "Detail"
+      },
+      {
+       "en": "Reports",
+       "cs": "Hlášení"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Reward",
+        "cs": "Odměna"
+       },
+       {
+        "en": "Khelnow: Gold G-Wagon and $25,000 for leaving. OutputLag: $5,000 to $7,500 plus Freddie's Dubsta. GTA6.house: about $6,000 plus the Benefactor (sells for $13,000), or $7,500 plus the Dubsta for staying. Our existing guide says $5,000.",
+        "cs": "Khelnow: Gold G-Wagon a $25 000 za odchod. OutputLag: $5 000 až $7 500 plus Freddieho Dubsta. GTA6.house: asi $6 000 plus Benefactor (prodej $13 000), nebo $7 500 plus Dubsta za zůstání. Náš stávající návod uvádí $5 000."
+       }
+      ],
+      [
+       {
+        "en": "Stay",
+        "cs": "Zůstat"
+       },
+       {
+        "en": "OutputLag: same pay, skips the storm, party montage. gta.guide: about a week passes and the relationship with your partner suffers. GTA6.house: Jason leaves a week later and the partner is annoyed.",
+        "cs": "OutputLag: stejná odměna, bouři přeskočíš, následuje párty montáž. gta.guide: uplyne asi týden a vztah s partnerem utrpí. GTA6.house: Jason odejde o týden později a partner je naštvaný."
+       }
+      ],
+      [
+       {
+        "en": "Storm scope",
+        "cs": "Rozsah bouře"
+       },
+       {
+        "en": "OutputLag: local, around the compound, clears in minutes, no flooding or tornadoes. GTA6.house and GameSpot (via GTA Town): hurricanes then spawn randomly across Leonida, cut visibility, hamper driving and damage trees and weak structures.",
+        "cs": "OutputLag: lokální, kolem areálu, za pár minut zmizí, bez záplav a tornád. GTA6.house a GameSpot (přes GTA Town): hurikány pak vznikají náhodně po celé Leonidě, snižují dohlednost, ztěžují řízení a poškozují stromy a slabší stavby."
+       }
+      ],
+      [
+       {
+        "en": "Trophy",
+        "cs": "Trofej"
+       },
+       {
+        "en": "gta.guide: counts toward Strangers & Freaks. OutputLag: unclear, check the trophy counter.",
+        "cs": "gta.guide: počítá se do Strangers & Freaks. OutputLag: nejasné, sleduj počítadlo trofeje."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Nobody documents how to switch hurricanes off or how long they last. If you want a storm-free file, save manually before the second visit; there is no mission replay.",
+      "cs": "Nikdo nedokumentuje, jak hurikány vypnout ani jak dlouho trvají. Chceš-li soubor bez bouří, ulož ručně před druhou návštěvou; opakování misí neexistuje."
+     }
+    }
+   ],
+   "related": [
+    "dr-merle-and-freddie-stamina-missions-gta-6",
+    "strangers-and-freaks-trophy-which-8-strands-count",
+    "gta-6-saves-mission-replay-and-missable-content",
+    "gta-6-known-bugs-and-workarounds"
+   ],
+   "sources": [
+    {
+     "title": "Dexerto: GTA 6 weather system (Game Informer interview)",
+     "url": "https://www.dexerto.com/gta/gta-6s-weather-system-revealed-with-hurricanes-tropical-storms-dynamic-wind-3413591/"
+    },
+    {
+     "title": "GamesRadar: GTA 6 weather (Edge interview)",
+     "url": "https://gamesradar.com/games/grand-theft-auto/gta-6s-weather-will-rock-your-boat-damage-your-plane-and-send-vice-city-denizens-seeking-shelter"
+    },
+    {
+     "title": "GTABase: weather system explained",
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-weather-system-explained-storms-hurricanes-wind"
+    },
+    {
+     "title": "GTA Boss: GTA 6 weather",
+     "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-weather"
+    },
+    {
+     "title": "Khelnow: unlock hurricane weather",
+     "url": "https://khelnow.com/gaming/unlock-hurricane-weather-in-gta-6-202611"
+    },
+    {
+     "title": "OutputLag: hurricane mission",
+     "url": "https://outputlag.com/guides/gta-6-hurricane/"
+    },
+    {
+     "title": "gta.guide: how to unlock hurricanes",
+     "url": "https://gta.guide/gta-6/guides/how-to-unlock-hurricanes"
+    },
+    {
+     "title": "GTA6.house: hurricane",
+     "url": "https://gta6.house/library/activities/hurricane"
+    },
+    {
+     "title": "GTA Town: hurricanes via hidden bunker",
+     "url": "https://gtatown.com/news/gta-6-hurricanes-unlock-through-a-hidden-bunker-mission"
+    }
+   ],
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "gta-6-trailer-songs-and-which-radio-station-plays-them",
+   "chapter": "novinky",
+   "kind": "list",
+   "title": {
+    "en": "GTA 6 trailer songs: every track by trailer and the in-game radio station",
+    "cs": "Písně z trailerů GTA 6: každá skladba podle traileru a rádio ve hře"
+   },
+   "summary": {
+    "en": "Songs from Trailer 1, Trailer 2, the Netflix Extended Look and the launch trailer, with the radio station that plays each one in the released game.",
+    "cs": "Písně z Trailer 1, Trailer 2, Extended Look na Netflixu a z launch traileru i s rádiem, které je ve vydané hře hraje."
+   },
+   "tags": [
+    "music",
+    "trailer",
+    "radio",
+    "soundtrack"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Only the Trailer 1 and 2 headline songs are officially credited. The other trailer songs were identified by outlets, and the station column comes from KeenGamer and Beebom's station playlists, published on launch day. Where they differ it is noted.",
+      "cs": "Oficiálně uvedené jsou jen hlavní písně z Trailer 1 a 2. Ostatní skladby určily weby a sloupec s rádiem vychází z playlistů stanic na KeenGameru a Beebomu z den vydání. Rozdíly jsou uvedeny."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Trailer 1 (4 Dec 2023) and Trailer 2 (6 May 2025)",
+      "cs": "Trailer 1 (4. 12. 2023) a Trailer 2 (6. 5. 2025)"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Song / artist",
+       "cs": "Skladba / interpret"
+      },
+      {
+       "en": "Video",
+       "cs": "Video"
+      },
+      {
+       "en": "Radio station",
+       "cs": "Rádio"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Love Is a Long Road, Tom Petty",
+        "cs": "Love Is a Long Road, Tom Petty"
+       },
+       {
+        "en": "Trailer 1",
+        "cs": "Trailer 1"
+       },
+       {
+        "en": "V-Rock",
+        "cs": "V-Rock"
+       }
+      ],
+      [
+       {
+        "en": "Hot Together, The Pointer Sisters",
+        "cs": "Hot Together, The Pointer Sisters"
+       },
+       {
+        "en": "Trailer 2",
+        "cs": "Trailer 2"
+       },
+       {
+        "en": "Vice City FM",
+        "cs": "Vice City FM"
+       }
+      ],
+      [
+       {
+        "en": "Thunder Island, Jay Ferguson",
+        "cs": "Thunder Island, Jay Ferguson"
+       },
+       {
+        "en": "Trailer 2",
+        "cs": "Trailer 2"
+       },
+       {
+        "en": "V-Rock",
+        "cs": "V-Rock"
+       }
+      ],
+      [
+       {
+        "en": "Everybody Have Fun Tonight, Wang Chung",
+        "cs": "Everybody Have Fun Tonight, Wang Chung"
+       },
+       {
+        "en": "Trailer 2",
+        "cs": "Trailer 2"
+       },
+       {
+        "en": "Vice City FM",
+        "cs": "Vice City FM"
+       }
+      ],
+      [
+       {
+        "en": "Talkin' to Myself Again, Tammy Wynette",
+        "cs": "Talkin' to Myself Again, Tammy Wynette"
+       },
+       {
+        "en": "Trailer 2",
+        "cs": "Trailer 2"
+       },
+       {
+        "en": "Back Country Radio",
+        "cs": "Back Country Radio"
+       }
+      ],
+      [
+       {
+        "en": "Child Support, Zenglen (with 5 Etwal)",
+        "cs": "Child Support, Zenglen (s 5 Etwal)"
+       },
+       {
+        "en": "Trailer 2",
+        "cs": "Trailer 2"
+       },
+       {
+        "en": "Not found on any station list",
+        "cs": "Na žádném seznamu stanic nenalezeno"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Trailer 2 also has an Ammu-Nation ad with a version of I Love Rock 'n' Roll; GTABase credits The Arrows, but the performer is not confirmed and no station was found. Trailer 2 song lists differ slightly between outlets; the NME list omits Thunder Island.",
+      "cs": "V Trailer 2 hraje i reklama Ammu-Nation s verzí I Love Rock 'n' Roll; GTABase uvádí The Arrows, ale interpret není potvrzen a rádio se nenašlo. Seznamy písní z Trailer 2 se mezi weby mírně liší; NME vynechává Thunder Island."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Netflix: Grand Theft Auto VI: An Extended Look (27 Aug 2026)",
+      "cs": "Netflix: Grand Theft Auto VI: An Extended Look (27. 8. 2026)"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Song / artist",
+       "cs": "Skladba / interpret"
+      },
+      {
+       "en": "Radio station",
+       "cs": "Rádio"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Pop Bottles, Birdman and Lil Wayne",
+        "cs": "Pop Bottles, Birdman a Lil Wayne"
+       },
+       {
+        "en": "Dirty South Classics",
+        "cs": "Dirty South Classics"
+       }
+      ],
+      [
+       {
+        "en": "Skrilla, Kodak Black",
+        "cs": "Skrilla, Kodak Black"
+       },
+       {
+        "en": "Dirty South Classics (KeenGamer also lists VCRR)",
+        "cs": "Dirty South Classics (KeenGamer uvádí i VCRR)"
+       }
+      ],
+      [
+       {
+        "en": "Pound Town, Sexyy Red and Tay Keith",
+        "cs": "Pound Town, Sexyy Red a Tay Keith"
+       },
+       {
+        "en": "VCRR per KeenGamer; Beebom found none",
+        "cs": "VCRR podle KeenGameru; Beebom nenašel žádné"
+       }
+      ],
+      [
+       {
+        "en": "Let Your Love Flow, The Bellamy Brothers",
+        "cs": "Let Your Love Flow, The Bellamy Brothers"
+       },
+       {
+        "en": "Back Country Radio",
+        "cs": "Back Country Radio"
+       }
+      ],
+      [
+       {
+        "en": "Love Bites, Def Leppard",
+        "cs": "Love Bites, Def Leppard"
+       },
+       {
+        "en": "Emotion 98.3",
+        "cs": "Emotion 98.3"
+       }
+      ],
+      [
+       {
+        "en": "People Are People, Depeche Mode",
+        "cs": "People Are People, Depeche Mode"
+       },
+       {
+        "en": "Vice City FM",
+        "cs": "Vice City FM"
+       }
+      ],
+      [
+       {
+        "en": "But I Think It's a Dream, Captain & Tennille",
+        "cs": "But I Think It's a Dream, Captain & Tennille"
+       },
+       {
+        "en": "Emotion 98.3",
+        "cs": "Emotion 98.3"
+       }
+      ],
+      [
+       {
+        "en": "Cars and Girls, Prefab Sprout",
+        "cs": "Cars and Girls, Prefab Sprout"
+       },
+       {
+        "en": "Vice City FM",
+        "cs": "Vice City FM"
+       }
+      ],
+      [
+       {
+        "en": "Off the Grid, !!! feat. Meah Pace",
+        "cs": "Off the Grid, !!! feat. Meah Pace"
+       },
+       {
+        "en": "Stockyard FM",
+        "cs": "Stockyard FM"
+       }
+      ],
+      [
+       {
+        "en": "Devil Woman, Cliff Richard",
+        "cs": "Devil Woman, Cliff Richard"
+       },
+       {
+        "en": "Emotion 98.3",
+        "cs": "Emotion 98.3"
+       }
+      ],
+      [
+       {
+        "en": "Se Me Nota (Agarrame), Chimbala and Omega",
+        "cs": "Se Me Nota (Agarrame), Chimbala a Omega"
+       },
+       {
+        "en": "Cocoteo FM",
+        "cs": "Cocoteo FM"
+       }
+      ],
+      [
+       {
+        "en": "Against All Odds, Phil Collins",
+        "cs": "Against All Odds, Phil Collins"
+       },
+       {
+        "en": "Emotion 98.3 per KeenGamer; Beebom found none",
+        "cs": "Emotion 98.3 podle KeenGameru; Beebom nenašel žádné"
+       }
+      ],
+      [
+       {
+        "en": "Mine O' Mine, Aluna and Jayda G",
+        "cs": "Mine O' Mine, Aluna a Jayda G"
+       },
+       {
+        "en": "Flash FM",
+        "cs": "Flash FM"
+       }
+      ],
+      [
+       {
+        "en": "Inner Light, Elderbrook and Bob Moses",
+        "cs": "Inner Light, Elderbrook a Bob Moses"
+       },
+       {
+        "en": "Stockyard FM",
+        "cs": "Stockyard FM"
+       }
+      ],
+      [
+       {
+        "en": "Besito de Coco, Celia Cruz et al. (Beebom only)",
+        "cs": "Besito de Coco, Celia Cruz a další (jen Beebom)"
+       },
+       {
+        "en": "Radio La Ola",
+        "cs": "Radio La Ola"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Launch trailer (15 Oct 2026)",
+      "cs": "Launch trailer (15. 10. 2026)"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Flower in a Hurricane by Justice, featuring Tame Impala, SZA and King Gizzard & The Lizard Wizard. Rockstar named Justice as composers of the game's score, and the track is on GTA VI: The Album (34 songs, track 6 per KeenGamer). It is not on any in-game radio station, so you will not hear it while driving.",
+      "cs": "Flower in a Hurricane od Justice s hosty Tame Impala, SZA a King Gizzard & The Lizard Wizard. Rockstar označil Justice za autory skóre hry a skladba je na albu GTA VI: The Album (34 písní, podle KeenGameru 6. stopa). V žádném rádiu ve hře nehraje, při jízdě ji neuslyšíš."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Switch stations with the radio controls in the linked guide. For streaming, licensed music can be muted.",
+      "cs": "Stanice přepínáš ovládáním z odkazovaného návodu. Pro streamování lze licencovanou hudbu ztlumit."
+     }
+    }
+   ],
+   "related": [
+    "how-change-radio-station-gta-6",
+    "how-mute-licensed-music-gta-6",
+    "how-listen-to-music-on-foot-gta-6",
+    "what-s-next-for-gta-6-soundtrack-original"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer: GTA 6 all radio stations and full soundtrack list",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-all-radio-stations-and-full-soundtrack-list/"
+    },
+    {
+     "title": "Beebom: GTA 6 songs list",
+     "url": "https://beebom.com/gta-6-songs-list/amp/"
+    },
+    {
+     "title": "Bloxodes: GTA 6 trailer songs",
+     "url": "https://bloxodes.com/articles/gta-6-trailer-songs"
+    },
+    {
+     "title": "NME: song in GTA 6 Trailer 2",
+     "url": "https://www.nme.com/news/gaming-news/what-song-grand-theft-auto-6-trailer-2-3860654"
+    },
+    {
+     "title": "Stereogum: Justice score and launch trailer",
+     "url": "https://stereogum.com/2514667/justice-score-gta-vi-share-tame-impala-sza-king-gizzard-collab-flower-in-a-hurricane/music"
+    },
+    {
+     "title": "GTABase: radio stations",
+     "url": "https://gtabase.com/gta-6/radio-stations/"
+    }
+   ],
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "gta-6-cast-and-voice-actors-who-plays-who",
+   "chapter": "postava",
+   "kind": "list",
+   "title": {
+    "en": "GTA 6 cast and voice actors: who plays Jason, Lucia and every main character",
+    "cs": "Obsazení a hlasoví herci GTA 6: kdo hraje Jasona, Lucii a další hlavní postavy"
+   },
+   "summary": {
+    "en": "Rockstar's launch-day credits name 57 main cast members. Here are the key ones, plus the radio hosts.",
+    "cs": "Titulky z dne vydání uvádějí 57 členů hlavního obsazení. Tady jsou ti nejdůležitější a také moderátoři rádií."
+   },
+   "tags": [
+    "cast",
+    "voice-actors",
+    "credits",
+    "characters"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Rockstar published the cast in the official credits on 19 November 2026; before that no performer had been officially named. The credits list 57 Main Cast and 145 Full Cast names. KeenGamer, ScreenRant and HeistIntel give matching pairs, and Notebookcheck covers the Jason and Lucia reveal. The table is a selection of the main cast.",
+      "cs": "Rockstar zveřejnil obsazení v oficiálních titulcích 19. listopadu 2026; předtím nebyl oficiálně jmenován žádný herec. Titulky uvádějí 57 členů hlavního a 145 celého obsazení. KeenGamer, ScreenRant a HeistIntel uvádějí shodné dvojice a Notebookcheck popisuje odhalení Jasona a Lucie. Tabulka je výběr z hlavního obsazení."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Character",
+       "cs": "Postava"
+      },
+      {
+       "en": "Actor",
+       "cs": "Herec"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Jason Duval",
+        "cs": "Jason Duval"
+       },
+       {
+        "en": "Dylan Rourke",
+        "cs": "Dylan Rourke"
+       }
+      ],
+      [
+       {
+        "en": "Lucia Caminos",
+        "cs": "Lucia Caminos"
+       },
+       {
+        "en": "Manni L. Perez",
+        "cs": "Manni L. Perez"
+       }
+      ],
+      [
+       {
+        "en": "Cal Hampton ('Cal')",
+        "cs": "Cal Hampton ('Cal')"
+       },
+       {
+        "en": "Bobby Moynihan",
+        "cs": "Bobby Moynihan"
+       }
+      ],
+      [
+       {
+        "en": "Brian Heder",
+        "cs": "Brian Heder"
+       },
+       {
+        "en": "Stephen Root",
+        "cs": "Stephen Root"
+       }
+      ],
+      [
+       {
+        "en": "Lori Heder",
+        "cs": "Lori Heder"
+       },
+       {
+        "en": "Orlagh Cassidy",
+        "cs": "Orlagh Cassidy"
+       }
+      ],
+      [
+       {
+        "en": "Donnie",
+        "cs": "Donnie"
+       },
+       {
+        "en": "Brad Carter",
+        "cs": "Brad Carter"
+       }
+      ],
+      [
+       {
+        "en": "Mia Caminos",
+        "cs": "Mia Caminos"
+       },
+       {
+        "en": "Roselyn Sanchez",
+        "cs": "Roselyn Sanchez"
+       }
+      ],
+      [
+       {
+        "en": "Kenton Rees",
+        "cs": "Kenton Rees"
+       },
+       {
+        "en": "Machel Montano",
+        "cs": "Machel Montano"
+       }
+      ],
+      [
+       {
+        "en": "Andy",
+        "cs": "Andy"
+       },
+       {
+        "en": "Mallory Wu",
+        "cs": "Mallory Wu"
+       }
+      ],
+      [
+       {
+        "en": "Katerina Rosselli",
+        "cs": "Katerina Rosselli"
+       },
+       {
+        "en": "Edwina Rai",
+        "cs": "Edwina Rai"
+       }
+      ],
+      [
+       {
+        "en": "Mattia Tauro",
+        "cs": "Mattia Tauro"
+       },
+       {
+        "en": "Massi Pregoni",
+        "cs": "Massi Pregoni"
+       }
+      ],
+      [
+       {
+        "en": "Pilot Pete",
+        "cs": "Pilot Pete"
+       },
+       {
+        "en": "Carl Palmer",
+        "cs": "Carl Palmer"
+       }
+      ],
+      [
+       {
+        "en": "Captain Aldo Méndez",
+        "cs": "Captain Aldo Méndez"
+       },
+       {
+        "en": "Chris McKinney",
+        "cs": "Chris McKinney"
+       }
+      ],
+      [
+       {
+        "en": "Linda",
+        "cs": "Linda"
+       },
+       {
+        "en": "Lisa Emery",
+        "cs": "Lisa Emery"
+       }
+      ],
+      [
+       {
+        "en": "Vicki",
+        "cs": "Vicki"
+       },
+       {
+        "en": "Taryn Manning",
+        "cs": "Taryn Manning"
+       }
+      ],
+      [
+       {
+        "en": "Moses 'Mo' Watkins",
+        "cs": "Moses 'Mo' Watkins"
+       },
+       {
+        "en": "Aaron Morton",
+        "cs": "Aaron Morton"
+       }
+      ],
+      [
+       {
+        "en": "Wyman",
+        "cs": "Wyman"
+       },
+       {
+        "en": "David Stishan",
+        "cs": "David Stishan"
+       }
+      ],
+      [
+       {
+        "en": "Billy",
+        "cs": "Billy"
+       },
+       {
+        "en": "Spenser Granese",
+        "cs": "Spenser Granese"
+       }
+      ],
+      [
+       {
+        "en": "Bret Vogel",
+        "cs": "Bret Vogel"
+       },
+       {
+        "en": "Jariko Denman",
+        "cs": "Jariko Denman"
+       }
+      ],
+      [
+       {
+        "en": "Dre'Quan",
+        "cs": "Dre'Quan"
+       },
+       {
+        "en": "Naiqui Macabroad",
+        "cs": "Naiqui Macabroad"
+       }
+      ],
+      [
+       {
+        "en": "Bae-Luxe",
+        "cs": "Bae-Luxe"
+       },
+       {
+        "en": "Hood Brat",
+        "cs": "Hood Brat"
+       }
+      ],
+      [
+       {
+        "en": "Roxy Rashad",
+        "cs": "Roxy Rashad"
+       },
+       {
+        "en": "Krissy Celess",
+        "cs": "Krissy Celess"
+       }
+      ],
+      [
+       {
+        "en": "Boobie Ike",
+        "cs": "Boobie Ike"
+       },
+       {
+        "en": "Mike Forbs",
+        "cs": "Mike Forbs"
+       }
+      ],
+      [
+       {
+        "en": "Tyrone Russo",
+        "cs": "Tyrone Russo"
+       },
+       {
+        "en": "Taylor Novak",
+        "cs": "Taylor Novak"
+       }
+      ],
+      [
+       {
+        "en": "Papa Audacity",
+        "cs": "Papa Audacity"
+       },
+       {
+        "en": "Brian Furey",
+        "cs": "Brian Furey"
+       }
+      ],
+      [
+       {
+        "en": "Yago Jiménez",
+        "cs": "Yago Jiménez"
+       },
+       {
+        "en": "Victor Almanzar",
+        "cs": "Victor Almanzar"
+       }
+      ],
+      [
+       {
+        "en": "Yasmani Cabrera",
+        "cs": "Yasmani Cabrera"
+       },
+       {
+        "en": "Hiram Delgado",
+        "cs": "Hiram Delgado"
+       }
+      ],
+      [
+       {
+        "en": "Randy Kozlov",
+        "cs": "Randy Kozlov"
+       },
+       {
+        "en": "Serge Didenko",
+        "cs": "Serge Didenko"
+       }
+      ],
+      [
+       {
+        "en": "Benedict Halifax",
+        "cs": "Benedict Halifax"
+       },
+       {
+        "en": "Ian Scott McGregor",
+        "cs": "Ian Scott McGregor"
+       }
+      ],
+      [
+       {
+        "en": "Raul Bautista",
+        "cs": "Raul Bautista"
+       },
+       {
+        "en": "Manny Perez",
+        "cs": "Manny Perez"
+       }
+      ],
+      [
+       {
+        "en": "DWNPLY",
+        "cs": "DWNPLY"
+       },
+       {
+        "en": "Denzel Curry",
+        "cs": "Denzel Curry"
+       }
+      ],
+      [
+       {
+        "en": "Felipe",
+        "cs": "Felipe"
+       },
+       {
+        "en": "Alfredo Diaz",
+        "cs": "Alfredo Diaz"
+       }
+      ],
+      [
+       {
+        "en": "Valentina",
+        "cs": "Valentina"
+       },
+       {
+        "en": "Josephine Phoenix",
+        "cs": "Josephine Phoenix"
+       }
+      ],
+      [
+       {
+        "en": "Nicole Park",
+        "cs": "Nicole Park"
+       },
+       {
+        "en": "Sierra Katow",
+        "cs": "Sierra Katow"
+       }
+      ],
+      [
+       {
+        "en": "Abraham Gonzalez",
+        "cs": "Abraham Gonzalez"
+       },
+       {
+        "en": "Nick Pupo",
+        "cs": "Nick Pupo"
+       }
+      ],
+      [
+       {
+        "en": "Kordell Grant",
+        "cs": "Kordell Grant"
+       },
+       {
+        "en": "Michael Jai White",
+        "cs": "Michael Jai White"
+       }
+      ],
+      [
+       {
+        "en": "Petra Navarro",
+        "cs": "Petra Navarro"
+       },
+       {
+        "en": "Elaine Del Valle",
+        "cs": "Elaine Del Valle"
+       }
+      ],
+      [
+       {
+        "en": "Giorgio Gallo",
+        "cs": "Giorgio Gallo"
+       },
+       {
+        "en": "Sergio Castellitto",
+        "cs": "Sergio Castellitto"
+       }
+      ],
+      [
+       {
+        "en": "Freddie",
+        "cs": "Freddie"
+       },
+       {
+        "en": "Freddie Gibbs (as himself)",
+        "cs": "Freddie Gibbs (as himself)"
+       }
+      ],
+      [
+       {
+        "en": "Mandy",
+        "cs": "Mandy"
+       },
+       {
+        "en": "Lexie Shoaibi",
+        "cs": "Lexie Shoaibi"
+       }
+      ],
+      [
+       {
+        "en": "Jimmy De Santa",
+        "cs": "Jimmy De Santa"
+       },
+       {
+        "en": "Danny Tamberelli",
+        "cs": "Danny Tamberelli"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Notes",
+      "cs": "Poznámky"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Dylan Rourke (Jason) has no earlier game credits; Manni L. Perez (Lucia) previously voiced unnamed blackjack dealers in GTA Online's 2019 casino update.",
+       "cs": "Dylan Rourke (Jason) nemá dřívější herní role; Manni L. Perez (Lucia) dříve namluvila nejmenované krupiérky v kasinové aktualizaci GTA Online z roku 2019."
+      },
+      {
+       "en": "Freddie Gibbs, Kodak Black and Sexyy Red appear as themselves, as does Big Mike. Bad Bunny plays Mitico Mario and also hosts Cocoteo FM as El Martillo.",
+       "cs": "Freddie Gibbs, Kodak Black a Sexyy Red hrají sami sebe, stejně jako Big Mike. Bad Bunny hraje Mitico Mario a moderuje také Cocoteo FM jako El Martillo."
+      },
+      {
+       "en": "Jimmy De Santa returns from GTA V, played by Danny Tamberelli.",
+       "cs": "Jimmy De Santa se vrací z GTA V, hraje ho Danny Tamberelli."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Radio hosts",
+      "cs": "Moderátoři rádií"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Station",
+       "cs": "Rádio"
+      },
+      {
+       "en": "Host(s)",
+       "cs": "Moderátoři"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Kaleidoscope FM",
+        "cs": "Kaleidoscope FM"
+       },
+       {
+        "en": "Jeremy Irons (DJ Dicky)",
+        "cs": "Jeremy Irons (DJ Dicky)"
+       }
+      ],
+      [
+       {
+        "en": "Back Country Radio",
+        "cs": "Back Country Radio"
+       },
+       {
+        "en": "Lana Del Rey, Morgan Wallen",
+        "cs": "Lana Del Rey, Morgan Wallen"
+       }
+      ],
+      [
+       {
+        "en": "Cocoteo FM",
+        "cs": "Cocoteo FM"
+       },
+       {
+        "en": "Bad Bunny",
+        "cs": "Bad Bunny"
+       }
+      ],
+      [
+       {
+        "en": "Gloriana Blues Radio",
+        "cs": "Gloriana Blues Radio"
+       },
+       {
+        "en": "Keith Richards, Buddy Guy",
+        "cs": "Keith Richards, Buddy Guy"
+       }
+      ],
+      [
+       {
+        "en": "Vice City FM",
+        "cs": "Vice City FM"
+       },
+       {
+        "en": "'Weird Al' Yankovic, Brigitte Nielsen",
+        "cs": "'Weird Al' Yankovic, Brigitte Nielsen"
+       }
+      ],
+      [
+       {
+        "en": "Radio La Ola",
+        "cs": "Radio La Ola"
+       },
+       {
+        "en": "Gloria and Emilio Estefan",
+        "cs": "Gloria and Emilio Estefan"
+       }
+      ],
+      [
+       {
+        "en": "The Chamber 106.6",
+        "cs": "The Chamber 106.6"
+       },
+       {
+        "en": "Kerry King, Tom Araya",
+        "cs": "Kerry King, Tom Araya"
+       }
+      ],
+      [
+       {
+        "en": "V-Rock",
+        "cs": "V-Rock"
+       },
+       {
+        "en": "Lindsey Buckingham, Michael McDonald",
+        "cs": "Lindsey Buckingham, Michael McDonald"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "The full credits are in the game itself; one outlet places them in the pause menu under Settings, then Account.",
+      "cs": "Kompletní titulky jsou přímo ve hře; jeden web je umisťuje do pauzy pod Settings, poté Account."
+     }
+    }
+   ],
+   "related": [
+    "jason-duval-and-lucia-caminos-who-are-gta",
+    "gta-6-side-characters-and-mission-givers",
+    "gta-6-trailer-songs-and-which-radio-station-plays-them"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer: Rockstar reveals GTA VI's full cast",
+     "url": "https://www.keengamer.com/articles/news/rockstar-reveals-grand-theft-auto-vis-full-cast-with-dylan-rourke-as-jason/"
+    },
+    {
+     "title": "ScreenRant: GTA 6 cast and voice actors",
+     "url": "https://screenrant.com/gta-6-cast-voice-actors/"
+    },
+    {
+     "title": "HeistIntel: GTA 6 cast",
+     "url": "https://heistintel.com/gta-6/characters/cast/"
+    },
+    {
+     "title": "Notebookcheck: GTA 6 credits confirm Dylan Rourke",
+     "url": "https://www.notebookcheck.net/GTA-6-credits-confirm-Dylan-Rourke-as-Jason-Duval-as-both-leads-go-public-on-launch-day.1454738.0.html"
+    },
+    {
+     "title": "GTA6-Life: voice actors (credits location)",
+     "url": "https://gta6-life.com/en/guides/gta-6-voice-actors/"
+    }
+   ],
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "gta-6-story-choices-and-consequences-every-decision",
+   "chapter": "pribeh",
+   "kind": "list",
+   "title": {
+    "en": "GTA 6 story choices and consequences: every decision, what changes and what does not",
+    "cs": "Příběhové volby v GTA 6 a jejich důsledky: každé rozhodnutí, co mění a co ne"
+   },
+   "summary": {
+    "en": "Most mission choices are cosmetic. A few move the relationship meter or Criminal Profile, and only the finale picks the ending. Sources disagree on details, noted per row.",
+    "cs": "Většina voleb v misích je kosmetická. Pár jich hýbe vztahem nebo kriminálním profilem a konec vybírá až finále. Zdroje se v detailech liší, u řádků je to uvedeno."
+   },
+   "tags": [
+    "choices",
+    "consequences",
+    "endings",
+    "relationship",
+    "criminal-profile"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "warn",
+     "text": {
+      "en": "Spoilers for all five chapters.",
+      "cs": "Spoilery ze všech pěti kapitol."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Choices feed three things: the relationship meter, each protagonist's Criminal Profile, and money. The ending depends on those plus Family Savings and the finale picks. Rockstar has not published a list, so the table is pieced together from fan guides (GTA6.house, LootMapped, BoostBase, Rosenberry Rooms, Promptowy, Metaforge). The count of choices differs between them, from 14 to 46. Rows with the source count are the most reliable.",
+      "cs": "Volby ovlivňují tři věci: vztahový ukazatel, kriminální profil každé postavy a peníze. Konec závisí na nich plus na Family Savings a volbách ve finále. Rockstar žádný seznam nezveřejnil, tabulka je poskládaná z fanouškovských návodů (GTA6.house, LootMapped, BoostBase, Rosenberry Rooms, Promptowy, Metaforge). Počet voleb se liší od 14 do 46. Nejspolehlivější jsou řádky s počtem zdrojů."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Ch.",
+       "cs": "Kap."
+      },
+      {
+       "en": "Mission",
+       "cs": "Mise"
+      },
+      {
+       "en": "Choice",
+       "cs": "Volba"
+      },
+      {
+       "en": "What changes",
+       "cs": "Co se změní"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "1",
+        "cs": "1"
+       },
+       {
+        "en": "Hey Arnold!",
+        "cs": "Hey Arnold!"
+       },
+       {
+        "en": "Kill or spare Arnold",
+        "cs": "Kill or spare Arnold"
+       },
+       {
+        "en": "Profile: kill leans Hardened, spare Restrained (4 sources). A $10,000 payment from Brian in Chapter 4 for sparing is reported by two guides; BoostBase says others found nothing.",
+        "cs": "Profil: zabití = Hardened, ušetření = Restrained (4 zdroje). Platbu $10 000 od Briana ve 4. kapitole za ušetření uvádějí dva návody; BoostBase píše, že ji jiní nenašli."
+       }
+      ],
+      [
+       {
+        "en": "1",
+        "cs": "1"
+       },
+       {
+        "en": "Swamped / Day Release",
+        "cs": "Swamped / Day Release"
+       },
+       {
+        "en": "Tell Lucia about Brian's retirement or stay quiet",
+        "cs": "Tell Lucia about Brian's retirement or stay quiet"
+       },
+       {
+        "en": "Telling her raises the relationship; staying quiet costs you in Recalibration. Sources place this in Swamped or Day Release.",
+        "cs": "Když to Lucii řekneš, vztah roste; mlčení se ti vrátí v Recalibration. Zdroje to řadí do Swamped nebo Day Release."
+       }
+      ],
+      [
+       {
+        "en": "1",
+        "cs": "1"
+       },
+       {
+        "en": "Day Release",
+        "cs": "Day Release"
+       },
+       {
+        "en": "Jet ski together, hold hands, dance",
+        "cs": "Jet ski together, hold hands, dance"
+       },
+       {
+        "en": "Each raises the relationship. Dress colour, Mattia's drugs and handshake are cosmetic.",
+        "cs": "Každé zvyšuje vztah. Barva šatů, Mattiho drogy a podání ruky jsou jen kosmetika."
+       }
+      ],
+      [
+       {
+        "en": "1",
+        "cs": "1"
+       },
+       {
+        "en": "Coming Home",
+        "cs": "Coming Home"
+       },
+       {
+        "en": "Accept or decline Donnie's offer",
+        "cs": "Accept or decline Donnie's offer"
+       },
+       {
+        "en": "Accepting lowers the relationship, declining raises it (2 sources). Dating app with Cal: no effect.",
+        "cs": "Přijetí vztah snižuje, odmítnutí zvyšuje (2 zdroje). Seznamka s Calem: bez efektu."
+       }
+      ],
+      [
+       {
+        "en": "1",
+        "cs": "1"
+       },
+       {
+        "en": "Buck Me",
+        "cs": "Buck Me"
+       },
+       {
+        "en": "Say nothing or mention saved cash",
+        "cs": "Say nothing or mention saved cash"
+       },
+       {
+        "en": "No difference, the bank answers the same.",
+        "cs": "Žádný rozdíl, banka odpoví stejně."
+       }
+      ],
+      [
+       {
+        "en": "1",
+        "cs": "1"
+       },
+       {
+        "en": "Pipework",
+        "cs": "Pipework"
+       },
+       {
+        "en": "Interrupt, provoke or diffuse Mandy",
+        "cs": "Interrupt, provoke or diffuse Mandy"
+       },
+       {
+        "en": "Dialogue only; no romance route (3 sources).",
+        "cs": "Jen dialog; romantická větev neexistuje (3 zdroje)."
+       }
+      ],
+      [
+       {
+        "en": "1",
+        "cs": "1"
+       },
+       {
+        "en": "Island Dreams",
+        "cs": "Island Dreams"
+       },
+       {
+        "en": "Harpoon the shark or not",
+        "cs": "Harpoon the shark or not"
+       },
+       {
+        "en": "Closing dialogue only per two sources; one says Dobbs dies if it reaches him.",
+        "cs": "Jen závěrečný dialog podle dvou zdrojů; jeden uvádí, že Dobbs zemře, když žralok dopluje."
+       }
+      ],
+      [
+       {
+        "en": "1-2",
+        "cs": "1-2"
+       },
+       {
+        "en": "Steal the Scooter",
+        "cs": "Steal the Scooter"
+       },
+       {
+        "en": "Take Peggy's scooter",
+        "cs": "Take Peggy's scooter"
+       },
+       {
+        "en": "Unlocks Shirley's Penumbra with paw-print decals (2 sources).",
+        "cs": "Odemkne Shirley's Penumbra s tlapkami (2 zdroje)."
+       }
+      ],
+      [
+       {
+        "en": "2",
+        "cs": "2"
+       },
+       {
+        "en": "Girls' Trip",
+        "cs": "Girls' Trip"
+       },
+       {
+        "en": "Defuse, provoke or fight the Kolts",
+        "cs": "Defuse, provoke or fight the Kolts"
+       },
+       {
+        "en": "Defusing twice avoids the fight and builds Professional (2 sources).",
+        "cs": "Dvojí uklidnění se vyhne rvačce a buduje Professional (2 zdroje)."
+       }
+      ],
+      [
+       {
+        "en": "2",
+        "cs": "2"
+       },
+       {
+        "en": "Afternoon Delight",
+        "cs": "Afternoon Delight"
+       },
+       {
+        "en": "Help Mario and Frankie or refuse",
+        "cs": "Help Mario and Frankie or refuse"
+       },
+       {
+        "en": "Helping: quiet robbery. Refusing: loud, wanted level. Same pay, no ending effect (4 sources).",
+        "cs": "Pomoc: tichá loupež. Odmítnutí: hluk a wanted level. Stejná odměna, bez vlivu na konec (4 zdroje)."
+       }
+      ],
+      [
+       {
+        "en": "3",
+        "cs": "3"
+       },
+       {
+        "en": "Dealer's Choice",
+        "cs": "Dealer's Choice"
+       },
+       {
+        "en": "Pure or cut product",
+        "cs": "Pure or cut product"
+       },
+       {
+        "en": "This mission only; pure is safe, cut can start a shootout. The 'Cooties' hook line is cosmetic.",
+        "cs": "Jen tato mise; čistý produkt je bezpečný, ředěný může spustit přestřelku. Verš refrénu „Cooties“ je kosmetika."
+       }
+      ],
+      [
+       {
+        "en": "3",
+        "cs": "3"
+       },
+       {
+        "en": "Meet the Heders",
+        "cs": "Meet the Heders"
+       },
+       {
+        "en": "Order the Surf and Turf",
+        "cs": "Order the Surf and Turf"
+       },
+       {
+        "en": "Small relationship bonus (2 sources).",
+        "cs": "Malý bonus ke vztahu (2 zdroje)."
+       }
+      ],
+      [
+       {
+        "en": "3",
+        "cs": "3"
+       },
+       {
+        "en": "Dubious Provenance",
+        "cs": "Dubious Provenance"
+       },
+       {
+        "en": "Trust Halifax; kill or spare him",
+        "cs": "Trust Halifax; kill or spare him"
+       },
+       {
+        "en": "Trusting him continues the chain and leads to extra loot and a car. Kill or spare: two sources say profile, LootMapped says no difference.",
+        "cs": "Důvěra pokračuje řetězem a vede k další kořisti a autu. Zabít nebo ušetřit: dva zdroje uvádějí profil, LootMapped žádný rozdíl."
+       }
+      ],
+      [
+       {
+        "en": "3",
+        "cs": "3"
+       },
+       {
+        "en": "Safe Word",
+        "cs": "Safe Word"
+       },
+       {
+        "en": "Join the film shoot or decline",
+        "cs": "Join the film shoot or decline"
+       },
+       {
+        "en": "Joining upsets Lucia and lowers the relationship; declining raises it (4 sources; matches our walkthrough).",
+        "cs": "Účast Lucii znelíbí a vztah klesne; odmítnutí ho zvýší (4 zdroje; shoduje se s naším návodem)."
+       }
+      ],
+      [
+       {
+        "en": "3",
+        "cs": "3"
+       },
+       {
+        "en": "The Missing Link",
+        "cs": "The Missing Link"
+       },
+       {
+        "en": "Save Monty or feed him to the alligator",
+        "cs": "Save Monty or feed him to the alligator"
+       },
+       {
+        "en": "Monty dies either way per two sources; LootMapped calls it unclear.",
+        "cs": "Monty umře tak jako tak podle dvou zdrojů; LootMapped to označuje za nejasné."
+       }
+      ],
+      [
+       {
+        "en": "4",
+        "cs": "4"
+       },
+       {
+        "en": "Bad Driver",
+        "cs": "Bad Driver"
+       },
+       {
+        "en": "Kill or spare Felipe",
+        "cs": "Kill or spare Felipe"
+       },
+       {
+        "en": "Kill: $20,000. Spare: his '80 Impaler and Profile points (3 sources).",
+        "cs": "Zabít: $20 000. Ušetřit: jeho '80 Impaler a body profilu (3 zdroje)."
+       }
+      ],
+      [
+       {
+        "en": "4",
+        "cs": "4"
+       },
+       {
+        "en": "Making Gainz",
+        "cs": "Making Gainz"
+       },
+       {
+        "en": "Take the steroids",
+        "cs": "Take the steroids"
+       },
+       {
+        "en": "Lucia reaches 5/5 Strength; no health bonus (2 sources).",
+        "cs": "Lucia dosáhne 5/5 Strength; bez bonusu ke zdraví (2 zdroje)."
+       }
+      ],
+      [
+       {
+        "en": "4",
+        "cs": "4"
+       },
+       {
+        "en": "VCIA Takedown",
+        "cs": "VCIA Takedown"
+       },
+       {
+        "en": "Kill or spare Omar",
+        "cs": "Kill or spare Omar"
+       },
+       {
+        "en": "Spare adds, execute subtracts Profile points (1 source).",
+        "cs": "Ušetření přidá, poprava ubere body profilu (1 zdroj)."
+       }
+      ],
+      [
+       {
+        "en": "4",
+        "cs": "4"
+       },
+       {
+        "en": "Gene Stranger (free roam)",
+        "cs": "Gene Stranger (free roam)"
+       },
+       {
+        "en": "Cover for Gene or snitch",
+        "cs": "Cover for Gene or snitch"
+       },
+       {
+        "en": "Covering gives a Luxury Watch collectible, about $3,500 at a fence (2 sources).",
+        "cs": "Krytí dá sběratelské Luxury Watch, u překupníka asi $3 500 (2 zdroje)."
+       }
+      ],
+      [
+       {
+        "en": "4-5",
+        "cs": "4-5"
+       },
+       {
+        "en": "Buddy? (Kyle)",
+        "cs": "Buddy? (Kyle)"
+       },
+       {
+        "en": "Side with police or Kyle",
+        "cs": "Side with police or Kyle"
+       },
+       {
+        "en": "$5,000 via BuckMe against Kyle's fate; killing hurts Profile (1 source).",
+        "cs": "$5 000 přes BuckMe proti Kyleovu osudu; zabití škodí profilu (1 zdroj)."
+       }
+      ],
+      [
+       {
+        "en": "5",
+        "cs": "5"
+       },
+       {
+        "en": "Protective Custody / End of the Road",
+        "cs": "Protective Custody / End of the Road"
+       },
+       {
+        "en": "Shoot or Take Deal; Swim for It or No Surrender",
+        "cs": "Shoot or Take Deal; Swim for It or No Surrender"
+       },
+       {
+        "en": "These decide the ending together with relationship, profiles and savings. See the endings guide.",
+        "cs": "Rozhodují spolu se vztahem, profily a úsporami o konci. Viz návod ke koncům."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rules that apply to every choice",
+      "cs": "Pravidla platná pro všechny volby"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "No mission replay and one autosave: choices lock in. Save manually in a separate slot before Hey Arnold!, Tourist Trap and Protective Custody.",
+       "cs": "Žádné opakování misí a jediný autosave: volby se zamknou. Ukládej ručně do zvláštního slotu před Hey Arnold!, Tourist Trap a Protective Custody."
+      },
+      {
+       "en": "Tourist Trap is a point of no return: it starts the last three Chapter 1 missions and wipes Chapter 1 assets (safehouse, wallet cash, personal vehicles, unique weapons). Up to $5,000 of Family Savings is kept.",
+       "cs": "Tourist Trap je bod bez návratu: spustí poslední tři mise 1. kapitoly a smaže majetek z ní (úkryt, hotovost, osobní auta, unikátní zbraně). Z Family Savings zůstane až $5 000."
+      },
+      {
+       "en": "Only money deposited in Family Savings counts for the ending; the thresholds are in the endings guide.",
+       "cs": "Pro konec se počítají jen peníze vložené do Family Savings; hranice jsou v návodu ke koncům."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where sources clash",
+      "cs": "Kde se zdroje střetávají"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "One site claims Protective Custody has a 'Happily Ever After' and a hidden swamp ending. This does not match the endings in our endings guide (GTABase and PC Gamer), so it is not used here.",
+       "cs": "Jeden web tvrdí, že Protective Custody má konec „Happily Ever After“ a skrytý bažinný konec. To nesedí s konci v našem návodu (GTABase a PC Gamer), proto to zde nepoužíváme."
+      },
+      {
+       "en": "Mission numbers and chapter placement differ between guides, so the table gives mission names only.",
+       "cs": "Čísla misí a zařazení do kapitol se mezi návody liší, tabulka proto uvádí jen názvy misí."
+      }
+     ]
+    }
+   ],
+   "related": [
+    "endings-all-endings-explained",
+    "gta-6-endings-explained-what-affects-them",
+    "jason-and-lucia-s-relationship-in-gta-6",
+    "gta-6-criminal-profile-explained-from-professional-2",
+    "gta-6-saves-mission-replay-and-missable-content",
+    "mission-safe-word",
+    "mission-hey-arnold",
+    "mission-dubious-provenance"
+   ],
+   "sources": [
+    {
+     "title": "GTA6.house: choices and consequences",
+     "url": "https://gta6.house/guides/gta-6-choices-consequences"
+    },
+    {
+     "title": "LootMapped: GTA 6 choices",
+     "url": "https://lootmapped.com/gta-6/story/choices-2/"
+    },
+    {
+     "title": "BoostBase: GTA 6 choices",
+     "url": "https://www.boostbasegg.com/gta-6/guides/choices"
+    },
+    {
+     "title": "Rosenberry Rooms: all choices in GTA 6",
+     "url": "https://www.rosenberryrooms.com/all-choices-in-gta-6-and-how-they-impact-your-run/"
+    },
+    {
+     "title": "Promptowy: GTA 6 choices",
+     "url": "https://promptowy.com/en/gta-6/gta-6-choices-and-consequences/"
+    },
+    {
+     "title": "Metaforge: choices and consequences",
+     "url": "https://metaforge.app/gta-6/gta-6-choices-and-consequences"
+    },
+    {
+     "title": "GTA6Story: choices",
+     "url": "https://gta6story.org/choices"
+    }
+   ],
+   "updated": "2026-11-29"
+  }
+ ]
+}

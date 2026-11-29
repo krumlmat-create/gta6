@@ -1,0 +1,573 @@
+{
+ "updated": "2026-11-28",
+ "sources": [
+  {
+   "title": "GTA Wiki – Radio Stations in GTA VI",
+   "url": "https://gta.wiki/w/Radio_Stations_in_GTA_VI"
+  },
+  {
+   "title": "KeenGamer – GTA 6: All Radio Stations and Full Soundtrack List",
+   "url": "https://www.keengamer.com/articles/guides/gta-6-all-radio-stations-and-full-soundtrack-list/"
+  },
+  {
+   "title": "All Things How – GTA 6 radio stations, hosts and tracks",
+   "url": "https://allthings.how/gta-6-radio-stations-every-confirmed-host-and-track-so-far/"
+  },
+  {
+   "title": "Rockstar Newswire – Grand Theft Auto VI: The Album (Deluxe Edition)",
+   "url": "https://www.rockstargames.com/newswire/article/178ok8411a55o5/grand-theft-auto-vi-the-album-deluxe-edition"
+  },
+  {
+   "title": "Game Rant – GTA 6 Original Score release",
+   "url": "https://gamerant.com/gta-6-original-score-release-december-11-2026"
+  }
+ ],
+ "soundtrack": {
+  "en": "The game has 25 stations in total, including two talk stations. Counts differ by source: one tally lists 23 stations and 810 licensed songs. Rockstar released GTA VI: The Album around launch, with 34 tracks according to secondary sources. The Deluxe Edition adds 23 bonus tracks (Rockstar Newswire), with artists including The Dare, Slayyyter, Denzel Curry, HEALTH, Power Trip and Real Dimez. The original score is by Justice, due on 11 December 2026 with 30 tracks and about three hours of music (single source). On-demand podcasts play through the in-game phone, not the radio dial.",
+  "cs": "Hra má celkem 25 stanic, z toho dvě mluvené. Počty se podle zdrojů liší: jedno sčítání uvádí 23 stanic a 810 licencovaných skladeb. Rockstar vydal GTA VI: The Album kolem startu hry, podle sekundárních zdrojů s 34 skladbami. Deluxe Edition přidává 23 bonusových skladeb (Rockstar Newswire), mimo jiné od The Dare, Slayyyter, Denzela Curryho, HEALTH, Power Trip a Real Dimez. Původní hudbu složilo duo Justice, vyjde 11. prosince 2026 a obsahuje 30 skladeb a zhruba tři hodiny hudby (jediný zdroj). Podcasty na vyžádání se pouští přes telefon ve hře, ne na rádiu."
+ },
+ "items": [
+  {
+   "id": "vice-city-rap-radio",
+   "name": "Vice City Rap Radio",
+   "genre": {
+    "en": "Modern hip-hop",
+    "cs": "Moderní hip-hop"
+   },
+   "host": "DJ JT, DJ Stevie J",
+   "desc": {
+    "en": "The main current hip-hop station and the biggest rap playlist in the game. Early AF, a morning-style show with Charlamagne tha God and Ivy Rivera, airs here.",
+    "cs": "Hlavní stanice současného hip-hopu a největší rapová playlist ve hře. Vysílá se tu i ranní pořad Early AF s Charlamagne tha God a Ivy Riverou."
+   },
+   "tracks": [
+    "Travis Scott – RHYNO",
+    "Cardi B – Don't Chart",
+    "Future – Xanny Family",
+    "Coi Leray – Players"
+   ],
+   "hidden": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gta.wiki/w/Radio_Stations_in_GTA_VI",
+    "https://www.keengamer.com/articles/guides/gta-6-all-radio-stations-and-full-soundtrack-list/"
+   ]
+  },
+  {
+   "id": "dirty-south-classics",
+   "name": "Dirty South Classics",
+   "genre": {
+    "en": "Southern hip-hop",
+    "cs": "Jižanský hip-hop"
+   },
+   "host": "Trick Daddy, Trina",
+   "desc": {
+    "en": "Southern rap staples hosted by two Miami names, with Gucci Mane dropping in as Guwop for a segment called The Tap-In.",
+    "cs": "Klasika jižanského rapu s hostiteli z Miami. Gucci Mane se tu jako Guwop objevuje v segmentu The Tap-In."
+   },
+   "tracks": [],
+   "hidden": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gta.wiki/w/Radio_Stations_in_GTA_VI",
+    "https://www.keengamer.com/articles/guides/gta-6-all-radio-stations-and-full-soundtrack-list/"
+   ]
+  },
+  {
+   "id": "honey-fm",
+   "name": "Honey FM",
+   "genre": {
+    "en": "R&B and soul",
+    "cs": "R&B a soul"
+   },
+   "host": "Chilli, T-Boz",
+   "desc": {
+    "en": "Slow jams and classic R&B, hosted by two members of TLC. Late-night show Liquid City is fronted by Liquid Wilson, played by Craig Robinson.",
+    "cs": "Pomalé R&B a soul klasiky, které uvádí dvojice z TLC. Noční pořad Liquid City vede Liquid Wilson, kterého hraje Craig Robinson."
+   },
+   "tracks": [],
+   "hidden": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gta.wiki/w/Radio_Stations_in_GTA_VI",
+    "https://www.keengamer.com/articles/guides/gta-6-all-radio-stations-and-full-soundtrack-list/"
+   ]
+  },
+  {
+   "id": "cocoteo-fm",
+   "name": "Cocoteo FM",
+   "genre": {
+    "en": "Modern Latin",
+    "cs": "Moderní latino"
+   },
+   "host": "Bad Bunny, RaiNao",
+   "desc": {
+    "en": "Current reggaeton and Latin pop, announced by Rockstar as part of the first batch of stations.",
+    "cs": "Současný reggaeton a latino pop. Rockstar ji oznámil v první várce stanic."
+   },
+   "tracks": [
+    "Bad Bunny – EoO"
+   ],
+   "hidden": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gta.wiki/w/Radio_Stations_in_GTA_VI",
+    "https://www.keengamer.com/articles/guides/gta-6-all-radio-stations-and-full-soundtrack-list/"
+   ]
+  },
+  {
+   "id": "la-ola",
+   "name": "La Ola",
+   "genre": {
+    "en": "Classic Latin and salsa",
+    "cs": "Klasické latino a salsa"
+   },
+   "host": "Emilio and Gloria Estefan",
+   "desc": {
+    "en": "Salsa and classic Latin sounds, with an official credits list of 25 songs.",
+    "cs": "Salsa a klasická latinskoamerická hudba. Oficiální seznam skladeb má 25 položek."
+   },
+   "tracks": [],
+   "hidden": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gta.wiki/w/Radio_Stations_in_GTA_VI",
+    "https://www.keengamer.com/articles/guides/gta-6-all-radio-stations-and-full-soundtrack-list/"
+   ]
+  },
+  {
+   "id": "afrobank-fm",
+   "name": "AfroBank FM",
+   "genre": {
+    "en": "Afrobeats and amapiano",
+    "cs": "Afrobeats a amapiano"
+   },
+   "host": "Burna Boy, Palms Trax",
+   "desc": {
+    "en": "African pop old and new, from classic highlife and Afrobeat to current amapiano.",
+    "cs": "Africká hudba staré i nové doby, od klasického highlife a afrobeatu po dnešní amapiano."
+   },
+   "tracks": [
+    "Asake – Joha"
+   ],
+   "hidden": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gta.wiki/w/Radio_Stations_in_GTA_VI",
+    "https://www.keengamer.com/articles/guides/gta-6-all-radio-stations-and-full-soundtrack-list/"
+   ]
+  },
+  {
+   "id": "radio-on-u",
+   "name": "Radio On-U",
+   "genre": {
+    "en": "Reggae and dub",
+    "cs": "Reggae a dub"
+   },
+   "host": "Adrian Sherwood",
+   "desc": {
+    "en": "Dub and reggae curated by the On-U Sound founder himself.",
+    "cs": "Dub a reggae, které sám vybírá zakladatel labelu On-U Sound."
+   },
+   "tracks": [
+    "Horace Andy – Skylarking"
+   ],
+   "hidden": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gta.wiki/w/Radio_Stations_in_GTA_VI",
+    "https://www.keengamer.com/articles/guides/gta-6-all-radio-stations-and-full-soundtrack-list/"
+   ]
+  },
+  {
+   "id": "flash-fm",
+   "name": "Flash FM",
+   "genre": {
+    "en": "Pop and dance",
+    "cs": "Pop a dance"
+   },
+   "host": "Robyn, Alex Consani",
+   "desc": {
+    "en": "A returning station from the 3D-era games, now a large pop and dance playlist.",
+    "cs": "Stanice známá z her 3D éry, dnes velká popová a taneční playlist."
+   },
+   "tracks": [],
+   "hidden": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gta.wiki/w/Radio_Stations_in_GTA_VI",
+    "https://www.keengamer.com/articles/guides/gta-6-all-radio-stations-and-full-soundtrack-list/"
+   ]
+  },
+  {
+   "id": "emotion-983",
+   "name": "Emotion 98.3",
+   "genre": {
+    "en": "Soft rock and ballads",
+    "cs": "Soft rock a balady"
+   },
+   "host": "Doug Van Dyke (Doug Stanhope)",
+   "desc": {
+    "en": "Another returning 3D-era station: power ballads and soft rock, with 35 songs on the official credits.",
+    "cs": "Další stanice ze 3D éry: rockové balady a soft rock, oficiální seznam má 35 skladeb."
+   },
+   "tracks": [],
+   "hidden": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gta.wiki/w/Radio_Stations_in_GTA_VI",
+    "https://www.keengamer.com/articles/guides/gta-6-all-radio-stations-and-full-soundtrack-list/"
+   ]
+  },
+  {
+   "id": "vice-city-fm",
+   "name": "Vice City FM",
+   "genre": {
+    "en": "1980s pop and new wave",
+    "cs": "Pop a new wave 80. let"
+   },
+   "host": "DJ Al (Weird Al Yankovic), Madame Brigitte (Brigitte Nielsen)",
+   "desc": {
+    "en": "The 80s-flavoured pop station that fits Vice City best.",
+    "cs": "Popová stanice s příchutí osmdesátek, která do Vice City sedí nejlíp."
+   },
+   "tracks": [
+    "A Flock of Seagulls – Wishing (If I Had a Photograph of You)",
+    "The Cure – Just Like Heaven",
+    "Culture Club – Miss Me Blind"
+   ],
+   "hidden": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gta.wiki/w/Radio_Stations_in_GTA_VI",
+    "https://www.keengamer.com/articles/guides/gta-6-all-radio-stations-and-full-soundtrack-list/"
+   ]
+  },
+  {
+   "id": "v-rock",
+   "name": "V-Rock",
+   "genre": {
+    "en": "Classic rock",
+    "cs": "Klasický rock"
+   },
+   "host": "The Buck (Lindsey Buckingham), Skipper McD (Michael McDonald)",
+   "desc": {
+    "en": "Series veteran V-Rock returns from Vice City (2002) and was the first station confirmed ahead of release.",
+    "cs": "Stálice série V-Rock se vrací z Vice City (2002) a byla první stanicí potvrzenou před vydáním."
+   },
+   "tracks": [
+    "AC/DC – Sin City",
+    "Bon Jovi – Runaway",
+    "The Clash – Rock the Casbah",
+    "Queen – Hammer to Fall"
+   ],
+   "hidden": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gta.wiki/w/Radio_Stations_in_GTA_VI",
+    "https://www.keengamer.com/articles/guides/gta-6-all-radio-stations-and-full-soundtrack-list/",
+    "https://officialcharts.com/chart-news/gta-6-songs-grand-theft-auto-vi-soundtrack-when/"
+   ]
+  },
+  {
+   "id": "the-chamber-1066",
+   "name": "The Chamber 106.6",
+   "genre": {
+    "en": "Heavy metal",
+    "cs": "Heavy metal"
+   },
+   "host": "Kerry King, Tom Araya, Big Fan Brian (Brian Posehn)",
+   "desc": {
+    "en": "Thrash and heavy metal, hosted by two members of Slayer's classic line-up.",
+    "cs": "Thrash a heavy metal, který uvádějí dva členové klasické sestavy Slayer."
+   },
+   "tracks": [
+    "Metallica – Master of Puppets",
+    "Slayer – Raining Blood",
+    "Iron Maiden – The Trooper",
+    "Megadeth – Symphony of Destruction"
+   ],
+   "hidden": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gta.wiki/w/Radio_Stations_in_GTA_VI",
+    "https://www.keengamer.com/articles/guides/gta-6-all-radio-stations-and-full-soundtrack-list/"
+   ]
+  },
+  {
+   "id": "back-country-radio",
+   "name": "Back Country Radio",
+   "genre": {
+    "en": "Outlaw and renegade country",
+    "cs": "Outlaw a renegade country"
+   },
+   "host": "Morgan Wallen, Lana Del Rey",
+   "desc": {
+    "en": "Country with a rough edge, plus on-air segments from Mud Dog Mike broadcasting from his airboat.",
+    "cs": "Country s drsnějším nádechem. Součástí jsou vstupy Mud Dog Mikea, který vysílá ze svého vzdušného člunu."
+   },
+   "tracks": [],
+   "hidden": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gta.wiki/w/Radio_Stations_in_GTA_VI",
+    "https://www.keengamer.com/articles/guides/gta-6-all-radio-stations-and-full-soundtrack-list/"
+   ]
+  },
+  {
+   "id": "gloriana-blues-radio",
+   "name": "Gloriana Blues Radio",
+   "genre": {
+    "en": "Blues",
+    "cs": "Blues"
+   },
+   "host": "Buddy Guy, Keith Richards",
+   "desc": {
+    "en": "Blues with conversational segments from two guitar legends between songs.",
+    "cs": "Blues, v němž mezi písněmi povídají dva kytaroví velikáni."
+   },
+   "tracks": [],
+   "hidden": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gta.wiki/w/Radio_Stations_in_GTA_VI",
+    "https://www.keengamer.com/articles/guides/gta-6-all-radio-stations-and-full-soundtrack-list/"
+   ]
+  },
+  {
+   "id": "stockyard-fm",
+   "name": "Stockyard FM",
+   "genre": {
+    "en": "Indie dance and pop",
+    "cs": "Indie dance a pop"
+   },
+   "host": "PinkPantheress, The Dare",
+   "desc": {
+    "en": "Based in Stockyard, Vice City; leans indie dance and left-field pop.",
+    "cs": "Stanice sídlí ve čtvrti Stockyard ve Vice City a hraje indie dance a alternativní pop."
+   },
+   "tracks": [],
+   "hidden": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gta.wiki/w/Radio_Stations_in_GTA_VI",
+    "https://www.keengamer.com/articles/guides/gta-6-all-radio-stations-and-full-soundtrack-list/"
+   ]
+  },
+  {
+   "id": "circoloco-records-radio",
+   "name": "CircoLoco Records Radio",
+   "genre": {
+    "en": "House and techno",
+    "cs": "House a techno"
+   },
+   "host": "Seth Troxler, Antonio Carbonaro",
+   "desc": {
+    "en": "Dance music from the Ibiza club brand, with 27 songs on the official credits.",
+    "cs": "Taneční hudba od ibizské klubové značky, oficiální seznam má 27 skladeb."
+   },
+   "tracks": [],
+   "hidden": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gta.wiki/w/Radio_Stations_in_GTA_VI",
+    "https://www.keengamer.com/articles/guides/gta-6-all-radio-stations-and-full-soundtrack-list/"
+   ]
+  },
+  {
+   "id": "the-vault-radio",
+   "name": "The Vault Radio",
+   "genre": {
+    "en": "Electronic and house",
+    "cs": "Elektronika a house"
+   },
+   "host": "DJ Pretzel",
+   "desc": {
+    "en": "Electronic station fronted by DJ Pretzel. One source describes it as unlockable; others list it as a normal station, so the unlock status is unclear.",
+    "cs": "Elektronická stanice s DJ Pretzelem. Jeden zdroj ji popisuje jako odemykatelnou, jiné ji řadí mezi běžné stanice, takže způsob zpřístupnění je nejasný."
+   },
+   "tracks": [
+    "Pryda – Armed",
+    "Âme – Rej"
+   ],
+   "hidden": null,
+   "status": "reported",
+   "sources": [
+    "https://gta.wiki/w/Radio_Stations_in_GTA_VI",
+    "https://www.keengamer.com/articles/guides/gta-6-all-radio-stations-and-full-soundtrack-list/"
+   ]
+  },
+  {
+   "id": "worldwide-fm",
+   "name": "WorldWide FM",
+   "genre": {
+    "en": "Global club and jazz",
+    "cs": "Globální klub a jazz"
+   },
+   "host": "Gilles Peterson",
+   "desc": {
+    "en": "Gilles Peterson brings his world, jazz and soul curation to Leonida.",
+    "cs": "Gilles Peterson přináší do Leonidy svůj výběr world music, jazzu a soulu."
+   },
+   "tracks": [
+    "Roberta Flack – The First Time Ever I Saw Your Face",
+    "The Crusaders – Free as the Wind",
+    "Jamiroquai – Smile"
+   ],
+   "hidden": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gta.wiki/w/Radio_Stations_in_GTA_VI",
+    "https://www.keengamer.com/articles/guides/gta-6-all-radio-stations-and-full-soundtrack-list/"
+   ]
+  },
+  {
+   "id": "kaleidoscope-fm",
+   "name": "Kaleidoscope FM",
+   "genre": {
+    "en": "International pop",
+    "cs": "Mezinárodní pop"
+   },
+   "host": "DJ Dicky (Jeremy Irons)",
+   "desc": {
+    "en": "A returning station from the 2D-era games, now with international pop.",
+    "cs": "Stanice ze 2D éry série, dnes s mezinárodním popem."
+   },
+   "tracks": [],
+   "hidden": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gta.wiki/w/Radio_Stations_in_GTA_VI",
+    "https://www.keengamer.com/articles/guides/gta-6-all-radio-stations-and-full-soundtrack-list/"
+   ]
+  },
+  {
+   "id": "leonida-jazz-radio",
+   "name": "Leonida Jazz Radio",
+   "genre": {
+    "en": "Fusion jazz",
+    "cs": "Fusion jazz"
+   },
+   "host": "Randy Brecker, Stanley Clarke",
+   "desc": {
+    "en": "Fusion and jazz-funk, hosted by two real-life jazz players.",
+    "cs": "Fusion a jazz-funk, který uvádějí dva skuteční jazzoví hudebníci."
+   },
+   "tracks": [
+    "Weather Report – Birdland"
+   ],
+   "hidden": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gta.wiki/w/Radio_Stations_in_GTA_VI",
+    "https://www.keengamer.com/articles/guides/gta-6-all-radio-stations-and-full-soundtrack-list/"
+   ]
+  },
+  {
+   "id": "symphony-fm",
+   "name": "Symphony FM",
+   "genre": {
+    "en": "Classical",
+    "cs": "Klasická hudba"
+   },
+   "host": "Yuja Wang",
+   "desc": {
+    "en": "Orchestral and classical repertoire with composer, performer and recording year listed for each piece.",
+    "cs": "Orchestrální a klasický repertoár. U každé skladby je uvedený skladatel, interpret i rok nahrávky."
+   },
+   "tracks": [
+    "Dmitri Shostakovich – Symphony No. 5"
+   ],
+   "hidden": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gta.wiki/w/Radio_Stations_in_GTA_VI",
+    "https://www.keengamer.com/articles/guides/gta-6-all-radio-stations-and-full-soundtrack-list/"
+   ]
+  },
+  {
+   "id": "wktt-talk-radio",
+   "name": "WKTT Talk Radio",
+   "genre": {
+    "en": "Conservative talk (no music)",
+    "cs": "Konzervativní talk (bez hudby)"
+   },
+   "host": "Richard Bastion (Jason Sudeikis)",
+   "desc": {
+    "en": "Talk station returning from GTA IV, built around The Richard Bastion Show and Hit The Bricks.",
+    "cs": "Mluvená stanice známá z GTA IV. Tvoří ji pořady The Richard Bastion Show a Hit The Bricks."
+   },
+   "tracks": [],
+   "hidden": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gta.wiki/w/Radio_Stations_in_GTA_VI",
+    "https://www.keengamer.com/articles/guides/gta-6-all-radio-stations-and-full-soundtrack-list/"
+   ]
+  },
+  {
+   "id": "the-wipe",
+   "name": "The Wipe",
+   "genre": {
+    "en": "Call-in talk (no music)",
+    "cs": "Telefonní talk (bez hudby)"
+   },
+   "host": "Anitta (as Dr. Nita) and others",
+   "desc": {
+    "en": "Call-in talk with the shows Ask Dr. Nita, El Otro Lado and She Got Assets.",
+    "cs": "Pořady s telefonáty posluchačů: Ask Dr. Nita, El Otro Lado a She Got Assets."
+   },
+   "tracks": [],
+   "hidden": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gta.wiki/w/Radio_Stations_in_GTA_VI",
+    "https://www.keengamer.com/articles/guides/gta-6-all-radio-stations-and-full-soundtrack-list/"
+   ]
+  },
+  {
+   "id": "the-sniper-of-la-perle",
+   "name": "The Sniper of La Perle",
+   "genre": {
+    "en": "Haitian and Caribbean playlist",
+    "cs": "Haitská a karibská playlist"
+   },
+   "host": "Kodak Black",
+   "desc": {
+    "en": "A special playlist hosted by Kodak Black, described by a single source as unlockable.",
+    "cs": "Zvláštní playlist s Kodakem Blackem, který jediný zdroj popisuje jako odemykatelný."
+   },
+   "tracks": [
+    "Wyclef Jean feat. Ms. Lauryn Hill, Celia Cruz & Jeni Fujita – Guantanamera",
+    "Carimi – Are You Ready",
+    "Emeline Michel – Flanm"
+   ],
+   "hidden": true,
+   "status": "reported",
+   "sources": [
+    "https://gta.wiki/w/Radio_Stations_in_GTA_VI"
+   ]
+  },
+  {
+   "id": "thrillbilly-mud-club-radio",
+   "name": "Thrillbilly Mud Club Radio",
+   "genre": {
+    "en": "Rock and metal (area-exclusive)",
+    "cs": "Rock a metal (jen v určité oblasti)"
+   },
+   "host": "None listed",
+   "desc": {
+    "en": "Area-exclusive station that borrows tracks from other stations and adds a few of its own.",
+    "cs": "Stanice dostupná jen v určité oblasti. Půjčuje si skladby z jiných stanic a přidává pár vlastních."
+   },
+   "tracks": [
+    "Linkin Park – In the End",
+    "Korn – Freak on a Leash"
+   ],
+   "hidden": true,
+   "status": "reported",
+   "sources": [
+    "https://gta.wiki/w/Radio_Stations_in_GTA_VI"
+   ]
+  }
+ ]
+}

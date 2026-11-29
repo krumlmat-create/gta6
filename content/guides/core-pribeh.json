@@ -1,0 +1,1289 @@
+{
+ "updated": "2026-11-28",
+ "articles": [
+  {
+   "id": "jason-duval-and-lucia-caminos-who-are-gta",
+   "slug": {
+    "en": "jason-duval-and-lucia-caminos-who-are-gta",
+    "cs": "jason-duval-a-lucia-caminos-kdo-jsou-hlavni"
+   },
+   "chapter": "pribeh",
+   "kind": "guide",
+   "title": {
+    "en": "Jason Duval and Lucia Caminos: who are GTA 6's protagonists?",
+    "cs": "Jason Duval a Lucia Caminos: kdo jsou hlavní hrdinové"
+   },
+   "summary": {
+    "en": "Spoiler-free: where Jason and Lucia come from and how playing as two characters works.",
+    "cs": "Bez spoilerů: odkud Jason a Lucia přicházejí a jak funguje hraní za dvě postavy."
+   },
+   "tags": [
+    "postavy",
+    "jason",
+    "lucia",
+    "bez-spoileru"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "GTA 6 has two protagonists who are a couple. You can switch between them at any time in free roam; in missions the game sometimes decides who you play as, and some missions are exclusive to one of them.",
+      "cs": "GTA VI má dva hlavní hrdiny, kteří jsou pár. Mezi nimi můžeš ve volné hře kdykoli přepínat, v misích hra někdy určí, za koho hraješ, a některé mise jsou jen pro jednoho z nich."
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Jason Duval (voiced by Dylan Rourke) – grew up surrounded by grifters and criminals. He joined the army to escape that life, but it didn't stick. At the start of the game he lives in the Leonida Keys (Key Lento) and works for local smugglers.",
+       "cs": "Jason Duval (dabing Dylan Rourke) – vyrůstal mezi podvodníky a kriminálníky. Do armády šel, aby z toho utekl, ale nevydrželo to. Na začátku hry žije v Leonida Keys (Key Lento) a pracuje pro místní pašeráky."
+      },
+      {
+       "en": "Lucia Caminos (voiced by Manni L. Perez) – the series' first female protagonist of the modern era. She ended up in prison trying to take care of her family, and according to Rockstar she got out mostly through luck.",
+       "cs": "Lucia Caminos (dabing Manni L. Perez) – první hlavní hrdinka moderní éry série. Do vězení se dostala, když se snažila postarat o rodinu, a ven se podle Rockstaru dostala hlavně díky štěstí."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Both characters share purchased weapons, but each has their own weapon mods, clothing and criminal profile. Their relationship depends on how well you play as both of them – not just one.",
+      "cs": "Obě postavy sdílejí koupené zbraně, ale úpravy zbraní, oblečení i kriminální profil má každá vlastní. Do jejich vztahu se počítá, jak dobře hraješ za oba – nejen za jednoho."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Don't neglect your time as Lucia. The relationship and criminal profile are tracked separately for each character and affect the ending.",
+      "cs": "Neodbývej hraní za Lucii. Vztah i kriminální profil se počítají pro každou postavu zvlášť a ovlivňují konec hry."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "PC Gamer – GTA 6 characters",
+     "url": "https://pcgamer.com/games/action/grand-theft-auto/gta6-characters"
+    },
+    {
+     "title": "GTABase – GTA 6 Characters Guide",
+     "url": "https://gtabase.com/gta-6/characters"
+    },
+    {
+     "title": "PC Gamer – GTA 6 romance guide",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-romance-jason-lucia/"
+    }
+   ],
+   "updated": "2026-11-28",
+   "legacyId": "jason-a-lucia"
+  },
+  {
+   "id": "gta-6-side-characters-and-mission-givers",
+   "slug": {
+    "en": "gta-6-side-characters-and-mission-givers",
+    "cs": "dulezite-vedlejsi-postavy-a-zadavatele-misi"
+   },
+   "chapter": "pribeh",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 side characters and mission givers you need to know",
+    "cs": "Důležité vedlejší postavy a zadavatelé misí"
+   },
+   "summary": {
+    "en": "Spoiler-free: who Cal, Brian, Boobie, Dre'Quan and Raul are, and which Strangers hand out side missions and perks.",
+    "cs": "Bez spoilerů: kdo je Cal, Brian, Boobie, Dre'Quan nebo Raul a kteří Strangers dávají vedlejší mise a výhody."
+   },
+   "tags": [
+    "postavy",
+    "npc",
+    "bez-spoileru",
+    "vedlejsi-mise"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Character",
+       "cs": "Postava"
+      },
+      {
+       "en": "Who they are",
+       "cs": "Kdo to je"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Cal Hampton",
+        "cs": "Cal Hampton"
+       },
+       {
+        "en": "Jason's friend and Brian's associate; listens in on Coast Guard radio at home and digs around online",
+        "cs": "Jasonův kamarád, Brianův společník; doma odposlouchává vysílačky pobřežní stráže a hrabe se v internetu"
+       }
+      ],
+      [
+       {
+        "en": "Brian Heder",
+        "cs": "Brian Heder"
+       },
+       {
+        "en": "Jason's landlord, a veteran drug smuggler from the Keys' glory days; runs a boatyard, and his wife Lori helps him with the drugs",
+        "cs": "Jasonův pronajímatel, veterán pašování drog z časů slávy Keys; provozuje loděnici, s drogami mu pomáhá manželka Lori"
+       }
+      ],
+      [
+       {
+        "en": "Boobie Ike",
+        "cs": "Boobie Ike"
+       },
+       {
+        "en": "Vice City businessman – real estate, a recording studio and a strip club",
+        "cs": "Podnikatel z Vice City – nemovitosti, nahrávací studio a striptýzový klub"
+       }
+      ],
+      [
+       {
+        "en": "Dre'Quan Priest",
+        "cs": "Dre'Quan Priest"
+       },
+       {
+        "en": "More hustler than gangster; runs his own label, Only Raw Records",
+        "cs": "Spíš hustler než gangster; vede vlastní label Only Raw Records"
+       }
+      ],
+      [
+       {
+        "en": "Real Dimez",
+        "cs": "Real Dimez"
+       },
+       {
+        "en": "Rap duo Bae-Luxe and Roxy, friends since high school, signed to Only Raw",
+        "cs": "Rapové duo Bae-Luxe a Roxy, kamarádky od střední, podepsané u Only Raw"
+       }
+      ],
+      [
+       {
+        "en": "Raul Bautista",
+        "cs": "Raul Bautista"
+       },
+       {
+        "en": "Seasoned bank robber on the lookout for new talent",
+        "cs": "Zkušený bankovní lupič, který hledá nové talenty"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Moses Watkins (Port Gellhorn, Chapter 2) – car registration, the Slim Jim, car orders.",
+       "cs": "Moses Watkins (Port Gellhorn, kapitola 2) – registrace aut, Slim Jim, objednávky aut."
+      },
+      {
+       "en": "Randy (Chapter 3) – exotic car fence, Wish List, Key Cloner.",
+       "cs": "Randy (kapitola 3) – fence na exotická auta, Wish List, Key Cloner."
+      },
+      {
+       "en": "Wyman – where Ultimate Edition owners pick up the Dominator Buggy; gives you Paradise Garage.",
+       "cs": "Wyman – u něj si majitelé Ultimate Edition vyzvednou Dominator Buggy; dává Paradise Garage."
+      },
+      {
+       "en": "Joey (Coastal Auto Care) – repairs and delivers your personal car over the phone.",
+       "cs": "Joey (Coastal Auto Care) – opravy a doručení osobního auta po telefonu."
+      },
+      {
+       "en": "Shirley – Jason's neighbor in Key Lento, two optional missions in Chapter 1.",
+       "cs": "Shirley – Jasonova sousedka v Key Lento, dvě volitelné mise v kapitole 1."
+      },
+      {
+       "en": "Yasmani – offers robberies from Chapter 3, including jewelry store jobs.",
+       "cs": "Yasmani – od kapitoly 3 nabízí loupeže, mimo jiné v klenotnictvích."
+      },
+      {
+       "en": "Pilot Pete – air drops for Jason from Chapter 4.",
+       "cs": "Pilot Pete – od kapitoly 4 letecké shozy pro Jasona."
+      },
+      {
+       "en": "Abe Gonzalez – lawyer at Lucretia Law Group in Vice City.",
+       "cs": "Abe Gonzalez – právník v Lucretia Law Group ve Vice City."
+      },
+      {
+       "en": "More Strangers & Freaks: Tyrone, Billy, Kenton, Kirk the hunter, Freddie the prepper, Rita the fortune teller.",
+       "cs": "Další Strangers & Freaks: Tyrone, Billy, Kenton, lovec Kirk, prepper Freddie, věštkyně Rita."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Online guides also list characters whose mere introduction gives away the plot. If you want to play spoiler-free, skip any character lists marked as spoilers.",
+      "cs": "V příručkách na webu narazíš i na postavy, jejichž pouhé představení prozrazuje děj. Pokud chceš hrát bez spoilerů, nečti seznamy postav s označením spoiler."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "PC Gamer – GTA 6 characters",
+     "url": "https://pcgamer.com/games/action/grand-theft-auto/gta6-characters"
+    },
+    {
+     "title": "GTABase – GTA 6 Characters Guide",
+     "url": "https://gtabase.com/gta-6/characters"
+    },
+    {
+     "title": "KeenGamer – GTA VI How to Register Personal Cars",
+     "url": "https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/"
+    }
+   ],
+   "updated": "2026-11-28",
+   "legacyId": "vedlejsi-postavy"
+  },
+  {
+   "id": "gta-6-story-structure-5-chapters-and-over",
+   "slug": {
+    "en": "gta-6-story-structure-5-chapters-and-over",
+    "cs": "struktura-pribehu-5-kapitol-a-pres-90-misi"
+   },
+   "chapter": "pribeh",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 story structure: 5 chapters and over 90 missions",
+    "cs": "Struktura příběhu: 5 kapitol a přes 90 misí"
+   },
+   "summary": {
+    "en": "How many chapters and missions the game has, how they're split up, and what moving on to the next chapter means.",
+    "cs": "Kolik má hra kapitol a misí, jak jsou rozdělené a co znamená přechod do další kapitoly."
+   },
+   "tags": [
+    "pribeh",
+    "kapitoly",
+    "mise",
+    "bez-spoileru"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "The story is split into five chapters, Red Dead Redemption 2-style. Chapters 1 to 3 gradually move you across the map of Leonida towards Vice City. You can track your progress in the Story Recap section of the pause menu.",
+      "cs": "Příběh je rozdělený do pěti kapitol ve stylu Red Dead Redemption 2. Kapitoly 1 až 3 tě postupně posouvají přes mapu Leonidy směrem k Vice City. Postup najdeš v pauze v sekci Story Recap."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Chapter",
+       "cs": "Kapitola"
+      },
+      {
+       "en": "Title",
+       "cs": "Název"
+      },
+      {
+       "en": "Main missions",
+       "cs": "Hlavních misí"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "1",
+        "cs": "1"
+       },
+       {
+        "en": "Just Like Paradise",
+        "cs": "Just Like Paradise"
+       },
+       {
+        "en": "22",
+        "cs": "22"
+       }
+      ],
+      [
+       {
+        "en": "2",
+        "cs": "2"
+       },
+       {
+        "en": "Paradise Lost",
+        "cs": "Paradise Lost"
+       },
+       {
+        "en": "11–13",
+        "cs": "11–13"
+       }
+      ],
+      [
+       {
+        "en": "3",
+        "cs": "3"
+       },
+       {
+        "en": "Tits, Ass, Drug Money",
+        "cs": "Tits, Ass, Drug Money"
+       },
+       {
+        "en": "26–27",
+        "cs": "26–27"
+       }
+      ],
+      [
+       {
+        "en": "4",
+        "cs": "4"
+       },
+       {
+        "en": "Vice City, Baby",
+        "cs": "Vice City, Baby"
+       },
+       {
+        "en": "25",
+        "cs": "25"
+       }
+      ],
+      [
+       {
+        "en": "5",
+        "cs": "5"
+       },
+       {
+        "en": "Top of the World, Ma",
+        "cs": "Top of the World, Ma"
+       },
+       {
+        "en": "7",
+        "cs": "7"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "There are 91 required missions. Some sites say 93 or 94 because they count optional missions (e.g. Thrillbillies and Twist Wrist, Smash, Grab from Billy in Chapter 2, or Litter Labs in Chapter 3).",
+      "cs": "Povinných misí je 91. Některé weby uvádějí 93 nebo 94, protože započítávají volitelné mise (např. Thrillbillies a Twist Wrist, Smash, Grab od Billyho v kapitole 2 nebo Litter Labs v kapitole 3)."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "A chapter's final mission takes you straight into the next one. Some side content may no longer be available after that, so wrap up anything you've got on the go before the chapter ends.",
+      "cs": "Poslední mise kapitoly tě rovnou přesune do další. Některý vedlejší obsah pak už nemusí být dostupný, takže před koncem kapitoly dodělej, co máš rozpracované."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "GamesRadar – All GTA 6 missions and chapters",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/"
+    },
+    {
+     "title": "G2A News – GTA 6 mission list",
+     "url": "https://www.g2a.com/news/gta-6-news/gta-6-mission-and-chapter-list/"
+    }
+   ],
+   "updated": "2026-11-28",
+   "legacyId": "kapitoly-a-pocet-misi"
+  },
+  {
+   "id": "how-long-is-gta-6",
+   "slug": {
+    "en": "how-long-is-gta-6",
+    "cs": "jak-dlouhe-je-gta-6"
+   },
+   "chapter": "pribeh",
+   "kind": "guide",
+   "title": {
+    "en": "How long is GTA 6?",
+    "cs": "Jak dlouhé je GTA VI"
+   },
+   "summary": {
+    "en": "How many hours the main story takes, how long it runs with side activities, and what there is to do after the credits.",
+    "cs": "Kolik hodin zabere hlavní příběh, kolik se hraje s vedlejšími aktivitami a co se dá dělat po titulcích."
+   },
+   "tags": [
+    "pribeh",
+    "delka",
+    "bez-spoileru"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Main story: roughly 60–80 hours if you focus on missions; both HowLongToBeat and a Rockstar developer put it at around 80 hours.",
+       "cs": "Hlavní příběh: zhruba 60–80 hodin při soustředění na mise; HowLongToBeat i vývojář Rockstaru uvádějí kolem 80 hodin."
+      },
+      {
+       "en": "Slower playthrough with exploration: Kotaku's reviewer reached the final mission after about 90 hours.",
+       "cs": "Pomalejší hraní s průzkumem: recenzent Kotaku se k finální misi dostal asi po 90 hodinách."
+      },
+      {
+       "en": "100% and side activities: significantly longer, but there's no exact figure yet.",
+       "cs": "100 % a vedlejší aktivity: výrazně víc, přesné číslo zatím chybí."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "For comparison, GTA 5's main story takes about 32 hours and Red Dead Redemption 2's about 51 hours. That makes GTA 6 Rockstar's longest story game.",
+      "cs": "Pro srovnání: hlavní příběh GTA V zabere asi 32 hodin a Red Dead Redemption 2 asi 51 hodin. GTA VI je tedy nejdelší příběhová hra Rockstaru."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Once you finish, you can carry on in free roam: complete the map, go for 100% and tackle challenges that unlock cheats. The world doesn't progress any further story-wise, though.",
+      "cs": "Po dohrání můžeš pokračovat ve volné hře: dodělat mapu, jít na 100 % a plnit výzvy, které odemykají cheaty. Svět se ale už dál příběhově nevyvíjí."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Dexerto – GTA 6 time to beat",
+     "url": "https://www.dexerto.com/wikis/gta-6/time-to-beat/"
+    },
+    {
+     "title": "G2A News – GTA 6 mission list",
+     "url": "https://www.g2a.com/news/gta-6-news/gta-6-mission-and-chapter-list/"
+    },
+    {
+     "title": "Kotaku – You can keep playing GTA 6 after the credits",
+     "url": "https://kotaku.com/yes-you-can-keep-playing-gta-6-after-the-credits-roll-and-dont-worry-thats-not-a-spoiler-2000756333"
+    },
+    {
+     "title": "GamesRadar – How long is GTA 6",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/how-long-is-gta-6-about-80-hours-according-to-one-rockstar-devs-playthrough/"
+    }
+   ],
+   "updated": "2026-11-28",
+   "legacyId": "delka-hry"
+  },
+  {
+   "id": "gta-6-saves-mission-replay-and-missable-content",
+   "slug": {
+    "en": "gta-6-saves-mission-replay-and-missable-content",
+    "cs": "ukladani-opakovani-misi-a-zmeskatelny-obsah"
+   },
+   "chapter": "pribeh",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 saves, mission replay and missable content",
+    "cs": "Ukládání, opakování misí a zmeškatelný obsah"
+   },
+   "summary": {
+    "en": "Why you can't replay missions, how to make the most of your 15 manual saves, and which missions you can miss for good.",
+    "cs": "Proč nemůžeš opakovat mise, jak využít 15 ručních uložení a které mise můžeš nenávratně propásnout."
+   },
+   "tags": [
+    "pribeh",
+    "ukladani",
+    "missables",
+    "bez-spoileru"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "At launch, completed missions can't be replayed and there's no chapter select.",
+       "cs": "Dokončené mise nejde při vydání znovu hrát a není ani výběr kapitol."
+      },
+      {
+       "en": "There's only one autosave, which is overwritten after every mission.",
+       "cs": "Je jen jeden autosave, který se přepíše po každé misi."
+      },
+      {
+       "en": "You get 15 manual save slots.",
+       "cs": "Máš 15 slotů na ruční uložení."
+      }
+     ]
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Save manually at the start and end of every chapter, each in its own slot.",
+       "cs": "Ulož ručně na začátku a na konci každé kapitoly do samostatného slotu."
+      },
+      {
+       "en": "Make a separate save before the game's finale too – the choices you make there decide the ending.",
+       "cs": "Ulož si zvlášť i před finále hry – volby v něm rozhodují o konci."
+      },
+      {
+       "en": "Time-limited optional missions have an hourglass icon (e.g. Race Against Yago in Chapter 3, This is a Free Call From… in Chapter 4). Miss the window and you normally can't go back to them.",
+       "cs": "Časově omezené volitelné mise mají ikonu přesýpacích hodin (např. Race Against Yago v kapitole 3, This is a Free Call From… v kapitole 4). Když okno propásneš, normálně se k nim nevrátíš."
+      },
+      {
+       "en": "Missing a time-limited mission doesn't block the story, trophies or the 100% checklist.",
+       "cs": "Zmeškání časově omezené mise neblokuje příběh, trofeje ani checklist na 100 %."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "According to the trophy documentation, Billy's missions remain available even after you finish the story.",
+      "cs": "Billyho mise zůstávají podle dokumentace trofejí dostupné i po dohrání příběhu."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "G2A News – GTA 6 mission list",
+     "url": "https://www.g2a.com/news/gta-6-news/gta-6-mission-and-chapter-list/"
+    },
+    {
+     "title": "GamesRadar – All GTA 6 missions and chapters",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/"
+    },
+    {
+     "title": "GTABase – GTA 6 Endings Explained",
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained"
+    }
+   ],
+   "updated": "2026-11-28",
+   "legacyId": "ukladani-a-zmeskatelne-mise"
+  },
+  {
+   "id": "jason-and-lucia-s-relationship-in-gta-6",
+   "slug": {
+    "en": "jason-and-lucia-s-relationship-in-gta-6",
+    "cs": "vztah-jasona-a-lucie-jak-ho-zlepsit"
+   },
+   "chapter": "pribeh",
+   "kind": "guide",
+   "title": {
+    "en": "Jason and Lucia's relationship in GTA 6: how to improve it",
+    "cs": "Vztah Jasona a Lucie: jak ho zlepšit"
+   },
+   "summary": {
+    "en": "The four relationship levels, what raises and lowers it, and why it matters.",
+    "cs": "Čtyři úrovně vztahu, co ho zvyšuje a snižuje a proč na něm záleží."
+   },
+   "tags": [
+    "pribeh",
+    "vztah",
+    "volby",
+    "bez-spoileru"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Level",
+       "cs": "Úroveň"
+      },
+      {
+       "en": "Name",
+       "cs": "Název"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "1/4",
+        "cs": "1/4"
+       },
+       {
+        "en": "Running on Empty",
+        "cs": "Running on Empty"
+       }
+      ],
+      [
+       {
+        "en": "2/4",
+        "cs": "2/4"
+       },
+       {
+        "en": "Partners in Crime",
+        "cs": "Partners in Crime"
+       }
+      ],
+      [
+       {
+        "en": "3/4",
+        "cs": "3/4"
+       },
+       {
+        "en": "Crazy in Love",
+        "cs": "Crazy in Love"
+       }
+      ],
+      [
+       {
+        "en": "4/4",
+        "cs": "4/4"
+       },
+       {
+        "en": "Hot Together",
+        "cs": "Hot Together"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "The relationship starts out strong in Chapter 1, but reaching 4/4 takes time. Every improvement is signaled by a sound cue and a +♥ icon on the right of the screen.",
+      "cs": "Vztah začíná v kapitole 1 silný, ale na 4/4 se dostaneš až časem. Každé zlepšení ohlásí zvukový signál a ikona +♥ vpravo na obrazovce."
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Raises it: holding hands, falling asleep together, greeting each other, food and gifts for your partner, dancing at a club, pulling off crimes together, deposits into your joint BuckMe savings, replying to texts and sending selfies.",
+       "cs": "Zlepšuje: držení za ruce, společné usínání, pozdrav, jídlo a dárky pro partnera, tanec v klubu, úspěšné společné zločiny, vklady na společné spoření v BuckMe, odpovídání na SMS a posílání selfie."
+      },
+      {
+       "en": "Lowers it: failing a joint mission, ignoring your partner for a long time, certain mission decisions your partner disagrees with, and hitting your partner with a car.",
+       "cs": "Zhoršuje: neúspěch ve společné misi, dlouhé ignorování partnera, některá rozhodnutí v misích, se kterými partner nesouhlasí, a srážka partnera autem."
+      },
+      {
+       "en": "Leaving your partner in the lurch during a mission hurts the relationship.",
+       "cs": "Nechat partnera v misi na holičkách vztahu škodí."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Your relationship level is one of the main factors that decide the ending. A poor relationship leads to worse endings.",
+      "cs": "Úroveň vztahu patří k hlavním faktorům, které rozhodují o konci hry. Špatný vztah vede k horším koncům."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "PC Gamer – GTA 6 romance guide",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-romance-jason-lucia/"
+    },
+    {
+     "title": "GTABase – GTA 6 Endings Explained",
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained"
+    },
+    {
+     "title": "GTABase – Bricked Up mission",
+     "url": "https://www.gtabase.com/gta-6/missions/bricked-up"
+    }
+   ],
+   "updated": "2026-11-28",
+   "legacyId": "vztah-jason-lucia"
+  },
+  {
+   "id": "gta-6-ultimate-edition-when-each-bonus-unlocks",
+   "slug": {
+    "en": "gta-6-ultimate-edition-when-each-bonus-unlocks",
+    "cs": "ultimate-edition-kdy-se-odemyka-ktery-bonus"
+   },
+   "chapter": "pribeh",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 Ultimate Edition: when each bonus unlocks",
+    "cs": "Ultimate Edition: kdy se odemyká který bonus"
+   },
+   "summary": {
+    "en": "All the Ultimate Edition bonuses by chapter, where to find them and how to activate them.",
+    "cs": "Přehled bonusů z Ultimate Edition podle kapitol, kde je najdeš a jak je aktivovat."
+   },
+   "tags": [
+    "ultimate-edition",
+    "bonusy",
+    "kapitoly",
+    "bez-spoileru"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "You don't get the Ultimate Edition bonuses straight away. They unlock gradually by chapter, and the game flags each one with a notification. First, check in the PlayStation or Xbox store that your account owns the Ultimate Edition Upgrade (if you have a physical copy, redeem the code first).",
+      "cs": "Bonusy z Ultimate Edition nedostaneš hned. Odemykají se postupně podle kapitol a hra tě na každý upozorní notifikací. Nejdřív v obchodě PlayStation nebo Xbox ověř, že tvůj účet vlastní Ultimate Edition Upgrade (u krabicové verze nejdřív uplatni kód)."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Chapter",
+       "cs": "Kapitola"
+      },
+      {
+       "en": "Bonus",
+       "cs": "Bonus"
+      },
+      {
+       "en": "Where / how",
+       "cs": "Kde / jak"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "1",
+        "cs": "1"
+       },
+       {
+        "en": "Jason's personal pistol variants",
+        "cs": "Jasonovy osobní varianty pistolí"
+       },
+       {
+        "en": "Ammu-Nation, as soon as you're controlling Jason",
+        "cs": "Ammu-Nation, jakmile ovládáš Jasona"
+       }
+      ],
+      [
+       {
+        "en": "1",
+        "cs": "1"
+       },
+       {
+        "en": "Dinka Enduro and Crest kayak",
+        "cs": "Dinka Enduro a kajak Crest"
+       },
+       {
+        "en": "At Jason's safehouse",
+        "cs": "U Jasonova safehousu"
+       }
+      ],
+      [
+       {
+        "en": "1",
+        "cs": "1"
+       },
+       {
+        "en": "Ganado Retro Build",
+        "cs": "Ganado Retro Build"
+       },
+       {
+        "en": "Coastal Auto Care in Key Lento (after the mission Just A Scratch)",
+        "cs": "Coastal Auto Care v Key Lento (po misi Just A Scratch)"
+       }
+      ],
+      [
+       {
+        "en": "1",
+        "cs": "1"
+       },
+       {
+        "en": "Rideout Customs and One-Eyed Willie's mod shops",
+        "cs": "Mod shopy Rideout Customs a One-Eyed Willie's"
+       },
+       {
+        "en": "Found while exploring",
+        "cs": "Objevíš při průzkumu"
+       }
+      ],
+      [
+       {
+        "en": "1",
+        "cs": "1"
+       },
+       {
+        "en": "Stock 305 (clothing), Electric Fang (tattoos)",
+        "cs": "Stock 305 (oblečení), Electric Fang (tetování)"
+       },
+       {
+        "en": "Stockyard",
+        "cs": "Stockyard"
+       }
+      ],
+      [
+       {
+        "en": "1",
+        "cs": "1"
+       },
+       {
+        "en": "Sara's Unisex Salon",
+        "cs": "Sara's Unisex Salon"
+       },
+       {
+        "en": "Signature hairstyles only from Chapter 2",
+        "cs": "Signature účesy až od kapitoly 2"
+       }
+      ],
+      [
+       {
+        "en": "1",
+        "cs": "1"
+       },
+       {
+        "en": "PTT Youngin$ Compound",
+        "cs": "PTT Youngin$ Compound"
+       },
+       {
+        "en": "Illegal Goods Store in Southside",
+        "cs": "Illegal Goods Store v Southside"
+       }
+      ],
+      [
+       {
+        "en": "2",
+        "cs": "2"
+       },
+       {
+        "en": "Morgan revolvers (Hawk & Little)",
+        "cs": "Revolvery Morgan (Hawk & Little)"
+       },
+       {
+        "en": "Weapon locker at Ammu-Nation",
+        "cs": "Weapon locker v Ammu-Nation"
+       }
+      ],
+      [
+       {
+        "en": "2",
+        "cs": "2"
+       },
+       {
+        "en": "Lucia's personal pistol variants",
+        "cs": "Luciiny osobní varianty pistolí"
+       },
+       {
+        "en": "Ammu-Nation, once you have full control of Lucia",
+        "cs": "Ammu-Nation, jakmile plně ovládáš Lucii"
+       }
+      ],
+      [
+       {
+        "en": "2",
+        "cs": "2"
+       },
+       {
+        "en": "'67 Vapid Dominator Buggy",
+        "cs": "'67 Vapid Dominator Buggy"
+       },
+       {
+        "en": "Via Wyman; the car waits at Paradise Garage (Watson Bay)",
+        "cs": "Přes Wymana, auto čeká v Paradise Garage (Watson Bay)"
+       }
+      ],
+      [
+       {
+        "en": "2",
+        "cs": "2"
+       },
+       {
+        "en": "Classic Car Collection",
+        "cs": "Classic Car Collection"
+       },
+       {
+        "en": "Wyman texts you after you pick up the buggy",
+        "cs": "Po vyzvednutí bugyny přijde SMS od Wymana"
+       }
+      ],
+      [
+       {
+        "en": "4",
+        "cs": "4"
+       },
+       {
+        "en": "Vice City styles and Goodtime Gear",
+        "cs": "Vice City styles a Goodtime Gear"
+       },
+       {
+        "en": "Wardrobe and the Special section in stores",
+        "cs": "Šatník a sekce Special v obchodech"
+       }
+      ],
+      [
+       {
+        "en": "4",
+        "cs": "4"
+       },
+       {
+        "en": "Shitzu Squalo boat (with a crate of explosives)",
+        "cs": "Člun Shitzu Squalo (s bednou výbušnin)"
+       },
+       {
+        "en": "Washington Beach pier",
+        "cs": "Molo ve Washington Beach"
+       }
+      ],
+      [
+       {
+        "en": "5",
+        "cs": "5"
+       },
+       {
+        "en": "'95 Grotti Cheetah",
+        "cs": "'95 Grotti Cheetah"
+       },
+       {
+        "en": "Underground garage at Pegassi Residences, Tequesta Retreat",
+        "cs": "Podzemní garáž Pegassi Residences, Tequesta Retreat"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "You'll find Vice City merch on the mannequins at The Wonder Whale in Key Lento. The Vintage Vice City Pack ('55 Vapid Stanier) is a separate bonus; if you're eligible, it appears in Chapter 3 in the map index under Exploration.",
+      "cs": "Merch Vice City najdeš na figurínách ve The Wonder Whale v Key Lento. Vintage Vice City Pack ('55 Vapid Stanier) je samostatný bonus; pokud na něj máš nárok, objeví se v kapitole 3 v indexu mapy pod Exploration."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Sources disagree on exactly what triggers the Dominator Buggy: one says visiting the Mud Club, the other says helping Wyman jump-start a car in a motel parking lot.",
+      "cs": "Zdroje se rozcházejí v tom, co přesně spustí Dominator Buggy: jeden uvádí návštěvu Mud Clubu, druhý pomoc Wymanovi s nastartováním auta na parkovišti motelu."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "GTABoom – GTA 6 Ultimate Edition Unlock Guide",
+     "url": "https://www.gtaboom.com/gta-6-ultimate-edition-unlock-guide-5081"
+    },
+    {
+     "title": "Dexerto – How to get Ultimate Edition content",
+     "url": "https://www.dexerto.com/wikis/gta-6/how-to-get-ultimate-edition-content/"
+    },
+    {
+     "title": "XboxPlay – GTA 6 All Garage Locations & Prices",
+     "url": "https://xboxplay.games/gta-6/gta-6-all-garage-locations-prices-full-map-guide-77414"
+    }
+   ],
+   "updated": "2026-11-28",
+   "legacyId": "ultimate-edition-odemykani"
+  },
+  {
+   "id": "hardest-gta-6-missions-in-chapters-1-3",
+   "slug": {
+    "en": "hardest-gta-6-missions-in-chapters-1-3",
+    "cs": "tipy-na-nejtezsi-mise-kapitol-1-3"
+   },
+   "chapter": "pribeh",
+   "kind": "guide",
+   "title": {
+    "en": "Hardest GTA 6 missions in Chapters 1–3: tips and strategies",
+    "cs": "Tipy na nejtěžší mise kapitol 1–3"
+   },
+   "summary": {
+    "en": "SPOILERS: step-by-step strategies for Tourist Trap, Discharge Time, Bricked Up and prepping for The Cartel Heist.",
+    "cs": "SPOILER: konkrétní postupy pro Tourist Trap, Discharge Time, Bricked Up a přípravu na The Cartel Heist."
+   },
+   "tags": [
+    "mise",
+    "navod",
+    "tipy",
+    "spoiler"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "This selection is based on community rankings of the hardest missions and walkthroughs. Mission names and how they play out reveal plot details.",
+      "cs": "Výběr vychází z komunitních žebříčků nejtěžších misí a návodů. Názvy misí a jejich průběh prozrazují děj."
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Tourist Trap (Chapter 1): save to a separate slot before accepting the mission. During the final boat escape, don't oversteer at high speed – keep your turns gentle.",
+       "cs": "Tourist Trap (kapitola 1): před přijetím mise si ulož hru do zvláštního slotu. V závěrečném útěku na lodi při vysoké rychlosti nepřetáčej řízení a zatáčej jemně."
+      },
+      {
+       "en": "Discharge Time (Chapter 1, the chapter's final mission): in the hospital section you shoot as Jason from a wheelchair – it's very easy to die, so use Focus. If Jason falls out, crawl to your weapon. During the ambulance chase, shoot out car tires – the wrecks crash into other pursuers.",
+       "cs": "Discharge Time (kapitola 1, poslední mise kapitoly): v nemocniční části střílíš za Jasona z invalidního vozíku – je velmi snadné zemřít, takže používej Focus. Když Jason spadne, plaz se ke zbrani. Při honičce v sanitce střílej pneumatiky aut – vraky narážejí do dalších pronásledovatelů."
+      },
+      {
+       "en": "Company Property (Chapter 3): follow Pete instead of clearing every enemy, and fire short bursts in Lucia's truck section. Keeping the cargo safe affects later missions.",
+       "cs": "Company Property (kapitola 3): sleduj Peta místo čištění všech nepřátel, v Luciině části s náklaďákem střílej krátké dávky. Ochráněný náklad ovlivní pozdější mise."
+      },
+      {
+       "en": "Hidden Charges (Chapter 3): check how many charges you have before heading out, plant as many as you can, make use of the two-character split, and get out fast once they're planted.",
+       "cs": "Hidden Charges (kapitola 3): před odjezdem zkontroluj počet náloží a co nejvíc jich umísti, využij rozdělení na dvě postavy a po umístění rychle odejdi."
+      },
+      {
+       "en": "Safe Word (Chapter 3): safe-cracking practice – when the drill meter nears the danger zone, ease off and move the cable in small steps.",
+       "cs": "Safe Word (kapitola 3): trénink sejfu – když se ukazatel vrtáku blíží k nebezpečné zóně, povol a kabel posouvej po malých krocích."
+      },
+      {
+       "en": "The Cartel Heist (Chapter 3): difficulty depends on your prep. Save the cargo in Company Property, plant as many charges as possible in Hidden Charges, and practice the safe in Safe Word. The escape has multiple phases – don't let up until the mission is genuinely over.",
+       "cs": "The Cartel Heist (kapitola 3): náročnost závisí na přípravě. Zachraň náklad v Company Property, umísti co nejvíc náloží v Hidden Charges a nacvič sejf v Safe Word. Útěk je vícefázový – nepolevuj, dokud mise opravdu neskončí."
+      }
+     ]
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Bricked Up (Chapter 3, given by Boobie Ike): park outside the red zone near Venture Apartments in Rockridge, or your car gets towed.",
+       "cs": "Bricked Up (kapitola 3, zadává Boobie Ike): zaparkuj mimo červenou zónu u Venture Apartments v Rockridge, jinak ti auto odtáhnou."
+      },
+      {
+       "en": "In the very first room, grab the red bag at the end of the table – it holds Boobie's bricks. It earns you a Professional bonus and $3,500.",
+       "cs": "Hned v prvním pokoji seber červenou tašku na konci stolu – jsou v ní Boobieho cihly. Za ni dostaneš bonus Professional a $3 500."
+      },
+      {
+       "en": "You only have pistols, so pick up long guns from the cops; on the dark third floor, a gun with a flashlight comes in handy.",
+       "cs": "Máš jen pistole, takže sbírej dlouhé zbraně po policistech; ve tmavém třetím patře se hodí zbraň se svítilnou."
+      },
+      {
+       "en": "Watch the side doors. If the elevator gets stuck, keep pressing the button until the doors open.",
+       "cs": "Hlídej boční dveře. Když se zasekne výtah, mačkej tlačítko, dokud se dveře neotevřou."
+      },
+      {
+       "en": "After escaping through the window, take Lucia to the south parking lot, grab a car and drive back under the window for Jason – don't leave him there, it'll hurt your relationship.",
+       "cs": "Po útěku oknem dojdi s Lucií na jižní parkoviště, vezmi auto a vrať se pod okno pro Jasona – nenechávej ho tam, uškodí to vztahu."
+      },
+      {
+       "en": "Get out of the search area and drive to Jack of Hearts, where Boobie is waiting.",
+       "cs": "Ujeď z oblasti hledání a dojeď k Jack of Hearts, kde čeká Boobie."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Bring armor and Adrenaline to every tough firefight, and top up your loadout at your car's trunk before the mission.",
+      "cs": "Do každé těžké přestřelky si vezmi vestu a Adrenaline a před misí doplň loadout u kufru auta."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "That Love Podcast – 10 Hardest GTA 6 Missions",
+     "url": "https://www.thatlovepodcast.com/post/10-hardest-gta-6-missions-ranked-how-to-beat-them/"
+    },
+    {
+     "title": "VGC – GTA 6 Discharge Time Mission Walkthrough",
+     "url": "https://www.videogameschronicle.com/guide/gta-6-discharge-time-mission-walkthrough/"
+    },
+    {
+     "title": "GTABase – Bricked Up mission",
+     "url": "https://www.gtabase.com/gta-6/missions/bricked-up"
+    }
+   ],
+   "updated": "2026-11-28",
+   "legacyId": "nejtezsi-mise-kapitoly-1-3"
+  },
+  {
+   "id": "hardest-gta-6-missions-in-chapters-4-5",
+   "slug": {
+    "en": "hardest-gta-6-missions-in-chapters-4-5",
+    "cs": "tipy-na-nejtezsi-mise-kapitol-4-5"
+   },
+   "chapter": "pribeh",
+   "kind": "guide",
+   "title": {
+    "en": "Hardest GTA 6 missions in Chapters 4–5: tips and strategies",
+    "cs": "Tipy na nejtěžší mise kapitol 4–5"
+   },
+   "summary": {
+    "en": "SPOILERS: how to beat Adventures in Babysitting, VCIA Takedown and Protective Custody.",
+    "cs": "SPOILER: jak zvládnout Adventures in Babysitting, VCIA Takedown a Protective Custody."
+   },
+   "tags": [
+    "mise",
+    "navod",
+    "tipy",
+    "spoiler"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Heads up: this article spoils missions from the second half of the game, including the finale.",
+      "cs": "Pozor, tento článek prozrazuje mise z druhé poloviny hry včetně finále."
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Adventures in Babysitting (Chapter 4): stick close to Andrés and prioritize the enemies threatening him, not the distant ones. For helicopters, wait until the rocket launcher locks on. Pick up stronger weapons from fallen enemies.",
+       "cs": "Adventures in Babysitting (kapitola 4): drž se u Andrése a přednostně likviduj nepřátele, kteří ohrožují jeho, ne ty vzdálené. Na vrtulníky počkej, až se raketomet zamkne na cíl. Silnější zbraně sbírej po padlých nepřátelích."
+      },
+      {
+       "en": "VCIA Takedown (Chapter 4): the finale of a long run of airport prep missions. Finish all the prep missions first, complete objectives in exactly the right order, use the prescribed route and vehicle, and avoid unnecessary shootouts.",
+       "cs": "VCIA Takedown (kapitola 4): finále dlouhé série příprav na letišti. Nejdřív dokonči všechny přípravné mise, plň úkoly přesně v pořadí, používej předepsanou trasu a vozidlo a vyhýbej se zbytečným přestřelkám."
+      },
+      {
+       "en": "Protective Custody (Chapter 5): a huge shootout with the police where control switches between Jason and Lucia. After each switch, read the new objective first, move from cover to cover and don't run into the open. Pick your weapon based on distance.",
+       "cs": "Protective Custody (kapitola 5): velká přestřelka s policií, během které se střídá ovládání Jasona a Lucie. Po každém přepnutí si nejdřív přečti nový úkol, postupuj od krytu ke krytu a nevbíhej do otevřeného prostoru. Zbraň volej podle vzdálenosti."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "The end of Protective Custody features choices that decide the ending. Before starting the mission, make a manual save in a separate slot – see our endings guide.",
+      "cs": "Na konci Protective Custody padají volby, které rozhodují o konci hry. Než misi spustíš, ulož si hru ručně do samostatného slotu – viz článek o koncích."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "That Love Podcast – 10 Hardest GTA 6 Missions",
+     "url": "https://www.thatlovepodcast.com/post/10-hardest-gta-6-missions-ranked-how-to-beat-them/"
+    },
+    {
+     "title": "PC Gamer – Every GTA 6 ending and how to get it",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/"
+    },
+    {
+     "title": "GTABase – GTA 6 Endings Explained",
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained"
+    }
+   ],
+   "updated": "2026-11-28",
+   "legacyId": "nejtezsi-mise-kapitoly-4-5"
+  },
+  {
+   "id": "gta-6-endings-explained-what-affects-them",
+   "slug": {
+    "en": "gta-6-endings-explained-what-affects-them",
+    "cs": "konce-gta-6-co-je-ovlivnuje"
+   },
+   "chapter": "pribeh",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 endings explained: what affects them and how to get the best one",
+    "cs": "Konce GTA VI: co je ovlivňuje a jak získat ten nejlepší"
+   },
+   "summary": {
+    "en": "SPOILERS: the four factors that decide the ending, how to get the best ending, and how to see the others.",
+    "cs": "SPOILER: čtyři faktory, které rozhodují o konci, postup k nejlepšímu konci a jak vidět ostatní."
+   },
+   "tags": [
+    "pribeh",
+    "konce",
+    "volby",
+    "spoiler"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "GTA 6 has multiple endings that differ significantly. Guides disagree on the exact number (GTABase says 8, PC Gamer 9 including two variants), but they agree on what determines the ending.",
+      "cs": "GTA VI má víc konců, které se výrazně liší. Přesný počet se v příručkách liší (GTABase uvádí 8, PC Gamer 9 včetně dvou variant), shodují se ale v tom, co konec určuje."
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Jason and Lucia's relationship – you need 4/4 Hot Together for the best ending. With a poor relationship, the couple splits up in the finale and the game takes a different, worse path.",
+       "cs": "Vztah Jasona a Lucie – pro nejlepší konec potřebuješ 4/4 Hot Together. Se špatným vztahem se dvojice ve finále rozejde a hra jde jinou, horší cestou."
+      },
+      {
+       "en": "Family Savings – only money deposited into your joint savings counts (it can't be withdrawn). The key thresholds are $500,000 and $2,000,000.",
+       "cs": "Family Savings – počítají se jen peníze vložené na společné spoření (vybrat je nejde). Klíčové hranice jsou $500 000 a $2 000 000."
+      },
+      {
+       "en": "Both characters' criminal profiles – Professional is ideal; Violent or worse leads to a bad ending.",
+       "cs": "Kriminální profil obou postav – ideálně Professional; Violent a horší vede ke špatnému konci."
+      },
+      {
+       "en": "Finale choices – at the end of the mission Protective Custody: Shoot (kill Méndez) or Take Deal; then, depending on the branch, choices such as Swim for It / No Surrender and pressing Exit.",
+       "cs": "Volby ve finále – na konci mise Protective Custody: Shoot (zastřelit Méndeze) nebo Take Deal; dále podle větve volby jako Swim for It / No Surrender a stisk Exit."
+      }
+     ]
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Best ending: keep your relationship at Hot Together.",
+       "cs": "Nejlepší konec: drž vztah na Hot Together."
+      },
+      {
+       "en": "Save $2,000,000 in Family Savings.",
+       "cs": "Naspoř na Family Savings $2 000 000."
+      },
+      {
+       "en": "Keep both profiles at Professional.",
+       "cs": "Udrž oba profily na Professional."
+      },
+      {
+       "en": "At the end of Protective Custody, choose Shoot.",
+       "cs": "Na konci Protective Custody zvol Shoot."
+      },
+      {
+       "en": "Then choose Swim for It and press Exit.",
+       "cs": "Potom zvol Swim for It a stiskni Exit."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "After the credits, the finale marker stays on the map and you can replay it. For the best ending, just top up Family Savings to $2,000,000 in free roam and replay the finale. Endings that require a poor relationship or a violent profile need an older save or a new playthrough.",
+      "cs": "Po titulcích zůstane značka finále na mapě a můžeš ho spustit znovu. Pro nejlepší konec stačí ve volné hře dospořit $2 000 000 a finále zopakovat. Konce vyžadující špatný vztah nebo násilný profil vyžadují starší uložení nebo nové hraní."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Make a manual save in a separate slot before the finale – the single autosave is overwritten after the mission, and missions can't be replayed.",
+      "cs": "Před finále si ulož hru ručně do zvláštního slotu – jediný autosave se po misi přepíše a mise nejde opakovat."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "GTABase – GTA 6 Endings Explained",
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained"
+    },
+    {
+     "title": "PC Gamer – Every GTA 6 ending and how to get it",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/"
+    },
+    {
+     "title": "Kotaku – You can keep playing GTA 6 after the credits",
+     "url": "https://kotaku.com/yes-you-can-keep-playing-gta-6-after-the-credits-roll-and-dont-worry-thats-not-a-spoiler-2000756333"
+    }
+   ],
+   "updated": "2026-11-28",
+   "legacyId": "konce-hry"
+  }
+ ]
+}

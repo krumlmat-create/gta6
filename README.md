@@ -1,42 +1,76 @@
-# gta6fanpage.com – český web s návody ke GTA VI
+# gta6fanpage.com – kompletní neoficiální průvodce GTA VI (v2)
 
-Statický web (Node.js generátor bez frameworku) + PHP chatbot. Hosting Webglobe.
+Statický web: generátor v Node.js bez frameworku, data v JSON a dvojjazyčný obsah (angličtina na `/`, čeština na `/cs/`). Chatbot běží jako serverless funkce na Vercelu, záložně v PHP. Nasazení: **GitHub → Vercel**, doména u Webglobe.
 
 ```
-npm install                    # jen font Overpass
-node src/build.mjs             # → dist/ (ostrý web: HTML, sitemap.xml, robots.txt, llms.txt, .htaccess, api/)
-PREVIEW=1 node src/build.mjs   # → dist-preview/ (relativní odkazy, náhled bez serveru)
-node qa.mjs /index.html …      # Playwright: 1280 a 390 px, chyby JS, přetečení, screenshoty do screens/
+npm install                          # fonty (Archivo, Mr Dafoe, JetBrains Mono)
+npm run build                        # → dist/ (ostrý web: HTML, sitemap.xml, robots.txt, llms.txt, sw.js)
+npm run preview                      # → dist-preview/ (relativní odkazy, náhled bez serveru)
+node qa.mjs /index.html /cs/index.html …   # Playwright: 1280 a 390 px, chyby JS, přetečení
+node tools/functest.mjs              # funkční test: hledání, porovnání, trackery, filtry, kvíz, mapa
+node tools/functest2.mjs <g2> <g5>   # funkční test v2: postup příběhem, počítadla, peníze/hod, kvíz postav
+node tools/shots.mjs /money-per-hour/index.html 1440 3 [light]   # snímky obrazovky do screens/
+python3 tools/sanitize.py            # odstraní z textů „výzkumnické“ věty (spustit po přidání obsahu)
+python3 tools/dedupe.py              # sloučí duplicitní návody (mapa duplicit ve skriptu)
 ```
 
 ## Struktura
-- `src/config.mjs` – **jediné místo** pro nastavení: doména, datum vydání, kapitoly, menu, Stripe odkazy.
-- `content/<kapitola>.json` – návody (schéma v `content/SCHEMA.md`). Každý návod má zdroje a stav *Ověřeno* / *Hlášeno hráči*.
-- `content/tvurci.json` – videa (YouTube ID), tvůrci, komunity.
-- `src/assets/` – CSS, JS (vyhledávání Ctrl K, chatbot, videa po kliknutí, spoilery), favicon.
-- `api/chat.js` – chatbot pro Vercel (proměnná prostředí `ANTHROPIC_API_KEY`). `server-php/` – stejný chatbot pro klasický PHP hosting.
+- **`src/config.mjs`** – doména, datum vydání, Stripe odkazy, e-mail.
+- **`src/i18n.mjs`** – jazyky, URL segmenty, kapitoly a všechny texty rozhraní.
+  - Nový jazyk znamená doplnit `T`, `CH`, `SEG` a pole `<jazyk>` v obsahu.
+- **`src/build.mjs`** – generátor všech stránek:
+  - návody, kapitoly, mise, vozidla, zbraně, postavy, gangy, mapa, zvířata, trofeje, sběratelské, cheaty, rádia, časová osa, hra, FAQ, slovníček;
+  - nástroje: porovnání, můj postup, kvíz, Jaká postava jsi?, peníze za hodinu;
+  - herci a hlasy, trailery, co je nového, videa, tvůrci, podpora;
+  - vyhledávací index, PWA, sitemap.
+- **`src/persona.mjs`** – otázky kvízu Jaká postava jsi? Jen z předstartovních oficiálních popisů, bez spoilerů.
+- **`src/art.mjs`** – vlastní SVG grafika: hero Vice City, motivy kapitol, schematická mapa. Žádné assety Rockstaru.
+- **`src/assets/`**
+  - `site.css` – design systém, tmavý a světlý motiv.
+  - `site.js` – hledání, chat, spoilery podle postupu, trackery, porovnání, kvízy, mapa.
+- **`content/guides/*.json`** – návody `{ "articles": [...] }`, schéma v `content/guides/SCHEMA.md`.
+- **`content/db/*.json`** – databáze, schéma v `content/db/SCHEMA.md`:
+  - `money.json` – peníze za hodinu;
+  - `videos.json` a `media-core.json` – videa, tvůrci a komunity.
+- **`content/changelog.json`** – záznamy pro stránku „Co je nového“ (`{date, en, cs}`). Denní úloha sem přidává, co změnila.
+- **`api/chat.js`** – chatbot pro Vercel (proměnná `ANTHROPIC_API_KEY`).
+  - Hledá v `dist/assets/search-<jazyk>.json` a odpovídá jen z obsahu webu.
+  - Používá IDF relevanci a nepouští spoilery bez výslovného dotazu.
+- **`server-php/chat.php`** – stejný chatbot pro klasický PHP hosting. Kopíruje se do `dist/api/` jen bez Vercelu.
+- **`research/`**
+  - `konkurence_v2.md` – srovnání s konkurencí a další kroky.
+  - `titles_index.tsv` – seznam všech návodů pro kontrolu duplicit.
 
-## Nasazení na Vercel (hlavní)
-1. Repozitář na GitHubu → vercel.com → Add New → Project → Import. Nastavení se převezme z `vercel.json`.
-2. Settings → Environment Variables → `ANTHROPIC_API_KEY` (klíč z console.anthropic.com) → Redeploy.
-3. Settings → Domains → přidat `www.gta6fanpage.com` a `gta6fanpage.com`; DNS u Webglobe nastavit podle Vercelu.
+## Spoilery
+Položky se `"spoiler": true` se skryjí podle nastaveného postupu příběhem (0 = vše skryté, 1–5 = kapitola, 6 = dohráno).
+- U průchodů misemi se kapitola bere z mise.
+- U ostatních návodů se bere nejvyšší „Chapter N“ zmíněná v textu, jinak 6. Lze přepsat polem `"spoilerChapter": N`.
 
-## Nasazení na Webglobe (alternativa s PHP hostingem)
-1. Ve Webglobe administraci zjistěte FTP údaje (server, uživatel, heslo) a ověřte, že hosting má PHP 8 s cURL.
-2. Nahrajte **obsah** složky `dist/` do kořene webu (obvykle `www/` nebo `public_html/`), včetně `.htaccess`.
-3. Chatbot: na serveru v `/api/` vytvořte `config.php` podle `config.example.php` a vložte klíč z console.anthropic.com. Bez klíče web funguje a chatbot odpovídá úryvky z návodů.
-4. DNS domény gta6fanpage.com musí mířit na Webglobe hosting (u Webglobe obvykle automaticky, pokud je doména i hosting tam).
+## Nasazení (Vercel + Webglobe DNS)
+1. Nahrát obsah balíku do GitHub repozitáře.
+2. Vercel → **Add New → Project** → importovat repozitář. Build `npm run build`, výstup `dist` (je v `vercel.json`).
+3. Vercel → Settings → **Environment Variables**: `ANTHROPIC_API_KEY` (klíč z console.anthropic.com). Bez klíče chatbot odpovídá úryvky z webu.
+4. Vercel → Settings → **Domains**: přidat `gta6fanpage.com` a `www.gta6fanpage.com`. Vercel ukáže DNS záznamy.
+5. Webglobe → DNS domény: nastavit záznamy přesně podle Vercelu. Obvykle je to `A` pro `@` a `CNAME` pro `www`.
 
-Doporučené automatické nasazení: repozitář na GitHubu + GitHub Action (FTP deploy). FTP heslo uložte do GitHub Secrets – nikdy do kódu.
+Hesla a klíče nikdy nepatří do kódu. Klíče jdou do Environment Variables na Vercelu.
 
 ## Stripe
-Stripe → Payment Links → vytvořte dva odkazy (jednorázový s volitelnou částkou, měsíční předplatné) a vložte je do `support` v `src/config.mjs`.
-Pozor: Stripe zakazuje obsah pro dospělé – na webu ani v odkazech nesmí být.
+Stripe → Payment Links → vytvořit dva odkazy: jednorázový s volitelnou částkou a měsíční. Vložit je do `support` v `src/config.mjs`.
+
+Stripe zakazuje obsah pro dospělé, takže na webu nesmí být.
 
 ## Denní aktualizace
-Naplánovaná úloha (Claude) jednou denně: projde Reddit a herní weby, doplní nové ověřené návody a novinky do `content/*.json`, spustí build + QA a nasadí.
+Naplánovaná úloha (Claude) jednou denně:
+1. Projde oficiální kanály Rockstar Games a Take-Two (Newswire, Support, patch notes) a nejdůležitější herní weby a videa.
+2. Doplní ověřené novinky a návody do `content/*.json` a zápis do `content/changelog.json`.
+3. Spustí sanitize, build a QA.
+4. Připraví balík k nahrání.
+
+Úloha nic nenahrává, nic neplatí a nezadává hesla.
 
 ## Pravidla obsahu
 - Vlastní slova, žádné kopírování textů. U každého návodu zdroje.
+- Stav `confirmed` jen s oficiální informací nebo 2+ nezávislými zdroji, jinak `reported`.
 - Žádná oficiální grafika, loga ani screenshoty Rockstar Games. Videa jen vložená z YouTube.
-- Spoilery označit (`"spoiler": true`).
+- Žádný obsah pro dospělé.

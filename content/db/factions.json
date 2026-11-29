@@ -1,0 +1,472 @@
+{
+  "updated": "2026-11-28",
+  "sources": [
+    {
+      "title": "GTABase – GTA 6 Gangs & Factions Guide",
+      "url": "https://www.gtabase.com/gta-6/gangs/"
+    },
+    {
+      "title": "PlayDay – All the gangs and criminals in GTA 6",
+      "url": "https://playday.one/2026/11/18/all-the-gangs-and-criminals-in-gta-6/"
+    },
+    {
+      "title": "The Games Wiki – Gangs and Factions",
+      "url": "https://thegameswiki.com/gta6/wiki/gangs-and-factions"
+    },
+    {
+      "title": "GTABase – GTA 6 Characters Guide",
+      "url": "https://gtabase.com/gta-6/characters"
+    }
+  ],
+  "items": [
+    {
+      "id": "final-chapter-mc",
+      "name": "Final Chapter MC",
+      "type": "gang",
+      "area": {
+        "en": "Ambrosia, Kelly County",
+        "cs": "Ambrosia, Kelly County"
+      },
+      "desc": {
+        "en": "An outlaw motorcycle club that presents itself as charitable but deals meth, extorts and runs racketeering. It controls Ambrosia's underground economy; GTABase files it under an \"Ambrosia County\", while other guides treat Ambrosia as a town in Kelly County.",
+        "cs": "Motorkářský gang, který se tváří jako charita, ale obchoduje s pervitinem, vydírá a provozuje rekety. Ovládá podsvětí Ambrosie; GTABase uvádí \"Ambrosia County\", ostatní příručky ale berou Ambrosii jako město v Kelly County."
+      },
+      "spoiler": false,
+      "status": "confirmed",
+      "sources": [
+        "https://www.gtabase.com/gta-6/gangs/",
+        "https://playday.one/2026/11/18/all-the-gangs-and-criminals-in-gta-6/",
+        "https://thegameswiki.com/gta6/wiki/gangs-and-factions",
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+      ]
+    },
+    {
+      "id": "kingfishers",
+      "name": "Kingfishers",
+      "type": "gang",
+      "area": {
+        "en": "Grassrivers and the Keys",
+        "cs": "Grassrivers a Keys"
+      },
+      "desc": {
+        "en": "Smugglers who move drugs and contraband through the swamps into southern Leonida. Sources add cocaine and exotic animals to their trade.",
+        "cs": "Pašeráci, kteří provážejí drogy a kontraband bažinami do jižní Leonidy. Podle některých zdrojů obchodují i s kokainem a exotickými zvířaty."
+      },
+      "spoiler": false,
+      "status": "confirmed",
+      "sources": [
+        "https://www.gtabase.com/gta-6/gangs/",
+        "https://playday.one/2026/11/18/all-the-gangs-and-criminals-in-gta-6/",
+        "https://thegameswiki.com/gta6/wiki/gangs-and-factions"
+      ]
+    },
+    {
+      "id": "kolt-and-associates",
+      "name": "Kolt & Associates",
+      "type": "gang",
+      "area": {
+        "en": "Port Gellhorn, Kelly County",
+        "cs": "Port Gellhorn, Kelly County"
+      },
+      "desc": {
+        "en": "A crew of local thugs trading in painkillers and prescription pills along the Gulf coast.",
+        "cs": "Parta místních násilníků, která obchoduje s analgetiky a léky na předpis na pobřeží Mexického zálivu."
+      },
+      "spoiler": false,
+      "status": "confirmed",
+      "sources": [
+        "https://www.gtabase.com/gta-6/gangs/",
+        "https://playday.one/2026/11/18/all-the-gangs-and-criminals-in-gta-6/",
+        "https://thegameswiki.com/gta6/wiki/gangs-and-factions"
+      ]
+    },
+    {
+      "id": "la-polilla-negra",
+      "name": "La Polilla Negra",
+      "type": "gang",
+      "area": {
+        "en": "Watson Bay, Mariana County",
+        "cs": "Watson Bay, Mariana County"
+      },
+      "desc": {
+        "en": "A Colombian cartel of ex-paramilitaries that distributes drugs and enforces deals. Leonida is one of its gateways into the US; one source says it launders money through Sinfrontera National Bank.",
+        "cs": "Kolumbijský kartel bývalých polovojáků, který distribuuje drogy a vymáhá dohody. Leonida je jednou z jeho bran do USA; podle jednoho zdroje pere peníze přes Sinfrontera National Bank."
+      },
+      "spoiler": false,
+      "status": "confirmed",
+      "sources": [
+        "https://www.gtabase.com/gta-6/gangs/",
+        "https://playday.one/2026/11/18/all-the-gangs-and-criminals-in-gta-6/",
+        "https://thegameswiki.com/gta6/wiki/gangs-and-factions"
+      ]
+    },
+    {
+      "id": "m7",
+      "name": "M7",
+      "type": "gang",
+      "area": {
+        "en": "Hamlet",
+        "cs": "Hamlet"
+      },
+      "desc": {
+        "en": "A Salvadoran street gang known for brutal violence and extortion, earning mostly from meth. Hamlet is their turf; guides disagree whether Hamlet lies in Mariana or Vice-Dale County.",
+        "cs": "Salvadorský pouliční gang známý brutálním násilím a vydíráním, vydělává hlavně na pervitinu. Hamlet je jeho území; příručky se rozcházejí, zda Hamlet patří do Mariana, nebo Vice-Dale County."
+      },
+      "spoiler": false,
+      "status": "confirmed",
+      "sources": [
+        "https://www.gtabase.com/gta-6/gangs/",
+        "https://playday.one/2026/11/18/all-the-gangs-and-criminals-in-gta-6/",
+        "https://thegameswiki.com/gta6/wiki/gangs-and-factions"
+      ]
+    },
+    {
+      "id": "san4san",
+      "name": "San4San",
+      "type": "gang",
+      "area": {
+        "en": "La Perle, Vice City",
+        "cs": "La Perle, Vice City"
+      },
+      "desc": {
+        "en": "A long-established Haitian street gang tied to the local music scene and the drug trade. It has five illegal operations to clear around Vice City.",
+        "cs": "Dlouho zavedený haitský pouliční gang spojený s hudební scénou a obchodem s drogami. Kolem Vice City u něj najdete pět ilegálních operací."
+      },
+      "spoiler": false,
+      "status": "confirmed",
+      "sources": [
+        "https://www.gtabase.com/gta-6/gangs/",
+        "https://playday.one/2026/11/18/all-the-gangs-and-criminals-in-gta-6/",
+        "https://thegameswiki.com/gta6/wiki/gangs-and-factions"
+      ]
+    },
+    {
+      "id": "ptt-youngins",
+      "name": "PTT Youngin$",
+      "type": "gang",
+      "area": {
+        "en": "Southside, Vice City",
+        "cs": "Southside, Vice City"
+      },
+      "desc": {
+        "en": "A young, reckless gang that lives for viral content and unpredictable violence. A third hideout comes with the Ultimate Edition.",
+        "cs": "Mladý a nezodpovědný gang, který žije z virálního obsahu a nepředvídatelného násilí. Třetí úkryt přichází s Ultimate Edition."
+      },
+      "spoiler": false,
+      "status": "confirmed",
+      "sources": [
+        "https://www.gtabase.com/gta-6/gangs/",
+        "https://playday.one/2026/11/18/all-the-gangs-and-criminals-in-gta-6/",
+        "https://thegameswiki.com/gta6/wiki/gangs-and-factions"
+      ]
+    },
+    {
+      "id": "guardia-brothers",
+      "name": "The Guardia Brothers",
+      "type": "gang",
+      "area": {
+        "en": "Little Cuba, Vice City",
+        "cs": "Little Cuba, Vice City"
+      },
+      "desc": {
+        "en": "A Cuban mob family involved in drugs, robbery, hijacking, extortion, kidnapping and even politics.",
+        "cs": "Kubánská mafiánská rodina zapletená do drog, loupeží, únosů aut, vydírání, kidnappingu i politiky."
+      },
+      "spoiler": false,
+      "status": "confirmed",
+      "sources": [
+        "https://www.gtabase.com/gta-6/gangs/",
+        "https://playday.one/2026/11/18/all-the-gangs-and-criminals-in-gta-6/",
+        "https://thegameswiki.com/gta6/wiki/gangs-and-factions"
+      ]
+    },
+    {
+      "id": "other-criminals",
+      "name": "Other criminals",
+      "type": "gang",
+      "area": {
+        "en": "Across Leonida",
+        "cs": "Napříč Leonidou"
+      },
+      "desc": {
+        "en": "Smaller, unaffiliated thugs and petty criminals who hold the many illegal operations not tied to a named gang.",
+        "cs": "Menší nezávislí zlosyni a drobní zločinci, kterým patří řada ilegálních operací mimo pojmenované gangy."
+      },
+      "spoiler": false,
+      "status": "confirmed",
+      "sources": [
+        "https://www.gtabase.com/gta-6/gangs/",
+        "https://playday.one/2026/11/18/all-the-gangs-and-criminals-in-gta-6/",
+        "https://thegameswiki.com/gta6/wiki/gangs-and-factions"
+      ]
+    },
+    {
+      "id": "brian-heder-smuggling",
+      "name": "Brian Heder's smuggling network",
+      "type": "gang",
+      "area": {
+        "en": "Key Lento, Leonida Keys",
+        "cs": "Key Lento, Leonida Keys"
+      },
+      "desc": {
+        "en": "A drug-smuggling operation run from Brian's boatyard and marina, where Jason starts the game doing odd jobs.",
+        "cs": "Pašerácká organizace řízená z Brianovy loděnice a mariny, pro kterou Jason na začátku hry dělá drobné práce."
+      },
+      "spoiler": false,
+      "status": "confirmed",
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/gangs-and-factions",
+        "https://gtabase.com/gta-6/characters",
+        "https://pcgamer.com/games/action/grand-theft-auto/gta6-characters"
+      ]
+    },
+    {
+      "id": "only-raw-records",
+      "name": "Only Raw Records",
+      "type": "business",
+      "area": {
+        "en": "Vice City",
+        "cs": "Vice City"
+      },
+      "desc": {
+        "en": "The record label of Dre'Quan Priest, backed by Boobie Ike's money. Real Dimez (Bae-Luxe and Roxy) are signed here.",
+        "cs": "Hudební label Dre'Quana Priesta financovaný penězi Boobieho Ikea. Je u něj pod smlouvou Real Dimez (Bae-Luxe a Roxy)."
+      },
+      "spoiler": false,
+      "status": "confirmed",
+      "sources": [
+        "https://gtabase.com/gta-6/characters",
+        "https://thegameswiki.com/gta6/wiki/gangs-and-factions",
+        "https://pcgamer.com/games/action/grand-theft-auto/gta6-characters"
+      ]
+    },
+    {
+      "id": "raul-crew",
+      "name": "Raul Bautista's heist crew",
+      "type": "gang",
+      "area": {
+        "en": "Vice City, Stockyard",
+        "cs": "Vice City, Stockyard"
+      },
+      "desc": {
+        "en": "A professional bank-robbing crew led by veteran Raul Bautista, with Andrea, Felipe and Karim in support.",
+        "cs": "Profesionální lupičská parta pod vedením zkušeného Raula Bautisty, kterou doplňují Andrea, Felipe a Karim."
+      },
+      "spoiler": false,
+      "status": "reported",
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/gangs-and-factions",
+        "https://gtabase.com/gta-6/characters"
+      ]
+    },
+    {
+      "id": "kordell-crew",
+      "name": "Kordell Grant's crew",
+      "type": "gang",
+      "area": {
+        "en": "Vice City, Ajax Gym",
+        "cs": "Vice City, Ajax Gym"
+      },
+      "desc": {
+        "en": "A crew of bodybuilders who work out of Ajax Gym. One wiki says they plan a Vice City International Airport heist.",
+        "cs": "Parta kulturistů, kteří působí kolem posilovny Ajax Gym. Podle jedné wiki chystají loupež na Vice City International Airport."
+      },
+      "spoiler": true,
+      "status": "reported",
+      "sources": [
+        "https://gtabase.com/gta-6/characters",
+        "https://thegameswiki.com/gta6/wiki/gangs-and-factions"
+      ]
+    },
+    {
+      "id": "dodos-rising",
+      "name": "Dodos Rising",
+      "type": "other",
+      "area": {
+        "en": "Leonida",
+        "cs": "Leonida"
+      },
+      "desc": {
+        "en": "A protest group led by \"Mother Dodo\" Yvonne, with Noah, Rosebud and Tyler. They campaign on animal rights, marine life and fracking.",
+        "cs": "Protestní skupina vedená \"Mother Dodo\" Yvonne, ve které jsou i Noah, Rosebud a Tyler. Bojují za práva zvířat, mořský život a proti frakování."
+      },
+      "spoiler": false,
+      "status": "reported",
+      "sources": [
+        "https://gtabase.com/gta-6/characters"
+      ]
+    },
+    {
+      "id": "allied-crystal",
+      "name": "Allied Crystal",
+      "type": "business",
+      "area": {
+        "en": "Ambrosia, Kelly County",
+        "cs": "Ambrosia, Kelly County"
+      },
+      "desc": {
+        "en": "The sugar company behind Ambrosia's refinery and the town's main employer. It carries political weight locally.",
+        "cs": "Cukrovarnická firma, které patří rafinérie v Ambrosii a která je hlavním zaměstnavatelem ve městě. Má místní politický vliv."
+      },
+      "spoiler": false,
+      "status": "confirmed",
+      "sources": [
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://thegameswiki.com/gta6/wiki/gangs-and-factions",
+        "https://beebom.com/gta-6-locations/"
+      ]
+    },
+    {
+      "id": "megamundo",
+      "name": "Megamundo",
+      "type": "business",
+      "area": {
+        "en": "Vice City",
+        "cs": "Vice City"
+      },
+      "desc": {
+        "en": "A media company whose COO Petra Navarro and associate Andrés de León Jason and Lucia meet through Valentina.",
+        "cs": "Mediální firma, jejíž provozní ředitelku Petru Navarro a společníka Andrése de León Jason a Lucia poznají přes Valentinu."
+      },
+      "spoiler": false,
+      "status": "reported",
+      "sources": [
+        "https://gtabase.com/gta-6/characters",
+        "https://pcgamer.com/games/action/grand-theft-auto/gta6-characters",
+        "https://thegameswiki.com/gta6/wiki/gangs-and-factions"
+      ]
+    },
+    {
+      "id": "killtelligence",
+      "name": "Killtelligence",
+      "type": "business",
+      "area": {
+        "en": "Leonida",
+        "cs": "Leonida"
+      },
+      "desc": {
+        "en": "Bret Vogel's hunting business. Its Killtelligence outfit is a reward for the hunting target-deck tasks.",
+        "cs": "Lovecký podnik Breta Vogela. Oblečení Killtelligence je odměnou za lovecké úkoly Target Decks."
+      },
+      "spoiler": false,
+      "status": "reported",
+      "sources": [
+        "https://gtabase.com/gta-6/characters",
+        "https://www.powerpyx.com/?p=370569"
+      ]
+    },
+    {
+      "id": "vcpd",
+      "name": "Vice City Police Department",
+      "type": "law",
+      "area": {
+        "en": "Vice City",
+        "cs": "Vice City"
+      },
+      "desc": {
+        "en": "The city police force. Sources also list Vice-Dale PD for the county and Vice Beach PD for the beach district.",
+        "cs": "Městská policie. Zdroje uvádějí i Vice-Dale PD pro okres a Vice Beach PD pro pobřežní čtvrť."
+      },
+      "spoiler": false,
+      "status": "confirmed",
+      "sources": [
+        "https://www.gtabase.com/gta-6/gangs/",
+        "https://thegameswiki.com/gta6/wiki/gangs-and-factions"
+      ]
+    },
+    {
+      "id": "county-sheriffs",
+      "name": "County sheriffs and local police",
+      "type": "law",
+      "area": {
+        "en": "Kelly, Leonard, Mariana, Ambrosia, Key Lento",
+        "cs": "Kelly, Leonard, Mariana, Ambrosia, Key Lento"
+      },
+      "desc": {
+        "en": "Outside Vice City the law is local: Port Gellhorn PD, Leonard County Sheriff's Office, Mariana County Sheriff's Office, Key Lento PD and others. Lists differ between sites, for instance on a Kelly County PD versus an Ambrosia County Sheriff.",
+        "cs": "Mimo Vice City je zákon místní: Port Gellhorn PD, Leonard County Sheriff's Office, Mariana County Sheriff's Office, Key Lento PD a další. Seznamy se mezi weby liší, třeba u Kelly County PD oproti Ambrosia County Sheriff."
+      },
+      "spoiler": false,
+      "status": "reported",
+      "sources": [
+        "https://www.gtabase.com/gta-6/gangs/",
+        "https://thegameswiki.com/gta6/wiki/gangs-and-factions"
+      ]
+    },
+    {
+      "id": "leonida-highway-patrol",
+      "name": "Leonida Highway Patrol",
+      "type": "law",
+      "area": {
+        "en": "Statewide",
+        "cs": "Celý stát"
+      },
+      "desc": {
+        "en": "The state highway patrol. GTABase also lists a separate Highway Patrol Agency, which may be the same body.",
+        "cs": "Státní dálniční policie. GTABase uvádí i samostatnou Highway Patrol Agency, může jít o tentýž útvar."
+      },
+      "spoiler": false,
+      "status": "confirmed",
+      "sources": [
+        "https://www.gtabase.com/gta-6/gangs/",
+        "https://thegameswiki.com/gta6/wiki/gangs-and-factions"
+      ]
+    },
+    {
+      "id": "poach",
+      "name": "POACH",
+      "type": "law",
+      "area": {
+        "en": "Statewide",
+        "cs": "Celý stát"
+      },
+      "desc": {
+        "en": "Leonida Protection of Animals & Controlled Hunting, the wildlife enforcement agency, which matters when you hunt.",
+        "cs": "Leonida Protection of Animals & Controlled Hunting, agentura hlídající divokou zvěř, což je důležité při lovu."
+      },
+      "spoiler": false,
+      "status": "reported",
+      "sources": [
+        "https://www.gtabase.com/gta-6/gangs/"
+      ]
+    },
+    {
+      "id": "leonida-doc",
+      "name": "Leonida Department of Corrections",
+      "type": "law",
+      "area": {
+        "en": "Statewide",
+        "cs": "Celý stát"
+      },
+      "desc": {
+        "en": "Runs the state's prisons. Stefanie Gates, Lucia's social worker, works for it.",
+        "cs": "Spravuje státní věznice. Pracuje pro něj Stefanie Gatesová, Luciina sociální pracovnice."
+      },
+      "spoiler": false,
+      "status": "confirmed",
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/gangs-and-factions",
+        "https://gtabase.com/gta-6/characters"
+      ]
+    },
+    {
+      "id": "us-coast-guard",
+      "name": "US Coast Guard",
+      "type": "law",
+      "area": {
+        "en": "Coasts and the Keys",
+        "cs": "Pobřeží a Keys"
+      },
+      "desc": {
+        "en": "The federal agency patrolling coastal waters; Cal listens in on its radio chatter.",
+        "cs": "Federální agentura střežící pobřežní vody; Cal odposlouchává její vysílačky."
+      },
+      "spoiler": false,
+      "status": "reported",
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/gangs-and-factions",
+        "https://gtabase.com/gta-6/characters"
+      ]
+    }
+  ]
+}

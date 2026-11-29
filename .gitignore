@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dist-preview/
+screens/
+.vercel/
+server-php/config.php
+*.zip
+tmp_build/
+work/

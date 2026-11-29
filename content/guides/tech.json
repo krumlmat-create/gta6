@@ -1,0 +1,6371 @@
+{
+ "updated": "2026-11-28",
+ "articles": [
+  {
+   "id": "gta-6-controls-on-foot-combat-ps5-xbox",
+   "chapter": "technika",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 controls on foot and in combat: full PS5 and Xbox layout",
+    "cs": "Ovládání GTA 6 pěšky a v boji: kompletní rozložení pro PS5 a Xbox"
+   },
+   "summary": {
+    "en": "Every default button for walking, cover, aiming, grenades and melee on PS5 and Xbox Series X|S, in one place.",
+    "cs": "Všechna výchozí tlačítka pro chůzi, krytí, míření, granáty a souboj zblízka na PS5 a Xbox Series X|S na jednom místě."
+   },
+   "tags": [
+    "ovladani",
+    "ps5",
+    "xbox",
+    "technika",
+    "souboj"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "These are the Default control scheme bindings. Two independent listings agree on the core layout (R2/RT shoot, L2/LT aim, L3+R3 Focus, Square/X melee); the in-game Settings → Control Scheme preview is the final word if you've changed schemes.",
+      "cs": "Jde o výchozí schéma (Default). Dvě nezávislé přehledy se na základu shodují (R2/RT střelba, L2/LT míření, L3+R3 Focus, Čtverec/X souboj); konečné slovo má náhled v Settings → Control Scheme, pokud jsi schéma měnil."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Movement and interaction",
+      "cs": "Pohyb a interakce"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Action",
+       "cs": "Akce"
+      },
+      {
+       "en": "PS5",
+       "cs": "PS5"
+      },
+      {
+       "en": "Xbox",
+       "cs": "Xbox"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Move",
+        "cs": "Pohyb"
+       },
+       {
+        "en": "Left Stick",
+        "cs": "Left Stick"
+       },
+       {
+        "en": "Left Stick",
+        "cs": "Left Stick"
+       }
+      ],
+      [
+       {
+        "en": "Run (click the stick)",
+        "cs": "Běh (kliknutí na páčku)"
+       },
+       {
+        "en": "L3",
+        "cs": "L3"
+       },
+       {
+        "en": "Left Stick click",
+        "cs": "Left Stick click"
+       }
+      ],
+      [
+       {
+        "en": "Jump / climb / slide over hood",
+        "cs": "Skok / lezení / přeskok kapoty"
+       },
+       {
+        "en": "Cross",
+        "cs": "Kříž"
+       },
+       {
+        "en": "A",
+        "cs": "A"
+       }
+      ],
+      [
+       {
+        "en": "Crouch",
+        "cs": "Skrčení"
+       },
+       {
+        "en": "Circle",
+        "cs": "Kolečko"
+       },
+       {
+        "en": "B",
+        "cs": "B"
+       }
+      ],
+      [
+       {
+        "en": "Rest (hold)",
+        "cs": "Odpočinek (držet)"
+       },
+       {
+        "en": "Circle (hold)",
+        "cs": "Kolečko (držet)"
+       },
+       {
+        "en": "B (hold)",
+        "cs": "B (hold)"
+       }
+      ],
+      [
+       {
+        "en": "Interact (doors, items, vehicles)",
+        "cs": "Interakce (dveře, věci, vozidla)"
+       },
+       {
+        "en": "Triangle",
+        "cs": "Trojúhelník"
+       },
+       {
+        "en": "Y",
+        "cs": "Y"
+       }
+      ],
+      [
+       {
+        "en": "Interact with people / whistle",
+        "cs": "Interakce s lidmi / pískání"
+       },
+       {
+        "en": "L2 (hold)",
+        "cs": "L2 (držet)"
+       },
+       {
+        "en": "LT (hold)",
+        "cs": "LT (hold)"
+       }
+      ],
+      [
+       {
+        "en": "Check engine (at the hood)",
+        "cs": "Zkontrolovat motor (u kapoty)"
+       },
+       {
+        "en": "L1",
+        "cs": "L1"
+       },
+       {
+        "en": "LB",
+        "cs": "LB"
+       }
+      ],
+      [
+       {
+        "en": "Push vehicle",
+        "cs": "Tlačení vozidla"
+       },
+       {
+        "en": "Left Stick",
+        "cs": "Left Stick"
+       },
+       {
+        "en": "Left Stick",
+        "cs": "Left Stick"
+       }
+      ],
+      [
+       {
+        "en": "Shove / flip vehicle, clear out an unowned trunk",
+        "cs": "Převrácení / odstrčení vozidla, vybrání cizího kufru"
+       },
+       {
+        "en": "Square (hold)",
+        "cs": "Čtverec (držet)"
+       },
+       {
+        "en": "X (hold)",
+        "cs": "X (hold)"
+       }
+      ],
+      [
+       {
+        "en": "Loadout (hold)",
+        "cs": "Loadout (držet)"
+       },
+       {
+        "en": "L1 (hold)",
+        "cs": "L1 (hold)"
+       },
+       {
+        "en": "LB (hold)",
+        "cs": "LB (hold)"
+       }
+      ],
+      [
+       {
+        "en": "Focus",
+        "cs": "Focus"
+       },
+       {
+        "en": "L3 + R3",
+        "cs": "L3 + R3"
+       },
+       {
+        "en": "Left Stick + Right Stick",
+        "cs": "Left Stick + Right Stick"
+       }
+      ],
+      [
+       {
+        "en": "Inspect surroundings",
+        "cs": "Prohlédnout okolí"
+       },
+       {
+        "en": "L2 + R3",
+        "cs": "L2 + R3"
+       },
+       {
+        "en": "LT + Right Stick",
+        "cs": "LT + Right Stick"
+       }
+      ],
+      [
+       {
+        "en": "Look behind",
+        "cs": "Pohled dozadu"
+       },
+       {
+        "en": "R3 (hold)",
+        "cs": "R3 (hold)"
+       },
+       {
+        "en": "Right Stick (hold)",
+        "cs": "Right Stick (hold)"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Cover, aiming and shooting",
+      "cs": "Krytí, míření a střelba"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Action",
+       "cs": "Akce"
+      },
+      {
+       "en": "PS5",
+       "cs": "PS5"
+      },
+      {
+       "en": "Xbox",
+       "cs": "Xbox"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Take / leave cover",
+        "cs": "Do krytu / z krytu"
+       },
+       {
+        "en": "R1",
+        "cs": "R1"
+       },
+       {
+        "en": "RB",
+        "cs": "RB"
+       }
+      ],
+      [
+       {
+        "en": "Move around a corner in cover",
+        "cs": "Obejít roh v krytu"
+       },
+       {
+        "en": "Cross",
+        "cs": "Kříž"
+       },
+       {
+        "en": "A",
+        "cs": "A"
+       }
+      ],
+      [
+       {
+        "en": "Aim (hold)",
+        "cs": "Míření (držet)"
+       },
+       {
+        "en": "L2",
+        "cs": "L2"
+       },
+       {
+        "en": "LT",
+        "cs": "LT"
+       }
+      ],
+      [
+       {
+        "en": "Shoot (on foot and swimming)",
+        "cs": "Střelba (pěšky a při plavání)"
+       },
+       {
+        "en": "R2",
+        "cs": "R2"
+       },
+       {
+        "en": "RT",
+        "cs": "RT"
+       }
+      ],
+      [
+       {
+        "en": "Zoom / throw path",
+        "cs": "Zoom / dráha hodu"
+       },
+       {
+        "en": "R3 click",
+        "cs": "R3 click"
+       },
+       {
+        "en": "Right Stick click",
+        "cs": "Right Stick click"
+       }
+      ],
+      [
+       {
+        "en": "Scope zoom in / out",
+        "cs": "Zoom zaměřovače blíž / dál"
+       },
+       {
+        "en": "D-pad Up / Down",
+        "cs": "D-pad Up / Down"
+       },
+       {
+        "en": "D-pad Up / Down",
+        "cs": "D-pad Up / Down"
+       }
+      ],
+      [
+       {
+        "en": "Switch shoulder",
+        "cs": "Přepnout rameno"
+       },
+       {
+        "en": "D-pad Left",
+        "cs": "D-pad vlevo"
+       },
+       {
+        "en": "D-pad Left",
+        "cs": "D-pad vlevo"
+       }
+      ],
+      [
+       {
+        "en": "Quick swap weapon",
+        "cs": "Rychlá výměna zbraně"
+       },
+       {
+        "en": "Triangle",
+        "cs": "Trojúhelník"
+       },
+       {
+        "en": "Y",
+        "cs": "Y"
+       }
+      ],
+      [
+       {
+        "en": "Holster weapon",
+        "cs": "Schovat zbraň"
+       },
+       {
+        "en": "L1",
+        "cs": "L1"
+       },
+       {
+        "en": "LB",
+        "cs": "LB"
+       }
+      ],
+      [
+       {
+        "en": "Detonate explosives",
+        "cs": "Odpálit výbušniny"
+       },
+       {
+        "en": "D-pad Right",
+        "cs": "D-pad vpravo"
+       },
+       {
+        "en": "D-pad Right",
+        "cs": "D-pad vpravo"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Grenades and thrown objects",
+      "cs": "Granáty a vrhací předměty"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Action",
+       "cs": "Akce"
+      },
+      {
+       "en": "PS5",
+       "cs": "PS5"
+      },
+      {
+       "en": "Xbox",
+       "cs": "Xbox"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Aim grenade / explosive",
+        "cs": "Zamířit granát / výbušninu"
+       },
+       {
+        "en": "L2 (hold)",
+        "cs": "L2 (držet)"
+       },
+       {
+        "en": "LT (hold)",
+        "cs": "LT (hold)"
+       }
+      ],
+      [
+       {
+        "en": "Throw",
+        "cs": "Hod"
+       },
+       {
+        "en": "R2",
+        "cs": "R2"
+       },
+       {
+        "en": "RT",
+        "cs": "RT"
+       }
+      ],
+      [
+       {
+        "en": "Pull pin and prime",
+        "cs": "Odjistit a nechat „dojít“"
+       },
+       {
+        "en": "R2 (hold)",
+        "cs": "R2 (držet)"
+       },
+       {
+        "en": "RT (hold)",
+        "cs": "RT (hold)"
+       }
+      ],
+      [
+       {
+        "en": "Quick throw",
+        "cs": "Rychlý hod"
+       },
+       {
+        "en": "R1 (hold)",
+        "cs": "R1 (držet)"
+       },
+       {
+        "en": "RB (hold)",
+        "cs": "RB (hold)"
+       }
+      ],
+      [
+       {
+        "en": "Throw a picked-up object",
+        "cs": "Hodit zvednutý předmět"
+       },
+       {
+        "en": "R2 (press/hold)",
+        "cs": "R2 (stisk/držet)"
+       },
+       {
+        "en": "RT (press/hold)",
+        "cs": "RT (press/hold)"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Melee and grappling",
+      "cs": "Souboj zblízka a chvaty"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Action",
+       "cs": "Akce"
+      },
+      {
+       "en": "PS5",
+       "cs": "PS5"
+      },
+      {
+       "en": "Xbox",
+       "cs": "Xbox"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Lock-on / strafe",
+        "cs": "Zaměřit / kroužit"
+       },
+       {
+        "en": "L2 (hold)",
+        "cs": "L2 (držet)"
+       },
+       {
+        "en": "LT (hold)",
+        "cs": "LT (hold)"
+       }
+      ],
+      [
+       {
+        "en": "Punch / kick",
+        "cs": "Úder / kop"
+       },
+       {
+        "en": "Square",
+        "cs": "Čtverec"
+       },
+       {
+        "en": "X",
+        "cs": "X"
+       }
+      ],
+      [
+       {
+        "en": "Heavy attack",
+        "cs": "Silný útok"
+       },
+       {
+        "en": "Square (hold)",
+        "cs": "Čtverec (držet)"
+       },
+       {
+        "en": "X (hold)",
+        "cs": "X (hold)"
+       }
+      ],
+      [
+       {
+        "en": "Grapple / grab enemy from behind",
+        "cs": "Chvat / popadnout nepřítele zezadu"
+       },
+       {
+        "en": "R2 (hold)",
+        "cs": "R2 (držet)"
+       },
+       {
+        "en": "RT (hold)",
+        "cs": "RT (hold)"
+       }
+      ],
+      [
+       {
+        "en": "Follow-up (while grappling)",
+        "cs": "Navazující útok (při chvatu)"
+       },
+       {
+        "en": "Square",
+        "cs": "Čtverec"
+       },
+       {
+        "en": "X",
+        "cs": "X"
+       }
+      ],
+      [
+       {
+        "en": "Vulnerable position (while grappling)",
+        "cs": "Zranitelná pozice (při chvatu)"
+       },
+       {
+        "en": "Square (hold)",
+        "cs": "Čtverec (držet)"
+       },
+       {
+        "en": "X (hold)",
+        "cs": "X (hold)"
+       }
+      ],
+      [
+       {
+        "en": "Stealth takedown (while grabbing)",
+        "cs": "Tichý takedown (při popadnutí)"
+       },
+       {
+        "en": "Square (tap)",
+        "cs": "Čtverec (klik)"
+       },
+       {
+        "en": "X (tap)",
+        "cs": "X (tap)"
+       }
+      ],
+      [
+       {
+        "en": "Block (hold)",
+        "cs": "Blok (držet)"
+       },
+       {
+        "en": "Cross (hold)",
+        "cs": "Kříž (držet)"
+       },
+       {
+        "en": "A (hold)",
+        "cs": "A (hold)"
+       }
+      ],
+      [
+       {
+        "en": "Counter / dodge",
+        "cs": "Protiúder / úhyb"
+       },
+       {
+        "en": "Cross",
+        "cs": "Kříž"
+       },
+       {
+        "en": "A",
+        "cs": "A"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Movement Speed (Settings → Gameplay → Movement) can be set to Jog or Run so you don't have to click the left stick constantly.",
+      "cs": "Rychlost chůze (Settings → Gameplay → Movement) můžeš nastavit na Jog nebo Run, ať nemusíš pořád klikat levou páčkou."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-controls-driving-bikes-boats-ps5-xbox",
+    "gta-6-control-schemes-default-classic-left-handed",
+    "gta-6-gameplay-settings-combat-movement-aim-assist"
+   ],
+   "sources": [
+    {
+     "title": "GTABase – GTA 6 controls guide (PS5 / Xbox button layout)",
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout"
+    },
+    {
+     "title": "The Games Wiki – GTA 6 controls",
+     "url": "https://thegameswiki.com/gta6/wiki/controls"
+    },
+    {
+     "title": "Rockstar Support – How to change Grand Theft Auto VI settings",
+     "url": "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "gta-6-controls-driving-bikes-boats-ps5-xbox",
+   "chapter": "technika",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 driving controls: cars, motorcycles and boats on PS5 and Xbox",
+    "cs": "Ovládání GTA 6 při řízení: auta, motorky a lodě na PS5 a Xbox"
+   },
+   "summary": {
+    "en": "Default buttons for steering, handbrake, horn, ducking from the cops, jumping out and vehicle weapons.",
+    "cs": "Výchozí tlačítka pro řízení, ruční brzdu, klakson, schovávání před policií, vyskočení z auta a zbraně vozidel."
+   },
+   "tags": [
+    "ovladani",
+    "ps5",
+    "xbox",
+    "rizeni",
+    "vozidla"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Cars, motorcycles and boats share one layout in the Default scheme. Vehicle shooting uses R1/RB (not the triggers), because the triggers are accelerate and brake.",
+      "cs": "Auta, motorky i lodě sdílejí v Default schématu jedno rozložení. Střelba z vozidla je na R1/RB (ne na spouštích), protože spouště slouží k plynu a brzdě."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Action",
+       "cs": "Akce"
+      },
+      {
+       "en": "PS5",
+       "cs": "PS5"
+      },
+      {
+       "en": "Xbox",
+       "cs": "Xbox"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Steer",
+        "cs": "Zatáčení"
+       },
+       {
+        "en": "Left Stick",
+        "cs": "Left Stick"
+       },
+       {
+        "en": "Left Stick",
+        "cs": "Left Stick"
+       }
+      ],
+      [
+       {
+        "en": "Accelerate",
+        "cs": "Plyn"
+       },
+       {
+        "en": "R2",
+        "cs": "R2"
+       },
+       {
+        "en": "RT",
+        "cs": "RT"
+       }
+      ],
+      [
+       {
+        "en": "Brake / reverse",
+        "cs": "Brzda / zpátečka"
+       },
+       {
+        "en": "L2",
+        "cs": "L2"
+       },
+       {
+        "en": "LT",
+        "cs": "LT"
+       }
+      ],
+      [
+       {
+        "en": "Handbrake",
+        "cs": "Ruční brzda"
+       },
+       {
+        "en": "Cross",
+        "cs": "Kříž"
+       },
+       {
+        "en": "A",
+        "cs": "A"
+       }
+      ],
+      [
+       {
+        "en": "Horn / nitrous",
+        "cs": "Klakson / nitro"
+       },
+       {
+        "en": "L3 click",
+        "cs": "L3 click"
+       },
+       {
+        "en": "Left Stick click",
+        "cs": "Left Stick click"
+       }
+      ],
+      [
+       {
+        "en": "Duck (hide from the police)",
+        "cs": "Skrčit se (před policií)"
+       },
+       {
+        "en": "Circle (hold)",
+        "cs": "Kolečko (držet)"
+       },
+       {
+        "en": "B (hold)",
+        "cs": "B (hold)"
+       }
+      ],
+      [
+       {
+        "en": "Vehicle menu",
+        "cs": "Menu vozidla"
+       },
+       {
+        "en": "D-pad Left (hold)",
+        "cs": "D-pad vlevo (držet)"
+       },
+       {
+        "en": "D-pad Left (hold)",
+        "cs": "D-pad Left (hold)"
+       }
+      ],
+      [
+       {
+        "en": "Vehicle info on HUD",
+        "cs": "Info o vozidle na HUDu"
+       },
+       {
+        "en": "D-pad Down",
+        "cs": "D-pad dolů"
+       },
+       {
+        "en": "D-pad Down",
+        "cs": "D-pad Down"
+       }
+      ],
+      [
+       {
+        "en": "Turn signals",
+        "cs": "Blinkry"
+       },
+       {
+        "en": "D-pad Left / Right",
+        "cs": "D-pad Left / Right"
+       },
+       {
+        "en": "D-pad Left / Right",
+        "cs": "D-pad Left / Right"
+       }
+      ],
+      [
+       {
+        "en": "Interact (in vehicle)",
+        "cs": "Interakce (ve vozidle)"
+       },
+       {
+        "en": "D-pad Up (hold)",
+        "cs": "D-pad nahoru (držet)"
+       },
+       {
+        "en": "D-pad Up (hold)",
+        "cs": "D-pad Up (hold)"
+       }
+      ],
+      [
+       {
+        "en": "Draw sidearm / shoot from vehicle",
+        "cs": "Tasit zbraň / střílet z vozidla"
+       },
+       {
+        "en": "L1 / R1",
+        "cs": "L1 / R1"
+       },
+       {
+        "en": "LB / RB",
+        "cs": "LB / RB"
+       }
+      ],
+      [
+       {
+        "en": "Select vehicle weapon",
+        "cs": "Vybrat zbraň vozidla"
+       },
+       {
+        "en": "L1 (hold)",
+        "cs": "L1 (držet)"
+       },
+       {
+        "en": "LB (hold)",
+        "cs": "LB (hold)"
+       }
+      ],
+      [
+       {
+        "en": "Hit with door / kick bikes and scooters",
+        "cs": "Praštit dveřmi / kopnout kola a koloběžky"
+       },
+       {
+        "en": "Square",
+        "cs": "Čtverec"
+       },
+       {
+        "en": "X",
+        "cs": "X"
+       }
+      ],
+      [
+       {
+        "en": "Middle finger",
+        "cs": "Vztyčený prostředník"
+       },
+       {
+        "en": "R1",
+        "cs": "R1"
+       },
+       {
+        "en": "RB",
+        "cs": "RB"
+       }
+      ],
+      [
+       {
+        "en": "Yell at pedestrians and drivers",
+        "cs": "Křičet na chodce a řidiče"
+       },
+       {
+        "en": "R3 click",
+        "cs": "R3 click"
+       },
+       {
+        "en": "Right Stick click",
+        "cs": "Right Stick click"
+       }
+      ],
+      [
+       {
+        "en": "Look behind",
+        "cs": "Pohled dozadu"
+       },
+       {
+        "en": "R3 (hold)",
+        "cs": "R3 (hold)"
+       },
+       {
+        "en": "Right Stick (hold)",
+        "cs": "Right Stick (hold)"
+       }
+      ],
+      [
+       {
+        "en": "Exit vehicle",
+        "cs": "Vystoupit"
+       },
+       {
+        "en": "Triangle",
+        "cs": "Trojúhelník"
+       },
+       {
+        "en": "Y",
+        "cs": "Y"
+       }
+      ],
+      [
+       {
+        "en": "Stop, then exit",
+        "cs": "Zastavit a vystoupit"
+       },
+       {
+        "en": "Triangle (hold)",
+        "cs": "Trojúhelník (držet)"
+       },
+       {
+        "en": "Y (hold)",
+        "cs": "Y (hold)"
+       }
+      ],
+      [
+       {
+        "en": "Jump out / leave engine running",
+        "cs": "Vyskočit / nechat běžet motor"
+       },
+       {
+        "en": "Triangle (double tap)",
+        "cs": "Trojúhelník (2×)"
+       },
+       {
+        "en": "Y (double tap)",
+        "cs": "Y (double tap)"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Settings → Gameplay → Accessibility → Auto Drive and the Camera tab's vehicle follow speeds change how cars feel without touching the layout.",
+      "cs": "Settings → Gameplay → Accessibility → Auto Drive a rychlosti sledování kamery v záložce Camera změní pocit z řízení, aniž bys sahal na rozložení."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "One listing shows headlights on Circle/B and Duck as a hold of the same button. We couldn't confirm a tap-vs-hold split from official material, so check the in-game preview before relying on it.",
+      "cs": "Jeden přehled uvádí světla na Kolečku/B a skrčení jako podržení téhož tlačítka. Rozlišení klik/držení jsme z oficiálních materiálů nepotvrdili, ověř si to v náhledu ve hře."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-controls-on-foot-combat-ps5-xbox",
+    "gta-6-controls-aircraft-bicycle-swimming-parachute"
+   ],
+   "sources": [
+    {
+     "title": "GTABase – GTA 6 controls guide (PS5 / Xbox button layout)",
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout"
+    },
+    {
+     "title": "The Games Wiki – GTA 6 controls",
+     "url": "https://thegameswiki.com/gta6/wiki/controls"
+    },
+    {
+     "title": "Rockstar Support – How to change Grand Theft Auto VI settings",
+     "url": "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "gta-6-controls-aircraft-bicycle-swimming-parachute",
+   "chapter": "technika",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 controls for planes, helicopters, bicycles, swimming and parachute",
+    "cs": "Ovládání GTA 6: letadla, vrtulníky, kola, plavání a padák"
+   },
+   "summary": {
+    "en": "Default PS5 and Xbox buttons for every non-car way of getting around: aircraft, bicycles, diving and parachuting.",
+    "cs": "Výchozí tlačítka PS5 a Xboxu pro vše mimo auta: letadla, kola, potápění a padák."
+   },
+   "tags": [
+    "ovladani",
+    "letadla",
+    "padak",
+    "plavani",
+    "kolo"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "h",
+     "text": {
+      "en": "Planes",
+      "cs": "Letadla"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Action",
+       "cs": "Akce"
+      },
+      {
+       "en": "PS5",
+       "cs": "PS5"
+      },
+      {
+       "en": "Xbox",
+       "cs": "Xbox"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Pitch / roll",
+        "cs": "Náklon / překlopení"
+       },
+       {
+        "en": "Left Stick",
+        "cs": "Left Stick"
+       },
+       {
+        "en": "Left Stick",
+        "cs": "Left Stick"
+       }
+      ],
+      [
+       {
+        "en": "Throttle up / down",
+        "cs": "Plyn nahoru / dolů"
+       },
+       {
+        "en": "R2 / L2",
+        "cs": "R2 / L2"
+       },
+       {
+        "en": "RT / LT",
+        "cs": "RT / LT"
+       }
+      ],
+      [
+       {
+        "en": "Yaw left / right",
+        "cs": "Zatáčení kormidlem vlevo / vpravo"
+       },
+       {
+        "en": "Square / Circle",
+        "cs": "Square / Circle"
+       },
+       {
+        "en": "X / B",
+        "cs": "X / B"
+       }
+      ],
+      [
+       {
+        "en": "Landing gear",
+        "cs": "Podvozek"
+       },
+       {
+        "en": "L3 click",
+        "cs": "L3 click"
+       },
+       {
+        "en": "Left Stick click",
+        "cs": "Left Stick click"
+       }
+      ],
+      [
+       {
+        "en": "Select weapon (armed aircraft)",
+        "cs": "Zbraň (ozbrojená letadla)"
+       },
+       {
+        "en": "L1 (hold)",
+        "cs": "L1 (držet)"
+       },
+       {
+        "en": "LB (hold)",
+        "cs": "LB (hold)"
+       }
+      ],
+      [
+       {
+        "en": "Shoot",
+        "cs": "Střelba"
+       },
+       {
+        "en": "R1",
+        "cs": "R1"
+       },
+       {
+        "en": "RB",
+        "cs": "RB"
+       }
+      ],
+      [
+       {
+        "en": "Vehicle menu / phone",
+        "cs": "Menu vozidla / telefon"
+       },
+       {
+        "en": "D-pad Left (hold) / D-pad Up",
+        "cs": "D-pad Left (hold) / D-pad Up"
+       },
+       {
+        "en": "D-pad Left (hold) / D-pad Up",
+        "cs": "D-pad Left (hold) / D-pad Up"
+       }
+      ],
+      [
+       {
+        "en": "Exit aircraft",
+        "cs": "Opustit letadlo"
+       },
+       {
+        "en": "Triangle",
+        "cs": "Trojúhelník"
+       },
+       {
+        "en": "Y",
+        "cs": "Y"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Helicopters",
+      "cs": "Vrtulníky"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Action",
+       "cs": "Akce"
+      },
+      {
+       "en": "PS5",
+       "cs": "PS5"
+      },
+      {
+       "en": "Xbox",
+       "cs": "Xbox"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Gain altitude / descend",
+        "cs": "Stoupat / klesat"
+       },
+       {
+        "en": "R2 / L2",
+        "cs": "R2 / L2"
+       },
+       {
+        "en": "RT / LT",
+        "cs": "RT / LT"
+       }
+      ],
+      [
+       {
+        "en": "Turn left / right",
+        "cs": "Otáčení vlevo / vpravo"
+       },
+       {
+        "en": "Square / Circle",
+        "cs": "Square / Circle"
+       },
+       {
+        "en": "X / B",
+        "cs": "X / B"
+       }
+      ],
+      [
+       {
+        "en": "Everything else",
+        "cs": "Ostatní"
+       },
+       {
+        "en": "Same as planes",
+        "cs": "Stejné jako u letadel"
+       },
+       {
+        "en": "Same as planes",
+        "cs": "Stejné jako u letadel"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Bicycles",
+      "cs": "Kola"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Action",
+       "cs": "Akce"
+      },
+      {
+       "en": "PS5",
+       "cs": "PS5"
+      },
+      {
+       "en": "Xbox",
+       "cs": "Xbox"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Pedal",
+        "cs": "Šlapání"
+       },
+       {
+        "en": "R2",
+        "cs": "R2"
+       },
+       {
+        "en": "RT",
+        "cs": "RT"
+       }
+      ],
+      [
+       {
+        "en": "Brake / reverse",
+        "cs": "Brzda / couvání"
+       },
+       {
+        "en": "L2",
+        "cs": "L2"
+       },
+       {
+        "en": "LT",
+        "cs": "LT"
+       }
+      ],
+      [
+       {
+        "en": "Steer / lean",
+        "cs": "Řízení / náklon"
+       },
+       {
+        "en": "Left Stick",
+        "cs": "Left Stick"
+       },
+       {
+        "en": "Left Stick",
+        "cs": "Left Stick"
+       }
+      ],
+      [
+       {
+        "en": "Sprint",
+        "cs": "Sprint"
+       },
+       {
+        "en": "Cross",
+        "cs": "Kříž"
+       },
+       {
+        "en": "A",
+        "cs": "A"
+       }
+      ],
+      [
+       {
+        "en": "Bunnyhop",
+        "cs": "Bunnyhop"
+       },
+       {
+        "en": "Circle",
+        "cs": "Kolečko"
+       },
+       {
+        "en": "B",
+        "cs": "B"
+       }
+      ],
+      [
+       {
+        "en": "Bell",
+        "cs": "Zvonek"
+       },
+       {
+        "en": "L3 click",
+        "cs": "L3 click"
+       },
+       {
+        "en": "Left Stick click",
+        "cs": "Left Stick click"
+       }
+      ],
+      [
+       {
+        "en": "Kick",
+        "cs": "Kopnutí"
+       },
+       {
+        "en": "Square",
+        "cs": "Čtverec"
+       },
+       {
+        "en": "X",
+        "cs": "X"
+       }
+      ],
+      [
+       {
+        "en": "Dismount",
+        "cs": "Sesednout"
+       },
+       {
+        "en": "Triangle",
+        "cs": "Trojúhelník"
+       },
+       {
+        "en": "Y",
+        "cs": "Y"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Swimming and diving",
+      "cs": "Plavání a potápění"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Action",
+       "cs": "Akce"
+      },
+      {
+       "en": "PS5",
+       "cs": "PS5"
+      },
+      {
+       "en": "Xbox",
+       "cs": "Xbox"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Swim faster",
+        "cs": "Plavat rychleji"
+       },
+       {
+        "en": "L3 (press/hold)",
+        "cs": "L3 (press/hold)"
+       },
+       {
+        "en": "Left Stick (press/hold)",
+        "cs": "Left Stick (press/hold)"
+       }
+      ],
+      [
+       {
+        "en": "Dive / dive deeper",
+        "cs": "Ponořit se / hlouběji"
+       },
+       {
+        "en": "R1 (hold)",
+        "cs": "R1 (držet)"
+       },
+       {
+        "en": "RB (hold)",
+        "cs": "RB (hold)"
+       }
+      ],
+      [
+       {
+        "en": "Surface",
+        "cs": "Vynořit se"
+       },
+       {
+        "en": "Cross",
+        "cs": "Kříž"
+       },
+       {
+        "en": "A",
+        "cs": "A"
+       }
+      ],
+      [
+       {
+        "en": "Aim / strafe underwater",
+        "cs": "Míření / úkroky pod vodou"
+       },
+       {
+        "en": "L2 (hold)",
+        "cs": "L2 (držet)"
+       },
+       {
+        "en": "LT (hold)",
+        "cs": "LT (hold)"
+       }
+      ],
+      [
+       {
+        "en": "Dive in from the edge",
+        "cs": "Skočit z okraje"
+       },
+       {
+        "en": "Cross (trick: hold)",
+        "cs": "Kříž (trik: držet)"
+       },
+       {
+        "en": "A (trick: hold)",
+        "cs": "A (trick: hold)"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Parachute",
+      "cs": "Padák"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Action",
+       "cs": "Akce"
+      },
+      {
+       "en": "PS5",
+       "cs": "PS5"
+      },
+      {
+       "en": "Xbox",
+       "cs": "Xbox"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Open parachute",
+        "cs": "Otevřít padák"
+       },
+       {
+        "en": "Cross",
+        "cs": "Kříž"
+       },
+       {
+        "en": "A",
+        "cs": "A"
+       }
+      ],
+      [
+       {
+        "en": "Turn",
+        "cs": "Zatáčení"
+       },
+       {
+        "en": "Left Stick",
+        "cs": "Left Stick"
+       },
+       {
+        "en": "Left Stick",
+        "cs": "Left Stick"
+       }
+      ],
+      [
+       {
+        "en": "Brake left / right",
+        "cs": "Brzdit vlevo / vpravo"
+       },
+       {
+        "en": "L2 / R2",
+        "cs": "L2 / R2"
+       },
+       {
+        "en": "LT / RT",
+        "cs": "LT / RT"
+       }
+      ],
+      [
+       {
+        "en": "Detach parachute",
+        "cs": "Odpojit padák"
+       },
+       {
+        "en": "Triangle",
+        "cs": "Trojúhelník"
+       },
+       {
+        "en": "Y",
+        "cs": "Y"
+       }
+      ],
+      [
+       {
+        "en": "Shoot while parachuting",
+        "cs": "Střelba při seskoku"
+       },
+       {
+        "en": "R1",
+        "cs": "R1"
+       },
+       {
+        "en": "RB",
+        "cs": "RB"
+       }
+      ]
+     ]
+    }
+   ],
+   "related": [
+    "gta-6-controls-driving-bikes-boats-ps5-xbox"
+   ],
+   "sources": [
+    {
+     "title": "GTABase – GTA 6 controls guide (PS5 / Xbox button layout)",
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout"
+    },
+    {
+     "title": "Rockstar Support – How to change Grand Theft Auto VI settings",
+     "url": "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "gta-6-controls-phone-map-menus-camera",
+   "chapter": "technika",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 phone, map, menu and camera controls on PS5 and Xbox",
+    "cs": "Telefon, mapa, menu a kamera v GTA 6: ovládání na PS5 a Xboxu"
+   },
+   "summary": {
+    "en": "Where the phone, map, pause menu, partner menu, character switch, radio and camera tricks live on the controller.",
+    "cs": "Kde na ovladači najdeš telefon, mapu, pauzu, menu parťáka, přepnutí postav, rádio a triky s kamerou."
+   },
+   "tags": [
+    "ovladani",
+    "telefon",
+    "mapa",
+    "kamera",
+    "ps5",
+    "xbox"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Action",
+       "cs": "Akce"
+      },
+      {
+       "en": "PS5",
+       "cs": "PS5"
+      },
+      {
+       "en": "Xbox",
+       "cs": "Xbox"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Pause menu",
+        "cs": "Pauza"
+       },
+       {
+        "en": "Options",
+        "cs": "Options"
+       },
+       {
+        "en": "Menu",
+        "cs": "Menu"
+       }
+      ],
+      [
+       {
+        "en": "Map",
+        "cs": "Mapa"
+       },
+       {
+        "en": "Touch Pad",
+        "cs": "Touch Pad"
+       },
+       {
+        "en": "View (or Camera, see tip)",
+        "cs": "View (or Camera, see tip)"
+       }
+      ],
+      [
+       {
+        "en": "Phone",
+        "cs": "Telefon"
+       },
+       {
+        "en": "D-pad Up",
+        "cs": "D-pad nahoru"
+       },
+       {
+        "en": "D-pad Up",
+        "cs": "D-pad Up"
+       }
+      ],
+      [
+       {
+        "en": "WAiNK scanner app (on foot)",
+        "cs": "Aplikace WAiNK (pěšky)"
+       },
+       {
+        "en": "D-pad Up (hold)",
+        "cs": "D-pad nahoru (držet)"
+       },
+       {
+        "en": "D-pad Up (hold)",
+        "cs": "D-pad Up (hold)"
+       }
+      ],
+      [
+       {
+        "en": "Scan vehicle (WAiNK open)",
+        "cs": "Skenovat vozidlo (WAiNK otevřený)"
+       },
+       {
+        "en": "R1 (hold)",
+        "cs": "R1 (držet)"
+       },
+       {
+        "en": "RB (hold)",
+        "cs": "RB (hold)"
+       }
+      ],
+      [
+       {
+        "en": "Show HUD and objective",
+        "cs": "Zobrazit HUD a cíl"
+       },
+       {
+        "en": "D-pad Down",
+        "cs": "D-pad dolů"
+       },
+       {
+        "en": "D-pad Down",
+        "cs": "D-pad Down"
+       }
+      ],
+      [
+       {
+        "en": "Quick Navigation",
+        "cs": "Rychlá navigace"
+       },
+       {
+        "en": "D-pad Down (hold)",
+        "cs": "D-pad dolů (držet)"
+       },
+       {
+        "en": "D-pad Down (hold)",
+        "cs": "D-pad Down (hold)"
+       }
+      ],
+      [
+       {
+        "en": "Partner menu",
+        "cs": "Menu parťáka"
+       },
+       {
+        "en": "D-pad Right (hold)",
+        "cs": "D-pad vpravo (držet)"
+       },
+       {
+        "en": "D-pad Right (hold)",
+        "cs": "D-pad Right (hold)"
+       }
+      ],
+      [
+       {
+        "en": "Switch Jason / Lucia",
+        "cs": "Přepnout Jason / Lucia"
+       },
+       {
+        "en": "D-pad Right (hold) + R1",
+        "cs": "D-pad vpravo (držet) + R1"
+       },
+       {
+        "en": "D-pad Right (hold) + RB",
+        "cs": "D-pad Right (hold) + RB"
+       }
+      ],
+      [
+       {
+        "en": "Radio menu (on foot, swimming, parachute)",
+        "cs": "Menu rádia (pěšky, plavání, padák)"
+       },
+       {
+        "en": "D-pad Left (hold)",
+        "cs": "D-pad vlevo (držet)"
+       },
+       {
+        "en": "D-pad Left (hold)",
+        "cs": "D-pad Left (hold)"
+       }
+      ],
+      [
+       {
+        "en": "Reject incoming call",
+        "cs": "Odmítnout hovor"
+       },
+       {
+        "en": "Circle",
+        "cs": "Kolečko"
+       },
+       {
+        "en": "B",
+        "cs": "B"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Camera tricks",
+      "cs": "Triky s kamerou"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Action",
+       "cs": "Akce"
+      },
+      {
+       "en": "PS5",
+       "cs": "PS5"
+      },
+      {
+       "en": "Xbox",
+       "cs": "Xbox"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Look behind",
+        "cs": "Pohled dozadu"
+       },
+       {
+        "en": "R3 (hold)",
+        "cs": "R3 (držet)"
+       },
+       {
+        "en": "Right Stick (hold)",
+        "cs": "Right Stick (hold)"
+       }
+      ],
+      [
+       {
+        "en": "First-person look (standing still)",
+        "cs": "Pohled z první osoby (ve stoje)"
+       },
+       {
+        "en": "Hold L2, press R3",
+        "cs": "Držet L2, stisknout R3"
+       },
+       {
+        "en": "Hold LT, press Right Stick",
+        "cs": "Hold LT, press Right Stick"
+       }
+      ],
+      [
+       {
+        "en": "Scope view (aiming)",
+        "cs": "Pohled přes zaměřovač (při míření)"
+       },
+       {
+        "en": "L2 + R3",
+        "cs": "L2 + R3"
+       },
+       {
+        "en": "LT + Right Stick click",
+        "cs": "LT + Right Stick click"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Settings → Controller → Controller Features → View Button lets you choose whether the View button on Xbox opens the Map or the Camera. Settings → Camera → Comfort → Phone Display switches the phone to a first-person view.",
+      "cs": "Settings → Controller → Controller Features → View Button určuje, jestli tlačítko View na Xboxu otevře mapu, nebo kameru. Settings → Camera → Comfort → Phone Display přepne telefon do pohledu z první osoby."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "A listing says cheat codes are entered with the phone out and L1+R1 / LB+RB held, followed by a D-pad sequence, and only after the story. We found this in one source only, so treat it as reported.",
+      "cs": "Jeden přehled uvádí, že cheaty se zadávají s vytaženým telefonem, přidrženým L1+R1 / LB+RB a sekvencí D-padu, a to až po příběhu. Našli jsme to jen v jednom zdroji, ber to jako nepotvrzené."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-controls-on-foot-combat-ps5-xbox"
+   ],
+   "sources": [
+    {
+     "title": "GTABase – GTA 6 controls guide (PS5 / Xbox button layout)",
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout"
+    },
+    {
+     "title": "The Games Wiki – GTA 6 controls",
+     "url": "https://thegameswiki.com/gta6/wiki/controls"
+    },
+    {
+     "title": "PlayDay – All in-game options in GTA 6",
+     "url": "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "gta-6-control-schemes-default-classic-left-handed",
+   "chapter": "technika",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 control schemes: Default, Classic and Left-Handed explained",
+    "cs": "Ovládací schémata GTA 6: Default, Classic a Left-Handed"
+   },
+   "summary": {
+    "en": "What changes between the three control schemes, how to preview them and how to remap sensitivity, stick inversion and the View button.",
+    "cs": "Co se mění mezi třemi ovládacími schématy, jak si je prohlédnout a jak upravit citlivost, invertování a tlačítko View."
+   },
+   "tags": [
+    "ovladani",
+    "schema",
+    "nastaveni",
+    "leva-ruka"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Pause → Settings → Control Scheme offers Default, Classic and Left-Handed. The screen has preview pages for On Foot, Aiming, Melee, Land/Water Vehicles, Aircraft, Bicycle, Swimming and Parachute, so you can see each binding before committing.",
+      "cs": "Pause → Settings → Control Scheme nabízí Default, Classic a Left-Handed. Obrazovka má náhledy pro On Foot, Aiming, Melee, Land/Water Vehicles, Aircraft, Bicycle, Swimming a Parachute, takže vidíš každé tlačítko dřív, než schéma potvrdíš."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Scheme",
+       "cs": "Schéma"
+      },
+      {
+       "en": "What changes",
+       "cs": "Co se mění"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Default",
+        "cs": "Default"
+       },
+       {
+        "en": "R2/RT shoots, L2/LT aims, Cross/A jumps, Square/X is melee, L3 click is run.",
+        "cs": "R2/RT střílí, L2/LT míří, Kříž/A skok, Čtverec/X souboj, klik L3 je běh."
+       }
+      ],
+      [
+       {
+        "en": "Classic",
+        "cs": "Classic"
+       },
+       {
+        "en": "On foot Run and Crouch are swapped (Run on Cross/A). One listing also moves Jump to Square/X and melee to Circle/B. In vehicles, melee moves to Circle/B.",
+        "cs": "Pěšky se prohodí běh a skrčení (běh na Kříži/A). Jeden přehled navíc přesouvá skok na Čtverec/X a souboj na Kolečko/B. Ve vozidle se souboj přesune na Kolečko/B."
+       }
+      ],
+      [
+       {
+        "en": "Left-Handed",
+        "cs": "Left-Handed"
+       },
+       {
+        "en": "Sticks, triggers and shoulder buttons swap sides: Move on the right stick, Look on the left, Aim on R2/RT. In vehicles Accelerate goes to L2/LT, Brake to R2/RT, Shoot to L1/LB. Handbrake stays on Cross/A.",
+        "cs": "Páčky, spouště a ramenní tlačítka si prohodí strany: pohyb na pravé páčce, pohled na levé, míření na R2/RT. Ve vozidle je plyn na L2/LT, brzda na R2/RT, střelba na L1/LB. Ruční brzda zůstává na Kříži/A."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "The two listings we checked disagree on exactly what Classic changes on foot. Rely on the in-game preview, not on a web table.",
+      "cs": "Dva přehledy, které jsme prověřili, se rozcházejí v tom, co přesně Classic pěšky mění. Spolehni se na náhled ve hře, ne na tabulku z webu."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Related options outside the scheme screen",
+      "cs": "Související volby mimo schémata"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Settings → Controller: sensitivity, acceleration, Aim Response Curve, inversion, vibration, deadzones, View button.",
+       "cs": "Settings → Controller: citlivost, zrychlení, Aim Response Curve, invertování, vibrace, deadzóny, tlačítko View."
+      },
+      {
+       "en": "Settings → Gameplay → Accessibility: Hold/Press toggles for Aiming, Interact, Nitrous and Loadout, plus Tap Assist and Hold Assist.",
+       "cs": "Settings → Gameplay → Accessibility: Hold/Press přepínače pro Aiming, Interact, Nitrous a Loadout plus Tap Assist a Hold Assist."
+      },
+      {
+       "en": "Settings → Gameplay → Accessibility → Focus: choose L3+R3 (LS+RS) or the View button.",
+       "cs": "Settings → Gameplay → Accessibility → Focus: zvol L3+R3 (LS+RS), nebo tlačítko View."
+      }
+     ]
+    }
+   ],
+   "related": [
+    "gta-6-controller-dualsense-sensitivity-settings",
+    "gta-6-accessibility-options-overview"
+   ],
+   "sources": [
+    {
+     "title": "Rockstar Support – How to change Grand Theft Auto VI settings",
+     "url": "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+    },
+    {
+     "title": "GTABase – GTA 6 controls guide (PS5 / Xbox button layout)",
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout"
+    },
+    {
+     "title": "The Games Wiki – GTA 6 controls",
+     "url": "https://thegameswiki.com/gta6/wiki/controls"
+    },
+    {
+     "title": "PlayDay – All in-game options in GTA 6",
+     "url": "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/"
+    },
+    {
+     "title": "Wikily: GTA 6 controls",
+     "url": "https://wikily.gg/gta-6/controls"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "gta-6-settings-menu-guide-every-tab",
+   "chapter": "technika",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 settings menu guide: what every tab does",
+    "cs": "Průvodce nastavením GTA 6: co dělá každá záložka"
+   },
+   "summary": {
+    "en": "Map of the whole Settings screen (Control Scheme to Account) with a pointer to the detailed guide for each tab.",
+    "cs": "Mapa celé obrazovky Settings (od Control Scheme po Account) s odkazem na podrobný návod ke každé záložce."
+   },
+   "tags": [
+    "nastaveni",
+    "menu",
+    "technika"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Open Options (PS5) / Menu (Xbox) → Settings. Switch tabs with L1/LB and R1/RB. The Restore Default and Restore All buttons at the bottom undo your changes.",
+      "cs": "Otevři Options (PS5) / Menu (Xbox) → Settings. Mezi záložkami přepínáš L1/LB a R1/RB. Tlačítka Restore Default a Restore All dole změny vrátí."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Tab",
+       "cs": "Záložka"
+      },
+      {
+       "en": "Contains",
+       "cs": "Obsahuje"
+      },
+      {
+       "en": "Detailed guide",
+       "cs": "Podrobný návod"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Control Scheme",
+        "cs": "Control Scheme"
+       },
+       {
+        "en": "Default / Classic / Left-Handed and per-situation previews",
+        "cs": "Default / Classic / Left-Handed a náhledy pro jednotlivé situace"
+       },
+       {
+        "en": "gta-6-control-schemes-default-classic-left-handed",
+        "cs": "gta-6-control-schemes-default-classic-left-handed"
+       }
+      ],
+      [
+       {
+        "en": "Controller",
+        "cs": "Controller"
+       },
+       {
+        "en": "Aim and look sensitivity, inversion, deadzones, vibration, DualSense features (PS5)",
+        "cs": "Citlivost míření a pohledu, invertování, deadzóny, vibrace, funkce DualSense (PS5)"
+       },
+       {
+        "en": "gta-6-controller-dualsense-sensitivity-settings",
+        "cs": "gta-6-controller-dualsense-sensitivity-settings"
+       }
+      ],
+      [
+       {
+        "en": "Gameplay",
+        "cs": "Gameplay"
+       },
+       {
+        "en": "Combat, Movement, Accessibility",
+        "cs": "Combat, Movement, Accessibility"
+       },
+       {
+        "en": "gta-6-gameplay-settings-combat-movement-aim-assist",
+        "cs": "gta-6-gameplay-settings-combat-movement-aim-assist"
+       }
+      ],
+      [
+       {
+        "en": "Display",
+        "cs": "Display"
+       },
+       {
+        "en": "HDR Calibration, Safe Zone, Visual Effects, High-Contrast Shaders",
+        "cs": "HDR Calibration, Safe Zone, vizuální efekty, High-Contrast Shaders"
+       },
+       {
+        "en": "gta-6-display-hdr-visual-effects-tv-setup",
+        "cs": "gta-6-display-hdr-visual-effects-tv-setup"
+       }
+      ],
+      [
+       {
+        "en": "UI",
+        "cs": "UI"
+       },
+       {
+        "en": "Language, text size, colour adjustments, subtitles and captions, minimap, reticle, HUD, prompts, units",
+        "cs": "Jazyk, velikost textu, barevné úpravy, titulky, minimapa, zaměřovač, HUD, nápovědy, jednotky"
+       },
+       {
+        "en": "gta-6-ui-hud-navigation-settings",
+        "cs": "gta-6-ui-hud-navigation-settings"
+       }
+      ],
+      [
+       {
+        "en": "Camera",
+        "cs": "Camera"
+       },
+       {
+        "en": "On Foot, Vehicles, Comfort, Aircraft, Underwater, Cinematic",
+        "cs": "On Foot, vozidla, Comfort, letadla, pod vodou, Cinematic"
+       },
+       {
+        "en": "gta-6-camera-settings-explained",
+        "cs": "gta-6-camera-settings-explained"
+       }
+      ],
+      [
+       {
+        "en": "Audio",
+        "cs": "Audio"
+       },
+       {
+        "en": "Setup, Volume sliders, Narration",
+        "cs": "Setup, posuvníky hlasitosti, Narration"
+       },
+       {
+        "en": "gta-6-audio-settings-narration-tinnitus-radio",
+        "cs": "gta-6-audio-settings-narration-tinnitus-radio"
+       }
+      ],
+      [
+       {
+        "en": "Account",
+        "cs": "Account"
+       },
+       {
+        "en": "Customer Support QR code, Rockstar Games Account link status, GTA+ Boosts, Credits, legal",
+        "cs": "QR kód na podporu, stav propojení Rockstar Games Account, GTA+ Boosts, Credits, právní informace"
+       },
+       {
+        "en": "gta-6-psn-xbox-login-and-account-problems",
+        "cs": "gta-6-psn-xbox-login-and-account-problems"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "There is no dedicated 'Accessibility' tab. Those options are split across Gameplay, Display, UI, Camera and Audio. See the accessibility overview for a one-page index.",
+      "cs": "Samostatná záložka „Accessibility“ neexistuje. Volby jsou rozházené v Gameplay, Display, UI, Camera a Audio. Jednostránkový rozcestník je v přehledu přístupnosti."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "There are no graphics modes or resolution/frame-rate options. Every console is fixed at a 30 fps target.",
+      "cs": "Grafické režimy ani volba rozlišení či fps neexistují. Všechny konzole mají pevný cíl 30 fps."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-accessibility-options-overview",
+    "gta-6-ps5-vs-ps5-pro-vs-xbox-series-x-vs-series-s"
+   ],
+   "sources": [
+    {
+     "title": "Rockstar Support – How to change Grand Theft Auto VI settings",
+     "url": "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+    },
+    {
+     "title": "PlayDay – All in-game options in GTA 6",
+     "url": "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "gta-6-controller-dualsense-sensitivity-settings",
+   "chapter": "technika",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 controller settings: sensitivity, deadzones, response curve and DualSense",
+    "cs": "Nastavení ovladače v GTA 6: citlivost, deadzóny, response curve a DualSense"
+   },
+   "summary": {
+    "en": "Every value in Settings → Controller with ranges, defaults and what we'd set, plus the PS5 haptics and trigger options.",
+    "cs": "Všechny hodnoty v Settings → Controller s rozsahy, výchozími hodnotami a doporučením, plus haptika a spouště na PS5."
+   },
+   "tags": [
+    "nastaveni",
+    "ovladac",
+    "dualsense",
+    "citlivost",
+    "ps5"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Defaults come from a full in-game option listing by PlayDay (Xbox build); Rockstar's own page names the menus but gives no values. Console builds should match, but check the Restore Default button if a number looks off.",
+      "cs": "Výchozí hodnoty vycházejí z kompletního výpisu voleb ve hře od PlayDay (verze pro Xbox); Rockstar na své stránce uvádí menu, ale ne hodnoty. Konzolové verze by se měly shodovat, pokud ti něco nesedí, použij Restore Default."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Setting",
+       "cs": "Volba"
+      },
+      {
+       "en": "Range / options",
+       "cs": "Rozsah / možnosti"
+      },
+      {
+       "en": "Default",
+       "cs": "Výchozí"
+      },
+      {
+       "en": "Recommended",
+       "cs": "Doporučení"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Vertical Look / Horizontal Aim / Vertical Aim",
+        "cs": "Vertical Look / Horizontal Aim / Vertical Aim"
+       },
+       {
+        "en": "0–14",
+        "cs": "0–14"
+       },
+       {
+        "en": "7",
+        "cs": "7"
+       },
+       {
+        "en": "7–10 for look if the camera feels slow; lower aim by one notch if you overshoot",
+        "cs": "7–10 pro pohled, pokud je kamera pomalá; míření o stupeň níž, pokud přestřeluješ"
+       }
+      ],
+      [
+       {
+        "en": "Look Acceleration / Aim Acceleration",
+        "cs": "Look Acceleration / Aim Acceleration"
+       },
+       {
+        "en": "Not listed",
+        "cs": "Neuvedeno"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "Leave alone first; add acceleration only if big flicks feel sluggish",
+        "cs": "Zatím nech; zrychlení přidej, jen když jsou velké rychlé otočky pomalé"
+       }
+      ],
+      [
+       {
+        "en": "Aim Response Curve",
+        "cs": "Aim Response Curve"
+       },
+       {
+        "en": "Standard, Linear, Precision, Aggressive",
+        "cs": "Standard, Linear, Precision, Aggressive"
+       },
+       {
+        "en": "Standard",
+        "cs": "Standard"
+       },
+       {
+        "en": "Linear if you want 1:1 stick response; Precision for fine aim at range",
+        "cs": "Linear pro odezvu 1:1; Precision pro jemné míření na dálku"
+       }
+      ],
+      [
+       {
+        "en": "Inverted Controls – Look",
+        "cs": "Inverted Controls – Look"
+       },
+       {
+        "en": "Default, Vertical, Horizontal, Both",
+        "cs": "Default, Vertical, Horizontal, Both"
+       },
+       {
+        "en": "Default",
+        "cs": "Default"
+       },
+       {
+        "en": "Set Vertical if you play flight-style",
+        "cs": "Vertical, pokud hraješ „letecky“"
+       }
+      ],
+      [
+       {
+        "en": "Inverted: Movement, 3D Map Rotation, Aircraft Movement",
+        "cs": "Inverted: Movement, 3D Map Rotation, Aircraft Movement"
+       },
+       {
+        "en": "Options not listed",
+        "cs": "Možnosti neuvedeny"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "Aircraft Movement is the one to flip for flight-stick feel",
+        "cs": "Pro pocit z řídicí páky přepni Aircraft Movement"
+       }
+      ],
+      [
+       {
+        "en": "Vibration & Haptics Strength",
+        "cs": "Vibration & Haptics Strength"
+       },
+       {
+        "en": "0–10",
+        "cs": "0–10"
+       },
+       {
+        "en": "10",
+        "cs": "10"
+       },
+       {
+        "en": "Lower to 5–7 if long shootouts tire your hands",
+        "cs": "Sniž na 5–7, pokud tě dlouhé přestřelky unavují"
+       }
+      ],
+      [
+       {
+        "en": "Left / Right Stick Deadzone",
+        "cs": "Left / Right Stick Deadzone"
+       },
+       {
+        "en": "0–10",
+        "cs": "0–10"
+       },
+       {
+        "en": "5 (one guide says 4)",
+        "cs": "5 (jeden návod uvádí 4)"
+       },
+       {
+        "en": "Lowest value where your sticks don't drift",
+        "cs": "Nejnižší hodnota, při které páčky ještě nedriftují"
+       }
+      ],
+      [
+       {
+        "en": "View Button",
+        "cs": "View Button"
+       },
+       {
+        "en": "Map, Camera",
+        "cs": "Map, Camera"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "Camera if you use the map via Touch Pad / pause",
+        "cs": "Camera, pokud mapu otevíráš přes Touch Pad / pauzu"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "PS5 DualSense",
+      "cs": "DualSense na PS5"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "The Controller tab has a PS5-only DualSense features section. Haptics run throughout the game, and Vibration & Haptics Strength scales them.",
+       "cs": "Záložka Controller má sekci funkcí DualSense jen pro PS5. Haptika funguje celou hru a Vibration & Haptics Strength ji škáluje."
+      },
+      {
+       "en": "Adaptive trigger resistance is controlled at system level: Settings → Accessories → Controllers (General) → Trigger Effect Intensity. Lowering it helps if the R2 resistance tires your finger.",
+       "cs": "Odpor adaptivních spouští se řídí v systému: Settings → Accessories → Controllers (General) → Trigger Effect Intensity. Snížení pomůže, pokud tě R2 s odporem unavuje."
+      },
+      {
+       "en": "Half-pressing R2 while driving is how you hold the speed limit, so keep trigger intensity at a level where you can still feel that resistance.",
+       "cs": "Poloviční stisk R2 při řízení je způsob, jak držet rychlostní limit, takže nech intenzitu spouští tak, abys odpor pořád cítil."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Test deadzones in a safe place: stand still with a weapon drawn and see whether the camera creeps. Raise by one until it stops.",
+      "cs": "Deadzóny vyzkoušej na bezpečném místě: stůj se zbraní v ruce a sleduj, jestli se kamera sama nepohybuje. Zvyšuj o jedna, dokud se to nezastaví."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-gameplay-settings-combat-movement-aim-assist",
+    "gta-6-control-schemes-default-classic-left-handed"
+   ],
+   "sources": [
+    {
+     "title": "Rockstar Support – How to change Grand Theft Auto VI settings",
+     "url": "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+    },
+    {
+     "title": "PlayDay – All in-game options in GTA 6",
+     "url": "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/"
+    },
+    {
+     "title": "KeenGamer – Best GTA 6 settings to change first",
+     "url": "https://www.keengamer.com/articles/guides/best-gta-6-settings-to-change-first-motion-blur-aim-and-ps5-pro"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "gta-6-gameplay-settings-combat-movement-aim-assist",
+   "chapter": "technika",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 gameplay settings: targeting, aim assist and movement speed",
+    "cs": "Nastavení hratelnosti v GTA 6: targeting, aim assist a rychlost pohybu"
+   },
+   "summary": {
+    "en": "The Combat and Movement options in Settings → Gameplay, with defaults and the values that make shooting and walking less tiring.",
+    "cs": "Volby Combat a Movement v Settings → Gameplay s výchozími hodnotami a doporučením pro méně únavnou střelbu a chůzi."
+   },
+   "tags": [
+    "nastaveni",
+    "souboj",
+    "aim-assist",
+    "pohyb"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Defaults come from a full in-game option listing by PlayDay (Xbox build); Rockstar's own page names the menus but gives no values. Console builds should match, but check the Restore Default button if a number looks off.",
+      "cs": "Výchozí hodnoty vycházejí z kompletního výpisu voleb ve hře od PlayDay (verze pro Xbox); Rockstar na své stránce uvádí menu, ale ne hodnoty. Konzolové verze by se měly shodovat, pokud ti něco nesedí, použij Restore Default."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Setting",
+       "cs": "Volba"
+      },
+      {
+       "en": "Range / options",
+       "cs": "Rozsah / možnosti"
+      },
+      {
+       "en": "Default",
+       "cs": "Výchozí"
+      },
+      {
+       "en": "Recommended",
+       "cs": "Doporučení"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Targeting",
+        "cs": "Targeting"
+       },
+       {
+        "en": "Lock-On, Partial, Free Aim",
+        "cs": "Lock-On, Partial, Free Aim"
+       },
+       {
+        "en": "Partial",
+        "cs": "Partial"
+       },
+       {
+        "en": "Partial; Lock-On for the most help, Free Aim for none",
+        "cs": "Partial; Lock-On pro nejvíc pomoci, Free Aim pro žádnou"
+       }
+      ],
+      [
+       {
+        "en": "Aim Assist Strength",
+        "cs": "Aim Assist Strength"
+       },
+       {
+        "en": "0–4",
+        "cs": "0–4"
+       },
+       {
+        "en": "4",
+        "cs": "4"
+       },
+       {
+        "en": "4 while learning, lower later",
+        "cs": "4 na začátku, později méně"
+       }
+      ],
+      [
+       {
+        "en": "Shooting Assist, Drive-By Assist, Quick Draw",
+        "cs": "Shooting Assist, Drive-By Assist, Quick Draw"
+       },
+       {
+        "en": "On / Off",
+        "cs": "On / Off"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "Keep Drive-By Assist on if you shoot from cars",
+        "cs": "Drive-By Assist nech zapnutý, pokud střílíš z aut"
+       }
+      ],
+      [
+       {
+        "en": "Cover Selection",
+        "cs": "Cover Selection"
+       },
+       {
+        "en": "Camera & Movement, Movement Only",
+        "cs": "Camera & Movement, Movement Only"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "Movement Only if the camera snaps into cover when you don't want it",
+        "cs": "Movement Only, pokud tě kamera nechtěně vtahuje do krytu"
+       }
+      ],
+      [
+       {
+        "en": "Holster in Vehicle",
+        "cs": "Holster in Vehicle"
+       },
+       {
+        "en": "Automatic, Manual",
+        "cs": "Automatic, Manual"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "Automatic",
+        "cs": "Automatic"
+       }
+      ],
+      [
+       {
+        "en": "Movement Speed",
+        "cs": "Movement Speed"
+       },
+       {
+        "en": "Walk, Fast Walk, Jog, Run",
+        "cs": "Walk, Fast Walk, Jog, Run"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "Jog or Run, so you don't hold a stick click",
+        "cs": "Jog nebo Run, ať nemusíš držet klik páčky"
+       }
+      ],
+      [
+       {
+        "en": "Combat Movement Speed",
+        "cs": "Combat Movement Speed"
+       },
+       {
+        "en": "Walk, Fast Walk, Jog",
+        "cs": "Walk, Fast Walk, Jog"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "Jog",
+        "cs": "Jog"
+       }
+      ],
+      [
+       {
+        "en": "Stand & Sprint",
+        "cs": "Stand & Sprint"
+       },
+       {
+        "en": "Off / On",
+        "cs": "Off / On"
+       },
+       {
+        "en": "Off",
+        "cs": "Off"
+       },
+       {
+        "en": "On if you want to sprint from standing without extra taps",
+        "cs": "On, pokud chceš sprintovat ze stoje bez dalšího klikání"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Drawing a weapon in public makes bystanders call the police. Tap L1/LB to holster between fights.",
+      "cs": "Tasená zbraň na veřejnosti způsobí, že kolemjdoucí volají policii. Mezi akcemi zbraň schovej L1/LB."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "The Accessibility sub-section of this tab (Tap Assist, Hold Assist, Accessible Combat, Auto Drive and more) is covered in the accessibility overview.",
+      "cs": "Podsekci Accessibility v této záložce (Tap Assist, Hold Assist, Accessible Combat, Auto Drive a další) rozebíráme v přehledu přístupnosti."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-accessibility-options-overview",
+    "gta-6-controls-on-foot-combat-ps5-xbox"
+   ],
+   "sources": [
+    {
+     "title": "Rockstar Support – How to change Grand Theft Auto VI settings",
+     "url": "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+    },
+    {
+     "title": "PlayDay – All in-game options in GTA 6",
+     "url": "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/"
+    },
+    {
+     "title": "KeenGamer – Best GTA 6 settings to change first",
+     "url": "https://www.keengamer.com/articles/guides/best-gta-6-settings-to-change-first-motion-blur-aim-and-ps5-pro"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "gta-6-display-hdr-visual-effects-tv-setup",
+   "chapter": "technika",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 display settings: HDR calibration, motion blur, safe zone and TV setup",
+    "cs": "Obraz v GTA 6: HDR kalibrace, motion blur, safe zone a nastavení TV"
+   },
+   "summary": {
+    "en": "How to set up HDR on PS5 and Xbox, what the Visual Effects sliders do and which TV options matter at a fixed 30 fps.",
+    "cs": "Jak nastavit HDR na PS5 a Xboxu, co dělají posuvníky vizuálních efektů a které volby TV mají při pevných 30 fps smysl."
+   },
+   "tags": [
+    "nastaveni",
+    "hdr",
+    "motion-blur",
+    "tv",
+    "zobrazeni"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Defaults come from a full in-game option listing by PlayDay (Xbox build); Rockstar's own page names the menus but gives no values. Console builds should match, but check the Restore Default button if a number looks off.",
+      "cs": "Výchozí hodnoty vycházejí z kompletního výpisu voleb ve hře od PlayDay (verze pro Xbox); Rockstar na své stránce uvádí menu, ale ne hodnoty. Konzolové verze by se měly shodovat, pokud ti něco nesedí, použij Restore Default."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Display tab",
+      "cs": "Záložka Display"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Setting",
+       "cs": "Volba"
+      },
+      {
+       "en": "Range / options",
+       "cs": "Rozsah / možnosti"
+      },
+      {
+       "en": "Default",
+       "cs": "Výchozí"
+      },
+      {
+       "en": "Recommended",
+       "cs": "Doporučení"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "HDR Calibration",
+        "cs": "HDR Calibration"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "Calibrate in the console first, then run this in-game",
+        "cs": "Nejdřív kalibruj v konzoli, pak tuto volbu ve hře"
+       }
+      ],
+      [
+       {
+        "en": "Safe Zone",
+        "cs": "Safe Zone"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "Pull the HUD inward if your TV overscan cuts the edges",
+        "cs": "Zatáhni HUD dovnitř, pokud ti TV ořezává okraje"
+       }
+      ],
+      [
+       {
+        "en": "Motion Blur Strength",
+        "cs": "Motion Blur Strength"
+       },
+       {
+        "en": "0–10 (0 = off)",
+        "cs": "0–10 (0 = vypnuto)"
+       },
+       {
+        "en": "3",
+        "cs": "3"
+       },
+       {
+        "en": "Several guides recommend turning it to the lowest value for the sharpest image; keep a little if 30 fps looks choppy",
+        "cs": "Několik návodů doporučuje nejnižší hodnotu pro nejostřejší obraz; trochu nech, pokud ti 30 fps připadá trhané"
+       }
+      ],
+      [
+       {
+        "en": "Player Status / Hit Effects Intensity",
+        "cs": "Player Status / Hit Effects Intensity"
+       },
+       {
+        "en": "1–5",
+        "cs": "1–5"
+       },
+       {
+        "en": "5 / 5",
+        "cs": "5 / 5"
+       },
+       {
+        "en": "Lower Hit Effects to reduce flashes and distortion",
+        "cs": "Sniž Hit Effects, abys omezil záblesky a zkreslení"
+       }
+      ],
+      [
+       {
+        "en": "Awareness Effects Intensity",
+        "cs": "Awareness Effects Intensity"
+       },
+       {
+        "en": "Not listed",
+        "cs": "Neuvedeno"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "Leave",
+        "cs": "Nech"
+       }
+      ],
+      [
+       {
+        "en": "Blood & Gore",
+        "cs": "Blood & Gore"
+       },
+       {
+        "en": "Low, Medium, High",
+        "cs": "Low, Medium, High"
+       },
+       {
+        "en": "High",
+        "cs": "High"
+       },
+       {
+        "en": "To taste",
+        "cs": "Dle chuti"
+       }
+      ],
+      [
+       {
+        "en": "Dismemberment",
+        "cs": "Dismemberment"
+       },
+       {
+        "en": "Off / On",
+        "cs": "Off / On"
+       },
+       {
+        "en": "Off",
+        "cs": "Off"
+       },
+       {
+        "en": "Off if you dislike it",
+        "cs": "Off, pokud ti vadí"
+       }
+      ],
+      [
+       {
+        "en": "Flashbang",
+        "cs": "Flashbang"
+       },
+       {
+        "en": "Bright, Dark",
+        "cs": "Bright, Dark"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "Dark reduces glare",
+        "cs": "Dark snižuje oslnění"
+       }
+      ],
+      [
+       {
+        "en": "Focus Trail Colorblind Mode",
+        "cs": "Focus Trail Colorblind Mode"
+       },
+       {
+        "en": "Off / On",
+        "cs": "Off / On"
+       },
+       {
+        "en": "Off",
+        "cs": "Off"
+       },
+       {
+        "en": "On for colour-vision difficulties",
+        "cs": "On při potížích s barvami"
+       }
+      ],
+      [
+       {
+        "en": "Brightness Reduction",
+        "cs": "Brightness Reduction"
+       },
+       {
+        "en": "Off / On",
+        "cs": "Off / On"
+       },
+       {
+        "en": "Off",
+        "cs": "Off"
+       },
+       {
+        "en": "On if bright scenes bother you",
+        "cs": "On, pokud ti vadí jasné scény"
+       }
+      ],
+      [
+       {
+        "en": "High-Contrast Shaders",
+        "cs": "High-Contrast Shaders"
+       },
+       {
+        "en": "Off / On",
+        "cs": "Off / On"
+       },
+       {
+        "en": "Off",
+        "cs": "Off"
+       },
+       {
+        "en": "On outlines characters, enemies and items",
+        "cs": "On zvýrazní obrysy postav, nepřátel a předmětů"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "HDR step by step (PS5)",
+      "cs": "HDR krok za krokem (PS5)"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Settings → Screen and Video → Video Output → HDR: On When Supported, then Adjust HDR.",
+       "cs": "Settings → Screen and Video → Video Output → HDR: On When Supported, poté Adjust HDR."
+      },
+      {
+       "en": "Set Resolution to Automatic.",
+       "cs": "Nastav Resolution na Automatic."
+      },
+      {
+       "en": "In GTA 6: Settings → Display → HDR Calibration.",
+       "cs": "Ve hře: Settings → Display → HDR Calibration."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "TV settings that matter at 30 fps",
+      "cs": "Nastavení TV při 30 fps"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Turn on Game Mode / ALLM and switch off motion smoothing (TruMotion, Motion Plus, Motionflow and similar).",
+       "cs": "Zapni Game Mode / ALLM a vypni vyhlazování pohybu (TruMotion, Motion Plus, Motionflow apod.)."
+      },
+      {
+       "en": "120Hz output does not add frames. The game is fixed at 30 fps on every console.",
+       "cs": "Výstup 120 Hz nepřidá snímky. Hra je na všech konzolích pevně na 30 fps."
+      },
+      {
+       "en": "On PS5, system VRR only applies above 48 fps, so it won't help here. On Series X, the 120Hz VRR container can smooth dips on a compatible TV.",
+       "cs": "Na PS5 systémové VRR zabírá až nad 48 fps, takže tady nepomůže. Na Series X může 120Hz VRR kontejner na kompatibilní TV dipy zjemnit."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "The Series X VRR smoothing claim comes from Digital Foundry-based reporting and has not been confirmed by Rockstar.",
+      "cs": "Tvrzení o vyhlazení pomocí VRR na Series X vychází z reportáží opřených o Digital Foundry a Rockstar ho nepotvrdil."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-ps5-vs-ps5-pro-vs-xbox-series-x-vs-series-s",
+    "gta-6-accessibility-options-overview"
+   ],
+   "sources": [
+    {
+     "title": "Rockstar Support – How to change Grand Theft Auto VI settings",
+     "url": "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+    },
+    {
+     "title": "PlayDay – All in-game options in GTA 6",
+     "url": "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/"
+    },
+    {
+     "title": "KeenGamer – Best GTA 6 settings to change first",
+     "url": "https://www.keengamer.com/articles/guides/best-gta-6-settings-to-change-first-motion-blur-aim-and-ps5-pro"
+    },
+    {
+     "title": "GTABoom – Digital Foundry finds GTA 6 runs best on PS5 Pro",
+     "url": "https://www.gtaboom.com/digital-foundry-finds-that-gta-6-indeed-runs-best-on-ps5-pro-b72f"
+    },
+    {
+     "title": "Engadget – How to adjust and turn off motion blur in GTA 6",
+     "url": "https://www.engadget.com/2321944/gta-6-how-to-adjust-turn-off-blur-motion/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "gta-6-camera-settings-explained",
+   "chapter": "technika",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 camera settings explained: follow speed, shake, bob and cinematic cameras",
+    "cs": "Nastavení kamery v GTA 6: follow speed, shake, bob a filmové kamery"
+   },
+   "summary": {
+    "en": "All six Camera sub-menus with ranges and defaults, and what to change if the camera feels slow, nauseating or intrusive.",
+    "cs": "Všech šest podmenu Camera s rozsahy a výchozími hodnotami a rady, co měnit, když je kamera pomalá, způsobuje nevolnost nebo ruší."
+   },
+   "tags": [
+    "nastaveni",
+    "kamera",
+    "komfort",
+    "nevolnost"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Defaults come from a full in-game option listing by PlayDay (Xbox build); Rockstar's own page names the menus but gives no values. Console builds should match, but check the Restore Default button if a number looks off.",
+      "cs": "Výchozí hodnoty vycházejí z kompletního výpisu voleb ve hře od PlayDay (verze pro Xbox); Rockstar na své stránce uvádí menu, ale ne hodnoty. Konzolové verze by se měly shodovat, pokud ti něco nesedí, použij Restore Default."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Setting",
+       "cs": "Volba"
+      },
+      {
+       "en": "Range / options",
+       "cs": "Rozsah / možnosti"
+      },
+      {
+       "en": "Default",
+       "cs": "Výchozí"
+      },
+      {
+       "en": "Recommended",
+       "cs": "Doporučení"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "On Foot – Height",
+        "cs": "On Foot – Height"
+       },
+       {
+        "en": "Low, Medium, High",
+        "cs": "Low, Medium, High"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "Medium",
+        "cs": "Medium"
+       }
+      ],
+      [
+       {
+        "en": "On Foot – Horizontal/Vertical Follow Speed",
+        "cs": "On Foot – Horizontal/Vertical Follow Speed"
+       },
+       {
+        "en": "1–10",
+        "cs": "1–10"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "Raise if the camera lags behind your turns",
+        "cs": "Zvyš, pokud kamera za otáčením zaostává"
+       }
+      ],
+      [
+       {
+        "en": "Vehicles – Height",
+        "cs": "Vehicles – Height"
+       },
+       {
+        "en": "Low, Medium, High",
+        "cs": "Low, Medium, High"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "High in dense traffic",
+        "cs": "High v hustém provozu"
+       }
+      ],
+      [
+       {
+        "en": "Vehicles – Driver Follow Speed (H/V)",
+        "cs": "Vehicles – Driver Follow Speed (H/V)"
+       },
+       {
+        "en": "1–10",
+        "cs": "1–10"
+       },
+       {
+        "en": "10",
+        "cs": "10"
+       },
+       {
+        "en": "Lower for a looser, more cinematic feel",
+        "cs": "Níž pro volnější, filmovější pocit"
+       }
+      ],
+      [
+       {
+        "en": "Vehicles – Driver Follow Delay",
+        "cs": "Vehicles – Driver Follow Delay"
+       },
+       {
+        "en": "1–10",
+        "cs": "1–10"
+       },
+       {
+        "en": "0",
+        "cs": "0"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       }
+      ],
+      [
+       {
+        "en": "Vehicles – Passenger Follow Speed / Delay",
+        "cs": "Vehicles – Passenger Follow Speed / Delay"
+       },
+       {
+        "en": "1–10",
+        "cs": "1–10"
+       },
+       {
+        "en": "4 / 10",
+        "cs": "4 / 10"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       }
+      ],
+      [
+       {
+        "en": "Comfort – Camera Shake",
+        "cs": "Comfort – Camera Shake"
+       },
+       {
+        "en": "On / Off",
+        "cs": "On / Off"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "Off",
+        "cs": "Off"
+       }
+      ],
+      [
+       {
+        "en": "Comfort – Camera Bob",
+        "cs": "Comfort – Camera Bob"
+       },
+       {
+        "en": "1–10",
+        "cs": "1–10"
+       },
+       {
+        "en": "10",
+        "cs": "10"
+       },
+       {
+        "en": "Lower if movement makes you queasy",
+        "cs": "Níž, pokud se ti z pohybu dělá nevolno"
+       }
+      ],
+      [
+       {
+        "en": "Comfort – Weapon Sway, Camera Preference",
+        "cs": "Comfort – Weapon Sway, Camera Preference"
+       },
+       {
+        "en": "On / Off",
+        "cs": "On / Off"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "Weapon Sway off for steadier aim",
+        "cs": "Weapon Sway off pro stabilnější míření"
+       }
+      ],
+      [
+       {
+        "en": "Comfort – Phone Display",
+        "cs": "Comfort – Phone Display"
+       },
+       {
+        "en": "Default, First Person",
+        "cs": "Default, First Person"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "First Person if you like a bigger phone view",
+        "cs": "First Person, pokud chceš větší telefon"
+       }
+      ],
+      [
+       {
+        "en": "Aircraft – Follow Speed H/V",
+        "cs": "Aircraft – Follow Speed H/V"
+       },
+       {
+        "en": "1–10",
+        "cs": "1–10"
+       },
+       {
+        "en": "5",
+        "cs": "5"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       }
+      ],
+      [
+       {
+        "en": "Aircraft – Follow Roll / Roll Speed / Roll Deadzone",
+        "cs": "Aircraft – Follow Roll / Roll Speed / Roll Deadzone"
+       },
+       {
+        "en": "On/Off; 1–10; 1–10",
+        "cs": "On/Off; 1–10; 1–10"
+       },
+       {
+        "en": "–/5/10",
+        "cs": "–/5/10"
+       },
+       {
+        "en": "Turn Follow Roll off if rolling disorients you",
+        "cs": "Follow Roll vypni, pokud tě otáčení dezorientuje"
+       }
+      ],
+      [
+       {
+        "en": "Underwater – Horizontal Follow Speed",
+        "cs": "Underwater – Horizontal Follow Speed"
+       },
+       {
+        "en": "1–10",
+        "cs": "1–10"
+       },
+       {
+        "en": "2",
+        "cs": "2"
+       },
+       {
+        "en": "Raise if swimming feels sluggish",
+        "cs": "Zvyš, pokud je plavání pomalé"
+       }
+      ],
+      [
+       {
+        "en": "Cinematic – Kill Shot / Vehicle Crash Frequency",
+        "cs": "Cinematic – Kill Shot / Vehicle Crash Frequency"
+       },
+       {
+        "en": "1–5",
+        "cs": "1–5"
+       },
+       {
+        "en": "3 / 3",
+        "cs": "3 / 3"
+       },
+       {
+        "en": "Lower if they interrupt the action",
+        "cs": "Níž, pokud ruší akci"
+       }
+      ],
+      [
+       {
+        "en": "Cinematic – Idle Camera",
+        "cs": "Cinematic – Idle Camera"
+       },
+       {
+        "en": "On / Off",
+        "cs": "On / Off"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "Off",
+        "cs": "Off"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Motion-sickness set: Camera Shake off, Camera Bob low, Weapon Sway off, lower Crash and Kill camera frequency, and keep Motion Blur low.",
+      "cs": "Sada proti nevolnosti: Camera Shake off, Camera Bob nízko, Weapon Sway off, nižší četnost Crash a Kill kamer a nízký Motion Blur."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-accessibility-options-overview",
+    "gta-6-display-hdr-visual-effects-tv-setup"
+   ],
+   "sources": [
+    {
+     "title": "Rockstar Support – How to change Grand Theft Auto VI settings",
+     "url": "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+    },
+    {
+     "title": "PlayDay – All in-game options in GTA 6",
+     "url": "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/"
+    },
+    {
+     "title": "KeenGamer – Best GTA 6 settings to change first",
+     "url": "https://www.keengamer.com/articles/guides/best-gta-6-settings-to-change-first-motion-blur-aim-and-ps5-pro"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "gta-6-ui-hud-navigation-settings",
+   "chapter": "technika",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 UI settings: minimap, HUD, reticle, prompts and units",
+    "cs": "Nastavení UI v GTA 6: minimapa, HUD, zaměřovač, nápovědy a jednotky"
+   },
+   "summary": {
+    "en": "A tour of Settings → UI: text size, navigation, reticle and projectile arc, every HUD toggle, prompt visibility and units.",
+    "cs": "Prohlídka Settings → UI: velikost textu, navigace, zaměřovač a dráha projektilu, všechny přepínače HUDu, viditelnost nápověd a jednotky."
+   },
+   "tags": [
+    "nastaveni",
+    "ui",
+    "hud",
+    "minimapa",
+    "jednotky"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Defaults come from a full in-game option listing by PlayDay (Xbox build); Rockstar's own page names the menus but gives no values. Console builds should match, but check the Restore Default button if a number looks off.",
+      "cs": "Výchozí hodnoty vycházejí z kompletního výpisu voleb ve hře od PlayDay (verze pro Xbox); Rockstar na své stránce uvádí menu, ale ne hodnoty. Konzolové verze by se měly shodovat, pokud ti něco nesedí, použij Restore Default."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Scaling, language and colour",
+      "cs": "Škálování, jazyk a barvy"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "UI Text Size: Small, Medium, Large, Extra Large.",
+       "cs": "UI Text Size: Small, Medium, Large, Extra Large."
+      },
+      {
+       "en": "Color Adjustments: Off, Protan, Deutan, Tritan.",
+       "cs": "Color Adjustments: Off, Protan, Deutan, Tritan."
+      },
+      {
+       "en": "Map Blip, Minimap Blip and In-World Marker Size: Default or Large.",
+       "cs": "Map Blip, Minimap Blip a In-World Marker Size: Default nebo Large."
+      },
+      {
+       "en": "Language: 12 text languages, English-only voices. Czech is not available (see the languages guide).",
+       "cs": "Language: 12 jazyků textu, hlasy jen anglicky. Čeština k dispozici není (viz průvodce jazyky)."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Navigation and reticle",
+      "cs": "Navigace a zaměřovač"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Setting",
+       "cs": "Volba"
+      },
+      {
+       "en": "Range / options",
+       "cs": "Rozsah / možnosti"
+      },
+      {
+       "en": "Default",
+       "cs": "Výchozí"
+      },
+      {
+       "en": "Recommended",
+       "cs": "Doporučení"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Minimap and Compass",
+        "cs": "Minimap and Compass"
+       },
+       {
+        "en": "On, Dynamic, Off",
+        "cs": "On, Dynamic, Off"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "Dynamic first run; On if you lose routes in chases",
+        "cs": "Dynamic na začátku; On, pokud v honičkách ztrácíš trasu"
+       }
+      ],
+      [
+       {
+        "en": "GPS Turn Indicators",
+        "cs": "GPS Turn Indicators"
+       },
+       {
+        "en": "On, Highways, Off",
+        "cs": "On, Highways, Off"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "Highways",
+        "cs": "Highways"
+       }
+      ],
+      [
+       {
+        "en": "In-World Markers",
+        "cs": "In-World Markers"
+       },
+       {
+        "en": "On, Off, Objectives",
+        "cs": "On, Off, Objectives"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "Objectives for a cleaner screen",
+        "cs": "Objectives pro čistší obraz"
+       }
+      ],
+      [
+       {
+        "en": "Door Markers",
+        "cs": "Door Markers"
+       },
+       {
+        "en": "On, Dynamic, Off",
+        "cs": "On, Dynamic, Off"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "Dynamic",
+        "cs": "Dynamic"
+       }
+      ],
+      [
+       {
+        "en": "Reticle Shape",
+        "cs": "Reticle Shape"
+       },
+       {
+        "en": "Complex, Simple, Dot, None",
+        "cs": "Complex, Simple, Dot, None"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "Simple or Dot for less clutter",
+        "cs": "Simple nebo Dot pro méně nepořádku"
+       }
+      ],
+      [
+       {
+        "en": "Reticle Size",
+        "cs": "Reticle Size"
+       },
+       {
+        "en": "Default, Large",
+        "cs": "Default, Large"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "Large if you lose it on bright backgrounds",
+        "cs": "Large, pokud ho na světlém pozadí ztrácíš"
+       }
+      ],
+      [
+       {
+        "en": "Equipped / Aiming Reticle Visibility",
+        "cs": "Equipped / Aiming Reticle Visibility"
+       },
+       {
+        "en": "1–10 each",
+        "cs": "1–10 each"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "Raise the aiming value",
+        "cs": "Zvyš hodnotu pro míření"
+       }
+      ],
+      [
+       {
+        "en": "Projectile Arc",
+        "cs": "Projectile Arc"
+       },
+       {
+        "en": "Off (Toggle On), On (Toggle Off), Always On, Always Off",
+        "cs": "Off (Toggle On), On (Toggle Off), Always On, Always Off"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "Always On helps with grenades",
+        "cs": "Always On pomáhá s granáty"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "HUD toggles",
+      "cs": "Přepínače HUDu"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Combat: Weapon Preview, Ammo, Threat Indicators, Damage Region Highlights.",
+       "cs": "Combat: Weapon Preview, Ammo, Threat Indicators, Damage Region Highlights."
+      },
+      {
+       "en": "HUD Notifications: Ticker Feed, Criminal Profile, Relationship, Help Text, Reminder Tips, Objective, Mission Update, Phone Notifications, Area Discovery, Area Names, Street Names.",
+       "cs": "HUD Notifications: Ticker Feed, Criminal Profile, Relationship, Help Text, Reminder Tips, Objective, Mission Update, Phone Notifications, Area Discovery, Area Names, Street Names."
+      },
+      {
+       "en": "Progress Notifications: master toggle plus Weapons, Vehicles, Animals, Challenges, Collections, Stunts, Basketball, Map Updates.",
+       "cs": "Progress Notifications: hlavní přepínač plus Weapons, Vehicles, Animals, Challenges, Collections, Stunts, Basketball, Map Updates."
+      },
+      {
+       "en": "Player & Vehicle Status: Player Vitals, Wanted Stars, Heat Indicators, Money, Vehicle Name & Status.",
+       "cs": "Player & Vehicle Status: Player Vitals, Wanted Stars, Heat Indicators, Money, Vehicle Name & Status."
+      },
+      {
+       "en": "Prompts: In-World Prompts, Prompt Visibility 1–10 (default 7), Vehicle Prompt (Off, Dynamic, On), Mini Game UI, Bottom Right Prompts, Prompt Pinning.",
+       "cs": "Prompts: In-World Prompts, Prompt Visibility 1–10 (výchozí 7), Vehicle Prompt (Off, Dynamic, On), Mini Game UI, Bottom Right Prompts, Prompt Pinning."
+      },
+      {
+       "en": "Activities: High Scoreboard, Central Messages, Activity Timers & Stats.",
+       "cs": "Activities: High Scoreboard, Central Messages, Activity Timers & Stats."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Units",
+      "cs": "Jednotky"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Distance Metric/Imperial, Weight kg/lb, Temperature Celsius/Fahrenheit, Clock 12-hour/24-hour. Czech players will probably want Metric, Celsius and 24-hour.",
+      "cs": "Distance Metric/Imperial, Weight kg/lb, Temperature Celsius/Fahrenheit, Clock 12h/24h. Čeští hráči budou nejspíš chtít Metric, Celsius a 24-hour."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Turn off Ticker Feed and Reminder Tips after the first hours to clean up the screen without losing Objective and Mission Update.",
+      "cs": "Po prvních hodinách vypni Ticker Feed a Reminder Tips, obraz se uklidí a Objective i Mission Update ti zůstanou."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-subtitles-and-languages-is-czech-available",
+    "gta-6-accessibility-options-overview"
+   ],
+   "sources": [
+    {
+     "title": "Rockstar Support – How to change Grand Theft Auto VI settings",
+     "url": "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+    },
+    {
+     "title": "PlayDay – All in-game options in GTA 6",
+     "url": "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/"
+    },
+    {
+     "title": "KeenGamer – Best GTA 6 settings to change first",
+     "url": "https://www.keengamer.com/articles/guides/best-gta-6-settings-to-change-first-motion-blur-aim-and-ps5-pro"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "gta-6-audio-settings-narration-tinnitus-radio",
+   "chapter": "technika",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 audio settings: volume mix, Tinnitus Reduction, GPS voice and Screen Narration",
+    "cs": "Zvuk v GTA 6: mix hlasitosti, Tinnitus Reduction, hlas GPS a Screen Narration"
+   },
+   "summary": {
+    "en": "Every option in Settings → Audio with defaults, plus a dialogue-first mix and how to turn on Screen Narration.",
+    "cs": "Všechny volby v Settings → Audio s výchozími hodnotami, mix s důrazem na dialogy a zapnutí Screen Narration."
+   },
+   "tags": [
+    "nastaveni",
+    "zvuk",
+    "narration",
+    "tinnitus",
+    "pristupnost"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Defaults come from a full in-game option listing by PlayDay (Xbox build); Rockstar's own page names the menus but gives no values. Console builds should match, but check the Restore Default button if a number looks off.",
+      "cs": "Výchozí hodnoty vycházejí z kompletního výpisu voleb ve hře od PlayDay (verze pro Xbox); Rockstar na své stránce uvádí menu, ale ne hodnoty. Konzolové verze by se měly shodovat, pokud ti něco nesedí, použij Restore Default."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Setting",
+       "cs": "Volba"
+      },
+      {
+       "en": "Range / options",
+       "cs": "Rozsah / možnosti"
+      },
+      {
+       "en": "Default",
+       "cs": "Výchozí"
+      },
+      {
+       "en": "Recommended",
+       "cs": "Doporučení"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Mono Audio",
+        "cs": "Mono Audio"
+       },
+       {
+        "en": "Off / On",
+        "cs": "Off / On"
+       },
+       {
+        "en": "Off",
+        "cs": "Off"
+       },
+       {
+        "en": "On for single-ear hearing or one earbud",
+        "cs": "On při poslechu jedním uchem nebo jednou sluchátkou"
+       }
+      ],
+      [
+       {
+        "en": "Tinnitus Reduction",
+        "cs": "Tinnitus Reduction"
+       },
+       {
+        "en": "Off / On",
+        "cs": "Off / On"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "On to soften the ringing after explosions",
+        "cs": "On zmírní pískání po výbuchu"
+       }
+      ],
+      [
+       {
+        "en": "GPS Voice",
+        "cs": "GPS Voice"
+       },
+       {
+        "en": "On, Tones, Voice, Off",
+        "cs": "On, Tones, Voice, Off"
+       },
+       {
+        "en": "Off",
+        "cs": "Off"
+       },
+       {
+        "en": "Voice if you drive by ear",
+        "cs": "Voice, pokud jezdíš podle sluchu"
+       }
+      ],
+      [
+       {
+        "en": "Mute Licensed Music",
+        "cs": "Mute Licensed Music"
+       },
+       {
+        "en": "Off / On",
+        "cs": "Off / On"
+       },
+       {
+        "en": "Off",
+        "cs": "Off"
+       },
+       {
+        "en": "On when streaming",
+        "cs": "On při streamování"
+       }
+      ],
+      [
+       {
+        "en": "Vehicle Radio",
+        "cs": "Vehicle Radio"
+       },
+       {
+        "en": "Default, On, Off",
+        "cs": "Default, On, Off"
+       },
+       {
+        "en": "Default",
+        "cs": "Default"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       }
+      ],
+      [
+       {
+        "en": "Master, SFX, UI, Dialogue, Music, Media",
+        "cs": "Master, SFX, UI, Dialogue, Music, Media"
+       },
+       {
+        "en": "1–10 each",
+        "cs": "1–10 each"
+       },
+       {
+        "en": "10 each",
+        "cs": "10 each"
+       },
+       {
+        "en": "Lower SFX and Music a notch so dialogue stands out",
+        "cs": "Sniž SFX a Music o stupeň, ať vyniknou dialogy"
+       }
+      ],
+      [
+       {
+        "en": "Screen Narration",
+        "cs": "Screen Narration"
+       },
+       {
+        "en": "Off / On",
+        "cs": "Off / On"
+       },
+       {
+        "en": "Off",
+        "cs": "Off"
+       },
+       {
+        "en": "On for text-to-speech of menus and on-screen text",
+        "cs": "On pro předčítání menu a textu na obrazovce"
+       }
+      ],
+      [
+       {
+        "en": "Audio Descriptions",
+        "cs": "Audio Descriptions"
+       },
+       {
+        "en": "Off / On",
+        "cs": "Off / On"
+       },
+       {
+        "en": "Off",
+        "cs": "Off"
+       },
+       {
+        "en": "On if you want scene descriptions",
+        "cs": "On, pokud chceš popis scén"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Turning on Screen Narration",
+      "cs": "Zapnutí Screen Narration"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Pause with Options / Menu → Settings.",
+       "cs": "Pauza Options / Menu → Settings."
+      },
+      {
+       "en": "Move to the Audio tab with L1/LB and R1/RB.",
+       "cs": "Do záložky Audio se přepneš L1/LB a R1/RB."
+      },
+      {
+       "en": "Scroll to Narration and switch Screen Narration on.",
+       "cs": "Sjeď do Narration a zapni Screen Narration."
+      },
+      {
+       "en": "Adjust Volume (1–10, default 7), Speed (1–8, default 3) and Voice (2 options).",
+       "cs": "Uprav Volume (1–10, výchozí 7), Speed (1–8, výchozí 3) a Voice (2 možnosti)."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Voices are English-only, so combine subtitles with the dialogue volume raised above music.",
+      "cs": "Hlasy jsou jen anglicky, takže zapni titulky a nech hlasitost dialogů nad hudbou."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-accessibility-options-overview",
+    "gta-6-subtitles-and-languages-is-czech-available"
+   ],
+   "sources": [
+    {
+     "title": "Rockstar Support – How to change Grand Theft Auto VI settings",
+     "url": "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+    },
+    {
+     "title": "PlayDay – All in-game options in GTA 6",
+     "url": "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/"
+    },
+    {
+     "title": "Beebom – How to turn on and off Screen Narration in GTA 6",
+     "url": "https://beebom.com/gta-6-screen-narration-setting/"
+    },
+    {
+     "title": "KeenGamer – Best GTA 6 settings to change first",
+     "url": "https://www.keengamer.com/articles/guides/best-gta-6-settings-to-change-first-motion-blur-aim-and-ps5-pro"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "gta-6-accessibility-options-overview",
+   "chapter": "technika",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 accessibility options: every setting that helps, and where to find it",
+    "cs": "Přístupnost v GTA 6: všechna užitečná nastavení a kde je najít"
+   },
+   "summary": {
+    "en": "A one-page index of GTA 6's accessibility features (controls, vision, hearing, motor, cognitive), with menu paths on PS5 and Xbox.",
+    "cs": "Jednostránkový rozcestník přístupnostních funkcí GTA 6 (ovládání, zrak, sluch, motorika, kognitivní) s cestami v menu na PS5 a Xboxu."
+   },
+   "tags": [
+    "pristupnost",
+    "accessibility",
+    "nastaveni",
+    "titulky",
+    "barvoslepost"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "GTA 6 has no single Accessibility tab; options live across Gameplay, Display, UI, Camera and Audio.",
+      "cs": "GTA 6 nemá jednu záložku Accessibility, volby jsou v Gameplay, Display, UI, Camera a Audio."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Need",
+       "cs": "Potřeba"
+      },
+      {
+       "en": "Setting",
+       "cs": "Volba"
+      },
+      {
+       "en": "Path",
+       "cs": "Cesta"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Hand pain / fewer button presses",
+        "cs": "Bolest rukou / méně mačkání"
+       },
+       {
+        "en": "Tap Assist (Off, 2x, 3x, 4x, Hold); Hold Delay 0–250%; Hold Assist (Off–4x); Aiming, Interact, Nitrous: Hold or Press; Loadout and D-pad actions: Hold or Hold & Release",
+        "cs": "Tap Assist (Off, 2x, 3x, 4x, Hold); Hold Delay 0–250 %; Hold Assist (Off–4x); Aiming, Interact, Nitrous: Hold nebo Press; Loadout a D-pad: Hold nebo Hold & Release"
+       },
+       {
+        "en": "Gameplay → Accessibility",
+        "cs": "Gameplay → Accessibility"
+       }
+      ],
+      [
+       {
+        "en": "Alternative layouts",
+        "cs": "Alternativní rozložení"
+       },
+       {
+        "en": "Left-Handed, Classic",
+        "cs": "Left-Handed, Classic"
+       },
+       {
+        "en": "Control Scheme",
+        "cs": "Control Scheme"
+       }
+      ],
+      [
+       {
+        "en": "Easier play",
+        "cs": "Snazší hra"
+       },
+       {
+        "en": "Accessible Combat, Reduced Vehicle Damage, Simplified Mini Games, Auto Drive (Restricted/Unrestricted), Auto Equip Helmet, Fishing controls",
+        "cs": "Accessible Combat, Reduced Vehicle Damage, Simplified Mini Games, Auto Drive (Restricted/Unrestricted), Auto Equip Helmet, ovládání rybaření"
+       },
+       {
+        "en": "Gameplay → Accessibility",
+        "cs": "Gameplay → Accessibility"
+       }
+      ],
+      [
+       {
+        "en": "Aiming help",
+        "cs": "Pomoc s mířením"
+       },
+       {
+        "en": "Targeting, Aim Assist Strength 0–4, Projectile Arc",
+        "cs": "Targeting, Aim Assist Strength 0–4, Projectile Arc"
+       },
+       {
+        "en": "Gameplay → Combat; UI → Reticle",
+        "cs": "Gameplay → Combat; UI → Reticle"
+       }
+      ],
+      [
+       {
+        "en": "Colour vision",
+        "cs": "Barvocit"
+       },
+       {
+        "en": "Color Adjustments (Protan, Deutan, Tritan), Focus Trail Colorblind Mode, High-Contrast Shaders",
+        "cs": "Color Adjustments (Protan, Deutan, Tritan), Focus Trail Colorblind Mode, High-Contrast Shaders"
+       },
+       {
+        "en": "UI; Display",
+        "cs": "UI; Display"
+       }
+      ],
+      [
+       {
+        "en": "Low vision",
+        "cs": "Slabý zrak"
+       },
+       {
+        "en": "UI Text Size up to Extra Large, Large blips and markers, Large Reticle, Screen Narration, Audio Descriptions",
+        "cs": "UI Text Size až Extra Large, velké blipy a značky, velký zaměřovač, Screen Narration, Audio Descriptions"
+       },
+       {
+        "en": "UI; Audio",
+        "cs": "UI; Audio"
+       }
+      ],
+      [
+       {
+        "en": "Hearing",
+        "cs": "Sluch"
+       },
+       {
+        "en": "Subtitles (Off / Mission Only / On), Closed Captions (Off / Non-Speech / Environment / On), size, speaker names, background; Mono Audio; Tinnitus Reduction",
+        "cs": "Subtitles (Off / Mission Only / On), Closed Captions (Off / Non-Speech / Environment / On), velikost, jména mluvčích, pozadí; Mono Audio; Tinnitus Reduction"
+       },
+       {
+        "en": "UI → Subtitles & Captions; Audio",
+        "cs": "UI → Subtitles & Captions; Audio"
+       }
+      ],
+      [
+       {
+        "en": "Motion sickness / light sensitivity",
+        "cs": "Nevolnost / citlivost na světlo"
+       },
+       {
+        "en": "Camera Shake, Camera Bob, Weapon Sway, Motion Blur, Brightness Reduction, Flashbang Dark, Hit Effects",
+        "cs": "Camera Shake, Camera Bob, Weapon Sway, Motion Blur, Brightness Reduction, Flashbang Dark, Hit Effects"
+       },
+       {
+        "en": "Camera → Comfort; Display",
+        "cs": "Camera → Comfort; Display"
+       }
+      ],
+      [
+       {
+        "en": "Vibration",
+        "cs": "Vibrace"
+       },
+       {
+        "en": "Vibration & Haptics Strength 0–10; PS5 Trigger Effect Intensity in system settings",
+        "cs": "Vibration & Haptics Strength 0–10; Trigger Effect Intensity v systému PS5"
+       },
+       {
+        "en": "Controller; PS5 Settings",
+        "cs": "Controller; PS5 Settings"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Start with Subtitles → On, Size Large, Background Solid, then Color Adjustments and Camera → Comfort. These make the biggest difference for most players.",
+      "cs": "Začni s Subtitles → On, Size Large, Background Solid, pak Color Adjustments a Camera → Comfort. Pro většinu hráčů dělají největší rozdíl."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Accessible Combat and Reduced Vehicle Damage are described as making the game much easier, and the game may flag them.",
+      "cs": "Accessible Combat a Reduced Vehicle Damage jsou popsány jako výrazné usnadnění a hra je může označit. Neověřili jsme, zda ovlivňují postup nebo odměny."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-settings-menu-guide-every-tab",
+    "gta-6-camera-settings-explained",
+    "gta-6-audio-settings-narration-tinnitus-radio"
+   ],
+   "sources": [
+    {
+     "title": "Rockstar Support – How to change Grand Theft Auto VI settings",
+     "url": "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+    },
+    {
+     "title": "PlayDay – All in-game options in GTA 6",
+     "url": "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/"
+    },
+    {
+     "title": "Player.one – GTA 6 high-contrast shaders and camera comfort settings",
+     "url": "https://www.player.one/gta-6-confirms-high-contrast-shaders-camera-comfort-settings-theyre-spread-across-different-164539"
+    },
+    {
+     "title": "Beebom – Screen Narration in GTA 6",
+     "url": "https://beebom.com/gta-6-screen-narration-setting/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "gta-6-subtitles-and-languages-is-czech-available",
+   "chapter": "technika",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 languages and subtitles: is Czech available? (No – here's what to use)",
+    "cs": "Jazyky a titulky v GTA 6: je k dispozici čeština? (Ne – co použít)"
+   },
+   "summary": {
+    "en": "The 12 text languages, English-only voices, no Czech, Japanese only in the Japanese version, and the best subtitle settings for non-native listeners.",
+    "cs": "12 jazyků textu, hlasy jen anglicky, žádná čeština, japonština jen v japonské verzi a nejlepší nastavení titulků."
+   },
+   "tags": [
+    "jazyky",
+    "titulky",
+    "cestina",
+    "lokalizace",
+    "nastaveni"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Czech is not available as a text or audio language. Voices are English only. PlayStation's own GTA VI support page lists text in English, French, German, Italian, Korean, Polish, Portuguese (Brazil), Russian, Simplified Chinese, Spanish (Mexico), Spanish (Spain) and Traditional Chinese.",
+      "cs": "Čeština není k dispozici ani jako text, ani jako zvuk. Hlasy jsou jen anglicky. Oficiální podpora PlayStationu k GTA VI uvádí text v angličtině, francouzštině, němčině, italštině, korejštině, polštině, brazilské portugalštině, ruštině, zjednodušené a tradiční čínštině a španělštině (Mexiko, Španělsko)."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Question",
+       "cs": "Otázka"
+      },
+      {
+       "en": "Answer",
+       "cs": "Odpověď"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Czech text",
+        "cs": "Český text"
+       },
+       {
+        "en": "No",
+        "cs": "Ne"
+       }
+      ],
+      [
+       {
+        "en": "Czech voices",
+        "cs": "Český dabing"
+       },
+       {
+        "en": "No – voices are English only",
+        "cs": "Ne – hlasy jsou jen anglicky"
+       }
+      ],
+      [
+       {
+        "en": "Japanese",
+        "cs": "Japonština"
+       },
+       {
+        "en": "Only in the Japanese (JP) PlayStation version according to Japanese and US PlayStation page updates; not in the global build",
+        "cs": "Jen v japonské verzi pro PlayStation podle aktualizací japonské a americké stránky PlayStationu; v globální verzi není"
+       }
+      ],
+      [
+       {
+        "en": "Turkish, Arabic, Hindi",
+        "cs": "Turečtina, arabština, hindština"
+       },
+       {
+        "en": "Not included",
+        "cs": "Nejsou"
+       }
+      ],
+      [
+       {
+        "en": "Where to switch language",
+        "cs": "Kde změnit jazyk"
+       },
+       {
+        "en": "Settings → UI → Language (12 options in the Xbox listing)",
+        "cs": "Settings → UI → Language (12 možností ve výpisu pro Xbox)"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Reports differ: one outlet counts 13 languages including Japanese, based on a Take-Two shareholder call and the store page. PlayStation's support page lists 12 for the global build, and Game*Spark reports Japanese is limited to the Japanese version. Xbox's situation for Japanese is unclear.",
+      "cs": "Zprávy se liší: jeden web uvádí 13 jazyků včetně japonštiny podle konference Take-Two a obchodní stránky. Podpora PlayStationu uvádí pro globální verzi 12 a Game*Spark píše, že japonština je jen v japonské verzi. U Xboxu je situace s japonštinou nejasná."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Subtitle settings for a non-native listener",
+      "cs": "Titulky pro posluch v cizím jazyce"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Setting",
+       "cs": "Volba"
+      },
+      {
+       "en": "Options",
+       "cs": "Možnosti"
+      },
+      {
+       "en": "Recommended",
+       "cs": "Doporučení"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Subtitles",
+        "cs": "Subtitles"
+       },
+       {
+        "en": "Off, Mission Only, On",
+        "cs": "Off, Mission Only, On"
+       },
+       {
+        "en": "On (Mission Only is the default)",
+        "cs": "On (výchozí je Mission Only)"
+       }
+      ],
+      [
+       {
+        "en": "Closed Captions",
+        "cs": "Closed Captions"
+       },
+       {
+        "en": "Off, Non-Speech, Environment, On",
+        "cs": "Off, Non-Speech, Environment, On"
+       },
+       {
+        "en": "Non-Speech if you want sound cues; On for everything",
+        "cs": "Non-Speech pro zvukové vodítka; On pro vše"
+       }
+      ],
+      [
+       {
+        "en": "Size",
+        "cs": "Size"
+       },
+       {
+        "en": "Small, Medium, Large",
+        "cs": "Small, Medium, Large"
+       },
+       {
+        "en": "Large on a TV viewed from the sofa",
+        "cs": "Large u televize ze sedačky"
+       }
+      ],
+      [
+       {
+        "en": "Speaker Names",
+        "cs": "Speaker Names"
+       },
+       {
+        "en": "Off / On",
+        "cs": "Off / On"
+       },
+       {
+        "en": "On",
+        "cs": "On"
+       }
+      ],
+      [
+       {
+        "en": "Background",
+        "cs": "Background"
+       },
+       {
+        "en": "Off, Transparent, Solid",
+        "cs": "Off, Transparent, Solid"
+       },
+       {
+        "en": "Solid for readability",
+        "cs": "Solid pro čitelnost"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "For Czech players the practical choices are English with subtitles On, or Polish/German/Russian text if you read those better. Raise Dialogue volume above Music (Settings → Audio).",
+      "cs": "Pro české hráče jsou praktické možnosti angličtina s titulky On, nebo polský/německý/ruský text, pokud je čteš líp. Hlasitost Dialogue nastav nad Music (Settings → Audio)."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-ui-hud-navigation-settings",
+    "gta-6-audio-settings-narration-tinnitus-radio"
+   ],
+   "sources": [
+    {
+     "title": "PlayStation Support – Grand Theft Auto VI support",
+     "url": "https://www.playstation.com/support/games/gta-vi-support/"
+    },
+    {
+     "title": "GTABoom – GTA 6 is getting 13 languages at launch",
+     "url": "https://www.gtaboom.com/gta-6-is-getting-13-languages-at-launch-5ced"
+    },
+    {
+     "title": "Game*Spark – GTA6 Japanese subtitles only in the Japanese version",
+     "url": "https://gamespark.jp/article/2026/11/18/175018.html"
+    },
+    {
+     "title": "Vandal – GTA 6 English voices only",
+     "url": "https://vandal.elespanol.com/noticia/1350791241/sin-doblaje-espanol-gta-6-confirma-que-mantiene-la-tradicion-y-solo-llegara-con-voces-en-ingles/"
+    },
+    {
+     "title": "PlayDay – All in-game options in GTA 6",
+     "url": "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "gta-6-ps5-vs-ps5-pro-vs-xbox-series-x-vs-series-s",
+   "chapter": "technika",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 PS5 vs PS5 Pro vs Xbox Series X vs Series S: resolution, fps and features",
+    "cs": "GTA 6: PS5 vs PS5 Pro vs Xbox Series X vs Series S – rozlišení, fps a funkce"
+   },
+   "summary": {
+    "en": "Side-by-side table of internal resolution, upscaler, frame rate, ray tracing and extras on all four consoles, with what to buy and what to expect.",
+    "cs": "Tabulka vnitřního rozlišení, upscaleru, fps, ray tracingu a bonusů na všech čtyřech konzolích a rada, co čekat."
+   },
+   "tags": [
+    "ps5",
+    "ps5-pro",
+    "xbox-series-x",
+    "xbox-series-s",
+    "vykon",
+    "porovnani"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "",
+       "cs": ""
+      },
+      {
+       "en": "PS5 Pro",
+       "cs": "PS5 Pro"
+      },
+      {
+       "en": "PS5",
+       "cs": "PS5"
+      },
+      {
+       "en": "Xbox Series X",
+       "cs": "Xbox Series X"
+      },
+      {
+       "en": "Xbox Series S",
+       "cs": "Xbox Series S"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Internal resolution",
+        "cs": "Vnitřní rozlišení"
+       },
+       {
+        "en": "1440p",
+        "cs": "1440p"
+       },
+       {
+        "en": "1440p",
+        "cs": "1440p"
+       },
+       {
+        "en": "1440p",
+        "cs": "1440p"
+       },
+       {
+        "en": "720p",
+        "cs": "720p"
+       }
+      ],
+      [
+       {
+        "en": "Upscaling",
+        "cs": "Upscaling"
+       },
+       {
+        "en": "PSSR machine-learning (to near-4K)",
+        "cs": "PSSR strojové učení (k téměř 4K)"
+       },
+       {
+        "en": "Rockstar's TAA-based upscale to 4K",
+        "cs": "Upscale na 4K přes TAA od Rockstaru"
+       },
+       {
+        "en": "Rockstar's TAA-based upscale to 4K",
+        "cs": "Upscale na 4K přes TAA od Rockstaru"
+       },
+       {
+        "en": "AMD FSR 4 to ~1080p",
+        "cs": "AMD FSR 4 na ~1080p"
+       }
+      ],
+      [
+       {
+        "en": "Target frame rate",
+        "cs": "Cílová snímková frekvence"
+       },
+       {
+        "en": "30 fps",
+        "cs": "30 fps"
+       },
+       {
+        "en": "30 fps",
+        "cs": "30 fps"
+       },
+       {
+        "en": "30 fps",
+        "cs": "30 fps"
+       },
+       {
+        "en": "30 fps",
+        "cs": "30 fps"
+       }
+      ],
+      [
+       {
+        "en": "Typical real performance (Digital Foundry-based)",
+        "cs": "Reálný výkon (podle Digital Foundry)"
+       },
+       {
+        "en": "Near-locked 30; brief dips to ~24 in extreme destruction",
+        "cs": "Téměř stabilních 30; krátké propady k ~24 při extrémním ničení"
+       },
+       {
+        "en": "Mostly 30; high 20s in heavy traversal and combat",
+        "cs": "Většinou 30; vysoké 20 při náročném pohybu a boji"
+       },
+       {
+        "en": "Mostly 30; ~20–22 in the heaviest shootouts",
+        "cs": "Většinou 30; ~20–22 v nejtěžších přestřelkách"
+       },
+       {
+        "en": "Mid-to-upper 20s when driving; ~20 or lower in heavy action",
+        "cs": "Střední až vyšší 20 při jízdě; ~20 a méně v těžké akci"
+       }
+      ],
+      [
+       {
+        "en": "Ray-traced global illumination and reflections",
+        "cs": "Ray-traced globální osvětlení a odrazy"
+       },
+       {
+        "en": "Yes",
+        "cs": "Ano"
+       },
+       {
+        "en": "Yes",
+        "cs": "Ano"
+       },
+       {
+        "en": "Yes",
+        "cs": "Ano"
+       },
+       {
+        "en": "Yes",
+        "cs": "Ano"
+       }
+      ],
+      [
+       {
+        "en": "Ray-traced shadows",
+        "cs": "Ray-traced stíny"
+       },
+       {
+        "en": "Yes (exclusive)",
+        "cs": "Ano (exkluzivně)"
+       },
+       {
+        "en": "No",
+        "cs": "Ne"
+       },
+       {
+        "en": "No",
+        "cs": "Ne"
+       },
+       {
+        "en": "No",
+        "cs": "Ne"
+       }
+      ],
+      [
+       {
+        "en": "Output / VRR",
+        "cs": "Výstup / VRR"
+       },
+       {
+        "en": "VRR only above 48 fps, so no help",
+        "cs": "VRR jen nad 48 fps, takže nepomůže"
+       },
+       {
+        "en": "VRR only above 48 fps, so no help",
+        "cs": "VRR jen nad 48 fps, takže nepomůže"
+       },
+       {
+        "en": "120Hz VRR container; LFC can smooth dips on a compatible TV",
+        "cs": "120Hz VRR kontejner; LFC může na kompatibilní TV zjemnit propady"
+       },
+       {
+        "en": "120Hz VRR helps only partly",
+        "cs": "120Hz VRR pomáhá jen částečně"
+       }
+      ],
+      [
+       {
+        "en": "Extras",
+        "cs": "Bonusy"
+       },
+       {
+        "en": "Steadiest pacing",
+        "cs": "Nejstabilnější plynulost"
+       },
+       {
+        "en": "DualSense haptics and adaptive triggers",
+        "cs": "Haptika a adaptivní spouště DualSense"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "Strand-based hair retained; clearly lower texture, shadow and lighting quality, visible pop-in",
+        "cs": "Zachované vlasy ze strandů; zřetelně horší textury, stíny a osvětlení, viditelný pop-in"
+       }
+      ],
+      [
+       {
+        "en": "Install size",
+        "cs": "Velikost instalace"
+       },
+       {
+        "en": "~210 GB",
+        "cs": "~210 GB"
+       },
+       {
+        "en": "~210 GB",
+        "cs": "~210 GB"
+       },
+       {
+        "en": "~210 GB",
+        "cs": "~210 GB"
+       },
+       {
+        "en": "~210 GB (about 364 GB usable on 512 GB model)",
+        "cs": "~210 GB (na modelu 512 GB je použitelných asi 364 GB)"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What was officially confirmed",
+      "cs": "Co je oficiálně potvrzeno"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Rockstar's technology leads confirmed the resolutions, upscaling choices and the 30 fps target on all consoles, and that there is no 60 fps mode, even on PS5 Pro.",
+       "cs": "Technologičtí šéfové Rockstaru potvrdili rozlišení, volbu upscalingu a cíl 30 fps na všech konzolích a také že ani na PS5 Pro není 60fps režim."
+      },
+      {
+       "en": "Rockstar says input latency is vastly improved compared with GTA 5 and Red Dead Redemption 2.",
+       "cs": "Rockstar uvádí, že vstupní zpoždění je výrazně lepší než u GTA 5 a Red Dead Redemption 2."
+      },
+      {
+       "en": "Real-world performance figures are Digital Foundry's, not Rockstar's. Digital Foundry suggested Series S owners play on another console for now, while hoping for post-launch improvements.",
+       "cs": "Čísla reálného výkonu jsou z analýzy Digital Foundry, ne od Rockstaru. Digital Foundry doporučil majitelům Series S zatím hrát na jiné konzoli a doufá ve zlepšení po vydání."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Sources differ on whether the Pro uses PSSR or PSSR2 (one outlet writes PSSR2). We use PSSR as the more widely reported name. No sources say there is a graphics-mode toggle on any console.",
+      "cs": "Zdroje se rozcházejí, zda Pro používá PSSR, nebo PSSR2 (jeden web píše PSSR2). Používáme PSSR jako častěji uváděné označení. Žádný zdroj neuvádí přepínač grafických režimů na žádné konzoli."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Base PS5 and Series X are close; the Pro is the smoothest and the only one with ray-traced shadows. Series S is playable but visibly compromised.",
+      "cs": "Základní PS5 a Series X jsou si blízko; Pro je nejplynulejší a jediná má ray-traced stíny. Series S je hratelná, ale viditelně oklesťená."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-display-hdr-visual-effects-tv-setup",
+    "gta-6-install-size-storage-and-preload-tips"
+   ],
+   "sources": [
+    {
+     "title": "GGRecon – Rockstar confirms GTA 6's resolution on every console",
+     "url": "https://www.ggrecon.com/articles/gta-6-resolution-every-console/"
+    },
+    {
+     "title": "GTABoom – Digital Foundry finds GTA 6 runs best on PS5 Pro",
+     "url": "https://www.gtaboom.com/digital-foundry-finds-that-gta-6-indeed-runs-best-on-ps5-pro-b72f"
+    },
+    {
+     "title": "Dexerto – GTA 6's PS5 Pro upgrade is bigger than you might expect",
+     "url": "https://www.dexerto.com/gta/gta-6s-ps5-pro-upgrade-is-bigger-than-you-might-expect-3429387"
+    },
+    {
+     "title": "VGC – GTA 6 base PS5 performance analysis",
+     "url": "https://www.videogameschronicle.com/news/gta-6-base-ps5-performance-analysis-shows-struggle-to-maintain-30-fps-at-all-times/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "gta-6-install-size-storage-and-preload-tips",
+   "chapter": "technika",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 install, storage and preload tips for PS5 and Xbox",
+    "cs": "Instalace, úložiště a předstahování GTA 6 na PS5 a Xboxu"
+   },
+   "summary": {
+    "en": "How much space to free, which drives work, how to set up rest-mode downloads and how to check progress on PS5 and Xbox.",
+    "cs": "Kolik místa uvolnit, které disky fungují, jak nastavit stahování v klidovém režimu a jak zkontrolovat průběh na PS5 a Xboxu."
+   },
+   "tags": [
+    "instalace",
+    "uloziste",
+    "predstahovani",
+    "ps5",
+    "xbox"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Size: about 210 GB on both platforms according to store listings. Keep 20–30 GB spare for patches (the three updates so far were between about 0.6 and 2.2 GB each).",
+       "cs": "Velikost: kolem 210 GB na obou platformách podle obchodů. Nech si 20–30 GB rezervu na patche (tři dosavadní aktualizace měly zhruba 0,6 až 2,2 GB)."
+      },
+      {
+       "en": "Physical copies contain only a download code and no disc, so everyone downloads the full game.",
+       "cs": "Fyzické kopie obsahují jen kód ke stažení a žádný disk, takže celou hru si stahuje každý."
+      },
+      {
+       "en": "Run it from the internal SSD or a compatible expansion (M.2 on PS5, Storage Expansion Card on Series X|S). Support guidance says to move data from USB extended storage to internal storage if the game won't start.",
+       "cs": "Hru provozuj z interního SSD nebo kompatibilního rozšíření (M.2 na PS5, Storage Expansion Card na Series X|S). Podpora radí přesunout data z USB rozšíření na interní úložiště, pokud hra nestartuje."
+      },
+      {
+       "en": "On a 512 GB Series S only about 364 GB is usable, so GTA 6 takes more than half of it.",
+       "cs": "Na Series S s 512 GB je použitelných jen asi 364 GB, takže GTA 6 zabere víc než polovinu."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "PS5: download while the console rests",
+      "cs": "PS5: stahování v klidovém režimu"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Settings → Saved Data and Game/App Settings → Automatic Updates → enable Auto-Install in Rest Mode.",
+       "cs": "Settings → Saved Data and Game/App Settings → Automatic Updates → zapni Auto-Install in Rest Mode."
+      },
+      {
+       "en": "Settings → System → Power Saving → Features Available in Rest Mode → enable Stay Connected to the Internet.",
+       "cs": "Settings → System → Power Saving → Features Available in Rest Mode → zapni Stay Connected to the Internet."
+      },
+      {
+       "en": "Enter Rest Mode via Control Center → Power.",
+       "cs": "Do klidového režimu přejdi přes Control Center → Power."
+      },
+      {
+       "en": "Check progress in Control Center → Downloads/Uploads (game name GTAVI). Options on the game → Information → Download Status also works.",
+       "cs": "Průběh sleduj v Control Center → Downloads/Uploads (hra GTAVI). Funguje i Options u hry → Information → Download Status."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Xbox: check the queue",
+      "cs": "Xbox: kontrola fronty"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "My games & apps → Manage → Queue shows progress; pause and resume if it stalls, and make sure you have enough free space before restarting.",
+      "cs": "My games & apps → Manage → Queue ukazuje průběh; pokud se stahování zasekne, pozastav a obnov a ověř volné místo."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Preload facts",
+      "cs": "Fakta o předstahování"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Preloading began before launch (Rockstar's page says Nov 12 local midnight for digital; PlayStation's game page says Nov 10 – the two pages disagree).",
+       "cs": "Předstahování začalo před vydáním (Rockstar uvádí 12. 11. o půlnoci místního času u digitálu; stránka PlayStationu 10. 11. – obě stránky se liší)."
+      },
+      {
+       "en": "On PS5 a system software update was required before playing, and preloading the game does not install it (see download problems guide).",
+       "cs": "Na PS5 byla před hraním vyžadována aktualizace systému a předstažení hry ji neinstaluje (viz návod k problémům se stahováním)."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Use Ethernet for a 210 GB download, and delete old games first so the install can't fail halfway on space (error CE-100028-1).",
+      "cs": "Na 210 GB používej ethernet a nejdřív smaž staré hry, ať instalace nespadne na místě (chyba CE-100028-1)."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-download-preload-and-installation-problems",
+    "gta-6-error-codes-ps5-xbox-what-they-mean"
+   ],
+   "sources": [
+    {
+     "title": "PlayStation Support – Grand Theft Auto VI support",
+     "url": "https://www.playstation.com/support/games/gta-vi-support/"
+    },
+    {
+     "title": "PlayStation Support – Grand Theft Auto VI game troubleshooting",
+     "url": "https://www.playstation.com/support/games/gta-vi-game/"
+    },
+    {
+     "title": "Rockstar Support – Grand Theft Auto VI Platforms, Editions, and Versions",
+     "url": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+    },
+    {
+     "title": "Dexerto – GTA 6 file size revealed",
+     "url": "https://dexerto.com/gta/gta-6-file-size-revealed-and-players-may-want-to-start-clearing-storage-space-3422258"
+    },
+    {
+     "title": "Out of Games – GTA 6 file sizes by console",
+     "url": "https://outof.games/realms/gta/guides/639-gta-6-could-take-over-half-your-xbox-series-s-storage-full-file-sizes-by-console/"
+    },
+    {
+     "title": "Nerdschalk – GTA 6 crashing on PS5 and Xbox: official fixes by source",
+     "url": "https://nerdschalk.com/gta-6-crashing-ps5-xbox-official-fixes/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "gta-6-patch-history-and-official-patch-notes",
+   "chapter": "technika",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 patch history: every update with date, size and official notes",
+    "cs": "Historie patchů GTA 6: každá aktualizace s datem, velikostí a oficiálními poznámkami"
+   },
+   "summary": {
+    "en": "Table of all GTA 6 updates so far, the official Rockstar notes page, and how to check which version you're on.",
+    "cs": "Tabulka všech dosavadních aktualizací GTA 6, odkaz na oficiální poznámky Rockstaru a jak zjistit svou verzi."
+   },
+   "tags": [
+    "patch",
+    "aktualizace",
+    "verze",
+    "oficialni-poznamky"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Version",
+       "cs": "Verze"
+      },
+      {
+       "en": "Date",
+       "cs": "Datum"
+      },
+      {
+       "en": "Size PS5 / Xbox",
+       "cs": "Velikost PS5 / Xbox"
+      },
+      {
+       "en": "Notes",
+       "cs": "Poznámky"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "01.002.000",
+        "cs": "01.002.000"
+       },
+       {
+        "en": "Nov 13, 2026",
+        "cs": "13. 11. 2026"
+       },
+       {
+        "en": "~1.07 GB / ~1.07–2.2 GB (Xbox figure unconfirmed)",
+        "cs": "~1,07 GB / ~1,07–2,2 GB (údaj pro Xbox nepotvrzen)"
+       },
+       {
+        "en": "Pre-release; no official notes",
+        "cs": "Před vydáním; bez oficiálních poznámek"
+       }
+      ],
+      [
+       {
+        "en": "01.002.001",
+        "cs": "01.002.001"
+       },
+       {
+        "en": "Nov 16, 2026",
+        "cs": "16. 11. 2026"
+       },
+       {
+        "en": "~602 MB / ~1.6 GB",
+        "cs": "~602 MB / ~1,6 GB"
+       },
+       {
+        "en": "Pre-release; no official notes",
+        "cs": "Před vydáním; bez oficiálních poznámek"
+       }
+      ],
+      [
+       {
+        "en": "01.002.002",
+        "cs": "01.002.002"
+       },
+       {
+        "en": "Nov 23, 2026",
+        "cs": "23. 11. 2026"
+       },
+       {
+        "en": "~604 MB / ~1.6 GB",
+        "cs": "~604 MB / ~1,6 GB"
+       },
+       {
+        "en": "First official notes (below)",
+        "cs": "První oficiální poznámky (níže)"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Official notes live on Rockstar Support: 'Grand Theft Auto VI Launch Updates (PS5 / Xbox Series X|S)', last updated Nov 23, 2026. The page lists no known issues.",
+      "cs": "Oficiální poznámky jsou na Rockstar Support: „Grand Theft Auto VI Launch Updates (PS5 / Xbox Series X|S)“, naposledy aktualizováno 23. 11. 2026. Stránka neuvádí žádné známé problémy."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Nov 23 update: official fix list",
+      "cs": "Aktualizace z 23. 11.: oficiální seznam oprav"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Fixes several crashes.",
+       "cs": "Opravuje několik pádů hry."
+      },
+      {
+       "en": "Fixes weather that stopped changing for long periods.",
+       "cs": "Opravuje počasí, které se dlouho neměnilo."
+      },
+      {
+       "en": "Fixes autosave not working correctly.",
+       "cs": "Opravuje chybné automatické ukládání."
+      },
+      {
+       "en": "Fixes phone calls not triggering correctly, including calls that advance the story or unlock missions.",
+       "cs": "Opravuje nespuštěné telefonáty, včetně těch, které posouvají příběh nebo odemykají mise."
+      },
+      {
+       "en": "Fixes players being unable to lower their Wanted Level.",
+       "cs": "Opravuje nemožnost snížit hledanost."
+      },
+      {
+       "en": "Fixes the deadlift bar in the Gym not being usable.",
+       "cs": "Opravuje nepoužitelnou činku na mrtvý tah v posilovně."
+      },
+      {
+       "en": "Fixes partners not handing over bags, which blocked selling to fences.",
+       "cs": "Opravuje parťáky, kteří nepředali tašky, takže je nešlo prodat překupníkům."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Check your version",
+      "cs": "Zjištění verze"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "PS5: highlight GTA VI on Home, press Options → Information (or check Downloads/Uploads for pending updates).",
+       "cs": "PS5: označ GTA VI na Home, stiskni Options → Information (nebo zkontroluj Downloads/Uploads)."
+      },
+      {
+       "en": "Xbox: My games & apps → See all → Manage → Updates, or Menu on the game → Manage game and add-ons.",
+       "cs": "Xbox: My games & apps → See all → Manage → Updates, nebo Menu u hry → Manage game and add-ons."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "The update rolls out in waves, so it may not appear for everyone at once. A report dated Nov 25 mentions a further Rockstar update aimed at crashes, but we found no official notes or version number for it as of Nov 28.",
+      "cs": "Aktualizace se šíří postupně, takže se nemusí objevit všem najednou. Zpráva z 25. 11. zmiňuje další update zaměřený na pády, ale k 28. 11. jsme k němu nenašli oficiální poznámky ani číslo verze."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-crashing-freezing-fixes-ps5-xbox"
+   ],
+   "sources": [
+    {
+     "title": "Rockstar Support – Grand Theft Auto VI Launch Updates (PS5 / Xbox Series X|S)",
+     "url": "https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s"
+    },
+    {
+     "title": "Rockstar Support – Grand Theft Auto VI hub",
+     "url": "https://support.rockstargames.com/VI"
+    },
+    {
+     "title": "Beebom – GTA 6 patch notes and updates tracker",
+     "url": "https://beebom.com/gta-6-patch-notes-updates-tracker/"
+    },
+    {
+     "title": "Red Bull – GTA 6 updates and patch notes",
+     "url": "https://www.redbull.com/au-en/gta-6-updates-patch-notes"
+    },
+    {
+     "title": "Complex – Rockstar announces GTA VI updates",
+     "url": "https://www.complex.com/pop-culture/a/tracewilliamcowen/gta-vi-updates-announced"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "gta-6-crashing-freezing-fixes-ps5-xbox",
+   "chapter": "technika",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 crashing or freezing on PS5 and Xbox: fixes in the right order",
+    "cs": "GTA 6 padá nebo zamrzá na PS5 a Xboxu: opravy ve správném pořadí"
+   },
+   "summary": {
+    "en": "Official PlayStation and Xbox crash steps in escalating order, what Rockstar fixed on Nov 23 and when to report it.",
+    "cs": "Oficiální postupy PlayStationu a Xboxu od nejjednodušších, co Rockstar opravil 23. 11. a kdy chybu nahlásit."
+   },
+   "tags": [
+    "padani",
+    "zamrzani",
+    "reseni-problemu",
+    "ps5",
+    "xbox",
+    "safe-mode"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "15–30 min",
+    "cs": "15–30 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "First install update 01.002.002 (Nov 23), which fixes several crashes. If it still crashes, work down the list for your console. Rockstar has published no cause or known-issue notice for the remaining crashes.",
+      "cs": "Nejdřív nainstaluj aktualizaci 01.002.002 (23. 11.), která opravuje několik pádů. Pokud padá dál, projdi seznam pro svou konzoli. Rockstar k zbylým pádům nezveřejnil příčinu ani známý problém."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "PS5 (Sony guidance)",
+      "cs": "PS5 (doporučení Sony)"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Check the install finished: Options on the game → Information → Download Status, then Check for Update.",
+       "cs": "Ověř, že instalace doběhla: Options u hry → Information → Download Status, pak Check for Update."
+      },
+      {
+       "en": "Update PS5 system software (Settings → System → System Software).",
+       "cs": "Aktualizuj systém PS5 (Settings → System → System Software)."
+      },
+      {
+       "en": "Restart from the PS button menu (Power → Restart PS5).",
+       "cs": "Restartuj z menu tlačítka PS (Power → Restart PS5)."
+      },
+      {
+       "en": "Move the game from USB extended storage to internal storage if applicable.",
+       "cs": "Pokud je hra na USB rozšíření, přesuň ji na interní úložiště."
+      },
+      {
+       "en": "Start a New Game without loading a save to test whether the save is the cause (do not overwrite old slots).",
+       "cs": "Zkus New Game bez načítání uložení, abys zjistil, jestli nevadí save (nepřepisuj staré sloty)."
+      },
+      {
+       "en": "Safe Mode → Clear Cache and Rebuild Database. Enter by holding power until the second beep, connect the controller by USB, press PS.",
+       "cs": "Safe Mode → Clear Cache and Rebuild Database. Vstup: drž vypínač do druhého pípnutí, připoj ovladač USB, stiskni PS."
+      },
+      {
+       "en": "Delete and reinstall the game, preferably on a wired connection.",
+       "cs": "Smaž a znovu nainstaluj hru, nejlépe po kabelu."
+      },
+      {
+       "en": "Reset the console only as a last resort and back up first.",
+       "cs": "Reset konzole až jako poslední možnost a po záloze."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Xbox Series X|S (Microsoft guidance)",
+      "cs": "Xbox Series X|S (doporučení Microsoftu)"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Check Xbox status and the known-issues page.",
+       "cs": "Zkontroluj stav služeb Xboxu a stránku známých problémů."
+      },
+      {
+       "en": "Quit the game: Xbox button → highlight GTA 6 → Menu → Quit, then relaunch.",
+       "cs": "Ukonči hru: tlačítko Xbox → označ GTA 6 → Menu → Quit, pak ji spusť znovu."
+      },
+      {
+       "en": "Power cycle: hold the front Xbox button 10 seconds, then turn back on. Games and data are preserved.",
+       "cs": "Power cycle: drž přední tlačítko Xbox 10 s a znovu zapni. Hry i data zůstanou."
+      },
+      {
+       "en": "Install pending updates (My games & apps → See all → Manage → Updates).",
+       "cs": "Nainstaluj čekající aktualizace (My games & apps → See all → Manage → Updates)."
+      },
+      {
+       "en": "Test the network (Profile & system → Settings → General → Network settings → Test network connection).",
+       "cs": "Otestuj síť (Profile & system → Settings → General → Network settings → Test network connection)."
+      },
+      {
+       "en": "Try another profile or re-add yours (Settings → Account → Remove accounts, then Add new with the same Microsoft account).",
+       "cs": "Zkus jiný profil nebo svůj znovu přidej (Settings → Account → Remove accounts, pak Add new se stejným Microsoft účtem)."
+      },
+      {
+       "en": "Reinstall only if simpler steps fail.",
+       "cs": "Reinstalace až když předchozí nepomohly."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Clearing local saved data on Xbox (Manage game and add-ons → Saved data → Delete all) removes the local copy and relies on a cloud resync. Don't do it if you aren't sure the cloud copy is current.",
+      "cs": "Smazání lokálních uložených dat na Xboxu (Manage game and add-ons → Saved data → Delete all) odstraní lokální kopii a spoléhá na cloudovou synchronizaci. Nedělej to, pokud nevíš, že je cloudová kopie aktuální."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Note where and when it crashes (location, mission, console, version, any error code) before contacting Rockstar Support. Xbox routes GTA 6 questions to Rockstar. User reports of repeated Xbox Series X crashes every 5–20 minutes exist, but none are officially confirmed.",
+      "cs": "Zapiš si, kde a kdy hra padá (místo, mise, konzole, verze, kód chyby), než napíšeš Rockstar Support. Xbox směřuje dotazy k GTA 6 na Rockstar. Existují hlášení hráčů o opakovaných pádech Xboxu Series X každých 5–20 minut, nic z toho ale není oficiálně potvrzeno."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-patch-history-and-official-patch-notes",
+    "gta-6-error-codes-ps5-xbox-what-they-mean",
+    "gta-6-stuck-loading-wont-start-padlock-fixes"
+   ],
+   "sources": [
+    {
+     "title": "Nerdschalk – GTA 6 crashing on PS5 and Xbox: official fixes by source",
+     "url": "https://nerdschalk.com/gta-6-crashing-ps5-xbox-official-fixes/"
+    },
+    {
+     "title": "PlayStation Support – Grand Theft Auto VI game troubleshooting",
+     "url": "https://www.playstation.com/support/games/gta-vi-game/"
+    },
+    {
+     "title": "Rockstar Support – Grand Theft Auto VI Launch Updates (PS5 / Xbox Series X|S)",
+     "url": "https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s"
+    },
+    {
+     "title": "WindowsForum – GTA 6 crashing on Xbox Series X: player reports and troubleshooting",
+     "url": "https://windowsforum.com/news/gta-6-crashing-on-xbox-series-x-player-reports-and-troubleshooting-steps.453189/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "gta-6-stuck-loading-wont-start-padlock-fixes",
+   "chapter": "technika",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 stuck on loading, won't start or shows a padlock: fixes",
+    "cs": "GTA 6 se zasekne při načítání, nespustí se nebo ukazuje zámek: řešení"
+   },
+   "summary": {
+    "en": "What to do when GTA 6 loads forever, quits at launch, shows a padlock on PS5 or 'Took too long to start' on Xbox.",
+    "cs": "Co dělat, když se GTA 6 načítá donekonečna, vypne se při startu, na PS5 ukazuje zámek nebo Xbox hlásí „Took too long to start“."
+   },
+   "tags": [
+    "nacitani",
+    "nespusti-se",
+    "zamek",
+    "licence",
+    "reseni-problemu"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "10–30 min",
+    "cs": "10–30 min"
+   },
+   "body": [
+    {
+     "type": "h",
+     "text": {
+      "en": "PS5: padlock icon or won't launch",
+      "cs": "PS5: ikona zámku nebo se nespustí"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Sign in with the account that bought or redeemed the game and check Order History.",
+       "cs": "Přihlas se účtem, který hru koupil nebo uplatnil kód, a zkontroluj Order History."
+      },
+      {
+       "en": "If another user owns it: that user enables Settings → Users and Accounts → Other → Console Sharing and Offline Play → Enable.",
+       "cs": "Pokud ji vlastní jiný uživatel: ten zapne Settings → Users and Accounts → Other → Console Sharing and Offline Play → Enable."
+      },
+      {
+       "en": "Restore licences: Settings → Users and Accounts → Other → Restore Licenses, or Options on the game → Restore License. Saved data is not affected.",
+       "cs": "Obnov licence: Settings → Users and Accounts → Other → Restore Licenses, nebo Options u hry → Restore License. Uložená data to neovlivní."
+      },
+      {
+       "en": "Confirm it's fully installed and updated, and that the unlock time has passed.",
+       "cs": "Ověř, že je hra plně nainstalovaná a aktualizovaná a že už uplynul čas odemčení."
+      },
+      {
+       "en": "Check status.playstation.com for outages.",
+       "cs": "Zkontroluj status.playstation.com kvůli výpadkům."
+      },
+      {
+       "en": "Safe Mode → Clear Cache and Rebuild Database (data is preserved).",
+       "cs": "Safe Mode → Clear Cache and Rebuild Database (data zůstanou)."
+      },
+      {
+       "en": "If all else fails: delete and redownload, then as a last step back up and reinstall system software via Safe Mode.",
+       "cs": "Nakonec: smaž a stáhni znovu, jako poslední krok záloha a reinstalace systému přes Safe Mode."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Xbox: 'Took too long to start' or 'Do you own this game?'",
+      "cs": "Xbox: „Took too long to start“ nebo „Do you own this game?“"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Confirm you're signed in to the account that owns the game and that the install is complete and past the unlock time.",
+       "cs": "Ověř, že jsi přihlášen účtem, který hru vlastní, a že instalace doběhla a čas odemčení uplynul."
+      },
+      {
+       "en": "Quit the game fully, then power cycle (hold the Xbox button 10 seconds).",
+       "cs": "Hru úplně ukonči a udělej power cycle (tlačítko Xbox 10 s)."
+      },
+      {
+       "en": "Install pending updates and make sure the game is on internal storage or a compatible expansion card.",
+       "cs": "Nainstaluj čekající aktualizace a ověř, že je hra na interním úložišti nebo kompatibilní kartě."
+      },
+      {
+       "en": "Reinstall only as a last resort.",
+       "cs": "Reinstalace jen jako poslední možnost."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Infinite loading screen",
+      "cs": "Nekonečné načítání"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Restart the console and try a different save slot to see if only one save is affected.",
+       "cs": "Restartuj konzoli a zkus jiný slot, jestli problém nedělá jediný save."
+      },
+      {
+       "en": "Don't delete saves while testing. Keep all slots.",
+       "cs": "Při testování žádné savy nemaž. Nech všechny sloty."
+      },
+      {
+       "en": "Update to 01.002.002 or later, then try again.",
+       "cs": "Aktualizuj na 01.002.002 nebo novější a zkus znovu."
+      },
+      {
+       "en": "On PS5 try Safe Mode cache clear; Xbox has no equivalent database rebuild, so use the power cycle.",
+       "cs": "Na PS5 zkus Safe Mode a vymazání cache; Xbox nemá ekvivalent, použij power cycle."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "A black or frozen screen where the dashboard still works is often an HDMI/TV input or Game Mode issue. Check the cable and switch the TV input before reinstalling anything.",
+      "cs": "Černá nebo zamrzlá obrazovka, kdy dashboard funguje, bývá problém HDMI/vstupu TV nebo Game Mode. Zkontroluj kabel a přepni vstup TV, než něco přeinstaluješ."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-crashing-freezing-fixes-ps5-xbox",
+    "gta-6-error-codes-ps5-xbox-what-they-mean",
+    "gta-6-psn-xbox-login-and-account-problems"
+   ],
+   "sources": [
+    {
+     "title": "PlayStation Support – Grand Theft Auto VI game troubleshooting",
+     "url": "https://www.playstation.com/support/games/gta-vi-game/"
+    },
+    {
+     "title": "Nerdschalk – GTA 6 crashing on PS5 and Xbox: official fixes by source",
+     "url": "https://nerdschalk.com/gta-6-crashing-ps5-xbox-official-fixes/"
+    },
+    {
+     "title": "XboxPlay – GTA 6 error codes and common issues",
+     "url": "https://xboxplay.games/gta-6/gta-6-error-codes-common-issues-how-to-fix-on-ps5-xbox-77313"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "gta-6-download-preload-and-installation-problems",
+   "chapter": "technika",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 won't download or install: preload, PS5 system update and queue fixes",
+    "cs": "GTA 6 se nestahuje nebo neinstaluje: předstažení, aktualizace PS5 a fronta"
+   },
+   "summary": {
+    "en": "Official steps for stalled downloads on PS5 and Xbox, the mandatory PS5 system update before playing, and unlock-time pitfalls.",
+    "cs": "Oficiální postupy pro zaseklá stahování na PS5 a Xboxu, povinná aktualizace systému PS5 před hraním a úskalí kolem času odemčení."
+   },
+   "tags": [
+    "stahovani",
+    "predstahovani",
+    "instalace",
+    "aktualizace-systemu",
+    "ps5",
+    "xbox"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "10–20 min",
+    "cs": "10–20 min"
+   },
+   "body": [
+    {
+     "type": "h",
+     "text": {
+      "en": "Stalled or failed download (PS5)",
+      "cs": "Zaseklé nebo neúspěšné stahování (PS5)"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Control Center → Downloads/Uploads → select GTAVI → Pause, then Resume.",
+       "cs": "Control Center → Downloads/Uploads → vyber GTAVI → Pause a pak Resume."
+      },
+      {
+       "en": "If it still won't start: cancel and delete the download, go to Game Library and download again.",
+       "cs": "Když to nepomůže: stahování zruš a smaž, v Game Library stáhni znovu."
+      },
+      {
+       "en": "Check status.playstation.com, update system software, and confirm free space (Settings → Storage; required size under Game Library → game → View Product).",
+       "cs": "Zkontroluj status.playstation.com, aktualizuj systém a ověř volné místo (Settings → Storage; potřebná velikost v Game Library → hra → View Product)."
+      },
+      {
+       "en": "Safe Mode → Clear Cache and Rebuild Database.",
+       "cs": "Safe Mode → Clear Cache and Rebuild Database."
+      },
+      {
+       "en": "Confirm you're on the account that ordered or redeemed the game and that the PS5 is online.",
+       "cs": "Ověř, že jsi na účtu, který hru objednal nebo uplatnil, a že je PS5 online."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Mandatory PS5 system update",
+      "cs": "Povinná aktualizace systému PS5"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "A PS5 system software update (version 26.07-14.23.00) was released on Nov 17 and reported as required to play at launch. PlayStation's own page says only that the system software must be up to date.",
+       "cs": "Aktualizace systému PS5 (verze 26.07-14.23.00) vyšla 17. 11. a podle zpráv byla k hraní při vydání povinná. Stránka PlayStationu uvádí jen, že systém musí být aktuální."
+      },
+      {
+       "en": "Preloading the game does not install it. Update via Settings → System → System Software → System Software Update and Settings → Update System Software.",
+       "cs": "Předstažení hry ji nenainstaluje. Aktualizuj přes Settings → System → System Software → System Software Update and Settings → Update System Software."
+      },
+      {
+       "en": "Check the version under Console Information in the same menu.",
+       "cs": "Verzi zkontroluj v Console Information ve stejném menu."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Xbox: 'Installation stopped'",
+      "cs": "Xbox: „Installation stopped“"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "My games & apps → Manage → Queue: check the entry, pause and resume.",
+       "cs": "My games & apps → Manage → Queue: zkontroluj položku, pozastav a obnov."
+      },
+      {
+       "en": "Confirm free space, then restart the console.",
+       "cs": "Ověř volné místo a restartuj konzoli."
+      },
+      {
+       "en": "Cancel and re-download only as a last resort because it can wipe progress.",
+       "cs": "Zrušit a stáhnout znovu až jako poslední možnost, protože se může ztratit postup stahování."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Unlock is at local midnight on Nov 19, 2026. If you're on a physical code, the code can be redeemed on receipt to start downloading earlier.",
+      "cs": "Odemčení je o půlnoci místního času 19. 11. 2026. U fyzického kódu jde kód uplatnit hned po obdržení a stahovat dřív."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "If download speed is poor, test the connection (PS5: Settings → Network → Connection Status; Xbox: Network settings → Test network connection) and switch to Ethernet. DNS changes won't fix a frozen app.",
+      "cs": "Pokud je stahování pomalé, otestuj připojení (PS5: Settings → Network → Connection Status; Xbox: Network settings → Test network connection) a přejdi na ethernet. Změna DNS zamrzlou aplikaci nespraví."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-install-size-storage-and-preload-tips",
+    "gta-6-error-codes-ps5-xbox-what-they-mean",
+    "gta-6-physical-copy-code-problems-and-region-locks"
+   ],
+   "sources": [
+    {
+     "title": "PlayStation Support – Grand Theft Auto VI support",
+     "url": "https://www.playstation.com/support/games/gta-vi-support/"
+    },
+    {
+     "title": "PlayStation Support – Grand Theft Auto VI game troubleshooting",
+     "url": "https://www.playstation.com/support/games/gta-vi-game/"
+    },
+    {
+     "title": "Rockstar Support – Grand Theft Auto VI Platforms, Editions, and Versions",
+     "url": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+    },
+    {
+     "title": "GGRecon – PS5 update 14.23 before GTA 6",
+     "url": "https://www.ggrecon.com/articles/ps5-update-14-23-before-gta-6/"
+    },
+    {
+     "title": "Player.one – GTA 6 requires a last-minute PS5 system update",
+     "url": "https://www.player.one/gta-6-requires-last-minute-ps5-system-update-preloading-game-doesnt-install-it-164540"
+    },
+    {
+     "title": "Nerdschalk – GTA 6 crashing on PS5 and Xbox: official fixes by source",
+     "url": "https://nerdschalk.com/gta-6-crashing-ps5-xbox-official-fixes/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "gta-6-error-codes-ps5-xbox-what-they-mean",
+   "chapter": "technika",
+   "kind": "list",
+   "title": {
+    "en": "GTA 6 error codes on PS5 and Xbox: what they mean and how to fix them",
+    "cs": "Chybové kódy GTA 6 na PS5 a Xboxu: co znamenají a jak je opravit"
+   },
+   "summary": {
+    "en": "Table of the PlayStation and Xbox error codes players hit with GTA 6 (CE-108255-1, CE-100095-5, CE-100028-1, NW-102417-5 and more) with the recommended fix.",
+    "cs": "Tabulka chybových kódů PlayStationu a Xboxu, na které hráči s GTA 6 narážejí (CE-108255-1, CE-100095-5, CE-100028-1, NW-102417-5 a další), s doporučeným řešením."
+   },
+   "tags": [
+    "chybove-kody",
+    "error",
+    "ps5",
+    "xbox",
+    "reseni-problemu"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Rockstar has not published a list of GTA 6 specific error codes yet; its GTA VI support hub has an 'Error Code' category but we found no codes in it. These are Sony and Microsoft's generic codes that show up with GTA 6.",
+      "cs": "Rockstar zatím nezveřejnil seznam kódů specifických pro GTA 6; jeho podpora GTA VI má kategorii „Error Code“, ale kódy jsme v ní nenašli. Jde o obecné kódy Sony a Microsoftu, které se u GTA 6 objevují."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Code / message",
+       "cs": "Kód / zpráva"
+      },
+      {
+       "en": "Meaning",
+       "cs": "Význam"
+      },
+      {
+       "en": "Fix",
+       "cs": "Řešení"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "CE-108255-1",
+        "cs": "CE-108255-1"
+       },
+       {
+        "en": "Generic application error: game crashed",
+        "cs": "Obecná chyba aplikace: hra spadla"
+       },
+       {
+        "en": "Check for updates, restart, test another game, back up saves. If it repeats at the same point, contact Rockstar Support.",
+        "cs": "Zkontroluj aktualizace, restartuj, zkus jinou hru, zálohuj savy. Opakuje-li se na stejném místě, kontaktuj Rockstar Support."
+       }
+      ],
+      [
+       {
+        "en": "CE-100095-5",
+        "cs": "CE-100095-5"
+       },
+       {
+        "en": "Application didn't start",
+        "cs": "Aplikace se nespustila"
+       },
+       {
+        "en": "Make sure the download is complete and the unlock time has passed, update, restart, keep it on internal or compatible M.2 storage. Reinstall last.",
+        "cs": "Ověř dokončené stažení a uplynulý čas odemčení, aktualizuj, restartuj, nech hru na interním nebo kompatibilním M.2. Reinstalace až nakonec."
+       }
+      ],
+      [
+       {
+        "en": "CE-100028-1",
+        "cs": "CE-100028-1"
+       },
+       {
+        "en": "Not enough SSD space",
+        "cs": "Nedostatek místa na SSD"
+       },
+       {
+        "en": "Free space and continue the install.",
+        "cs": "Uvolni místo a pokračuj v instalaci."
+       }
+      ],
+      [
+       {
+        "en": "CE-109245-1",
+        "cs": "CE-109245-1"
+       },
+       {
+        "en": "Unable to confirm the content licence",
+        "cs": "Nelze ověřit licenci obsahu"
+       },
+       {
+        "en": "Restore Licenses, check region unlock and full installation.",
+        "cs": "Restore Licenses, zkontroluj odemčení regionu a dokončenou instalaci."
+       }
+      ],
+      [
+       {
+        "en": "NW-102417-5",
+        "cs": "NW-102417-5"
+       },
+       {
+        "en": "Network timeout",
+        "cs": "Vypršel časový limit sítě"
+       },
+       {
+        "en": "Check PSN and Rockstar service status, run Test Internet Connection, restart the router, try Ethernet.",
+        "cs": "Zkontroluj stav PSN a Rockstaru, spusť Test Internet Connection, restartuj router, zkus ethernet."
+       }
+      ],
+      [
+       {
+        "en": "Do you own this game or app? (Xbox)",
+        "cs": "Do you own this game or app? (Xbox)"
+       },
+       {
+        "en": "Licence/ownership check failed",
+        "cs": "Selhala kontrola licence"
+       },
+       {
+        "en": "Sign in to the owning account, confirm region unlock and full install, power cycle.",
+        "cs": "Přihlas se vlastnícím účtem, ověř odemčení regionu a dokončenou instalaci, udělej power cycle."
+       }
+      ],
+      [
+       {
+        "en": "Took too long to start (Xbox)",
+        "cs": "Took too long to start (Xbox)"
+       },
+       {
+        "en": "App failed to launch",
+        "cs": "Aplikace se nespustila"
+       },
+       {
+        "en": "Same as CE-100095-5.",
+        "cs": "Stejné jako CE-100095-5."
+       }
+      ],
+      [
+       {
+        "en": "Installation stopped (Xbox)",
+        "cs": "Installation stopped (Xbox)"
+       },
+       {
+        "en": "Install interrupted",
+        "cs": "Instalace přerušena"
+       },
+       {
+        "en": "Check the queue, free space, pause/resume, restart. Re-download last.",
+        "cs": "Zkontroluj frontu, volné místo, pozastav/obnov, restartuj. Nové stažení až nakonec."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "The meanings come from Sony and Microsoft's generic descriptions as compiled by a third-party site, not from a GTA 6 specific list, so status is 'reported'.",
+      "cs": "Významy pocházejí z obecných popisů Sony a Microsoftu v kompilaci třetí strany, ne ze seznamu pro GTA 6, proto status „reported“."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Always write down the full code, the game version and what you were doing. Rockstar Support's GTA VI page (support.rockstargames.com/VI) is the place to report repeating errors.",
+      "cs": "Vždy si poznamenej celý kód, verzi hry a co jsi dělal. Opakující se chyby nahlas na stránce GTA VI na support.rockstargames.com/VI."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-crashing-freezing-fixes-ps5-xbox",
+    "gta-6-stuck-loading-wont-start-padlock-fixes"
+   ],
+   "sources": [
+    {
+     "title": "XboxPlay – GTA 6 error codes and common issues",
+     "url": "https://xboxplay.games/gta-6/gta-6-error-codes-common-issues-how-to-fix-on-ps5-xbox-77313"
+    },
+    {
+     "title": "Nerdschalk – GTA 6 crashing on PS5 and Xbox: official fixes by source",
+     "url": "https://nerdschalk.com/gta-6-crashing-ps5-xbox-official-fixes/"
+    },
+    {
+     "title": "PlayStation Support – Grand Theft Auto VI game troubleshooting",
+     "url": "https://www.playstation.com/support/games/gta-vi-game/"
+    },
+    {
+     "title": "Rockstar Support – Grand Theft Auto VI hub",
+     "url": "https://support.rockstargames.com/VI"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "gta-6-corrupted-saves-and-cloud-saves-explained",
+   "chapter": "technika",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 corrupted saves and cloud saves: what to do and what's not documented",
+    "cs": "Poškozené savy a cloudová uložení v GTA 6: co dělat a co není zdokumentováno"
+   },
+   "summary": {
+    "en": "How the 15 slots plus autosave protect you, the autosave fix in update 01.002.002, safe test steps for a bad save and the cloud-save facts we could and couldn't confirm.",
+    "cs": "Jak tě chrání 15 slotů plus autosave, oprava autosavu v 01.002.002, bezpečné testy poškozeného savu a co se o cloudových savech dá a nedá potvrdit."
+   },
+   "tags": [
+    "ulozeni",
+    "cloud",
+    "poskozeny-save",
+    "autosave",
+    "reseni-problemu"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "The game has 15 manual slots plus an autosave slot (Pause → Game → Save Game / Load Game). Update 01.002.002 fixed autosave not working correctly, so make sure you're on it.",
+      "cs": "Hra má 15 ručních slotů a slot autosave (Pause → Game → Save Game / Load Game). Aktualizace 01.002.002 opravila chybný autosave, ujisti se tedy, že ji máš."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "If a save won't load",
+      "cs": "Když se save nenačte"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Don't overwrite anything. Try the other slots and the autosave.",
+       "cs": "Nic nepřepisuj. Zkus ostatní sloty a autosave."
+      },
+      {
+       "en": "Update the game and restart the console (PS5: restart from the PS menu; Xbox: power cycle).",
+       "cs": "Aktualizuj hru a restartuj konzoli (PS5: restart z PS menu; Xbox: power cycle)."
+      },
+      {
+       "en": "Start a New Game without loading to confirm the game itself runs. If it does, the problem is the save, not the install.",
+       "cs": "Spusť New Game bez načítání, abys ověřil, že hra běží. Pokud ano, problém je v savu, ne v instalaci."
+      },
+      {
+       "en": "Check free space; a full drive can fail writes (CE-100028-1).",
+       "cs": "Zkontroluj volné místo; plný disk může selhat při zápisu (CE-100028-1)."
+      },
+      {
+       "en": "Contact Rockstar Support with the platform, game version and which slot failed.",
+       "cs": "Kontaktuj Rockstar Support s platformou, verzí hry a číslem slotu, který selhal."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Cloud saves: what we know",
+      "cs": "Cloudové savy: co víme"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Rockstar has not published a GTA VI-specific cloud-save article. We found no official statement on whether story saves sync to a Rockstar or platform cloud.",
+       "cs": "Rockstar nezveřejnil článek o cloudových savech specificky pro GTA VI. Neviděli jsme oficiální prohlášení, zda se story savy synchronizují do cloudu Rockstaru nebo platformy."
+      },
+      {
+       "en": "Xbox guidance describes clearing the local saved data (My games & apps → See all → Games → GTA 6 → Menu → Manage game and add-ons → Saved data → Delete all) and restarting to resync from the cloud. That resync only helps if a cloud copy exists.",
+       "cs": "Postup pro Xbox popisuje smazání lokálních dat (My games & apps → See all → Games → GTA 6 → Menu → Manage game and add-ons → Saved data → Delete all) a restart pro obnovu z cloudu. Obnova pomůže jen tehdy, pokud cloudová kopie existuje."
+      },
+      {
+       "en": "PS5 has a general cloud storage upload for saves (with PlayStation Plus), but we haven't verified how it behaves for GTA VI.",
+       "cs": "PS5 má obecné cloudové ukládání savů (s PlayStation Plus), ale jak funguje u GTA VI, jsme neověřili."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Delete all removes local saves. Make sure another copy exists first. PS5 'Reset PS5' options delete all user data too.",
+      "cs": "Delete all maže lokální savy. Nejdřív se ujisti, že existuje druhá kopie. Volby „Reset PS5“ také smažou všechna uživatelská data."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Habit that works: manual-save into a rotating set of slots (for example three) before every risky mission or long session.",
+      "cs": "Zvyk, který funguje: ruční uložení do rotující sady slotů (třeba tří) před každou riskantní misí nebo dlouhou hrou."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-patch-history-and-official-patch-notes",
+    "gta-6-crashing-freezing-fixes-ps5-xbox"
+   ],
+   "sources": [
+    {
+     "title": "Rockstar Support – Grand Theft Auto VI Launch Updates (PS5 / Xbox Series X|S)",
+     "url": "https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s"
+    },
+    {
+     "title": "Nerdschalk – GTA 6 crashing on PS5 and Xbox: official fixes by source",
+     "url": "https://nerdschalk.com/gta-6-crashing-ps5-xbox-official-fixes/"
+    },
+    {
+     "title": "PlayStation Support – Grand Theft Auto VI game troubleshooting",
+     "url": "https://www.playstation.com/support/games/gta-vi-game/"
+    },
+    {
+     "title": "IBTimes – How to save in GTA 6: 15 manual slots, autosave rules",
+     "url": "https://www.ibtimes.com.au/gta-6-how-save-game-manual-autosave-1878933"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "gta-6-psn-xbox-login-and-account-problems",
+   "chapter": "technika",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 PSN and Xbox login problems: account, Console Sharing and Rockstar Games Account",
+    "cs": "Problémy s přihlášením PSN a Xbox v GTA 6: účet, Console Sharing a Rockstar Games Account"
+   },
+   "summary": {
+    "en": "Fixes for 'wrong account', family age restrictions, Console Sharing, profile re-adds on Xbox and what the Account tab in Settings shows.",
+    "cs": "Řešení pro „špatný účet“, rodinná věková omezení, Console Sharing, znovupřidání profilu na Xboxu a co ukazuje záložka Account."
+   },
+   "tags": [
+    "ucet",
+    "prihlaseni",
+    "psn",
+    "xbox",
+    "console-sharing"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "h",
+     "text": {
+      "en": "PlayStation",
+      "cs": "PlayStation"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Sign in with the account that owns the game. Check avatar → Order History that the GTAVI order succeeded.",
+       "cs": "Přihlas se účtem, který hru vlastní. V avatar → Order History zkontroluj, že objednávka GTAVI proběhla."
+      },
+      {
+       "en": "Another family member's account? The owner enables Settings → Users and Accounts → Other → Console Sharing and Offline Play → Enable on this PS5.",
+       "cs": "Účet někoho z rodiny? Vlastník zapne Settings → Users and Accounts → Other → Console Sharing and Offline Play → Enable na této PS5."
+      },
+      {
+       "en": "Child account: 'You can't use this voucher due to age restrictions' – the family manager sets Age Filtering for Online Content to Don't restrict, the child redeems, then switch it back to Restrict.",
+       "cs": "Dětský účet: „You can't use this voucher due to age restrictions“ – správce rodiny nastaví Age Filtering for Online Content na Don't restrict, dítě kód uplatní a pak se vrátí Restrict."
+      },
+      {
+       "en": "Accounts can't transfer funds or content between each other.",
+       "cs": "Mezi účty nelze přenášet peníze ani obsah."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Xbox",
+      "cs": "Xbox"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Profile & system → Add or switch → try another profile.",
+       "cs": "Profile & system → Add or switch → zkus jiný profil."
+      },
+      {
+       "en": "Re-add the profile: Settings → Account → Remove accounts, then Add new with the same Microsoft account (not 'Get a new account').",
+       "cs": "Znovu přidej profil: Settings → Account → Remove accounts, pak Add new se stejným Microsoft účtem (ne „Get a new account“)."
+      },
+      {
+       "en": "Run Test network connection and accept any console update.",
+       "cs": "Spusť Test network connection a přijmi aktualizaci konzole."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rockstar Games Account and GTA+",
+      "cs": "Rockstar Games Account a GTA+"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Settings → Account shows Customer Support (QR code), whether a Rockstar Games Account is linked, a GTA+ Boosts toggle and Credits.",
+       "cs": "Settings → Account ukazuje Customer Support (QR kód), zda je propojený Rockstar Games Account, přepínač GTA+ Boosts a Credits."
+      },
+      {
+       "en": "Digital pre-orders and purchases before Nov 20, 2026 include one month of GTA+, redeemed through your platform store account.",
+       "cs": "Digitální předobjednávky a nákupy před 20. 11. 2026 zahrnují měsíc GTA+, uplatňuje se přes účet v obchodě platformy."
+      },
+      {
+       "en": "Platform account problems (suspensions, refunds, purchases) go to PlayStation or Xbox support; gameplay issues and bugs go to Rockstar.",
+       "cs": "Problémy s účtem platformy (blokace, refundace, nákupy) řeš s podporou PlayStationu nebo Xboxu; hratelnost a chyby s Rockstarem."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "If PSN or Xbox Live seems down, check status.playstation.com or the Xbox status page before changing anything on your console.",
+      "cs": "Pokud vypadá, že PSN nebo Xbox Live nefunguje, zkontroluj status.playstation.com nebo stránku stavu Xboxu, než na konzoli cokoli změníš."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-physical-copy-code-problems-and-region-locks",
+    "gta-6-stuck-loading-wont-start-padlock-fixes"
+   ],
+   "sources": [
+    {
+     "title": "PlayStation Support – Grand Theft Auto VI support",
+     "url": "https://www.playstation.com/support/games/gta-vi-support/"
+    },
+    {
+     "title": "PlayStation Support – Grand Theft Auto VI game troubleshooting",
+     "url": "https://www.playstation.com/support/games/gta-vi-game/"
+    },
+    {
+     "title": "PlayStation Support – Grand Theft Auto VI code issues",
+     "url": "https://www.playstation.com/support/games/gta-vi-code/"
+    },
+    {
+     "title": "Nerdschalk – GTA 6 crashing on PS5 and Xbox: official fixes by source",
+     "url": "https://nerdschalk.com/gta-6-crashing-ps5-xbox-official-fixes/"
+    },
+    {
+     "title": "Rockstar Support – Grand Theft Auto VI Platforms, Editions, and Versions",
+     "url": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "gta-6-ultimate-edition-content-missing-fix",
+   "chapter": "technika",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 Ultimate Edition or pre-order content missing? Why and how to fix it",
+    "cs": "V GTA 6 chybí obsah Ultimate Edition nebo předobjednávky? Proč a jak to opravit"
+   },
+   "summary": {
+    "en": "Ultimate Edition and Vintage Vice City Pack items unlock chapter by chapter. Check this list before you assume something is broken.",
+    "cs": "Obsah Ultimate Edition a Vintage Vice City Pack se odemyká po kapitolách. Prověř tenhle seznam, než usoudíš, že je něco rozbité."
+   },
+   "tags": [
+    "ultimate-edition",
+    "predobjednavka",
+    "chybejici-obsah",
+    "dlc",
+    "reseni-problemu"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Official position (Rockstar and PlayStation): Ultimate Edition bonuses unlock throughout Jason and Lucia's story, with new items after each chapter. So most missing content is simply not unlocked yet.",
+      "cs": "Oficiální stanovisko (Rockstar a PlayStation): bonusy Ultimate Edition se odemykají v průběhu příběhu Jasona a Lucie, nové položky po každé kapitole. Většina chybějícího obsahu tedy zatím prostě není odemčená."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What the Ultimate Edition Upgrade contains",
+      "cs": "Co obsahuje Ultimate Edition Upgrade"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "'95 Grotti Cheetah",
+       "cs": "'95 Grotti Cheetah"
+      },
+      {
+       "en": "Hawk & Little Morgan Revolvers",
+       "cs": "Hawk & Little Morgan Revolvers"
+      },
+      {
+       "en": "Personalized Weapon Variants",
+       "cs": "Personalized Weapon Variants"
+      },
+      {
+       "en": "Vice City Styles",
+       "cs": "Vice City Styles"
+      },
+      {
+       "en": "Jason's Safehouse Vehicles",
+       "cs": "Jason's Safehouse Vehicles"
+      },
+      {
+       "en": "Ganado Retro Build",
+       "cs": "Ganado Retro Build"
+      },
+      {
+       "en": "Rideout Customs Mod Shop",
+       "cs": "Rideout Customs Mod Shop"
+      },
+      {
+       "en": "Sara's Unisex Salon",
+       "cs": "Sara's Unisex Salon"
+      },
+      {
+       "en": "Shitzu Squalo",
+       "cs": "Shitzu Squalo"
+      },
+      {
+       "en": "Stock 305 Clothing Store",
+       "cs": "Stock 305 Clothing Store"
+      },
+      {
+       "en": "'67 Vapid Dominator Buggy and Garage",
+       "cs": "'67 Vapid Dominator Buggy and Garage"
+      },
+      {
+       "en": "Electric Fang Tattoo Parlor",
+       "cs": "Electric Fang Tattoo Parlor"
+      },
+      {
+       "en": "One-Eyed Willie's Mod Shop",
+       "cs": "One-Eyed Willie's Mod Shop"
+      },
+      {
+       "en": "Goodtime Gear",
+       "cs": "Goodtime Gear"
+      },
+      {
+       "en": "PTT Youngin$ Compound",
+       "cs": "PTT Youngin$ Compound"
+      },
+      {
+       "en": "Classic Car Collection",
+       "cs": "Classic Car Collection"
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Unlock timing (third-party guide, verify in game)",
+      "cs": "Časování odemčení (návod třetí strany, ověř ve hře)"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Most Ultimate items unlock in Chapters 1–5; weapons are in any Ammu-Nation weapon locker.",
+       "cs": "Většina položek Ultimate se odemyká v kapitolách 1–5; zbraně jsou v libovolné skříňce v Ammu-Nation."
+      },
+      {
+       "en": "Vintage Vice City Pack (pre-order bonus): claimable in Chapter 3; the '55 Vapid Stanier comes first (Ocean View Hotel, Ocean Beach).",
+       "cs": "Vintage Vice City Pack (bonus z předobjednávky): vyzvednutelný v kapitole 3; nejdřív '55 Vapid Stanier (Ocean View Hotel, Ocean Beach)."
+      },
+      {
+       "en": "Purchases on or after Nov 20, 2026 do not include the Vintage Vice City Pack.",
+       "cs": "Nákupy 20. 11. 2026 a později Vintage Vice City Pack neobsahují."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "If it's past the unlock point",
+      "cs": "Pokud už jsi za bodem odemčení"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "PS5: sign in to the buying account, restore licences (Settings → Users and Accounts → Other → Restore Licenses), then fully power off (not Rest Mode) and relaunch.",
+       "cs": "PS5: přihlas se kupujícím účtem, obnov licence (Settings → Users and Accounts → Other → Restore Licenses), pak konzoli úplně vypni (ne klidový režim) a spusť znovu."
+      },
+      {
+       "en": "Xbox: Manage game and add-ons → install everything under Ready to install, power cycle (hold 10 s), launch without Quick Resume.",
+       "cs": "Xbox: Manage game and add-ons → nainstaluj vše v Ready to install, power cycle (10 s), spusť bez Quick Resume."
+      },
+      {
+       "en": "Bought the Upgrade separately? It's a digital add-on from the PlayStation or Microsoft store. Physical Standard owners must redeem their code first.",
+       "cs": "Koupil jsi Upgrade zvlášť? Je to digitální doplněk z obchodu PlayStation nebo Microsoft. Majitelé fyzické Standard edice musí nejdřív uplatnit kód."
+      },
+      {
+       "en": "Still missing: open a ticket with Rockstar Support. Store payment problems go to PlayStation/Xbox; retail orders to the retailer.",
+       "cs": "Pořád chybí: založ tiket u Rockstar Support. Platební problémy v obchodě řeší PlayStation/Xbox; objednávky z obchodu prodejce."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "There is no physical Ultimate Edition; it is only available digitally.",
+      "cs": "Fyzická Ultimate Edition neexistuje, je jen digitální."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-psn-xbox-login-and-account-problems",
+    "gta-6-physical-copy-code-problems-and-region-locks"
+   ],
+   "sources": [
+    {
+     "title": "Rockstar Support – Grand Theft Auto VI Platforms, Editions, and Versions",
+     "url": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+    },
+    {
+     "title": "PlayStation Support – Grand Theft Auto VI game troubleshooting",
+     "url": "https://www.playstation.com/support/games/gta-vi-game/"
+    },
+    {
+     "title": "KeenGamer – How to claim GTA 6 Ultimate Edition and pre-order rewards",
+     "url": "https://www.keengamer.com/articles/guides/how-to-claim-gta-6-ultimate-edition-and-pre-order-rewards/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "gta-6-physical-copy-code-problems-and-region-locks",
+   "chapter": "technika",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 physical copy code problems: missing, used or invalid codes and region locks",
+    "cs": "Problémy s kódem fyzické kopie GTA 6: chybějící, použitý nebo neplatný kód a regionální zámky"
+   },
+   "summary": {
+    "en": "There's no disc in the box. What to do if the code is missing, damaged, already redeemed or won't work in your region.",
+    "cs": "V krabici není disk. Co dělat, když je kód chybějící, poškozený, už použitý nebo v tvém regionu nefunguje."
+   },
+   "tags": [
+    "fyzicka-kopie",
+    "kod",
+    "region",
+    "aktivace",
+    "reseni-problemu"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Physical GTA 6 contains a download code only, no disc. On PlayStation redeem it under avatar → Redeem Code; after redeeming you can upgrade to Ultimate by scanning the QR code in the box.",
+      "cs": "Fyzické GTA 6 obsahuje jen kód ke stažení, žádný disk. Na PlayStationu ho uplatníš v avatar → Redeem Code; po uplatnění lze upgradovat na Ultimate přes QR kód v krabici."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Problem",
+       "cs": "Problém"
+      },
+      {
+       "en": "What PlayStation says",
+       "cs": "Co radí PlayStation"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Code already used",
+        "cs": "Kód už použitý"
+       },
+       {
+        "en": "Check Order History for a successful GTAVI download; if redeemed on another account, the game lives there – that owner can enable Console Sharing and Offline Play. Otherwise contact the retailer.",
+        "cs": "V Order History zkontroluj úspěšné stažení GTAVI; pokud byl uplatněn na jiném účtu, hra je tam – vlastník může zapnout Console Sharing and Offline Play. Jinak kontaktuj prodejce."
+       }
+      ],
+      [
+       {
+        "en": "Code missing or damaged",
+        "cs": "Kód chybí nebo je poškozený"
+       },
+       {
+        "en": "Contact the retailer.",
+        "cs": "Kontaktuj prodejce."
+       }
+      ],
+      [
+       {
+        "en": "'The code is incorrect or is no longer valid'",
+        "cs": "„The code is incorrect or is no longer valid“"
+       },
+       {
+        "en": "Check codes are live in your country/region and the compatibility guide.",
+        "cs": "Zkontroluj, že kódy jsou v tvé zemi/regionu aktivní, a tabulku kompatibility."
+       }
+      ],
+      [
+       {
+        "en": "Age restriction message",
+        "cs": "Hláška o věkovém omezení"
+       },
+       {
+        "en": "Family manager temporarily sets Age Filtering for Online Content to Don't restrict (see account guide).",
+        "cs": "Správce rodiny dočasně nastaví Age Filtering for Online Content na Don't restrict (viz návod k účtům)."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Region locks",
+      "cs": "Regionální zámky"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "PlayStation codes are region-locked to your PlayStation account's region; Xbox codes are not region-locked.",
+       "cs": "Kódy pro PlayStation jsou vázané na region účtu PlayStation; kódy pro Xbox regionálně vázané nejsou."
+      },
+      {
+       "en": "Czechia sits in the 'Rest of EMEA and Asia' group, together with Austria, Germany, Poland, Slovakia and many others.",
+       "cs": "Česko patří do skupiny „Rest of EMEA and Asia“ spolu s Rakouskem, Německem, Polskem, Slovenskem a mnoha dalšími."
+      },
+      {
+       "en": "Buy from a retailer in your account's country to avoid activation problems.",
+       "cs": "Kupuj od prodejce ve své zemi, vyhneš se problémům s aktivací."
+      },
+      {
+       "en": "The Japanese edition has a separate version (and Japanese text is only in it).",
+       "cs": "Japonské vydání je samostatná verze (a japonský text je jen v ní)."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Some buyers reported boxes with no code or an already-used code at launch. Rockstar hadn't confirmed a widespread problem; Sony's guidance is to go to the retailer. Keep your receipt and photograph the box before opening if possible.",
+      "cs": "Někteří kupující při vydání hlásili krabice bez kódu nebo s už použitým kódem. Rockstar plošný problém nepotvrdil; Sony radí obrátit se na prodejce. Uschovej účtenku a pokud možno krabici před otevřením vyfoť."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-psn-xbox-login-and-account-problems",
+    "gta-6-ultimate-edition-content-missing-fix"
+   ],
+   "sources": [
+    {
+     "title": "PlayStation Support – Grand Theft Auto VI code issues",
+     "url": "https://www.playstation.com/support/games/gta-vi-code/"
+    },
+    {
+     "title": "Rockstar Support – Grand Theft Auto VI Platforms, Editions, and Versions",
+     "url": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+    },
+    {
+     "title": "Dexerto – GTA 6 physical copies reportedly arrive with missing or used codes",
+     "url": "https://www.dexerto.com/gaming/gta-6-players-furious-as-physical-copies-reportedly-arrive-with-missing-or-already-used-codes-3428334/"
+    }
+   ],
+   "updated": "2026-11-28"
+  }
+ ]
+}

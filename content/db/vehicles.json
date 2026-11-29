@@ -1,0 +1,2156 @@
+{
+ "updated": "2026-11-28",
+ "sources": [
+  {
+   "title": "GTABase – fastest cars ranked (Speed rating)",
+   "url": "https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed"
+  },
+  {
+   "title": "GTABase – fastest motorcycles ranked",
+   "url": "https://www.gtabase.com/articles/gta-6/gta-6-fastest-motorcycles-ranked-list-by-top-speed"
+  },
+  {
+   "title": "GTABase – car stealing guide",
+   "url": "https://www.gtabase.com/articles/gta-6/gta-6-car-stealing-guide-how-to-steal-sell-keep-vehicles"
+  },
+  {
+   "title": "Dexerto – GTA 6 vehicles wiki",
+   "url": "https://www.dexerto.com/wikis/gta-6/vehicles/"
+  },
+  {
+   "title": "Playday – every car in GTA 6 (stats table)",
+   "url": "https://playday.one/2026/11/18/every-car-in-gta-6/"
+  },
+  {
+   "title": "MetaForge – how to get a car in GTA 6",
+   "url": "https://metaforge.app/gta-6/how-to-get-a-car-gta-6"
+  },
+  {
+   "title": "op.gg – GTA 6 vehicles list",
+   "url": "https://op.gg/gta6/vehicles"
+  },
+  {
+   "title": "RankedBoost – aircraft",
+   "url": "https://rankedboost.com/gta/aircraft/"
+  },
+  {
+   "title": "RankedBoost – boats",
+   "url": "https://rankedboost.com/gta/boats/"
+  }
+ ],
+ "statsNote": {
+  "en": "Speed, Acceleration and Handling are the in-game 0–10 ratings from the vehicle log (Handling is the asphalt value). Cars cannot be bought: you steal them and register them, and the registration cost scales with value, so price is null. Named variants (Standout vehicles) are separate cars with their own, usually higher, ratings. Ratings can shift as databases are updated.",
+  "cs": "Speed, Acceleration a Handling jsou hodnocení 0–10 z vehicle logu ve hře (Handling je hodnota na asfaltu). Braking a počet sedadel ověřené zdroje nezveřejňují, proto jsou null; lodě, letadla a většina záchranných vozidel zatím nemá zveřejněné statistiky. Auta nejde koupit: kradou se a registrují, cena registrace se odvíjí od hodnoty, proto je price null. Pojmenované varianty (Standout vehicles) jsou samostatná auta s vlastními, obvykle vyššími hodnotami. Hodnoty se mohou měnit, jak se databáze aktualizují."
+ },
+ "items": [
+  {
+   "id": "progen-emerus",
+   "name": "Progen Emerus",
+   "manufacturer": "Progen",
+   "class": "super",
+   "speed": 8.3,
+   "acceleration": 8.3,
+   "braking": null,
+   "handling": 8.4,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Rare in traffic. Steal it and register it, and scan it with WAiNK first because high-end cars often carry an advanced tracker or need a Key Cloner.",
+    "cs": "V provozu se objevuje vzácně. Ukradni ho a zaregistruj; předem ho naskenuj přes WAiNK, protože dražší auta mívají advanced tracker nebo vyžadují Key Cloner."
+   },
+   "note": {
+    "en": "Fastest standard supercar by Speed rating. Named variants (Seaspray, Black Widow, Honeycomb) rate higher.",
+    "cs": "Nejrychlejší základní supercar podle hodnocení Speed. Pojmenované varianty (Seaspray, Black Widow, Honeycomb) mají vyšší hodnoty."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed",
+    "https://www.dexerto.com/wikis/gta-6/vehicles/"
+   ]
+  },
+  {
+   "id": "pegassi-vitello",
+   "name": "Pegassi Vitello",
+   "manufacturer": "Pegassi",
+   "class": "super",
+   "speed": 8.2,
+   "acceleration": 8.4,
+   "braking": null,
+   "handling": 8.2,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal it from the street. Reported to have an alarm and an advanced tracker, so you need the Key Cloner (Chapter 3) and a Pay 'n' Spray that accepts advanced trackers.",
+    "cs": "Ukradni ho na ulici. Podle hlášení má alarm a advanced tracker, takže potřebuješ Key Cloner (kapitola 3) a Pay 'n' Spray, které advanced tracker přijímá."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed",
+    "https://www.dexerto.com/wikis/gta-6/vehicles/"
+   ]
+  },
+  {
+   "id": "piccia-furia",
+   "name": "Piccia Furia",
+   "manufacturer": "Piccia",
+   "class": "super",
+   "speed": 7.8,
+   "acceleration": 8.2,
+   "braking": null,
+   "handling": 7.3,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Rare in traffic. Steal it and register it, and scan it with WAiNK first because high-end cars often carry an advanced tracker or need a Key Cloner.",
+    "cs": "V provozu se objevuje vzácně. Ukradni ho a zaregistruj; předem ho naskenuj přes WAiNK, protože dražší auta mívají advanced tracker nebo vyžadují Key Cloner."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed"
+   ]
+  },
+  {
+   "id": "grotti-itali-rsx",
+   "name": "Grotti Itali RSX",
+   "manufacturer": "Grotti",
+   "class": "super",
+   "speed": 7.5,
+   "acceleration": 8.1,
+   "braking": null,
+   "handling": 7.0,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Found in traffic and parked on the street, usually in wealthier areas, and often keyless or tracked, so a Key Cloner (Chapter 3) may be needed. Scan it with WAiNK before stealing.",
+    "cs": "Najdeš ho v provozu nebo zaparkovaný na ulici, spíš v bohatších čtvrtích; často je bezklíčový nebo s trackerem, takže může být potřeba Key Cloner (kapitola 3). Před krádeží ho naskenuj přes WAiNK."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://op.gg/gta6/vehicles"
+   ]
+  },
+  {
+   "id": "pegassi-tempesta",
+   "name": "Pegassi Tempesta",
+   "manufacturer": "Pegassi",
+   "class": "super",
+   "speed": 7.6,
+   "acceleration": 7.8,
+   "braking": null,
+   "handling": 6.9,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Found in traffic and parked on the street, usually in wealthier areas, and often keyless or tracked, so a Key Cloner (Chapter 3) may be needed. Scan it with WAiNK before stealing.",
+    "cs": "Najdeš ho v provozu nebo zaparkovaný na ulici, spíš v bohatších čtvrtích; často je bezklíčový nebo s trackerem, takže může být potřeba Key Cloner (kapitola 3). Před krádeží ho naskenuj přes WAiNK."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://www.dexerto.com/wikis/gta-6/vehicles/"
+   ]
+  },
+  {
+   "id": "granforma-zorrusso",
+   "name": "Granforma Zorrusso",
+   "manufacturer": "Granforma",
+   "class": "super",
+   "speed": 7.5,
+   "acceleration": 7.8,
+   "braking": null,
+   "handling": 7.1,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Appears in the Chapter 3 mission Clonin' Keys, Makin' Gs, where you steal it for Randy; that mission also unlocks the Key Cloner. Other copies can be found in the open world.",
+    "cs": "Objeví se v misi Clonin' Keys, Makin' Gs v kapitole 3, kde ho kradeš pro Randyho; mise zároveň odemkne Key Cloner. Další kusy se dají najít i ve světě."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://www.dexerto.com/wikis/gta-6/vehicles/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-car-stealing-guide-how-to-steal-sell-keep-vehicles"
+   ]
+  },
+  {
+   "id": "grotti-cheetah-95",
+   "name": "'95 Grotti Cheetah",
+   "manufacturer": "Grotti",
+   "class": "super",
+   "speed": 6.6,
+   "acceleration": 5.9,
+   "braking": null,
+   "handling": 6.5,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Ultimate Edition bonus. Reported to be waiting in the underground garages of the Pegassi Residences in Tequesta Retreat (Chapter 5).",
+    "cs": "Bonus z Ultimate Edition. Podle hlášení stojí v podzemních garážích Pegassi Residences v Tequesta Retreat (kapitola 5)."
+   },
+   "note": {
+    "en": "Do not confuse it with the Cheetah 1010 variant, which has a Speed of 7.7.",
+    "cs": "Nepleť si ho s variantou Cheetah 1010, která má Speed 7.7."
+   },
+   "unique": false,
+   "edition": "ultimate",
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://www.dexerto.com/wikis/gta-6/vehicles/",
+    "https://op.gg/gta6/vehicles"
+   ]
+  },
+  {
+   "id": "pegassi-infernus-96",
+   "name": "'96 Pegassi Infernus",
+   "manufacturer": "Pegassi",
+   "class": "sports-classic",
+   "speed": 7.1,
+   "acceleration": 7.3,
+   "braking": null,
+   "handling": 6.5,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Found in traffic and parked on the street, usually in wealthier areas, and often keyless or tracked, so a Key Cloner (Chapter 3) may be needed. Scan it with WAiNK before stealing.",
+    "cs": "Najdeš ho v provozu nebo zaparkovaný na ulici, spíš v bohatších čtvrtích; často je bezklíčový nebo s trackerem, takže může být potřeba Key Cloner (kapitola 3). Před krádeží ho naskenuj přes WAiNK."
+   },
+   "note": {
+    "en": "Rated as the fastest sports classic.",
+    "cs": "Nejrychlejší sports classic podle hodnocení."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://op.gg/gta6/vehicles"
+   ]
+  },
+  {
+   "id": "truffade-thrax",
+   "name": "Truffade Thrax",
+   "manufacturer": "Truffade",
+   "class": "super",
+   "speed": 8.7,
+   "acceleration": null,
+   "braking": null,
+   "handling": null,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Rare in traffic. Steal it and register it, and scan it with WAiNK first because high-end cars often carry an advanced tracker or need a Key Cloner.",
+    "cs": "V provozu se objevuje vzácně. Ukradni ho a zaregistruj; předem ho naskenuj přes WAiNK, protože dražší auta mívají advanced tracker nebo vyžadují Key Cloner."
+   },
+   "note": {
+    "en": "Base model of the Thrax; only its Speed rating is published so far.",
+    "cs": "Základní model Thraxu; zatím je zveřejněná jen hodnota Speed."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed"
+   ]
+  },
+  {
+   "id": "andrew-nodes-thrax",
+   "name": "Truffade Andrew Node's Thrax",
+   "manufacturer": "Truffade",
+   "class": "super",
+   "speed": 9.2,
+   "acceleration": null,
+   "braking": null,
+   "handling": null,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Finish the No Flusher side quest in Vice Beach. The car is reported to sit in Andrew Node's garage on Starfish Island (Chapter 3), with no alarm or tracker.",
+    "cs": "Splň vedlejší úkol No Flusher ve Vice Beach. Auto podle hlášení stojí v garáži Andrewa Node na Starfish Island (kapitola 3), bez alarmu a trackeru."
+   },
+   "note": {
+    "en": "Highest Speed rating of any car at the time of writing. Reported registration cost: $70,000.",
+    "cs": "Nejvyšší hodnota Speed ze všech aut v době psaní. Hlášená cena registrace: $70 000."
+   },
+   "unique": true,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed",
+    "https://www.dexerto.com/wikis/gta-6/vehicles/"
+   ]
+  },
+  {
+   "id": "seaspray-emerus",
+   "name": "Progen Seaspray Emerus",
+   "manufacturer": "Progen",
+   "class": "super",
+   "speed": 8.9,
+   "acceleration": null,
+   "braking": null,
+   "handling": null,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Rare in traffic. Steal it and register it, and scan it with WAiNK first because high-end cars often carry an advanced tracker or need a Key Cloner.",
+    "cs": "V provozu se objevuje vzácně. Ukradni ho a zaregistruj; předem ho naskenuj přes WAiNK, protože dražší auta mívají advanced tracker nebo vyžadují Key Cloner."
+   },
+   "note": {
+    "en": "One of three Emerus variants rated 8.9 (with Black Widow and Honeycomb).",
+    "cs": "Jedna ze tří variant Emerusu s hodnocením 8.9 (spolu s Black Widow a Honeycomb)."
+   },
+   "unique": true,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed"
+   ]
+  },
+  {
+   "id": "grotti-status-rsx",
+   "name": "Grotti Status RSX",
+   "manufacturer": "Grotti",
+   "class": "super",
+   "speed": 8.7,
+   "acceleration": null,
+   "braking": null,
+   "handling": null,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the street and register it. Exact spawn spots are not documented yet.",
+    "cs": "Ukradni ho na ulici a zaregistruj. Přesná místa výskytu zatím nejsou zdokumentovaná."
+   },
+   "note": {
+    "en": "Named variant of the Itali RSX.",
+    "cs": "Pojmenovaná varianta Itali RSX."
+   },
+   "unique": true,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed"
+   ]
+  },
+  {
+   "id": "dantes-vitello",
+   "name": "Pegassi Dante's Vitello",
+   "manufacturer": "Pegassi",
+   "class": "super",
+   "speed": 8.6,
+   "acceleration": null,
+   "braking": null,
+   "handling": null,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the street and register it. Exact spawn spots are not documented yet.",
+    "cs": "Ukradni ho na ulici a zaregistruj. Přesná místa výskytu zatím nejsou zdokumentovaná."
+   },
+   "note": {
+    "en": "Named variant of the Vitello.",
+    "cs": "Pojmenovaná varianta Vitella."
+   },
+   "unique": true,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed"
+   ]
+  },
+  {
+   "id": "dragon-gate-furia",
+   "name": "Piccia Dragon Gate Furia",
+   "manufacturer": "Piccia",
+   "class": "super",
+   "speed": 8.5,
+   "acceleration": null,
+   "braking": null,
+   "handling": null,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the street and register it. Exact spawn spots are not documented yet.",
+    "cs": "Ukradni ho na ulici a zaregistruj. Přesná místa výskytu zatím nejsou zdokumentovaná."
+   },
+   "unique": true,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed"
+   ]
+  },
+  {
+   "id": "tsunami-zorrusso",
+   "name": "Granforma Tsunami Zorrusso",
+   "manufacturer": "Granforma",
+   "class": "super",
+   "speed": 8.3,
+   "acceleration": null,
+   "braking": null,
+   "handling": null,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the street and register it. Exact spawn spots are not documented yet.",
+    "cs": "Ukradni ho na ulici a zaregistruj. Přesná místa výskytu zatím nejsou zdokumentovaná."
+   },
+   "unique": true,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed"
+   ]
+  },
+  {
+   "id": "class-act-comet",
+   "name": "Pfister Class Act Comet",
+   "manufacturer": "Pfister",
+   "class": "sports",
+   "speed": 8.5,
+   "acceleration": null,
+   "braking": null,
+   "handling": null,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the street and register it. Exact spawn spots are not documented yet.",
+    "cs": "Ukradni ho na ulici a zaregistruj. Přesná místa výskytu zatím nejsou zdokumentovaná."
+   },
+   "note": {
+    "en": "Rated as the fastest car outside the supercar class.",
+    "cs": "Nejrychlejší auto mimo třídu supercarů podle hodnocení."
+   },
+   "unique": true,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed"
+   ]
+  },
+  {
+   "id": "devils-rope-gauntlet",
+   "name": "Bravado Devil's Rope Gauntlet",
+   "manufacturer": "Bravado",
+   "class": "muscle",
+   "speed": 8.3,
+   "acceleration": null,
+   "braking": null,
+   "handling": null,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the street and register it. Exact spawn spots are not documented yet.",
+    "cs": "Ukradni ho na ulici a zaregistruj. Přesná místa výskytu zatím nejsou zdokumentovaná."
+   },
+   "note": {
+    "en": "Fastest muscle car by Speed rating.",
+    "cs": "Nejrychlejší muscle car podle hodnocení Speed."
+   },
+   "unique": true,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed"
+   ]
+  },
+  {
+   "id": "burning-cypher",
+   "name": "Übermacht Burning Cypher",
+   "manufacturer": "Übermacht",
+   "class": "coupe",
+   "speed": 8.0,
+   "acceleration": null,
+   "braking": null,
+   "handling": null,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the street and register it. Exact spawn spots are not documented yet.",
+    "cs": "Ukradni ho na ulici a zaregistruj. Přesná místa výskytu zatím nejsou zdokumentovaná."
+   },
+   "note": {
+    "en": "Named variant of the Cypher, much faster than the base car (6.5).",
+    "cs": "Pojmenovaná varianta Cypheru, výrazně rychlejší než základ (6.5)."
+   },
+   "unique": true,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed"
+   ]
+  },
+  {
+   "id": "pfister-comet-s2",
+   "name": "Pfister Comet S2",
+   "manufacturer": "Pfister",
+   "class": "sports",
+   "speed": 7.7,
+   "acceleration": 8.0,
+   "braking": null,
+   "handling": 7.6,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Found in traffic and parked on the street, usually in wealthier areas, and often keyless or tracked, so a Key Cloner (Chapter 3) may be needed. Scan it with WAiNK before stealing.",
+    "cs": "Najdeš ho v provozu nebo zaparkovaný na ulici, spíš v bohatších čtvrtích; často je bezklíčový nebo s trackerem, takže může být potřeba Key Cloner (kapitola 3). Před krádeží ho naskenuj přes WAiNK."
+   },
+   "note": {
+    "en": "One of the best-handling sports cars in the database.",
+    "cs": "Jedno z nejlépe ovladatelných sportovních aut v databázi."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed"
+   ]
+  },
+  {
+   "id": "albany-v-str",
+   "name": "Albany V-STR",
+   "manufacturer": "Albany",
+   "class": "sports",
+   "speed": 7.0,
+   "acceleration": 7.2,
+   "braking": null,
+   "handling": 4.5,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://op.gg/gta6/vehicles"
+   ]
+  },
+  {
+   "id": "invetero-coquette-d10",
+   "name": "Invetero Coquette D10",
+   "manufacturer": "Invetero",
+   "class": "sports",
+   "speed": 7.0,
+   "acceleration": 7.5,
+   "braking": null,
+   "handling": 6.5,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Randy's Wish List task: a red shipping container at the Chatfield construction yard on Waxman Island (west docks). Others can be stolen in the open world.",
+    "cs": "Úkol z Randyho Wish Listu: červený kontejner v Chatfield construction yard na Waxman Island (západní doky). Další kusy jdou ukrást ve světě."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://www.dexerto.com/wikis/gta-6/vehicles/"
+   ]
+  },
+  {
+   "id": "pfister-neon",
+   "name": "Pfister Neon",
+   "manufacturer": "Pfister",
+   "class": "sports",
+   "speed": 7.1,
+   "acceleration": 7.4,
+   "braking": null,
+   "handling": 5.9,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Found in traffic and parked on the street, usually in wealthier areas, and often keyless or tracked, so a Key Cloner (Chapter 3) may be needed. Scan it with WAiNK before stealing.",
+    "cs": "Najdeš ho v provozu nebo zaparkovaný na ulici, spíš v bohatších čtvrtích; často je bezklíčový nebo s trackerem, takže může být potřeba Key Cloner (kapitola 3). Před krádeží ho naskenuj přes WAiNK."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://op.gg/gta6/vehicles"
+   ]
+  },
+  {
+   "id": "declasse-mamba-gt-64",
+   "name": "'64 Declasse Mamba GT",
+   "manufacturer": "Declasse",
+   "class": "sports",
+   "speed": 6.9,
+   "acceleration": 7.2,
+   "braking": null,
+   "handling": 6.3,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Randy's Wish List mission in Leaf Links. Delivering it unlocks selling and registering advanced-tracker cars at Pay 'n' Spray.",
+    "cs": "Mise z Randyho Wish Listu v Leaf Links. Po doručení se v Pay 'n' Spray odemkne prodej a registrace aut s advanced trackerem."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://www.dexerto.com/wikis/gta-6/vehicles/"
+   ]
+  },
+  {
+   "id": "grotti-carbonizzare",
+   "name": "Grotti Carbonizzare",
+   "manufacturer": "Grotti",
+   "class": "sports",
+   "speed": 6.3,
+   "acceleration": 7.1,
+   "braking": null,
+   "handling": 6.0,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Found in traffic and parked on the street, usually in wealthier areas, and often keyless or tracked, so a Key Cloner (Chapter 3) may be needed. Scan it with WAiNK before stealing.",
+    "cs": "Najdeš ho v provozu nebo zaparkovaný na ulici, spíš v bohatších čtvrtích; často je bezklíčový nebo s trackerem, takže může být potřeba Key Cloner (kapitola 3). Před krádeží ho naskenuj přes WAiNK."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://www.dexerto.com/wikis/gta-6/vehicles/"
+   ]
+  },
+  {
+   "id": "bravado-banshee",
+   "name": "Bravado Banshee",
+   "manufacturer": "Bravado",
+   "class": "sports",
+   "speed": 6.0,
+   "acceleration": 6.3,
+   "braking": null,
+   "handling": 5.8,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://www.dexerto.com/wikis/gta-6/vehicles/"
+   ]
+  },
+  {
+   "id": "invetero-coquette",
+   "name": "Invetero Coquette",
+   "manufacturer": "Invetero",
+   "class": "sports",
+   "speed": 6.1,
+   "acceleration": 6.8,
+   "braking": null,
+   "handling": 5.5,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://op.gg/gta6/vehicles"
+   ]
+  },
+  {
+   "id": "pfister-comet-88",
+   "name": "'88 Pfister Comet",
+   "manufacturer": "Pfister",
+   "class": "sports",
+   "speed": 6.1,
+   "acceleration": 6.4,
+   "braking": null,
+   "handling": 6.5,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/"
+   ]
+  },
+  {
+   "id": "benefactor-schafter-v12",
+   "name": "Benefactor Schafter V12",
+   "manufacturer": "Benefactor",
+   "class": "sports",
+   "speed": 6.0,
+   "acceleration": 6.6,
+   "braking": null,
+   "handling": 4.5,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/"
+   ]
+  },
+  {
+   "id": "emperor-sultan",
+   "name": "Emperor Sultan",
+   "manufacturer": "Emperor",
+   "class": "sports",
+   "speed": 4.9,
+   "acceleration": 6.1,
+   "braking": null,
+   "handling": 4.4,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Reward from Moses for completing all seven of his vehicle orders; also found in traffic.",
+    "cs": "Odměna od Mosese za splnění všech sedmi jeho objednávek na auta; potkáš ho i v provozu."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://www.dexerto.com/wikis/gta-6/vehicles/"
+   ]
+  },
+  {
+   "id": "ubermacht-sentinel-85",
+   "name": "'85 Übermacht Sentinel",
+   "manufacturer": "Übermacht",
+   "class": "sports",
+   "speed": 4.7,
+   "acceleration": 4.9,
+   "braking": null,
+   "handling": 4.2,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/"
+   ]
+  },
+  {
+   "id": "declasse-endurance-mamba-gt",
+   "name": "Declasse Endurance Mamba GT",
+   "manufacturer": "Declasse",
+   "class": "sports",
+   "speed": 7.8,
+   "acceleration": null,
+   "braking": null,
+   "handling": null,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Included with the Ultimate Edition.",
+    "cs": "Součást Ultimate Edition."
+   },
+   "unique": true,
+   "edition": "ultimate",
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed"
+   ]
+  },
+  {
+   "id": "bravado-gauntlet-hellfire",
+   "name": "Bravado Gauntlet Hellfire",
+   "manufacturer": "Bravado",
+   "class": "muscle",
+   "speed": 7.8,
+   "acceleration": 7.8,
+   "braking": null,
+   "handling": 5.7,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Found in traffic and parked on the street, usually in wealthier areas, and often keyless or tracked, so a Key Cloner (Chapter 3) may be needed. Scan it with WAiNK before stealing.",
+    "cs": "Najdeš ho v provozu nebo zaparkovaný na ulici, spíš v bohatších čtvrtích; často je bezklíčový nebo s trackerem, takže může být potřeba Key Cloner (kapitola 3). Před krádeží ho naskenuj přes WAiNK."
+   },
+   "note": {
+    "en": "Fastest standard muscle car by Speed rating.",
+    "cs": "Nejrychlejší základní muscle car podle hodnocení Speed."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed"
+   ]
+  },
+  {
+   "id": "vapid-dominator-gt",
+   "name": "Vapid Dominator GT",
+   "manufacturer": "Vapid",
+   "class": "muscle",
+   "speed": 6.3,
+   "acceleration": 6.8,
+   "braking": null,
+   "handling": 5.7,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://op.gg/gta6/vehicles"
+   ]
+  },
+  {
+   "id": "vapid-dominator",
+   "name": "Vapid Dominator",
+   "manufacturer": "Vapid",
+   "class": "muscle",
+   "speed": 5.6,
+   "acceleration": 6.0,
+   "braking": null,
+   "handling": 4.4,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://www.dexerto.com/wikis/gta-6/vehicles/"
+   ]
+  },
+  {
+   "id": "classique-stallion-68",
+   "name": "'68 Classique Stallion",
+   "manufacturer": "Classique",
+   "class": "muscle",
+   "speed": 5.5,
+   "acceleration": 5.7,
+   "braking": null,
+   "handling": 3.7,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/"
+   ]
+  },
+  {
+   "id": "declasse-tulip-72",
+   "name": "'72 Declasse Tulip",
+   "manufacturer": "Declasse",
+   "class": "muscle",
+   "speed": 5.1,
+   "acceleration": 4.8,
+   "braking": null,
+   "handling": 3.4,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://op.gg/gta6/vehicles"
+   ]
+  },
+  {
+   "id": "vapid-ganado-70",
+   "name": "'70 Vapid Ganado",
+   "manufacturer": "Vapid",
+   "class": "muscle",
+   "speed": 4.7,
+   "acceleration": 5.3,
+   "braking": null,
+   "handling": 3.6,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Jason's starting car in Chapter 1. An Ultimate Edition retro build exists for it.",
+    "cs": "Jasonovo startovní auto v kapitole 1. Pro Ultimate Edition existuje retro úprava."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://metaforge.app/gta-6/how-to-get-a-car-gta-6",
+    "https://op.gg/gta6/vehicles"
+   ]
+  },
+  {
+   "id": "albany-buccaneer-65",
+   "name": "'65 Albany Buccaneer",
+   "manufacturer": "Albany",
+   "class": "muscle",
+   "speed": 4.2,
+   "acceleration": 4.1,
+   "braking": null,
+   "handling": 3.2,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/"
+   ]
+  },
+  {
+   "id": "vapid-stanier-55",
+   "name": "'55 Vapid Stanier",
+   "manufacturer": "Vapid",
+   "class": "muscle",
+   "speed": 3.9,
+   "acceleration": 3.7,
+   "braking": null,
+   "handling": 3.2,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Bonus car of the Vintage Vice City pre-order pack, stored in the Shore Court Garage. Regular Staniers (sedan) appear on the street.",
+    "cs": "Bonusové auto z předobjednávkového balíčku Vintage Vice City, uložené v Shore Court Garage. Běžné Staniery (sedan) jezdí po ulicích."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://metaforge.app/gta-6/how-to-get-a-car-gta-6"
+   ]
+  },
+  {
+   "id": "ubermacht-cypher",
+   "name": "Übermacht Cypher",
+   "manufacturer": "Übermacht",
+   "class": "coupe",
+   "speed": 6.5,
+   "acceleration": 7.2,
+   "braking": null,
+   "handling": 4.9,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Found in traffic and parked on the street, usually in wealthier areas, and often keyless or tracked, so a Key Cloner (Chapter 3) may be needed. Scan it with WAiNK before stealing.",
+    "cs": "Najdeš ho v provozu nebo zaparkovaný na ulici, spíš v bohatších čtvrtích; často je bezklíčový nebo s trackerem, takže může být potřeba Key Cloner (kapitola 3). Před krádeží ho naskenuj přes WAiNK."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed"
+   ]
+  },
+  {
+   "id": "benefactor-shutzen",
+   "name": "Benefactor Shutzen",
+   "manufacturer": "Benefactor",
+   "class": "coupe",
+   "speed": 6.7,
+   "acceleration": 7.1,
+   "braking": null,
+   "handling": 5.9,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/"
+   ]
+  },
+  {
+   "id": "ascot-paragon",
+   "name": "Ascot Paragon",
+   "manufacturer": "Ascot",
+   "class": "coupe",
+   "speed": 6.2,
+   "acceleration": 7.2,
+   "braking": null,
+   "handling": 5.8,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/"
+   ]
+  },
+  {
+   "id": "annis-elegy-90",
+   "name": "'90 Annis Elegy",
+   "manufacturer": "Annis",
+   "class": "coupe",
+   "speed": 5.5,
+   "acceleration": 6.4,
+   "braking": null,
+   "handling": 4.9,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://op.gg/gta6/vehicles"
+   ]
+  },
+  {
+   "id": "ocelot-jugular",
+   "name": "Ocelot Jugular",
+   "manufacturer": "Ocelot",
+   "class": "sedan",
+   "speed": 6.5,
+   "acceleration": 7.3,
+   "braking": null,
+   "handling": 5.8,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://www.dexerto.com/wikis/gta-6/vehicles/"
+   ]
+  },
+  {
+   "id": "coil-raiden",
+   "name": "Coil Raiden",
+   "manufacturer": "Coil",
+   "class": "sedan",
+   "speed": 6.7,
+   "acceleration": 7.7,
+   "braking": null,
+   "handling": 4.7,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "note": {
+    "en": "Electric sedan.",
+    "cs": "Elektrický sedan."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://www.dexerto.com/wikis/gta-6/vehicles/"
+   ]
+  },
+  {
+   "id": "schyster-pmp-700",
+   "name": "Schyster PMP 700",
+   "manufacturer": "Schyster",
+   "class": "sedan",
+   "speed": 5.8,
+   "acceleration": 6.4,
+   "braking": null,
+   "handling": 4.3,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/"
+   ]
+  },
+  {
+   "id": "dinka-sugoi",
+   "name": "Dinka Sugoi",
+   "manufacturer": "Dinka",
+   "class": "sedan",
+   "speed": 5.0,
+   "acceleration": 5.8,
+   "braking": null,
+   "handling": 4.3,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://www.dexerto.com/wikis/gta-6/vehicles/"
+   ]
+  },
+  {
+   "id": "vapid-stanier",
+   "name": "'98 Vapid Stanier",
+   "manufacturer": "Vapid",
+   "class": "sedan",
+   "speed": 4.5,
+   "acceleration": 4.6,
+   "braking": null,
+   "handling": 4.0,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "note": {
+    "en": "Common sedan; the same body is used for taxis.",
+    "cs": "Běžný sedan; stejný základ se používá i pro taxi."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://op.gg/gta6/vehicles"
+   ]
+  },
+  {
+   "id": "pegassi-toros",
+   "name": "Pegassi Toros",
+   "manufacturer": "Pegassi",
+   "class": "suv",
+   "speed": 6.0,
+   "acceleration": 7.0,
+   "braking": null,
+   "handling": 4.6,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Found in traffic and parked on the street, usually in wealthier areas, and often keyless or tracked, so a Key Cloner (Chapter 3) may be needed. Scan it with WAiNK before stealing.",
+    "cs": "Najdeš ho v provozu nebo zaparkovaný na ulici, spíš v bohatších čtvrtích; často je bezklíčový nebo s trackerem, takže může být potřeba Key Cloner (kapitola 3). Před krádeží ho naskenuj přes WAiNK."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://www.dexerto.com/wikis/gta-6/vehicles/"
+   ]
+  },
+  {
+   "id": "pfister-astron",
+   "name": "Pfister Astron",
+   "manufacturer": "Pfister",
+   "class": "suv",
+   "speed": 5.3,
+   "acceleration": 6.5,
+   "braking": null,
+   "handling": 5.1,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://op.gg/gta6/vehicles"
+   ]
+  },
+  {
+   "id": "gallivanter-baller-st-d",
+   "name": "Gallivanter Baller ST-D",
+   "manufacturer": "Gallivanter",
+   "class": "suv",
+   "speed": 5.3,
+   "acceleration": 6.4,
+   "braking": null,
+   "handling": 4.2,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://op.gg/gta6/vehicles"
+   ]
+  },
+  {
+   "id": "benefactor-dubsta",
+   "name": "Benefactor Dubsta",
+   "manufacturer": "Benefactor",
+   "class": "suv",
+   "speed": 4.7,
+   "acceleration": 5.5,
+   "braking": null,
+   "handling": 3.9,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://www.dexerto.com/wikis/gta-6/vehicles/"
+   ]
+  },
+  {
+   "id": "vapid-aleutian",
+   "name": "Vapid Aleutian",
+   "manufacturer": "Vapid",
+   "class": "suv",
+   "speed": 4.3,
+   "acceleration": 5.1,
+   "braking": null,
+   "handling": 4.3,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://www.dexerto.com/wikis/gta-6/vehicles/"
+   ]
+  },
+  {
+   "id": "karin-allander",
+   "name": "Karin Allander",
+   "manufacturer": "Karin",
+   "class": "suv",
+   "speed": 3.6,
+   "acceleration": 4.4,
+   "braking": null,
+   "handling": 3.9,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://www.dexerto.com/wikis/gta-6/vehicles/"
+   ]
+  },
+  {
+   "id": "declasse-granger",
+   "name": "Declasse Granger",
+   "manufacturer": "Declasse",
+   "class": "suv",
+   "speed": 3.6,
+   "acceleration": 4.0,
+   "braking": null,
+   "handling": 3.7,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://op.gg/gta6/vehicles"
+   ]
+  },
+  {
+   "id": "mer-can-outlaw",
+   "name": "Mer-Can Outlaw",
+   "manufacturer": "Mer-Can",
+   "class": "offroad",
+   "speed": 3.3,
+   "acceleration": 5.8,
+   "braking": null,
+   "handling": 3.2,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "note": {
+    "en": "Best off-road handling in the list (8.4 off-road).",
+    "cs": "Nejlepší terénní ovladatelnost v seznamu (8.4 v terénu)."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://op.gg/gta6/vehicles"
+   ]
+  },
+  {
+   "id": "bf-injection-73",
+   "name": "'73 BF Injection",
+   "manufacturer": "BF",
+   "class": "offroad",
+   "speed": 5.0,
+   "acceleration": 6.0,
+   "braking": null,
+   "handling": 3.9,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://op.gg/gta6/vehicles"
+   ]
+  },
+  {
+   "id": "vapid-dominator-buggy-67",
+   "name": "'67 Vapid Dominator Buggy",
+   "manufacturer": "Vapid",
+   "class": "offroad",
+   "speed": 5.0,
+   "acceleration": 6.1,
+   "braking": null,
+   "handling": 3.5,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Ultimate Edition bonus, stored in the Paradise Garage in Watson Bay (Chapter 2, via Wyman).",
+    "cs": "Bonus z Ultimate Edition, uložený v Paradise Garage ve Watson Bay (kapitola 2, přes Wymana)."
+   },
+   "unique": false,
+   "edition": "ultimate",
+   "status": "confirmed",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://metaforge.app/gta-6/how-to-get-a-car-gta-6",
+    "https://www.dexerto.com/wikis/gta-6/vehicles/"
+   ]
+  },
+  {
+   "id": "hvy-wastelander",
+   "name": "HVY Wastelander",
+   "manufacturer": "HVY",
+   "class": "offroad",
+   "speed": 3.1,
+   "acceleration": 3.8,
+   "braking": null,
+   "handling": 2.6,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/"
+   ]
+  },
+  {
+   "id": "vapid-caracara-4x4",
+   "name": "Vapid Caracara 4×4",
+   "manufacturer": "Vapid",
+   "class": "truck",
+   "speed": 4.2,
+   "acceleration": 5.1,
+   "braking": null,
+   "handling": 3.3,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://op.gg/gta6/vehicles"
+   ]
+  },
+  {
+   "id": "karin-contender",
+   "name": "Karin Contender",
+   "manufacturer": "Karin",
+   "class": "truck",
+   "speed": 4.5,
+   "acceleration": 5.5,
+   "braking": null,
+   "handling": 3.4,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://op.gg/gta6/vehicles"
+   ]
+  },
+  {
+   "id": "bravado-bison",
+   "name": "Bravado Bison",
+   "manufacturer": "Bravado",
+   "class": "truck",
+   "speed": 4.2,
+   "acceleration": 4.6,
+   "braking": null,
+   "handling": 3.8,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://www.dexerto.com/wikis/gta-6/vehicles/"
+   ]
+  },
+  {
+   "id": "bravado-sojourn",
+   "name": "Bravado Sojourn",
+   "manufacturer": "Bravado",
+   "class": "van",
+   "speed": 4.5,
+   "acceleration": 4.8,
+   "braking": null,
+   "handling": 3.9,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/"
+   ]
+  },
+  {
+   "id": "vapid-speedo",
+   "name": "Vapid Speedo",
+   "manufacturer": "Vapid",
+   "class": "van",
+   "speed": 3.4,
+   "acceleration": 3.6,
+   "braking": null,
+   "handling": 3.1,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://op.gg/gta6/vehicles"
+   ]
+  },
+  {
+   "id": "brute-boxville",
+   "name": "Brute Boxville",
+   "manufacturer": "Brute",
+   "class": "van",
+   "speed": 2.6,
+   "acceleration": 2.7,
+   "braking": null,
+   "handling": 2.7,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/every-car-in-gta-6/",
+    "https://www.dexerto.com/wikis/gta-6/vehicles/"
+   ]
+  },
+  {
+   "id": "burnished-alvino",
+   "name": "Principe Burnished Alvino",
+   "manufacturer": "Principe",
+   "class": "motorcycle",
+   "speed": 7.6,
+   "acceleration": null,
+   "braking": null,
+   "handling": null,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the street and register it. Exact spawn spots are not documented yet.",
+    "cs": "Ukradni ho na ulici a zaregistruj. Přesná místa výskytu zatím nejsou zdokumentovaná."
+   },
+   "note": {
+    "en": "Fastest bike by Speed rating.",
+    "cs": "Nejrychlejší motorka podle hodnocení Speed."
+   },
+   "unique": true,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-motorcycles-ranked-list-by-top-speed"
+   ]
+  },
+  {
+   "id": "nagasaki-sfb-1000",
+   "name": "Nagasaki SFB 1000",
+   "manufacturer": "Nagasaki",
+   "class": "motorcycle",
+   "speed": 7.1,
+   "acceleration": null,
+   "braking": null,
+   "handling": null,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the street and register it. Exact spawn spots are not documented yet.",
+    "cs": "Ukradni ho na ulici a zaregistruj. Přesná místa výskytu zatím nejsou zdokumentovaná."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-motorcycles-ranked-list-by-top-speed"
+   ]
+  },
+  {
+   "id": "principe-alvino-v1",
+   "name": "Principe Alvino V1",
+   "manufacturer": "Principe",
+   "class": "motorcycle",
+   "speed": 6.9,
+   "acceleration": null,
+   "braking": null,
+   "handling": null,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-motorcycles-ranked-list-by-top-speed",
+    "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/",
+    "https://op.gg/gta6/vehicles"
+   ]
+  },
+  {
+   "id": "nagasaki-carbon-rs",
+   "name": "Nagasaki Carbon RS",
+   "manufacturer": "Nagasaki",
+   "class": "motorcycle",
+   "speed": 6.7,
+   "acceleration": null,
+   "braking": null,
+   "handling": null,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-motorcycles-ranked-list-by-top-speed",
+    "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/",
+    "https://op.gg/gta6/vehicles"
+   ]
+  },
+  {
+   "id": "principe-lectro",
+   "name": "Principe Lectro",
+   "manufacturer": "Principe",
+   "class": "motorcycle",
+   "speed": 6.4,
+   "acceleration": null,
+   "braking": null,
+   "handling": null,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-motorcycles-ranked-list-by-top-speed",
+    "https://op.gg/gta6/vehicles"
+   ]
+  },
+  {
+   "id": "dinka-double-t",
+   "name": "Dinka Double-T",
+   "manufacturer": "Dinka",
+   "class": "motorcycle",
+   "speed": 6.3,
+   "acceleration": null,
+   "braking": null,
+   "handling": null,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-motorcycles-ranked-list-by-top-speed",
+    "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/",
+    "https://op.gg/gta6/vehicles"
+   ]
+  },
+  {
+   "id": "ubermacht-fcr-1000",
+   "name": "Übermacht FCR 1000",
+   "manufacturer": "Übermacht",
+   "class": "motorcycle",
+   "speed": 5.9,
+   "acceleration": null,
+   "braking": null,
+   "handling": null,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the street and register it. Exact spawn spots are not documented yet.",
+    "cs": "Ukradni ho na ulici a zaregistruj. Přesná místa výskytu zatím nejsou zdokumentovaná."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-motorcycles-ranked-list-by-top-speed"
+   ]
+  },
+  {
+   "id": "principe-esskey",
+   "name": "Principe Esskey",
+   "manufacturer": "Principe",
+   "class": "motorcycle",
+   "speed": 5.7,
+   "acceleration": null,
+   "braking": null,
+   "handling": null,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the street and register it. Exact spawn spots are not documented yet.",
+    "cs": "Ukradni ho na ulici a zaregistruj. Přesná místa výskytu zatím nejsou zdokumentovaná."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-motorcycles-ranked-list-by-top-speed",
+    "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/"
+   ]
+  },
+  {
+   "id": "western-sovereign-107",
+   "name": "Western Sovereign 107",
+   "manufacturer": "Western",
+   "class": "motorcycle",
+   "speed": 4.9,
+   "acceleration": null,
+   "braking": null,
+   "handling": null,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-motorcycles-ranked-list-by-top-speed",
+    "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/",
+    "https://op.gg/gta6/vehicles"
+   ]
+  },
+  {
+   "id": "western-cliffhanger-72",
+   "name": "'72 Western Cliffhanger",
+   "manufacturer": "Western",
+   "class": "motorcycle",
+   "speed": 4.9,
+   "acceleration": null,
+   "braking": null,
+   "handling": null,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the street and register it. Exact spawn spots are not documented yet.",
+    "cs": "Ukradni ho na ulici a zaregistruj. Přesná místa výskytu zatím nejsou zdokumentovaná."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-motorcycles-ranked-list-by-top-speed",
+    "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/"
+   ]
+  },
+  {
+   "id": "dinka-enduro",
+   "name": "'72 Dinka Enduro",
+   "manufacturer": "Dinka",
+   "class": "motorcycle",
+   "speed": null,
+   "acceleration": null,
+   "braking": null,
+   "handling": null,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Ultimate Edition bonus, delivered at Jason's safehouse in Chapter 1.",
+    "cs": "Bonus z Ultimate Edition, dostaneš ho u Jasonova safehousu v kapitole 1."
+   },
+   "unique": false,
+   "edition": "ultimate",
+   "status": "reported",
+   "sources": [
+    "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/",
+    "https://op.gg/gta6/vehicles"
+   ]
+  },
+  {
+   "id": "mammoth-dodo",
+   "name": "Mammoth Dodo",
+   "manufacturer": "Mammoth",
+   "class": "plane",
+   "speed": null,
+   "acceleration": null,
+   "braking": null,
+   "handling": null,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Seaplane parked in a small hangar and by the pier at SBW (Sherwin Boatworks) near Mile Zero Air Station in Southwind.",
+    "cs": "Hydroplán stojí v malém hangáru a u mola v SBW (Sherwin Boatworks) poblíž Mile Zero Air Station v Southwindu."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://www.dexerto.com/wikis/gta-6/vehicles/",
+    "https://rankedboost.com/gta/aircraft/",
+    "https://op.gg/gta6/vehicles"
+   ]
+  },
+  {
+   "id": "bottcher-duster",
+   "name": "Bottcher Duster",
+   "manufacturer": "Bottcher",
+   "class": "plane",
+   "speed": null,
+   "acceleration": null,
+   "braking": null,
+   "handling": null,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Biplane at a small airstrip near Boundary Road in Mariana County, reachable after the mission Gone Fishing.",
+    "cs": "Dvouplošník na malém letišti u Boundary Road v Mariana County, dostupný po misi Gone Fishing."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://rankedboost.com/gta/aircraft/",
+    "https://op.gg/gta6/vehicles",
+    "https://www.dexerto.com/wikis/gta-6/vehicles/"
+   ]
+  },
+  {
+   "id": "buckingham-maverick",
+   "name": "Buckingham Maverick",
+   "manufacturer": "Buckingham",
+   "class": "helicopter",
+   "speed": null,
+   "acceleration": null,
+   "braking": null,
+   "handling": null,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Helicopter parked on a pier east of the SBW entrance near Mile Zero Air Station in Southwind.",
+    "cs": "Vrtulník stojí na molu východně od vjezdu do SBW poblíž Mile Zero Air Station v Southwindu."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://www.dexerto.com/wikis/gta-6/vehicles/",
+    "https://rankedboost.com/gta/aircraft/",
+    "https://op.gg/gta6/vehicles"
+   ]
+  },
+  {
+   "id": "nagasaki-sea-sparrow",
+   "name": "Nagasaki Sea Sparrow",
+   "manufacturer": "Nagasaki",
+   "class": "helicopter",
+   "speed": null,
+   "acceleration": null,
+   "braking": null,
+   "handling": null,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Reported to unlock through exploration challenges; the exact trigger is not confirmed.",
+    "cs": "Podle hlášení se odemyká průzkumnými výzvami; přesná podmínka není potvrzená."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://www.dexerto.com/wikis/gta-6/vehicles/",
+    "https://rankedboost.com/gta/aircraft/"
+   ]
+  },
+  {
+   "id": "buckingham-police-maverick",
+   "name": "Buckingham Police Maverick",
+   "manufacturer": "Buckingham",
+   "class": "emergency",
+   "speed": null,
+   "acceleration": null,
+   "braking": null,
+   "handling": null,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://rankedboost.com/gta/aircraft/",
+    "https://op.gg/gta6/vehicles"
+   ]
+  },
+  {
+   "id": "shitzu-squalo",
+   "name": "Shitzu Squalo",
+   "manufacturer": "Shitzu",
+   "class": "boat",
+   "speed": null,
+   "acceleration": null,
+   "braking": null,
+   "handling": null,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Ultimate Edition bonus, moored at the pier in Washington Beach (Chapter 4).",
+    "cs": "Bonus z Ultimate Edition, kotví na molu ve Washington Beach (kapitola 4)."
+   },
+   "unique": false,
+   "edition": "ultimate",
+   "status": "reported",
+   "sources": [
+    "https://rankedboost.com/gta/boats/",
+    "https://op.gg/gta6/vehicles",
+    "https://www.dexerto.com/wikis/gta-6/vehicles/"
+   ]
+  },
+  {
+   "id": "crest-kayak",
+   "name": "Crest Kayak",
+   "manufacturer": "Crest",
+   "class": "boat",
+   "speed": null,
+   "acceleration": null,
+   "braking": null,
+   "handling": null,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Ultimate Edition bonus, delivered at Jason's safehouse in Chapter 1.",
+    "cs": "Bonus z Ultimate Edition, dostaneš ho u Jasonova safehousu v kapitole 1."
+   },
+   "unique": false,
+   "edition": "ultimate",
+   "status": "reported",
+   "sources": [
+    "https://rankedboost.com/gta/boats/",
+    "https://op.gg/gta6/vehicles"
+   ]
+  },
+  {
+   "id": "dinka-marquis",
+   "name": "Dinka Marquis",
+   "manufacturer": "Dinka",
+   "class": "boat",
+   "speed": null,
+   "acceleration": null,
+   "braking": null,
+   "handling": null,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://rankedboost.com/gta/boats/",
+    "https://op.gg/gta6/vehicles"
+   ]
+  },
+  {
+   "id": "airgator-airboat-09",
+   "name": "Airgator Airboat 09",
+   "manufacturer": "Airgator",
+   "class": "boat",
+   "speed": null,
+   "acceleration": null,
+   "braking": null,
+   "handling": null,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://rankedboost.com/gta/boats/",
+    "https://www.dexerto.com/wikis/gta-6/vehicles/"
+   ]
+  },
+  {
+   "id": "speedophile-seashark",
+   "name": "Speedophile Seashark",
+   "manufacturer": "Speedophile",
+   "class": "boat",
+   "speed": null,
+   "acceleration": null,
+   "braking": null,
+   "handling": null,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "note": {
+    "en": "Jet ski; a second-generation model appears in the game.",
+    "cs": "Vodní skútr; ve hře je i model druhé generace."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://rankedboost.com/gta/boats/",
+    "https://www.dexerto.com/wikis/gta-6/vehicles/",
+    "https://op.gg/gta6/vehicles"
+   ]
+  },
+  {
+   "id": "nagasaki-dinghy",
+   "name": "Nagasaki Dinghy",
+   "manufacturer": "Nagasaki",
+   "class": "boat",
+   "speed": null,
+   "acceleration": null,
+   "braking": null,
+   "handling": null,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://rankedboost.com/gta/boats/",
+    "https://op.gg/gta6/vehicles"
+   ]
+  },
+  {
+   "id": "declasse-ambulance",
+   "name": "Declasse Ambulance",
+   "manufacturer": "Declasse",
+   "class": "emergency",
+   "speed": null,
+   "acceleration": null,
+   "braking": null,
+   "handling": null,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://www.dexerto.com/wikis/gta-6/vehicles/"
+   ]
+  },
+  {
+   "id": "hauners-apc",
+   "name": "Hauners APC",
+   "manufacturer": "Hauners",
+   "class": "military",
+   "speed": null,
+   "acceleration": null,
+   "braking": null,
+   "handling": null,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://www.dexerto.com/wikis/gta-6/vehicles/"
+   ]
+  }
+ ]
+}

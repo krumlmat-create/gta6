@@ -1,0 +1,549 @@
+{
+ "updated": "2026-11-28",
+ "sources": [
+  {
+   "title": "Take-Two press release, 20 Nov 2026",
+   "url": "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records"
+  },
+  {
+   "title": "Rockstar Support – Platforms, Editions and Versions",
+   "url": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions?pubDate=20260728"
+  },
+  {
+   "title": "PlayStation Store – Grand Theft Auto VI",
+   "url": "https://www.playstation.com/en-ca/games/grand-theft-auto-vi/"
+  },
+  {
+   "title": "GamerFuzion – GTA 6 review roundup",
+   "url": "https://www.gamerfuzion.com/gta-6-reviews-metacritic-99-opencritic-roundup/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "developer",
+   "status": "confirmed",
+   "label": {
+    "en": "Developer",
+    "cs": "Vývojář"
+   },
+   "value": {
+    "en": "Rockstar Games (Rockstar North is the lead studio cited in press)",
+    "cs": "Rockstar Games (jako hlavní studio uváděné v médiích figuruje Rockstar North)"
+   },
+   "sources": [
+    "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records",
+    "https://www.gamesradar.com/games/grand-theft-auto/how-long-is-gta-6-about-80-hours-according-to-one-rockstar-devs-playthrough/"
+   ]
+  },
+  {
+   "id": "publisher",
+   "status": "confirmed",
+   "label": {
+    "en": "Publisher",
+    "cs": "Vydavatel"
+   },
+   "value": {
+    "en": "Rockstar Games, a label of Take-Two Interactive",
+    "cs": "Rockstar Games, značka společnosti Take-Two Interactive"
+   },
+   "sources": [
+    "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records"
+   ]
+  },
+  {
+   "id": "release-date",
+   "status": "confirmed",
+   "label": {
+    "en": "Release date",
+    "cs": "Datum vydání"
+   },
+   "value": {
+    "en": "19 November 2026 worldwide",
+    "cs": "19. listopadu 2026 celosvětově"
+   },
+   "sources": [
+    "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records",
+    "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available"
+   ]
+  },
+  {
+   "id": "platforms",
+   "status": "confirmed",
+   "label": {
+    "en": "Platforms",
+    "cs": "Platformy"
+   },
+   "value": {
+    "en": "PlayStation 5 (including PS5 Pro) and Xbox Series X|S. No PS4 version; Xbox One players can use cloud streaming.",
+    "cs": "PlayStation 5 (včetně PS5 Pro) a Xbox Series X|S. Verze pro PS4 neexistuje, hráči na Xboxu One mohou hrát přes cloud."
+   },
+   "sources": [
+    "https://www.playstation.com/en-ca/games/grand-theft-auto-vi/",
+    "https://www.videogameschronicle.com/news/rockstar-confirms-gta-6-targets-30-fps-with-ps5-pro-exclusive-ray-tracing/"
+   ]
+  },
+  {
+   "id": "pc-status",
+   "status": "confirmed",
+   "label": {
+    "en": "PC status",
+    "cs": "Stav verze pro PC"
+   },
+   "value": {
+    "en": "Not announced. Rockstar lists only PS5 and Xbox Series X|S; Take-Two has not given a PC date.",
+    "cs": "Neoznámeno. Rockstar uvádí jen PS5 a Xbox Series X|S, Take-Two k PC žádné datum neřekl."
+   },
+   "sources": [
+    "https://allthings.how/gta-6-pc-release-date/",
+    "https://wccftech.com/gta-6-november-19-date-holds-take-two-beats-earnings-zelnick-pc-port/"
+   ]
+  },
+  {
+   "id": "online-status",
+   "status": "confirmed",
+   "label": {
+    "en": "Online status",
+    "cs": "Stav online režimu"
+   },
+   "value": {
+    "en": "No online multiplayer at launch. Rockstar has not announced an online mode or a date; the game is described as a single-player experience.",
+    "cs": "Online multiplayer při vydání chybí. Rockstar online režim ani datum zatím neoznámil, hru označuje za zážitek pro jednoho hráče."
+   },
+   "sources": [
+    "https://www.ggrecon.com/articles/gta-6-single-player-no-online-at-launch/",
+    "https://www.playstation.com/en-ca/games/grand-theft-auto-vi/"
+   ]
+  },
+  {
+   "id": "engine",
+   "status": "reported",
+   "label": {
+    "en": "Engine",
+    "cs": "Engine"
+   },
+   "value": {
+    "en": "Not officially confirmed",
+    "cs": "Oficiálně nepotvrzeno"
+   },
+   "sources": []
+  },
+  {
+   "id": "performance",
+   "status": "reported",
+   "label": {
+    "en": "Performance",
+    "cs": "Výkon"
+   },
+   "value": {
+    "en": "Targets 30 fps on all consoles; no performance mode. PS5 Pro adds ray-traced shadows and PSSR.",
+    "cs": "Cíl je 30 fps na všech konzolích, režim výkonu není. PS5 Pro přidává ray-tracované stíny a PSSR."
+   },
+   "sources": [
+    "https://www.videogameschronicle.com/news/rockstar-confirms-gta-6-targets-30-fps-with-ps5-pro-exclusive-ray-tracing/"
+   ]
+  },
+  {
+   "id": "price",
+   "status": "confirmed",
+   "label": {
+    "en": "Price (Standard / Ultimate)",
+    "cs": "Cena (Standard / Ultimate)"
+   },
+   "value": {
+    "en": "USD 79.99 / 99.99, EUR 79.99 / 99.99, GBP 69.99 / 89.99",
+    "cs": "79,99 / 99,99 USD, 79,99 / 99,99 EUR, 69,99 / 89,99 GBP"
+   },
+   "sources": [
+    "https://beebom.com/gta-6-global-prices-list/",
+    "https://pcgamer.com/games/grand-theft-auto/gta-6-pre-order-editions-standard-ultimate/",
+    "https://guru3d.com/story/rockstar-opens-gta-vi-preorders-standard-edition-priced-at-in-europe/"
+   ]
+  },
+  {
+   "id": "file-size",
+   "status": "confirmed",
+   "label": {
+    "en": "File size",
+    "cs": "Velikost"
+   },
+   "value": {
+    "en": "About 210 GB on PS5, PS5 Pro and Xbox Series X|S; Rockstar lists up to 212 GB of free space on PS5. Early patches add roughly 0.6 to 2 GB.",
+    "cs": "Asi 210 GB na PS5, PS5 Pro i Xbox Series X|S; Rockstar u PS5 uvádí až 212 GB volného místa. Rané patche přidávají zhruba 0,6 až 2 GB."
+   },
+   "sources": [
+    "https://outof.games/realms/gta/guides/639-gta-6-could-take-over-half-your-xbox-series-s-storage-full-file-sizes-by-console/",
+    "https://www.ofzenandcomputing.com/gta-6-download-size-revealed-to-be-210-gb-on-ps5/"
+   ]
+  },
+  {
+   "id": "age-ratings",
+   "status": "confirmed",
+   "label": {
+    "en": "Age ratings",
+    "cs": "Věkové hodnocení"
+   },
+   "value": {
+    "en": "ESRB: M (Mature 17+). PEGI: 18.",
+    "cs": "ESRB: M (Mature 17+). PEGI: 18."
+   },
+   "sources": [
+    "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records",
+    "https://www.playstation.com/en-ca/games/grand-theft-auto-vi/",
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-has-detailed-decapitation-and-cocaine-can-be-snorted-directly-from-your-hand-says-uk-ratings-board/"
+   ]
+  },
+  {
+   "id": "languages",
+   "status": "confirmed",
+   "label": {
+    "en": "Languages (text)",
+    "cs": "Jazyky (text)"
+   },
+   "value": {
+    "en": "13 languages: English, French, Italian, German, Russian, Japanese, Polish, Korean, Simplified and Traditional Chinese, Spanish (Mexico), Spanish (Spain), Portuguese (Brazil).",
+    "cs": "13 jazyků: angličtina, francouzština, italština, němčina, ruština, japonština, polština, korejština, zjednodušená a tradiční čínština, španělština (Mexiko), španělština (Španělsko) a portugalština (Brazílie)."
+   },
+   "sources": [
+    "https://www.gtaboom.com/gta-6-is-getting-13-languages-at-launch-5ced",
+    "https://timesaver.gg/blog/gta-6-languages"
+   ]
+  },
+  {
+   "id": "czech-language",
+   "status": "confirmed",
+   "label": {
+    "en": "Czech available?",
+    "cs": "Je dostupná čeština?"
+   },
+   "value": {
+    "en": "No. Czech is not among the 13 supported languages, so there are no Czech subtitles or menus.",
+    "cs": "Ne. Čeština mezi 13 podporovanými jazyky není, takže hra nemá české titulky ani menu."
+   },
+   "sources": [
+    "https://www.gtaboom.com/gta-6-is-getting-13-languages-at-launch-5ced",
+    "https://timesaver.gg/blog/gta-6-languages"
+   ]
+  },
+  {
+   "id": "voice-language",
+   "status": "reported",
+   "label": {
+    "en": "Voice acting",
+    "cs": "Dabing"
+   },
+   "value": {
+    "en": "English only, according to one report.",
+    "cs": "Podle jednoho zdroje jen anglicky."
+   },
+   "sources": [
+    "https://timesaver.gg/blog/gta-6-languages"
+   ]
+  },
+  {
+   "id": "review-scores",
+   "status": "confirmed",
+   "label": {
+    "en": "Review scores",
+    "cs": "Hodnocení kritiků"
+   },
+   "value": {
+    "en": "Metacritic 99 (tied with Ocarina of Time as the highest on the site); OpenCritic top critic average 99.",
+    "cs": "Metacritic 99 (shodně s Ocarina of Time nejvyšší na webu); OpenCritic průměr špičkových kritiků 99."
+   },
+   "sources": [
+    "https://www.dexerto.com/gta/gta-6-is-the-joint-best-reviewed-game-of-the-all-time-3429300/",
+    "https://www.gamerfuzion.com/gta-6-reviews-metacritic-99-opencritic-roundup/",
+    "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records"
+   ]
+  },
+  {
+   "id": "sales-day-one",
+   "status": "confirmed",
+   "label": {
+    "en": "Day-one sales",
+    "cs": "Prodeje první den"
+   },
+   "value": {
+    "en": "About $3.79 billion in retail sales through 19 November (Take-Two estimate), the largest entertainment launch on record per the company.",
+    "cs": "Asi 3,79 miliardy dolarů v maloobchodních tržbách do konce 19. listopadu (odhad Take-Two), podle firmy největší start zábavního produktu v historii."
+   },
+   "sources": [
+    "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records"
+   ]
+  },
+  {
+   "id": "sales-preorders",
+   "status": "confirmed",
+   "label": {
+    "en": "Units sold before release",
+    "cs": "Prodáno před vydáním"
+   },
+   "value": {
+    "en": "32.5 million units (Take-Two).",
+    "cs": "32,5 milionu kusů (Take-Two)."
+   },
+   "sources": [
+    "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records"
+   ]
+  },
+  {
+   "id": "sales-first-week",
+   "status": "reported",
+   "label": {
+    "en": "First-week estimate",
+    "cs": "Odhad za první týden"
+   },
+   "value": {
+    "en": "About 53 million copies and $4.7 billion, an Alinea Analytics estimate that Take-Two has not confirmed.",
+    "cs": "Zhruba 53 milionů kopií a 4,7 miliardy dolarů; jde o odhad Alinea Analytics, který Take-Two nepotvrdil."
+   },
+   "sources": [
+    "https://maketecheasier.com/alinea-analytics-gta-6-53-million-first-week/"
+   ]
+  },
+  {
+   "id": "protagonists",
+   "status": "confirmed",
+   "label": {
+    "en": "Protagonists",
+    "cs": "Hlavní postavy"
+   },
+   "value": {
+    "en": "Jason Duval (Dylan Rourke) and Lucia Caminos (Manni L. Perez). You can switch between them with the D-pad.",
+    "cs": "Jason Duval (Dylan Rourke) a Lucia Caminos (Manni L. Perez). Mezi nimi se přepíná křížkem na ovladači."
+   },
+   "sources": [
+    "https://www.gtabase.com/gta-6/characters",
+    "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records"
+   ]
+  },
+  {
+   "id": "setting",
+   "status": "confirmed",
+   "label": {
+    "en": "Setting",
+    "cs": "Prostředí"
+   },
+   "value": {
+    "en": "Vice City and the state of Leonida, a fictional take on Florida.",
+    "cs": "Vice City a stát Leonida, fiktivní obdoba Floridy."
+   },
+   "sources": [
+    "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records",
+    "https://www.gtabase.com/gta-6/characters"
+   ]
+  },
+  {
+   "id": "story-structure",
+   "status": "confirmed",
+   "label": {
+    "en": "Story structure",
+    "cs": "Struktura příběhu"
+   },
+   "value": {
+    "en": "Five chapters and 91 required missions, according to guide sites.",
+    "cs": "Pět kapitol a 91 povinných misí podle návodových webů."
+   },
+   "sources": [
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/",
+    "https://www.g2a.com/news/gta-6-news/gta-6-mission-and-chapter-list/"
+   ]
+  },
+  {
+   "id": "length",
+   "status": "reported",
+   "label": {
+    "en": "Length",
+    "cs": "Délka hry"
+   },
+   "value": {
+    "en": "About 80 hours for a Rockstar North co-studio head's playthrough of the story plus some optional goals.",
+    "cs": "Zhruba 80 hodin při průchodu příběhem a některými volitelnými cíli, který odehrál spoluředitel studia Rockstar North."
+   },
+   "sources": [
+    "https://www.gamesradar.com/games/grand-theft-auto/how-long-is-gta-6-about-80-hours-according-to-one-rockstar-devs-playthrough/"
+   ]
+  },
+  {
+   "id": "trophies",
+   "status": "confirmed",
+   "label": {
+    "en": "Trophies",
+    "cs": "Trofeje"
+   },
+   "value": {
+    "en": "55 trophies including one Platinum; none require online play.",
+    "cs": "55 trofejí včetně jedné platinové; žádná nevyžaduje online hraní."
+   },
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "series-sales",
+   "status": "confirmed",
+   "label": {
+    "en": "Series sales to date",
+    "cs": "Prodeje série"
+   },
+   "value": {
+    "en": "GTA V: nearly 235 million units; the whole series: nearly 480 million (Take-Two, 20 Nov 2026).",
+    "cs": "GTA V: téměř 235 milionů kusů; celá série: téměř 480 milionů (Take-Two, 20. 11. 2026)."
+   },
+   "sources": [
+    "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records"
+   ]
+  }
+ ],
+ "editions": [
+  {
+   "id": "standard",
+   "name": "Standard Edition",
+   "price": {
+    "usd": 79.99,
+    "eur": 79.99,
+    "gbp": 69.99
+   },
+   "contents": {
+    "en": [
+     "Base game (single-player)",
+     "Vintage Vice City Pack (digital pre-orders and purchases before 20 November 2026)",
+     "One month of GTA+ (digital pre-orders and purchases before 20 November 2026)"
+    ],
+    "cs": [
+     "Základní hra (pro jednoho hráče)",
+     "Vintage Vice City Pack (digitální předobjednávky a nákupy před 20. listopadem 2026)",
+     "Jeden měsíc GTA+ (digitální předobjednávky a nákupy před 20. listopadem 2026)"
+    ]
+   },
+   "status": "confirmed",
+   "sources": [
+    "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions?pubDate=20260728",
+    "https://beebom.com/gta-6-global-prices-list/",
+    "https://www.playstation.com/en-ca/games/grand-theft-auto-vi/"
+   ]
+  },
+  {
+   "id": "ultimate",
+   "name": "Ultimate Edition",
+   "price": {
+    "usd": 99.99,
+    "eur": 99.99,
+    "gbp": 89.99
+   },
+   "contents": {
+    "en": [
+     "Everything in Standard Edition",
+     "Ultimate Edition Upgrade",
+     "'95 Grotti Cheetah",
+     "Hawk & Little Morgan Revolvers",
+     "Personalized Weapon Variants",
+     "Vice City Style",
+     "Jason's Safehouse Vehicles",
+     "Ganado Retro Build",
+     "Rideout Customs Mod Shop",
+     "Sara's Unisex Salon",
+     "Shitzu Squalo",
+     "Stock 305 Clothing Store",
+     "'67 Vapid Dominator Buggy",
+     "Electric Fang Tattoo Parlor",
+     "One-Eyed Willie's Mod Shop",
+     "Goodtime Gear",
+     "PTT Youngin$ Compound",
+     "Classic Car Collection",
+     "Vintage Vice City Pack and one month of GTA+ (same pre-order window)"
+    ],
+    "cs": [
+     "Vše ze Standard Edition",
+     "Upgrade na Ultimate Edition",
+     "'95 Grotti Cheetah",
+     "Hawk & Little Morgan Revolvers",
+     "Personalized Weapon Variants",
+     "Vice City Style",
+     "Jason's Safehouse Vehicles",
+     "Ganado Retro Build",
+     "Rideout Customs Mod Shop",
+     "Sara's Unisex Salon",
+     "Shitzu Squalo",
+     "Stock 305 Clothing Store",
+     "'67 Vapid Dominator Buggy",
+     "Electric Fang Tattoo Parlor",
+     "One-Eyed Willie's Mod Shop",
+     "Goodtime Gear",
+     "PTT Youngin$ Compound",
+     "Classic Car Collection",
+     "Vintage Vice City Pack a měsíc GTA+ (stejné období předobjednávek)"
+    ]
+   },
+   "status": "confirmed",
+   "sources": [
+    "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions?pubDate=20260728",
+    "https://beebom.com/gta-6-global-prices-list/",
+    "https://pcgamer.com/games/grand-theft-auto/gta-6-pre-order-editions-standard-ultimate/"
+   ]
+  },
+  {
+   "id": "ultimate-upgrade",
+   "name": "Ultimate Edition Upgrade",
+   "price": {
+    "usd": 20,
+    "eur": 20,
+    "gbp": 20
+   },
+   "contents": {
+    "en": [
+     "Upgrades a Standard Edition to Ultimate, sold digitally through the PlayStation and Microsoft stores after the Standard code is redeemed",
+     "Physical copies are Standard only, so the upgrade has to be bought digitally"
+    ],
+    "cs": [
+     "Povýší Standard Edition na Ultimate; prodává se digitálně v obchodech PlayStation a Microsoft po uplatnění kódu Standard Edition",
+     "Fyzické kopie existují jen ve verzi Standard, upgrade se tedy kupuje digitálně"
+    ]
+   },
+   "status": "confirmed",
+   "sources": [
+    "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions?pubDate=20260728",
+    "https://pcgamer.com/games/grand-theft-auto/gta-6-pre-order-editions-standard-ultimate/",
+    "https://guru3d.com/story/rockstar-opens-gta-vi-preorders-standard-edition-priced-at-in-europe/"
+   ]
+  }
+ ],
+ "ratings": [
+  {
+   "source": "Metacritic (PS5, out of 100)",
+   "score": 99,
+   "url": "https://www.metacritic.com/game/grand-theft-auto-vi/"
+  },
+  {
+   "source": "OpenCritic (top critic average, out of 100)",
+   "score": 99,
+   "url": "https://opencritic.com/game/15398/grand-theft-auto-vi"
+  },
+  {
+   "source": "IGN (out of 10)",
+   "score": 10,
+   "url": "https://www.ign.com/articles/grand-theft-auto-vi-review"
+  },
+  {
+   "source": "Push Square (out of 10)",
+   "score": 10,
+   "url": "https://www.pushsquare.com/reviews/ps5/grand-theft-auto-6"
+  },
+  {
+   "source": "VGC (out of 5)",
+   "score": 5,
+   "url": "https://www.videogameschronicle.com/review/grand-theft-auto-6/"
+  },
+  {
+   "source": "GamesRadar+ (out of 5)",
+   "score": 5,
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-review/"
+  },
+  {
+   "source": "TheSixthAxis (out of 10)",
+   "score": 9,
+   "url": "https://www.thesixthaxis.com/2026/11/18/grand-theft-auto-6-review/"
+  }
+ ]
+}

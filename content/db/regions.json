@@ -1,0 +1,980 @@
+{
+  "updated": "2026-11-28",
+  "sources": [
+    {
+      "title": "Beebom – All GTA 6 Locations in Leonida",
+      "url": "https://beebom.com/gta-6-locations/"
+    },
+    {
+      "title": "SVG – GTA 6 Map Guide",
+      "url": "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+    },
+    {
+      "title": "PC Gamer – Charting the GTA 6 map",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta6-map"
+    },
+    {
+      "title": "GamesRadar – Every GTA 6 location",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-locations"
+    },
+    {
+      "title": "PlayDay – GTA 6 all locations",
+      "url": "https://playday.one/2026/11/16/gta-6-all-locations-leonida-guide/"
+    }
+  ],
+  "items": [
+    {
+      "id": "leonida-keys",
+      "name": "Leonida Keys",
+      "type": "island",
+      "parent": null,
+      "desc": {
+        "en": "The island chain at the southern tip of the map, where the game begins in Key Lento. Guides disagree on structure: SVG and PC Gamer treat the Keys as their own region, while Beebom lists Key Lento and the nearby keys under Mariana County.",
+        "cs": "Řetěz ostrovů na jižním cípu mapy, kde hra začíná v Key Lento. Zdroje se liší: SVG a PC Gamer berou Keys jako samostatnou oblast, Beebom řadí Key Lento a okolní ostrovy pod Mariana County."
+      },
+      "highlights": [
+        {
+          "en": "Boat parties, dive bars and Kenton's treasure dives",
+          "cs": "Lodní párty, bary a Kentonovy potápěčské zakázky"
+        },
+        {
+          "en": "Mile Zero Air Station on Goose Key",
+          "cs": "Mile Zero Air Station na Goose Key"
+        }
+      ],
+      "palette": "teal",
+      "status": "confirmed",
+      "sources": [
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta6-map",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-locations",
+        "https://beebom.com/gta-6-locations/"
+      ]
+    },
+    {
+      "id": "key-lento",
+      "name": "Key Lento",
+      "type": "city",
+      "parent": "leonida-keys",
+      "desc": {
+        "en": "Jason's starting area, built around one main highway of shops, bars and houses. Brian's marina and Coastal Auto Care are here.",
+        "cs": "Jasonova startovní oblast kolem jedné hlavní silnice s obchody, bary a domy. Najdete tu Brianovu marinu i Coastal Auto Care."
+      },
+      "highlights": [
+        {
+          "en": "First Ammu-Nation, with parachutes at the back",
+          "cs": "První Ammu-Nation, parašuty vzadu"
+        },
+        {
+          "en": "Free roam opens after Gone Fishing",
+          "cs": "Volný pohyb se otevře po misi Gone Fishing"
+        }
+      ],
+      "palette": "teal",
+      "status": "confirmed",
+      "sources": [
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://beebom.com/gta-6-locations/",
+        "https://gtabase.com/gta-6/characters"
+      ]
+    },
+    {
+      "id": "goose-key",
+      "name": "Goose Key",
+      "type": "island",
+      "parent": "leonida-keys",
+      "desc": {
+        "en": "Hosts the military base in the south-west corner of the map. Sources disagree on the wanted level on entry: four stars (SVG) or up to six stars (Beebom).",
+        "cs": "Na ostrově stojí vojenská základna v jihozápadním rohu mapy. Zdroje se liší v hledanosti při vstupu: čtyři hvězdy (SVG), nebo až šest (Beebom)."
+      },
+      "highlights": [
+        {
+          "en": "Mile Zero Air Station: tanks, jets, helicopters",
+          "cs": "Mile Zero Air Station: tanky, stíhačky, vrtulníky"
+        }
+      ],
+      "palette": "teal",
+      "status": "reported",
+      "sources": [
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://beebom.com/gta-6-locations/"
+      ]
+    },
+    {
+      "id": "permit-keys",
+      "name": "Permit Keys and outer keys",
+      "type": "island",
+      "parent": "leonida-keys",
+      "desc": {
+        "en": "Small, scenic keys with little on land. Underwater treasure sites are spread across the outer keys.",
+        "cs": "Malé malebné ostrovy s minimem věcí na souši. Podvodní poklady jsou rozeseté po vnějších ostrovech."
+      },
+      "highlights": [
+        {
+          "en": "Treasure diving sites",
+          "cs": "Místa s potopenými poklady"
+        }
+      ],
+      "palette": "teal",
+      "status": "reported",
+      "sources": [
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://beebom.com/gta-6-locations/"
+      ]
+    },
+    {
+      "id": "mariana-county",
+      "name": "Mariana County",
+      "type": "county",
+      "parent": null,
+      "desc": {
+        "en": "The southern mainland county, covering swamps and country towns. Sources overlap with the Keys, and Capri and Hamlet are placed differently from guide to guide.",
+        "cs": "Jižní pevninský okres s bažinami a venkovskými městečky. Zdroje se překrývají s Keys a Capri i Hamlet řadí různě."
+      },
+      "highlights": [
+        {
+          "en": "Grassrivers airboat country",
+          "cs": "Grassrivers a airboaty"
+        },
+        {
+          "en": "Boone Speedway races",
+          "cs": "Závody na Boone Speedway"
+        }
+      ],
+      "palette": "green",
+      "status": "confirmed",
+      "sources": [
+        "https://beebom.com/gta-6-locations/",
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta6-map"
+      ]
+    },
+    {
+      "id": "grassrivers",
+      "name": "Grassrivers",
+      "type": "wilderness",
+      "parent": "mariana-county",
+      "desc": {
+        "en": "A swamp modelled on the Everglades, with stilt houses, mangroves, airboats and alligators. Kingfishers run their operations here.",
+        "cs": "Bažina podle vzoru Everglades s domy na kůlech, mangrovy, airboaty a aligátory. Operují tu Kingfishers."
+      },
+      "highlights": [
+        {
+          "en": "Alligators and airboats",
+          "cs": "Aligátoři a airboaty"
+        },
+        {
+          "en": "Kingfishers hideouts",
+          "cs": "Úkryty Kingfishers"
+        }
+      ],
+      "palette": "green",
+      "status": "confirmed",
+      "sources": [
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-locations",
+        "https://playday.one/2026/11/16/gta-6-all-locations-leonida-guide/",
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta6-map"
+      ]
+    },
+    {
+      "id": "watson-bay",
+      "name": "Watson Bay",
+      "type": "city",
+      "parent": "mariana-county",
+      "desc": {
+        "en": "A Louisiana-flavored town on the Pelican River with clothing stores, and the home turf of La Polilla Negra. Paradise Garage is here.",
+        "cs": "Městečko s louisianskou atmosférou u Pelican River, s obchody s oblečením a základnou La Polilla Negra. Je tu Paradise Garage."
+      },
+      "highlights": [
+        {
+          "en": "Paradise Garage (Ultimate Edition)",
+          "cs": "Paradise Garage (Ultimate Edition)"
+        }
+      ],
+      "palette": "green",
+      "status": "confirmed",
+      "sources": [
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://beebom.com/gta-6-locations/",
+        "https://playday.one/2026/11/18/all-the-gangs-and-criminals-in-gta-6/"
+      ]
+    },
+    {
+      "id": "capri",
+      "name": "Capri",
+      "type": "city",
+      "parent": "mariana-county",
+      "desc": {
+        "en": "A wealthy town on the western edge of the map, known for high-end cars, shops and robbery targets. PC Gamer's list files it under Kelly County, but PowerPyx, SVG and Beebom place it in Mariana.",
+        "cs": "Bohaté městečko na západním okraji mapy, známé luxusními auty, obchody a loupežemi. V PC Gameru je v Kelly County, ale PowerPyx, SVG a Beebom ho řadí do Mariana."
+      },
+      "highlights": [
+        {
+          "en": "Ammu-Nation Woodhatch",
+          "cs": "Ammu-Nation Woodhatch"
+        },
+        {
+          "en": "Robbery targets",
+          "cs": "Cíle loupeží"
+        }
+      ],
+      "palette": "green",
+      "status": "reported",
+      "sources": [
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://beebom.com/gta-6-locations/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta6-map"
+      ]
+    },
+    {
+      "id": "belpoint",
+      "name": "Belpoint",
+      "type": "island",
+      "parent": "mariana-county",
+      "desc": {
+        "en": "A small island near Capri. Several Cocaine Flamingos are clustered on its southeast side.",
+        "cs": "Malý ostrov u Capri. Na jeho jihovýchodě je pohromadě několik Cocaine Flamingos."
+      },
+      "highlights": [
+        {
+          "en": "Flamingo hunting start",
+          "cs": "Dobré místo pro start sběru plameňáků"
+        }
+      ],
+      "palette": "green",
+      "status": "reported",
+      "sources": [
+        "https://beebom.com/gta-6-locations/",
+        "https://www.powerpyx.com/?p=373486"
+      ]
+    },
+    {
+      "id": "hamlet",
+      "name": "Hamlet",
+      "type": "city",
+      "parent": "mariana-county",
+      "desc": {
+        "en": "M7's turf and not a safe place to wander. Guides disagree on its county: SVG and PowerPyx say Mariana, Beebom lists it under Vice-Dale.",
+        "cs": "Území gangu M7, kde není radno se potulovat. Zdroje se rozcházejí v okrese: SVG a PowerPyx uvádějí Mariana, Beebom Vice-Dale."
+      },
+      "highlights": [
+        {
+          "en": "Ammu-Nation Big Shots",
+          "cs": "Ammu-Nation Big Shots"
+        },
+        {
+          "en": "Bigfoot sighting south of town",
+          "cs": "Setkání s bigfootem jižně od města"
+        }
+      ],
+      "palette": "green",
+      "status": "reported",
+      "sources": [
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://beebom.com/gta-6-locations/",
+        "https://playday.one/2026/11/18/all-the-gangs-and-criminals-in-gta-6/"
+      ]
+    },
+    {
+      "id": "cottonmouth-lake",
+      "name": "Cottonmouth Lake",
+      "type": "wilderness",
+      "parent": "mariana-county",
+      "desc": {
+        "en": "The starting point of Kirk's Mister Mangrove questline. Spelled \"Cottomouth\" on some sites.",
+        "cs": "Výchozí bod Kirkovy linie o Mister Mangrove. Některé weby píší \"Cottomouth\"."
+      },
+      "highlights": [
+        {
+          "en": "Kirk's hunt",
+          "cs": "Kirkův lov"
+        }
+      ],
+      "palette": "green",
+      "status": "reported",
+      "sources": [
+        "https://beebom.com/gta-6-locations/",
+        "https://www.powerpyx.com/gta-6-help-kirk-find-mr-mangrove/"
+      ]
+    },
+    {
+      "id": "vice-dale-county",
+      "name": "Vice-Dale County",
+      "type": "county",
+      "parent": null,
+      "desc": {
+        "en": "The south-eastern county around Vice City, the densest part of the map and home to most heists, races and gang operations.",
+        "cs": "Jihovýchodní okres kolem Vice City, nejhustší část mapy a místo většiny loupeží, závodů a gangových operací."
+      },
+      "highlights": [
+        {
+          "en": "Vice City and its beaches",
+          "cs": "Vice City a jeho pláže"
+        },
+        {
+          "en": "10 of the 19 Pay 'n' Sprays",
+          "cs": "10 z 19 Pay 'n' Spray"
+        }
+      ],
+      "palette": "pink",
+      "status": "confirmed",
+      "sources": [
+        "https://beebom.com/gta-6-locations/",
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta6-map"
+      ]
+    },
+    {
+      "id": "vice-city",
+      "name": "Vice City",
+      "type": "city",
+      "parent": "vice-dale-county",
+      "desc": {
+        "en": "The Miami-inspired hub of skyscrapers, nightlife and neon, with suspended freeways and tight streets that help you shake the police.",
+        "cs": "Městské centrum inspirované Miami: mrakodrapy, noční život, neon a visuté dálnice s úzkými ulicemi, v nichž se snadno ztratí policie."
+      },
+      "highlights": [
+        {
+          "en": "VC Port, the cruise capital",
+          "cs": "VC Port, kapitál výletních lodí"
+        },
+        {
+          "en": "Gang hideouts, drone trials, street races",
+          "cs": "Gangové úkryty, Drone Trials, pouliční závody"
+        }
+      ],
+      "palette": "pink",
+      "status": "confirmed",
+      "sources": [
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-locations",
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://beebom.com/gta-6-locations/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta6-map"
+      ]
+    },
+    {
+      "id": "downtown",
+      "name": "Downtown",
+      "type": "district",
+      "parent": "vice-city",
+      "desc": {
+        "en": "The skyscraper core of Vice City, with NINE1NINE nightclub and a Pay 'n' Spray.",
+        "cs": "Mrakodrapové jádro Vice City s klubem NINE1NINE a Pay 'n' Spray."
+      },
+      "highlights": [
+        {
+          "en": "NINE1NINE",
+          "cs": "NINE1NINE"
+        }
+      ],
+      "palette": "pink",
+      "status": "reported",
+      "sources": [
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://beebom.com/gta-6-locations/"
+      ]
+    },
+    {
+      "id": "little-cuba",
+      "name": "Little Cuba",
+      "type": "district",
+      "parent": "vice-city",
+      "desc": {
+        "en": "A compact, busy neighbourhood and home turf of the Guardia Brothers.",
+        "cs": "Hustá, rušná čtvrť a domov The Guardia Brothers."
+      },
+      "highlights": [
+        {
+          "en": "Guardia Brothers hideouts",
+          "cs": "Úkryty Guardia Brothers"
+        }
+      ],
+      "palette": "pink",
+      "status": "confirmed",
+      "sources": [
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-locations",
+        "https://www.gtabase.com/gta-6/gangs/",
+        "https://playday.one/2026/11/18/all-the-gangs-and-criminals-in-gta-6/"
+      ]
+    },
+    {
+      "id": "la-perle",
+      "name": "La Perle",
+      "type": "district",
+      "parent": "vice-city",
+      "desc": {
+        "en": "The Haitian-inspired northern district where San4San is based.",
+        "cs": "Čtvrť inspirovaná haitskou komunitou na severu města, kde sídlí San4San."
+      },
+      "highlights": [
+        {
+          "en": "San4San hideouts",
+          "cs": "Úkryty San4San"
+        }
+      ],
+      "palette": "pink",
+      "status": "confirmed",
+      "sources": [
+        "https://www.gtabase.com/gta-6/gangs/",
+        "https://playday.one/2026/11/18/all-the-gangs-and-criminals-in-gta-6/",
+        "https://thegameswiki.com/gta6/wiki/gangs-and-factions"
+      ]
+    },
+    {
+      "id": "stockyard",
+      "name": "Stockyard",
+      "type": "district",
+      "parent": "vice-city",
+      "desc": {
+        "en": "A district known for car meets and some Ultimate Edition shops. Raul's crew and San4San also operate here.",
+        "cs": "Čtvrť známá srazy aut a obchody z Ultimate Edition. Působí tu i Raulova parta a San4San."
+      },
+      "highlights": [
+        {
+          "en": "Car meets",
+          "cs": "Srazy aut"
+        },
+        {
+          "en": "Stock 305 and Electric Fang",
+          "cs": "Stock 305 a Electric Fang"
+        }
+      ],
+      "palette": "pink",
+      "status": "reported",
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/gangs-and-factions",
+        "https://beebom.com/gta-6-locations/",
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+      ]
+    },
+    {
+      "id": "southside",
+      "name": "Southside",
+      "type": "district",
+      "parent": "vice-city",
+      "desc": {
+        "en": "PTT Youngin$ territory in the middle-west of the city.",
+        "cs": "Území PTT Youngin$ ve středozápadní části města."
+      },
+      "highlights": [
+        {
+          "en": "PTT Youngin$ compound",
+          "cs": "Areál PTT Youngin$"
+        }
+      ],
+      "palette": "pink",
+      "status": "confirmed",
+      "sources": [
+        "https://www.gtabase.com/gta-6/gangs/",
+        "https://playday.one/2026/11/18/all-the-gangs-and-criminals-in-gta-6/"
+      ]
+    },
+    {
+      "id": "crosstown",
+      "name": "Crosstown",
+      "type": "district",
+      "parent": "vice-city",
+      "desc": {
+        "en": "Residential and commercial district where Boobie Ike's empire is based, according to one wiki.",
+        "cs": "Obytná a obchodní čtvrť, kde podle jedné wiki sídlí impérium Boobieho Ikea."
+      },
+      "highlights": [
+        {
+          "en": "Boobie Ike's businesses",
+          "cs": "Podniky Boobieho Ikea"
+        }
+      ],
+      "palette": "pink",
+      "status": "reported",
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/gangs-and-factions",
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+      ]
+    },
+    {
+      "id": "ocean-beach",
+      "name": "Ocean Beach",
+      "type": "district",
+      "parent": "vice-dale-county",
+      "desc": {
+        "en": "A Vice Beach district of white sand and pastel art deco hotels. Some guides group the beaches with Vice City, others list Vice Beach as a separate area of Vice-Dale County.",
+        "cs": "Pláž ve Vice Beach s bílým pískem a pastelovými art deco hotely. Některé příručky řadí pláže k Vice City, jiné uvádějí Vice Beach jako samostatnou část Vice-Dale County."
+      },
+      "highlights": [
+        {
+          "en": "Free safehouse",
+          "cs": "Safehouse zdarma"
+        },
+        {
+          "en": "Ammu-Nation Prestige Firearms",
+          "cs": "Ammu-Nation Prestige Firearms"
+        }
+      ],
+      "palette": "pink",
+      "status": "confirmed",
+      "sources": [
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-locations",
+        "https://beebom.com/gta-6-locations/",
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+      ]
+    },
+    {
+      "id": "washington-beach",
+      "name": "Washington Beach",
+      "type": "district",
+      "parent": "vice-dale-county",
+      "desc": {
+        "en": "A beach district with its own downtown, hotels and gyms, and a pier for the Ultimate Edition boat.",
+        "cs": "Plážová čtvrť s vlastním centrem, hotely a posilovnami a molem pro člun z Ultimate Edition."
+      },
+      "highlights": [
+        {
+          "en": "Beachfront tourism",
+          "cs": "Turistický ruch na pláži"
+        }
+      ],
+      "palette": "pink",
+      "status": "reported",
+      "sources": [
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://beebom.com/gta-6-locations/"
+      ]
+    },
+    {
+      "id": "rialto-islands",
+      "name": "Rialto Islands",
+      "type": "island",
+      "parent": "vice-dale-county",
+      "desc": {
+        "en": "Wealthy islands (Starfish, Vespucci, Dalton and Leaf Links) full of luxury homes and cars.",
+        "cs": "Bohaté ostrovy (Starfish, Vespucci, Dalton a Leaf Links) plné luxusních vil a aut."
+      },
+      "highlights": [
+        {
+          "en": "Luxury homes and cars",
+          "cs": "Luxusní vily a auta"
+        }
+      ],
+      "palette": "pink",
+      "status": "confirmed",
+      "sources": [
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://beebom.com/gta-6-locations/"
+      ]
+    },
+    {
+      "id": "kelly-county",
+      "name": "Kelly County",
+      "type": "county",
+      "parent": null,
+      "desc": {
+        "en": "The western county of backwoods towns, a sugar refinery and motorsport. Source disagreement: Ambrosia is placed in Kelly County by Beebom and SVG, but PC Gamer puts it under Leonard County, and GTABase names an \"Ambrosia County\".",
+        "cs": "Západní okres zaostalých městeček, cukrovaru a motorsportu. Zdroje se rozcházejí: Ambrosii řadí do Kelly County Beebom a SVG, PC Gamer ji dává pod Leonard County a GTABase uvádí \"Ambrosia County\"."
+      },
+      "highlights": [
+        {
+          "en": "Gellhorn Raceway and Thrillbilly Mud Club",
+          "cs": "Gellhorn Raceway a Thrillbilly Mud Club"
+        },
+        {
+          "en": "UFO sightings near Starlet Motel",
+          "cs": "UFO u Starlet Motelu"
+        }
+      ],
+      "palette": "orange",
+      "status": "confirmed",
+      "sources": [
+        "https://beebom.com/gta-6-locations/",
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta6-map",
+        "https://www.gtabase.com/gta-6/gangs/"
+      ]
+    },
+    {
+      "id": "port-gellhorn",
+      "name": "Port Gellhorn",
+      "type": "city",
+      "parent": "kelly-county",
+      "desc": {
+        "en": "A run-down former holiday town on Leonida's \"forgotten coast\", with cheap motels, closed attractions and a growing drug trade.",
+        "cs": "Zchátralé bývalé prázdninové městečko na \"zapomenutém pobřeží\" Leonidy s levnými motely, zavřenými atrakcemi a rostoucím obchodem s drogami."
+      },
+      "highlights": [
+        {
+          "en": "Delights cabaret",
+          "cs": "Delights Cabaret"
+        },
+        {
+          "en": "Starlet Motel",
+          "cs": "Starlet Motel"
+        }
+      ],
+      "palette": "orange",
+      "status": "confirmed",
+      "sources": [
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-locations",
+        "https://playday.one/2026/11/16/gta-6-all-locations-leonida-guide/",
+        "https://beebom.com/gta-6-locations/",
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+      ]
+    },
+    {
+      "id": "ambrosia",
+      "name": "Ambrosia",
+      "type": "city",
+      "parent": "kelly-county",
+      "desc": {
+        "en": "An industrial community dominated by the Allied Crystal sugar refinery and the Final Chapter bikers. Counties vary by source; see Kelly County.",
+        "cs": "Průmyslová obec ovládaná cukrovarem Allied Crystal a motorkáři z Final Chapter. Okres se podle zdrojů liší, viz Kelly County."
+      },
+      "highlights": [
+        {
+          "en": "Allied Crystal refinery",
+          "cs": "Cukrovar Allied Crystal"
+        },
+        {
+          "en": "Pay 'n' Spray",
+          "cs": "Pay 'n' Spray"
+        }
+      ],
+      "palette": "orange",
+      "status": "confirmed",
+      "sources": [
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-locations",
+        "https://playday.one/2026/11/16/gta-6-all-locations-leonida-guide/",
+        "https://beebom.com/gta-6-locations/",
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+      ]
+    },
+    {
+      "id": "draper-island",
+      "name": "Draper Island",
+      "type": "island",
+      "parent": "kelly-county",
+      "desc": {
+        "en": "An island off the Kelly County coast, with Draper Bay.",
+        "cs": "Ostrov u pobřeží Kelly County se zátokou Draper Bay."
+      },
+      "highlights": [
+        {
+          "en": "Offshore getaway",
+          "cs": "Úkryt na moři"
+        }
+      ],
+      "palette": "orange",
+      "status": "reported",
+      "sources": [
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://beebom.com/gta-6-locations/"
+      ]
+    },
+    {
+      "id": "manifest-canyon",
+      "name": "Manifest Canyon",
+      "type": "wilderness",
+      "parent": "kelly-county",
+      "desc": {
+        "en": "An inland canyon area in the north of Kelly County. It has a meditation spot where rails cross the highway.",
+        "cs": "Vnitrozemský kaňon na severu Kelly County. Je tu meditační místo u kolejí přes dálnici."
+      },
+      "highlights": [
+        {
+          "en": "Meditation spot",
+          "cs": "Místo k meditaci"
+        }
+      ],
+      "palette": "orange",
+      "status": "reported",
+      "sources": [
+        "https://beebom.com/gta-6-locations/",
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://www.powerpyx.com/?p=370569"
+      ]
+    },
+    {
+      "id": "buckskin-swamp",
+      "name": "Buckskin Swamp",
+      "type": "wilderness",
+      "parent": "kelly-county",
+      "desc": {
+        "en": "A swampy area in the south of Kelly County, with a meditation pier by a lookout tower.",
+        "cs": "Bažinatá oblast na jihu Kelly County s meditačním molem u vyhlídkové věže."
+      },
+      "highlights": [
+        {
+          "en": "Meditation pier",
+          "cs": "Meditační molo"
+        }
+      ],
+      "palette": "orange",
+      "status": "reported",
+      "sources": [
+        "https://beebom.com/gta-6-locations/",
+        "https://www.powerpyx.com/?p=370569"
+      ]
+    },
+    {
+      "id": "leonard-county",
+      "name": "Leonard County",
+      "type": "county",
+      "parent": null,
+      "desc": {
+        "en": "The north-eastern county of suburbs and farmland that wraps around Lake Leonida to the Atlantic coast.",
+        "cs": "Severovýchodní okres předměstí a farem, který obtéká Lake Leonida až k pobřeží Atlantiku."
+      },
+      "highlights": [
+        {
+          "en": "Waning Sands outlet",
+          "cs": "Outlet ve Waning Sands"
+        },
+        {
+          "en": "Final Chapter hideouts",
+          "cs": "Úkryty Final Chapter"
+        }
+      ],
+      "palette": "rust",
+      "status": "confirmed",
+      "sources": [
+        "https://beebom.com/gta-6-locations/",
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta6-map"
+      ]
+    },
+    {
+      "id": "waning-sands",
+      "name": "Waning Sands",
+      "type": "city",
+      "parent": "leonard-county",
+      "desc": {
+        "en": "The livelier Leonard County town, with an outdoor outlet mall and a mini-golf course. Part of Chapter 4 plays out around here.",
+        "cs": "Živější městečko v Leonard County s venkovním outletem a minigolfem. Část kapitoly 4 se odehrává v okolí."
+      },
+      "highlights": [
+        {
+          "en": "Frontier Adventure Golf",
+          "cs": "Frontier Adventure Golf"
+        }
+      ],
+      "palette": "rust",
+      "status": "reported",
+      "sources": [
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://beebom.com/gta-6-locations/"
+      ]
+    },
+    {
+      "id": "bellville",
+      "name": "Bellville",
+      "type": "city",
+      "parent": "leonard-county",
+      "desc": {
+        "en": "A residential town; spelled \"Belville\" on some sites. A conspiracy theorist's house hides here.",
+        "cs": "Rezidenční městečko; některé weby píší \"Belville\". Skrývá se tu dům konspirátora."
+      },
+      "highlights": [
+        {
+          "en": "Conspirator's house",
+          "cs": "Dům konspirátora"
+        }
+      ],
+      "palette": "rust",
+      "status": "reported",
+      "sources": [
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://beebom.com/gta-6-locations/"
+      ]
+    },
+    {
+      "id": "lake-leonida",
+      "name": "Lake Leonida",
+      "type": "wilderness",
+      "parent": "leonard-county",
+      "desc": {
+        "en": "The big lake at the heart of Leonard County, home to the One-Eyed Willie's off-road mod shop, though one source leaves its region open.",
+        "cs": "Velké jezero v srdci Leonard County, kde stojí dílna One-Eyed Willie's pro off-road úpravy; jeden zdroj ale region neurčuje."
+      },
+      "highlights": [
+        {
+          "en": "One-Eyed Willie's",
+          "cs": "One-Eyed Willie's"
+        }
+      ],
+      "palette": "rust",
+      "status": "reported",
+      "sources": [
+        "https://beebom.com/gta-6-locations/",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-locations",
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+      ]
+    },
+    {
+      "id": "lummox-county",
+      "name": "Lummox County",
+      "type": "county",
+      "parent": null,
+      "desc": {
+        "en": "The northern mountain county of forests and lakes, the place for hunting, fishing and off-roading.",
+        "cs": "Severní horský okres plný lesů a jezer, určený k lovu, rybaření a jízdě v terénu."
+      },
+      "highlights": [
+        {
+          "en": "Mount Kalaga",
+          "cs": "Mount Kalaga"
+        },
+        {
+          "en": "Hunting for Bret Vogel",
+          "cs": "Lov pro Breta Vogela"
+        }
+      ],
+      "palette": "blue",
+      "status": "confirmed",
+      "sources": [
+        "https://beebom.com/gta-6-locations/",
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta6-map"
+      ]
+    },
+    {
+      "id": "mount-kalaga-national-park",
+      "name": "Mount Kalaga National Park",
+      "type": "wilderness",
+      "parent": "lummox-county",
+      "desc": {
+        "en": "A big wilderness of forests, mountains and lakes on the northern edge of Leonida, with hunting, fishing, kayaking and off-road trails. Some wild-living locals roam the backwoods.",
+        "cs": "Rozsáhlá divočina lesů, hor a jezer na severním okraji Leonidy s lovem, rybařením, kajakem a off-road stezkami. V pustině žijí i podivíni."
+      },
+      "highlights": [
+        {
+          "en": "Climbable peak with parachute at the top",
+          "cs": "Vrchol k výstupu s padákem navrchu"
+        },
+        {
+          "en": "Hunting grounds",
+          "cs": "Lovecké revíry"
+        }
+      ],
+      "palette": "blue",
+      "status": "confirmed",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta6-map",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-locations",
+        "https://beebom.com/gta-6-locations/",
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+      ]
+    },
+    {
+      "id": "millport",
+      "name": "Millport",
+      "type": "city",
+      "parent": "lummox-county",
+      "desc": {
+        "en": "A southern industrial town with little to see, though it has a Pay 'n' Spray.",
+        "cs": "Jižní průmyslové městečko s malou nabídkou, ale s Pay 'n' Spray."
+      },
+      "highlights": [
+        {
+          "en": "Millport Basin",
+          "cs": "Millport Basin"
+        }
+      ],
+      "palette": "blue",
+      "status": "reported",
+      "sources": [
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://beebom.com/gta-6-locations/"
+      ]
+    },
+    {
+      "id": "grayson",
+      "name": "Grayson",
+      "type": "city",
+      "parent": "lummox-county",
+      "desc": {
+        "en": "A town where a psychic lives. It also has a Pay 'n' Spray and the nearby Featherstone Islands.",
+        "cs": "Městečko, kde žije věštkyně. Má také Pay 'n' Spray a leží u ostrovů Featherstone Islands."
+      },
+      "highlights": [
+        {
+          "en": "Rita's house",
+          "cs": "Ritin dům"
+        }
+      ],
+      "palette": "blue",
+      "status": "reported",
+      "sources": [
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://beebom.com/gta-6-locations/",
+        "https://gtabase.com/gta-6/characters"
+      ]
+    },
+    {
+      "id": "lake-tallaloko",
+      "name": "Lake Tallaloko",
+      "type": "district",
+      "parent": "lummox-county",
+      "desc": {
+        "en": "A wealthy mountain community by a lake. A waterfall overlook north-west of Tallaloko is a meditation spot.",
+        "cs": "Bohatá horská osada u jezera. Vyhlídka na vodopád severozápadně od Tallaloko je místem k meditaci."
+      },
+      "highlights": [
+        {
+          "en": "Waterfall overlook",
+          "cs": "Vyhlídka na vodopád"
+        }
+      ],
+      "palette": "blue",
+      "status": "reported",
+      "sources": [
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://beebom.com/gta-6-locations/",
+        "https://www.powerpyx.com/?p=370569"
+      ]
+    },
+    {
+      "id": "moreau",
+      "name": "Moreau",
+      "type": "district",
+      "parent": "lummox-county",
+      "desc": {
+        "en": "A rural area in the south of Lummox County, with a water-wheel meditation spot by a ruined paper mill. Sources group it under Bonanza.",
+        "cs": "Venkovská oblast na jihu Lummox County s meditačním místem u vodního kola zbořené papírny. Některé zdroje ji řadí pod Bonanza."
+      },
+      "highlights": [
+        {
+          "en": "Water wheel",
+          "cs": "Vodní kolo"
+        }
+      ],
+      "palette": "blue",
+      "status": "reported",
+      "sources": [
+        "https://beebom.com/gta-6-locations/",
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://www.powerpyx.com/?p=370569"
+      ]
+    },
+    {
+      "id": "featherstone-islands",
+      "name": "Featherstone Islands",
+      "type": "island",
+      "parent": "lummox-county",
+      "desc": {
+        "en": "A group of northern islands with little to see.",
+        "cs": "Skupina severních ostrovů s malou nabídkou."
+      },
+      "highlights": [
+        {
+          "en": "Quiet islands",
+          "cs": "Klidné ostrovy"
+        }
+      ],
+      "palette": "blue",
+      "status": "reported",
+      "sources": [
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://beebom.com/gta-6-locations/"
+      ]
+    }
+  ]
+}

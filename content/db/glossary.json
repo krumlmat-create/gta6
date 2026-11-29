@@ -1,0 +1,487 @@
+{
+ "updated": "2026-11-28",
+ "sources": [
+  {
+   "title": "Take-Two press release",
+   "url": "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records"
+  },
+  {
+   "title": "Rockstar Support – Platforms, Editions and Versions",
+   "url": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions?pubDate=20260728"
+  }
+ ],
+ "items": [
+  {
+   "id": "leonida",
+   "term": "Leonida",
+   "def": {
+    "en": "The fictional state where the game is set, a stand-in for Florida. It contains Vice City, the Keys, swamps and inland towns.",
+    "cs": "Fiktivní stát, kde se hra odehrává, obdoba Floridy. Leží v něm Vice City, souostroví Keys, bažiny i městečka ve vnitrozemí."
+   }
+  },
+  {
+   "id": "vice-city",
+   "term": "Vice City",
+   "def": {
+    "en": "The main city of the game and a series veteran, now the centre of Leonida's map.",
+    "cs": "Hlavní město hry a stálice série, dnes střed mapy Leonidy."
+   }
+  },
+  {
+   "id": "leonida-keys",
+   "term": "Leonida Keys",
+   "def": {
+    "en": "The island chain in the south where the story begins and chapter 1 takes place.",
+    "cs": "Souostroví na jihu, kde příběh začíná a odehrává se první kapitola."
+   }
+  },
+  {
+   "id": "jason-duval",
+   "term": "Jason Duval",
+   "def": {
+    "en": "One of the two protagonists, a former soldier who works for local smugglers at the start. Voiced by Dylan Rourke.",
+    "cs": "Jedna ze dvou hlavních postav, bývalý voják, který na začátku pracuje pro místní pašeráky. Namluvil ho Dylan Rourke."
+   }
+  },
+  {
+   "id": "lucia-caminos",
+   "term": "Lucia Caminos",
+   "def": {
+    "en": "The second protagonist and Jason's partner, voiced by Manni L. Perez.",
+    "cs": "Druhá hlavní postava a Jasonova partnerka, kterou namluvila Manni L. Perez."
+   }
+  },
+  {
+   "id": "rockstar-games",
+   "term": "Rockstar Games",
+   "def": {
+    "en": "The publisher and developer of the Grand Theft Auto series, a label of Take-Two Interactive.",
+    "cs": "Vydavatel a vývojář série Grand Theft Auto, značka společnosti Take-Two Interactive."
+   }
+  },
+  {
+   "id": "rockstar-north",
+   "term": "Rockstar North",
+   "def": {
+    "en": "Rockstar's Edinburgh-based studio, long the lead developer of the main GTA games.",
+    "cs": "Edinburské studio Rockstaru, dlouholetý hlavní vývojář hlavních dílů GTA."
+   }
+  },
+  {
+   "id": "take-two-interactive",
+   "term": "Take-Two Interactive",
+   "def": {
+    "en": "The parent company of Rockstar Games and the source of official sales figures and financial reports.",
+    "cs": "Mateřská společnost Rockstar Games a zdroj oficiálních prodejních čísel a finančních zpráv."
+   }
+  },
+  {
+   "id": "rockstar-newswire",
+   "term": "Rockstar Newswire",
+   "def": {
+    "en": "Rockstar's official news site, where announcements, trailers and updates are posted first.",
+    "cs": "Oficiální zpravodajský web Rockstaru, kde se jako první objevují oznámení, trailery a aktualizace."
+   }
+  },
+  {
+   "id": "rockstar-support",
+   "term": "Rockstar Support",
+   "def": {
+    "en": "Rockstar's help centre, which publishes known issues, patch notes and guidance.",
+    "cs": "Centrum nápovědy Rockstaru, které zveřejňuje známé problémy, poznámky k patchům a rady."
+   }
+  },
+  {
+   "id": "standard-edition",
+   "term": "Standard Edition",
+   "def": {
+    "en": "The base version of the game, also the only physical (code-in-a-box) edition.",
+    "cs": "Základní verze hry a zároveň jediná fyzická edice (krabice s kódem)."
+   }
+  },
+  {
+   "id": "ultimate-edition",
+   "term": "Ultimate Edition",
+   "def": {
+    "en": "The pricier edition that adds cars, weapons, shops and activities. It can also be bought as an upgrade.",
+    "cs": "Dražší edice, která přidává auta, zbraně, obchody a aktivity. Dá se dokoupit i jako upgrade."
+   }
+  },
+  {
+   "id": "vintage-vice-city-pack",
+   "term": "Vintage Vice City Pack",
+   "def": {
+    "en": "A bonus pack with outfits, a '55 Vapid Stanier and a weapon pattern, included with early digital purchases.",
+    "cs": "Bonusový balíček s oblečením, autem '55 Vapid Stanier a vzorem na zbraně, součást raných digitálních nákupů."
+   }
+  },
+  {
+   "id": "gta",
+   "term": "GTA+",
+   "def": {
+    "en": "Rockstar's subscription membership. Early buyers got one month with the game.",
+    "cs": "Předplatné Rockstaru. Kdo hru koupil včas, dostal k ní jeden měsíc."
+   }
+  },
+  {
+   "id": "pre-load",
+   "term": "Pre-load",
+   "def": {
+    "en": "Downloading a digital game before its release so it is ready at launch. It began on 10 November.",
+    "cs": "Stažení digitální hry před vydáním, aby byla při startu připravená. Začalo 10. listopadu."
+   }
+  },
+  {
+   "id": "day-one-patch",
+   "term": "Day-one patch",
+   "def": {
+    "en": "An update released at or just before launch that fixes problems found late in development.",
+    "cs": "Aktualizace vydaná při startu nebo těsně před ním, která opravuje chyby objevené na konci vývoje."
+   }
+  },
+  {
+   "id": "01-002-002",
+   "term": "01.002.002",
+   "def": {
+    "en": "The version number of the first update with official patch notes, released on 23 November 2026.",
+    "cs": "Číslo verze první aktualizace s oficiálními poznámkami, vydané 23. listopadu 2026."
+   }
+  },
+  {
+   "id": "ps5-pro",
+   "term": "PS5 Pro",
+   "def": {
+    "en": "The enhanced PlayStation 5. In this game it adds ray-traced shadows and PSSR upscaling.",
+    "cs": "Vylepšená PlayStation 5. V této hře přidává ray-tracované stíny a upscaling PSSR."
+   }
+  },
+  {
+   "id": "pssr",
+   "term": "PSSR",
+   "def": {
+    "en": "PlayStation Spectral Super Resolution, Sony's AI upscaler that sharpens the image on PS5 Pro.",
+    "cs": "PlayStation Spectral Super Resolution, Sonyho upscaler založený na AI, který na PS5 Pro zostřuje obraz."
+   }
+  },
+  {
+   "id": "ray-tracing",
+   "term": "Ray tracing",
+   "def": {
+    "en": "A lighting technique that simulates light rays. Here PS5 Pro is the only console with ray-traced shadows.",
+    "cs": "Technika osvětlení, která simuluje chování světelných paprsků. Ray-tracované stíny má ve hře jen PS5 Pro."
+   }
+  },
+  {
+   "id": "30-fps",
+   "term": "30 fps",
+   "def": {
+    "en": "Thirty frames per second, the frame-rate target on every console. There is no 60 fps mode.",
+    "cs": "Třicet snímků za sekundu, cíl na všech konzolích. Režim 60 fps není."
+   }
+  },
+  {
+   "id": "vrr",
+   "term": "VRR",
+   "def": {
+    "en": "Variable refresh rate, a TV feature that smooths frame-rate dips. It helps little here because it needs higher frame rates.",
+    "cs": "Proměnná obnovovací frekvence, funkce televizoru vyhlazující propady snímků. Tady pomáhá málo, protože vyžaduje vyšší snímkování."
+   }
+  },
+  {
+   "id": "cloud-streaming",
+   "term": "Cloud streaming",
+   "def": {
+    "en": "Playing from a remote server instead of the console. Xbox One owners can play this way.",
+    "cs": "Hraní ze vzdáleného serveru místo z konzole. Takto mohou hrát majitelé Xboxu One."
+   }
+  },
+  {
+   "id": "remote-play",
+   "term": "Remote Play",
+   "def": {
+    "en": "Streaming the game from your console to another device on your network or the internet.",
+    "cs": "Streamování hry z konzole na jiné zařízení v síti nebo přes internet."
+   }
+  },
+  {
+   "id": "autosave",
+   "term": "Autosave",
+   "def": {
+    "en": "Automatic saving, which in this game happens mainly after story missions and some activities.",
+    "cs": "Automatické ukládání, které ve hře probíhá hlavně po příběhových misích a některých aktivitách."
+   }
+  },
+  {
+   "id": "manual-save",
+   "term": "Manual save",
+   "def": {
+    "en": "A save you make yourself from the pause menu. There are 15 slots.",
+    "cs": "Uložení, které provedeš sám z pauzy. K dispozici je 15 slotů."
+   }
+  },
+  {
+   "id": "free-roam",
+   "term": "Free roam",
+   "def": {
+    "en": "Playing outside of missions, exploring the map and doing activities freely.",
+    "cs": "Hraní mimo mise, kdy volně prozkoumáváš mapu a děláš aktivity."
+   }
+  },
+  {
+   "id": "chapter",
+   "term": "Chapter",
+   "def": {
+    "en": "A major story section. The game has five chapters, and finishing one can lock some content.",
+    "cs": "Velká část příběhu. Hra má pět kapitol a dokončení jedné může uzamknout část obsahu."
+   }
+  },
+  {
+   "id": "strangers-and-freaks",
+   "term": "Strangers and Freaks",
+   "def": {
+    "en": "Optional side-mission series given by unusual characters across the map.",
+    "cs": "Série volitelných vedlejších misí od neobvyklých postav roztroušených po mapě."
+   }
+  },
+  {
+   "id": "focus-mode",
+   "term": "Focus mode",
+   "def": {
+    "en": "An aiming and awareness mode that highlights targets, doors and police.",
+    "cs": "Režim míření a vnímání okolí, který zvýrazňuje cíle, dveře a policisty."
+   }
+  },
+  {
+   "id": "wanted-level",
+   "term": "Wanted level",
+   "def": {
+    "en": "The police alert measured in stars, with six levels in this game.",
+    "cs": "Úroveň pozornosti policie měřená hvězdami, v této hře šest stupňů."
+   }
+  },
+  {
+   "id": "heat",
+   "term": "Heat",
+   "def": {
+    "en": "The marked search zone that remains after you shake the police. Returning can get you recognised again.",
+    "cs": "Označená oblast pátrání, která zůstane poté, co policii setřeseš. Návrat tě může znovu prozradit."
+   }
+  },
+  {
+   "id": "criminal-profile",
+   "term": "Criminal Profile",
+   "def": {
+    "en": "A tracker of how violent your play is, with tiers from tame to extreme.",
+    "cs": "Ukazatel toho, jak násilně hraješ, se stupni od mírných po extrémní."
+   }
+  },
+  {
+   "id": "pay-n-spray",
+   "term": "Pay 'n' Spray",
+   "def": {
+    "en": "A garage that repaints your vehicle, a series staple for escaping the police.",
+    "cs": "Garáž, která přelakuje auto, stálice série při útěku před policií."
+   }
+  },
+  {
+   "id": "ammu-nation",
+   "term": "Ammu-Nation",
+   "def": {
+    "en": "The chain of gun shops. Guides count 24 locations.",
+    "cs": "Řetězec obchodů se zbraněmi. Návody uvádějí 24 poboček."
+   }
+  },
+  {
+   "id": "mod-shop",
+   "term": "Mod shop",
+   "def": {
+    "en": "A garage for customising vehicles, with several shops specialising in different upgrades.",
+    "cs": "Garáž na úpravu vozidel, přičemž několik obchodů se specializuje na různá vylepšení."
+   }
+  },
+  {
+   "id": "safehouse",
+   "term": "Safehouse",
+   "def": {
+    "en": "A home base where you can save your things and sleep to skip time.",
+    "cs": "Domov, kde si uložíš věci a můžeš spát a posunout čas."
+   }
+  },
+  {
+   "id": "vehicle-tracker",
+   "term": "Vehicle tracker",
+   "def": {
+    "en": "A device on some cars that lets police find you. Standard and advanced versions exist.",
+    "cs": "Zařízení na některých autech, díky kterému tě policie vystopuje. Existuje standardní a pokročilá verze."
+   }
+  },
+  {
+   "id": "fence",
+   "term": "Fence",
+   "def": {
+    "en": "A buyer who purchases stolen goods and loot at a discount.",
+    "cs": "Překupník, který skupuje kradené zboží a kořist."
+   }
+  },
+  {
+   "id": "stash-bag",
+   "term": "Stash bag",
+   "def": {
+    "en": "A bag for carrying loot from jobs. It limits how much you can carry and must be sold.",
+    "cs": "Taška na kořist z loupeží. Omezuje, kolik toho uneseš, a obsah je třeba prodat."
+   }
+  },
+  {
+   "id": "pocket-cash",
+   "term": "Pocket cash",
+   "def": {
+    "en": "The money you carry. You lose it if you die or are arrested.",
+    "cs": "Peníze, které nosíš u sebe. Když zemřeš nebo tě zatknou, přijdeš o ně."
+   }
+  },
+  {
+   "id": "buckme",
+   "term": "BuckMe",
+   "def": {
+    "en": "The in-game banking app and account used for larger purchases.",
+    "cs": "Herní bankovní aplikace a účet, přes který se platí větší nákupy."
+   }
+  },
+  {
+   "id": "family-savings",
+   "term": "Family Savings",
+   "def": {
+    "en": "A BuckMe savings goal that raises your checking limit and unlocks perks. Money in it is safe.",
+    "cs": "Spořicí cíl v BuckMe, který zvyšuje limit běžného účtu a odemyká výhody. Peníze v něm jsou v bezpečí."
+   }
+  },
+  {
+   "id": "rydeme",
+   "term": "RydeMe",
+   "def": {
+    "en": "A ride-hailing app on the in-game phone used for getting around.",
+    "cs": "Aplikace pro objednání jízdy v herním telefonu, používaná k přesunům po mapě."
+   }
+  },
+  {
+   "id": "paradise-taxi",
+   "term": "Paradise Taxi",
+   "def": {
+    "en": "The taxi service you can call or hail to travel without driving.",
+    "cs": "Taxislužba, kterou můžeš zavolat nebo zastavit, abys cestoval bez řízení."
+   }
+  },
+  {
+   "id": "waink",
+   "term": "WAiNK",
+   "def": {
+    "en": "A phone app for scanning locations, vehicles and weapons for collection progress.",
+    "cs": "Aplikace v telefonu pro skenování míst, vozidel a zbraní kvůli sběratelskému postupu."
+   }
+  },
+  {
+   "id": "collectible-cards",
+   "term": "Collectible cards",
+   "def": {
+    "en": "Card sets scattered around the map that you can collect and sell.",
+    "cs": "Sady karet rozmístěné po mapě, které můžeš sbírat a prodávat."
+   }
+  },
+  {
+   "id": "cocaine-flamingos",
+   "term": "Cocaine flamingos",
+   "def": {
+    "en": "Hidden plastic flamingos with cocaine inside, a collectible set of 125 according to guides.",
+    "cs": "Ukryté plastové plameňáky s kokainem uvnitř, sběratelská sada o 125 kusech podle návodů."
+   }
+  },
+  {
+   "id": "easter-egg",
+   "term": "Easter egg",
+   "def": {
+    "en": "A hidden joke or reference placed in the game for players to find.",
+    "cs": "Skrytý vtip nebo odkaz, který ve hře čeká na objevení."
+   }
+  },
+  {
+   "id": "cheat",
+   "term": "Cheat",
+   "def": {
+    "en": "A code that changes the game. Here they unlock after finishing the story and disable trophies while active.",
+    "cs": "Kód, který mění hru. Zde se odemykají po dohrání příběhu a při aktivaci vypnou trofeje."
+   }
+  },
+  {
+   "id": "trophy",
+   "term": "Trophy",
+   "def": {
+    "en": "A PlayStation achievement. The game has 55, including a Platinum.",
+    "cs": "Úspěch na PlayStationu. Hra jich má 55 včetně platinové."
+   }
+  },
+  {
+   "id": "platinum",
+   "term": "Platinum",
+   "def": {
+    "en": "The trophy awarded for earning every other trophy in a game.",
+    "cs": "Trofej za získání všech ostatních trofejí ve hře."
+   }
+  },
+  {
+   "id": "metacritic",
+   "term": "Metacritic",
+   "def": {
+    "en": "A review aggregator. GTA VI holds a score of 99, tied for the site's highest.",
+    "cs": "Agregátor recenzí. GTA VI má skóre 99, shodně s nejvyšším na webu."
+   }
+  },
+  {
+   "id": "opencritic",
+   "term": "OpenCritic",
+   "def": {
+    "en": "Another review aggregator, where the game's top critic average is 99.",
+    "cs": "Další agregátor recenzí, kde je průměr špičkových kritiků 99."
+   }
+  },
+  {
+   "id": "esrb",
+   "term": "ESRB",
+   "def": {
+    "en": "The North American ratings board. It rates the game M for Mature 17+.",
+    "cs": "Severoamerická hodnoticí organizace. Hru hodnotí jako M (Mature 17+)."
+   }
+  },
+  {
+   "id": "pegi",
+   "term": "PEGI",
+   "def": {
+    "en": "The European age-rating system. It rates the game 18.",
+    "cs": "Evropský systém věkového hodnocení. Hru hodnotí jako 18."
+   }
+  },
+  {
+   "id": "retry-checkpoint",
+   "term": "Retry Checkpoint",
+   "def": {
+    "en": "The option to restart a failed mission from its last checkpoint. Finished missions cannot be replayed.",
+    "cs": "Možnost restartovat nezdařenou misi od posledního checkpointu. Dokončené mise opakovat nejde."
+   }
+  },
+  {
+   "id": "gta-online",
+   "term": "GTA Online",
+   "def": {
+    "en": "The multiplayer mode of GTA V. It stays supported, and GTA VI has no online mode at launch.",
+    "cs": "Multiplayerový režim GTA V. Zůstává podporovaný, GTA VI online režim při vydání nemá."
+   }
+  },
+  {
+   "id": "alinea-analytics",
+   "term": "Alinea Analytics",
+   "def": {
+    "en": "A market analytics firm whose first-week sales figure is an estimate, not a Take-Two number.",
+    "cs": "Analytická firma, jejíž číslo prodejů za první týden je odhad, ne údaj Take-Two."
+   }
+  }
+ ]
+}

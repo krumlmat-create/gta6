@@ -1,0 +1,1962 @@
+{
+ "updated": "2026-11-28",
+ "articles": [
+  {
+   "id": "how-money-works-in-gta-6-cash-stash",
+   "slug": {
+    "en": "how-money-works-in-gta-6-cash-stash",
+    "cs": "jak-funguji-penize-hotovost-skrys-buckme-a-family"
+   },
+   "chapter": "penize",
+   "kind": "guide",
+   "title": {
+    "en": "How money works in GTA 6: cash, stash, BuckMe and Family Savings",
+    "cs": "Jak fungují peníze: hotovost, skrýš, BuckMe a Family Savings"
+   },
+   "summary": {
+    "en": "Where to keep your money, what you lose when you die or get busted, and why you can't pay for everything out of pocket.",
+    "cs": "Kde peníze držet, o co přijdeš při smrti a zatčení a proč se nedá všechno platit z kapsy."
+   },
+   "tags": [
+    "penize",
+    "zacatecnik",
+    "buckme"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Where the money is",
+       "cs": "Kde jsou peníze"
+      },
+      {
+       "en": "Limit",
+       "cs": "Limit"
+      },
+      {
+       "en": "On death / arrest",
+       "cs": "Při smrti / zatčení"
+      },
+      {
+       "en": "Notes",
+       "cs": "Poznámka"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Pocket cash",
+        "cs": "Hotovost (pocket cash)"
+       },
+       {
+        "en": "$20,000 per character",
+        "cs": "20 000 USD na postavu"
+       },
+       {
+        "en": "You lose all of it",
+        "cs": "Ztratíš všechno"
+       },
+       {
+        "en": "Stores only take cash for purchases up to about $1,000",
+        "cs": "V obchodech platíš hotově jen do cca 1 000 USD"
+       }
+      ],
+      [
+       {
+        "en": "Floor stash (Jason's bedroom)",
+        "cs": "Skrýš pod podlahou (Jasonova ložnice)"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "Safe",
+        "cs": "V bezpečí"
+       },
+       {
+        "en": "Chapter 1 only – doesn't carry over to the next chapter",
+        "cs": "Platí jen v kapitole 1, do další kapitoly nepřejde"
+       }
+      ],
+      [
+       {
+        "en": "BuckMe Checking",
+        "cs": "BuckMe Checking"
+       },
+       {
+        "en": "Grows with the story",
+        "cs": "Roste s příběhem"
+       },
+       {
+        "en": "A small fee is deducted",
+        "cs": "Strhne se malý poplatek"
+       },
+       {
+        "en": "Purchases over $1,000 go through BuckMe only",
+        "cs": "Nákupy nad 1 000 USD jdou jen přes BuckMe"
+       }
+      ],
+      [
+       {
+        "en": "Family Savings",
+        "cs": "Family Savings"
+       },
+       {
+        "en": "Goals up to $2 million",
+        "cs": "Cíle až do 2 mil. USD"
+       },
+       {
+        "en": "Can't be lost",
+        "cs": "Nedá se ztratit"
+       },
+       {
+        "en": "Can't be withdrawn or spent, but raises limits and gives discounts",
+        "cs": "Vybrat ani utratit nejde, ale zvyšuje limity a dává slevy"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "You get your account in the mission Buck Me (Chapter 1): Fleeca in Key Lento turns you down for bad credit and points you to the BuckMe app ($100 bonus).",
+       "cs": "Účet získáš v misi Buck Me (kapitola 1): Fleeca v Key Lento tě kvůli špatné bonitě odmítne a pošle tě do aplikace BuckMe (bonus 100 USD)."
+      },
+      {
+       "en": "Cash can only be deposited at an ATM – the app doesn't let you transfer from your pocket.",
+       "cs": "Hotovost na účet vkládáš jen přes bankomat – v aplikaci převod z kapsy nejde."
+      },
+      {
+       "en": "ATM Finder in the BuckMe app shows the nearest ATM.",
+       "cs": "Nejbližší bankomat ukáže ATM Finder v aplikaci BuckMe."
+      },
+      {
+       "en": "Keep moving some money into Family Savings – it raises your checking limit.",
+       "cs": "Část peněz průběžně posílej do Family Savings – zvedá to limit checkingu."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Once checking hits its limit, new payments (including car sales) sit as pending until you free up room or the story raises your limit. Rockstar confirms this on its support site.",
+      "cs": "Když checking dosáhne limitu, nové platby (včetně prodeje aut) zůstanou viset jako pending, dokud neuvolníš místo nebo ti příběh limit nezvedne. Rockstar to potvrzuje na své podpoře."
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Heist loot (drugs, jewelry, marked bills) isn't cash – you carry it in bags and have to sell it to a fence.",
+       "cs": "Kořist z loupeží (drogy, šperky, označené bankovky) není hotovost – nosíš ji v taškách a musíš ji prodat u překupníka."
+      },
+      {
+       "en": "Mission payouts from Brian and Donnie often land in the mailbox at Jason's house.",
+       "cs": "Výplaty za mise od Briana a Donnieho často chodí do schránky u Jasonova domu."
+      },
+      {
+       "en": "Some missions (e.g. Afternoon Delight, Girl's Trip) pay straight into BuckMe.",
+       "cs": "Některé mise (např. Afternoon Delight, Girl's Trip) platí rovnou na BuckMe."
+      },
+      {
+       "en": "The game sometimes holds back the story until you've earned a certain amount – by any method.",
+       "cs": "Hra občas zpomalí příběh, dokud nenasbíráš určitou částku – jakoukoli metodou."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Before any risky job, hit an ATM and keep just a few hundred on you for small purchases.",
+      "cs": "Před každou riskantní akcí zajdi k bankomatu a nech si u sebe jen pár stovek na drobné nákupy."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "eGamers – GTA 6 BuckMe guide",
+     "url": "https://egamers.io/gta-6-buckme-guide-how-family-savings-checking-limits-and-perks-work/"
+    },
+    {
+     "title": "GamesFuze – How to avoid losing money when you die",
+     "url": "https://gamesfuze.com/guides/gta-6-how-to-avoid-losing-money-when-you-die/"
+    },
+    {
+     "title": "GTABase – How to make money in GTA 6",
+     "url": "https://www.gtabase.com/articles/gta-6/how-to-make-money-in-gta-6-full-money-making-guide"
+    },
+    {
+     "title": "Rockstar Support – Cannot put any more money in my BuckMe account",
+     "url": "https://support.rockstargames.com/articles/5hSbxodEFeNbU1wARy1p4X/cannot-put-any-more-money-in-my-buckme-account-in-grand-theft-auto-vi"
+    },
+    {
+     "title": "Stack Archive – GTA 6 Money Guide",
+     "url": "https://stack-archive.com/blog/gta-6-money-guide-buckme-family-savings-2026/"
+    }
+   ],
+   "updated": "2026-11-28",
+   "legacyId": "jak-funguji-penize"
+  },
+  {
+   "id": "gta-6-buckme-limits-and-family-savings-tiers",
+   "slug": {
+    "en": "gta-6-buckme-limits-and-family-savings-tiers",
+    "cs": "buckme-limity-a-stupne-family-savings"
+   },
+   "chapter": "penize",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 BuckMe limits and Family Savings tiers",
+    "cs": "BuckMe limity a stupně Family Savings"
+   },
+   "summary": {
+    "en": "How much you need to save for a higher account limit and the discounts it gets you – especially 20% off garages.",
+    "cs": "Kolik je potřeba naspořit pro vyšší limit účtu a jaké slevy tím získáš – hlavně 20 % na garáže."
+   },
+   "tags": [
+    "penize",
+    "buckme",
+    "sporeni"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Family Savings is shared between both characters and you can never withdraw it. Hitting savings goals does get you a higher checking limit and discounts, though. Each character has their own checking account.",
+      "cs": "Peníze ve Family Savings jsou pro obě postavy společné a nikdy je nevybereš. Za dosažení cílů ale dostaneš vyšší limit checkingu a slevy. Každá postava má svůj vlastní checking účet."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Saved in Family Savings",
+       "cs": "Naspořeno ve Family Savings"
+      },
+      {
+       "en": "Checking limit",
+       "cs": "Limit checkingu"
+      },
+      {
+       "en": "Bonus",
+       "cs": "Bonus"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "$5,000",
+        "cs": "5 000 USD"
+       },
+       {
+        "en": "$15,000",
+        "cs": "15 000 USD"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       }
+      ],
+      [
+       {
+        "en": "$10,000",
+        "cs": "10 000 USD"
+       },
+       {
+        "en": "$100,000",
+        "cs": "100 000 USD"
+       },
+       {
+        "en": "20% off RydeMe",
+        "cs": "20 % sleva na RydeMe"
+       }
+      ],
+      [
+       {
+        "en": "$100,000 (BuckMe Gold)",
+        "cs": "100 000 USD (BuckMe Gold)"
+       },
+       {
+        "en": "$500,000",
+        "cs": "500 000 USD"
+       },
+       {
+        "en": "20% off all garages",
+        "cs": "20 % sleva na všechny garáže"
+       }
+      ],
+      [
+       {
+        "en": "Start of Chapter 4 (BuckMe Premium)",
+        "cs": "Začátek kapitoly 4 (BuckMe Premium)"
+       },
+       {
+        "en": "$2,000,000",
+        "cs": "2 000 000 USD"
+       },
+       {
+        "en": "10% off liveries",
+        "cs": "10 % sleva na polepy (liveries)"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "The top goal for the Save for the Future task is $2 million. The task stays open for the whole game.",
+      "cs": "Maximální cíl pro úkol Save for the Future je 2 miliony USD. Úkol zůstává otevřený celou hru."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Before you start buying garages (around $196,000 in total), put $100,000 into Family Savings. The 20% discount saves you roughly $40,000.",
+      "cs": "Než začneš kupovat garáže (celkem kolem 196 000 USD), nasyp do Family Savings 100 000 USD. Sleva 20 % ti ušetří zhruba 40 000 USD."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "The exact tier amounts come from early playthroughs, and one source warns they may vary. What's confirmed is the principle: limits grow with the story and with your savings.",
+      "cs": "Přesné částky jednotlivých stupňů pocházejí z prvních průchodů a jeden zdroj upozorňuje, že se mohou lišit. Potvrzený je princip: limity rostou s příběhem a se spořením."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "eGamers – GTA 6 BuckMe guide",
+     "url": "https://egamers.io/gta-6-buckme-guide-how-family-savings-checking-limits-and-perks-work/"
+    },
+    {
+     "title": "GTABase – GTA 6 Properties & Safehouses",
+     "url": "https://gtabase.com/gta-6/properties/"
+    },
+    {
+     "title": "PowerPyx – GTA 6 money guide",
+     "url": "https://www.powerpyx.com/?p=370489"
+    }
+   ],
+   "updated": "2026-11-28",
+   "legacyId": "buckme-limity-family-savings"
+  },
+  {
+   "id": "best-ways-to-make-money-in-gta-6",
+   "slug": {
+    "en": "best-ways-to-make-money-in-gta-6",
+    "cs": "nejlepsi-vydelky-podle-kapitol"
+   },
+   "chapter": "penize",
+   "kind": "guide",
+   "title": {
+    "en": "Best ways to make money in GTA 6, chapter by chapter",
+    "cs": "Nejlepší výdělky podle kapitol"
+   },
+   "summary": {
+    "en": "What pays best in each chapter – from small-time robberies in the Keys to $200,000 bank vaults.",
+    "cs": "Co se v které kapitole vyplatí nejvíc – od drobných loupeží v Keys po bankovní trezory za 200 000 USD."
+   },
+   "tags": [
+    "penize",
+    "pruvodce",
+    "kapitoly"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Chapter",
+       "cs": "Kapitola"
+      },
+      {
+       "en": "Best method",
+       "cs": "Nejlepší metoda"
+      },
+      {
+       "en": "Payout",
+       "cs": "Výnos"
+      },
+      {
+       "en": "Unlock",
+       "cs": "Odemčení"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "1",
+        "cs": "1"
+       },
+       {
+        "en": "Don't grind – just side jobs, stores, gang operations, races",
+        "cs": "Nefarmit – jen vedlejší úkoly, obchody, gang operace, závody"
+       },
+       {
+        "en": "Hundreds to a few thousand",
+        "cs": "stovky až pár tisíc"
+       },
+       {
+        "en": "Cash is forfeited at the end of the chapter",
+        "cs": "Hotovost na konci kapitoly propadne"
+       }
+      ],
+      [
+       {
+        "en": "2",
+        "cs": "2"
+       },
+       {
+        "en": "Selling cars to Moses",
+        "cs": "Prodej aut Mosesovi"
+       },
+       {
+        "en": "About $1,000–5,000 per car",
+        "cs": "cca 1 000–5 000 USD/auto"
+       },
+       {
+        "en": "Mission Moses (Port Gellhorn)",
+        "cs": "Mise Moses (Port Gellhorn)"
+       }
+      ],
+      [
+       {
+        "en": "2",
+        "cs": "2"
+       },
+       {
+        "en": "Demolition Derby (Ambrosia Raceway)",
+        "cs": "Demolition Derby (Ambrosia Raceway)"
+       },
+       {
+        "en": "$3,800–6,300 per win",
+        "cs": "3 800–6 300 USD/výhra"
+       },
+       {
+        "en": "At the raceway, repeatable",
+        "cs": "Na závodišti, opakovatelné"
+       }
+      ],
+      [
+       {
+        "en": "2",
+        "cs": "2"
+       },
+       {
+        "en": "Hunting for Bret (Lummox County, Jason only)",
+        "cs": "Lov pro Breta (Lummox County, jen Jason)"
+       },
+       {
+        "en": "Hundreds to thousands, boar $2,500",
+        "cs": "stovky až tisíce, kanec 2 500 USD"
+       },
+       {
+        "en": "Chapter 2",
+        "cs": "Kapitola 2"
+       }
+      ],
+      [
+       {
+        "en": "2–3",
+        "cs": "2–3"
+       },
+       {
+        "en": "Robbing criminals mid-crime",
+        "cs": "Okrádání zločinců při činu"
+       },
+       {
+        "en": "$1,000–15,000",
+        "cs": "1 000–15 000 USD"
+       },
+       {
+        "en": "Ongoing while exploring",
+        "cs": "Průběžně při průzkumu"
+       }
+      ],
+      [
+       {
+        "en": "3",
+        "cs": "3"
+       },
+       {
+        "en": "Jewelry stores",
+        "cs": "Klenotnictví"
+       },
+       {
+        "en": "$10,000–25,000",
+        "cs": "10 000–25 000 USD"
+       },
+       {
+        "en": "Yasmani's Jewelry Jobs",
+        "cs": "Yasmani's Jewelry Jobs"
+       }
+      ],
+      [
+       {
+        "en": "3",
+        "cs": "3"
+       },
+       {
+        "en": "Randy's Wish List (18 supercars)",
+        "cs": "Randyho Wish List (18 superaut)"
+       },
+       {
+        "en": "$30,000+ per car",
+        "cs": "30 000+ USD/auto"
+       },
+       {
+        "en": "Clonin' Keys, Makin' GS",
+        "cs": "Clonin' Keys, Makin' GS"
+       }
+      ],
+      [
+       {
+        "en": "3",
+        "cs": "3"
+       },
+       {
+        "en": "Pay 'n' Spray – cars with a Standard Tracker",
+        "cs": "Pay 'n' Spray – auta se Standard Trackerem"
+       },
+       {
+        "en": "About $4,000 per car",
+        "cs": "cca 4 000 USD/auto"
+       },
+       {
+        "en": "Chapter 3",
+        "cs": "Kapitola 3"
+       }
+      ],
+      [
+       {
+        "en": "4",
+        "cs": "4"
+       },
+       {
+        "en": "Pilot Pete – cocaine drops",
+        "cs": "Pilot Pete – shozy kokainu"
+       },
+       {
+        "en": "$10,000–20,000",
+        "cs": "10 000–20 000 USD"
+       },
+       {
+        "en": "Introduced in Ch. 3, jobs from Ch. 4",
+        "cs": "Seznámení v kap. 3, práce od kap. 4"
+       }
+      ],
+      [
+       {
+        "en": "4 / post-story",
+        "cs": "4 / po příběhu"
+       },
+       {
+        "en": "Big bank vaults",
+        "cs": "Trezory velkých bank"
+       },
+       {
+        "en": "Up to $200,000–205,000",
+        "cs": "až 200 000–205 000 USD"
+       },
+       {
+        "en": "That's Where The Money Is… (end of Ch. 4)",
+        "cs": "That's Where The Money Is… (konec kap. 4)"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "At the end of Chapter 3 you also automatically get $120,000 from the story.",
+      "cs": "Na konci kapitoly 3 navíc automaticky dostaneš 120 000 USD z příběhu."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Once the story is done, repeating vault jobs is the fastest money: roughly $100,000–200,000 for five minutes' work.",
+      "cs": "Po dokončení příběhu je nejrychlejší opakovat trezory: zhruba 100 000–200 000 USD za pět minut práce."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "The $250,000 cheat only unlocks after you beat the story (on your phone: hold L1/LB and enter R1/RB, up, right, down, left, up, left, down, right). It disables trophies and saving for the rest of the session, though.",
+      "cs": "Cheat na 250 000 USD se odemkne až po dohrání příběhu (v telefonu: drž L1/LB a zadej R1/RB, nahoru, vpravo, dolů, vlevo, nahoru, vlevo, dolů, vpravo). Do konce relace ale vypne trofeje a ukládání."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "PC Gamer – GTA 6: The fastest ways to make money",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"
+    },
+    {
+     "title": "Insider Gaming – GTA 6 money making",
+     "url": "https://insider-gaming.com/gta-6-money-making/"
+    },
+    {
+     "title": "PowerPyx – GTA 6 money guide",
+     "url": "https://www.powerpyx.com/?p=370489"
+    },
+    {
+     "title": "GamerFuzion – GTA 6 Money Guide",
+     "url": "https://www.gamerfuzion.com/gta-6-money-guide-how-to-make-money-fast/"
+    }
+   ],
+   "updated": "2026-11-28",
+   "legacyId": "penize-podle-kapitol"
+  },
+  {
+   "id": "money-in-gta-6-chapter-1-dos",
+   "slug": {
+    "en": "money-in-gta-6-chapter-1-dos",
+    "cs": "penize-v-kapitole-1-co-delat"
+   },
+   "chapter": "penize",
+   "kind": "guide",
+   "title": {
+    "en": "Money in GTA 6 Chapter 1: dos and don'ts",
+    "cs": "Peníze v kapitole 1: co dělat a co ne"
+   },
+   "summary": {
+    "en": "Why you shouldn't grind in the Leonida Keys, where to put your money before the chapter ends, and which one-time opportunities not to miss.",
+    "cs": "Proč v Leonida Keys nefarmit, kam s penězi před koncem kapitoly a které jednorázové příležitosti neminout."
+   },
+   "tags": [
+    "penize",
+    "kapitola-1",
+    "zacatecnik"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "warn",
+     "text": {
+      "en": "The cash on you and the money in the floor stash don't carry over to Chapter 2. Grinding in Chapter 1 is a waste of time. Only what you send to BuckMe Family Savings carries over.",
+      "cs": "Hotovost u sebe i peníze ve skrýši pod podlahou se do kapitoly 2 nepřenesou. Farmit v kapitole 1 je ztráta času. Přejde jen to, co pošleš do BuckMe Family Savings."
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Shirley's Rum: at the liquor store, go around the left wall into the yard, take out the guards (they only have pistols) and talk to the parrot. It pays about $1,300, and according to other guides there's roughly the same again in the safe in the back room. The job disappears after Chapter 1.",
+       "cs": "Shirley's Rum: u liquor store obejdi levou zeď na dvorek, vyřiď stráže (mají jen pistole) a promluv si s papouškem. Vynese to zhruba 1 300 USD a podle dalších návodů ještě asi tolik v sejfu v zadní místnosti. Po kapitole 1 úkol zmizí."
+      },
+      {
+       "en": "Brian's lockup (code 7700): sells drugs, jewelry and marked bills; Brian pays later via the mailbox or stash.",
+       "cs": "Brianova lockup (kód 7700): prodej drog, šperků a označených bankovek; Brian platí později přes schránku nebo skrýš."
+      },
+      {
+       "en": "Donnie (trailer): the second fence in the Keys, also via drop box.",
+       "cs": "Donnie (trailer): druhý překupník v Keys, rovněž přes drop box."
+      },
+      {
+       "en": "Treasure diving for Kenton (after Island Dreams): the first wreck pays around $1,400; the spots are purple chests on the map.",
+       "cs": "Potápění za pokladem pro Kentona (po Island Dreams): první vrak kolem 1 400 USD, místa jsou fialové truhly na mapě."
+      },
+      {
+       "en": "Small store robberies, gang operations (yellow icon) and races.",
+       "cs": "Drobné loupeže obchodů, gang operace (žlutá ikona) a závody."
+      }
+     ]
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Spend what you have – clothes, a long gun at Chuck's Tackle & Shot, gear.",
+       "cs": "Utrať, co máš – oblečení, dlouhá zbraň v Chuck's Tackle & Shot, vybavení."
+      },
+      {
+       "en": "Send the rest to Family Savings (it raises your account limits).",
+       "cs": "Zbytek pošli do Family Savings (zvedne ti to limity účtu)."
+      },
+      {
+       "en": "Save to a new slot before the mission Tourist Trap.",
+       "cs": "Před misí Tourist Trap ulož do nového slotu."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "In Focus mode (L3 + R3), cash glows green – a quick way to find money around boat wrecks and on rooftops.",
+      "cs": "Ve Focus módu (L3 + R3) svítí peníze zeleně – rychle tak najdeš hotovost i u vraků lodí a na střechách."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "outputlag – GTA 6 Beginner Tips",
+     "url": "https://outputlag.com/guides/gta-6-beginner-tips/"
+    },
+    {
+     "title": "Game Checklists – GTA 6 Beginner Tips",
+     "url": "https://game-checklists.com/gta6/guides/beginner-tips/"
+    },
+    {
+     "title": "PowerPyx – GTA 6 money guide",
+     "url": "https://www.powerpyx.com/?p=370489"
+    },
+    {
+     "title": "PC Gamer – GTA 6 fence locations",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fence-locations/"
+    }
+   ],
+   "updated": "2026-11-28",
+   "legacyId": "penize-kapitola-1"
+  },
+  {
+   "id": "gta-6-robberies-every-type-from-stores",
+   "slug": {
+    "en": "gta-6-robberies-every-type-from-stores",
+    "cs": "loupeze-vsechny-typy-od-obchodu-po-banky"
+   },
+   "chapter": "penize",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 robberies: every type from stores to banks",
+    "cs": "Loupeže: všechny typy od obchodů po banky"
+   },
+   "summary": {
+    "en": "All robbery tiers, what you need for each, how much they pay and how to stay off the police radar.",
+    "cs": "Přehled stupňů loupeží, co k nim potřebuješ, kolik vynesou a jak se vyhnout policii."
+   },
+   "tags": [
+    "penize",
+    "loupeze",
+    "pruvodce"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Every robbery is listed on the map under the Robberies tab. Hover over a target to see its security level and estimated take.",
+      "cs": "Všechny loupeže najdeš na mapě v záložce Robberies. Po najetí na cíl vidíš úroveň zabezpečení a odhad lupu."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Type",
+       "cs": "Typ"
+      },
+      {
+       "en": "Count",
+       "cs": "Počet"
+      },
+      {
+       "en": "Unlock",
+       "cs": "Odemčení"
+      },
+      {
+       "en": "Payout / notes",
+       "cs": "Výnos / poznámka"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Stick Ups (convenience stores, fast food, liquor stores)",
+        "cs": "Stick Ups (večerky, fast food, liquor store)"
+       },
+       {
+        "en": "91",
+        "cs": "91"
+       },
+       {
+        "en": "From the start",
+        "cs": "Od začátku"
+       },
+       {
+        "en": "Small amounts, light police response",
+        "cs": "Malé částky, slabá reakce policie"
+       }
+      ],
+      [
+       {
+        "en": "Gang Operations",
+        "cs": "Gang Operations"
+       },
+       {
+        "en": "39",
+        "cs": "39"
+       },
+       {
+        "en": "From the start",
+        "cs": "Od začátku"
+       },
+       {
+        "en": "Safe cash + drugs to sell; heavy firefights",
+        "cs": "Hotovost ze sejfu + drogy na prodej; tvrdé přestřelky"
+       }
+      ],
+      [
+       {
+        "en": "Pawn shops (Smash 'N' Grab)",
+        "cs": "Zastavárny (Smash 'N' Grab)"
+       },
+       {
+        "en": "Part of 35",
+        "cs": "součást 35"
+       },
+       {
+        "en": "After the mission Coffee Break (Ch. 2)",
+        "cs": "Po misi Coffee Break (kap. 2)"
+       },
+       {
+        "en": "Display cases + safe; clerks shoot back",
+        "cs": "Vitríny + sejf; prodavači střílejí"
+       }
+      ],
+      [
+       {
+        "en": "Jewelry stores (Smash 'N' Grab)",
+        "cs": "Klenotnictví (Smash 'N' Grab)"
+       },
+       {
+        "en": "Part of 35",
+        "cs": "součást 35"
+       },
+       {
+        "en": "Yasmani's Jewelry Jobs (Ch. 3)",
+        "cs": "Yasmani's Jewelry Jobs (kap. 3)"
+       },
+       {
+        "en": "$10,000–25,000",
+        "cs": "10 000–25 000 USD"
+       }
+      ],
+      [
+       {
+        "en": "Payday Loans",
+        "cs": "Payday Loans"
+       },
+       {
+        "en": "7",
+        "cs": "7"
+       },
+       {
+        "en": "Credit Check (Ch. 3)",
+        "cs": "Credit Check (kap. 3)"
+       },
+       {
+        "en": "Marked bills, Dye Pack Jammer required",
+        "cs": "Označené bankovky, nutný Dye Pack Jammer"
+       }
+      ],
+      [
+       {
+        "en": "Small banks",
+        "cs": "Malé banky"
+       },
+       {
+        "en": "14",
+        "cs": "14"
+       },
+       {
+        "en": "Credit Check (Ch. 3)",
+        "cs": "Credit Check (kap. 3)"
+       },
+       {
+        "en": "Register + safe, marked bills",
+        "cs": "Kasa + sejf, označené bankovky"
+       }
+      ],
+      [
+       {
+        "en": "Big banks – vault",
+        "cs": "Velké banky – trezor"
+       },
+       {
+        "en": "8",
+        "cs": "8"
+       },
+       {
+        "en": "That's Where The Money Is… (Ch. 4)",
+        "cs": "That's Where The Money Is… (kap. 4)"
+       },
+       {
+        "en": "Up to ~$205,000, always 4 stars",
+        "cs": "Až ~205 000 USD, vždy 4 hvězdy"
+       }
+      ],
+      [
+       {
+        "en": "Armored trucks",
+        "cs": "Obrněné vozy"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "A successful getaway = the A Classic Blitz Play trophy",
+        "cs": "Úspěšný útěk = trofej A Classic Blitz Play"
+       }
+      ],
+      [
+       {
+        "en": "ATMs (ripped out with a winch)",
+        "cs": "Bankomaty (vytržení navijákem)"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "Roughly from Ch. 3, according to guides",
+        "cs": "Podle návodů zhruba od kap. 3"
+       },
+       {
+        "en": "Marked bills, loud and slow",
+        "cs": "Označené bankovky, hlučné a pomalé"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Snap Gun (from the story): quietly opens back-door locks and small safes without tripping the alarm.",
+       "cs": "Snap Gun (z příběhu): tiše otevře zámky zadních dveří a malé sejfy bez spuštění alarmu."
+      },
+      {
+       "en": "Dye Pack Jammer (mission Credit Check, Ch. 3): without it, marked bills from banks and Payday Loans explode once you get away from the building.",
+       "cs": "Dye Pack Jammer (mise Credit Check, kap. 3): bez něj ti označené bankovky z bank a Payday Loans vybuchnou, když se vzdálíš od budovy."
+      },
+      {
+       "en": "Safe codes change every time – find them on a guard, a sticky note or a monitor (Focus helps).",
+       "cs": "Kódy k sejfům jsou pokaždé jiné – najdeš je u stráže, na lístečku nebo na monitoru (pomůže Focus)."
+      },
+      {
+       "en": "The alarm panel is usually a white box on the wall in the back room. Disable it before you start smashing display cases.",
+       "cs": "Alarmový panel bývá bílá krabice na zdi v zadní místnosti. Vypni ho dřív, než začneš rozbíjet vitríny."
+      },
+      {
+       "en": "Cameras with a cloud icon upload footage to the cloud – you can't destroy that, so shoot them right away.",
+       "cs": "Kamery s ikonou mráčku posílají záznam do cloudu – ten nezničíš, střílej je hned."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "In stores, knock out the clerk instead of killing them – they won't call the cops and your Criminal Profile stays clean. Destroying the camera footage means the police can't identify you.",
+      "cs": "U obchodu vyřaď prodavače místo zabití – nezavolá policii a nezhoršíš si Criminal Profile. Zničit záznam z kamer znamená, že tě policie neidentifikuje."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "You rip out an ATM with a winch-equipped vehicle (fit one at a tuning shop or steal a work truck), then drag it down the road until the cassettes fall out. It's loud, slow and the cops show up immediately – PC Gamer doesn't recommend it.",
+      "cs": "Bankomat se vytrhává vozidlem s navijákem (namontuješ v tuningu nebo ukradneš pracovní vůz), pak ho táhneš po silnici, dokud nevypadnou kazety. Je to hlasité, pomalé a policie jede hned – PC Gamer to nedoporučuje."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "AlcastHQ – GTA 6 Robberies",
+     "url": "https://alcasthq.com/gta-6-robberies/"
+    },
+    {
+     "title": "GTABase – How to make money in GTA 6",
+     "url": "https://www.gtabase.com/articles/gta-6/how-to-make-money-in-gta-6-full-money-making-guide"
+    },
+    {
+     "title": "VGC – How to make money in GTA 6",
+     "url": "https://www.videogameschronicle.com/guide/how-to-make-money-in-gta-6/"
+    },
+    {
+     "title": "PC Gamer – GTA 6: The fastest ways to make money",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"
+    },
+    {
+     "title": "PPE.pl – Vytrhávání bankomatů v GTA 6",
+     "url": "https://www.ppe.pl/poradniki/432031/gta-6-wyrywanie-i-okradanie-bankomatow-ze-sciany-pojazd-z-wyciagarka-dzwig-gdzie-jest.html"
+    }
+   ],
+   "updated": "2026-11-28",
+   "legacyId": "loupeze-prehled"
+  },
+  {
+   "id": "gta-6-bank-vault-robberies-the-best-money",
+   "slug": {
+    "en": "gta-6-bank-vault-robberies-the-best-money",
+    "cs": "trezory-velkych-bank-nejlepsi-penize-ve-hre"
+   },
+   "chapter": "penize",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 bank vault robberies: the best money in the game",
+    "cs": "Trezory velkých bank: nejlepší peníze ve hře"
+   },
+   "summary": {
+    "en": "How to unlock and pull off a vault job worth up to $205,000 – and how to repeat it safely after the story.",
+    "cs": "Jak odemknout a provést loupež trezoru za až 205 000 USD a jak ji bezpečně opakovat po příběhu."
+   },
+   "tags": [
+    "penize",
+    "loupeze",
+    "endgame"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Vaults unlock through the optional mission That's Where The Money Is… (Wait at the Cafe) at the end of Chapter 4, before the final stretch of the story. It works as a tutorial.",
+      "cs": "Trezory se odemknou volitelnou misí That's Where The Money Is… (Wait at the Cafe) na konci kapitoly 4, ještě před závěrečnou linkou příběhu. Funguje jako tutoriál."
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Find a security (armored) truck on the road, or buy a tip from Yasmani for $10,000 (you first need to rob 2 Payday Loans for him).",
+       "cs": "Najdi na silnici bezpečnostní (obrněný) vůz, nebo si u Yasmaniho kup tip za 10 000 USD (nejdřív musíš pro něj vykrást 2 Payday Loans)."
+      },
+      {
+       "en": "Follow the truck to the bank and get inside, or round the back into position, before it arrives.",
+       "cs": "Jeď za vozem k bance a dostaň se dovnitř nebo zadem na pozici dřív, než dorazí."
+      },
+      {
+       "en": "Once the guard opens the vault, follow them in, grab the cash and smash the safety deposit boxes.",
+       "cs": "Jakmile stráž otevře trezor, jdi za ní, seber hotovost a rozbij bezpečnostní schránky."
+      },
+      {
+       "en": "Get out before the vault locks again – you always get 4 stars.",
+       "cs": "Uteč, než se trezor znovu zamkne – vždy dostaneš 4 hvězdy."
+      },
+      {
+       "en": "Escape on a fast motorcycle, then switch vehicles so they don't recognize you.",
+       "cs": "Ujížděj na rychlé motorce a pak vyměň vozidlo, ať tě nepoznají."
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Stat",
+       "cs": "Údaj"
+      },
+      {
+       "en": "Value",
+       "cs": "Hodnota"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Number of big banks",
+        "cs": "Počet velkých bank"
+       },
+       {
+        "en": "8",
+        "cs": "8"
+       }
+      ],
+      [
+       {
+        "en": "Payout",
+        "cs": "Výnos"
+       },
+       {
+        "en": "Up to $200,000–205,000 per robbery",
+        "cs": "až 200 000–205 000 USD na loupež"
+       }
+      ],
+      [
+       {
+        "en": "Wanted level",
+        "cs": "Hledanost"
+       },
+       {
+        "en": "Instant 4 stars",
+        "cs": "okamžitě 4 hvězdy"
+       }
+      ],
+      [
+       {
+        "en": "Post-story",
+        "cs": "Po příběhu"
+       },
+       {
+        "en": "About $100,000–200,000 in ~5 minutes",
+        "cs": "cca 100 000–200 000 USD za ~5 minut"
+       }
+      ],
+      [
+       {
+        "en": "Dropping off the loot",
+        "cs": "Odevzdání lupu"
+       },
+       {
+        "en": "At Yasmani's, or in a garage where he collects it",
+        "cs": "u Yasmaniho nebo v garáži, kde si ho vyzvedne"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Before you start tailing the truck, plan your escape route and stash a second car a few blocks away.",
+      "cs": "Než začneš sledovat vůz, naplánuj si únikovou trasu a připrav druhé auto o pár bloků dál."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "The mission unlocks right before the point where the story barrels toward the ending. If you want to farm before the finale, make a manual save first.",
+      "cs": "Mise se odemyká těsně před bodem, odkud se příběh řítí ke konci. Pokud chceš farmit před finále, udělej si předtím ruční uložení."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "PowerPyx – GTA 6 money guide",
+     "url": "https://www.powerpyx.com/?p=370489"
+    },
+    {
+     "title": "Insider Gaming – GTA 6 money making",
+     "url": "https://insider-gaming.com/gta-6-money-making/"
+    },
+    {
+     "title": "AlcastHQ – GTA 6 Robberies",
+     "url": "https://alcasthq.com/gta-6-robberies/"
+    }
+   ],
+   "updated": "2026-11-28",
+   "legacyId": "bankovni-trezory"
+  },
+  {
+   "id": "gta-6-fence-locations-and-loot-bags",
+   "slug": {
+    "en": "gta-6-fence-locations-and-loot-bags",
+    "cs": "prekupnici-fences-a-tasky-s-koristi"
+   },
+   "chapter": "penize",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 fence locations and loot bags",
+    "cs": "Překupníci (fences) a tašky s kořistí"
+   },
+   "summary": {
+    "en": "Where to sell drugs, jewelry and marked bills, how many bags you can carry, and how not to lose your haul.",
+    "cs": "Kde prodat drogy, šperky a označené bankovky, kolik tašek uneseš a jak o lup nepřijít."
+   },
+   "tags": [
+    "penize",
+    "paseraci",
+    "loupeze"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Fence",
+       "cs": "Překupník"
+      },
+      {
+       "en": "Where",
+       "cs": "Kde"
+      },
+      {
+       "en": "Unlock",
+       "cs": "Odemčení"
+      },
+      {
+       "en": "Payout",
+       "cs": "Výplata"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Brian",
+        "cs": "Brian"
+       },
+       {
+        "en": "Key Lento (lockup, code 7700)",
+        "cs": "Key Lento (lockup, kód 7700)"
+       },
+       {
+        "en": "Lab Fees (Ch. 1)",
+        "cs": "Lab Fees (kap. 1)"
+       },
+       {
+        "en": "Drop box, paid later",
+        "cs": "Drop box, platba později"
+       }
+      ],
+      [
+       {
+        "en": "Donnie",
+        "cs": "Donnie"
+       },
+       {
+        "en": "Key Lento (trailer)",
+        "cs": "Key Lento (trailer)"
+       },
+       {
+        "en": "Clean Up After Donnie (Ch. 1)",
+        "cs": "Clean Up After Donnie (kap. 1)"
+       },
+       {
+        "en": "Drop box",
+        "cs": "Drop box"
+       }
+      ],
+      [
+       {
+        "en": "Dunk",
+        "cs": "Dunk"
+       },
+       {
+        "en": "Port Gellhorn",
+        "cs": "Port Gellhorn"
+       },
+       {
+        "en": "Slam Dunk (Ch. 2)",
+        "cs": "Slam Dunk (kap. 2)"
+       },
+       {
+        "en": "Drop box in his car's trunk",
+        "cs": "Drop box v kufru jeho auta"
+       }
+      ],
+      [
+       {
+        "en": "Tyrone",
+        "cs": "Tyrone"
+       },
+       {
+        "en": "La Perle, Vice City",
+        "cs": "La Perle, Vice City"
+       },
+       {
+        "en": "Here, Kitty Kitty (Ch. 3)",
+        "cs": "Here, Kitty Kitty (kap. 3)"
+       },
+       {
+        "en": "Instantly at his apartment",
+        "cs": "Okamžitě v bytě"
+       }
+      ],
+      [
+       {
+        "en": "Yasmani",
+        "cs": "Yasmani"
+       },
+       {
+        "en": "Little Cuba, Vice City",
+        "cs": "Little Cuba, Vice City"
+       },
+       {
+        "en": "Boobie Time (Ch. 3)",
+        "cs": "Boobie Time (kap. 3)"
+       },
+       {
+        "en": "Instantly at his store",
+        "cs": "Okamžitě v obchodě"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Each fence pays different rates for drugs, jewelry and marked bills. Hover over them on the map to see what they pay most for.",
+      "cs": "Každý překupník platí jinak za drogy, šperky a označené bankovky. Najeď na něj kurzorem na mapě a uvidíš, za co dává nejvíc."
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Loot goes into a bag automatically during a robbery. Each character can carry 2 bags – the second takes up a hand and limits your shooting.",
+       "cs": "Kořist se při loupeži sama ukládá do tašky. Každá postava unese 2 tašky – druhá zabere ruku a omezí střelbu."
+      },
+      {
+       "en": "Hand a bag to your partner by holding D-pad right.",
+       "cs": "Tašku předáš parťákovi přes podržení D-padu vpravo."
+      },
+      {
+       "en": "A trunk holds 2–6 bags depending on the vehicle (none on a motorcycle).",
+       "cs": "Do kufru se vejdou 2–6 tašek podle vozidla (na motorku ne)."
+      },
+      {
+       "en": "Bags in your personal vehicle are safe unless the car gets destroyed or towed. In a garage they're always safe.",
+       "cs": "Tašky v osobním autě jsou v bezpečí, dokud auto nezničíš nebo neodtáhnou. V garáži jsou v bezpečí vždy."
+      },
+      {
+       "en": "After two Payday Loans for Yasmani, you can leave goods in a garage for pickup – for a higher fee.",
+       "cs": "Po dvou Payday Loans pro Yasmaniho můžeš nechávat zboží v garáži k vyzvednutí – za vyšší poplatek."
+      },
+      {
+       "en": "You can have your partner make the sale, but you'll get less.",
+       "cs": "Prodej můžeš poslat přes parťáka, dostaneš ale méně."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "If you die or get busted with a bag, you'll almost certainly lose it. The map shows whether it's still lying there.",
+      "cs": "Když tě s taškou zabijí nebo zatknou, skoro jistě ji ztratíš. Na mapě uvidíš, jestli tam ještě leží."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "PC Gamer – GTA 6 fence locations",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fence-locations/"
+    },
+    {
+     "title": "Shacknews – How stash bags work in GTA 6",
+     "url": "https://www.shacknews.com/article/151417/how-stash-bags-work-gta6"
+    },
+    {
+     "title": "outputlag – GTA 6 Beginner Tips",
+     "url": "https://outputlag.com/guides/gta-6-beginner-tips/"
+    },
+    {
+     "title": "GTABase – How to make money in GTA 6",
+     "url": "https://www.gtabase.com/articles/gta-6/how-to-make-money-in-gta-6-full-money-making-guide"
+    }
+   ],
+   "updated": "2026-11-28",
+   "legacyId": "paseraci-a-tasky"
+  },
+  {
+   "id": "gta-6-side-income-derby-hunting-races",
+   "slug": {
+    "en": "gta-6-side-income-derby-hunting-races",
+    "cs": "vedlejsi-prijmy-derby-lov-zavody-a-pilot-pete"
+   },
+   "chapter": "penize",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 side income: derby, hunting, races and Pilot Pete",
+    "cs": "Vedlejší příjmy: derby, lov, závody a Pilot Pete"
+   },
+   "summary": {
+    "en": "Cleaner, repeatable money-makers outside of robberies – what they pay and when they unlock.",
+    "cs": "Legálnější a opakovatelné zdroje peněz mimo loupeže – kolik vynesou a kdy se odemknou."
+   },
+   "tags": [
+    "penize",
+    "aktivity",
+    "vedlejsi"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Demolition Derby (Ambrosia Raceway): $3,800–6,300 per win, repeatable. Renting a car costs a few hundred. The oval track pays over $3,000.",
+       "cs": "Demolition Derby (Ambrosia Raceway): 3 800–6 300 USD za výhru, opakovatelné. Pronájem auta stojí pár stovek. Oválná trať platí přes 3 000 USD."
+      },
+      {
+       "en": "Hunting for Bret (Lummox County, Ch. 2, Jason only): rewards scale as you progress, and legendary animals pay more. A boar fetched $2,500. Bret buys smaller trophies straight from your trunk if you park outside his building.",
+       "cs": "Lov pro Breta (Lummox County, kap. 2, jen Jason): odměny rostou s postupem, legendární zvířata platí víc. Kanec vynesl 2 500 USD. Menší trofeje Bret vykoupí z kufru, když zaparkuješ před jeho budovou."
+      },
+      {
+       "en": "Races: 40 locations. You pay an entry fee and rental, but a win puts you in profit.",
+       "cs": "Závody: 40 lokací. Zaplatíš startovné a pronájem, ale výhra je v zisku."
+      },
+      {
+       "en": "Pilot Pete (introduced in Ch. 3, regular jobs from Ch. 4): timed cocaine drops across Leonida for $10,000–20,000. An efficient route is everything.",
+       "cs": "Pilot Pete (seznámení v kap. 3, pravidelné práce od kap. 4): časované shozy kokainu po Leonidě za 10 000–20 000 USD. Rozhoduje efektivní trasa."
+      },
+      {
+       "en": "Robbing criminals mid-crime (muggings, drug deals at the docks, fleeing thieves): $1,000–15,000, best in Ch. 2–3. Heads up – police attention shifts to you.",
+       "cs": "Okrádání zločinců při činu (přepadení, výměny drog v docích, prchající zloději): 1 000–15 000 USD, nejlépe v kap. 2–3. Pozor, pozornost policie se přesune na tebe."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Derby and hunting are ideal in Chapter 2, before you have access to jewelry stores and Randy.",
+      "cs": "Derby a lov se hodí v kapitole 2, kdy ještě nemáš přístup ke klenotnictvím a Randymu."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "PC Gamer – GTA 6: The fastest ways to make money",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"
+    },
+    {
+     "title": "GamerFuzion – GTA 6 Money Guide",
+     "url": "https://www.gamerfuzion.com/gta-6-money-guide-how-to-make-money-fast/"
+    },
+    {
+     "title": "Insider Gaming – GTA 6 money making",
+     "url": "https://insider-gaming.com/gta-6-money-making/"
+    }
+   ],
+   "updated": "2026-11-28",
+   "legacyId": "vedlejsi-prijmy"
+  },
+  {
+   "id": "gta-6-businesses-and-properties",
+   "slug": {
+    "en": "gta-6-businesses-and-properties",
+    "cs": "byznysy-a-nemovitosti-co-se-da-koupit-spoiler"
+   },
+   "chapter": "penize",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 businesses and properties: what you can buy (spoiler: just garages)",
+    "cs": "Byznysy a nemovitosti: co se dá koupit (spoiler: jen garáže)"
+   },
+   "summary": {
+    "en": "GTA 6's story mode has no buyable businesses with passive income. Here's the list of garages, their prices and the free ones.",
+    "cs": "GTA VI v příběhu nemá kupovatelné byznysy s pasivním příjmem. Tady je seznam garáží, ceny a ty zdarma."
+   },
+   "tags": [
+    "penize",
+    "nemovitosti",
+    "garaze"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Unlike GTA Online, you can't buy any passive-income business, house or apartment here. Safehouses come from the story. The only property for sale is garages in the Vice City Real Estate app (from the mission Daily Driver, Ch. 2).",
+      "cs": "Na rozdíl od GTA Online tu nekoupíš žádný byznys s pasivním příjmem ani dům či byt. Úkryty dostáváš příběhem. Jediná nemovitost na prodej jsou garáže v aplikaci Vice City Real Estate (od mise Daily Driver, kap. 2)."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Garage",
+       "cs": "Garáž"
+      },
+      {
+       "en": "Area",
+       "cs": "Oblast"
+      },
+      {
+       "en": "Price",
+       "cs": "Cena"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Mitchell Auto Center",
+        "cs": "Mitchell Auto Center"
+       },
+       {
+        "en": "Kelly County",
+        "cs": "Kelly County"
+       },
+       {
+        "en": "$5,000",
+        "cs": "5 000 USD"
+       }
+      ],
+      [
+       {
+        "en": "Persistence Road Garage",
+        "cs": "Persistence Road Garage"
+       },
+       {
+        "en": "Belville",
+        "cs": "Belville"
+       },
+       {
+        "en": "$9,500",
+        "cs": "9 500 USD"
+       }
+      ],
+      [
+       {
+        "en": "7th Avenue Garage",
+        "cs": "7th Avenue Garage"
+       },
+       {
+        "en": "Salton",
+        "cs": "Salton"
+       },
+       {
+        "en": "$15,000",
+        "cs": "15 000 USD"
+       }
+      ],
+      [
+       {
+        "en": "Store n' Bolt",
+        "cs": "Store n' Bolt"
+       },
+       {
+        "en": "Ambrosia",
+        "cs": "Ambrosia"
+       },
+       {
+        "en": "$16,800",
+        "cs": "16 800 USD"
+       }
+      ],
+      [
+       {
+        "en": "Wyatt Motors",
+        "cs": "Wyatt Motors"
+       },
+       {
+        "en": "Allied Crystal",
+        "cs": "Allied Crystal"
+       },
+       {
+        "en": "$27,000",
+        "cs": "27 000 USD"
+       }
+      ],
+      [
+       {
+        "en": "Vela Rota Drive Garage",
+        "cs": "Vela Rota Drive Garage"
+       },
+       {
+        "en": "Capri",
+        "cs": "Capri"
+       },
+       {
+        "en": "$30,000",
+        "cs": "30 000 USD"
+       }
+      ],
+      [
+       {
+        "en": "Bonita Court Garage",
+        "cs": "Bonita Court Garage"
+       },
+       {
+        "en": "Vice Beach",
+        "cs": "Vice Beach"
+       },
+       {
+        "en": "$42,500",
+        "cs": "42 500 USD"
+       }
+      ],
+      [
+       {
+        "en": "Atlantic Court Garage",
+        "cs": "Atlantic Court Garage"
+       },
+       {
+        "en": "Ocean Beach",
+        "cs": "Ocean Beach"
+       },
+       {
+        "en": "$50,000",
+        "cs": "50 000 USD"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "All 8 together cost around $196,000 and unlock the Little Boxes trophy.",
+       "cs": "Všech 8 dohromady stojí kolem 196 000 USD a odemkne trofej Little Boxes."
+      },
+      {
+       "en": "With BuckMe Gold ($100,000 in Family Savings) you get 20% off garages.",
+       "cs": "S BuckMe Gold (100 000 USD ve Family Savings) máš na garáže 20 % slevu."
+      },
+      {
+       "en": "Free from the story: Port Gellhorn Station (Daily Driver), Thompson Court (Company Cars), Del Rio Boulevard in La Perle (code 92665 from Vanessa's laptop, Ch. 3), Domestic Timbers (Randy's storyline), Southside Storage (for all five 1010 murals).",
+       "cs": "Zdarma z příběhu: Port Gellhorn Station (Daily Driver), Thompson Court (Company Cars), Del Rio Boulevard v La Perle (kód 92665 z Vanessina laptopu, kap. 3), Domestic Timbers (Randyho linka), Southside Storage (za všech pět murálů 1010)."
+      },
+      {
+       "en": "Editions: Paradise Garage (Ultimate), Shore Court (pre-order), Crosstown (active GTA+, from Ch. 3).",
+       "cs": "Edice: Paradise Garage (Ultimate), Shore Court (pre-order), Crosstown (aktivní GTA+, od kap. 3)."
+      },
+      {
+       "en": "Each garage space = one registered car.",
+       "cs": "Každé místo v garáži = jedno registrované auto."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Income without businesses: sell loot to fences, plus stolen cars and collectibles (e.g. cards) at pawn shops.",
+      "cs": "Příjem bez byznysu: prodej kořisti překupníkům, kradených aut a sbírkových předmětů (např. karty) v zastavárnách."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "GTABase – GTA 6 Properties & Safehouses",
+     "url": "https://gtabase.com/gta-6/properties/"
+    },
+    {
+     "title": "GTA Boss – GTA 6 businesses",
+     "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-businesses"
+    },
+    {
+     "title": "GTABase – How to make money in GTA 6",
+     "url": "https://www.gtabase.com/articles/gta-6/how-to-make-money-in-gta-6-full-money-making-guide"
+    }
+   ],
+   "updated": "2026-11-28",
+   "legacyId": "garaze-a-nemovitosti"
+  },
+  {
+   "id": "gta-6-story-heists-every-setup-mission",
+   "slug": {
+    "en": "gta-6-story-heists-every-setup-mission",
+    "cs": "pribehove-heisty-prehled-pripravnych-misi"
+   },
+   "chapter": "penize",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 story heists: every setup mission",
+    "cs": "Příběhové heisty: přehled přípravných misí"
+   },
+   "summary": {
+    "en": "The two big heists waiting for you in the story, which chapter they're in, and the setup missions that lead up to them.",
+    "cs": "Které dva velké heisty tě v příběhu čekají, ve které kapitole a jaké přípravy jim předcházejí."
+   },
+   "tags": [
+    "heisty",
+    "pribeh",
+    "mise"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "warn",
+     "text": {
+      "en": "Spoilers: mission names and heist targets in Chapters 3 and 4.",
+      "cs": "Spoilery: názvy misí a cíle heistů v kapitolách 3 a 4."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Heist",
+       "cs": "Heist"
+      },
+      {
+       "en": "Chapter",
+       "cs": "Kapitola"
+      },
+      {
+       "en": "Setup missions",
+       "cs": "Přípravné mise"
+      },
+      {
+       "en": "Finale",
+       "cs": "Finále"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "The Cartel Heist – Sinfrontera National Bank",
+        "cs": "The Cartel Heist – Sinfrontera National Bank"
+       },
+       {
+        "en": "3",
+        "cs": "3"
+       },
+       {
+        "en": "Sinfrontera National Bank → Security Expert → Heist Planning → Safe Word (Lucia learns to crack a safe) → Hidden Charges (explosives)",
+        "cs": "Sinfrontera National Bank → Security Expert → Heist Planning → Safe Word (Lucia se učí otevírat sejf) → Hidden Charges (výbušniny)"
+       },
+       {
+        "en": "The Cartel Heist",
+        "cs": "The Cartel Heist"
+       }
+      ],
+      [
+       {
+        "en": "Airport Heist – VCIA",
+        "cs": "Airport Heist – VCIA"
+       },
+       {
+        "en": "4",
+        "cs": "4"
+       },
+       {
+        "en": "Too Much Baggage → Fully Catered (stealing a catering truck) → Heist Plans in Place",
+        "cs": "Too Much Baggage → Fully Catered (krádež cateringového vozu) → Heist Plans in Place"
+       },
+       {
+        "en": "VCIA Takedown, then Tie Up Loose Ends",
+        "cs": "VCIA Takedown, poté Tie Up Loose Ends"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "You pull off both heists as Jason and Lucia with Raul Bautista's crew. Outside of them, you have repeatable robberies (banks, jewelry stores, vaults) that are independent of the story and serve as your main source of money.",
+      "cs": "Oba heisty děláš s Jasonem a Lucií a crew Raula Bautisty. Mimo ně máš k dispozici opakovatelné loupeže (banky, klenotnictví, trezory), které jsou na příběhu nezávislé a slouží jako hlavní zdroj peněz."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Save to a separate slot before each heist's finale – missions can't be replayed.",
+      "cs": "Před finální misí každého heistu si ulož do samostatného slotu – mise se nedají opakovat."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "GTABase – GTA 6 heists explained",
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-heists-explained-every-big-score-confirmed-so-far"
+    },
+    {
+     "title": "GamerFuzion – GTA 6 How to Save",
+     "url": "https://www.gamerfuzion.com/gta-6-how-to-save-manual-save-slots-mission-replay/"
+    }
+   ],
+   "updated": "2026-11-28",
+   "legacyId": "pribehove-heisty"
+  },
+  {
+   "id": "gta-6-money-methods-that-aren-t-worth",
+   "slug": {
+    "en": "gta-6-money-methods-that-aren-t-worth",
+    "cs": "co-se-nevyplati-metody-ktere-jen-zerou-cas"
+   },
+   "chapter": "penize",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 money methods that aren't worth it",
+    "cs": "Co se nevyplatí: metody, které jen žerou čas"
+   },
+   "summary": {
+    "en": "Money-making methods that players and guides call weak or risky – and what to do instead.",
+    "cs": "Způsoby výdělku, které hráči i návody označují za slabé nebo riskantní, a čím je nahradit."
+   },
+   "tags": [
+    "penize",
+    "tipy",
+    "chyby"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Method",
+       "cs": "Metoda"
+      },
+      {
+       "en": "Why not",
+       "cs": "Proč ne"
+      },
+      {
+       "en": "Do this instead",
+       "cs": "Místo toho"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Grinding in Chapter 1",
+        "cs": "Farmení v kapitole 1"
+       },
+       {
+        "en": "Cash and stash are forfeited at the end of the chapter",
+        "cs": "Hotovost a skrýš na konci kapitoly propadnou"
+       },
+       {
+        "en": "Spend it, put the rest in Family Savings",
+        "cs": "Utratit, zbytek do Family Savings"
+       }
+      ],
+      [
+       {
+        "en": "Mugging people on the street",
+        "cs": "Přepadávání lidí na ulici"
+       },
+       {
+        "en": "A few hundred at most",
+        "cs": "Maximálně pár stovek"
+       },
+       {
+        "en": "Stick Ups in stores",
+        "cs": "Stick Ups v obchodech"
+       }
+      ],
+      [
+       {
+        "en": "Car trunks and rooftop boxes",
+        "cs": "Kufry aut a schránky na střechách"
+       },
+       {
+        "en": "Mostly pocket change",
+        "cs": "Většinou drobné"
+       },
+       {
+        "en": "Only grab them in passing",
+        "cs": "Sbírat jen mimochodem"
+       }
+      ],
+      [
+       {
+        "en": "Treasure diving / boat wrecks",
+        "cs": "Potápění za pokladem / vraky lodí"
+       },
+       {
+        "en": "Slow, sometimes just a few drugs",
+        "cs": "Pomalé, občas jen trocha drog"
+       },
+       {
+        "en": "Derby or selling cars",
+        "cs": "Derby nebo prodej aut"
+       }
+      ],
+      [
+       {
+        "en": "Ripping out ATMs",
+        "cs": "Vytrhávání bankomatů"
+       },
+       {
+        "en": "Loud, slow, fast police response",
+        "cs": "Hlučné, pomalé, rychlá policie"
+       },
+       {
+        "en": "Payday Loans with the Dye Pack Jammer",
+        "cs": "Payday Loans s Dye Pack Jammerem"
+       }
+      ],
+      [
+       {
+        "en": "Moses as your main income",
+        "cs": "Moses jako hlavní příjem"
+       },
+       {
+        "en": "Low prices and a cooldown",
+        "cs": "Nízké ceny a cooldown"
+       },
+       {
+        "en": "Randy's Wish List from Ch. 3",
+        "cs": "Randyho Wish List od kap. 3"
+       }
+      ],
+      [
+       {
+        "en": "The $250,000 cheat",
+        "cs": "Cheat na 250 000 USD"
+       },
+       {
+        "en": "Disables trophies and saving for the rest of the session",
+        "cs": "Do konce relace vypne trofeje a ukládání"
+       },
+       {
+        "en": "Vault jobs after the story",
+        "cs": "Trezory po příběhu"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Carrying a big wad of cash into a risky job is the most common way to lose money. Always hit an ATM before a robbery.",
+      "cs": "Velké množství hotovosti u sebe při riskantní akci je nejčastější způsob, jak o peníze přijít. Před loupeží vždy vklad do bankomatu."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Gang operations and pawn shops pay decently, but expect a heavy firefight – if you're keeping a Professional profile, you'll need stealth and takedowns.",
+      "cs": "Gang operace a zastavárny vynášejí slušně, ale počítej s tvrdou přestřelkou – pokud hraješ na Professional profil, chce to plížení a takedowny."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "PC Gamer – GTA 6: The fastest ways to make money",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"
+    },
+    {
+     "title": "Insider Gaming – GTA 6 money making",
+     "url": "https://insider-gaming.com/gta-6-money-making/"
+    },
+    {
+     "title": "PowerPyx – GTA 6 money guide",
+     "url": "https://www.powerpyx.com/?p=370489"
+    },
+    {
+     "title": "GamerFuzion – GTA 6 Money Guide",
+     "url": "https://www.gamerfuzion.com/gta-6-money-guide-how-to-make-money-fast/"
+    }
+   ],
+   "updated": "2026-11-28",
+   "legacyId": "co-se-nevyplati"
+  }
+ ]
+}

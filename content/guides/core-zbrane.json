@@ -1,0 +1,970 @@
+{
+ "updated": "2026-11-28",
+ "articles": [
+  {
+   "id": "best-weapons-in-gta-6-by-game-stage",
+   "slug": {
+    "en": "best-weapons-in-gta-6-by-game-stage",
+    "cs": "nejlepsi-zbrane-podle-faze-hry-a-co-koupit"
+   },
+   "chapter": "zbrane",
+   "kind": "guide",
+   "title": {
+    "en": "Best weapons in GTA 6 by game stage and what to buy first",
+    "cs": "Nejlepší zbraně podle fáze hry a co koupit jako první"
+   },
+   "summary": {
+    "en": "The order to buy guns in, from your first shotgun to the rocket launcher, the best weapon in each class, and approximate Ammu-Nation prices.",
+    "cs": "Pořadí nákupů od první brokovnice po raketomet, nejlepší zbraň v každé třídě a orientační ceny v Ammu-Nation."
+   },
+   "tags": [
+    "zbrane",
+    "nakup",
+    "zacatecnik",
+    "tier-list"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Weapons have four stats (Damage, Accuracy, Handling, Range, each out of 10). Sniper rifles dominate on combined stats – nine of Dexerto's top 10 out of 136 weapons are snipers (led by the Fincredible Laird 350), plus one tactical rifle (Black Eagle Import M306 TMR). For everyday fighting in the city, though, an assault rifle and a shotgun are more practical.",
+      "cs": "Zbraně mají čtyři statistiky (Damage, Accuracy, Handling, Range, každá do 10). V součtu statistik vévodí odstřelovačky – Dexerto má v top 10 ze 136 zbraní devět sniperek (na čele Fincredible Laird 350) a jednu taktickou pušku (Black Eagle Import M306 TMR). Pro běžný boj ve městě je ale praktičtější útočná puška a brokovnice."
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Chapter 1, mission Gear Up: buy the Moreland 850 at Chuck's Tackle & Shot in Key Lento – it costs $350 instead of $700 during the mission.",
+       "cs": "Kapitola 1, mise Gear Up: kup Moreland 850 v Chuck's Tackle & Shot v Key Lento – během mise stojí $350 místo $700."
+      },
+      {
+       "en": "For a backup pistol, the Girardi ES9 or Klose K17 will do the job.",
+       "cs": "Jako záložní pistole poslouží Girardi ES9 nebo Klose K17."
+      },
+      {
+       "en": "Once you've opened your account in the mission Buck Me!, buy the Duke 556 assault rifle ($1,450) – an all-round main weapon for most of the game.",
+       "cs": "Po otevření účtu v misi Buck Me! kup útočnou pušku Duke 556 ($1 450) – univerzální hlavní zbraň na většinu hry."
+      },
+      {
+       "en": "Laird 350 ($950) – the cheapest sniper rifle, sold only at Expanded stores.",
+       "cs": "Laird 350 ($950) – nejlevnější sniperka, prodávají ji jen Expanded obchody."
+      },
+      {
+       "en": "When the heist money rolls in: the Fairview FF-50 ($3,975) for long range.",
+       "cs": "Až přijdou peníze z loupeží: Fairview FF-50 ($3 975) na dálku."
+      },
+      {
+       "en": "Finally, heavy weapons: the Hillinger Boomer grenade launcher ($12,000) and Hauners H-AT rocket launcher ($16,000), mainly for stopping vehicles and helicopters.",
+       "cs": "Nakonec těžké zbraně: granátomet Hillinger Boomer ($12 000) a raketomet Hauners H-AT ($16 000), hlavně na zastavování vozidel a vrtulníky."
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Class",
+       "cs": "Třída"
+      },
+      {
+       "en": "Recommended weapon",
+       "cs": "Doporučená zbraň"
+      },
+      {
+       "en": "Price",
+       "cs": "Cena"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Pistol",
+        "cs": "Pistole"
+       },
+       {
+        "en": "Kalinga .50",
+        "cs": "Kalinga .50"
+       },
+       {
+        "en": "unverified",
+        "cs": "neověřeno"
+       }
+      ],
+      [
+       {
+        "en": "Shotgun",
+        "cs": "Brokovnice"
+       },
+       {
+        "en": "Shrewsbury Drifter",
+        "cs": "Shrewsbury Drifter"
+       },
+       {
+        "en": "$1,150",
+        "cs": "$1 150"
+       }
+      ],
+      [
+       {
+        "en": "Assault rifle",
+        "cs": "Útočná puška"
+       },
+       {
+        "en": "Duke 556",
+        "cs": "Duke 556"
+       },
+       {
+        "en": "$1,450",
+        "cs": "$1 450"
+       }
+      ],
+      [
+       {
+        "en": "Long rifle",
+        "cs": "Dlouhá puška"
+       },
+       {
+        "en": "Wortham W-14",
+        "cs": "Wortham W-14"
+       },
+       {
+        "en": "$1,400",
+        "cs": "$1 400"
+       }
+      ],
+      [
+       {
+        "en": "Sniper rifle",
+        "cs": "Odstřelovačka"
+       },
+       {
+        "en": "Fairview FF-50",
+        "cs": "Fairview FF-50"
+       },
+       {
+        "en": "$3,975",
+        "cs": "$3 975"
+       }
+      ],
+      [
+       {
+        "en": "Budget sniper",
+        "cs": "Levná sniperka"
+       },
+       {
+        "en": "Fortune & Son Laird 350",
+        "cs": "Fortune & Son Laird 350"
+       },
+       {
+        "en": "$950",
+        "cs": "$950"
+       }
+      ],
+      [
+       {
+        "en": "Grenade launcher",
+        "cs": "Granátomet"
+       },
+       {
+        "en": "Hillinger Boomer",
+        "cs": "Hillinger Boomer"
+       },
+       {
+        "en": "$12,000",
+        "cs": "$12 000"
+       }
+      ],
+      [
+       {
+        "en": "Rocket launcher",
+        "cs": "Raketomet"
+       },
+       {
+        "en": "Hauners H-AT",
+        "cs": "Hauners H-AT"
+       },
+       {
+        "en": "$16,000",
+        "cs": "$16 000"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Unique variants: the Gutterball Moreland 850 from the Kingpin Bowling job, and the Shrewsbury SMS-01 after Bret's ninth hunting trip.",
+       "cs": "Unikátní varianty: Gutterball Moreland 850 z jobu Kingpin Bowling, Shrewsbury SMS-01 po Bretově deváté výpravě na lov."
+      },
+      {
+       "en": "You'll also find unique weapons (gold icon) while exploring Leonida; they can't be modified, but both characters can use them.",
+       "cs": "Unikátní zbraně (zlatá ikona) najdeš i při průzkumu Leonidy; nejdou upravovat, ale používají je obě postavy."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Prices come mostly from a single detailed guide and may vary during play (mission discounts, and spending in a store unlocks more stock).",
+      "cs": "Ceny pocházejí převážně z jednoho podrobného průvodce a během hry se mohou lišit (slevy v misích, utrácení v obchodě odemyká další zboží)."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "MetaForge – Best Weapons in GTA 6",
+     "url": "https://metaforge.app/gta-6/best-weapons-gta-6"
+    },
+    {
+     "title": "Dexerto – GTA 6 Best Weapons Tier List",
+     "url": "https://www.dexerto.com/wikis/gta-6/best-weapons/"
+    },
+    {
+     "title": "Insider Gaming – GTA 6 Full Weapons Guide",
+     "url": "https://insider-gaming.com/gta-6-full-weapons-guide-types-and-how-to-buy/"
+    }
+   ],
+   "updated": "2026-11-28",
+   "legacyId": "nejlepsi-zbrane-podle-faze"
+  },
+  {
+   "id": "gta-6-ammu-nation-guide-store-types-stock",
+   "slug": {
+    "en": "gta-6-ammu-nation-guide-store-types-stock",
+    "cs": "ammu-nation-typy-obchodu-co-prodavaji-a-upravy"
+   },
+   "chapter": "zbrane",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 Ammu-Nation guide: store types, stock and weapon mods",
+    "cs": "Ammu-Nation: typy obchodů, co prodávají a úpravy zbraní"
+   },
+   "summary": {
+    "en": "There are 24 gun stores in the game across four categories. Where to buy sniper rifles and heavy weapons, what the weapon locker is for, and how to mod your guns.",
+    "cs": "Ve hře je 24 obchodů se zbraněmi ve čtyřech kategoriích. Kde koupit sniperky a těžké zbraně, k čemu slouží weapon locker a jak upravovat zbraně."
+   },
+   "tags": [
+    "zbrane",
+    "ammu-nation",
+    "obchody",
+    "upravy"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Gun stores appear on the map automatically once you uncover an area. They sell weapons, ammo, body armor and parachutes, and each one also stocks at least one unique weapon variant. Hover over a store's icon to see what it offers: a T-shirt icon = clothing, a locker = weapon locker, a fish = fishing rods.",
+      "cs": "Obchody se zbraněmi se na mapě objeví automaticky po odkrytí oblasti. Prodávají zbraně, munici, neprůstřelné vesty a padáky; každý má navíc aspoň jednu unikátní variantu zbraně. Po najetí kurzorem na ikonu uvidíš vybavení obchodu: ikona trička = oblečení, skříňka = weapon locker, ryba = rybářské pruty."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Type",
+       "cs": "Typ"
+      },
+      {
+       "en": "Count",
+       "cs": "Počet"
+      },
+      {
+       "en": "Examples",
+       "cs": "Příklady"
+      },
+      {
+       "en": "Notes",
+       "cs": "Poznámka"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Expanded",
+        "cs": "Expanded"
+       },
+       {
+        "en": "6",
+        "cs": "6"
+       },
+       {
+        "en": "Woodhatch, Big Shots (Hamlet), Phil's Ammu-Nation (Vice City), Black Eagle, Iron & Oak, Prestige Firearms",
+        "cs": "Woodhatch, Big Shots (Hamlet), Phil's Ammu-Nation (Vice City), Black Eagle, Iron & Oak, Prestige Firearms"
+       },
+       {
+        "en": "The only places to buy sniper rifles, machine guns, grenade launchers, rocket launchers and their ammo",
+        "cs": "Jediné, kde koupíš sniperky, kulomety, granátomety, raketomety a jejich munici"
+       }
+      ],
+      [
+       {
+        "en": "Standard",
+        "cs": "Standard"
+       },
+       {
+        "en": "15",
+        "cs": "15"
+       },
+       {
+        "en": "Barrage Gun Supply, Vice City Firearms, Gellhorn Outfitters, Tactical Outlet Guns",
+        "cs": "Barrage Gun Supply, Vice City Firearms, Gellhorn Outfitters, Tactical Outlet Guns"
+       },
+       {
+        "en": "Regular stock",
+        "cs": "Běžný sortiment"
+       }
+      ],
+      [
+       {
+        "en": "Hunting",
+        "cs": "Hunting"
+       },
+       {
+        "en": "2",
+        "cs": "2"
+       },
+       {
+        "en": "Guns Aplenty!, Rusty Willis Jr. Hunting Supplies",
+        "cs": "Guns Aplenty!, Rusty Willis Jr. Hunting Supplies"
+       },
+       {
+        "en": "Hunting gear",
+        "cs": "Lovecké vybavení"
+       }
+      ],
+      [
+       {
+        "en": "Limited",
+        "cs": "Limited"
+       },
+       {
+        "en": "1",
+        "cs": "1"
+       },
+       {
+        "en": "Chuck's Tackle & Shot (Key Lento)",
+        "cs": "Chuck's Tackle & Shot (Key Lento)"
+       },
+       {
+        "en": "The first store in the game, limited selection",
+        "cs": "První obchod ve hře, omezená nabídka"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "A gun you buy is yours (light blue icon) and both Jason and Lucia can access it; mods and attachments are tracked separately for each character, though.",
+       "cs": "Koupená zbraň je tvoje (světle modrá ikona) a mají k ní přístup Jason i Lucia; úpravy a výbava se ale vedou zvlášť pro každou postavu."
+      },
+      {
+       "en": "Mods: grip, magazine, scope, muzzle device and tactical attachments. You can remove the suppressor and flashlight in the field; everything else only at Ammu-Nation.",
+       "cs": "Úpravy: grip, zásobník, optika, úsťové zařízení a taktické doplňky. Tlumič a svítilnu sundáš v terénu, ostatní jen v Ammu-Nation."
+      },
+      {
+       "en": "The more you spend at a store, the more stock unlocks; bigger stores also offer more mods.",
+       "cs": "Čím víc v obchodě utratíš, tím víc zboží se odemkne; větší obchody mají i víc úprav."
+      },
+      {
+       "en": "Ammo, armor and explosives bought at Ammu-Nation are automatically moved to your personal car's trunk.",
+       "cs": "Munice, vesty a výbušniny koupené v Ammu-Nation se automaticky přesunou do kufru tvého osobního auta."
+      },
+      {
+       "en": "Weapon locker (green locker): Manage Weapons (Triangle/Y) shows whether a gun is on you (Visible) or in your trunk (In Trunk).",
+       "cs": "Weapon locker (zelená skříňka): Manage Weapons (Triangle/Y) ukazuje, jestli je zbraň u tebe (Visible) nebo v kufru (In Trunk)."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "The tropical wraps for linking your account are found at Ammu-Nation under Modify > Cosmetics > Wraps.",
+      "cs": "Tropické wrapy za propojení účtu najdeš v Ammu-Nation přes Modify > Cosmetics > Wraps."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "PowerPyx – GTA 6 All Ammu-Nation Locations",
+     "url": "https://www.powerpyx.com/?p=371141"
+    },
+    {
+     "title": "Insider Gaming – GTA 6 Full Weapons Guide",
+     "url": "https://insider-gaming.com/gta-6-full-weapons-guide-types-and-how-to-buy/"
+    },
+    {
+     "title": "MetaForge – Best Weapons in GTA 6",
+     "url": "https://metaforge.app/gta-6/best-weapons-gta-6"
+    },
+    {
+     "title": "DTGRE – GTA 6 missing weapons, stash bags, trunk & impound",
+     "url": "https://www.dtgre.com/2026/11/gta-6-missing-weapons-stash-bags-trunk-impound.html"
+    }
+   ],
+   "updated": "2026-11-28",
+   "legacyId": "ammu-nation"
+  },
+  {
+   "id": "what-happens-to-your-weapons-in-gta-6",
+   "slug": {
+    "en": "what-happens-to-your-weapons-in-gta-6",
+    "cs": "co-se-stane-se-zbranemi-po-smrti-nebo"
+   },
+   "chapter": "zbrane",
+   "kind": "guide",
+   "title": {
+    "en": "What happens to your weapons in GTA 6 when you die or get busted",
+    "cs": "Co se stane se zbraněmi po smrti nebo zatčení"
+   },
+   "summary": {
+    "en": "Which guns you lose when you die and which you keep, how to get them back, and why the icon color matters.",
+    "cs": "Které zbraně o smrti přijdeš a které ne, jak je dostaneš zpět a proč je důležitá barva ikony."
+   },
+   "tags": [
+    "zbrane",
+    "smrt",
+    "wasted",
+    "zacatecnik"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Weapon type",
+       "cs": "Typ zbraně"
+      },
+      {
+       "en": "Icon",
+       "cs": "Ikona"
+      },
+      {
+       "en": "After death / arrest",
+       "cs": "Po smrti / zatčení"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Owned (bought at Ammu-Nation)",
+        "cs": "Vlastní (koupená v Ammu-Nation)"
+       },
+       {
+        "en": "light blue",
+        "cs": "světle modrá"
+       },
+       {
+        "en": "Not lost for good, but you have to go and pick it up",
+        "cs": "Neztratíš ji natrvalo, musíš si ji ale vyzvednout"
+       }
+      ],
+      [
+       {
+        "en": "Non-owned (taken from enemies or picked up off the ground)",
+        "cs": "Cizí (sebraná z nepřátel nebo ze země)"
+       },
+       {
+        "en": "white",
+        "cs": "bílá"
+       },
+       {
+        "en": "Lost for good; can't be owned or modified",
+        "cs": "Ztratíš ji natrvalo; nedá se vlastnit ani upravovat"
+       }
+      ],
+      [
+       {
+        "en": "Unique",
+        "cs": "Unikátní"
+       },
+       {
+        "en": "gold",
+        "cs": "zlatá"
+       },
+       {
+        "en": "Yours to keep, can't be modified, usable by both characters",
+        "cs": "Patří ti, nejdou upravovat, používají ji obě postavy"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "When you die (Wasted), you lose the cash you're carrying, pay a small fee from your BuckMe account and lose any non-owned weapons. Money in your account and your stash stays put.",
+       "cs": "Po smrti (Wasted) přijdeš o hotovost u sebe, zaplatíš malý poplatek z BuckMe účtu a ztratíš cizí zbraně. Peníze na účtu a ve skrýši zůstanou."
+      },
+      {
+       "en": "If you die in a car carrying loot bags (stash bags), you lose them and everything inside.",
+       "cs": "Když zemřeš v autě s taškami lupu (stash bags), přijdeš o ně i s obsahem."
+      },
+      {
+       "en": "An unregistered car's trunk is emptied when you die or get busted.",
+       "cs": "Kufr neregistrovaného auta se po smrti nebo zatčení vyprázdní."
+      }
+     ]
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Open your personal car's trunk (Triangle/Y) – your long guns are in there.",
+       "cs": "Otevři kufr osobního auta (Triangle/Y) – jsou v něm tvoje dlouhé zbraně."
+      },
+      {
+       "en": "Hold L1/LB for your loadout and use left/right on the D-pad to scroll through stored weapons.",
+       "cs": "Podrž L1/LB pro loadout a šipkami vlevo/vpravo procházej uložené zbraně."
+      },
+      {
+       "en": "If your car isn't nearby, head to the weapon locker at any Ammu-Nation. You'll need to drop all non-owned weapons before it opens.",
+       "cs": "Pokud auto nemáš po ruce, jdi k weapon lockeru v kterékoli Ammu-Nation. Než se otevře, musíš odhodit všechny cizí zbraně."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Like a gun you took off an enemy? Buy the same model at Ammu-Nation. Stashing a non-owned weapon in your trunk doesn't make it yours.",
+      "cs": "Líbí se ti zbraň sebraná nepříteli? Kup si stejný model v Ammu-Nation. Uložením cizí zbraně do kufru z ní vlastní nevznikne."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "MetaForge – What happens when you die in GTA 6",
+     "url": "https://metaforge.app/gta-6/what-happens-when-you-die-gta-6"
+    },
+    {
+     "title": "DTGRE – GTA 6 missing weapons, stash bags, trunk & impound",
+     "url": "https://www.dtgre.com/2026/11/gta-6-missing-weapons-stash-bags-trunk-impound.html"
+    },
+    {
+     "title": "Insider Gaming – GTA 6 Full Weapons Guide",
+     "url": "https://insider-gaming.com/gta-6-full-weapons-guide-types-and-how-to-buy/"
+    },
+    {
+     "title": "GTABase – GTA 6 Car Stealing Guide",
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-car-stealing-guide-how-to-steal-sell-keep-vehicles"
+    }
+   ],
+   "updated": "2026-11-28",
+   "legacyId": "zbrane-po-smrti"
+  },
+  {
+   "id": "gta-6-loadout-explained-how-many-guns",
+   "slug": {
+    "en": "gta-6-loadout-explained-how-many-guns",
+    "cs": "loadout-kolik-zbrani-uneses-a-jak-na-ne"
+   },
+   "chapter": "zbrane",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 loadout explained: how many guns you can carry and how people react",
+    "cs": "Loadout: kolik zbraní uneseš a jak na ně reaguje okolí"
+   },
+   "summary": {
+    "en": "The two-pistol, two-long-gun limit, the role of your car's trunk, and why the cops can stop you even when you're not shooting.",
+    "cs": "Limit dvou pistolí a dvou dlouhých zbraní, role kufru auta a proč tě policie může zastavit, i když nestřílíš."
+   },
+   "tags": [
+    "zbrane",
+    "loadout",
+    "policie",
+    "mechaniky"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Unlike GTA 5, you no longer carry an entire arsenal in your pocket. Each character only has a limited loadout on them; the rest stays in your personal car's trunk or in a weapon locker at Ammu-Nation.",
+      "cs": "Na rozdíl od GTA V už nenosíš celý arzenál v kapse. Každá postava má u sebe jen omezený loadout, zbytek leží v kufru osobního auta nebo ve weapon lockeru v Ammu-Nation."
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Two concealed sidearms (pistols) and two long guns.",
+       "cs": "Dvě skryté krátké zbraně (pistole) a dvě dlouhé zbraně."
+      },
+      {
+       "en": "Only one long gun can be slung on your back; you have to hold the other in your hands.",
+       "cs": "Na zádech se nosí jen jedna dlouhá zbraň; druhou musíš držet v ruce."
+      },
+      {
+       "en": "You can put long guns in any car's trunk temporarily, but only your personal car holds your full loadout permanently.",
+       "cs": "Do kufru jakéhokoli auta můžeš dlouhé zbraně dát dočasně, natrvalo drží celý loadout jen osobní auto."
+      },
+      {
+       "en": "Jason and Lucia can pass weapons to each other.",
+       "cs": "Jason a Lucia si mohou zbraně navzájem předávat."
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "A rifle on your back mostly won't bother anyone.",
+       "cs": "Puška na zádech většinou nikoho nevzruší."
+      },
+      {
+       "en": "A gun in your hand scares people off, and the police may warn you.",
+       "cs": "Zbraň v ruce lidi odhání a policie tě může varovat."
+      },
+      {
+       "en": "A gun raised and ready to fire in both hands escalates things up to a wanted level.",
+       "cs": "Zbraň připravená ke střelbě v obou rukou situaci eskaluje až k hledanosti."
+      },
+      {
+       "en": "You have a moment before carrying a gun triggers a wanted level – holster it or drop it.",
+       "cs": "Než nošení zbraně spustí hledanost, máš chvíli čas – zbraň schovej nebo odhoď."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Check your loadout at your car's trunk before a heist. Mid-mission, you often can't get to the supplies in your trunk.",
+      "cs": "Před loupeží si zkontroluj loadout u kufru auta. Uprostřed mise se k zásobám v kufru často nedostaneš."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "GTABoom – GTA 6 drops default lock-on, limits guns, sprint on L3",
+     "url": "https://www.gtaboom.com/gta-6-drops-default-lock-on-limits-guns-sprint-l3-204b"
+    },
+    {
+     "title": "MetaForge – Best Weapons in GTA 6",
+     "url": "https://metaforge.app/gta-6/best-weapons-gta-6"
+    },
+    {
+     "title": "MetaForge – What happens when you die in GTA 6",
+     "url": "https://metaforge.app/gta-6/what-happens-when-you-die-gta-6"
+    }
+   ],
+   "updated": "2026-11-28",
+   "legacyId": "loadout-a-noseni-zbrani"
+  },
+  {
+   "id": "best-aim-settings-in-gta-6-targeting-modes",
+   "slug": {
+    "en": "best-aim-settings-in-gta-6-targeting-modes",
+    "cs": "mireni-focus-a-doporucene-nastaveni-ovladani"
+   },
+   "chapter": "zbrane",
+   "kind": "guide",
+   "title": {
+    "en": "Best aim settings in GTA 6: targeting modes, Focus and controller setup",
+    "cs": "Míření, Focus a doporučené nastavení ovládání"
+   },
+   "summary": {
+    "en": "How the aiming modes work, what Focus does, what the hit marker colors mean, and which controller settings to pick.",
+    "cs": "Jak fungují režimy míření, co dělá Focus, co znamenají barvy zásahů a jaké nastavení zvolit na ovladači."
+   },
+   "tags": [
+    "boj",
+    "mireni",
+    "nastaveni",
+    "zacatecnik"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "The default aiming in GTA 6 is free aim with light snapping – far less automatic than in GTA 5. Enemies don't show up on the radar, so you have to spot them yourself.",
+      "cs": "Výchozí míření v GTA VI je free aim s mírným přichycením – výrazně méně automatické než v GTA V. Nepřátelé se nezobrazují na radaru, takže je musíš hledat očima."
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Lock-On – automatically aims at the nearest target. For beginners and casual play.",
+       "cs": "Lock-On – automaticky zamíří na nejbližší cíl. Pro začátečníky a pohodové hraní."
+      },
+      {
+       "en": "Partial – slows the reticle near a target but doesn't lock on. The best compromise.",
+       "cs": "Partial – zpomalí zaměřovač u cíle, ale nezamkne ho. Nejlepší kompromis."
+      },
+      {
+       "en": "Free Aim – no assistance.",
+       "cs": "Free Aim – bez asistence."
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Setting",
+       "cs": "Nastavení"
+      },
+      {
+       "en": "Recommended (Partial)",
+       "cs": "Doporučení (Partial)"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Targeting",
+        "cs": "Targeting"
+       },
+       {
+        "en": "Partial",
+        "cs": "Partial"
+       }
+      ],
+      [
+       {
+        "en": "Aim Assist Strength",
+        "cs": "Aim Assist Strength"
+       },
+       {
+        "en": "4",
+        "cs": "4"
+       }
+      ],
+      [
+       {
+        "en": "Horizontal/Vertical Aim Sensitivity",
+        "cs": "Horizontal/Vertical Aim Sensitivity"
+       },
+       {
+        "en": "8",
+        "cs": "8"
+       }
+      ],
+      [
+       {
+        "en": "Look Sensitivity",
+        "cs": "Look Sensitivity"
+       },
+       {
+        "en": "8–9",
+        "cs": "8–9"
+       }
+      ],
+      [
+       {
+        "en": "Look / Aim Acceleration",
+        "cs": "Look / Aim Acceleration"
+       },
+       {
+        "en": "7",
+        "cs": "7"
+       }
+      ],
+      [
+       {
+        "en": "Aim Response Curve",
+        "cs": "Aim Response Curve"
+       },
+       {
+        "en": "Precision",
+        "cs": "Precision"
+       }
+      ],
+      [
+       {
+        "en": "Quick Draw",
+        "cs": "Quick Draw"
+       },
+       {
+        "en": "On (in all modes)",
+        "cs": "On (ve všech režimech)"
+       }
+      ],
+      [
+       {
+        "en": "Cover Selection",
+        "cs": "Cover Selection"
+       },
+       {
+        "en": "Camera & Movement",
+        "cs": "Camera & Movement"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Focus slows down time and highlights lethal spots in red and incapacitating spots in yellow.",
+       "cs": "Focus zpomalí čas a zvýrazní smrtící místa červeně a zneškodňující žlutě."
+      },
+      {
+       "en": "Hit marker colors: white = hit, yellow = incapacitated, red = kill.",
+       "cs": "Barvy zásahů: bílá = zásah, žlutá = zneškodnění, červená = zabití."
+      },
+      {
+       "en": "Cover is on R1, sprint is a click of L3, and you swap shoulders with left on the D-pad.",
+       "cs": "Krytí je na R1, sprint na kliknutí L3, rameno přepneš šipkou vlevo."
+      },
+      {
+       "en": "Quick Draw: hold L2/LT and immediately press R2/RT.",
+       "cs": "Quick Draw: podrž L2/LT a hned zmáčkni R2/RT."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "If a corner or wall is blocking your view, try swapping shoulders first – it's quicker than changing the camera.",
+      "cs": "Když ti ve výhledu překáží roh nebo zeď, zkus nejdřív přepnout rameno – je to rychlejší než měnit kameru."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Don't copy your sensitivity values over from GTA 5 – the scales are different. Change one setting at a time and test it.",
+      "cs": "Hodnoty citlivosti nepřebírej z GTA V, stupnice jsou jiné. Měň vždy jen jedno nastavení a vyzkoušej ho."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer – GTA 6 Best Aim Settings",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-best-aim-settings-for-better-accuracy-and-combat/"
+    },
+    {
+     "title": "GTABoom – GTA 6 drops default lock-on, limits guns, sprint on L3",
+     "url": "https://www.gtaboom.com/gta-6-drops-default-lock-on-limits-guns-sprint-l3-204b"
+    }
+   ],
+   "updated": "2026-11-28",
+   "legacyId": "mireni-a-nastaveni"
+  },
+  {
+   "id": "gta-6-health-body-armor-adrenaline-and-melee",
+   "slug": {
+    "en": "gta-6-health-body-armor-adrenaline-and-melee",
+    "cs": "zdravi-neprustrelne-vesty-adrenaline-a-boj-zblizka"
+   },
+   "chapter": "zbrane",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 health, body armor, Adrenaline and melee combat",
+    "cs": "Zdraví, neprůstřelné vesty, Adrenaline a boj zblízka"
+   },
+   "summary": {
+    "en": "How to heal, where to buy armor, what Adrenaline is for, and how blocking and parrying work in melee combat.",
+    "cs": "Jak se léčit, kde koupit vestu, k čemu je Adrenaline a jak funguje blokování a parírování v boji zblízka."
+   },
+   "tags": [
+    "boj",
+    "zdravi",
+    "brneni",
+    "melee"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Body Armor – $250 at Ammu-Nation (at the same counter as the parachute).",
+       "cs": "Body Armor – v Ammu-Nation (u stejného pultu jako padák) za $250."
+      },
+      {
+       "en": "Zombix – full heal; buy it at grocery stores or find it around Leonida. Keep some in your loadout.",
+       "cs": "Zombix – plné vyléčení; koupíš v obchodech s potravinami nebo najdeš po Leonidě. Měj ho v loadoutu."
+      },
+      {
+       "en": "Food and drinks with a health icon restore HP; the rest only temporarily extend your health bar.",
+       "cs": "Jídlo a pití s ikonou zdraví doplní HP; ostatní jen dočasně prodlouží lištu zdraví."
+      },
+      {
+       "en": "Adrenaline – temporarily boosts your max health and reduces incoming damage. Ideal for tough firefights.",
+       "cs": "Adrenaline – dočasně zvýší maximální zdraví a sníží přijaté poškození. Ideální na těžké přestřelky."
+      },
+      {
+       "en": "Sleeping at a safehouse restores health.",
+       "cs": "Spánek v safehousu doplní zdraví."
+      },
+      {
+       "en": "Passive regeneration only partly refills your health when you avoid taking hits for a while.",
+       "cs": "Pasivní regenerace jen částečně doplní zdraví, když chvíli nedostáváš zásahy."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Melee combat features a held block and a timed parry. You can also crouch while moving and strafing.",
+      "cs": "Boj zblízka má držený blok a časované parírování. Krčit se dá i za pohybu a do stran."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Your criminal profile affects Focus too: characters with a Professional or Hardened profile recharge it with non-lethal takedowns, while Violent and Psycho recharge it with headshots. More in the Story section's criminal profile guide.",
+      "cs": "Kriminální profil ovlivňuje i Focus: postavy s profilem Professional nebo Hardened ho dobíjejí nesmrtícími zákroky, Violent a Psycho headshoty. Více v kapitole Příběh, článek o kriminálním profilu."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "With a Psycho or Irredeemable profile, you can't surrender to the police – a shootout with the cops can only end with you escaping or dying.",
+      "cs": "S profilem Psycho nebo Irredeemable se policii nemůžeš vzdát – přestřelka s policií pak končí jen útěkem nebo smrtí."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Dexerto – GTA 6 Body Armor",
+     "url": "https://www.dexerto.com/wikis/gta-6/equipment/body-armor/"
+    },
+    {
+     "title": "Gfinity – GTA 6: How to Heal",
+     "url": "https://www.gfinityesports.com/article/gta-6-how-to-heal"
+    },
+    {
+     "title": "GTABoom – GTA 6 drops default lock-on, limits guns, sprint on L3",
+     "url": "https://www.gtaboom.com/gta-6-drops-default-lock-on-limits-guns-sprint-l3-204b"
+    },
+    {
+     "title": "Dexerto – GTA 6 Criminal Profile System",
+     "url": "https://www.dexerto.com/wikis/gta-6/criminal-profile-system/"
+    },
+    {
+     "title": "MetaForge – Best Weapons in GTA 6",
+     "url": "https://metaforge.app/gta-6/best-weapons-gta-6"
+    }
+   ],
+   "updated": "2026-11-28",
+   "legacyId": "zdravi-vesty-a-boj-zblizka"
+  }
+ ]
+}

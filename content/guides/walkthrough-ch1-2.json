@@ -1,0 +1,4427 @@
+{
+ "updated": "2026-11-28",
+ "articles": [
+  {
+   "id": "mission-prologue",
+   "missionId": "prologue",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Prologue – GTA 6 mission walkthrough",
+    "cs": "Prologue – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Prologue, a Chapter 1 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Prologue z 1. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-1",
+    "story"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "15 min",
+    "cs": "15 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Opening mission of Chapter 1 (Just Like Paradise), played as Lucia Caminos. It starts automatically in the prison counseling scene at the Hamlet correctional facility; there is no unlock requirement.",
+      "cs": "Úvodní mise 1. kapitoly (Just Like Paradise), hraje se za Lucii Caminos. Začne automaticky scénou poradenství ve vězení v Hamletu, nic není potřeba odemknout."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Lucia. Chapter 1, mission #1.",
+      "cs": "Postava: Lucia. Kapitola 1, mise č. 1."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Follow the guard to the counseling session and talk through your arrest and early-release chances.",
+       "cs": "Následuj dozorce na pohovor a proběhni rozhovor o svém zatčení a šancích na předčasné propuštění."
+      },
+      {
+       "en": "Play through the robbery flashback that follows, using the on-screen prompts to learn movement, camera and interactions.",
+       "cs": "Projdi navazující flashback s loupeží a podle nápověd na obrazovce se nauč pohyb, kameru a interakce."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Nothing can be missed here and no money is needed - treat it as the tutorial.",
+      "cs": "Nic tu nelze zmeškat a nepotřebuješ peníze - ber to jako tutoriál."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "No cash reward reported; it leads straight into Gone Fishing.",
+      "cs": "Žádná peněžní odměna není uváděna; mise přímo navazuje na Gone Fishing."
+     }
+    }
+   ],
+   "related": [
+    "mission-gone-fishing"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 1 guide",
+     "url": "https://gamingpromax.com/gta-6-chapter-1-guide/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-gone-fishing",
+   "missionId": "gone-fishing",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Gone Fishing – GTA 6 mission walkthrough",
+    "cs": "Gone Fishing – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Gone Fishing, a Chapter 1 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Gone Fishing z 1. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-1",
+    "story"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "20 min",
+    "cs": "20 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as Jason, starting on a boat with Cal while Donnie's plane flies overhead. Unlocked by finishing the Prologue.",
+      "cs": "Hraje se za Jasona, začíná na lodi s Calem, zatímco nad vámi letí Donnieho letadlo. Odemkne se po Prologue."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Jason. Chapter 1, mission #2.",
+      "cs": "Postava: Jason. Kapitola 1, mise č. 2."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Follow Donnie's plane and collect the packages it drops.",
+       "cs": "Sleduj Donnieho letadlo a seber balíky, které shazuje."
+      },
+      {
+       "en": "Reach the Kingfisher camp in Pelican Valley and free Donnie from the shack.",
+       "cs": "Dostaň se do tábora Kingfisherů v Pelican Valley a vysvoboď Donnieho z chatrče."
+      },
+      {
+       "en": "Return to the seaplane and fly back to Brian's Marina.",
+       "cs": "Vrať se k hydroplánu a doleť zpět do Brian's Marina."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Non-lethal takedowns are reported to help your reputation. Check the white-and-red trailer for hidden cash before you leave.",
+      "cs": "Nesmrtící zneškodnění údajně pomáhají reputaci. Než odejdeš, prohledej bílo-červený přívěs - ukrývá peníze."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Hidden cash in the trailer (amount not confirmed); Jason's Key Lento house becomes your base.",
+      "cs": "Skrytá hotovost v přívěsu (částka nepotvrzena); Jasonův dům v Key Lento se stává základnou."
+     }
+    }
+   ],
+   "related": [
+    "mission-prologue",
+    "mission-gear-up"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 1 guide",
+     "url": "https://gamingpromax.com/gta-6-chapter-1-guide/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-gear-up",
+   "missionId": "gear-up",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Gear Up – GTA 6 mission walkthrough",
+    "cs": "Gear Up – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Gear Up, a Chapter 1 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Gear Up z 1. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-1",
+    "story"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "5 min",
+    "cs": "5 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as Jason. Starts at the gun shop (Ammu-Nation) near his house; you buy your first longarm.",
+      "cs": "Hraje se za Jasona. Začíná v obchodě se zbraněmi (Ammu-Nation) poblíž jeho domu, kde si koupíš první dlouhou zbraň."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Jason. Chapter 1, mission #3.",
+      "cs": "Postava: Jason. Kapitola 1, mise č. 3."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Talk to the clerk and buy a long gun.",
+       "cs": "Promluv s prodavačem a kup si dlouhou zbraň."
+      },
+      {
+       "en": "Leave the shop and fight off the Kingfish gang members waiting outside.",
+       "cs": "Vyjdi ven a odraž členy gangu Kingfish, kteří tam čekají."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "A shotgun is cheap enough early on. Use cover and save upgrades for later.",
+      "cs": "Brokovnice je na začátku dost levná. Používej krytí a vylepšení si nech na později."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Your first longarm; no cash reward reported.",
+      "cs": "První dlouhá zbraň; peněžní odměna není uváděna."
+     }
+    }
+   ],
+   "related": [
+    "mission-gone-fishing",
+    "mission-unwanted-attention"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 1 guide",
+     "url": "https://gamingpromax.com/gta-6-chapter-1-guide/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-unwanted-attention",
+   "missionId": "unwanted-attention",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Unwanted Attention – GTA 6 mission walkthrough",
+    "cs": "Unwanted Attention – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Unwanted Attention, a Chapter 1 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Unwanted Attention z 1. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-1",
+    "story"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "medium",
+   "time": {
+    "en": "15 min",
+    "cs": "15 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as Jason. Cal asks for help recovering Brian's payment from the Hamlet police impound. Follows the early Gone Fishing missions.",
+      "cs": "Hraje se za Jasona. Cal tě požádá o pomoc při získání Brianovy platby z policejního odtahového parkoviště v Hamletu. Navazuje na úvodní mise."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Jason. Chapter 1, mission #4.",
+      "cs": "Postava: Jason. Kapitola 1, mise č. 4."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Travel with Cal to the Hamlet police impound and find the red Imponte Phoenix.",
+       "cs": "Odjeď s Calem na policejní odtahovku v Hamletu a najdi červený Imponte Phoenix."
+      },
+      {
+       "en": "Get the car off the tow truck and escape the police.",
+       "cs": "Sundej auto z odtahovky a unikni policii."
+      },
+      {
+       "en": "Visit a Pay 'n' Spray, then deliver the car to Brian's garage.",
+       "cs": "Zajeď do Pay 'n' Spray a pak auto doruč do Brianovy garáže."
+      },
+      {
+       "en": "Change clothing or accessories before you finish.",
+       "cs": "Před dokončením změň oblečení nebo doplňky."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Police can recognize your clothes and vehicle, so shaking the search is not always enough - change both.",
+      "cs": "Policie pozná oblečení i vozidlo, takže jen utéct z pátrání nestačí - změň obojí."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "$150 and police scanner functionality.",
+      "cs": "$150 a funkce policejního skeneru."
+     }
+    }
+   ],
+   "related": [
+    "mission-gear-up",
+    "mission-lab-fees"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 1 guide",
+     "url": "https://gamingpromax.com/gta-6-chapter-1-guide/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-lab-fees",
+   "missionId": "lab-fees",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Lab Fees – GTA 6 mission walkthrough",
+    "cs": "Lab Fees – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Lab Fees, a Chapter 1 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Lab Fees z 1. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-1",
+    "story"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "10 min",
+    "cs": "10 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as Jason. Brian sends you to a marked boutique in Key Lento to collect what a tenant owes.",
+      "cs": "Hraje se za Jasona. Brian tě pošle do označeného butiku v Key Lento vybrat dluh nájemníka."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Jason. Chapter 1, mission #5.",
+      "cs": "Postava: Jason. Kapitola 1, mise č. 5."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Speak to the clerk, then enter the hidden lab behind the shop (code 0420).",
+       "cs": "Promluv s prodavačem a vstup do skryté laboratoře za obchodem (kód 0420)."
+      },
+      {
+       "en": "Collect the merchandise.",
+       "cs": "Seber zboží."
+      },
+      {
+       "en": "Deliver it to Brian's lockup (code 7700).",
+       "cs": "Doruč ho do Brianova skladu (kód 7700)."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "One guide says the lab code comes from the clerk or a note in the shop; the codes are fixed.",
+      "cs": "Jeden návod uvádí, že kód zjistíš od prodavače nebo z poznámky v obchodě; kódy jsou pevné."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "$600, paid to the mailbox outside Jason's house.",
+      "cs": "$600, vyplacené do schránky před Jasonovým domem."
+     }
+    }
+   ],
+   "related": [
+    "mission-unwanted-attention",
+    "mission-pipework"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 1 guide",
+     "url": "https://gamingpromax.com/gta-6-chapter-1-guide/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-pipework",
+   "missionId": "pipework",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Pipework – GTA 6 mission walkthrough",
+    "cs": "Pipework – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Pipework, a Chapter 1 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Pipework z 1. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-1",
+    "story"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "10 min",
+    "cs": "10 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as Jason. Mandy asks for help at her house - a rent-collection visit that turns into a plumbing job.",
+      "cs": "Hraje se za Jasona. Mandy tě požádá o pomoc u sebe doma - výběr nájmu se změní v instalatérskou práci."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Jason. Chapter 1, mission #6.",
+      "cs": "Postava: Jason. Kapitola 1, mise č. 6."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Go inside and locate the plumbing problem.",
+       "cs": "Jdi dovnitř a najdi problém s potrubím."
+      },
+      {
+       "en": "Use the plunger first, then finish the job with the wrench.",
+       "cs": "Nejdřív použij zvon, pak práci dokonči klíčem."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Pick up the Macizo cigar outside before leaving.",
+      "cs": "Než odejdeš, seber před domem doutník Macizo."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Macizo cigar (optional item).",
+      "cs": "Doutník Macizo (volitelný předmět)."
+     }
+    }
+   ],
+   "related": [
+    "mission-lab-fees",
+    "mission-just-a-scratch"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 1 guide",
+     "url": "https://gamingpromax.com/gta-6-chapter-1-guide/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-just-a-scratch",
+   "missionId": "just-a-scratch",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Just a Scratch – GTA 6 mission walkthrough",
+    "cs": "Just a Scratch – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Just a Scratch, a Chapter 1 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Just a Scratch z 1. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-1",
+    "story"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "5 min",
+    "cs": "5 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as Jason. Take Jason's Ganado to Coastal Auto Care and speak to Joey. Sources disagree on where this sits in the order, so do it when the marker appears.",
+      "cs": "Hraje se za Jasona. Odvez Jasonovo Ganado do Coastal Auto Care a promluv s Joeym. Zdroje se v pořadí mise rozcházejí, spusť ji tedy, až se objeví značka."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Jason. Chapter 1, mission #7.",
+      "cs": "Postava: Jason. Kapitola 1, mise č. 7."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Drive to Coastal Auto Care and enter the garage.",
+       "cs": "Dojeď do Coastal Auto Care a vjeď do garáže."
+      },
+      {
+       "en": "Take the free full engine repair.",
+       "cs": "Využij bezplatnou kompletní opravu motoru."
+      },
+      {
+       "en": "Pick a respray colour and leave.",
+       "cs": "Vyber barvu přelakování a odjeď."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Skip the paid upgrades - one guide says the vehicle is replaced later.",
+      "cs": "Placená vylepšení vynech - jeden návod uvádí, že vozidlo bude později nahrazeno."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Free engine repair and respray.",
+      "cs": "Bezplatná oprava motoru a přelakování."
+     }
+    }
+   ],
+   "related": [
+    "mission-pipework",
+    "mission-hey-arnold"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 1 guide",
+     "url": "https://gamingpromax.com/gta-6-chapter-1-guide/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-hey-arnold",
+   "missionId": "hey-arnold",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Hey Arnold! – GTA 6 mission walkthrough",
+    "cs": "Hey Arnold! – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Hey Arnold!, a Chapter 1 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Hey Arnold! z 1. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-1",
+    "story"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "medium",
+   "time": {
+    "en": "20 min",
+    "cs": "20 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as Jason. Brian and Cal want you to track down Brian's broker Arnold; it starts at the pool bar.",
+      "cs": "Hraje se za Jasona. Brian a Cal chtějí, abys vypátral Brianova makléře Arnolda; mise začíná u barového bazénu."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Jason. Chapter 1, mission #10.",
+      "cs": "Postava: Jason. Kapitola 1, mise č. 10."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Pick up Cal and find Arnold.",
+       "cs": "Vyzvedni Cala a najdi Arnolda."
+      },
+      {
+       "en": "Chase his vehicle and fight off the motorcycle attackers.",
+       "cs": "Pronásleduj jeho vozidlo a odraž útočníky na motorkách."
+      },
+      {
+       "en": "Continue the chase on foot and decide whether to kill or spare Arnold.",
+       "cs": "Pokračuj pěšky a rozhodni se, zda Arnolda zabiješ, nebo ušetříš."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Hold both sticks for Focus Mode to hit moving targets. Sparing Arnold is the less violent route; the story continues either way.",
+      "cs": "Pro zásahy pohyblivých cílů použij Focus Mode (stisk obou páček). Ušetření Arnolda je mírnější cesta; příběh pokračuje v obou případech."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Contains a kill-or-spare choice.",
+      "cs": "Obsahuje volbu zabít, nebo ušetřit."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "No reward reported.",
+      "cs": "Odměna není uváděna."
+     }
+    }
+   ],
+   "related": [
+    "mission-just-a-scratch",
+    "mission-island-dreams"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 1 guide",
+     "url": "https://gamingpromax.com/gta-6-chapter-1-guide/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-island-dreams",
+   "missionId": "island-dreams",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Island Dreams – GTA 6 mission walkthrough",
+    "cs": "Island Dreams – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Island Dreams, a Chapter 1 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Island Dreams z 1. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-1",
+    "story"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "15 min",
+    "cs": "15 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as Jason. Kenton Rees at the dive shop hires you to lead a bachelor-party dive to a shipwreck.",
+      "cs": "Hraje se za Jasona. Kenton Rees z potápěčského obchodu tě najme, abys vedl potápění svatebního mejdanu k vraku."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Jason. Chapter 1, mission #11.",
+      "cs": "Postava: Jason. Kapitola 1, mise č. 11."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Take the boat to the dive site and equip scuba gear.",
+       "cs": "Odplul lodí k místu ponoru a nasaď potápěčskou výstroj."
+      },
+      {
+       "en": "Lead the group to the shipwreck.",
+       "cs": "Veď skupinu k vraku."
+      },
+      {
+       "en": "Use the metal detector to find three golden chests.",
+       "cs": "Pomocí detektoru kovů najdi tři zlaté truhly."
+      },
+      {
+       "en": "Deal with the shark, then return to the boat.",
+       "cs": "Vyřeš žraloka a vrať se na loď."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Two harpoon hits drive the shark off. You can also film sea life along the way.",
+      "cs": "Dva zásahy harpunou žraloka odeženou. Cestou můžeš natáčet mořský život."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "$400.",
+      "cs": "$400."
+     }
+    }
+   ],
+   "related": [
+    "mission-hey-arnold",
+    "mission-feng-shui"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 1 guide",
+     "url": "https://gamingpromax.com/gta-6-chapter-1-guide/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-feng-shui",
+   "missionId": "feng-shui",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Feng Shui – GTA 6 mission walkthrough",
+    "cs": "Feng Shui – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Feng Shui, a Chapter 1 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Feng Shui z 1. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-1",
+    "story"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "10 min",
+    "cs": "10 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as Jason. Cal comes to the house to help rearrange furniture before Lucia arrives.",
+      "cs": "Hraje se za Jasona. Cal přijde do domu pomoct s přesunem nábytku, než dorazí Lucia."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Jason. Chapter 1, mission #12.",
+      "cs": "Postava: Jason. Kapitola 1, mise č. 12."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Move the TV, coffee table, couch and chair as directed.",
+       "cs": "Přesuň televizi, konferenční stolek, gauč a křeslo podle pokynů."
+      },
+      {
+       "en": "Play the two arcade games (Tenebrae Lux and Street Trash III) when prompted.",
+       "cs": "Zahraj si obě arkádové hry (Tenebrae Lux a Street Trash III), až budeš vyzván."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "The arcade sequences are scripted; you don't have to finish them.",
+      "cs": "Arkádové pasáže jsou skriptované, dohrát je nemusíš."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "No reward reported; Coming Home follows.",
+      "cs": "Odměna není uváděna; navazuje Coming Home."
+     }
+    }
+   ],
+   "related": [
+    "mission-island-dreams",
+    "mission-coming-home"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 1 guide",
+     "url": "https://gamingpromax.com/gta-6-chapter-1-guide/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-coming-home",
+   "missionId": "coming-home",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Coming Home – GTA 6 mission walkthrough",
+    "cs": "Coming Home – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Coming Home, a Chapter 1 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Coming Home z 1. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-1",
+    "story"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "25 min",
+    "cs": "25 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as Jason. Triggered after Feng Shui by news of Lucia's release; you collect her from Hamlet Correctional Facility.",
+      "cs": "Hraje se za Jasona. Spustí se po Feng Shui zprávou o Lucině propuštění; vyzvedneš ji z Hamlet Correctional Facility."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Jason. Chapter 1, mission #19.",
+      "cs": "Postava: Jason. Kapitola 1, mise č. 19."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Optionally run errands: groceries, flowers, a necklace (reported $425), a haircut, and Lucia's clothes from Andy.",
+       "cs": "Volitelně vyřiď pochůzky: nákup, květiny, náhrdelník (uváděno $425), střih a Luciino oblečení od Andyho."
+      },
+      {
+       "en": "Pick up Lucia at Hamlet Correctional Facility.",
+       "cs": "Vyzvedni Lucii v Hamlet Correctional Facility."
+      },
+      {
+       "en": "Finish the homecoming scene at the Rusty Anchor bar.",
+       "cs": "Dokonči scénu uvítání v baru Rusty Anchor."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Keep Lucia's clothes in your vehicle for the pickup; the optional errands raise the relationship rating.",
+      "cs": "Luciino oblečení měj ve vozidle pro vyzvednutí; volitelné pochůzky zvyšují hodnocení vztahu."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Relationship progress; no cash reported.",
+      "cs": "Posun ve vztahu; peníze nejsou uváděny."
+     }
+    }
+   ],
+   "related": [
+    "mission-feng-shui",
+    "mission-clean-up-after-donnie"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 1 guide",
+     "url": "https://gamingpromax.com/gta-6-chapter-1-guide/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-clean-up-after-donnie",
+   "missionId": "clean-up-after-donnie",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Clean Up After Donnie – GTA 6 mission walkthrough",
+    "cs": "Clean Up After Donnie – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Clean Up After Donnie, a Chapter 1 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Clean Up After Donnie z 1. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-1",
+    "story"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "medium",
+   "time": {
+    "en": "15 min",
+    "cs": "15 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as Jason. Donnie phones about a botched delivery in Hamlet.",
+      "cs": "Hraje se za Jasona. Donnie zavolá kvůli zpackanému doručení v Hamletu."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Jason. Chapter 1, mission #20.",
+      "cs": "Postava: Jason. Kapitola 1, mise č. 20."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Speak to the fisherman at the docks.",
+       "cs": "Promluv s rybářem v docích."
+      },
+      {
+       "en": "Recover the package from under the shelter.",
+       "cs": "Vyzvedni balík zpod přístřešku."
+      },
+      {
+       "en": "Clear the guards at the shack.",
+       "cs": "Vyčisti stráže u chatrče."
+      },
+      {
+       "en": "Deliver the drugs to Donnie's trailer in Key Lento.",
+       "cs": "Doruč drogy do Donnieho přívěsu v Key Lento."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "$600, paid to the mailbox.",
+      "cs": "$600 do schránky."
+     }
+    }
+   ],
+   "related": [
+    "mission-coming-home",
+    "mission-buck-me"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 1 guide",
+     "url": "https://gamingpromax.com/gta-6-chapter-1-guide/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-buck-me",
+   "missionId": "buck-me",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Buck Me – GTA 6 mission walkthrough",
+    "cs": "Buck Me – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Buck Me, a Chapter 1 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Buck Me z 1. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-1",
+    "story"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "10 min",
+    "cs": "10 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as Jason. Lucia asks him to open a bank account; it starts at the Fleeca branch in Key Lento.",
+      "cs": "Hraje se za Jasona. Lucia ho požádá o založení účtu; začíná v pobočce Fleeca v Key Lento."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Jason. Chapter 1, mission #21.",
+      "cs": "Postava: Jason. Kapitola 1, mise č. 21."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Speak to the teller and the manager and finish the account conversation.",
+       "cs": "Promluv s pokladní a manažerem a dokonči rozhovor o účtu."
+      },
+      {
+       "en": "At home, open the BuckMe app and complete the Family Savings introduction.",
+       "cs": "Doma otevři aplikaci BuckMe a dokonči úvod do Family Savings."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Money in Family Savings can't be withdrawn, so don't lock away cash you need soon. ATM deposits are safer than carrying cash.",
+      "cs": "Peníze ve Family Savings nelze vybrat, nevkládej tam hotovost, kterou brzy potřebuješ. Vklad na bankomatu je bezpečnější než nošení peněz."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "$100 welcome deposit and BuckMe unlocked.",
+      "cs": "Uvítací vklad $100 a odemčené BuckMe."
+     }
+    }
+   ],
+   "related": [
+    "mission-clean-up-after-donnie",
+    "mission-down-to-earth"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 1 guide",
+     "url": "https://gamingpromax.com/gta-6-chapter-1-guide/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-down-to-earth",
+   "missionId": "down-to-earth",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Down to Earth – GTA 6 mission walkthrough",
+    "cs": "Down to Earth – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Down to Earth, a Chapter 1 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Down to Earth z 1. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-1",
+    "story"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "medium",
+   "time": {
+    "en": "30 min",
+    "cs": "30 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Brian gives this job at the marina; Lucia joins Jason for the flight. Starts at Brian's Marina.",
+      "cs": "Práci zadá Brian v marině; Lucia se připojí k Jasonovi při letu. Začíná v Brian's Marina."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: varies. Chapter 1, mission #22.",
+      "cs": "Postava: různé. Kapitola 1, mise č. 22."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Pressure-wash the boat.",
+       "cs": "Vyčisti loď tlakovou myčkou."
+      },
+      {
+       "en": "Fly with Lucia to Bobcat Bay and complete the pickup.",
+       "cs": "Leť s Lucií do Bobcat Bay a vyzvedni zásilku."
+      },
+      {
+       "en": "Make the drop-offs at the marked water locations.",
+       "cs": "Rozvez zásilky na označená místa na vodě."
+      },
+      {
+       "en": "Return home and hide the narcotics in the shed.",
+       "cs": "Vrať se domů a ukryj drogy v kůlně."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "After the mission, accept Lucia's morning meditation at home. It may count toward a trophy and is reported as unavailable after Chapter 1.",
+      "cs": "Po misi přijmi Luciinu ranní meditaci doma. Může se počítat do trofeje a po 1. kapitole je údajně nedostupná."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Meditation with Lucia is missable.",
+      "cs": "Meditace s Lucií je zmeškatelná."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Unlocks the meditation with Lucia.",
+      "cs": "Odemkne meditaci s Lucií."
+     }
+    }
+   ],
+   "related": [
+    "mission-buck-me",
+    "mission-day-release"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 1 guide",
+     "url": "https://gamingpromax.com/gta-6-chapter-1-guide/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-day-release",
+   "missionId": "day-release",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Day Release – GTA 6 mission walkthrough",
+    "cs": "Day Release – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Day Release, a Chapter 1 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Day Release z 1. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-1",
+    "story"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "medium",
+   "time": {
+    "en": "25 min",
+    "cs": "25 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as both Jason and Lucia. Mattia and Kat invite you to a day of partying starting at the Rusty Anchor, with yacht-related objectives.",
+      "cs": "Hraje se za Jasona i Lucii. Mattia a Kat vás pozvou na den party od Rusty Anchor s úkoly kolem jachty."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Both. Chapter 1, mission #25.",
+      "cs": "Postava: Both. Kapitola 1, mise č. 25."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Meet Mattia and Kat at the Rusty Anchor.",
+       "cs": "Sejdi se s Mattiou a Kat v Rusty Anchor."
+      },
+      {
+       "en": "Follow them through the day and the yacht objectives.",
+       "cs": "Sleduj je během dne a splň úkoly s jachtou."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Follow the markers; scripted effects can limit visibility and movement.",
+      "cs": "Drž se značek; skriptované efekty mohou omezit výhled a pohyb."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Optional Clock Out (drive Lucia home before 4pm) is tied to this period.",
+      "cs": "S tímto obdobím souvisí volitelné Clock Out (odvézt Lucii domů před 16:00)."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "No reward reported. Ring the Bell! is a missable follow-up reported by GTABase.",
+      "cs": "Odměna není uváděna. Zmeškatelné Ring the Bell! je podle GTABase navazující úkol."
+     }
+    }
+   ],
+   "related": [
+    "mission-down-to-earth",
+    "mission-clear-skies"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 1 guide",
+     "url": "https://gamingpromax.com/gta-6-chapter-1-guide/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-clear-skies",
+   "missionId": "clear-skies",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Clear Skies – GTA 6 mission walkthrough",
+    "cs": "Clear Skies – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Clear Skies, a Chapter 1 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Clear Skies z 1. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-1",
+    "story"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "hard",
+   "time": {
+    "en": "25 min",
+    "cs": "25 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as Jason. Brian sends you to help Donnie; it starts in Southwind and involves a biker group.",
+      "cs": "Hraje se za Jasona. Brian tě pošle pomoct Donniemu; začíná v Southwind a týká se motorkářského gangu."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Jason. Chapter 1, mission #27.",
+      "cs": "Postava: Jason. Kapitola 1, mise č. 27."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Fly to the marked points and escort the aircraft.",
+       "cs": "Leť na označená místa a doprovoď letoun."
+      },
+      {
+       "en": "Survive the airstrip firefight.",
+       "cs": "Přežij přestřelku na letišti."
+      },
+      {
+       "en": "Rescue Donnie and protect him during the escape.",
+       "cs": "Zachraň Donnieho a chraň ho při útěku."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Water takeoff is easier than a runway one. When told to catch Donnie, take a motorcycle rather than fighting endless spawns.",
+      "cs": "Vzlet z vody je snazší než z dráhy. Když máš Donnieho dohnat, vezmi motorku místo boje s nekonečnými nepřáteli."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "No reward reported.",
+      "cs": "Odměna není uváděna."
+     }
+    }
+   ],
+   "related": [
+    "mission-day-release",
+    "mission-swamped"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 1 guide",
+     "url": "https://gamingpromax.com/gta-6-chapter-1-guide/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-swamped",
+   "missionId": "swamped",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Swamped – GTA 6 mission walkthrough",
+    "cs": "Swamped – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Swamped, a Chapter 1 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Swamped z 1. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-1",
+    "story"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "hard",
+   "time": {
+    "en": "25 min",
+    "cs": "25 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Brian (with Lori) briefs you at the marina before the Kingfishers job; Jason enters Kingfisher territory.",
+      "cs": "Brian (s Lori) tě zasvětí v marině před akcí proti Kingfisherům; Jason vstoupí na jejich území."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: varies. Chapter 1, mission #29.",
+      "cs": "Postava: různé. Kapitola 1, mise č. 29."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Enter Kingfisher territory and escape with Brian.",
+       "cs": "Vstup na území Kingfisherů a uteč s Brianem."
+      },
+      {
+       "en": "Use the helicopter when the objective changes and track the target.",
+       "cs": "Když se změní cíl, použij vrtulník a sleduj cíl."
+      },
+      {
+       "en": "Jump onto the target boat during the chase.",
+       "cs": "Při honičce naskoč na cílovou loď."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Bring ammo and Zombix, and stay near Brian. If the boat-jump prompt doesn't show, move closer to the vessel.",
+      "cs": "Vezmi munici a Zombix a drž se u Briana. Pokud se nezobrazí výzva ke skoku, přibliž se k lodi."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "No reward reported.",
+      "cs": "Odměna není uváděna."
+     }
+    }
+   ],
+   "related": [
+    "mission-clear-skies",
+    "mission-don-gone"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 1 guide",
+     "url": "https://gamingpromax.com/gta-6-chapter-1-guide/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-don-gone",
+   "missionId": "don-gone",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Don Gone – GTA 6 mission walkthrough",
+    "cs": "Don Gone – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Don Gone, a Chapter 1 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Don Gone z 1. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-1",
+    "story"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "15 min",
+    "cs": "15 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as Jason. Brian sends you to clear out Donnie's trailer in Key Lento.",
+      "cs": "Hraje se za Jasona. Brian tě pošle vyklidit Donnieho přívěs v Key Lento."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Jason. Chapter 1, mission #30.",
+      "cs": "Postava: Jason. Kapitola 1, mise č. 30."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Collect Donnie's bag and personal items.",
+       "cs": "Seber Donnieho tašku a osobní věci."
+      },
+      {
+       "en": "Take his car, open the trunk and take the H&L .38.",
+       "cs": "Vezmi jeho auto, otevři kufr a vezmi H&L .38."
+      },
+      {
+       "en": "Drive to the disposal site and destroy the car.",
+       "cs": "Odjeď na místo likvidace a auto znič."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Make a manual save first.",
+      "cs": "Nejdřív si ručně ulož hru."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Destroying the car before taking the revolver permanently forfeits it.",
+      "cs": "Zničíš-li auto dřív, než vezmeš revolver, přijdeš o něj nadobro."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Donnie's H&L .38 revolver (unique variant).",
+      "cs": "Donnieho revolver H&L .38 (unikátní varianta)."
+     }
+    }
+   ],
+   "related": [
+    "mission-swamped",
+    "mission-recalibration"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 1 guide",
+     "url": "https://gamingpromax.com/gta-6-chapter-1-guide/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-recalibration",
+   "missionId": "recalibration",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Recalibration – GTA 6 mission walkthrough",
+    "cs": "Recalibration – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Recalibration, a Chapter 1 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Recalibration z 1. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-1",
+    "story"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "15 min",
+    "cs": "15 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Cal asks you to cheer him up; played as Jason with Lucia, leading directly into Tourist Trap. Treat it as the point of no return for Chapter 1.",
+      "cs": "Cal chce rozveselit; hraje se za Jasona s Lucií a mise přímo vede do Tourist Trap. Ber ji jako bod bez návratu 1. kapitoly."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Jason. Chapter 1, mission #32.",
+      "cs": "Postava: Jason. Kapitola 1, mise č. 32."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Spend time with Cal and Lucia as the objectives direct.",
+       "cs": "Tráv čas s Calem a Lucií podle cílů."
+      },
+      {
+       "en": "Continue straight into Tourist Trap.",
+       "cs": "Pokračuj rovnou do Tourist Trap."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Finish your checklist and make a separate manual save first. Moving at least $5,000 into Family Savings is suggested.",
+      "cs": "Dokonči seznam úkolů a udělej si samostatné ruční uložení. Doporučuje se přesunout alespoň $5,000 do Family Savings."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Free roam and Jason's Key Lento house are lost afterwards.",
+      "cs": "Poté ztratíš volný režim i Jasonův dům v Key Lento."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "No reward reported.",
+      "cs": "Odměna není uváděna."
+     }
+    }
+   ],
+   "related": [
+    "mission-don-gone",
+    "mission-tourist-trap"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 1 guide",
+     "url": "https://gamingpromax.com/gta-6-chapter-1-guide/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-tourist-trap",
+   "missionId": "tourist-trap",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Tourist Trap – GTA 6 mission walkthrough",
+    "cs": "Tourist Trap – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Tourist Trap, a Chapter 1 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Tourist Trap z 1. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-1",
+    "story"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "hard",
+   "time": {
+    "en": "25 min",
+    "cs": "25 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Jason and Lucia take a package job from Mattia at the Visitor Center. You mostly control Lucia while protecting Jason.",
+      "cs": "Jason a Lucia přijmou od Mattii práci s balíkem ve Visitor Center. Většinu času hraješ za Lucii a chráníš Jasona."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Both. Chapter 1, mission #33.",
+      "cs": "Postava: Both. Kapitola 1, mise č. 33."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Enter the Visitor Center and reach the lockers.",
+       "cs": "Vejdi do Visitor Center a dojdi k přihrádkám."
+      },
+      {
+       "en": "Collect the marked bag and adapt as objectives change.",
+       "cs": "Vezmi označenou tašku a přizpůsob se měnícím se cílům."
+      },
+      {
+       "en": "Escape the corrupt officers and reach the docks by boat.",
+       "cs": "Unikni zkorumpovaným policistům a dostaň se člunem do doků."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Use Focus Mode to spot enemies and hazards; watch for explosive canisters near incoming vehicles and use healing items.",
+      "cs": "Focus Mode ti pomůže odhalit nepřátele a rizika; dej pozor na výbušné nádoby u přijíždějících vozidel a používej léčivé předměty."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Jason's death fails the mission. Cash in your pockets is reported lost during the story - bank it first.",
+      "cs": "Jasonova smrt misi selže. Hotovost v kapsách údajně během příběhu zmizí - nejdřív ji ulož do banky."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "No reward reported; leads into Home Sweet Home.",
+      "cs": "Odměna není uváděna; vede do Home Sweet Home."
+     }
+    }
+   ],
+   "related": [
+    "mission-recalibration",
+    "mission-home-sweet-home"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 1 guide",
+     "url": "https://gamingpromax.com/gta-6-chapter-1-guide/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-home-sweet-home",
+   "missionId": "home-sweet-home",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Home Sweet Home – GTA 6 mission walkthrough",
+    "cs": "Home Sweet Home – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Home Sweet Home, a Chapter 1 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Home Sweet Home z 1. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-1",
+    "story"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "medium",
+   "time": {
+    "en": "20 min",
+    "cs": "20 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as Lucia, directly after Tourist Trap.",
+      "cs": "Hraje se za Lucii, hned po Tourist Trap."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Lucia. Chapter 1, mission #34.",
+      "cs": "Postava: Lucia. Kapitola 1, mise č. 34."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Enter the burning house and defeat the intruders.",
+       "cs": "Vejdi do hořícího domu a poraz vetřelce."
+      },
+      {
+       "en": "Avoid the fire and collect personal items.",
+       "cs": "Vyhýbej se ohni a seber osobní věci."
+      },
+      {
+       "en": "Escape the police zone and reach the next location.",
+       "cs": "Unikni z policejní zóny a dojeď na další místo."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Escape in Andy's vehicle or by boat from the docks; avoid busy roads where police and helicopters spot you.",
+      "cs": "Uteč Andyho vozidlem nebo lodí z doků; vyhni se rušným silnicím, kde tě zahlédne policie a vrtulníky."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "No reward reported.",
+      "cs": "Odměna není uváděna."
+     }
+    }
+   ],
+   "related": [
+    "mission-tourist-trap",
+    "mission-discharge-time"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 1 guide",
+     "url": "https://gamingpromax.com/gta-6-chapter-1-guide/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-discharge-time",
+   "missionId": "discharge-time",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Discharge Time – GTA 6 mission walkthrough",
+    "cs": "Discharge Time – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Discharge Time, a Chapter 1 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Discharge Time z 1. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-1",
+    "story"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "hard",
+   "time": {
+    "en": "25 min",
+    "cs": "25 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Trouble at Vice City Hospital; you control Lucia while protecting Jason. Final mission of Chapter 1.",
+      "cs": "Potíže ve Vice City Hospital; ovládáš Lucii a chráníš Jasona. Poslední mise 1. kapitoly."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Both. Chapter 1, mission #35.",
+      "cs": "Postava: Both. Kapitola 1, mise č. 35."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Reach Jason's hospital room and follow the escape objectives.",
+       "cs": "Dojdi do Jasonova pokoje a plň cíle útěku."
+      },
+      {
+       "en": "Get to the ambulance bay.",
+       "cs": "Dostaň se k ambulanci."
+      },
+      {
+       "en": "Defend the ambulance until the escape is complete.",
+       "cs": "Braň sanitku, dokud útěk neskončí."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "In heavy combat use Focus Mode and shoot enemy drivers and wheels instead of the bodywork.",
+      "cs": "V těžkém boji používej Focus Mode a střílej na řidiče a kola, ne na karoserii."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Completes Chapter 1 and leads to Chapter 2: Paradise Lost.",
+      "cs": "Dokončí 1. kapitolu a vede do 2. kapitoly Paradise Lost."
+     }
+    }
+   ],
+   "related": [
+    "mission-home-sweet-home",
+    "mission-whats-in-the-bag"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 1 guide",
+     "url": "https://gamingpromax.com/gta-6-chapter-1-guide/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-whats-in-the-bag",
+   "missionId": "whats-in-the-bag",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "What's in the Bag? – GTA 6 mission walkthrough",
+    "cs": "What's in the Bag? – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of What's in the Bag?, a Chapter 2 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi What's in the Bag? z 2. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-2",
+    "story"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "10 min",
+    "cs": "10 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Opens Chapter 2: Paradise Lost, played as Lucia in the Starlet Motel room in Port Gellhorn (Kelly County). Requires finishing Discharge Time.",
+      "cs": "Otevírá 2. kapitolu Paradise Lost, hraje se za Lucii v pokoji Starlet Motel v Port Gellhorn (Kelly County). Vyžaduje dokončení Discharge Time."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Lucia. Chapter 2, mission #36.",
+      "cs": "Postava: Lucia. Kapitola 2, mise č. 36."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Examine the bag and take the small statue.",
+       "cs": "Prozkoumej tašku a vezmi malou sošku."
+      },
+      {
+       "en": "Flip the statue to find the note and read it.",
+       "cs": "Obrať sošku, najdi poznámku a přečti ji."
+      },
+      {
+       "en": "Inspect the hard drive - it can't be opened yet.",
+       "cs": "Prohlédni pevný disk - zatím ho nelze otevřít."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Before leaving the motel, grab the Vicki card (office bathroom) and the Victor Maravilla card (kitchen fridge), as one guide recommends.",
+      "cs": "Než odejdeš z motelu, vezmi kartu Vicki (koupelna v kanceláři) a kartu Victor Maravilla (lednice v kuchyni), jak doporučuje jeden návod."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Paradise Lost trophy/achievement and open-world access as Lucia.",
+      "cs": "Trofej/achievement Paradise Lost a přístup do otevřeného světa za Lucii."
+     }
+    }
+   ],
+   "related": [
+    "mission-discharge-time",
+    "mission-ambulance-chaser"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 2 Paradise Lost walkthrough",
+     "url": "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/"
+    },
+    {
+     "title": "PowerPyx - GTA 6 What's in the Bag? walkthrough",
+     "url": "https://www.powerpyx.com/gta-6-whats-in-the-bag-walkthrough/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-ambulance-chaser",
+   "missionId": "ambulance-chaser",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Ambulance Chaser – GTA 6 mission walkthrough",
+    "cs": "Ambulance Chaser – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Ambulance Chaser, a Chapter 2 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Ambulance Chaser z 2. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-2",
+    "story"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "medium",
+   "time": {
+    "en": "15 min",
+    "cs": "15 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Lucia must dispose of the hospital-escape ambulance. It starts at the barn east of the Starlet Motel.",
+      "cs": "Lucia se musí zbavit sanitky z útěku z nemocnice. Začíná u stodoly východně od Starlet Motel."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Lucia. Chapter 2, mission #37.",
+      "cs": "Postava: Lucia. Kapitola 2, mise č. 37."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Go round to the rear stairs of the barn and find that the ambulance is gone.",
+       "cs": "Obejdi stodolu k zadním schodům a zjisti, že sanitka zmizela."
+      },
+      {
+       "en": "Take the ATV and chase the ambulance until it crashes into a tree.",
+       "cs": "Vezmi čtyřkolku a pronásleduj sanitku, dokud nenarazí do stromu."
+      },
+      {
+       "en": "Grab the red gas can, pour fuel on the ambulance and ignite it.",
+       "cs": "Vezmi červený kanystr, polij sanitku benzínem a zapal ji."
+      },
+      {
+       "en": "Leave before the police arrive.",
+       "cs": "Odjeď dřív, než dorazí policie."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "You don't need to wreck the ambulance during the chase - just keep the ATV under control.",
+      "cs": "Sanitku během honičky ničit nemusíš - hlavně udrž čtyřkolku pod kontrolou."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "No reward reported.",
+      "cs": "Odměna není uváděna."
+     }
+    }
+   ],
+   "related": [
+    "mission-whats-in-the-bag",
+    "mission-play-nurse"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 2 Paradise Lost walkthrough",
+     "url": "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-play-nurse",
+   "missionId": "play-nurse",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Play Nurse – GTA 6 mission walkthrough",
+    "cs": "Play Nurse – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Play Nurse, a Chapter 2 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Play Nurse z 2. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-2",
+    "story"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": "easy",
+   "time": {
+    "en": "5 min",
+    "cs": "5 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "An ongoing task at the Starlet Motel: check on Jason while he recovers (PowerPyx calls it Take Care of Jason). Details are thin across sources.",
+      "cs": "Průběžný úkol v Starlet Motel: hlídat Jasona, než se zotaví (PowerPyx ho nazývá Take Care of Jason). Informace ze zdrojů jsou strohé."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Lucia. Chapter 2, mission #38.",
+      "cs": "Postava: Lucia. Kapitola 2, mise č. 38."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Return to the motel when the interaction marker is available and check on Jason.",
+       "cs": "Vrať se do motelu, když je dostupná interakce, a zkontroluj Jasona."
+      },
+      {
+       "en": "Carry on with other missions; Breakfast Run follows once he has recovered.",
+       "cs": "Pokračuj dalšími misemi; po jeho zotavení přijde Breakfast Run."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "A green motel marker means an interaction is available, pink means a story objective is ready. Visiting repeatedly doesn't speed up recovery.",
+      "cs": "Zelená značka u motelu znamená dostupnou interakci, růžová připravený příběhový cíl. Opakované návštěvy zotavení nezrychlí."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Relationship progress between Lucia and Jason.",
+      "cs": "Posun ve vztahu Lucie a Jasona."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Details for this mission are thin and not cross-verified; treat them as reported.",
+      "cs": "Údaje k této misi jsou kusé a neověřené z více zdrojů; ber je jako nepotvrzené."
+     }
+    }
+   ],
+   "related": [
+    "mission-ambulance-chaser",
+    "mission-overnight-charges"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 2 Paradise Lost walkthrough",
+     "url": "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-overnight-charges",
+   "missionId": "overnight-charges",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Overnight Charges – GTA 6 mission walkthrough",
+    "cs": "Overnight Charges – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Overnight Charges, a Chapter 2 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Overnight Charges z 2. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-2",
+    "story"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "5 min",
+    "cs": "5 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Linda at the motel reception office wants to talk about payment for the room.",
+      "cs": "Linda v recepci motelu chce mluvit o platbě za pokoj."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Lucia. Chapter 2, mission #39.",
+      "cs": "Postava: Lucia. Kapitola 2, mise č. 39."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Leave the room and go to reception.",
+       "cs": "Vyjdi z pokoje a jdi na recepci."
+      },
+      {
+       "en": "Talk to Linda about the bill.",
+       "cs": "Promluv s Lindou o účtu."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Check the map in the office, and grab the Vicki card from the bathroom before leaving.",
+      "cs": "Podívej se na mapu v kanceláři a před odchodem vezmi z koupelny kartu Vicki."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Letting the dialogue timer run out doesn't avoid the consequence. If Jason gave Lucia a necklace earlier, she hands it over as collateral.",
+      "cs": "Vypršení časovače dialogu následkům nezabrání. Pokud Lucii Jason dřív daroval náhrdelník, odevzdá ho jako zástavu."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Leads to Behind on Payments; the necklace is returned once the bill is paid.",
+      "cs": "Vede k Behind on Payments; náhrdelník dostaneš zpět po zaplacení účtu."
+     }
+    }
+   ],
+   "related": [
+    "mission-play-nurse",
+    "mission-just-moved-in"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 2 Paradise Lost walkthrough",
+     "url": "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-just-moved-in",
+   "missionId": "just-moved-in",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Just Moved In – GTA 6 mission walkthrough",
+    "cs": "Just Moved In – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Just Moved In, a Chapter 2 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Just Moved In z 2. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-2",
+    "story"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "10 min",
+    "cs": "10 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Lucia shops at the Alpha gas station convenience store across from the motel.",
+      "cs": "Lucia nakupuje v samoobsluze čerpací stanice Alpha naproti motelu."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Lucia. Chapter 2, mission #40.",
+      "cs": "Postava: Lucia. Kapitola 2, mise č. 40."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Buy eight items: soda, protein bars, fruit, soup, gauze, bandanas, hair clippers and a makeup bag.",
+       "cs": "Kup osm věcí: sodu, proteinové tyčinky, ovoce, polévku, gázu, bandany, strojek na vlasy a make-up tašku."
+      },
+      {
+       "en": "Return to the motel room.",
+       "cs": "Vrať se do pokoje v motelu."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Items are paid automatically as you pick them up and show as minimap markers - turn the minimap on if you can't find them.",
+      "cs": "Věci se platí automaticky při sebrání a zobrazují se na minimapě - pokud je nevidíš, zapni si minimapu."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Relationship improvement.",
+      "cs": "Zlepšení vztahu."
+     }
+    }
+   ],
+   "related": [
+    "mission-overnight-charges",
+    "mission-girls-trip"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 2 Paradise Lost walkthrough",
+     "url": "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-girls-trip",
+   "missionId": "girls-trip",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Girls' Trip – GTA 6 mission walkthrough",
+    "cs": "Girls' Trip – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Girls' Trip, a Chapter 2 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Girls' Trip z 2. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-2",
+    "story"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "hard",
+   "time": {
+    "en": "40 min",
+    "cs": "40 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Lucia looks for painkillers for Jason. Available after Overnight Charges and Just Moved In; start by asking around the motel.",
+      "cs": "Lucia hledá pro Jasona léky proti bolesti. Dostupné po Overnight Charges a Just Moved In; začni dotazy v motelu."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Lucia. Chapter 2, mission #41.",
+      "cs": "Postava: Lucia. Kapitola 2, mise č. 41."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Talk to the man near reception, then meet Vicki in Room 10 and pay $50 for pills.",
+       "cs": "Promluv s mužem u recepce, pak se sejdi s Vicki v pokoji 10 a zaplať $50 za prášky."
+      },
+      {
+       "en": "The pills are wrong - confront Vicki.",
+       "cs": "Prášky jsou špatné - postav se Vicki."
+      },
+      {
+       "en": "Drive her car to Delights, then on to Dunk's trailer, the boatyard and the car wash.",
+       "cs": "Odvez její auto k Delights, pak k Dunkovu přívěsu, do loděnice a k myčce."
+      },
+      {
+       "en": "Handle the Kolts encounter, then chase Dunk and drive him home.",
+       "cs": "Zvládni střet s Kolts, pak honěj Dunka a odvez ho domů."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "At the car wash, choose Defuse twice to avoid combat and improve your reputation.",
+      "cs": "U myčky dvakrát zvol Defuse, vyhneš se boji a zlepšíš si reputaci."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Provoking the gang leads to a fight (not required).",
+      "cs": "Vyprovokování gangu vede k boji (není nutný)."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Vicki refunds the $50 via BuckMe; unlocks Moses and the appearance missions.",
+      "cs": "Vicki vrátí $50 přes BuckMe; odemkne Mosese a mise s vzhledem."
+     }
+    }
+   ],
+   "related": [
+    "mission-just-moved-in",
+    "mission-moses"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 2 Paradise Lost walkthrough",
+     "url": "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-moses",
+   "missionId": "moses",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Moses – GTA 6 mission walkthrough",
+    "cs": "Moses – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Moses, a Chapter 2 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Moses z 2. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-2",
+    "story"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "medium",
+   "time": {
+    "en": "20 min",
+    "cs": "20 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Vicki refers Lucia to Moses, who runs an auto shop in Port Gellhorn. Unlocked by Girls' Trip.",
+      "cs": "Vicki doporučí Lucii Mosese, který provozuje autodílnu v Port Gellhorn. Odemkne se po Girls' Trip."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Lucia. Chapter 2, mission #43.",
+      "cs": "Postava: Lucia. Kapitola 2, mise č. 43."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Drive a low-profile vehicle to Moses's garage and follow him into the yard.",
+       "cs": "Dojeď nenápadným autem do Mosesovy garáže a následuj ho na dvůr."
+      },
+      {
+       "en": "Use the Waink scanner (hold Up on the D-pad) to check three vehicles for trackers.",
+       "cs": "Pomocí skeneru Waink (podrž šipku nahoru) zkontroluj tři vozidla na lokátory."
+      },
+      {
+       "en": "Take the Slim Jim and unlock the Montagne XL (Triangle/Y, then move the right stick until the lock indicator turns pink).",
+       "cs": "Vezmi Slim Jim a odemkni Montagne XL (Trojúhelník/Y, pak pohybuj pravou páčkou, dokud indikátor zámku nezrůžoví)."
+      },
+      {
+       "en": "Follow Moses into the workshop, then respray and register an eligible car as Lucia's personal vehicle.",
+       "cs": "Následuj Mosese do dílny, přelakuj a zaregistruj vhodné auto jako Luciino osobní vozidlo."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Scan cars before bringing them in.",
+      "cs": "Auta před přivezením naskenuj."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Moses rejects cars with trackers or ones stolen too close to his garage.",
+      "cs": "Moses odmítne auta s lokátorem nebo ukradená příliš blízko jeho garáže."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Slim Jim, Scooter Bros app, a registered personal car, and the option to sell tracker-free cars (one guide says $1,000+ each, with a cooldown).",
+      "cs": "Slim Jim, aplikace Scooter Bros, registrované osobní auto a možnost prodávat auta bez lokátoru (jeden návod uvádí $1,000+ za kus s odstupem mezi prodeji)."
+     }
+    }
+   ],
+   "related": [
+    "mission-girls-trip",
+    "mission-new-look"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 2 Paradise Lost walkthrough",
+     "url": "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-new-look",
+   "missionId": "new-look",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "New Look – GTA 6 mission walkthrough",
+    "cs": "New Look – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of New Look, a Chapter 2 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi New Look z 2. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-2",
+    "story"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": "easy",
+   "time": {
+    "en": "5 min",
+    "cs": "5 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Lucia gets a new hairstyle at Pearl House Hair Salon in Port Gellhorn. Sources agree on the basics only.",
+      "cs": "Lucia si nechá udělat nový účes v Pearl House Hair Salon v Port Gellhorn. Zdroje se shodují jen v základu."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Lucia. Chapter 2, mission #44.",
+      "cs": "Postava: Lucia. Kapitola 2, mise č. 44."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Travel to the salon and speak to the clerk.",
+       "cs": "Dojeď do salonu a promluv s obsluhou."
+      },
+      {
+       "en": "Buy any available hairstyle.",
+       "cs": "Kup libovolný dostupný účes."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Any paid option counts. If you're short on cash, do Moses first.",
+      "cs": "Stačí jakákoli placená možnost. Pokud nemáš peníze, nejdřív udělej Moses."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Appearance change only.",
+      "cs": "Pouze změna vzhledu."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Details for this mission are thin and not cross-verified; treat them as reported.",
+      "cs": "Údaje k této misi jsou kusé a neověřené z více zdrojů; ber je jako nepotvrzené."
+     }
+    }
+   ],
+   "related": [
+    "mission-moses",
+    "mission-how-do-i-look"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 2 Paradise Lost walkthrough",
+     "url": "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-how-do-i-look",
+   "missionId": "how-do-i-look",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "How Do I Look? – GTA 6 mission walkthrough",
+    "cs": "How Do I Look? – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of How Do I Look?, a Chapter 2 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi How Do I Look? z 2. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-2",
+    "story"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": "easy",
+   "time": {
+    "en": "5 min",
+    "cs": "5 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Lucia buys new clothes; Bargain World in southern Port Gellhorn is the cheaper option.",
+      "cs": "Lucia si koupí nové oblečení; levnější je Bargain World v jižním Port Gellhorn."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Lucia. Chapter 2, mission #45.",
+      "cs": "Postava: Lucia. Kapitola 2, mise č. 45."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Enter the store and browse.",
+       "cs": "Vejdi do obchodu a prohlédni si nabídku."
+      },
+      {
+       "en": "Buy a top and pants or shorts.",
+       "cs": "Kup top a kalhoty nebo kraťasy."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Don't overspend - you need money for the motel bill, weapons and the $15,000 target.",
+      "cs": "Nepřeháněj to - peníze potřebuješ na účet v motelu, zbraně a cíl $15,000."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Appearance change only.",
+      "cs": "Pouze změna vzhledu."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Details for this mission are thin and not cross-verified; treat them as reported.",
+      "cs": "Údaje k této misi jsou kusé a neověřené z více zdrojů; ber je jako nepotvrzené."
+     }
+    }
+   ],
+   "related": [
+    "mission-new-look",
+    "mission-got-pills"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 2 Paradise Lost walkthrough",
+     "url": "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-got-pills",
+   "missionId": "got-pills",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Got Pills? – GTA 6 mission walkthrough",
+    "cs": "Got Pills? – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Got Pills?, a Chapter 2 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Got Pills? z 2. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-2",
+    "story"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": "easy",
+   "time": {
+    "en": "5 min",
+    "cs": "5 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "A waiting step: Dunk calls about painkillers (PowerPyx lists it as Painkiller Supplier). The task may show as Dunk Will Be in Touch.",
+      "cs": "Čekací krok: Dunk zavolá kvůli lékům proti bolesti (PowerPyx ho vede jako Painkiller Supplier). Úkol se může zobrazit jako Dunk Will Be in Touch."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Lucia. Chapter 2, mission #46.",
+      "cs": "Postava: Lucia. Kapitola 2, mise č. 46."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Finish Girls' Trip, New Look and How Do I Look?",
+       "cs": "Dokonči Girls' Trip, New Look a How Do I Look?"
+      },
+      {
+       "en": "Do other available missions until Dunk calls.",
+       "cs": "Dělej jiné dostupné mise, dokud Dunk nezavolá."
+      },
+      {
+       "en": "Follow the new marker to start Slam Dunk.",
+       "cs": "Jdi za novou značkou a spusť Slam Dunk."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Don't keep sleeping to force the call.",
+      "cs": "Nespi opakovaně, abys hovor vynutil."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Leads to Slam Dunk.",
+      "cs": "Vede ke Slam Dunk."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Details for this mission are thin and not cross-verified; treat them as reported.",
+      "cs": "Údaje k této misi jsou kusé a neověřené z více zdrojů; ber je jako nepotvrzené."
+     }
+    }
+   ],
+   "related": [
+    "mission-how-do-i-look",
+    "mission-daily-driver"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 2 Paradise Lost walkthrough",
+     "url": "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-daily-driver",
+   "missionId": "daily-driver",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Daily Driver – GTA 6 mission walkthrough",
+    "cs": "Daily Driver – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Daily Driver, a Chapter 2 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Daily Driver z 2. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-2",
+    "story"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "medium",
+   "time": {
+    "en": "15 min",
+    "cs": "15 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Moses texts a photo of a car he wants; the search area is near the old Trader's Union building.",
+      "cs": "Moses pošle fotku auta, které chce; oblast hledání je u staré budovy Trader's Union."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Lucia. Chapter 2, mission #47.",
+      "cs": "Postava: Lucia. Kapitola 2, mise č. 47."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Check Moses's photo and go to the search area.",
+       "cs": "Zkontroluj Mosesovu fotku a jeď do oblasti hledání."
+      },
+      {
+       "en": "Find the white '82 Crawler near the centre and get past the guards.",
+       "cs": "Najdi bílý '82 Crawler poblíž středu a projdi kolem stráží."
+      },
+      {
+       "en": "Steal it and deliver it to Moses's garage.",
+       "cs": "Ukradni ho a doruč do Mosesovy garáže."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Avoid collisions on the delivery for the condition bonus. You can fight the guards or just grab the car and run.",
+      "cs": "Při dodání se vyhni nárazům kvůli bonusu za stav. Se strážemi můžeš bojovat, nebo auto jen vzít a ujet."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "$1,250 plus $500 for good condition; later unlocks the Port Gellhorn Garage and the Vice City Real Estate app.",
+      "cs": "$1,250 plus $500 za dobrý stav; později odemkne Port Gellhorn Garage a aplikaci Vice City Real Estate."
+     }
+    }
+   ],
+   "related": [
+    "mission-got-pills",
+    "mission-behind-on-payments"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 2 Paradise Lost walkthrough",
+     "url": "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-behind-on-payments",
+   "missionId": "behind-on-payments",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Behind on Payments – GTA 6 mission walkthrough",
+    "cs": "Behind on Payments – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Behind on Payments, a Chapter 2 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Behind on Payments z 2. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-2",
+    "story"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "5 min",
+    "cs": "5 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Linda holds Lucia's necklace until the motel debt is paid. Follows Overnight Charges.",
+      "cs": "Linda drží Luciin náhrdelník, dokud nebude zaplacen dluh v motelu. Navazuje na Overnight Charges."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Lucia. Chapter 2, mission #48.",
+      "cs": "Postava: Lucia. Kapitola 2, mise č. 48."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Earn at least $900.",
+       "cs": "Vydělej alespoň $900."
+      },
+      {
+       "en": "Return to reception and pay Linda.",
+       "cs": "Vrať se na recepci a zaplať Lindě."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "One vehicle sale to Moses may cover it. This is separate from the $15,000 goal.",
+      "cs": "Může stačit jeden prodej auta Mosesovi. Je to oddělené od cíle $15,000."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Lucia's necklace back, if it was held as collateral.",
+      "cs": "Luciin náhrdelník zpět, pokud byl v zástavě."
+     }
+    }
+   ],
+   "related": [
+    "mission-daily-driver",
+    "mission-slam-dunk"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 2 Paradise Lost walkthrough",
+     "url": "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-slam-dunk",
+   "missionId": "slam-dunk",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Slam Dunk – GTA 6 mission walkthrough",
+    "cs": "Slam Dunk – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Slam Dunk, a Chapter 2 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Slam Dunk z 2. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-2",
+    "story"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "hard",
+   "time": {
+    "en": "35 min",
+    "cs": "35 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Dunk calls after Got Pills?; meet him at his trailer in Port Gellhorn to get stronger painkillers.",
+      "cs": "Dunk zavolá po Got Pills?; sejdi se s ním u jeho přívěsu v Port Gellhorn kvůli silnějším lékům."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Lucia. Chapter 2, mission #49.",
+      "cs": "Postava: Lucia. Kapitola 2, mise č. 49."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Follow Dunk behind the convenience store and wait for Dr. Bill.",
+       "cs": "Následuj Dunka za samoobsluhu a počkej na doktora Billa."
+      },
+      {
+       "en": "Follow Bill to the Kolts docks, enter the compound and go to the office.",
+       "cs": "Následuj Billa k dokům Kolts, vstup do areálu a jdi do kanceláře."
+      },
+      {
+       "en": "When the meeting goes wrong, reverse out and escape.",
+       "cs": "Když schůzka selže, vycouvej a uteč."
+      },
+      {
+       "en": "Drive Bill on to the airstrip southwest of Port Gellhorn and beat the attackers.",
+       "cs": "Odvez Billa na letiště jihozápadně od Port Gellhorn a poraz útočníky."
+      },
+      {
+       "en": "Find Dunk in the central building and drive him home.",
+       "cs": "Najdi Dunka v centrální budově a odvez ho domů."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Bring Zombix, use cover and Focus Mode, and clear the outside before entering buildings.",
+      "cs": "Vezmi Zombix, používej krytí a Focus Mode a před vstupem do budov vyčisti okolí."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Painkillers for Jason, Dunk as a fence, $1,700 via BuckMe the next day, and two robbery locations later.",
+      "cs": "Léky pro Jasona, Dunk jako překupník, $1,700 přes BuckMe další den a později dvě místa k loupeži."
+     }
+    }
+   ],
+   "related": [
+    "mission-behind-on-payments",
+    "mission-breakfast-run"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 2 Paradise Lost walkthrough",
+     "url": "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-breakfast-run",
+   "missionId": "breakfast-run",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Breakfast Run – GTA 6 mission walkthrough",
+    "cs": "Breakfast Run – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Breakfast Run, a Chapter 2 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Breakfast Run z 2. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-2",
+    "story"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "medium",
+   "time": {
+    "en": "25 min",
+    "cs": "25 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Jason calls once he is better; return to the Starlet Motel, then rob a few places together. Jason becomes playable again.",
+      "cs": "Jason zavolá, jakmile mu je lépe; vrať se do Starlet Motel a pak společně vykradete pár míst. Jason je opět hratelný."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: varies. Chapter 2, mission #50.",
+      "cs": "Postava: různé. Kapitola 2, mise č. 50."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Return to the motel and watch Jason's recovery scene.",
+       "cs": "Vrať se do motelu a sleduj scénu Jasonova zotavení."
+      },
+      {
+       "en": "Rob Hank's Waffles, the liquor store and the thrift store, plus the remaining scripted stops.",
+       "cs": "Vykrad Hank's Waffles, obchod s lihovinami a second-hand a splň zbývající skriptované zastávky."
+      },
+      {
+       "en": "Return to the vehicle and escape the police (reported two-star wanted level).",
+       "cs": "Vrať se k vozidlu a unikni policii (uváděno dvouhvězdičkové pátrání)."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Aim at the clerk and press Square/X at the prompt; each robbery gives about a minute. Use small off-road paths to lose the police.",
+      "cs": "Zamiř na prodavače a při výzvě stiskni Čtverec/X; každá loupež dává asi minutu. Policii setřes malými polními cestami."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Robbery timers expire if you don't take the money in time.",
+      "cs": "Pokud peníze nevezmeš včas, časovač loupeže vyprší."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Trust trophy/achievement, Jason playable again, and personal vehicles for both.",
+      "cs": "Trofej/achievement Trust, Jason zase hratelný a osobní vozidla pro oba."
+     }
+    }
+   ],
+   "related": [
+    "mission-slam-dunk",
+    "mission-coffee-break"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 2 Paradise Lost walkthrough",
+     "url": "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-coffee-break",
+   "missionId": "coffee-break",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Coffee Break – GTA 6 mission walkthrough",
+    "cs": "Coffee Break – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Coffee Break, a Chapter 2 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Coffee Break z 2. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-2",
+    "story"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "10 min",
+    "cs": "10 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Starts right after Breakfast Run in the motel kitchen; Jason and Lucia plan their next move.",
+      "cs": "Začíná hned po Breakfast Run v kuchyni motelu; Jason a Lucia plánují další krok."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Both. Chapter 2, mission #51.",
+      "cs": "Postava: Both. Kapitola 2, mise č. 51."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Walk to the kitchen and listen to Wyman.",
+       "cs": "Dojdi do kuchyně a poslouchej Wymana."
+      },
+      {
+       "en": "Buy coffee from the machine ($2) and watch the conversation.",
+       "cs": "Kup kávu z automatu ($2) a sleduj rozhovor."
+      },
+      {
+       "en": "Return to the vehicle and learn the partner controls.",
+       "cs": "Vrať se k vozidlu a nauč se ovládání partnera."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Switch characters by holding Right on the D-pad and pressing R1/RB; some story scenes still lock switching.",
+      "cs": "Postavy přepneš podržením šipky doprava a stiskem R1/RB; některé příběhové scény přepínání stále blokují."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Free character switching; unlocks Thrillbillies, Hit Avery Pawn, Hit Kingpin Bowling and Impounded Vehicle.",
+      "cs": "Volné přepínání postav; odemkne Thrillbillies, Hit Avery Pawn, Hit Kingpin Bowling a Impounded Vehicle."
+     }
+    }
+   ],
+   "related": [
+    "mission-breakfast-run",
+    "mission-prepare-for-vice-city"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 2 Paradise Lost walkthrough",
+     "url": "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-prepare-for-vice-city",
+   "missionId": "prepare-for-vice-city",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Prepare for Vice City – GTA 6 mission walkthrough",
+    "cs": "Prepare for Vice City – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Prepare for Vice City, a Chapter 2 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Prepare for Vice City z 2. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-2",
+    "story"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": "medium",
+   "time": {
+    "en": "varies",
+    "cs": "různé"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "A waiting-and-earning objective after Coffee Break: make at least $15,000 while your partner Dre'Quan arranges a place in Vice City.",
+      "cs": "Čekací a výdělečný cíl po Coffee Break: vydělej alespoň $15,000, zatímco Dre'Quan zařizuje ubytování ve Vice City."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Both. Chapter 2, mission #59.",
+      "cs": "Postava: Both. Kapitola 2, mise č. 59."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Accumulate at least $15,000 and finish the other main objectives.",
+       "cs": "Nasbírej alespoň $15,000 a dokonči ostatní hlavní cíle."
+      },
+      {
+       "en": "Let time pass until your partner contacts you and the final marker appears at the motel.",
+       "cs": "Nech plynout čas, dokud se partner neozve a u motelu se neobjeví poslední značka."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Keep earnings in BuckMe. Reported earners: Moses sales, Daily Driver, Slam Dunk, Afternoon Delight ($10,000), Thrillbillies (up to $2,500), Twist Wrist, Smash, Grab ($2,000), Veteran Hunted ($500).",
+      "cs": "Výdělek ukládej v BuckMe. Uváděné zdroje peněz: prodeje Mosesovi, Daily Driver, Slam Dunk, Afternoon Delight ($10,000), Thrillbillies (až $2,500), Twist Wrist, Smash, Grab ($2,000), Veteran Hunted ($500)."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Getting arrested or killed can cost money.",
+      "cs": "Zatčení nebo smrt může stát peníze."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Unlocks Checking Out.",
+      "cs": "Odemkne Checking Out."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Details for this mission are thin and not cross-verified; treat them as reported.",
+      "cs": "Údaje k této misi jsou kusé a neověřené z více zdrojů; ber je jako nepotvrzené."
+     }
+    }
+   ],
+   "related": [
+    "mission-coffee-break",
+    "mission-afternoon-delight"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 2 Paradise Lost walkthrough",
+     "url": "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-afternoon-delight",
+   "missionId": "afternoon-delight",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Afternoon Delight – GTA 6 mission walkthrough",
+    "cs": "Afternoon Delight – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Afternoon Delight, a Chapter 2 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Afternoon Delight z 2. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-2",
+    "story"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "hard",
+   "time": {
+    "en": "30 min",
+    "cs": "30 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Vicki calls with a plan to rob her boss at Delights and split the cash; Lucia and Jason work together.",
+      "cs": "Vicki zavolá s plánem vykrást svého šéfa v Delights a rozdělit si peníze; Lucia a Jason spolupracují."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Both. Chapter 2, mission #60.",
+      "cs": "Postava: Both. Kapitola 2, mise č. 60."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Go to Delights; Lucia enters the front while Jason goes round back and waits for the guards to move.",
+       "cs": "Jeď k Delights; Lucia vejde předem, Jason jde zezadu a čeká, až se stráže pohnou."
+      },
+      {
+       "en": "Climb the rear fence, go backstage and choose whether Jason helps with the performance.",
+       "cs": "Přelez zadní plot, jdi do zákulisí a rozhodni, zda Jason pomůže s vystoupením."
+      },
+      {
+       "en": "Reach the office and open the safe (code 2008).",
+       "cs": "Dojdi do kanceláře a otevři trezor (kód 2008)."
+      },
+      {
+       "en": "Fight out, escape the bikers and deliver the money to Vicki.",
+       "cs": "Prostřílej se ven, unikni motorkářům a doruč peníze Vicki."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Help adds dialogue and a later clothing objective; Don't Help is shorter. The payout is the same.",
+      "cs": "Volba Help přidá dialogy a pozdější úkol s oblečením; Don't Help je kratší. Výplata je stejná."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "$10,000 via BuckMe the next day.",
+      "cs": "$10,000 přes BuckMe další den."
+     }
+    }
+   ],
+   "related": [
+    "mission-prepare-for-vice-city",
+    "mission-checking-out"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 2 Paradise Lost walkthrough",
+     "url": "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-checking-out",
+   "missionId": "checking-out",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Checking Out – GTA 6 mission walkthrough",
+    "cs": "Checking Out – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Checking Out, a Chapter 2 story mission in GTA 6: objectives, tips, fail conditions and rewards.",
+    "cs": "Návod krok za krokem k misi Checking Out z 2. kapitoly příběhu GTA 6: cíle, tipy, podmínky selhání a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "mission",
+    "chapter-2",
+    "story"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "hard",
+   "time": {
+    "en": "30 min",
+    "cs": "30 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Finale of Chapter 2. Starts in the Starlet Motel room once the final marker appears (interact with the bathroom door). Needs $15,000 and Prepare for Vice City done.",
+      "cs": "Finále 2. kapitoly. Začíná v pokoji Starlet Motel, jakmile se objeví poslední značka (použij dveře koupelny). Vyžaduje $15,000 a splněné Prepare for Vice City."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Protagonist: Both. Chapter 2, mission #61.",
+      "cs": "Postava: Both. Kapitola 2, mise č. 61."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "As Jason, take the shotgun from the bed, defeat the attackers and move carefully to the cafeteria.",
+       "cs": "Jako Jason vezmi z postele brokovnici, poraz útočníky a opatrně se přesuň do jídelny."
+      },
+      {
+       "en": "Regroup with Lucia; as Lucia, disable a biker and take the motorcycle.",
+       "cs": "Spoj se s Lucií; jako Lucia vyřaď motorkáře a vezmi motorku."
+      },
+      {
+       "en": "Follow Jason's car, then jump from the bike onto it (hold Square/X).",
+       "cs": "Sleduj Jasonovo auto a skoč z motorky na něj (podrž Čtverec/X)."
+      },
+      {
+       "en": "Jason drives while Lucia shoots police tires to escape to Vice City.",
+       "cs": "Jason řídí, zatímco Lucia střílí policii do pneumatik a unikáte do Vice City."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Don't sprint through open areas; use walls and vehicles for cover. Get close to the car before holding the transfer button.",
+      "cs": "Neběhej po otevřených prostranstvích; využívej zdi a vozidla jako krytí. Před podržením tlačítka přesunu se k autu přibliž."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Point of no return - make a manual save first. Reckless riding can throw Lucia off and fail the chase. A reported bug can hide Jason's marker; restarting the mission is the suggested fix.",
+      "cs": "Bod bez návratu - nejdřív si ručně ulož. Bezohledná jízda může Lucii shodit a honičku selže. Hlášená chyba může skrýt Jasonovu značku; doporučuje se restart mise."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemčení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Ends Chapter 2 and leads into Chapter 3; the motel stops being your home.",
+      "cs": "Ukončí 2. kapitolu a vede do 3. kapitoly; motel přestane být tvým domovem."
+     }
+    }
+   ],
+   "related": [
+    "mission-afternoon-delight"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "GTABase - GTA 6 Story Missions Guide",
+     "url": "https://www.gtabase.com/gta-6/missions"
+    },
+    {
+     "title": "GamingProMax - GTA 6 Chapter 2 Paradise Lost walkthrough",
+     "url": "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/"
+    }
+   ],
+   "updated": "2026-11-28"
+  }
+ ]
+}

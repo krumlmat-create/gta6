@@ -1,0 +1,519 @@
+{
+ "creators": [
+  {
+   "name": "Rockstar Games",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/@RockstarGames",
+   "lang": "en",
+   "focus": {
+    "en": "The game makers' official channel – trailers, the launch video and every official showcase in one place.",
+    "cs": "Oficiální kanál autorů hry – trailery, launch video a všechny oficiální ukázky na jednom místě."
+   },
+   "source": "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+  },
+  {
+   "name": "BennyCentral",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/@BennyCentral",
+   "lang": "en",
+   "focus": {
+    "en": "Long videos packed with dozens of practical tips for the early game, plus lists of mistakes to avoid.",
+    "cs": "Dlouhá videa s desítkami praktických tipů pro začátek hry a seznamy chyb, kterým se vyhnout."
+   },
+   "source": "https://www.youtube.com/watch?v=X54pK6784-c"
+  },
+  {
+   "name": "TGG",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/@TGG_",
+   "lang": "en",
+   "focus": {
+    "en": "In-depth breakdowns of mechanics (movement, shooting, weapons) and spoiler-free overall impressions.",
+    "cs": "Podrobné rozbory mechanik (pohyb, střelba, zbraně) a celkové dojmy bez spoilerů."
+   },
+   "source": "https://www.youtube.com/watch?v=j0-T6os4Gn8"
+  },
+  {
+   "name": "GTA Series Videos",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/@GTASeriesVideos",
+   "lang": "en",
+   "focus": {
+    "en": "A complete no-commentary 100% walkthrough and detailed trailer breakdowns – ideal when you're stuck on a mission.",
+    "cs": "Kompletní 100% průchod hrou bez komentáře a detailní rozbory trailerů – ideální, když se zasekneš v misi."
+   },
+   "source": "https://www.youtube.com/watch?v=ysbqpxsaDb0"
+  },
+  {
+   "name": "theRadBrad",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/@theRadBrad",
+   "lang": "en",
+   "focus": {
+    "en": "A classic episode-by-episode story playthrough with commentary, great for following along mission by mission.",
+    "cs": "Klasický průchod příběhem po dílech s komentářem, dobrý na sledování mise po misi."
+   },
+   "source": "https://m.youtube.com/watch?v=rQLEb0W7REo"
+  },
+  {
+   "name": "Broughy1322",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/@broughy1322",
+   "lang": "en",
+   "focus": {
+    "en": "The best-known car tester in the GTA series – handling, races and vehicle comparisons.",
+    "cs": "Nejznámější tester aut v sérii GTA – jízdní vlastnosti, závody a srovnávání vozidel."
+   },
+   "source": "https://www.youtube.com/watch?v=uFxT3JvKOuA"
+  },
+  {
+   "name": "Arktix",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/@ArktixOfficial",
+   "lang": "en",
+   "focus": {
+    "en": "Clear, concise videos covering the basic tips the game doesn't explain itself.",
+    "cs": "Přehledná videa se základními tipy, které hra sama nevysvětlí."
+   },
+   "source": "https://www.youtube.com/watch?v=1DRmB2-Ks40"
+  },
+  {
+   "name": "DarkViperAU",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/@DarkViperAU",
+   "lang": "en",
+   "focus": {
+    "en": "A speedrunner and GTA mechanics expert who digs deep into how the game works.",
+    "cs": "Speedrunner a znalec herních mechanik GTA, rozebírá do hloubky, jak hra funguje."
+   },
+   "source": "https://www.youtube.com/watch?v=gvCDZLFibgU"
+  },
+  {
+   "name": "GhillieMaster",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/@GhillieMaster",
+   "lang": "en",
+   "focus": {
+    "en": "Map exploration, stealing military hardware and practical control tips (e.g. the map on the touchpad).",
+    "cs": "Průzkum mapy, krádeže vojenské techniky a praktické rady k ovládání (např. mapa na touchpadu)."
+   },
+   "source": "https://www.youtube.com/watch?v=sOTkQlXUgY4"
+  },
+  {
+   "name": "Gtamen",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/@Gtamen",
+   "lang": "en",
+   "focus": {
+    "en": "A detailed guide to the wanted system – levels, zones and how to lose the cops.",
+    "cs": "Podrobný návod na systém hledanosti – úrovně, zóny a jak se zbavit policie."
+   },
+   "source": "https://www.youtube.com/watch?v=7QJWRNYq8qc"
+  },
+  {
+   "name": "Caspahz",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/@Caspahz",
+   "lang": "en",
+   "focus": {
+    "en": "Locations of unique and gold weapons you get to keep for good.",
+    "cs": "Lokace unikátních a zlatých zbraní, které si můžeš nechat natrvalo."
+   },
+   "source": "https://www.youtube.com/watch?v=bs6VF8ZnKb4"
+  },
+  {
+   "name": "SubscribeForTacos",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/@subscribefortacos",
+   "lang": "en",
+   "focus": {
+    "en": "Guides to making quick money right at the start of the game.",
+    "cs": "Návody na rychlý výdělek hned na začátku hry."
+   },
+   "source": "https://www.youtube.com/watch?v=Ud5Z5bQQuPE"
+  },
+  {
+   "name": "FlubbyDubzz",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/@FlubbyDubzz",
+   "lang": "en",
+   "focus": {
+    "en": "Compilations of secrets and Easter eggs scattered across Leonida.",
+    "cs": "Kompilace tajemství a easter eggů rozesetých po Leonidě."
+   },
+   "source": "https://www.youtube.com/watch?v=zYCf7Hw8tEI"
+  },
+  {
+   "name": "The Leonida Report",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/@TheLeonidaReport-1",
+   "lang": "en",
+   "focus": {
+    "en": "Easter eggs and hidden details, explicitly free of story spoilers.",
+    "cs": "Easter eggy a skryté detaily výslovně bez spoilerů příběhu."
+   },
+   "source": "https://www.youtube.com/watch?v=xJ_YeahUw94"
+  },
+  {
+   "name": "WiLLiSGaming",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/@Willisgaming",
+   "lang": "en",
+   "focus": {
+    "en": "Where to find rare cars for free, with exact locations.",
+    "cs": "Kde najít vzácná auta zdarma, s přesnými lokacemi."
+   },
+   "source": "https://www.youtube.com/watch?v=lP_qmubhm1E"
+  },
+  {
+   "name": "Zynxize",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/@Zynxize",
+   "lang": "en",
+   "focus": {
+    "en": "An overview guide to the Leonida map – the regions and what you'll find where.",
+    "cs": "Přehledový průvodce mapou Leonidy – regiony a co kde najdeš."
+   },
+   "source": "https://www.youtube.com/watch?v=33vff8QPugc"
+  },
+  {
+   "name": "Typical Gamer",
+   "platform": "TikTok",
+   "url": "https://www.tiktok.com/@typicalgamer",
+   "lang": "en",
+   "focus": {
+    "en": "Short videos with quick tips and fun gameplay finds (e.g. using a car door as cover).",
+    "cs": "Krátká videa s rychlými tipy a zajímavostmi z hraní (např. využití dveří auta jako krytu)."
+   },
+   "source": "https://www.tiktok.com/@typicalgamer/video/7710736443097861394"
+  },
+  {
+   "name": "Najsplay",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/@Najsplay",
+   "lang": "cs",
+   "focus": {
+    "en": "A Czech channel with GTA 6 guides – dozens of tips the game won't tell you and fast ways to make money.",
+    "cs": "Český kanál s návody k GTA 6 – desítky tipů, které hra neřekne, a rychlé způsoby výdělku."
+   },
+   "source": "https://www.youtube.com/watch?v=MAESs6erarI"
+  },
+  {
+   "name": "Birds of Play",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/@birdsofplay9559",
+   "lang": "cs",
+   "focus": {
+    "en": "A Czech guide to the best graphics, aiming and control settings.",
+    "cs": "Český návod na nejlepší nastavení grafiky, míření a ovládání."
+   },
+   "source": "https://www.youtube.com/watch?v=ePBrNX6Hu_4"
+  },
+  {
+   "name": "Arci",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/@ArceusCzech",
+   "lang": "cs",
+   "focus": {
+    "en": "A Czech video with tips and tricks worth knowing before you start playing.",
+    "cs": "České video s tipy a triky, které se vyplatí znát před začátkem hraní."
+   },
+   "source": "https://www.youtube.com/watch?v=rIA4qXu320A"
+  },
+  {
+   "name": "GTA 6 Czech",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/@GTA6%C4%8Cesky",
+   "lang": "cs",
+   "focus": {
+    "en": "A GTA 6 channel for a Czech audience – guides, tips, trivia and news.",
+    "cs": "Kanál zaměřený na GTA 6 pro české publikum – návody, tipy, zajímavosti a novinky."
+   },
+   "source": "https://www.youtube.com/@GTA6%C4%8Cesky"
+  },
+  {
+   "name": "AndyGamer SK",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/@AndyGamerSK",
+   "lang": "sk",
+   "focus": {
+    "en": "Slovak GTA 6 livestreams, exploring Vice City together.",
+    "cs": "Slovenské živé přenosy z GTA 6, společné objevování Vice City."
+   },
+   "source": "https://m.youtube.com/watch?v=BP8_lBssV4I"
+  }
+ ],
+ "videos": [
+  {
+   "title": "Grand Theft Auto VI Trailer 1",
+   "youtubeId": "QdBZY2fkU-0",
+   "creator": "Rockstar Games",
+   "topic": "pribeh",
+   "source": "https://www.gtabase.com/articles/gta-6/gta-6-trailer-1-watch-the-first-official-trailer-here"
+  },
+  {
+   "title": "Grand Theft Auto VI Trailer 2",
+   "youtubeId": "VQRLujxTm3c",
+   "creator": "Rockstar Games",
+   "topic": "pribeh",
+   "source": "https://gta.wiki/w/Grand_Theft_Auto_VI/Trailers"
+  },
+  {
+   "title": "Grand Theft Auto VI: An Extended Look",
+   "youtubeId": "tJbzMqJGH4k",
+   "creator": "Rockstar Games",
+   "topic": "novinky",
+   "source": "https://gta.wiki/w/Grand_Theft_Auto_VI/Trailers"
+  },
+  {
+   "title": "Grand Theft Auto VI Launch Trailer",
+   "youtubeId": "rz1B4B2yBZY",
+   "creator": "Rockstar Games",
+   "topic": "pribeh",
+   "source": "https://gta.wiki/w/Grand_Theft_Auto_VI/Trailers"
+  },
+  {
+   "title": "Grand Theft Auto VI: Pre-Load Now",
+   "youtubeId": "_yl5ELcmugI",
+   "creator": "Rockstar Games",
+   "topic": "novinky",
+   "source": "https://gta.wiki/w/Grand_Theft_Auto_VI/Trailers"
+  },
+  {
+   "title": "GTA 6 Trailer 1 Breakdown",
+   "youtubeId": "_9WXUmbneZ4",
+   "creator": "GTA Series Videos",
+   "topic": "novinky",
+   "source": "https://www.gtabase.com/articles/gta-6/gta-6-trailer-1-watch-the-first-official-trailer-here"
+  },
+  {
+   "title": "GTA 6 - 23 HUGE Tips You NEED to Know on Day 1",
+   "youtubeId": "zzJrBYsV39Y",
+   "creator": "BennyCentral",
+   "topic": "zaciname",
+   "source": "https://www.youtube.com/watch?v=zzJrBYsV39Y"
+  },
+  {
+   "title": "GTA 6 - 100 HUGE Tips You NEED to Know (Don't Make These Mistakes)",
+   "youtubeId": "X54pK6784-c",
+   "creator": "BennyCentral",
+   "topic": "zaciname",
+   "source": "https://www.youtube.com/watch?v=X54pK6784-c"
+  },
+  {
+   "title": "ESSENTIAL Tips I Wish I Knew Sooner - GTA 6",
+   "youtubeId": "1DRmB2-Ks40",
+   "creator": "Arktix",
+   "topic": "zaciname",
+   "source": "https://www.youtube.com/watch?v=1DRmB2-Ks40"
+  },
+  {
+   "title": "GTA 6 Beginners/Starter Guide, How To Start From Scratch ($0)",
+   "youtubeId": "88UDjQs6bdc",
+   "creator": "MR GTA ONLINE",
+   "topic": "zaciname",
+   "source": "https://www.youtube.com/watch?v=88UDjQs6bdc"
+  },
+  {
+   "title": "GTA 6: Movement Controls, Combat & Weapons Are COMPLETELY Different Now | Deep Dive",
+   "youtubeId": "j0-T6os4Gn8",
+   "creator": "TGG",
+   "topic": "zbrane",
+   "source": "https://www.youtube.com/watch?v=j0-T6os4Gn8"
+  },
+  {
+   "title": "GTA 6 Money Guide: Easy $13K in Minutes (Do This First!)",
+   "youtubeId": "Ud5Z5bQQuPE",
+   "creator": "SubscribeForTacos",
+   "topic": "penize",
+   "source": "https://www.youtube.com/watch?v=Ud5Z5bQQuPE"
+  },
+  {
+   "title": "How To Get RICH Fast in GTA 6 ($0 to $1,000,000 Money Guide)",
+   "youtubeId": "mRPOSNASqsw",
+   "creator": "Minhaj Plays",
+   "topic": "penize",
+   "source": "https://www.youtube.com/watch?v=mRPOSNASqsw"
+  },
+  {
+   "title": "50 GTA 6 Secrets Rockstar Didn't Want You to Find...",
+   "youtubeId": "zYCf7Hw8tEI",
+   "creator": "FlubbyDubzz",
+   "topic": "tajemstvi",
+   "source": "https://www.youtube.com/watch?v=zYCf7Hw8tEI"
+  },
+  {
+   "title": "30 GTA 6 Easter Eggs & Secrets You Missed (No Spoilers)",
+   "youtubeId": "xJ_YeahUw94",
+   "creator": "The Leonida Report",
+   "topic": "tajemstvi",
+   "source": "https://www.youtube.com/watch?v=xJ_YeahUw94"
+  },
+  {
+   "title": "ULTIMATE Wanted Level Guide (Easy Escapes, All Levels & Zones Explained) | GTA 6",
+   "youtubeId": "7QJWRNYq8qc",
+   "creator": "Gtamen",
+   "topic": "policie",
+   "source": "https://www.youtube.com/watch?v=7QJWRNYq8qc"
+  },
+  {
+   "title": "GTA 6 - 10 SECRET Rare Cars You Can Get for FREE (All Locations!)",
+   "youtubeId": "lP_qmubhm1E",
+   "creator": "WiLLiSGaming",
+   "topic": "vozidla",
+   "source": "https://www.youtube.com/watch?v=lP_qmubhm1E"
+  },
+  {
+   "title": "Found: All 20+ Secret Rare Cars in GTA 6 (Fastest Way to Get Them)",
+   "youtubeId": "8TWZpeQd8YI",
+   "creator": "ShadowGaming",
+   "topic": "vozidla",
+   "source": "https://www.youtube.com/watch?v=8TWZpeQd8YI"
+  },
+  {
+   "title": "GTA Car Tester's First GTA 6 Experience! - GTA 6 First 100 Hours",
+   "youtubeId": "uFxT3JvKOuA",
+   "creator": "Broughy1322",
+   "topic": "vozidla",
+   "source": "https://www.youtube.com/watch?v=uFxT3JvKOuA"
+  },
+  {
+   "title": "GTA 6: 16 FREE Gold Weapons You Get to Keep (All Locations)",
+   "youtubeId": "bs6VF8ZnKb4",
+   "creator": "Caspahz",
+   "topic": "zbrane",
+   "source": "https://www.youtube.com/watch?v=bs6VF8ZnKb4"
+  },
+  {
+   "title": "GTA 6: FULL MAP GUIDE (Watch Before You Play)",
+   "youtubeId": "33vff8QPugc",
+   "creator": "Zynxize",
+   "topic": "mapa",
+   "source": "https://www.youtube.com/watch?v=33vff8QPugc"
+  },
+  {
+   "title": "GTA 6 - 100% Walkthrough Part 1 | 4K Livestream [No Commentary]",
+   "youtubeId": "ysbqpxsaDb0",
+   "creator": "GTA Series Videos",
+   "topic": "pribeh",
+   "source": "https://www.youtube.com/watch?v=ysbqpxsaDb0"
+  },
+  {
+   "title": "GTA 6 Walkthrough Gameplay Part 1 - INTRO (GRAND THEFT AUTO 6)",
+   "youtubeId": "rQLEb0W7REo",
+   "creator": "theRadBrad",
+   "topic": "pribeh",
+   "source": "https://m.youtube.com/watch?v=rQLEb0W7REo"
+  },
+  {
+   "title": "60+ tipů do GTA 6, který vám hra NEŘEKNE",
+   "youtubeId": "MAESs6erarI",
+   "creator": "Najsplay",
+   "topic": "zaciname",
+   "source": "https://www.youtube.com/watch?v=MAESs6erarI"
+  },
+  {
+   "title": "Jak NEJRYCHLEJI vydělat peníze v GTA 6!",
+   "youtubeId": "4Ip2wlFaHgU",
+   "creator": "Najsplay",
+   "topic": "penize",
+   "source": "https://www.youtube.com/watch?v=4Ip2wlFaHgU"
+  },
+  {
+   "title": "GTA 6: NEJLEPŠÍ NASTAVENÍ! Grafika, míření a ovládání (CZ NÁVOD)",
+   "youtubeId": "ePBrNX6Hu_4",
+   "creator": "Birds of Play",
+   "topic": "zaciname",
+   "source": "https://www.youtube.com/watch?v=ePBrNX6Hu_4"
+  },
+  {
+   "title": "GTA 6: Nehraj, dokud neznáš tyhle tipy a triky!",
+   "youtubeId": "rIA4qXu320A",
+   "creator": "Arci",
+   "topic": "zaciname",
+   "source": "https://www.youtube.com/watch?v=rIA4qXu320A"
+  }
+ ],
+ "communities": [
+  {
+   "name": "Rockstar Newswire",
+   "url": "https://www.rockstargames.com/newswire",
+   "what": {
+    "en": "Rockstar's official news hub – announcements, updates and news straight from the game's makers.",
+    "cs": "Oficiální zpravodaj Rockstaru – oznámení, aktualizace a novinky přímo od autorů hry."
+   }
+  },
+  {
+   "name": "Official GTA VI website",
+   "url": "https://www.rockstargames.com/VI",
+   "what": {
+    "en": "The game's official website, with info on characters, locations and editions.",
+    "cs": "Oficiální web hry s informacemi o postavách, místech a edicích."
+   }
+  },
+  {
+   "name": "Rockstar Support",
+   "url": "https://support.rockstargames.com",
+   "what": {
+    "en": "Official support – update notes, fixes for technical issues and a way to contact support.",
+    "cs": "Oficiální podpora – poznámky k aktualizacím, řešení technických problémů a kontakt na podporu."
+   }
+  },
+  {
+   "name": "Rockstar Games Discord",
+   "url": "https://discord.gg/rockstargames",
+   "what": {
+    "en": "Rockstar's official Discord server dedicated to the Grand Theft Auto series (in English).",
+    "cs": "Oficiální Discord server Rockstaru věnovaný sérii Grand Theft Auto (anglicky)."
+   }
+  },
+  {
+   "name": "r/GTA6",
+   "url": "https://www.reddit.com/r/GTA6/",
+   "what": {
+    "en": "The biggest GTA 6 subreddit – discussion, discoveries, screenshots and help with the game (in English).",
+    "cs": "Největší subreddit o GTA VI – diskuze, objevy, screenshoty a pomoc s hrou (anglicky)."
+   }
+  },
+  {
+   "name": "Grand Theft Auto VI (fan Discord)",
+   "url": "https://discord.com/servers/grand-theft-auto-vi-648455388823289856",
+   "what": {
+    "en": "A large unofficial GTA 6 fan Discord server for discussion and finding people to play with (in English).",
+    "cs": "Velký neoficiální Discord server fanoušků GTA VI pro debaty a hledání spoluhráčů (anglicky)."
+   }
+  },
+  {
+   "name": "GTABase",
+   "url": "https://www.gtabase.com",
+   "what": {
+    "en": "A GTA 6 database – trophies, vehicles, news and articles on the game's development.",
+    "cs": "Databáze ke GTA VI – trofeje, vozidla, novinky a články o vývoji hry."
+   }
+  },
+  {
+   "name": "PowerPyx – GTA 6 guides",
+   "url": "https://www.powerpyx.com/guide/gta-6-grand-theft-auto-vi/",
+   "what": {
+    "en": "A well-known site for trophy and collectible guides, with a dedicated GTA 6 section.",
+    "cs": "Známý web s návody na trofeje a sběratelské předměty, má samostatnou sekci pro GTA 6."
+   }
+  },
+  {
+   "name": "Rockstar Intel",
+   "url": "https://rockstarintel.com",
+   "what": {
+    "en": "A fan-run news site tracking updates and everything happening around Rockstar's games.",
+    "cs": "Fanouškovský zpravodajský web sledující aktualizace a dění kolem her Rockstaru."
+   }
+  },
+  {
+   "name": "Svět Androida – GTA 6 tag (Czech)",
+   "url": "https://www.svetandroida.cz/tag/gta-6/",
+   "what": {
+    "en": "A Czech site with ongoing GTA 6 news in Czech.",
+    "cs": "Český web s průběžnými zprávami o GTA 6 v češtině."
+   }
+  }
+ ]
+}

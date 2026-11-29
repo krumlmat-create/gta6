@@ -1,0 +1,583 @@
+{
+ "updated": "2026-11-28",
+ "sources": [
+  {
+   "title": "PowerPyx - GTA 6 100% completion checklist",
+   "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+  },
+  {
+   "title": "PowerPyx - GTA 6 collectible guide",
+   "url": "https://www.powerpyx.com/gta-6-collectible-guide/"
+  },
+  {
+   "title": "WePlayVI - All collectibles and rewards",
+   "url": "https://weplayvi.com/gta-6/guides/all-collectibles-and-rewards"
+  }
+ ],
+ "items": [
+  {
+   "id": "collectible-cards",
+   "name": "Collectible Cards",
+   "count": 480,
+   "reward": {
+    "en": "Trophy Don't Touch My Deck (3 sets); 15 of 18 sets for 100%; all 24 Vice City Flamingos cards unlock the Bubblegum filter.",
+    "cs": "Trofej Don't Touch My Deck (3 sady); na 100 % je potřeba 15 z 18 sad; všech 24 karet Vice City Flamingos odemkne filtr Bubblegum."
+   },
+   "tips": {
+    "en": "18 sets. Look on desks, counters and walls inside buildings, and in yellow phone boxes and toolboxes outside. Cards can be sold at pawn shops without losing progress.",
+    "cs": "18 sad. Uvnitř budov hledej na stolech, pultech a stěnách, venku ve žlutých telefonních budkách a bednách s nářadím. Karty můžeš prodat v zastavárně a o postup nepřijdeš."
+   },
+   "trophy": "dont-touch-my-deck",
+   "status": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-100-completion-checklist/",
+    "https://www.powerpyx.com/gta-6-collectible-guide/",
+    "https://weplayvi.com/gta-6/guides/all-collectibles-and-rewards"
+   ]
+  },
+  {
+   "id": "waink-locations",
+   "name": "WAiNK Locations",
+   "count": 108,
+   "reward": {
+    "en": "Trophy You WAiNKer! at 100 scans; 100 needed for 100%.",
+    "cs": "Trofej You WAiNKer! za 100 skenů; na 100 % je potřeba 100."
+   },
+   "tips": {
+    "en": "Hold Up on the D-pad to open the scanner when the controller buzzes near a scannable spot. They are always outdoors.",
+    "cs": "Když ovladač u skenovatelného místa zavibruje, podrž D-pad nahoru a otevři skener. Místa jsou vždy venku."
+   },
+   "trophy": "you-wainker",
+   "status": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-100-completion-checklist/",
+    "https://www.powerpyx.com/gta-6-collectible-guide/",
+    "https://weplayvi.com/gta-6/guides/all-collectibles-and-rewards"
+   ]
+  },
+  {
+   "id": "cocaine-flamingos",
+   "name": "Cocaine Flamingos",
+   "count": 125,
+   "reward": {
+    "en": "100 needed for 100%; destroying 50 unlocks the Inflatable Flamingo spawn cheat after the story.",
+    "cs": "Na 100 % je potřeba 100; zničení 50 odemkne po příběhu cheat na nafukovacího plameňáka."
+   },
+   "tips": {
+    "en": "Only flamingos with a black-and-white beak count. Shoot the body and a cocaine package drops. Mind witnesses before firing.",
+    "cs": "Počítají se jen plameňáci s černobílým zobákem. Prostřel tělo a vypadne balíček kokainu. Před výstřelem se rozhlédni po svědcích."
+   },
+   "trophy": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-100-completion-checklist/",
+    "https://www.powerpyx.com/gta-6-collectible-guide/"
+   ]
+  },
+  {
+   "id": "meditation-spots",
+   "name": "Meditation Spots",
+   "count": 18,
+   "reward": {
+    "en": "Trophy Positive Mental Attitude (all spots); 15 needed for 100%; 50 meditations unlock the Fast Forward filter.",
+    "cs": "Trofej Positive Mental Attitude (všechna místa); na 100 % je potřeba 15; 50 meditací odemkne filtr Fast Forward."
+   },
+   "tips": {
+    "en": "Both characters can meditate at each spot and each counts separately, from the mission Coffee Break on. Do Lucia's Chapter 1 balcony meditation before the chapter ends.",
+    "cs": "Oběma postavami lze meditovat na každém místě a každá se počítá zvlášť, a to od mise Coffee Break. Luciinu meditaci na balkoně udělej před koncem 1. kapitoly."
+   },
+   "trophy": "positive-mental-attitude",
+   "status": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-100-completion-checklist/",
+    "https://www.powerpyx.com/gta-6-collectible-guide/",
+    "https://weplayvi.com/gta-6/guides/all-collectibles-and-rewards"
+   ]
+  },
+  {
+   "id": "underwater-discoveries",
+   "name": "Underwater Discoveries",
+   "count": 33,
+   "reward": {
+    "en": "All 33 needed for 100%; also a good early money source via Kenton.",
+    "cs": "Na 100 % je potřeba všech 33; zároveň dobrý zdroj peněz na začátku přes Kentona."
+   },
+   "tips": {
+    "en": "Use the Metal Detector for Kenton's treasure dives. He is unavailable after Chapter 1 but comes back, so nothing is lost.",
+    "cs": "Využij Metal Detector u Kentonových potápěčských zakázek. Po 1. kapitole je Kenton nedostupný, ale vrátí se, takže o nic nepřijdeš."
+   },
+   "trophy": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-100-completion-checklist/",
+    "https://www.powerpyx.com/gta-6-collectible-guide/",
+    "https://weplayvi.com/gta-6/guides/all-collectibles-and-rewards"
+   ]
+  },
+  {
+   "id": "kenton-sets",
+   "name": "Kenton Sets",
+   "count": 7,
+   "reward": {
+    "en": "5 needed for 100%.",
+    "cs": "Na 100 % je potřeba 5."
+   },
+   "tips": {
+    "en": "Completed by handing sets of underwater finds to Kenton.",
+    "cs": "Dokončují se odevzdáním sad podmořských nálezů Kentonovi."
+   },
+   "trophy": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-100-completion-checklist/",
+    "https://www.powerpyx.com/gta-6-collectible-guide/"
+   ]
+  },
+  {
+   "id": "magazines-books-comics",
+   "name": "Magazines, Books & Comics",
+   "count": 34,
+   "reward": {
+    "en": "30 needed for 100%.",
+    "cs": "Na 100 % je potřeba 30."
+   },
+   "tips": {
+    "en": "Jason's house in the Keys holds several; one guide says access ends with Chapter 1, so read them early. Sources disagree on the total (27 vs 34).",
+    "cs": "V Jasonově domě v Keys jich je několik; jeden průvodce uvádí, že přístup končí s 1. kapitolou, tak si je přečti brzy. Zdroje se v počtu rozcházejí (27 vs 34)."
+   },
+   "trophy": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-100-completion-checklist/",
+    "https://weplayvi.com/gta-6/guides/all-collectibles-and-rewards"
+   ]
+  },
+  {
+   "id": "discovered-styles",
+   "name": "Discovered Styles",
+   "count": 79,
+   "reward": {
+    "en": "70 needed for 100%.",
+    "cs": "Na 100 % je potřeba 70."
+   },
+   "tips": {
+    "en": "Found by browsing clothing and style options in shops.",
+    "cs": "Odemykají se při procházení oblečení a stylů v obchodech."
+   },
+   "trophy": null,
+   "status": "reported",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+   ]
+  },
+  {
+   "id": "unique-playlists",
+   "name": "Unique Playlists",
+   "count": 2,
+   "reward": {
+    "en": "Both needed for 100%.",
+    "cs": "Na 100 % jsou potřeba obě."
+   },
+   "tips": {
+    "en": "Tracked in the Progress menu.",
+    "cs": "Sleduje se v menu Progress."
+   },
+   "trophy": null,
+   "status": "reported",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+   ]
+  },
+  {
+   "id": "stunts",
+   "name": "Stunts",
+   "count": 397,
+   "reward": {
+    "en": "Trophy Cunning Stunts at 250; 300 needed for 100%.",
+    "cs": "Trofej Cunning Stunts za 250; na 100 % je potřeba 300."
+   },
+   "tips": {
+    "en": "Jumps, bridge flights, knife flights and BASE jumps all count.",
+    "cs": "Počítají se skoky, průlety pod mosty, knife flights i BASE jumpy."
+   },
+   "trophy": "cunning-stunts",
+   "status": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-100-completion-checklist/",
+    "https://www.powerpyx.com/gta-6-collectible-guide/",
+    "https://weplayvi.com/gta-6/guides/all-collectibles-and-rewards"
+   ]
+  },
+  {
+   "id": "basketball-hoops",
+   "name": "Basketball Hoops",
+   "count": 100,
+   "reward": {
+    "en": "90 needed for 100%.",
+    "cs": "Na 100 % je potřeba 90."
+   },
+   "tips": {
+    "en": "Sink a basket at each hoop and track the count in Progress.",
+    "cs": "Dej koš na každé obruči a sleduj počet v Progress."
+   },
+   "trophy": null,
+   "status": "reported",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+   ]
+  },
+  {
+   "id": "shooting-range-gold-medals",
+   "name": "Shooting Range Gold Medals",
+   "count": 42,
+   "reward": {
+    "en": "Trophy The Shootist; all 42 needed for 100%; 25 medals at each tier unlock ammo cheats.",
+    "cs": "Trofej The Shootist; na 100 % je potřeba všech 42; 25 medailí na jednotlivých úrovních odemkne cheaty na munici."
+   },
+   "tips": {
+    "en": "14 ranges with three challenges each.",
+    "cs": "14 střelnic po třech výzvách."
+   },
+   "trophy": "the-shootist",
+   "status": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-100-completion-checklist/",
+    "https://www.powerpyx.com/gta-6-collectible-guide/"
+   ]
+  },
+  {
+   "id": "drone-time-trials",
+   "name": "Drone Time Trials",
+   "count": 42,
+   "reward": {
+    "en": "Trophy Top Fun (win at every location); all 42 needed for 100%.",
+    "cs": "Trofej Top Fun (výhra na každém místě); na 100 % je potřeba všech 42."
+   },
+   "tips": {
+    "en": "42 time trials across 14 locations.",
+    "cs": "42 časovek na 14 místech."
+   },
+   "trophy": "top-fun",
+   "status": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-100-completion-checklist/",
+    "https://www.powerpyx.com/gta-6-collectible-guide/"
+   ]
+  },
+  {
+   "id": "brets-target-decks",
+   "name": "Bret's Target Decks",
+   "count": 15,
+   "reward": {
+    "en": "All 15 needed for 100%; rewards include the Wartham W-22 rifle and cash.",
+    "cs": "Na 100 % je potřeba všech 15; odměnou je mimo jiné puška Wartham W-22 a peníze."
+   },
+   "tips": {
+    "en": "Starts after Veteran Hunted and only Jason can hunt. Animals must be in Good or Pristine condition; skip hunting while it rains.",
+    "cs": "Začíná po misi Veteran Hunted a loví jen Jason. Zvířata musí být ve stavu Good nebo Pristine; za deště nelov."
+   },
+   "trophy": "fair-game",
+   "status": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-100-completion-checklist/",
+    "https://www.powerpyx.com/gta-6-collectible-guide/"
+   ]
+  },
+  {
+   "id": "unique-races",
+   "name": "Unique Races",
+   "count": 40,
+   "reward": {
+    "en": "Trophy Earn Cash, Not Kudos at 20 wins; 30 needed for 100%.",
+    "cs": "Trofej Earn Cash, Not Kudos za 20 výher; na 100 % je potřeba 30."
+   },
+   "tips": {
+    "en": "Each race only counts once.",
+    "cs": "Každý závod se počítá jen jednou."
+   },
+   "trophy": "earn-cash-not-kudos",
+   "status": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-100-completion-checklist/",
+    "https://www.powerpyx.com/gta-6-collectible-guide/"
+   ]
+  },
+  {
+   "id": "challenges",
+   "name": "Challenges",
+   "count": 80,
+   "reward": {
+    "en": "Trophy One Last Thing at 50; 70 needed for 100%; completing groups unlocks vehicle spawn cheats.",
+    "cs": "Trofej One Last Thing za 50; na 100 % je potřeba 70; dokončení skupin odemkne cheaty na vozidla."
+   },
+   "tips": {
+    "en": "Most are completed through normal play, so save the stragglers for last.",
+    "cs": "Většina se splní při běžném hraní, zbylé si nech nakonec."
+   },
+   "trophy": "one-last-thing",
+   "status": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-100-completion-checklist/",
+    "https://www.powerpyx.com/gta-6-collectible-guide/"
+   ]
+  },
+  {
+   "id": "vehicles-scanned",
+   "name": "Base Model Vehicles Scanned",
+   "count": 277,
+   "reward": {
+    "en": "Trophy Whip It Good at 100; 200 needed for 100%.",
+    "cs": "Trofej Whip It Good za 100; na 100 % je potřeba 200."
+   },
+   "tips": {
+    "en": "Scanning with WAiNK discovers a vehicle without driving it.",
+    "cs": "Sken přes WAiNK vozidlo objeví, aniž bys ho řídil."
+   },
+   "trophy": "whip-it-good",
+   "status": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-100-completion-checklist/",
+    "https://www.powerpyx.com/gta-6-collectible-guide/",
+    "https://weplayvi.com/gta-6/guides/all-collectibles-and-rewards"
+   ]
+  },
+  {
+   "id": "standard-issue-weapons",
+   "name": "Standard Issue Weapons",
+   "count": 66,
+   "reward": {
+    "en": "50 needed for 100%.",
+    "cs": "Na 100 % je potřeba 50."
+   },
+   "tips": {
+    "en": "Found through normal play and shops.",
+    "cs": "Získávají se při běžném hraní a v obchodech."
+   },
+   "trophy": null,
+   "status": "reported",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+   ]
+  },
+  {
+   "id": "animals-studied",
+   "name": "Animals Studied",
+   "count": 255,
+   "reward": {
+    "en": "100 needed for 100%.",
+    "cs": "Na 100 % je potřeba 100."
+   },
+   "tips": {
+    "en": "Study animals through binoculars rather than hunting them; Bret's hunts are the exception.",
+    "cs": "Zvířata studuj dalekohledem místo lovu; výjimkou jsou Bretovy lovy."
+   },
+   "trophy": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-100-completion-checklist/",
+    "https://weplayvi.com/gta-6/guides/all-collectibles-and-rewards"
+   ]
+  },
+  {
+   "id": "gang-operations",
+   "name": "Gang Operations",
+   "count": 39,
+   "reward": {
+    "en": "All 39 needed for 100%; one per gang counts toward Pest Control.",
+    "cs": "Na 100 % je potřeba všech 39; po jedné od každého gangu se počítá do Pest Control."
+   },
+   "tips": {
+    "en": "Operations refresh slowly after you rob them.",
+    "cs": "Operace se po vykradení obnovují pomalu."
+   },
+   "trophy": "pest-control",
+   "status": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-100-completion-checklist/",
+    "https://www.powerpyx.com/gta-6-collectible-guide/"
+   ]
+  },
+  {
+   "id": "bank-jobs",
+   "name": "Bank Jobs",
+   "count": 22,
+   "reward": {
+    "en": "All 22 needed for 100%.",
+    "cs": "Na 100 % je potřeba všech 22."
+   },
+   "tips": {
+    "en": "Part of the robbery requirements for 100%.",
+    "cs": "Součást loupežných požadavků na 100 %."
+   },
+   "trophy": null,
+   "status": "reported",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+   ]
+  },
+  {
+   "id": "payday-loans",
+   "name": "Payday Loans",
+   "count": 7,
+   "reward": {
+    "en": "All 7 needed for 100%.",
+    "cs": "Na 100 % je potřeba všech 7."
+   },
+   "tips": {
+    "en": "A Dye Pack Jammer is needed for these shops.",
+    "cs": "Pro tyto obchody je potřeba Dye Pack Jammer."
+   },
+   "trophy": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-100-completion-checklist/",
+    "https://www.powerpyx.com/gta-6-collectible-guide/"
+   ]
+  },
+  {
+   "id": "vaults",
+   "name": "Vaults",
+   "count": 8,
+   "reward": {
+    "en": "Trophy Maximum Withdrawal at 5 vaults; all 8 needed for 100%.",
+    "cs": "Trofej Maximum Withdrawal za 5 trezorů; na 100 % je potřeba všech 8."
+   },
+   "tips": {
+    "en": "Vaults unlock in Chapter 4.",
+    "cs": "Trezory se odemykají ve 4. kapitole."
+   },
+   "trophy": "maximum-withdrawal",
+   "status": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-100-completion-checklist/",
+    "https://www.powerpyx.com/gta-6-collectible-guide/"
+   ]
+  },
+  {
+   "id": "stick-ups",
+   "name": "Stick Ups",
+   "count": 91,
+   "reward": {
+    "en": "50 needed for 100%.",
+    "cs": "Na 100 % je potřeba 50."
+   },
+   "tips": {
+    "en": "Part of the robbery requirements for 100%.",
+    "cs": "Součást loupežných požadavků na 100 %."
+   },
+   "trophy": null,
+   "status": "reported",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+   ]
+  },
+  {
+   "id": "smash-n-grabs",
+   "name": "Smash 'N' Grabs",
+   "count": 35,
+   "reward": {
+    "en": "34 needed for 100%.",
+    "cs": "Na 100 % je potřeba 34."
+   },
+   "tips": {
+    "en": "Part of the robbery requirements for 100%.",
+    "cs": "Součást loupežných požadavků na 100 %."
+   },
+   "trophy": null,
+   "status": "reported",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+   ]
+  },
+  {
+   "id": "optional-tasks",
+   "name": "Optional Tasks",
+   "count": null,
+   "reward": {
+    "en": "100 needed for 100%.",
+    "cs": "Na 100 % je potřeba 100."
+   },
+   "tips": {
+    "en": "The exact total is unknown; one source estimates 200-300 or more. Do optional missions as they appear.",
+    "cs": "Přesný celkový počet není znám; jeden zdroj odhaduje 200 až 300 i více. Volitelné mise plň, jak se objeví."
+   },
+   "trophy": null,
+   "status": "reported",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+   ]
+  },
+  {
+   "id": "race-challenge-gold-medals",
+   "name": "Race Challenge Gold Medals",
+   "count": 13,
+   "reward": {
+    "en": "10 needed for 100%.",
+    "cs": "Na 100 % je potřeba 10."
+   },
+   "tips": {
+    "en": "Tracked in the Progress menu.",
+    "cs": "Sleduje se v menu Progress."
+   },
+   "trophy": null,
+   "status": "reported",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+   ]
+  },
+  {
+   "id": "video-games-played",
+   "name": "Video Games Played",
+   "count": 4,
+   "reward": {
+    "en": "All 4 needed for 100%; one completed arcade game gives the Stick Fiddler trophy.",
+    "cs": "Na 100 % jsou potřeba všechny 4; jedna dohraná arkáda dá trofej Stick Fiddler."
+   },
+   "tips": {
+    "en": "Play each arcade game.",
+    "cs": "Zahraj si každou arkádu."
+   },
+   "trophy": "stick-fiddler",
+   "status": "reported",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+   ]
+  },
+  {
+   "id": "pool-opponents",
+   "name": "Pool Opponents",
+   "count": 7,
+   "reward": {
+    "en": "5 needed for 100%.",
+    "cs": "Na 100 % je potřeba 5."
+   },
+   "tips": {
+    "en": "Beat the opponents at pool.",
+    "cs": "Poraz soupeře v kulečníku."
+   },
+   "trophy": null,
+   "status": "reported",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+   ]
+  },
+  {
+   "id": "mini-golf-courses",
+   "name": "Mini Golf Courses",
+   "count": 3,
+   "reward": {
+    "en": "2 needed for 100%.",
+    "cs": "Na 100 % jsou potřeba 2."
+   },
+   "tips": {
+    "en": "Counts toward the Master of None activity list.",
+    "cs": "Počítá se i do seznamu aktivit pro Master of None."
+   },
+   "trophy": "master-of-none",
+   "status": "reported",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+   ]
+  }
+ ]
+}

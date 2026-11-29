@@ -1,0 +1,522 @@
+{
+ "updated": "2026-11-28",
+ "sources": [
+  {
+   "title": "GAMINGbible – GTA 6 reveal and delay timeline",
+   "url": "https://www.gamingbible.com/news/gta-6-reveal-and-delay-timeline-charts-the-course-to-pre-orders-232520-20260519"
+  },
+  {
+   "title": "Gamer Guides – Grand Theft Auto VI timeline",
+   "url": "https://www.gamerguides.com/grand-theft-auto-vi/timeline"
+  },
+  {
+   "title": "Take-Two – Grand Theft Auto VI Shatters Entertainment Box Office Records",
+   "url": "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records"
+  },
+  {
+   "title": "Beebom – GTA 6 Patch Notes and Updates Tracker",
+   "url": "https://beebom.com/gta-6-patch-notes-updates-tracker/"
+  }
+ ],
+ "items": [
+  {
+   "id": "development-confirmed",
+   "date": "2022-02-04",
+   "title": {
+    "en": "Rockstar confirms GTA is in active development",
+    "cs": "Rockstar potvrdil aktivní vývoj nového GTA"
+   },
+   "desc": {
+    "en": "Rockstar publicly confirmed that the next entry in the series was in active development, ending years of silence after GTA V.",
+    "cs": "Rockstar veřejně potvrdil, že další díl série je v aktivním vývoji. Po letech ticha od GTA V šlo o první oficiální signál."
+   },
+   "kind": "reveal",
+   "youtubeId": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gamingbible.com/news/gta-6-reveal-and-delay-timeline-charts-the-course-to-pre-orders-232520-20260519",
+    "https://www.gamerguides.com/grand-theft-auto-vi/timeline"
+   ]
+  },
+  {
+   "id": "trailer-1-announced",
+   "date": "2023-11-08",
+   "title": {
+    "en": "Rockstar announces the first trailer for early December",
+    "cs": "Rockstar ohlašuje první trailer na začátek prosince"
+   },
+   "desc": {
+    "en": "Rockstar said the first trailer would arrive in early December, timed around the company's 25th anniversary.",
+    "cs": "Rockstar oznámil, že první trailer vyjde začátkem prosince, v době 25. výročí firmy."
+   },
+   "kind": "reveal",
+   "youtubeId": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gamingbible.com/news/gta-6-reveal-and-delay-timeline-charts-the-course-to-pre-orders-232520-20260519",
+    "https://www.gamerguides.com/grand-theft-auto-vi/timeline"
+   ]
+  },
+  {
+   "id": "trailer-1",
+   "date": "2023-12-04",
+   "title": {
+    "en": "Trailer 1 released early after a leak",
+    "cs": "První trailer vychází dřív kvůli úniku"
+   },
+   "desc": {
+    "en": "The first trailer was planned for 5 December, but it leaked online, so Rockstar put it on YouTube a day early. It introduced Jason, Lucia, Leonida and Vice City and gave a 2025 window for PS5 and Xbox Series X|S.",
+    "cs": "První trailer měl vyjít 5. prosince, ale unikl na internet, takže ho Rockstar zveřejnil na YouTube o den dřív. Představil Jasona, Lucii, Leonidu a Vice City a slíbil vydání v roce 2025 na PS5 a Xbox Series X|S."
+   },
+   "kind": "trailer",
+   "youtubeId": "QdBZY2fkU-0",
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-trailer-1-watch-the-first-official-trailer-here",
+    "https://amp.cbc.ca/lite/story/1.7049047",
+    "https://www.gamingbible.com/news/gta-6-reveal-and-delay-timeline-charts-the-course-to-pre-orders-232520-20260519"
+   ]
+  },
+  {
+   "id": "delay-1",
+   "date": "2025-05-02",
+   "title": {
+    "en": "First delay: release moves to 26 May 2026",
+    "cs": "První odklad: vydání se posouvá na 26. května 2026"
+   },
+   "desc": {
+    "en": "Rockstar moved the game out of its fall 2025 window to 26 May 2026. A later second delay pushed it to November.",
+    "cs": "Rockstar posunul hru z podzimu 2025 na 26. května 2026. Druhý odklad ji později posunul na listopad."
+   },
+   "kind": "delay",
+   "youtubeId": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.tomshardware.com/video-games/rockstars-hotly-anticipated-gta-vi-delayed-dev-confirms-release-now-set-for-may-2026",
+    "https://www.gamingbible.com/news/gta-6-reveal-and-delay-timeline-charts-the-course-to-pre-orders-232520-20260519",
+    "https://www.gamerguides.com/grand-theft-auto-vi/timeline"
+   ]
+  },
+  {
+   "id": "trailer-2",
+   "date": "2025-05-06",
+   "title": {
+    "en": "Trailer 2 released",
+    "cs": "Vychází druhý trailer"
+   },
+   "desc": {
+    "en": "The second trailer arrived days after the first delay, with a closer look at Vice City and its two leads. It drew very large view counts in its first hours.",
+    "cs": "Druhý trailer vyšel jen pár dní po prvním odkladu a ukázal Vice City a oba hrdiny zblízka. Během prvních hodin sbíral obrovské množství zhlédnutí."
+   },
+   "kind": "trailer",
+   "youtubeId": "VQRLujxTm3c",
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6-trailer-2-is-out-now",
+    "https://www.gamerguides.com/grand-theft-auto-vi/timeline",
+    "https://www.gamesradar.com/games/grand-theft-auto/with-19-million-views-312k-comments-and-3-million-likes-in-4-hours-i-think-its-safe-to-say-gta-6-trailer-2-has-broken-youtube"
+   ]
+  },
+  {
+   "id": "delay-2",
+   "date": "2025-11-06",
+   "title": {
+    "en": "Second delay: release moves to 19 November 2026",
+    "cs": "Druhý odklad: vydání se posouvá na 19. listopadu 2026"
+   },
+   "desc": {
+    "en": "Take-Two disclosed the new date in its quarterly report. Rockstar said the extra months would let it finish the game with the polish players expect.",
+    "cs": "Take-Two nové datum zveřejnil v čtvrtletní zprávě. Rockstar uvedl, že díky dalším měsícům hru dotáhne s kvalitou, jakou hráči čekají."
+   },
+   "kind": "delay",
+   "youtubeId": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.pcgamer.com/games/action/grand-theft-auto-6-is-delayed-to-november-these-extra-months-will-allow-us-to-finish-the-game-with-the-level-of-polish-you-have-come-to-expect-and-deserve",
+    "https://www.gamerguides.com/grand-theft-auto-vi/timeline",
+    "https://www.gamingbible.com/news/gta-6-reveal-and-delay-timeline-charts-the-course-to-pre-orders-232520-20260519"
+   ]
+  },
+  {
+   "id": "best-buy-preorder-mixup",
+   "date": "2026-05-18",
+   "title": {
+    "en": "Pre-orders expected, but do not open",
+    "cs": "Předobjednávky se čekaly, ale neotevřely se"
+   },
+   "desc": {
+    "en": "A Best Buy leak pointed to pre-orders opening on 18 May. They did not, and the retailer later cited an internal error.",
+    "cs": "Únik z Best Buy naznačoval start předobjednávek 18. května. Nezačaly a prodejce později uvedl interní chybu."
+   },
+   "kind": "other",
+   "youtubeId": null,
+   "status": "reported",
+   "sources": [
+    "https://www.gamingbible.com/news/gta-6-reveal-and-delay-timeline-charts-the-course-to-pre-orders-232520-20260519"
+   ]
+  },
+  {
+   "id": "take-two-earnings-may-2026",
+   "date": "2026-05-21",
+   "title": {
+    "en": "Take-Two reaffirms 19 November",
+    "cs": "Take-Two potvrzuje 19. listopad"
+   },
+   "desc": {
+    "en": "On its fiscal Q4 call, Take-Two CEO Strauss Zelnick said the company was excited about the 19 November release and that marketing would start in summer. He gave no PC timing. The exact call date is not stated in the source; 21 May is the date the schedule pointed to.",
+    "cs": "Na výsledkové konferenci za čtvrtletí šéf Take-Two Strauss Zelnick řekl, že firma se na vydání 19. listopadu těší a marketing začne v létě. K PC verzi nic neřekl. Přesné datum hovoru zdroj neuvádí, 21. květen je termín z harmonogramu."
+   },
+   "kind": "business",
+   "youtubeId": null,
+   "status": "reported",
+   "sources": [
+    "https://wccftech.com/gta-6-november-19-date-holds-take-two-beats-earnings-zelnick-pc-port/",
+    "https://www.gamingbible.com/news/gta-6-reveal-and-delay-timeline-charts-the-course-to-pre-orders-232520-20260519"
+   ]
+  },
+  {
+   "id": "preorder-date-announced",
+   "date": "2026-06-18",
+   "title": {
+    "en": "Pre-order date and cover art revealed",
+    "cs": "Datum předobjednávek a obal hry"
+   },
+   "desc": {
+    "en": "Rockstar announced that pre-orders would open on 25 June, shared official cover art with Jason and Lucia and a short teaser, and confirmed 19 November for PS5 and Xbox Series X|S.",
+    "cs": "Rockstar oznámil start předobjednávek na 25. června, zveřejnil oficiální obal s Jasonem a Lucií a krátký teaser a potvrdil 19. listopad pro PS5 a Xbox Series X|S."
+   },
+   "kind": "business",
+   "youtubeId": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtaboom.com/the-gta-6-information-drought-is-officially-over-following-pre-order-announcement-7f4c",
+    "https://opencritic.com/news/33225/gta-pre-order-date-officially-confirmed-in-new-trailer",
+    "https://www.gamerguides.com/grand-theft-auto-vi/timeline"
+   ]
+  },
+  {
+   "id": "prices-and-no-online",
+   "date": "2026-06-24",
+   "title": {
+    "en": "Prices revealed; no online mode at launch",
+    "cs": "Ceny a online režim při vydání nebude"
+   },
+   "desc": {
+    "en": "Rockstar revealed the editions and prices (Standard 79.99, Ultimate 99.99 in USD and EUR) and made clear that only the single-player game would be available on 19 November.",
+    "cs": "Rockstar odhalil edice a ceny (Standard 79,99, Ultimate 99,99 v USD i EUR) a upřesnil, že 19. listopadu bude k dispozici jen hra pro jednoho hráče."
+   },
+   "kind": "business",
+   "youtubeId": null,
+   "status": "confirmed",
+   "sources": [
+    "https://news.instant-gaming.com/en/articles/20394-upd-gta-vi-will-indeed-cost-eur79-99-and-the-online-will-not-be-available-at-launch",
+    "https://www.ggrecon.com/articles/gta-6-single-player-no-online-at-launch/",
+    "https://beebom.com/gta-6-global-prices-list/"
+   ]
+  },
+  {
+   "id": "preorders-open",
+   "date": "2026-06-25",
+   "title": {
+    "en": "Pre-orders open",
+    "cs": "Začínají předobjednávky"
+   },
+   "desc": {
+    "en": "Digital pre-orders opened on the PlayStation Store and Xbox Store. Both editions came with the Vintage Vice City Pack and one month of GTA+, and the physical box contained only a download code.",
+    "cs": "Digitální předobjednávky se otevřely na PlayStation Store a Xbox Store. Obě edice obsahovaly Vintage Vice City Pack a měsíc GTA+, fyzická krabice obsahuje jen kód ke stažení."
+   },
+   "kind": "business",
+   "youtubeId": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gamerguides.com/grand-theft-auto-vi/timeline",
+    "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions?pubDate=20260728",
+    "https://guru3d.com/story/rockstar-opens-gta-vi-preorders-standard-edition-priced-at-in-europe/"
+   ]
+  },
+  {
+   "id": "extended-look",
+   "date": "2026-08-27",
+   "title": {
+    "en": "An Extended Look premieres on Netflix and YouTube",
+    "cs": "Extended Look: premiéra na Netflixu a YouTube"
+   },
+   "desc": {
+    "en": "A 27-minute look with PS5 gameplay premiered on Netflix at 3 pm ET and on Rockstar's YouTube channel six hours later. It showed the open world, Vice City and switching between Jason and Lucia. Netflix reported about 31 million views in four days.",
+    "cs": "27minutová ukázka s hratelností z PS5 měla premiéru na Netflixu ve 21:00 SEČ a o šest hodin později na YouTube kanálu Rockstaru. Ukázala otevřený svět, Vice City a přepínání mezi Jasonem a Lucií. Netflix za čtyři dny hlásil asi 31 milionů zhlédnutí."
+   },
+   "kind": "trailer",
+   "youtubeId": "tJbzMqJGH4k",
+   "status": "confirmed",
+   "sources": [
+    "https://engadget.com/2244813/how-to-watch-gta-6-extended-look-netflix-youtube/",
+    "https://www.techspot.com/news/113726-gta-6-extended-look-draws-over-50-million.html",
+    "https://www.gamerguides.com/grand-theft-auto-vi/timeline"
+   ]
+  },
+  {
+   "id": "languages-and-pc-comments",
+   "date": "2026-09-17",
+   "title": {
+    "en": "13 languages confirmed; Take-Two on PC",
+    "cs": "Potvrzeno 13 jazyků; Take-Two k PC"
+   },
+   "desc": {
+    "en": "At a shareholder meeting Strauss Zelnick confirmed the 13 supported languages, which do not include Czech. He also said Rockstar puts consoles first and PC is increasingly important, without naming GTA VI.",
+    "cs": "Na schůzi akcionářů Strauss Zelnick potvrdil 13 podporovaných jazyků, mezi nimiž není čeština. Dodal, že Rockstar staví na prvním místě konzole a PC je pro firmu stále důležitější, GTA VI ale nejmenoval."
+   },
+   "kind": "business",
+   "youtubeId": null,
+   "status": "reported",
+   "sources": [
+    "https://www.gtaboom.com/gta-6-is-getting-13-languages-at-launch-5ced",
+    "https://allthings.how/gta-6-pc-release-date/"
+   ]
+  },
+  {
+   "id": "pegi-18",
+   "date": "2026-10-02",
+   "title": {
+    "en": "PEGI 18 rating published",
+    "cs": "Zveřejněno hodnocení PEGI 18"
+   },
+   "desc": {
+    "en": "The European ratings board listed GTA VI as PEGI 18 for strong graphic violence, strong sexual themes and frequent drug use. In the US it is rated M for Mature by the ESRB.",
+    "cs": "Evropská hodnoticí organizace označila GTA VI jako PEGI 18 kvůli silnému explicitnímu násilí, silným sexuálním tématům a častému užívání drog. V USA má hra hodnocení M (Mature) od ESRB."
+   },
+   "kind": "other",
+   "youtubeId": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-has-detailed-decapitation-and-cocaine-can-be-snorted-directly-from-your-hand-says-uk-ratings-board/",
+    "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records"
+   ]
+  },
+  {
+   "id": "launch-trailer",
+   "date": "2026-10-15",
+   "title": {
+    "en": "Launch trailer released",
+    "cs": "Vychází launch trailer"
+   },
+   "desc": {
+    "en": "A roughly 90-second trailer focused on Jason and Lucia arrived about a month before release. Sources differ on whether it was billed as a trailer or an official launch video, so the YouTube ID is not listed.",
+    "cs": "Zhruba 90sekundový trailer zaměřený na Jasona a Lucii vyšel měsíc před vydáním. Zdroje se liší v označení, proto zde není uvedené YouTube ID."
+   },
+   "kind": "trailer",
+   "youtubeId": null,
+   "status": "reported",
+   "sources": [
+    "https://www.digit.in/news/gaming/gta-6-trailer-3-released-jason-and-lucia-take-the-spotlight-here-is-what-you-should-know.html",
+    "https://www.gamerguides.com/grand-theft-auto-vi/timeline"
+   ]
+  },
+  {
+   "id": "preload-and-30fps",
+   "date": "2026-11-10",
+   "title": {
+    "en": "Pre-loading opens; Rockstar confirms 30 fps",
+    "cs": "Začíná předstahování; Rockstar potvrzuje 30 fps"
+   },
+   "desc": {
+    "en": "Digital pre-loading began, and Rockstar confirmed a 30 fps target on all consoles, ray-traced shadows exclusive to PS5 Pro and PSSR upscaling there. Xbox One players can use cloud streaming.",
+    "cs": "Začalo předstahování digitální verze a Rockstar potvrdil cíl 30 fps na všech konzolích, ray-tracované stíny jen na PS5 Pro a upscaling PSSR. Hráči na Xboxu One mohou hrát přes cloud."
+   },
+   "kind": "other",
+   "youtubeId": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.videogameschronicle.com/news/rockstar-confirms-gta-6-targets-30-fps-with-ps5-pro-exclusive-ray-tracing/",
+    "https://beebom.com/gta-6-preload-start-date-confirmed/"
+   ]
+  },
+  {
+   "id": "patch-01-002-000",
+   "date": "2026-11-13",
+   "title": {
+    "en": "Pre-release update 01.002.000",
+    "cs": "Předvydávací aktualizace 01.002.000"
+   },
+   "desc": {
+    "en": "A roughly 1.07 GB update arrived on PS5 and Xbox. Rockstar published no patch notes.",
+    "cs": "Na PS5 i Xbox dorazila aktualizace o velikosti asi 1,07 GB. Rockstar nezveřejnil žádné poznámky."
+   },
+   "kind": "patch",
+   "youtubeId": null,
+   "status": "reported",
+   "sources": [
+    "https://beebom.com/gta-6-patch-notes-updates-tracker/"
+   ]
+  },
+  {
+   "id": "patch-01-002-001",
+   "date": "2026-11-16",
+   "title": {
+    "en": "Pre-release update 01.002.001",
+    "cs": "Předvydávací aktualizace 01.002.001"
+   },
+   "desc": {
+    "en": "A second pre-release patch followed: about 603 MB on PS5 and 1.6 GB on Xbox, again without official notes.",
+    "cs": "Následoval druhý předvydávací patch, asi 603 MB na PS5 a 1,6 GB na Xboxu, opět bez oficiálních poznámek."
+   },
+   "kind": "patch",
+   "youtubeId": null,
+   "status": "reported",
+   "sources": [
+    "https://beebom.com/gta-6-patch-notes-updates-tracker/",
+    "https://outof.games/realms/gta/guides/639-gta-6-could-take-over-half-your-xbox-series-s-storage-full-file-sizes-by-console/"
+   ]
+  },
+  {
+   "id": "ps5-firmware",
+   "date": "2026-11-17",
+   "title": {
+    "en": "PS5 firmware required to play",
+    "cs": "PS5 vyžaduje nový firmware"
+   },
+   "desc": {
+    "en": "System software 26.07-14.23.00 was released and is described as mandatory to run the game on PS5.",
+    "cs": "Vyšel systémový software 26.07-14.23.00, který je na PS5 ke spuštění hry povinný."
+   },
+   "kind": "patch",
+   "youtubeId": null,
+   "status": "reported",
+   "sources": [
+    "https://beebom.com/gta-6-patch-notes-updates-tracker/"
+   ]
+  },
+  {
+   "id": "reviews-live",
+   "date": "2026-11-18",
+   "title": {
+    "en": "Reviews go live: Metacritic 99",
+    "cs": "Recenze: Metacritic 99"
+   },
+   "desc": {
+    "en": "Critics scored the game at the top end of the scale: Metacritic 99, level with Ocarina of Time as the highest-rated game on the site. IGN, GameSpot, VGC and GamesRadar+ gave full marks.",
+    "cs": "Kritici hru ohodnotili na samém vrcholu stupnice: Metacritic 99, stejně jako Ocarina of Time nejvyšší hodnocení na webu. IGN, GameSpot, VGC i GamesRadar+ dali plný počet."
+   },
+   "kind": "other",
+   "youtubeId": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.ggrecon.com/articles/gta-6-reviews-metacritic-99/",
+    "https://www.dexerto.com/gta/gta-6-is-the-joint-best-reviewed-game-of-the-all-time-3429300/",
+    "https://www.gamerfuzion.com/gta-6-reviews-metacritic-99-opencritic-roundup/"
+   ]
+  },
+  {
+   "id": "release",
+   "date": "2026-11-19",
+   "title": {
+    "en": "GTA VI launches worldwide",
+    "cs": "GTA VI vychází celosvětově"
+   },
+   "desc": {
+    "en": "Grand Theft Auto VI went on sale for PS5 and Xbox Series X|S. PlayStation Network had login and launch trouble for several hours because of the traffic, which calmed down by the morning.",
+    "cs": "Grand Theft Auto VI vyšlo na PS5 a Xbox Series X|S. Síť PlayStation Network měla kvůli náporu několik hodin potíže s přihlašováním a spouštěním, přes noc se situace uklidnila."
+   },
+   "kind": "release",
+   "youtubeId": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available",
+    "https://www.sdxcentral.com/news/playstation-network-struggles-with-gta-vi-launch-traffic/"
+   ]
+  },
+  {
+   "id": "the-album",
+   "date": "2026-11-19",
+   "title": {
+    "en": "GTA VI: The Album arrives around launch",
+    "cs": "GTA VI: The Album vychází kolem startu hry"
+   },
+   "desc": {
+    "en": "The licensed soundtrack album was released around launch. Sources give 19 or 20 November and a track count of about 34.",
+    "cs": "Album s licencovaným soundtrackem vyšlo kolem startu hry. Zdroje uvádějí 19. nebo 20. listopadu a zhruba 34 skladeb."
+   },
+   "kind": "music",
+   "youtubeId": null,
+   "status": "reported",
+   "sources": [
+    "https://allthings.how/gta-6-radio-stations-every-confirmed-host-and-track-so-far/",
+    "https://gamerant.com/gta-6-original-score-release-december-11-2026"
+   ]
+  },
+  {
+   "id": "record-day-one",
+   "date": "2026-11-20",
+   "title": {
+    "en": "Take-Two: $3.79 billion on day one",
+    "cs": "Take-Two: 3,79 miliardy dolarů za první den"
+   },
+   "desc": {
+    "en": "Take-Two said the game earned an estimated $3.79 billion in retail sales through 19 November and had sold 32.5 million units before release. It calls this the biggest entertainment launch ever; these are company estimates.",
+    "cs": "Take-Two oznámil, že hra do konce 19. listopadu vydělala podle odhadu 3,79 miliardy dolarů v maloobchodních tržbách a před vydáním se prodalo 32,5 milionu kusů. Označuje to za největší start zábavního produktu v historii, jde o firemní odhady."
+   },
+   "kind": "business",
+   "youtubeId": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records",
+    "https://www.fox5ny.com/news/gta-vi-pulls-estimated-1-84-billion-release-day-more-than-double-gta-vs-launch-record"
+   ]
+  },
+  {
+   "id": "patch-01-002-002",
+   "date": "2026-11-23",
+   "title": {
+    "en": "First official patch notes: update 01.002.002",
+    "cs": "První oficiální poznámky k patchi 01.002.002"
+   },
+   "desc": {
+    "en": "Rockstar listed fixes for crashes, weather that stopped changing, autosave errors, phone calls that did not trigger, wanted levels that would not clear and a few other bugs.",
+    "cs": "Rockstar uvedl opravy pádů, počasí, které přestalo měnit, chyb autosave, nespouštějících se telefonátů, hledanosti, kterou nešlo ztratit, a dalších chyb."
+   },
+   "kind": "patch",
+   "youtubeId": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.complex.com/pop-culture/a/tracewilliamcowen/gta-vi-updates-announced",
+    "https://beebom.com/gta-6-patch-notes-updates-tracker/"
+   ]
+  },
+  {
+   "id": "deluxe-album",
+   "date": "2026-11-23",
+   "title": {
+    "en": "GTA VI: The Album (Deluxe Edition) appears",
+    "cs": "Objevuje se GTA VI: The Album (Deluxe Edition)"
+   },
+   "desc": {
+    "en": "The deluxe edition adds 23 bonus tracks and was reported as a surprise release. Rockstar's Newswire only says it is available on major streaming services.",
+    "cs": "Rozšířená edice přidává 23 bonusových skladeb a podle zpráv vyšla překvapivě. Rockstar Newswire uvádí jen to, že je dostupná na hlavních streamovacích službách."
+   },
+   "kind": "music",
+   "youtubeId": null,
+   "status": "reported",
+   "sources": [
+    "https://www.rockstargames.com/newswire/article/178ok8411a55o5/grand-theft-auto-vi-the-album-deluxe-edition",
+    "https://www.complex.com/pop-culture/a/tracewilliamcowen/gta-vi-updates-announced"
+   ]
+  },
+  {
+   "id": "alinea-first-week",
+   "date": "2026-11-27",
+   "title": {
+    "en": "Analyst estimate: about 53 million copies in week one",
+    "cs": "Odhad analytiků: asi 53 milionů kopií za první týden"
+   },
+   "desc": {
+    "en": "Alinea Analytics estimated roughly 53 million copies and $4.7 billion in the first week. Take-Two has not confirmed these figures.",
+    "cs": "Alinea Analytics odhadla za první týden zhruba 53 milionů kopií a 4,7 miliardy dolarů. Take-Two tato čísla nepotvrdil."
+   },
+   "kind": "business",
+   "youtubeId": null,
+   "status": "reported",
+   "sources": [
+    "https://maketecheasier.com/alinea-analytics-gta-6-53-million-first-week/"
+   ]
+  }
+ ]
+}

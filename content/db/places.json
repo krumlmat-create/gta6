@@ -1,0 +1,731 @@
+{
+  "updated": "2026-11-28",
+  "sources": [
+    {
+      "title": "SVG – GTA 6 Map Guide",
+      "url": "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+    },
+    {
+      "title": "Beebom – All GTA 6 Locations",
+      "url": "https://beebom.com/gta-6-locations/"
+    },
+    {
+      "title": "GamesRadar – Every GTA 6 location",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-locations"
+    },
+    {
+      "title": "PowerPyx – Meditation",
+      "url": "https://www.powerpyx.com/?p=370569"
+    }
+  ],
+  "items": [
+    {
+      "id": "jasons-house",
+      "name": "Jason's house",
+      "region": "key-lento",
+      "kind": "landmark",
+      "desc": {
+        "en": "Jason's first safehouse, available only in Chapter 1. Lucia meditates on the balcony in the morning.",
+        "cs": "Jasonův první safehouse, dostupný jen v kapitole 1. Lucia ráno meditovala na balkoně."
+      },
+      "status": "reported",
+      "sources": [
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://www.powerpyx.com/?p=370569"
+      ]
+    },
+    {
+      "id": "brians-marina",
+      "name": "Brian's Marina",
+      "region": "key-lento",
+      "kind": "landmark",
+      "desc": {
+        "en": "The boatyard where Brian Heder moves his product and where Jason takes jobs.",
+        "cs": "Loděnice, ze které Brian Heder pašuje zboží a kde Jason přijímá zakázky."
+      },
+      "status": "confirmed",
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/gangs-and-factions",
+        "https://beebom.com/gta-6-locations/",
+        "https://pcgamer.com/games/action/grand-theft-auto/gta6-characters"
+      ]
+    },
+    {
+      "id": "rusty-anchor",
+      "name": "The Rusty Anchor",
+      "region": "key-lento",
+      "kind": "interior",
+      "desc": {
+        "en": "A dive bar in the Keys that fits the laid-back, boaty mood of the area.",
+        "cs": "Špinavý bar v Keys, který ladí s uvolněnou lodní atmosférou oblasti."
+      },
+      "status": "reported",
+      "sources": [
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-locations"
+      ]
+    },
+    {
+      "id": "wonder-whale",
+      "name": "The Wonder Whale",
+      "region": "key-lento",
+      "kind": "shop",
+      "desc": {
+        "en": "A Key Lento shop where Vice City merchandise sits on mannequins.",
+        "cs": "Obchod v Key Lento, kde je merch Vice City vystavený na figurínách."
+      },
+      "status": "reported",
+      "sources": [
+        "https://www.powerpyx.com/?p=370481"
+      ]
+    },
+    {
+      "id": "coastal-auto-care",
+      "name": "Coastal Auto Care",
+      "region": "key-lento",
+      "kind": "shop",
+      "desc": {
+        "en": "A mechanic's garage in Key Lento where Joey repairs cars and delivers your personal vehicle by phone.",
+        "cs": "Autoservis v Key Lento, kde Joey opravuje auta a na telefonát přiveze vaše osobní vozidlo."
+      },
+      "status": "confirmed",
+      "sources": [
+        "https://gtabase.com/gta-6/characters",
+        "https://pcgamer.com/games/action/grand-theft-auto/gta6-characters"
+      ]
+    },
+    {
+      "id": "ammu-nation-key-lento",
+      "name": "Ammu-Nation Key Lento",
+      "region": "key-lento",
+      "kind": "shop",
+      "desc": {
+        "en": "The first Ammu-Nation you reach, with parachutes at the back of the shop.",
+        "cs": "První Ammu-Nation, ke kterému se dostanete, s padáky vzadu v obchodě."
+      },
+      "status": "reported",
+      "sources": [
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-parachute-how-to-get/"
+      ]
+    },
+    {
+      "id": "mile-zero-air-station",
+      "name": "Mile Zero Air Station",
+      "region": "goose-key",
+      "kind": "military",
+      "desc": {
+        "en": "A military base with tanks, jets and helicopters. Entry sparks an instant firefight; sources quote four stars (SVG) up to six (Beebom). SVG misspells it \"Mike Zero\".",
+        "cs": "Vojenská základna s tanky, stíhačkami a vrtulníky. Vjezd způsobí okamžitou přestřelku; zdroje uvádějí čtyři hvězdy (SVG) až šest (Beebom). SVG ji mylně píše \"Mike Zero\"."
+      },
+      "status": "confirmed",
+      "sources": [
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://beebom.com/gta-6-locations/",
+        "https://beebom.com/gta-6-military-base-location/"
+      ]
+    },
+    {
+      "id": "kenton-dive-sites",
+      "name": "Kenton's dive sites",
+      "region": "permit-keys",
+      "kind": "activity",
+      "desc": {
+        "en": "Underwater treasure spots around the Keys. You search with a metal detector for Kenton's dive jobs, an early money-maker.",
+        "cs": "Podvodní poklady kolem Keys. Hledáte je detektorem kovů v Kentonových potápěčských zakázkách, což je dobrý příjem na začátku."
+      },
+      "status": "confirmed",
+      "sources": [
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://beebom.com/gta-6-locations/",
+        "https://www.powerpyx.com/?p=370569"
+      ]
+    },
+    {
+      "id": "paradise-garage",
+      "name": "Paradise Garage",
+      "region": "watson-bay",
+      "kind": "interior",
+      "desc": {
+        "en": "A garage in Watson Bay where the Ultimate Edition Dominator Buggy waits.",
+        "cs": "Garáž ve Watson Bay, kde čeká Dominator Buggy z Ultimate Edition."
+      },
+      "status": "confirmed",
+      "sources": [
+        "https://beebom.com/gta-6-locations/",
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta6-map"
+      ]
+    },
+    {
+      "id": "boone-speedway",
+      "name": "Boone Speedway",
+      "region": "mariana-county",
+      "kind": "activity",
+      "desc": {
+        "en": "A race venue in Mariana County that hosts races.",
+        "cs": "Závodní okruh v Mariana County, kde se pořádají závody."
+      },
+      "status": "reported",
+      "sources": [
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+      ]
+    },
+    {
+      "id": "mangrove-effigy",
+      "name": "Mister Mangrove effigy",
+      "region": "hamlet",
+      "kind": "secret",
+      "desc": {
+        "en": "South of Hamlet you can spot Bigfoot eating a deer carcass, chase him to a green-fogged effigy and pass out for a short scene.",
+        "cs": "Jižně od Hamletu můžete spatřit bigfoota u mršiny jelena, pronásledovat ho k idolu v zelené mlze a krátce omdlít."
+      },
+      "status": "confirmed",
+      "sources": [
+        "https://www.powerpyx.com/?p=373600",
+        "https://www.dreadcentral.com/news/598338/gta-vi-has-a-full-blown-bigfoot-horror-mystery-hidden-in-its-swamps/"
+      ]
+    },
+    {
+      "id": "ammu-nation-big-shots",
+      "name": "Ammu-Nation Big Shots",
+      "region": "hamlet",
+      "kind": "shop",
+      "desc": {
+        "en": "An Ammu-Nation with an expanded range, including sniper rifles.",
+        "cs": "Ammu-Nation s rozšířenou nabídkou včetně odstřelovaček."
+      },
+      "status": "reported",
+      "sources": [
+        "https://www.powerpyx.com/?p=373620"
+      ]
+    },
+    {
+      "id": "ammu-nation-woodhatch",
+      "name": "Ammu-Nation Woodhatch",
+      "region": "capri",
+      "kind": "shop",
+      "desc": {
+        "en": "The expanded-range Ammu-Nation in Capri.",
+        "cs": "Ammu-Nation s rozšířenou nabídkou v Capri."
+      },
+      "status": "reported",
+      "sources": [
+        "https://www.powerpyx.com/?p=373620"
+      ]
+    },
+    {
+      "id": "belpoint-flamingos",
+      "name": "Belpoint flamingos",
+      "region": "belpoint",
+      "kind": "nature",
+      "desc": {
+        "en": "A good place to start the Cocaine Flamingo collectible, with several clustered on the island's southeast.",
+        "cs": "Dobré místo pro začátek sbírání Cocaine Flamingos, několik jich stojí pohromadě na jihovýchodě ostrova."
+      },
+      "status": "reported",
+      "sources": [
+        "https://www.powerpyx.com/?p=373486"
+      ]
+    },
+    {
+      "id": "vcia",
+      "name": "Vice City International Airport",
+      "region": "vice-city",
+      "kind": "landmark",
+      "desc": {
+        "en": "The big commercial airport. Stealing an airliner gives an instant high wanted level.",
+        "cs": "Velké civilní letiště. Krádež dopravního letadla rovnou přinese vysokou hledanost."
+      },
+      "status": "confirmed",
+      "sources": [
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://beebom.com/gta-6-locations/",
+        "https://insider-gaming.com/fastest-6-star-wanted-level-gta-6-escape"
+      ]
+    },
+    {
+      "id": "vc-port",
+      "name": "Vice City Port",
+      "region": "vice-city",
+      "kind": "landmark",
+      "desc": {
+        "en": "The harbour that bills itself as the cruise ship capital of the world.",
+        "cs": "Přístav, který se prohlašuje za hlavní město výletních lodí světa."
+      },
+      "status": "reported",
+      "sources": [
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-locations",
+        "https://beebom.com/gta-6-locations/"
+      ]
+    },
+    {
+      "id": "tisha-wocka",
+      "name": "Tisha-Wocka Flea Market",
+      "region": "vice-city",
+      "kind": "shop",
+      "desc": {
+        "en": "A market full of imitation brands that doubles as a drone race spot.",
+        "cs": "Tržiště plné napodobenin značek, které slouží i jako místo pro drone závody."
+      },
+      "status": "reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta6-map",
+        "https://beebom.com/gta-6-locations/"
+      ]
+    },
+    {
+      "id": "nine1nine",
+      "name": "NINE1NINE",
+      "region": "downtown",
+      "kind": "interior",
+      "desc": {
+        "en": "A Downtown Vice City nightclub.",
+        "cs": "Noční klub v centru Vice City."
+      },
+      "status": "reported",
+      "sources": [
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+      ]
+    },
+    {
+      "id": "ajax-gym",
+      "name": "Ajax Gym",
+      "region": "vice-city",
+      "kind": "interior",
+      "desc": {
+        "en": "The gym where Kordell Grant's crew works out and plans.",
+        "cs": "Posilovna, kde trénuje a plánuje parta Kordella Granta."
+      },
+      "status": "reported",
+      "sources": [
+        "https://gtabase.com/gta-6/characters"
+      ]
+    },
+    {
+      "id": "jack-of-hearts",
+      "name": "Jack of Hearts",
+      "region": "crosstown",
+      "kind": "interior",
+      "desc": {
+        "en": "Boobie Ike's adult entertainment club.",
+        "cs": "Podnik Boobieho Ikea s erotickou zábavou."
+      },
+      "status": "reported",
+      "sources": [
+        "https://beebom.com/gta-6-locations/",
+        "https://thegameswiki.com/gta6/wiki/gangs-and-factions"
+      ]
+    },
+    {
+      "id": "only-raw-studio",
+      "name": "Only Raw Records studio",
+      "region": "vice-city",
+      "kind": "interior",
+      "desc": {
+        "en": "The label and recording studio of Dre'Quan Priest.",
+        "cs": "Label a nahrávací studio Dre'Quana Priesta."
+      },
+      "status": "reported",
+      "sources": [
+        "https://beebom.com/gta-6-locations/",
+        "https://thegameswiki.com/gta6/wiki/gangs-and-factions"
+      ]
+    },
+    {
+      "id": "lucretia-law-group",
+      "name": "Lucretia Law Group",
+      "region": "vice-city",
+      "kind": "interior",
+      "desc": {
+        "en": "The law firm where Abe Gonzalez works.",
+        "cs": "Právnická kancelář, kde pracuje Abe Gonzalez."
+      },
+      "status": "reported",
+      "sources": [
+        "https://gtabase.com/gta-6/characters"
+      ]
+    },
+    {
+      "id": "ammu-nation-prestige",
+      "name": "Ammu-Nation Prestige Firearms",
+      "region": "ocean-beach",
+      "kind": "shop",
+      "desc": {
+        "en": "An expanded-range Ammu-Nation on Ocean Beach.",
+        "cs": "Ammu-Nation s rozšířenou nabídkou na Ocean Beach."
+      },
+      "status": "confirmed",
+      "sources": [
+        "https://www.powerpyx.com/?p=373620",
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+      ]
+    },
+    {
+      "id": "y-hotel",
+      "name": "The Y Hotel",
+      "region": "ocean-beach",
+      "kind": "interior",
+      "desc": {
+        "en": "An Ocean Beach hotel where Santino is concierge and a crypto fan hangs out.",
+        "cs": "Hotel na Ocean Beach, kde pracuje concierge Santino a zdržuje se tu fanoušek kryptoměn."
+      },
+      "status": "reported",
+      "sources": [
+        "https://gtabase.com/gta-6/characters"
+      ]
+    },
+    {
+      "id": "dexter-apartment",
+      "name": "Dexter's apartment",
+      "region": "washington-beach",
+      "kind": "secret",
+      "desc": {
+        "en": "An apartment in the Trinity Apartments block that nods to Dexter Morgan; you can reach the door but not go in. Rockstar has not confirmed it.",
+        "cs": "Byt v komplexu Trinity Apartments, který odkazuje na Dextera Morgana; ke dveřím dojdete, dovnitř ne. Rockstar to nepotvrdil."
+      },
+      "status": "reported",
+      "sources": [
+        "https://www.dexerto.com/gta/gta-6-players-find-dexters-apartment-serial-killer-kit-and-can-even-steal-his-boat-3429888/",
+        "https://www.thewrap.com/culture-lifestyle/culture/gta-6-dexter-morgan-apartment-easter-egg/"
+      ]
+    },
+    {
+      "id": "stock-305",
+      "name": "Stock 305 and Electric Fang",
+      "region": "stockyard",
+      "kind": "shop",
+      "desc": {
+        "en": "A Stockyard clothing store and tattoo parlor, both Ultimate Edition extras.",
+        "cs": "Obchod s oblečením a tetovací salon ve Stockyardu, obojí bonusy z Ultimate Edition."
+      },
+      "status": "reported",
+      "sources": [
+        "https://beebom.com/gta-6-locations/",
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+      ]
+    },
+    {
+      "id": "ptt-goods-store",
+      "name": "PTT Youngin$ Illegal Goods Store",
+      "region": "southside",
+      "kind": "shop",
+      "desc": {
+        "en": "An Ultimate Edition illegal goods store in Southside.",
+        "cs": "Obchod s nelegálním zbožím v Southside z Ultimate Edition."
+      },
+      "status": "reported",
+      "sources": [
+        "https://beebom.com/gta-6-locations/",
+        "https://www.gtabase.com/gta-6/gangs/"
+      ]
+    },
+    {
+      "id": "pegassi-residences",
+      "name": "Pegassi Residences garage",
+      "region": "vice-city",
+      "kind": "landmark",
+      "desc": {
+        "en": "An underground garage at Tequesta Retreat where the Ultimate Edition Cheetah appears in Chapter 5.",
+        "cs": "Podzemní garáž v Tequesta Retreat, kde se v kapitole 5 objeví Cheetah z Ultimate Edition."
+      },
+      "status": "reported",
+      "sources": [
+        "https://beebom.com/gta-6-locations/"
+      ]
+    },
+    {
+      "id": "starlet-motel",
+      "name": "Starlet Motel",
+      "region": "port-gellhorn",
+      "kind": "landmark",
+      "desc": {
+        "en": "A faded motel and landmark of the old tourist economy; Linda runs it and it is your second safehouse.",
+        "cs": "Zašlý motel a památka na starou turistickou ekonomiku; vede ho Linda a je vaším druhým safehousem."
+      },
+      "status": "confirmed",
+      "sources": [
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-locations",
+        "https://gtabase.com/gta-6/characters",
+        "https://insider-gaming.com/when-do-you-get-new-safehouse-gta-6-explained/"
+      ]
+    },
+    {
+      "id": "delights-cabaret",
+      "name": "Delights Cabaret",
+      "region": "port-gellhorn",
+      "kind": "interior",
+      "desc": {
+        "en": "A run-down cabaret and strip club where Vicki works.",
+        "cs": "Zchátralé kabaretní a striptýzové zařízení, kde pracuje Vicki."
+      },
+      "status": "confirmed",
+      "sources": [
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-locations",
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://gtabase.com/gta-6/characters"
+      ]
+    },
+    {
+      "id": "mosess-shop",
+      "name": "Moses' auto shop",
+      "region": "port-gellhorn",
+      "kind": "shop",
+      "desc": {
+        "en": "The shop that buys untracked stolen cars and handles registrations.",
+        "cs": "Autoservis, který vykupuje kradená auta bez trackeru a řeší registrace."
+      },
+      "status": "reported",
+      "sources": [
+        "https://gtabase.com/gta-6/characters",
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+      ]
+    },
+    {
+      "id": "mckittrick-farm",
+      "name": "McKittrick Farm",
+      "region": "port-gellhorn",
+      "kind": "landmark",
+      "desc": {
+        "en": "Kyle's crop-duster farm near Starlet Motel.",
+        "cs": "Farma s postřikovacím letadlem, kterou provozuje Kyle, poblíž Starlet Motelu."
+      },
+      "status": "reported",
+      "sources": [
+        "https://gtabase.com/gta-6/characters"
+      ]
+    },
+    {
+      "id": "gellhorn-raceway",
+      "name": "Gellhorn International Raceway",
+      "region": "port-gellhorn",
+      "kind": "activity",
+      "desc": {
+        "en": "A motorsport track south of Port Gellhorn with 11 races.",
+        "cs": "Okruh jižně od Port Gellhorn s 11 závody."
+      },
+      "status": "reported",
+      "sources": [
+        "https://beebom.com/gta-6-locations/"
+      ]
+    },
+    {
+      "id": "thrillbilly-mud-club",
+      "name": "Thrillbilly Mud Club",
+      "region": "kelly-county",
+      "kind": "activity",
+      "desc": {
+        "en": "Inland off-road racing, one of the best side activities.",
+        "cs": "Off-road závody ve vnitrozemí, jedna z nejlepších vedlejších aktivit."
+      },
+      "status": "reported",
+      "sources": [
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://www.powerpyx.com/?p=370569"
+      ]
+    },
+    {
+      "id": "emerald-springs",
+      "name": "Emerald Springs",
+      "region": "kelly-county",
+      "kind": "landmark",
+      "desc": {
+        "en": "A theme park in Kelly County. Beebom spells it \"Emerland Springs\".",
+        "cs": "Zábavní park v Kelly County. Beebom píše \"Emerland Springs\"."
+      },
+      "status": "reported",
+      "sources": [
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://beebom.com/gta-6-locations/"
+      ]
+    },
+    {
+      "id": "leonida-state-prison",
+      "name": "Leonida State Prison",
+      "region": "kelly-county",
+      "kind": "landmark",
+      "desc": {
+        "en": "The prison where Lucia is held at the start of the game.",
+        "cs": "Věznice, kde je Lucia na začátku hry."
+      },
+      "status": "reported",
+      "sources": [
+        "https://beebom.com/gta-6-locations/"
+      ]
+    },
+    {
+      "id": "ufo-site",
+      "name": "UFO encounter",
+      "region": "kelly-county",
+      "kind": "secret",
+      "desc": {
+        "en": "A night-time UFO event near Starlet Motel that unlocks a hidden trophy once Chapter 2 is available; PowerPyx and Beebom describe the spot a bit differently.",
+        "cs": "Noční setkání s UFO poblíž Starlet Motelu, které po odemčení kapitoly 2 odemkne skrytou trofej; PowerPyx a Beebom místo popisují trochu jinak."
+      },
+      "status": "confirmed",
+      "sources": [
+        "https://www.powerpyx.com/?p=375488",
+        "https://beebom.com/gta-6-ufo-location-trophy-guide/"
+      ]
+    },
+    {
+      "id": "allied-crystal-refinery",
+      "name": "Allied Crystal refinery",
+      "region": "ambrosia",
+      "kind": "landmark",
+      "desc": {
+        "en": "The sugar refinery that employs most of Ambrosia.",
+        "cs": "Cukrovar, který zaměstnává většinu Ambrosie."
+      },
+      "status": "confirmed",
+      "sources": [
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-locations",
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://beebom.com/gta-6-locations/"
+      ]
+    },
+    {
+      "id": "frontier-adventure-golf",
+      "name": "Frontier Adventure Golf",
+      "region": "waning-sands",
+      "kind": "activity",
+      "desc": {
+        "en": "A mini-golf course in Waning Sands.",
+        "cs": "Minigolf ve Waning Sands."
+      },
+      "status": "reported",
+      "sources": [
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+      ]
+    },
+    {
+      "id": "waning-sands-outlet",
+      "name": "Waning Sands outlet mall",
+      "region": "waning-sands",
+      "kind": "shop",
+      "desc": {
+        "en": "An outdoor outlet mall.",
+        "cs": "Venkovní outletové centrum."
+      },
+      "status": "reported",
+      "sources": [
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://beebom.com/gta-6-locations/"
+      ]
+    },
+    {
+      "id": "conspirator-house",
+      "name": "Conspirator's house",
+      "region": "bellville",
+      "kind": "secret",
+      "desc": {
+        "en": "A house whose photo appeared in the San Andreas Definitive Edition in 2021. A garage hides the notes of a man who thinks he lives in a game.",
+        "cs": "Dům, jehož fotka visela už v roce 2021 v San Andreas Definitive Edition. V garáži jsou poznámky muže, který věří, že žije ve hře."
+      },
+      "status": "reported",
+      "sources": [
+        "https://www.dexerto.com/gta/gta-6-screenshot-hidden-in-san-andreas-back-in-2021-was-real-and-the-house-has-a-dark-secret-3429837/"
+      ]
+    },
+    {
+      "id": "one-eyed-willies",
+      "name": "One-Eyed Willie's",
+      "region": "lake-leonida",
+      "kind": "shop",
+      "desc": {
+        "en": "An off-road mod shop by Lake Leonida, an Ultimate Edition extra; one guide groups it with Stockyard.",
+        "cs": "Dílna s off-road úpravami u Lake Leonida, bonus z Ultimate Edition; jedna příručka ji řadí ke Stockyardu."
+      },
+      "status": "reported",
+      "sources": [
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://beebom.com/gta-6-locations/"
+      ]
+    },
+    {
+      "id": "mount-kalaga-summit",
+      "name": "Mount Kalaga summit",
+      "region": "mount-kalaga-national-park",
+      "kind": "nature",
+      "desc": {
+        "en": "The highest peak has a free parachute and the final meditation spot, a stone circle that appears last.",
+        "cs": "Nejvyšší vrchol skrývá volně dostupný padák a poslední místo k meditaci, kamenný kruh, který se objeví až nakonec."
+      },
+      "status": "reported",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-parachute-how-to-get/",
+        "https://www.powerpyx.com/?p=370569"
+      ]
+    },
+    {
+      "id": "macalister-gold-mine",
+      "name": "MacAlister Gold Mine",
+      "region": "lummox-county",
+      "kind": "landmark",
+      "desc": {
+        "en": "A named mine in the Bonanza area.",
+        "cs": "Pojmenovaný důl v oblasti Bonanza."
+      },
+      "status": "reported",
+      "sources": [
+        "https://beebom.com/gta-6-locations/"
+      ]
+    },
+    {
+      "id": "dawson-dam",
+      "name": "Dawson Dam",
+      "region": "lummox-county",
+      "kind": "landmark",
+      "desc": {
+        "en": "A dam near Kalaga Reservoir in the east of Lummox County.",
+        "cs": "Přehrada u Kalaga Reservoir na východě Lummox County."
+      },
+      "status": "reported",
+      "sources": [
+        "https://beebom.com/gta-6-locations/"
+      ]
+    },
+    {
+      "id": "meditation-spots",
+      "name": "Meditation spots",
+      "region": "lummox-county",
+      "kind": "activity",
+      "desc": {
+        "en": "Ten sites across Leonida where Jason and Lucia can meditate, mostly in Lummox, Kelly and Mariana.",
+        "cs": "Deset míst napříč Leonidou, kde mohou Jason i Lucia meditovat, hlavně v Lummox, Kelly a Mariana."
+      },
+      "status": "confirmed",
+      "sources": [
+        "https://www.powerpyx.com/?p=370569",
+        "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/"
+      ]
+    },
+    {
+      "id": "drone-trials",
+      "name": "Drone Time Trials",
+      "region": "vice-city",
+      "kind": "activity",
+      "desc": {
+        "en": "42 time trials across 14 locations, with sites in Vice-Dale, Leonard and Kelly counties.",
+        "cs": "42 časovek na 14 místech, s lokacemi ve Vice-Dale, Leonard a Kelly County."
+      },
+      "status": "reported",
+      "sources": [
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+      ]
+    },
+    {
+      "id": "ghostly-girl",
+      "name": "The ghostly girl",
+      "region": "leonard-county",
+      "kind": "secret",
+      "desc": {
+        "en": "A player-spotted ghostly girl resembling a famous horror film character in Leonard County.",
+        "cs": "Hráči spatřená přízračná dívka připomínající slavnou hororovou postavu v Leonard County."
+      },
+      "status": "reported",
+      "sources": [
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+      ]
+    }
+  ]
+}

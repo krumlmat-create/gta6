@@ -1,0 +1,4392 @@
+{
+ "updated": "2026-11-28",
+ "articles": [
+  {
+   "id": "how-change-clothes-gta-6",
+   "chapter": "postava",
+   "kind": "howto",
+   "title": {
+    "en": "How to change clothes in GTA 6: wardrobe, stores and what gets saved",
+    "cs": "Jak se v GTA 6 převléknout: šatník, obchody a co se ukládá"
+   },
+   "summary": {
+    "en": "Outfits live in your safehouse wardrobe. Here is how to switch, what counts as 'owned' and why the hat you took off a guard disappears.",
+    "cs": "Oblečení se mění v šatníku v úkrytu. Jak se přehodit, co se počítá jako vaše a proč zmizí čepice, kterou jste sebrali strážnému."
+   },
+   "tags": [
+    "clothes",
+    "outfit",
+    "wardrobe",
+    "safehouse",
+    "jason",
+    "lucia"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "2 min",
+    "cs": "2 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Everything you buy in a clothing store or get from a mission goes into the wardrobe of the character who owns it. You change at any safehouse, not in the street.",
+      "cs": "Všechno, co koupíte v obchodě s oblečením nebo dostanete v misi, skončí v šatníku dané postavy. Převlékáte se v úkrytu, ne na ulici."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Changing outfits",
+      "cs": "Jak se převléknout"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Go to any safehouse and open the wardrobe.",
+       "cs": "Jděte do libovolného úkrytu a otevřete šatník."
+      },
+      {
+       "en": "Browse your outfits with the right stick; hold R2 / RT to zoom in on the character.",
+       "cs": "Outfity procházejte pravou pákou; podržením R2 / RT přiblížíte postavu."
+      },
+      {
+       "en": "Confirm the outfit. Masks, headwear and eyewear are managed through the same wardrobe function.",
+       "cs": "Outfit potvrďte. Masky, pokrývky hlavy a brýle se spravují ve stejném šatníku."
+      },
+      {
+       "en": "Want something new? Clothing stores (T-shirt icon on the map, some Ammu-Nation branches too) sell items ranging from thrift-store to formalwear, and some stores let you change into specific outfits on the spot.",
+       "cs": "Chcete něco nového? Obchody s oblečením (ikona trička na mapě, prodávají i některé pobočky Ammu-Nation) nabízejí vše od second handu po společenský oděv a v některých si můžete konkrétní outfit rovnou obléct."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What is saved",
+      "cs": "Co se ukládá"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Bought clothes and mission rewards: kept in the wardrobe permanently.",
+       "cs": "Koupené oblečení a odměny z misí: zůstávají v šatníku trvale."
+      },
+      {
+       "en": "Clothes taken from civilians or enemies (a hat, for example): not kept until you get back to a safehouse.",
+       "cs": "Oblečení sebrané civilistům nebo nepřátelům (třeba čepice): neuloží se, dokud se nevrátíte do úkrytu."
+      },
+      {
+       "en": "Jason and Lucia have separate wardrobes.",
+       "cs": "Jason a Lucia mají každý vlastní šatník."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Your outfit also affects how the police chase you, so a quick change is a legitimate escape tool. See the trunk-outfit guide to do it away from home.",
+      "cs": "Outfit ovlivňuje i to, jak vás policie pronásleduje, takže rychlé převlečení je plnohodnotný únikový trik. Jak to udělat mimo domov, najdete v návodu k outfitům v kufru."
+     }
+    },
+    {
+     "type": "video",
+     "youtubeId": "whoJ6htPN5k",
+     "title": "How To Change Outfits & Wear Masks in GTA 6 (Lose The Cops Faster)",
+     "creator": "Harry17P"
+    },
+    {
+     "type": "video",
+     "youtubeId": "Uhp2O-PvDxA",
+     "title": "How to Change Clothes in GTA 6 ✅ Wardrobe Guide",
+     "creator": "Guias y Soluciones 🍀"
+    }
+   ],
+   "related": [
+    "how-save-outfits-in-car-trunk-gta-6",
+    "how-barbers-and-salons-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "VGC: How to change clothes in GTA 6",
+     "url": "https://www.videogameschronicle.com/guide/how-to-change-clothes-in-gta-6/"
+    },
+    {
+     "title": "Gfinity: GTA 6 how to change clothes",
+     "url": "https://www.gfinityesports.com/article/gta-6-how-to-change-clothes"
+    },
+    {
+     "title": "YouTube: How To Change Outfits & Wear Masks in GTA 6",
+     "url": "https://www.youtube.com/watch?v=whoJ6htPN5k"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-save-outfits-in-car-trunk-gta-6",
+   "chapter": "policie",
+   "kind": "howto",
+   "title": {
+    "en": "How to change outfits away from home in GTA 6: save looks to your car trunk",
+    "cs": "Jak se v GTA 6 převléknout mimo domov: outfity v kufru auta"
+   },
+   "summary": {
+    "en": "Save outfits and accessories to your personal car so you can swap before a heist or mid-chase. The catch: nothing goes there automatically.",
+    "cs": "Uložte outfity a doplňky do osobního auta a převlékejte se před loupeží nebo za jízdy. Háček: nic se tam nedostane samo."
+   },
+   "tags": [
+    "outfit",
+    "trunk",
+    "mask",
+    "wanted",
+    "disguise",
+    "personal-vehicle"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "3 min",
+    "cs": "3 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Your personal vehicle's trunk can hold spare looks, so you do not have to run home to a safehouse to lose a description.",
+      "cs": "Kufr osobního vozidla pojme náhradní outfity, takže se kvůli změně popisu nemusíte vracet do úkrytu."
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "At a safehouse, put together the outfit you want as a spare.",
+       "cs": "V úkrytu si složte outfit, který chcete mít jako náhradní."
+      },
+      {
+       "en": "Save it to the car from the safehouse menu. Outfits are not copied to the trunk automatically.",
+       "cs": "Z nabídky v úkrytu ho uložte do auta. Outfity se do kufru nekopírují automaticky."
+      },
+      {
+       "en": "Later, open the trunk of your personal car (Triangle / Y) and pick the stored outfit.",
+       "cs": "Později otevřete kufr osobního auta (Triangle / Y) a vyberte uložený outfit."
+      },
+      {
+       "en": "Masks, headwear and eyewear can also be put on or taken off while you sit in the car.",
+       "cs": "Masky, pokrývky hlavy a brýle lze nasadit či sundat i ve vozidle."
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Capacity: guides report up to five outfits in the trunk, and up to three accessories of each type (masks, headwear, eyewear).",
+       "cs": "Kapacita: podle příruček až pět outfitů v kufru a až tři doplňky od každého typu (masky, pokrývky hlavy, brýle)."
+      },
+      {
+       "en": "Swapping outfits can lower your wanted level, because police react to the description they have, not to you.",
+       "cs": "Změna outfitu může snížit hledanost, protože policie reaguje na popis, který má, ne na vás."
+      },
+      {
+       "en": "It only works with your personal vehicle. A stolen car's trunk is emptied if you die or get busted.",
+       "cs": "Funguje jen u osobního vozidla. Kufr ukradeného auta se vyprázdní, když zemřete nebo vás chytí."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Prepare the outfits before the heist or robbery. Mid-mission you usually cannot reach the trunk.",
+      "cs": "Outfity si připravte před loupeží nebo misí. Uprostřed mise se ke kufru většinou nedostanete."
+     }
+    },
+    {
+     "type": "video",
+     "youtubeId": "whoJ6htPN5k",
+     "title": "How To Change Outfits & Wear Masks in GTA 6 (Lose The Cops Faster)",
+     "creator": "Harry17P"
+    }
+   ],
+   "related": [
+    "how-change-clothes-gta-6",
+    "how-rob-a-store-step-by-step-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "VGC: How to change clothes in GTA 6",
+     "url": "https://www.videogameschronicle.com/guide/how-to-change-clothes-in-gta-6/"
+    },
+    {
+     "title": "Gfinity: GTA 6 how to change clothes",
+     "url": "https://www.gfinityesports.com/article/gta-6-how-to-change-clothes"
+    },
+    {
+     "title": "Metaforge: GTA 6 robberies & heists guide",
+     "url": "https://metaforge.app/gta-6/gta-6-robberies-heists-guide"
+    },
+    {
+     "title": "YouTube: Harry17P outfits and masks",
+     "url": "https://www.youtube.com/watch?v=whoJ6htPN5k"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-barbers-and-salons-gta-6",
+   "chapter": "postava",
+   "kind": "howto",
+   "title": {
+    "en": "Where to change your hair in GTA 6: all 18 barbers and salons",
+    "cs": "Kde si v GTA 6 změnit vlasy: všech 18 holičství a salonů"
+   },
+   "summary": {
+    "en": "Barbers for Jason, beauty salons for Lucia. How they differ, how to find them on the map and where each of the 18 sits.",
+    "cs": "Holiči pro Jasona, salony pro Lucii. V čem se liší, jak je najít na mapě a kde stojí všech 18."
+   },
+   "tags": [
+    "hair",
+    "barber",
+    "salon",
+    "makeup",
+    "nails",
+    "map-filter"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Salons appear on the map as an orange scissors icon once you uncover the area. Standard hairstyles are available at every salon; only the signature styles differ from shop to shop.",
+      "cs": "Salony se na mapě objeví jako oranžové nůžky, jakmile odkryjete oblast. Standardní účesy jsou v každém salonu, jen signature styly se v jednotlivých podnicích liší."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What each character can change",
+      "cs": "Co které postavě změníte"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Jason: hair, hair color and facial hair at a barber.",
+       "cs": "Jason: vlasy, barvu vlasů a vousy u holiče."
+      },
+      {
+       "en": "Lucia: hairstyle plus makeup and nail color at a beauty salon (lip icon when you hover over the shop).",
+       "cs": "Lucia: účes, make-up a barvu nehtů v kosmetickém salonu (po najetí na podnik se ukáže ikona rtů)."
+      },
+      {
+       "en": "Some hairstyles can only be unlocked at particular locations, so a single visit may not show everything.",
+       "cs": "Některé účesy se odemykají jen na konkrétních místech, takže jedna návštěva nemusí ukázat všechno."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Find them fast",
+      "cs": "Jak je rychle najít"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Open the map and the filter menu.",
+       "cs": "Otevřete mapu a nabídku filtrů."
+      },
+      {
+       "en": "Choose Style (T-shirt icon), then Hair & Beauty.",
+       "cs": "Zvolte Style (ikona trička), poté Hair & Beauty."
+      },
+      {
+       "en": "A counter at the bottom left tracks how many of the 18 you have discovered.",
+       "cs": "Počítadlo vlevo dole ukazuje, kolik z 18 jste objevili."
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "County",
+       "cs": "Kraj"
+      },
+      {
+       "en": "Shops",
+       "cs": "Podniky"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Mariana",
+        "cs": "Mariana"
+       },
+       {
+        "en": "Barnacle Beauties, Lori Scott Hair & Beauty, Hair By Clair",
+        "cs": "Barnacle Beauties, Lori Scott Hair & Beauty, Hair By Clair"
+       }
+      ],
+      [
+       {
+        "en": "Vice-Dale – barbers",
+        "cs": "Vice-Dale – holičství"
+       },
+       {
+        "en": "Kurt's Barber Shop, Salon Pérez, Crosstown Cutz, Clip & Fade",
+        "cs": "Kurt's Barber Shop, Salon Pérez, Crosstown Cutz, Clip & Fade"
+       }
+      ],
+      [
+       {
+        "en": "Vice-Dale – unisex and beauty",
+        "cs": "Vice-Dale – unisex a kosmetika"
+       },
+       {
+        "en": "AU Courant, Bellissima Hair Salon, Sara's Unisex Salon (Ultimate Edition), Salon Belle, Fabiola's Unisex Salon, Onyx Salon, Oomph!, Gabriel Wexler",
+        "cs": "AU Courant, Bellissima Hair Salon, Sara's Unisex Salon (Ultimate Edition), Salon Belle, Fabiola's Unisex Salon, Onyx Salon, Oomph!, Gabriel Wexler"
+       }
+      ],
+      [
+       {
+        "en": "Kelly",
+        "cs": "Kelly"
+       },
+       {
+        "en": "Pearl House Hair Salon, Captain Starlings Barber Shop",
+        "cs": "Pearl House Hair Salon, Captain Starlings Barber Shop"
+       }
+      ],
+      [
+       {
+        "en": "Leonard",
+        "cs": "Leonard"
+       },
+       {
+        "en": "A Better You",
+        "cs": "A Better You"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Pre-order and Ultimate content (Vice City Style pack haircuts, Sara's Unisex Salon) is flagged as edition-specific in guides.",
+      "cs": "Obsah z předobjednávky a Ultimate (účesy z Vice City Style, Sara's Unisex Salon) je v příručkách označen jako vázaný na edici. Ceny jsem ve zdrojích nenašel, ceník uvidíte v nabídce podniku."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "A visit to a salon together with your partner is one of the activities that adds relationship hearts.",
+      "cs": "Společná návštěva salonu s partnerem patří mezi aktivity, které přidávají srdíčka ve vztahu."
+     }
+    }
+   ],
+   "related": [
+    "how-tattoo-shops-gta-6",
+    "how-change-clothes-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "PowerPyx: GTA 6 hair & beauty salon locations",
+     "url": "https://www.powerpyx.com/?p=371146"
+    },
+    {
+     "title": "VGC: How to change hair in GTA 6",
+     "url": "https://www.videogameschronicle.com/guide/how-to-change-hair-in-gta-6"
+    },
+    {
+     "title": "Gfinity: GTA 6 character customization guide",
+     "url": "https://www.gfinityesports.com/article/gta-6-character-customization-guide-clothes-hair-tattoos-and-more"
+    },
+    {
+     "title": "PowerPyx - Tattoo studios",
+     "url": "https://www.powerpyx.com/?p=371147"
+    },
+    {
+     "title": "KeenGamer - relationship guide",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-relationship-guide-how-to-raise-jason-and-lucias-bond/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-tattoo-shops-gta-6",
+   "chapter": "postava",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 tattoo shops: all 11 studios and the style each one does",
+    "cs": "Tetovací studia v GTA 6: všech 11 a styl, který každé dělá"
+   },
+   "summary": {
+    "en": "Eleven tattoo studios, each with its own style. Find them with one map filter.",
+    "cs": "Jedenáct tetovacích studií, každé s vlastním stylem. Najdete je jedním filtrem na mapě."
+   },
+   "tags": [
+    "tattoo",
+    "studio",
+    "map-filter",
+    "style",
+    "ultimate"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Studios show up as an orange heart icon after you unfog the area. Each shop has its own designs, so if you want a specific style you have to visit the matching studio.",
+      "cs": "Studia se po odkrytí oblasti zobrazí jako oranžové srdce. Každý obchod má vlastní motivy, takže pro konkrétní styl musíte do odpovídajícího studia."
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Open the map, then the filter menu.",
+       "cs": "Otevřete mapu a nabídku filtrů."
+      },
+      {
+       "en": "Choose Style (T-shirt icon) > Tattoos.",
+       "cs": "Zvolte Style (ikona trička) > Tattoos."
+      },
+      {
+       "en": "Check the counter in the bottom-left corner to see how many you have found.",
+       "cs": "Počítadlo vlevo dole ukáže, kolik studií jste našli."
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Studio",
+       "cs": "Studio"
+      },
+      {
+       "en": "County",
+       "cs": "Kraj"
+      },
+      {
+       "en": "Style",
+       "cs": "Styl"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "The Inked Mermaid",
+        "cs": "The Inked Mermaid"
+       },
+       {
+        "en": "Mariana",
+        "cs": "Mariana"
+       },
+       {
+        "en": "American Traditional",
+        "cs": "American Traditional"
+       }
+      ],
+      [
+       {
+        "en": "Layin' Ink",
+        "cs": "Layin' Ink"
+       },
+       {
+        "en": "Vice-Dale",
+        "cs": "Vice-Dale"
+       },
+       {
+        "en": "Black & Gray",
+        "cs": "Black & Gray"
+       }
+      ],
+      [
+       {
+        "en": "Dominion Ink",
+        "cs": "Dominion Ink"
+       },
+       {
+        "en": "Vice-Dale",
+        "cs": "Vice-Dale"
+       },
+       {
+        "en": "Anime",
+        "cs": "Anime"
+       }
+      ],
+      [
+       {
+        "en": "Hyper Ink",
+        "cs": "Hyper Ink"
+       },
+       {
+        "en": "Vice-Dale",
+        "cs": "Vice-Dale"
+       },
+       {
+        "en": "Illustrative",
+        "cs": "Illustrative"
+       }
+      ],
+      [
+       {
+        "en": "Cross My Heart",
+        "cs": "Cross My Heart"
+       },
+       {
+        "en": "Vice-Dale",
+        "cs": "Vice-Dale"
+       },
+       {
+        "en": "New School",
+        "cs": "New School"
+       }
+      ],
+      [
+       {
+        "en": "Inkomplete Tattoo Co.",
+        "cs": "Inkomplete Tattoo Co."
+       },
+       {
+        "en": "Vice-Dale",
+        "cs": "Vice-Dale"
+       },
+       {
+        "en": "Old School",
+        "cs": "Old School"
+       }
+      ],
+      [
+       {
+        "en": "Twa Ponya Tattoo",
+        "cs": "Twa Ponya Tattoo"
+       },
+       {
+        "en": "Vice-Dale",
+        "cs": "Vice-Dale"
+       },
+       {
+        "en": "Neo-Traditional",
+        "cs": "Neo-Traditional"
+       }
+      ],
+      [
+       {
+        "en": "Electric Fang Tattoo (Ultimate Edition)",
+        "cs": "Electric Fang Tattoo (Ultimate Edition)"
+       },
+       {
+        "en": "Vice-Dale",
+        "cs": "Vice-Dale"
+       },
+       {
+        "en": "New School",
+        "cs": "New School"
+       }
+      ],
+      [
+       {
+        "en": "Black Spot Tattoo",
+        "cs": "Black Spot Tattoo"
+       },
+       {
+        "en": "Vice-Dale",
+        "cs": "Vice-Dale"
+       },
+       {
+        "en": "Geometric & Blackwork",
+        "cs": "Geometric & Blackwork"
+       }
+      ],
+      [
+       {
+        "en": "Blood Sugar Tattoo",
+        "cs": "Blood Sugar Tattoo"
+       },
+       {
+        "en": "Kelly",
+        "cs": "Kelly"
+       },
+       {
+        "en": "Lettering",
+        "cs": "Lettering"
+       }
+      ],
+      [
+       {
+        "en": "Freedom Tattoo",
+        "cs": "Freedom Tattoo"
+       },
+       {
+        "en": "Kelly",
+        "cs": "Kelly"
+       },
+       {
+        "en": "Stick & Poke",
+        "cs": "Stick & Poke"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Check the on-screen price before you confirm, and do not assume a tattoo can be undone.",
+      "cs": "Před potvrzením si zkontrolujte cenu na obrazovce a nepočítejte s tím, že jde tetování vrátit."
+     }
+    }
+   ],
+   "related": [
+    "how-barbers-and-salons-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "PowerPyx: GTA 6 tattoo studio locations",
+     "url": "https://www.powerpyx.com/?p=371147"
+    },
+    {
+     "title": "Gfinity: GTA 6 character customization guide",
+     "url": "https://www.gfinityesports.com/article/gta-6-character-customization-guide-clothes-hair-tattoos-and-more"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-switch-between-jason-and-lucia-gta-6",
+   "chapter": "postava",
+   "kind": "howto",
+   "title": {
+    "en": "How to switch between Jason and Lucia in GTA 6 (and why it is greyed out)",
+    "cs": "Jak v GTA 6 přepínat mezi Jasonem a Lucií (a proč je přepnutí zašedlé)"
+   },
+   "summary": {
+    "en": "Free switching opens up in Chapter 2. How to do it, how to call your partner instead, and the usual reasons a character is unavailable.",
+    "cs": "Volné přepínání se otevírá ve 2. kapitole. Jak na něj, jak místo toho přivolat partnera a proč je postava nedostupná."
+   },
+   "tags": [
+    "switch",
+    "jason",
+    "lucia",
+    "partner",
+    "d-pad",
+    "chapter-2"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "h",
+     "text": {
+      "en": "When it unlocks",
+      "cs": "Kdy se odemkne"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Prologue: you play Lucia in prison. Gone Fishing: Jason takes over and the open world opens, but you cannot switch.",
+       "cs": "Prolog: hrajete za Lucii ve vězení. Gone Fishing: ujímá se Jason a otevírá se svět, přepínat ale nelze."
+      },
+      {
+       "en": "Day Release: Lucia joins Jason for the first time, then you go back to Jason because she is on parole.",
+       "cs": "Day Release: Lucia poprvé přichází k Jasonovi, pak se vracíte k Jasonovi, protože je Lucia na podmínce."
+      },
+      {
+       "en": "After Chapter 1 you can explore as Lucia. Free switching becomes available in Chapter 2; PowerPyx ties it to finishing the mission Coffee Break.",
+       "cs": "Po 1. kapitole můžete prozkoumávat za Lucii. Volné přepínání se objeví ve 2. kapitole; PowerPyx ho spojuje s dokončením mise Coffee Break."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "How to switch",
+      "cs": "Jak přepnout"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Make sure you are in the open world or a mission that allows it.",
+       "cs": "Buďte ve volném světě nebo v misi, která to dovoluje."
+      },
+      {
+       "en": "Press D-pad Right. PowerPyx describes it as holding D-pad Right together with R1 / RB, so if a simple tap does nothing, try the hold.",
+       "cs": "Stiskněte D-pad doprava. PowerPyx popisuje podržení D-padu doprava spolu s R1 / RB, takže pokud prosté stisknutí nic nedělá, zkuste podržení."
+      },
+      {
+       "en": "Pick the other character in the menu. A greyed-out portrait means they are unavailable.",
+       "cs": "V nabídce vyberte druhou postavu. Zašedlý portrét znamená, že je nedostupná."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Meet up instead of switching",
+      "cs": "Sejít se místo přepnutí"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Triangle / Y in the switch menu has the characters meet up (PowerPyx).",
+       "cs": "Triangle / Y v nabídce přepnutí domluví setkání postav (PowerPyx)."
+      },
+      {
+       "en": "Holding the D-pad opens the partner menu, where you can ask your partner to join an activity or mission without switching.",
+       "cs": "Podržení D-padu otevře nabídku partnera, kde ho můžete přizvat k aktivitě či misi bez přepnutí."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Why it is greyed out",
+      "cs": "Proč je zašedlé"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Story reasons: the other character is busy with a mission or unavailable in the plot.",
+       "cs": "Důvody v příběhu: druhá postava je zaneprázdněná misí nebo se děj nehodí."
+      },
+      {
+       "en": "You just switched: the character you left may call a RydeMe and leave, which greys them out for a while.",
+       "cs": "Právě jste přepnuli: postava, kterou jste opustili, si může zavolat RydeMe a odjet, a pak je chvíli zašedlá."
+      },
+      {
+       "en": "At home: PowerPyx notes the other one can be greyed out while you are inside your house; step outside and try again.",
+       "cs": "Doma: PowerPyx uvádí, že druhá postava může být zašedlá, dokud jste v domě; vyjděte ven a zkuste to znovu."
+      },
+      {
+       "en": "Some missions lock you to one character; the mission's map icon shows which.",
+       "cs": "Některé mise vás vážou na jednu postavu; ikona mise na mapě ukazuje na kterou."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Sources disagree slightly on the exact input (tap vs. hold with R1 / RB), so this guide lists both. The prompt in your game is the final word.",
+      "cs": "Zdroje se v přesném ovládání mírně rozcházejí (stisk vs. podržení s R1 / RB), proto uvádím obojí. Rozhodující je nápověda ve hře."
+     }
+    },
+    {
+     "type": "video",
+     "youtubeId": "JT-D_6ABXYw",
+     "title": "How to Switch Characters and Command Your Partner in GTA 6",
+     "creator": "Hype Check 4 Games & AI"
+    }
+   ],
+   "related": [
+    "how-phone-basics-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "VGC: How to change characters in GTA 6",
+     "url": "https://www.videogameschronicle.com/guide/how-to-change-characters-in-gta-6"
+    },
+    {
+     "title": "Metaforge: how to switch characters",
+     "url": "https://metaforge.app/gta-6/how-to-switch-characters-gta-6"
+    },
+    {
+     "title": "PowerPyx: switch between Lucia and Jason",
+     "url": "https://www.powerpyx.com/?p=370478"
+    },
+    {
+     "title": "Wikily: GTA 6 controls",
+     "url": "https://wikily.gg/gta-6/controls"
+    },
+    {
+     "title": "YouTube: Hype Check 4 Games & AI",
+     "url": "https://www.youtube.com/watch?v=JT-D_6ABXYw"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-phone-basics-gta-6",
+   "chapter": "technika",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 phone basics: open it, call, text and use shortcuts",
+    "cs": "Základy telefonu v GTA 6: jak ho otevřít, volat, psát a použít zkratky"
+   },
+   "summary": {
+    "en": "D-pad Up opens the phone. Contacts, WhatUp, Camera and Gallery cover the everyday stuff; one held button jumps straight to a WAiNK scan.",
+    "cs": "D-pad nahoru otevře telefon. Kontakty, WhatUp, Kamera a Galerie pokryjí běžné věci; jedno podržené tlačítko skočí rovnou na sken ve WAiNK."
+   },
+   "tags": [
+    "phone",
+    "contacts",
+    "whatup",
+    "d-pad",
+    "camera",
+    "settings"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Press D-pad Up to pull out the phone.",
+       "cs": "Stiskem D-padu nahoru vytáhnete telefon."
+      },
+      {
+       "en": "To call someone, open Contacts, select the character and call. They may pick up or send you to voicemail, depending on who they are and what is going on.",
+       "cs": "Pro hovor otevřete Contacts, vyberte postavu a zavolejte. Může to zvednout, nebo vás přesměruje na hlasovou schránku, podle toho, kdo to je a co se děje."
+      },
+      {
+       "en": "WhatUp is the messaging app. Messages often hint at the next mission or activity, so check it when you are unsure what to do.",
+       "cs": "WhatUp je aplikace pro zprávy. Zprávy často naznačují další misi či aktivitu, takže ji zkontrolujte, když nevíte, co dál."
+      },
+      {
+       "en": "Camera and Gallery: take photos or selfies, then browse everything you captured and images received in the story.",
+       "cs": "Camera a Gallery: fotografujte nebo pořizujte selfie a pak procházejte vše, co jste nasnímali, i obrázky z příběhu."
+      },
+      {
+       "en": "Settings on the phone lets you change wallpaper and ringtones.",
+       "cs": "V nastavení telefonu změníte tapetu a vyzvánění."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Shortcuts",
+      "cs": "Zkratky"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Hold D-pad Up: straight into a WAiNK car scan.",
+       "cs": "Podržení D-padu nahoru: rovnou sken auta ve WAiNK."
+      },
+      {
+       "en": "Hold the D-pad in other directions: radio menu, quick navigation, partner menu (Wikily controls).",
+       "cs": "Podržení D-padu v jiných směrech: rádio, rychlá navigace, nabídka partnera (ovládání podle Wikily)."
+      },
+      {
+       "en": "Snapmatic is a feed you can browse, like and comment on, but Jason and Lucia cannot upload their own photos to it.",
+       "cs": "Snapmatic je feed, který můžete procházet, lajkovat a komentovat, ale Jason a Lucia do něj nemohou nahrávat vlastní fotky."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "BuckMe has an ATM Finder that sets a waypoint to the nearest ATM, and RydeMe books taxis. The full app list is in our phone apps overview.",
+      "cs": "BuckMe má ATM Finder, který nastaví cíl k nejbližšímu bankomatu, a RydeMe objednává taxi. Úplný přehled aplikací najdete v našem článku o aplikacích."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Beebom's app overview does not describe the button for texting replies or the exact call menu, so the steps above stay general.",
+      "cs": "Přehled aplikací od Beeboma nepopisuje tlačítka pro odpovídání na zprávy ani přesnou nabídku hovorů, proto zůstávají kroky obecné."
+     }
+    }
+   ],
+   "related": [
+    "how-take-a-selfie-gta-6",
+    "how-set-a-waypoint-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "Beebom: all GTA 6 phone apps",
+     "url": "https://beebom.com/all-gta-6-phone-apps/"
+    },
+    {
+     "title": "Wikily: GTA 6 controls",
+     "url": "https://wikily.gg/gta-6/controls"
+    },
+    {
+     "title": "PowerPyx: Deposit Cash Into BuckMe",
+     "url": "https://www.powerpyx.com/?p=369739"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-take-a-selfie-gta-6",
+   "chapter": "technika",
+   "kind": "howto",
+   "title": {
+    "en": "How to take a selfie in GTA 6: poses, filters and the front camera",
+    "cs": "Jak v GTA 6 pořídit selfie: pózy, filtry a přední kamera"
+   },
+   "summary": {
+    "en": "Phone camera, front lens, six poses and seven expressions. Available once you control Jason after the prologue.",
+    "cs": "Kamera v telefonu, přední objektiv, šest póz a sedm výrazů. Dostupné, jakmile po prologu ovládáte Jasona."
+   },
+   "tags": [
+    "selfie",
+    "camera",
+    "phone",
+    "filters",
+    "poses",
+    "gallery"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": "easy",
+   "time": {
+    "en": "1 min",
+    "cs": "1 min"
+   },
+   "body": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Press D-pad Up to open the phone.",
+       "cs": "Stiskem D-padu nahoru otevřete telefon."
+      },
+      {
+       "en": "Open the Camera app (third icon in the first row).",
+       "cs": "Otevřete aplikaci Camera (třetí ikona v prvním řádku)."
+      },
+      {
+       "en": "Switch from the rear to the front-facing camera.",
+       "cs": "Přepněte ze zadní na přední kameru."
+      },
+      {
+       "en": "Pick a pose and expression, frame the shot and choose Take Photo.",
+       "cs": "Vyberte pózu a výraz, vyberte záběr a zvolte Take Photo."
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Six poses and seven facial expressions for Jason; in group selfies you can also change your partner's pose.",
+       "cs": "Šest póz a sedm výrazů pro Jasona; ve skupinových selfie můžete měnit i pózu partnera."
+      },
+      {
+       "en": "Rear camera: up to 5x zoom, grid lines, a flashlight and 17 filters.",
+       "cs": "Zadní kamera: až 5násobný zoom, mřížka, svítilna a 17 filtrů."
+      },
+      {
+       "en": "Photos land in the Gallery app.",
+       "cs": "Fotky skončí v aplikaci Gallery."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Snapmatic is read-only for the protagonists, so your selfies stay in the Gallery. To share them, use your console's capture button (hide the interface first in Photo Studio).",
+      "cs": "Snapmatic je pro hlavní postavy jen ke čtení, takže selfie zůstanou v Galerii. Pro sdílení použijte tlačítko záznamu na konzoli (rozhraní předtím skryjte ve Photo Studiu)."
+     }
+    }
+   ],
+   "related": [
+    "how-use-photo-studio-gta-6",
+    "how-phone-basics-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "Beebom: How to use photo mode in GTA 6",
+     "url": "https://beebom.com/gta-6-photo-mode/"
+    },
+    {
+     "title": "Beebom: all GTA 6 phone apps",
+     "url": "https://beebom.com/all-gta-6-phone-apps/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-use-photo-studio-gta-6",
+   "chapter": "technika",
+   "kind": "howto",
+   "title": {
+    "en": "How to use Photo Studio in GTA 6: lights, depth of field and limits",
+    "cs": "Jak používat Photo Studio v GTA 6: světla, hloubka ostrosti a omezení"
+   },
+   "summary": {
+    "en": "Pause, open Photo Studio, hide the HUD and shoot. Up to five lights, depth of field and filters, but no time-of-day or weather changes.",
+    "cs": "Pauza, Photo Studio, skrýt HUD a fotit. Až pět světel, hloubka ostrosti a filtry, ale žádná změna času ani počasí."
+   },
+   "tags": [
+    "photo-studio",
+    "photo-mode",
+    "screenshot",
+    "filters",
+    "lighting"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Pause with Options (PS5) / Menu (Xbox).",
+       "cs": "Pauzněte tlačítkem Options (PS5) / Menu (Xbox)."
+      },
+      {
+       "en": "Select Photo Studio. It works from the prologue on, no unlock needed.",
+       "cs": "Zvolte Photo Studio. Funguje už od prologu, nic se neodemyká."
+      },
+      {
+       "en": "Set the camera angle, depth of field and filter, and hide your character if you want an empty scene.",
+       "cs": "Nastavte úhel kamery, hloubku ostrosti a filtr a případně skryjte postavu, pokud chcete prázdný záběr."
+      },
+      {
+       "en": "Add up to five lights and adjust their color and intensity.",
+       "cs": "Přidejte až pět světel a upravte jejich barvu a intenzitu."
+      },
+      {
+       "en": "Choose Save Photo, or hide the interface and use the console's own screenshot button.",
+       "cs": "Zvolte Save Photo, nebo skryjte rozhraní a použijte systémové tlačítko pro snímek obrazovky."
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "It also works during cutscenes, but some options read 'Currently Unavailable'.",
+       "cs": "Funguje i během filmečků, některé volby ale hlásí 'Currently Unavailable'."
+      },
+      {
+       "en": "You cannot change the time of day or the weather inside Photo Studio.",
+       "cs": "Ve Photo Studiu nelze měnit denní dobu ani počasí."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "For a golden-hour shot, wait in the world until the in-game clock gets there (a day lasts about 2 h 24 min real time) or sleep in a safehouse bed, then open Photo Studio.",
+      "cs": "Na záběr při západu slunce počkejte ve hře na správný čas (den trvá zhruba 2 h 24 min reálného času) nebo se vyspěte v postele v úkrytu a pak otevřete Photo Studio."
+     }
+    }
+   ],
+   "related": [
+    "how-take-a-selfie-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "Beebom: How to use photo mode in GTA 6",
+     "url": "https://beebom.com/gta-6-photo-mode/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-change-radio-station-gta-6",
+   "chapter": "technika",
+   "kind": "howto",
+   "title": {
+    "en": "How to change the radio in GTA 6: controls, stations and auto-start",
+    "cs": "Jak v GTA 6 přepínat rádio: ovládání, stanice a automatický start"
+   },
+   "summary": {
+    "en": "Hold D-pad Left, cycle with the bumpers, confirm with X / A. Plus the stations worth knowing and how to unlock The Vault Radio.",
+    "cs": "Podržte D-pad doleva, přepínejte bumpery a potvrďte X / A. K tomu stanice, které stojí za zmínku, a odemknutí The Vault Radio."
+   },
+   "tags": [
+    "radio",
+    "stations",
+    "vault-radio",
+    "audio",
+    "settings"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "In a vehicle, hold D-pad Left to open the radio wheel.",
+       "cs": "Ve vozidle podržte D-pad doleva a otevřete kolo rádia."
+      },
+      {
+       "en": "Cycle stations with L1 / R1 (PS5) or LB / RB (Xbox), or point with the right stick.",
+       "cs": "Stanice přepínejte L1 / R1 (PS5) nebo LB / RB (Xbox), nebo mířte pravou pákou."
+      },
+      {
+       "en": "Release D-pad Left to confirm. Press X (PS5) / A (Xbox) to switch the radio on or off.",
+       "cs": "Pustěte D-pad doleva pro potvrzení. Tlačítkem X (PS5) / A (Xbox) rádio zapnete či vypnete."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "The same shortcut works in cars, bikes, boats and aircraft.",
+      "cs": "Stejná zkratka funguje v autech, na motorkách, v lodích i letadlech."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Stop it blasting on entry",
+      "cs": "Aby rádio nehrálo hned po nástupu"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Go to Settings > Audio > Setup > Vehicle Radio. Choose On to start music automatically, Off to keep cars silent, or leave Default.",
+      "cs": "Jděte do Settings > Audio > Setup > Vehicle Radio. Zvolte On pro automatický start, Off pro ticho v autech, nebo nechte Default."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Stations worth knowing",
+      "cs": "Stanice, které stojí za to"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Cocoteo FM (Latin, reggaeton), Back Country Radio (country), AfroBank FM (African music), The Chamber 106.6 (metal), Flash FM (pop), Dirty South Classics (Southern rap).",
+       "cs": "Cocoteo FM (latino, reggaeton), Back Country Radio (country), AfroBank FM (africká hudba), The Chamber 106.6 (metal), Flash FM (pop), Dirty South Classics (jižanský rap)."
+      },
+      {
+       "en": "The Vault Radio: unlocked by scanning a poster at The Vault nightclub with the WAiNK app.",
+       "cs": "The Vault Radio: odemkne se naskenováním plakátu v nočním klubu The Vault aplikací WAiNK."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "The 'Unique Playlists' in the Progress menu are collectibles, not a playlist editor.",
+      "cs": "Žádná příručka, kterou jsem našel, nezmiňuje vlastní hudbu ani vlastní playlisty. 'Unique Playlists' v nabídce Progress jsou sběratelské položky, ne editor playlistů."
+     }
+    }
+   ],
+   "related": [
+    "how-listen-to-music-on-foot-gta-6",
+    "how-mute-licensed-music-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "Beebom: how to turn on the radio in GTA 6",
+     "url": "https://beebom.com/how-to-turn-on-radio-gta-6/"
+    },
+    {
+     "title": "Izoate: how to switch radio stations in GTA 6",
+     "url": "https://www.izoate.com/blog/how-to-switch-radio-stations-in-gta-6-control-music-in-cars-and-on-foot/"
+    },
+    {
+     "title": "Playday: all in-game options in GTA 6",
+     "url": "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/"
+    },
+    {
+     "title": "PowerPyx: 100% completion checklist",
+     "url": "https://www.powerpyx.com/?p=374397"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-listen-to-music-on-foot-gta-6",
+   "chapter": "technika",
+   "kind": "howto",
+   "title": {
+    "en": "How to listen to music on foot in GTA 6: buy headphones",
+    "cs": "Jak v GTA 6 poslouchat hudbu pěšky: kupte si sluchátka"
+   },
+   "summary": {
+    "en": "Outside a vehicle the radio stays silent until you buy and equip headphones or earbuds.",
+    "cs": "Mimo vozidlo rádio mlčí, dokud si nekoupíte a nenasadíte sluchátka."
+   },
+   "tags": [
+    "headphones",
+    "radio",
+    "music",
+    "on-foot",
+    "zekes-gadgets"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Visit an electronics store. Zeke's Gadgets in Hamlet sells in-ear headphones for $119.",
+       "cs": "Zajděte do obchodu s elektronikou. Zeke's Gadgets v Hamletu prodává špunty za $119."
+      },
+      {
+       "en": "Equip them in the Headgear slot of your loadout wheel.",
+       "cs": "Nasaďte je ve slotu Headgear v kruhu vybavení."
+      },
+      {
+       "en": "Now the radio menu (hold D-pad Left) works while walking.",
+       "cs": "Nyní funguje nabídka rádia (podržení D-padu doleva) i při chůzi."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Headphones can be knocked off in a fight and you have to pick them up again.",
+      "cs": "V boji vám mohou sluchátka spadnout a musíte je znovu sebrat."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Safehouse radios use the same controls, so you do not need headphones indoors.",
+      "cs": "Rádia v úkrytech se ovládají stejně, takže doma sluchátka nepotřebujete."
+     }
+    }
+   ],
+   "related": [
+    "how-change-radio-station-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "Izoate: how to switch radio stations in GTA 6",
+     "url": "https://www.izoate.com/blog/how-to-switch-radio-stations-in-gta-6-control-music-in-cars-and-on-foot/"
+    },
+    {
+     "title": "Beebom: how to turn on the radio in GTA 6",
+     "url": "https://beebom.com/how-to-turn-on-radio-gta-6/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-mute-licensed-music-gta-6",
+   "chapter": "technika",
+   "kind": "howto",
+   "title": {
+    "en": "How to mute licensed music in GTA 6 for streaming and recording",
+    "cs": "Jak v GTA 6 ztlumit licencovanou hudbu pro stream a nahrávání"
+   },
+   "summary": {
+    "en": "One toggle in Audio settings cuts licensed tracks and keeps the score. It lowers the risk of copyright claims but does not remove it.",
+    "cs": "Jedno přepnutí v nastavení zvuku vypne licencované skladby a nechá score. Snižuje to riziko autorskoprávních nároků, ale neruší ho."
+   },
+   "tags": [
+    "audio",
+    "streaming",
+    "copyright",
+    "mute",
+    "settings"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": "easy",
+   "time": {
+    "en": "1 min",
+    "cs": "1 min"
+   },
+   "body": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Open Settings > Audio.",
+       "cs": "Otevřete Settings > Audio."
+      },
+      {
+       "en": "Under Setup, set Mute Licensed Music to On. The original score still plays.",
+       "cs": "V sekci Setup nastavte Mute Licensed Music na On. Původní score zůstane."
+      },
+      {
+       "en": "To lower all background music instead, use the Music volume slider (1-10).",
+       "cs": "Chcete-li místo toho ztišit veškerou hudbu na pozadí, použijte posuvník Music (1-10)."
+      },
+      {
+       "en": "Set Vehicle Radio to Off so a car does not start playing tracks the moment you get in.",
+       "cs": "Nastavte Vehicle Radio na Off, aby auto nezačalo hrát hned po nastoupení."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Not a guarantee. Radio on foot (headphones) and in-world sources should be checked in a test recording before you go live.",
+      "cs": "Není to záruka. Rádio pěšky (sluchátka) a zdroje ve světě si před živým vysíláním ověřte zkušebním záznamem."
+     }
+    }
+   ],
+   "related": [
+    "how-change-radio-station-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "Izoate: how to switch radio stations in GTA 6",
+     "url": "https://www.izoate.com/blog/how-to-switch-radio-stations-in-gta-6-control-music-in-cars-and-on-foot/"
+    },
+    {
+     "title": "Playday: all in-game options in GTA 6",
+     "url": "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-set-a-waypoint-gta-6",
+   "chapter": "mapa",
+   "kind": "howto",
+   "title": {
+    "en": "How to set a waypoint in GTA 6 and follow the GPS line",
+    "cs": "Jak v GTA 6 nastavit cíl na mapě a sledovat GPS trasu"
+   },
+   "summary": {
+    "en": "Open the map, hover, pick Set Destination. A pink line on the minimap does the rest.",
+    "cs": "Otevřete mapu, najeďte kurzorem a zvolte Set Destination. Zbytek obstará růžová čára na minimapě."
+   },
+   "tags": [
+    "waypoint",
+    "gps",
+    "map",
+    "minimap",
+    "navigation"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Open the world map (touchpad on PS5, Menu on Xbox Series).",
+       "cs": "Otevřete mapu světa (touchpad na PS5, Menu na Xbox Series)."
+      },
+      {
+       "en": "Move the cursor over an icon or any spot on the map.",
+       "cs": "Přesuňte kurzor na ikonu nebo libovolné místo na mapě."
+      },
+      {
+       "en": "Choose Set Destination (X on PS5, A on Xbox) and close the map.",
+       "cs": "Zvolte Set Destination (X na PS5, A na Xbox) a zavřete mapu."
+      },
+      {
+       "en": "Follow the pink line and the distance counter on the minimap (bottom-left).",
+       "cs": "Sledujte růžovou čáru a počítadlo vzdálenosti na minimapě (vlevo dole)."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "For big areas like beaches, parks or industrial zones, put the waypoint on the entrance you plan to use, not the middle.",
+      "cs": "U velkých oblastí jako pláže, parky nebo průmyslové zóny dejte cíl na vchod, který chcete použít, ne doprostřed."
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Minimap options: Minimap (Dynamic), Minimap and Compass (Dynamic) or Always On. Pick when you start the game or later in settings.",
+       "cs": "Možnosti minimapy: Minimap (Dynamic), Minimap and Compass (Dynamic) nebo Always On. Vyberete na začátku hry nebo později v nastavení."
+      },
+      {
+       "en": "With a waypoint set you can open the pause menu and choose Auto Drive to let the AI take you there (see the fast travel guide).",
+       "cs": "Když máte cíl nastavený, můžete v nabídce zvolit Auto Drive a nechat se tam odvézt AI (viz návod o rychlém cestování)."
+      },
+      {
+       "en": "In the map filters, pressing down and then right picks a category.",
+       "cs": "V mapových filtrech vybere kategorii stisk dolů a poté doprava."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "None of the guides I checked explain how to remove a waypoint or set several at once, so I am not guessing here. The map prompts in your game show the right button.",
+      "cs": "Žádná z prověřených příruček nevysvětluje, jak cíl odstranit nebo nastavit více cílů, takže nehádám. Správné tlačítko ukážou nápovědy na mapě ve hře."
+     }
+    }
+   ],
+   "related": [
+    "how-gps-voice-and-minimap-settings-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "Beebom: how to set and track waypoints in GTA 6",
+     "url": "https://beebom.com/how-to-set-and-track-waypoints-in-gta-6/"
+    },
+    {
+     "title": "PowerPyx: GTA 6 beginner tips",
+     "url": "https://www.powerpyx.com/?p=370491"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-gps-voice-and-minimap-settings-gta-6",
+   "chapter": "mapa",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 GPS voice, minimap and compass settings: what to switch on",
+    "cs": "Hlas GPS, minimapa a kompas v GTA 6: co zapnout"
+   },
+   "summary": {
+    "en": "GPS voice is off by default. Here is where to turn it on and how to tune the minimap, turn indicators and in-world markers.",
+    "cs": "Hlas GPS je ve výchozím stavu vypnutý. Kde ho zapnout a jak upravit minimapu, ukazatele odbočení a značky ve světě."
+   },
+   "tags": [
+    "gps",
+    "settings",
+    "hud",
+    "minimap",
+    "compass",
+    "audio"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": "easy",
+   "time": {
+    "en": "2 min",
+    "cs": "2 min"
+   },
+   "body": [
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Settings > Audio > Setup > GPS Voice: On, Tones, Voice or Off (default Off).",
+       "cs": "Settings > Audio > Setup > GPS Voice: On, Tones, Voice nebo Off (výchozí Off)."
+      },
+      {
+       "en": "Settings > Display > HUD > Navigation: Minimap and Compass (On, Dynamic, Off).",
+       "cs": "Settings > Display > HUD > Navigation: Minimap and Compass (On, Dynamic, Off)."
+      },
+      {
+       "en": "GPS Turn Indicators: On, Highways or Off.",
+       "cs": "GPS Turn Indicators: On, Highways nebo Off."
+      },
+      {
+       "en": "In-World Markers: On, Off or Objectives only, plus toggles for door and interaction markers.",
+       "cs": "In-World Markers: On, Off nebo jen Objectives, plus přepínače pro značky dveří a interakcí."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Play on a bridge-heavy route with Turn Indicators set to Highways. You get lane help where it matters and a cleaner screen in the city.",
+      "cs": "Pro trasy s mnoha mosty nastavte Turn Indicators na Highways. Pomoc s pruhy máte tam, kde se hodí, a ve městě čistší obraz."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Menu names come from one detailed options rundown and may differ slightly in your language. Use the settings search or tab titles if a label looks different.",
+      "cs": "Názvy nabídek pocházejí z jednoho podrobného přehledu možností a v češtině se mohou lišit. Pokud štítek vypadá jinak, orientujte se podle záložek."
+     }
+    }
+   ],
+   "related": [
+    "how-set-a-waypoint-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "Playday: all in-game options in GTA 6",
+     "url": "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/"
+    },
+    {
+     "title": "Beebom: how to set and track waypoints in GTA 6",
+     "url": "https://beebom.com/how-to-set-and-track-waypoints-in-gta-6/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-fly-a-plane-gta-6",
+   "chapter": "vozidla",
+   "kind": "howto",
+   "title": {
+    "en": "How to fly a plane in GTA 6: takeoff, landing and fuel",
+    "cs": "Jak v GTA 6 pilotovat letadlo: vzlet, přistání a palivo"
+   },
+   "summary": {
+    "en": "Throttle on R2 / L2, rudder buttons, landing gear toggle. The mistakes that crash beginners: no fuel and no speed control.",
+    "cs": "Plyn na R2 / L2, tlačítka kormidla a přepínač podvozku. Chyby, které začátečníky srazí: žádné palivo a špatná kontrola rychlosti."
+   },
+   "tags": [
+    "plane",
+    "flying",
+    "landing",
+    "fuel",
+    "controls",
+    "seaplane"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": "medium",
+   "time": {
+    "en": "10 min",
+    "cs": "10 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "The game shows the exact button names the first time you fly. Core functions:",
+      "cs": "Hra ukáže přesné názvy tlačítek při prvním letu. Základní funkce:"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Throttle: R2 / RT up, L2 / LT down.",
+       "cs": "Plyn: R2 / RT přidává, L2 / LT ubírá."
+      },
+      {
+       "en": "Left stick steers; two rudder buttons swing the nose left or right without banking (also on water).",
+       "cs": "Levá páka řídí; dvě tlačítka kormidla stočí nos doleva či doprava bez náklonu (i na vodě)."
+      },
+      {
+       "en": "A slow-down button helps shed speed while descending.",
+       "cs": "Tlačítko zpomalení pomůže ubrat rychlost při klesání."
+      },
+      {
+       "en": "Landing gear toggle exists only on planes that have gear.",
+       "cs": "Přepínač podvozku mají jen letadla, která podvozek mají."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Takeoff and landing",
+      "cs": "Vzlet a přistání"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Build speed along the runway (or water for a seaplane).",
+       "cs": "Rozjeďte se po dráze (u hydroplánu po vodě)."
+      },
+      {
+       "en": "Pull back to lift off.",
+       "cs": "Přitáhněte páku a odlepte se."
+      },
+      {
+       "en": "To land, line up with a runway or open water and ease off the throttle.",
+       "cs": "K přistání zamiřte na dráhu nebo otevřenou vodu a ubírejte plyn."
+      },
+      {
+       "en": "Hold the slow-down button while descending and touch down flat. On water, steer with the rudder and pull up beside a dock.",
+       "cs": "Při klesání držte tlačítko zpomalení a dosedněte rovně. Na vodě řiďte kormidlem a zastavte u mola."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Planes crash when fuel runs out. Turn on the fuel gauge in the UI settings, bring a parachute, and save before long flights because autosave rarely triggers in the air.",
+      "cs": "Letadlům dojde palivo a spadnou. Zapněte ukazatel paliva v nastavení rozhraní, vezměte padák a před dlouhými lety ukládejte, protože autosave ve vzduchu skoro nefunguje."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Flying low makes you harder to spot for police, and unguarded airstrips are safer than Vice City International, where a stolen jet brings a wanted level and fighters.",
+      "cs": "Nízký let ztěžuje policii vás zahlédnout a nehlídané ranveje jsou bezpečnější než Vice City International, kde ukradený tryskáč přivolá hledanost a stíhačky."
+     }
+    }
+   ],
+   "related": [
+    "how-where-to-find-aircraft-gta-6",
+    "how-fly-a-helicopter-gta-6",
+    "how-use-a-parachute-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "Metaforge: how to fly a plane in GTA 6",
+     "url": "https://metaforge.app/gta-6/how-to-fly-a-plane-gta-6"
+    },
+    {
+     "title": "GTABase: GTA 6 controls guide",
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-fly-a-helicopter-gta-6",
+   "chapter": "vozidla",
+   "kind": "howto",
+   "title": {
+    "en": "How to fly a helicopter in GTA 6: lift, turn and land safely",
+    "cs": "Jak v GTA 6 pilotovat vrtulník: vzlet, zatáčení a přistání"
+   },
+   "summary": {
+    "en": "The easiest free heli is the Maverick on the Southwind helipad. Throttle goes up and down on the triggers.",
+    "cs": "Nejsnazší vrtulník zdarma je Maverick na heliportu v Southwind. Plyn nahoru a dolů na spouštích."
+   },
+   "tags": [
+    "helicopter",
+    "maverick",
+    "southwind",
+    "controls",
+    "landing"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": "medium",
+   "time": {
+    "en": "5 min",
+    "cs": "5 min"
+   },
+   "body": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Get to the helipad in Southwind (a free Maverick sits there) or use one on a Vice City rooftop marked (H).",
+       "cs": "Dojděte na heliport v Southwind (stojí tam Maverick zdarma) nebo využijte vrtulník na střeše ve Vice City označené (H)."
+      },
+      {
+       "en": "Enter with Triangle / Y.",
+       "cs": "Nastupte tlačítkem Triangle / Y."
+      },
+      {
+       "en": "Hold R2 / RT to climb; ease it to hover.",
+       "cs": "Držte R2 / RT pro stoupání; povolte pro vznášení."
+      },
+      {
+       "en": "Steer with the sticks to move and turn.",
+       "cs": "Pákami se pohybujete a otáčíte."
+      },
+      {
+       "en": "Descend with L2 / LT and set down gently on flat ground before exiting.",
+       "cs": "Klesejte pomocí L2 / LT a před výstupem jemně přistaňte na rovném místě."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Keep the altitude low over the city. Helicopters go down fast if you cut throttle at height and you cannot recover.",
+      "cs": "Nad městem létejte nízko. Vrtulník rychle padá, když na výšce uberete plyn, a pak už to nezachráníte."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Some of the gameplay in the linked video comes from other creators' clips. The control summary is cross-checked with the GTABase layout, but individual helicopters may handle differently.",
+      "cs": "Část záběrů v odkazovaném videu pochází z klipů jiných tvůrců. Shrnutí ovládání je ověřeno proti rozložení z GTABase, jednotlivé vrtulníky se ale mohou chovat odlišně."
+     }
+    },
+    {
+     "type": "video",
+     "youtubeId": "xGmxklxDVaA",
+     "title": "How To Fly a Helicopter in GTA 6 (Controls)",
+     "creator": "AZAP"
+    }
+   ],
+   "related": [
+    "how-fly-a-plane-gta-6",
+    "how-where-to-find-aircraft-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "GTABase: GTA 6 controls guide",
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout"
+    },
+    {
+     "title": "YouTube: AZAP, How To Fly a Helicopter in GTA 6",
+     "url": "https://www.youtube.com/watch?v=xGmxklxDVaA"
+    },
+    {
+     "title": "Metaforge: how to fly a plane in GTA 6",
+     "url": "https://metaforge.app/gta-6/how-to-fly-a-plane-gta-6"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-where-to-find-aircraft-gta-6",
+   "chapter": "mapa",
+   "kind": "howto",
+   "title": {
+    "en": "Where to find planes and helicopters in GTA 6: all known spawn spots",
+    "cs": "Kde v GTA 6 najít letadla a vrtulníky: všechna známá místa"
+   },
+   "summary": {
+    "en": "Eleven spots across the map, from Key Lento's airstrip to far-north Lummox. Use them to unfog the map fast.",
+    "cs": "Jedenáct míst po celé mapě, od ranveje v Key Lento po daleký sever okresu Lummox. Hodí se k rychlému odkrytí mapy."
+   },
+   "tags": [
+    "plane",
+    "helicopter",
+    "aircraft",
+    "locations",
+    "helipad",
+    "map"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Where",
+       "cs": "Kde"
+      },
+      {
+       "en": "What",
+       "cs": "Co"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Key Lento airstrip near Jason's house (Mariana)",
+        "cs": "Ranvej u Jasonova domu v Key Lento (Mariana)"
+       },
+       {
+        "en": "Plane",
+        "cs": "Letadlo"
+       }
+      ],
+      [
+       {
+        "en": "West of the swamps (Mariana)",
+        "cs": "Západně od bažin (Mariana)"
+       },
+       {
+        "en": "Backup plane",
+        "cs": "Záložní letadlo"
+       }
+      ],
+      [
+       {
+        "en": "East of Hamlet",
+        "cs": "Východně od Hamletu"
+       },
+       {
+        "en": "Helicopter on a helipad",
+        "cs": "Vrtulník na heliportu"
+       }
+      ],
+      [
+       {
+        "en": "Vice City rooftops marked (H)",
+        "cs": "Střechy ve Vice City označené (H)"
+       },
+       {
+        "en": "Helicopters (go in through the lobby, take the elevator)",
+        "cs": "Vrtulníky (vstup vstupní halou, výtahem nahoru)"
+       }
+      ],
+      [
+       {
+        "en": "Ocean Beach hotel roof",
+        "cs": "Střecha hotelu v Ocean Beach"
+       },
+       {
+        "en": "Helicopter",
+        "cs": "Vrtulník"
+       }
+      ],
+      [
+       {
+        "en": "Flamingo Island, north Vice City",
+        "cs": "Flamingo Island, sever Vice City"
+       },
+       {
+        "en": "Helicopter and plane",
+        "cs": "Vrtulník a letadlo"
+       }
+      ],
+      [
+       {
+        "en": "South of Port Gellhorn (Kelly)",
+        "cs": "Jižně od Port Gellhorn (Kelly)"
+       },
+       {
+        "en": "Plane and helicopter",
+        "cs": "Letadlo a vrtulník"
+       }
+      ],
+      [
+       {
+        "en": "Central Kelly County",
+        "cs": "Střed Kelly County"
+       },
+       {
+        "en": "Plane",
+        "cs": "Letadlo"
+       }
+      ],
+      [
+       {
+        "en": "North Ambrosia",
+        "cs": "Sever Ambrosie"
+       },
+       {
+        "en": "Helicopter",
+        "cs": "Vrtulník"
+       }
+      ],
+      [
+       {
+        "en": "North Kelly County airstrip",
+        "cs": "Ranvej na severu Kelly County"
+       },
+       {
+        "en": "Plane",
+        "cs": "Letadlo"
+       }
+      ],
+      [
+       {
+        "en": "Far north Lummox County",
+        "cs": "Daleký sever Lummox County"
+       },
+       {
+        "en": "Helicopter",
+        "cs": "Vrtulník"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Fly over unexplored regions to reveal the map; with a plane you can clear most of it in a few hours. Our map-uncovering guide has the details.",
+      "cs": "Přelétáním neprozkoumaných oblastí odkrýváte mapu; letadlem většinu zvládnete za pár hodin. Podrobnosti najdete v návodu na odkrytí mapy."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Spawn spots come from a single locations guide plus PC Gamer's first-aircraft article. Aircraft may not always respawn exactly there.",
+      "cs": "Místa pochází z jednoho průvodce lokacemi a z článku PC Gameru o prvním letadle. Stroje se nemusí vždy objevit přesně tam."
+     }
+    }
+   ],
+   "related": [
+    "how-fly-a-plane-gta-6",
+    "how-fly-a-helicopter-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "Metaforge: how to fly a plane in GTA 6",
+     "url": "https://metaforge.app/gta-6/how-to-fly-a-plane-gta-6"
+    },
+    {
+     "title": "PC Gamer: where to find your first plane and helicopter",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-use-a-parachute-gta-6",
+   "chapter": "vozidla",
+   "kind": "howto",
+   "title": {
+    "en": "How to get and use a parachute in GTA 6 (and reset it)",
+    "cs": "Jak v GTA 6 získat a použít padák (a obnovit ho)"
+   },
+   "summary": {
+    "en": "Buy it once at an Ammu-Nation that sells clothes, jump, open with X / A. Free chutes sit on some skyscraper roofs.",
+    "cs": "Koupíte ho jednou v Ammu-Nation, které prodává oblečení, skočíte a otevřete X / A. Zdarma jsou padáky na střechách některých mrakodrapů."
+   },
+   "tags": [
+    "parachute",
+    "skydive",
+    "ammu-nation",
+    "base-jump",
+    "kalaga"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Buy a parachute at an Ammu-Nation that stocks clothing (T-shirt icon on the map). You only buy it once.",
+       "cs": "Kupte padák v Ammu-Nation, které prodává oblečení (ikona trička na mapě). Kupuje se jen jednou."
+      },
+      {
+       "en": "Jump from a plane, helicopter or building.",
+       "cs": "Skočte z letadla, vrtulníku nebo budovy."
+      },
+      {
+       "en": "During freefall press X / A to open the chute.",
+       "cs": "Za volného pádu stiskněte X / A a padák otevřete."
+      },
+      {
+       "en": "Steer left and right; angle down to drop faster, pull back to slow down.",
+       "cs": "Zatáčejte vlevo a vpravo; sklopením dolů padáte rychleji, přitažením zpomalíte."
+      },
+      {
+       "en": "Triangle / Y detaches the chute.",
+       "cs": "Triangle / Y padák odpojí."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Free parachutes and resets",
+      "cs": "Padáky zdarma a obnovení"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Some skyscrapers have a box of parachutes on the roof.",
+       "cs": "Na některých mrakodrapech je na střeše bedna s padáky."
+      },
+      {
+       "en": "The tallest peak in Mount Kalaga National Park has one at the summit.",
+       "cs": "Na nejvyšším vrcholu národního parku Mount Kalaga je jeden na vrcholu."
+      },
+      {
+       "en": "Used it up? Go to a gun store and take the parachute from the rack again, or re-equip one you found on a roof.",
+       "cs": "Spotřebovaný? Zajděte do prodejny zbraní a vezměte si padák z regálu znovu, nebo vezměte nový ze střechy."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Buy it before your first flight. A plane that runs out of fuel is the most common reason to need it.",
+      "cs": "Kupte ho před prvním letem. Letadlo bez paliva je nejčastější důvod, proč ho budete potřebovat."
+     }
+    }
+   ],
+   "related": [
+    "how-fly-a-plane-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "PC Gamer: how to get a parachute in GTA 6",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-parachute-how-to-get/"
+    },
+    {
+     "title": "GTABase: GTA 6 controls guide",
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-get-a-boat-gta-6",
+   "chapter": "vozidla",
+   "kind": "howto",
+   "title": {
+    "en": "How to get a boat in GTA 6: where they spawn and how to dock and anchor",
+    "cs": "Jak v GTA 6 získat loď: kde se objevují a jak kotvit"
+   },
+   "summary": {
+    "en": "Take any boat tied up along the coast. Peacock Bay is the best hunting ground; hold Square to tie up.",
+    "cs": "Vezměte libovolnou loď uvázanou u pobřeží. Nejlepším lovištěm je Peacock Bay; uvázat ji můžete podržením Square."
+   },
+   "tags": [
+    "boat",
+    "dock",
+    "anchor",
+    "peacock-bay",
+    "bombora",
+    "watercraft"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Chapter 1: Jason's Bombora at his house in Key Lento is yours to use.",
+       "cs": "1. kapitola: Jasonova loď Bombora u domu v Key Lento je k dispozici."
+      },
+      {
+       "en": "After that, take any boat you find tied up at docks and marinas or floating in the water. Docks near The Rusty Anchor usually have a couple of fishing boats.",
+       "cs": "Dále si vezměte jakoukoli loď u mol a v přístavech nebo na vodě. U mol poblíž The Rusty Anchor bývá pár rybářských lodí."
+      },
+      {
+       "en": "Peacock Bay is the single best spot; others include Downtown, Vice Beach and Port Vice City.",
+       "cs": "Peacock Bay je nejlepší jediné místo; dále Downtown, Vice Beach a Port Vice City."
+      },
+      {
+       "en": "Some standout boats sit at fixed locations, for example the Dot Matrix Dibnah at Rialto Islands.",
+       "cs": "Některé výjimečné lodě stojí na pevných místech, třeba Dot Matrix Dibnah na Rialto Islands."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Dock and anchor",
+      "cs": "Přistání a kotva"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Pull up beside a jetty until the Dock prompt appears.",
+       "cs": "Přirazte k molu, dokud se neobjeví nápověda Dock."
+      },
+      {
+       "en": "Hold Square (PS5) to tie the boat up so you can step off.",
+       "cs": "Podržte Square (PS5) a loď se uváže, takže můžete vystoupit."
+      },
+      {
+       "en": "To stay put at sea (fishing, diving), hold the vehicle-menu button and choose Anchor.",
+       "cs": "Chcete-li zůstat na moři (rybaření, potápění), podržte tlačítko nabídky vozidla a zvolte Anchor."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Sources do not explain how owned boats are stored between sessions. Treat a boat as temporary unless the game says otherwise.",
+      "cs": "Zdroje nevysvětlují, jak se vlastní lodě uchovávají mezi hrami. Berte loď jako dočasnou, pokud hra neřekne jinak."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Auto Drive works on boats too, but the AI obeys red lights and picks slower routes.",
+      "cs": "Auto Drive funguje i na lodích, ale AI dodržuje semafory a volí pomalejší trasy."
+     }
+    }
+   ],
+   "related": [
+    "how-where-to-find-aircraft-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "GamesWiki: boats and watercraft",
+     "url": "https://thegameswiki.com/gta6/wiki/boats-and-watercraft"
+    },
+    {
+     "title": "GTABase: how to fast travel in GTA 6",
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-fast-travel-in-gta-6"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-equip-body-armor-gta-6",
+   "chapter": "zbrane",
+   "kind": "howto",
+   "title": {
+    "en": "How to get and equip body armor in GTA 6",
+    "cs": "Jak v GTA 6 získat a nasadit neprůstřelnou vestu"
+   },
+   "summary": {
+    "en": "Buy a vest at Ammu-Nation, switch it on from the item wheel, and watch the blue bar above your health.",
+    "cs": "Kupte vestu v Ammu-Nation, zapněte ji z kola předmětů a sledujte modrý pruh nad zdravím."
+   },
+   "tags": [
+    "body-armor",
+    "vest",
+    "ammu-nation",
+    "item-wheel",
+    "equipment"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Buy a vest in any Ammu-Nation. The first store you visit in Key Lento during the story has one on the right wall, or ask the clerk and check Equipment.",
+       "cs": "Kupte vestu v libovolné Ammu-Nation. V první prodejně v Key Lento během příběhu visí vpravo na zdi, nebo se zeptejte prodavače a podívejte se do Equipment."
+      },
+      {
+       "en": "Hold L1 / LB to open the item wheel.",
+       "cs": "Podržte L1 / LB a otevřete kolo předmětů."
+      },
+      {
+       "en": "Click R1 / RB to the items tab, select the armor and press X / A to switch it on.",
+       "cs": "Přepněte R1 / RB na záložku předmětů, vyberte vestu a stiskněte X / A pro zapnutí."
+      },
+      {
+       "en": "A blue bar appears above your health and soaks up bullet damage until it is empty.",
+       "cs": "Nad zdravím se objeví modrý pruh, který absorbuje střelné zranění, dokud se nevyčerpá."
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Refill: find or buy another vest. Dexerto's wiki lists the price as $250.",
+       "cs": "Doplnění: najděte nebo kupte další vestu. Wiki Dexerto uvádí cenu $250."
+      },
+      {
+       "en": "Get back to a store quickly with a taxi or RydeMe once you have unlocked them.",
+       "cs": "Do prodejny se rychle dostanete taxíkem nebo přes RydeMe, jakmile je odemknete."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Put a vest on before every robbery and heist and carry a spare: it protects only until the blue bar is empty.",
+      "cs": "Vestu si nasaďte před každou loupeží a heistem a mějte náhradní: chrání jen do vyčerpání modrého pruhu."
+     }
+    }
+   ],
+   "related": [
+    "how-buy-ammo-gta-6",
+    "how-heal-fast-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "PowerPyx: how to equip body armor in GTA 6",
+     "url": "https://www.powerpyx.com/?p=370480"
+    },
+    {
+     "title": "Dexerto GTA 6 wiki: body armor",
+     "url": "https://www.dexerto.com/wikis/gta-6/equipment/body-armor/"
+    },
+    {
+     "title": "PowerPyx: GTA 6 beginner tips",
+     "url": "https://www.powerpyx.com/?p=370491"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-buy-ammo-gta-6",
+   "chapter": "zbrane",
+   "kind": "howto",
+   "title": {
+    "en": "How to buy and refill ammo in GTA 6: Ammo Pack and Ammu-Nation counters",
+    "cs": "Jak v GTA 6 koupit a doplnit munici: Ammo Pack a pulty v Ammu-Nation"
+   },
+   "summary": {
+    "en": "Ammu-Nation's ammo and equipment counter sells bullets, explosives and the Ammo Pack that refills all standard ammo.",
+    "cs": "Pult s municí a vybavením v Ammu-Nation prodává náboje, výbušniny a Ammo Pack, který doplní všechnu běžnou munici."
+   },
+   "tags": [
+    "ammo",
+    "ammu-nation",
+    "ammo-pack",
+    "explosives",
+    "equipment"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Walk into an Ammu-Nation (gun icon on the map).",
+       "cs": "Vstupte do Ammu-Nation (ikona zbraně na mapě)."
+      },
+      {
+       "en": "Go to the counter's Ammo and Equipment side. It sells firearm ammo, melee weapons, explosives and gear such as body armor.",
+       "cs": "Jděte k části pultu Ammo and Equipment. Prodává munici, zbraně na blízko, výbušniny a vybavení jako vesty."
+      },
+      {
+       "en": "Pick the ammo for your weapon, or buy the Ammo Pack to top up every standard type at once.",
+       "cs": "Vyberte munici pro svou zbraň, nebo kupte Ammo Pack, který doplní všechny běžné typy najednou."
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Dexerto lists the Ammo Pack at $950 and describes it as refilling all standard ammo types.",
+       "cs": "Dexerto uvádí Ammo Pack za $950 a popisuje ho jako doplnění všech běžných druhů munice."
+      },
+      {
+       "en": "Ammo per weapon is limited to a few hundred rounds, so stealth and takedowns save a lot early on.",
+       "cs": "Munice na zbraň je omezená na pár stovek nábojů, takže skrytý postup a takedowny na začátku hodně ušetří."
+      },
+      {
+       "en": "The more you spend in a store, the more stock it unlocks.",
+       "cs": "Čím víc v prodejně utratíte, tím větší sortiment se odemkne."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Weapons you pick up from enemies are 'Unowned' and disappear when you die; buy the same model so both you and your partner keep it.",
+      "cs": "Zbraně sebrané nepřátelům jsou 'Unowned' a po smrti zmizí; kupte stejný model, aby ho měli oba."
+     }
+    }
+   ],
+   "related": [
+    "how-weapon-attachments-gta-6",
+    "how-equip-body-armor-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "Dexerto GTA 6 wiki: ammo pack",
+     "url": "https://www.dexerto.com/wikis/gta-6/equipment/ammo-pack/"
+    },
+    {
+     "title": "Metaforge: how to upgrade weapons in GTA 6",
+     "url": "https://metaforge.app/gta-6/how-to-upgrade-weapons-gta-6"
+    },
+    {
+     "title": "PowerPyx: GTA 6 beginner tips",
+     "url": "https://www.powerpyx.com/?p=370491"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-weapon-attachments-gta-6",
+   "chapter": "zbrane",
+   "kind": "howto",
+   "title": {
+    "en": "How to add weapon attachments and wraps in GTA 6",
+    "cs": "Jak v GTA 6 přidat k zbraním doplňky a polepy"
+   },
+   "summary": {
+    "en": "All modding happens at Ammu-Nation: Modify > Attachments or Cosmetics. The menu previews stat changes before you pay.",
+    "cs": "Veškeré úpravy probíhají v Ammu-Nation: Modify > Attachments nebo Cosmetics. Nabídka ukáže změnu statistik, než zaplatíte."
+   },
+   "tags": [
+    "attachments",
+    "weapon-mods",
+    "suppressor",
+    "scope",
+    "wraps",
+    "ammu-nation"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Visit any Ammu-Nation (24 across Leonida; the first is Chuck's Tackle & Shot in Key Lento).",
+       "cs": "Navštivte libovolnou Ammu-Nation (v Leonidě jich je 24; první je Chuck's Tackle & Shot v Key Lento)."
+      },
+      {
+       "en": "Select a weapon you own and open Modify.",
+       "cs": "Vyberte zbraň, kterou vlastníte, a otevřete Modify."
+      },
+      {
+       "en": "Under Attachments pick from barrels, foregrips and handguards, lights, magazines and muzzles/suppressors; the list depends on the gun.",
+       "cs": "V Attachments vyberte z hlavní, předních rukojetí a krytů, svítilen, zásobníků a úsťových zařízení/tlumičů; nabídka závisí na zbrani."
+      },
+      {
+       "en": "Check the stat change preview, then buy.",
+       "cs": "Zkontrolujte náhled změny statistik a kupte."
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Cosmetics: palettes (preset color schemes, pricier), per-part colors and wraps (Signature or Classic).",
+       "cs": "Cosmetics: palety (hotová barevná schémata, dražší), barvy po částech a polepy (Signature nebo Classic)."
+      },
+      {
+       "en": "You can remove the suppressor and flashlight in the field; everything else only at Ammu-Nation.",
+       "cs": "Tlumič a svítilnu sundáte i v terénu; vše ostatní jen v Ammu-Nation."
+      },
+      {
+       "en": "Mods are tracked separately for Jason and Lucia even though both can use the same owned gun.",
+       "cs": "Úpravy se evidují zvlášť pro Jasona a Lucii, i když stejnou vlastněnou zbraň mohou používat oba."
+      },
+      {
+       "en": "Unique (gold icon) weapons cannot be modified.",
+       "cs": "Unikátní zbraně (zlatá ikona) upravovat nejde."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Wraps for linking your account are under Modify > Cosmetics > Wraps.",
+      "cs": "Polepy za propojení účtu jsou v Modify > Cosmetics > Wraps."
+     }
+    }
+   ],
+   "related": [
+    "how-buy-ammo-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "Metaforge: how to upgrade weapons in GTA 6",
+     "url": "https://metaforge.app/gta-6/how-to-upgrade-weapons-gta-6"
+    },
+    {
+     "title": "PowerPyx: Ammu-Nation guide",
+     "url": "https://www.powerpyx.com/?p=371141"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-use-cover-and-counter-in-gta-6",
+   "chapter": "zbrane",
+   "kind": "howto",
+   "title": {
+    "en": "How to use cover, melee and counters in GTA 6",
+    "cs": "Jak v GTA 6 používat kryt, boj zblízka a protiútoky"
+   },
+   "summary": {
+    "en": "R1 / RB for cover, X / A just before a hit to counter, Circle / B to break a grapple. Cover also wears down.",
+    "cs": "R1 / RB pro kryt, X / A těsně před zásahem pro protiútok, Circle / B pro vyproštění z chvatu. Kryt se navíc opotřebovává."
+   },
+   "tags": [
+    "cover",
+    "melee",
+    "counter",
+    "grapple",
+    "aiming",
+    "drive-by"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Take cover: R1 / RB near a wall or object. Aim with L2 / LT, shoot with R2 / RT.",
+       "cs": "Kryt: R1 / RB u zdi nebo objektu. Míření L2 / LT, střelba R2 / RT."
+      },
+      {
+       "en": "Melee: Square / X. Counter or dodge with X / A just before an attack lands.",
+       "cs": "Boj zblízka: Square / X. Protiúder nebo úhyb X / A těsně před dopadem útoku."
+      },
+      {
+       "en": "Grapple: when you are pinned, tap the pulsing Circle prompt to break free; a short Triangle window then lets you counter or disarm.",
+       "cs": "Chvat: když vás někdo drží, mačkejte pulzující Circle a vyprostíte se; krátké okno na Triangle pak umožní protiútok či odzbrojení."
+      },
+      {
+       "en": "Standing physical takedown: Circle on a close target.",
+       "cs": "Stojící fyzický takedown: Circle na blízký cíl."
+      },
+      {
+       "en": "Drive-by: use R1 / RB to shoot from a vehicle; the shooter leans out for a wider arc than in GTA V.",
+       "cs": "Střelba z auta: R1 / RB; střelec se vyklání a má širší oblouk než v GTA V."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Do not trust a thin partition. Rounds penetrate walls and cover weakens as the fight goes on, so change position instead of hugging one spot.",
+      "cs": "Nevěřte tenké přepážce. Kulky procházejí zdmi a kryt slábne, takže měňte pozici a neschovávejte se pořád na jednom místě."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "The grapple and drive-by details were seen in pre-release footage; final behavior can differ slightly.",
+      "cs": "Detaily chvatů a střelby z auta pocházejí z předpremiérových záběrů; finální chování se může mírně lišit."
+     }
+    }
+   ],
+   "related": [
+    "how-do-stealth-takedowns-gta-6",
+    "how-change-difficulty-and-aim-assist-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "GTABase: GTA 6 controls guide",
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout"
+    },
+    {
+     "title": "AllThings: GTA 6 combat, grapples, counters and cover",
+     "url": "https://allthings.how/gta-6-combat-how-grapples-counters-cover-and-drive-bys-work/"
+    },
+    {
+     "title": "Wikily: GTA 6 controls",
+     "url": "https://wikily.gg/gta-6/controls"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-do-stealth-takedowns-gta-6",
+   "chapter": "zbrane",
+   "kind": "howto",
+   "title": {
+    "en": "How to do stealth takedowns in GTA 6: crouch, grab, mash the button",
+    "cs": "Jak v GTA 6 provádět tiché takedowny: dřep, chvat, mačkání tlačítka"
+   },
+   "summary": {
+    "en": "Approach from behind, crouch, press the grab prompt with R2 / RT and mash Square / X. Do not release too early.",
+    "cs": "Přibližte se zezadu, přikrčte se, stiskněte chvat R2 / RT a mačkejte Square / X. Nepouštějte příliš brzy."
+   },
+   "tags": [
+    "stealth",
+    "takedown",
+    "guard",
+    "crouch",
+    "silent-kill"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Crouch with Circle / B and move in slowly from behind; tall grass and shadows hide you.",
+       "cs": "Přikrčte se Circle / B a pomalu se plížte zezadu; vysoká tráva a stíny vás kryjí."
+      },
+      {
+       "en": "When the Grab prompt appears, press R2 / RT.",
+       "cs": "Když se objeví Grab, stiskněte R2 / RT."
+      },
+      {
+       "en": "Keep R2 / RT held and repeatedly press Square / X until the guard is down.",
+       "cs": "Držte R2 / RT a opakovaně mačkejte Square / X, dokud strážný nepadne."
+      },
+      {
+       "en": "If you release, a subdued guard can wake up right away.",
+       "cs": "Pokud pustíte, uspaný strážný se může hned probrat."
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Enemies see and hear you earlier than in past games. Footsteps and voices can reveal ones you cannot see yet.",
+       "cs": "Nepřátelé vás vidí a slyší dřív než v minulých hrách. Kroky a hlasy mohou prozradit ty, které ještě nevidíte."
+      },
+      {
+       "en": "Take out isolated or turned-away enemies first and wait for them to look away.",
+       "cs": "Nejdřív vyřaďte osamocené nebo odvrácené nepřátele a počkejte, až se odvrátí."
+      },
+      {
+       "en": "A failed takedown can alert others over their radios; if spotted, switch to cover shooting and use your partner to flank.",
+       "cs": "Neúspěšný takedown může přivolat ostatní vysílačkami; pokud vás uvidí, přejděte na střelbu z krytu a nechte partnera obejít nepřítele."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Takedowns and shooting limbs keep your Criminal Profile at Professional. Stealth is a money and reputation saver.",
+      "cs": "Takedowny a střelba do končetin drží váš Criminal Profile na Professional. Plížení šetří peníze i pověst."
+     }
+    }
+   ],
+   "related": [
+    "how-use-cover-and-counter-in-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "NoobFeed: how to do stealth takedowns in GTA 6",
+     "url": "https://www.noobfeed.com/articles/gta-6-stealth-takedowns"
+    },
+    {
+     "title": "Nerdschalk: how to grab guards quietly in GTA 6",
+     "url": "https://nerdschalk.com/how-to-grab-guards-quietly-gta-6/"
+    },
+    {
+     "title": "AllThings: GTA 6 combat",
+     "url": "https://allthings.how/gta-6-combat-how-grapples-counters-cover-and-drive-bys-work/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-heal-fast-gta-6",
+   "chapter": "postava",
+   "kind": "howto",
+   "title": {
+    "en": "How to heal fast in GTA 6: Zombix, first aid kits, food and adrenaline",
+    "cs": "Jak se v GTA 6 rychle vyléčit: Zombix, lékárničky, jídlo a adrenalin"
+   },
+   "summary": {
+    "en": "The quick item menu is hold L1, then Square / X or Triangle / Y. Zombix gives about half health; first aid kits are instant.",
+    "cs": "Rychlé menu předmětů je podržení L1 a Square / X nebo Triangle / Y. Zombix doplní zhruba polovinu zdraví; lékárničky působí okamžitě."
+   },
+   "tags": [
+    "heal",
+    "health",
+    "zombix",
+    "first-aid",
+    "adrenaline",
+    "food"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Method",
+       "cs": "Způsob"
+      },
+      {
+       "en": "How it works",
+       "cs": "Jak funguje"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Zombix",
+        "cs": "Zombix"
+       },
+       {
+        "en": "Buy in stores or find; use from the item wheel. Around half your health.",
+        "cs": "Koupíte v obchodech nebo najdete; použijete z kola předmětů. Zhruba půlka zdraví."
+       }
+      ],
+      [
+       {
+        "en": "First aid kits",
+        "cs": "Lékárničky"
+       },
+       {
+        "en": "Found in safehouses and other buildings; used the moment you pick them up, cannot be carried.",
+        "cs": "Najdete je v úkrytech a budovách; použijí se při sebrání, nelze je nosit."
+       }
+      ],
+      [
+       {
+        "en": "Food and drinks",
+        "cs": "Jídlo a pití"
+       },
+       {
+        "en": "Shops, kitchens and restaurants; also affect stats and weight.",
+        "cs": "Obchody, kuchyně a restaurace; ovlivňují i staty a váhu."
+       }
+      ],
+      [
+       {
+        "en": "Adrenaline products",
+        "cs": "Adrenalinové produkty"
+       },
+       {
+        "en": "Temporary health boost or brief invulnerability.",
+        "cs": "Dočasné navýšení zdraví nebo krátká nezranitelnost."
+       }
+      ],
+      [
+       {
+        "en": "Staying out of combat",
+        "cs": "Mimo boj"
+       },
+       {
+        "en": "Slow passive regeneration.",
+        "cs": "Pomalá pasivní regenerace."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "In a fight hold L1 / LB to open the loadout wheel.",
+       "cs": "V boji podržte L1 / LB a otevřete kolo výbavy."
+      },
+      {
+       "en": "Press Square / X or Triangle / Y, whichever slot your item sits on, to use it.",
+       "cs": "Stiskněte Square / X nebo Triangle / Y podle slotu, kde předmět leží."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Using a Zombix while taking fire wastes it; break line of sight or use cover first.",
+      "cs": "Zombix pod palbou plýtváte; nejdřív ztraťte linii palby nebo se skryjte."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "The healing cheats unlock only after you finish the game once. Adrenaline also tops up stamina.",
+      "cs": "Léčicí cheaty se odemknou až po prvním dohrání hry. Adrenalin doplní i výdrž."
+     }
+    }
+   ],
+   "related": [
+    "how-equip-body-armor-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "Beebom: how to heal in GTA 6",
+     "url": "https://beebom.com/how-to-heal-in-gta-6/"
+    },
+    {
+     "title": "PowerPyx: GTA 6 beginner tips",
+     "url": "https://www.powerpyx.com/?p=370491"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-repair-a-car-gta-6",
+   "chapter": "vozidla",
+   "kind": "howto",
+   "title": {
+    "en": "How to repair a car in GTA 6: mod shop, Pay 'n' Spray, gas station or Joey",
+    "cs": "Jak v GTA 6 opravit auto: mod shop, Pay 'n' Spray, benzinka nebo Joey"
+   },
+   "summary": {
+    "en": "Four ways to fix a damaged car and when each one makes sense, plus the save-and-reload trick players use for free repairs.",
+    "cs": "Čtyři způsoby, jak opravit poškozené auto, kdy se který hodí, a trik s uložením a načtením, který hráči používají na opravu zdarma."
+   },
+   "tags": [
+    "repair",
+    "car",
+    "mod-shop",
+    "pay-n-spray",
+    "joey",
+    "gas-station"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Option",
+       "cs": "Možnost"
+      },
+      {
+       "en": "Best for",
+       "cs": "Vhodné pro"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Mod shop (14 in Leonida; first is Coastal Auto Care, Key Lento)",
+        "cs": "Mod shop (14 v Leonidě; první je Coastal Auto Care v Key Lento)"
+       },
+       {
+        "en": "Full repair plus paint, performance and cosmetic upgrades",
+        "cs": "Plná oprava plus barva, výkon a vzhled"
+       }
+      ],
+      [
+       {
+        "en": "Pay 'n' Spray",
+        "cs": "Pay 'n' Spray"
+       },
+       {
+        "en": "Quick repair and respray; also helps shake the police",
+        "cs": "Rychlá oprava a přelakování; pomáhá i setřást policii"
+       }
+      ],
+      [
+       {
+        "en": "Gas station",
+        "cs": "Benzinka"
+       },
+       {
+        "en": "Minor repair to get a damaged car moving again",
+        "cs": "Drobná oprava, aby auto zase jelo"
+       }
+      ],
+      [
+       {
+        "en": "Call Joey",
+        "cs": "Zavolat Joeyho"
+       },
+       {
+        "en": "Your personal vehicle only: he repairs it, or recovers it if lost or destroyed, for a fee",
+        "cs": "Jen osobní vozidlo: opraví ho, nebo vrátí, pokud se ztratilo či zničilo, za poplatek"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Drive into the garage bay or pull up to the pump; follow the interact prompt.",
+       "cs": "Najeďte do boxu nebo k výdejnímu stojanu a postupujte podle nápovědy."
+      },
+      {
+       "en": "In a mod shop choose the repair option first (Chapter 1 'Just a Scratch' even gives you a free Full Engine repair and a respray at Coastal Auto Care).",
+       "cs": "V mod shopu zvolte nejdřív opravu (v 1. kapitole vám mise 'Just a Scratch' dá zdarma Full Engine a přelakování u Coastal Auto Care)."
+      },
+      {
+       "en": "Bigger upgrades such as Engine Upgrade Stage 2 or liveries need the BuckMe bank account.",
+       "cs": "Větší vylepšení jako Engine Upgrade Stage 2 nebo polepy vyžadují bankovní účet BuckMe."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "A trick reported by PowerPyx: make a manual save and reload it, and your vehicle comes back repaired. It also respawns a destroyed personal car outside Jason's house.",
+      "cs": "Trik od PowerPyx: udělejte ruční uložení a načtěte ho, vozidlo se vrátí opravené. Zničené osobní auto se tak objeví před Jasonovým domem."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "The sources list no prices for repairs. Reduced Vehicle Damage in Settings > Gameplay cuts how often the car breaks in the first place.",
+      "cs": "Zdroje neuvádějí ceny oprav. Reduced Vehicle Damage v Settings > Gameplay snižuje, jak často se auto vůbec rozbije."
+     }
+    }
+   ],
+   "related": [
+    "how-recover-impounded-vehicle-gta-6",
+    "how-summon-personal-vehicle-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "Metaforge: how to repair your car in GTA 6",
+     "url": "https://metaforge.app/gta-6/how-to-repair-your-car-gta-6"
+    },
+    {
+     "title": "PowerPyx: Just a Scratch walkthrough",
+     "url": "https://www.powerpyx.com/?p=369724"
+    },
+    {
+     "title": "PowerPyx: GTA 6 beginner tips",
+     "url": "https://www.powerpyx.com/?p=370491"
+    },
+    {
+     "title": "VGC: GTA 6 easy mode and difficulty options",
+     "url": "https://www.videogameschronicle.com/guide/gta-6-easy-mode-does-gta-6-have-difficulty-options/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-recover-impounded-vehicle-gta-6",
+   "chapter": "vozidla",
+   "kind": "howto",
+   "title": {
+    "en": "How to recover an impounded vehicle in GTA 6: Port Gellhorn lot or Scooter Bros",
+    "cs": "Jak v GTA 6 dostat zpět odtažené auto: odtahovka v Port Gellhorn nebo Scooter Bros"
+   },
+   "summary": {
+    "en": "Your personal car gets impounded if you leave it in a police search area or die in it. Steal it back or pay the app.",
+    "cs": "Osobní auto se odtáhne, když ho necháte v prohledávané oblasti policie nebo v něm zemřete. Ukradněte ho zpět, nebo zaplaťte aplikaci."
+   },
+   "tags": [
+    "impound",
+    "personal-vehicle",
+    "scooter-bros",
+    "port-gellhorn",
+    "police"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Impounded cars appear on the map under Personal. Stolen (unregistered) cars cannot be impounded; they are simply lost.",
+      "cs": "Odtažená auta se zobrazují na mapě v sekci Personal. Ukradená (neregistrovaná) auta odtáhnout nejdou, prostě je ztratíte."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Option 1: steal it back",
+      "cs": "Možnost 1: ukrást ho zpět"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Open the map index > Personal and set a waypoint to the impound lot (a green car icon in Port Gellhorn, near the police station).",
+       "cs": "Otevřete index mapy > Personal a nastavte cíl na odtahový areál (zelená ikona auta v Port Gellhorn u policejní stanice)."
+      },
+      {
+       "en": "Drive through the fence. Two cops spot you and give you two stars.",
+       "cs": "Prorazte plot. Dva policisté vás uvidí a dají vám dvě hvězdy."
+      },
+      {
+       "en": "Jump into your car and lose the cops. Check nearby police cars for any loot you left in the trunk.",
+       "cs": "Naskočte do svého auta a ztraťte policii. U policejních aut poblíž zkontrolujte, zda tam nezůstala vaše kořist z kufru."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "PowerPyx documents this as the optional Chapter 2 mission Impounded Vehicle, available after Coffee Break.",
+      "cs": "PowerPyx to popisuje jako volitelnou misi Impounded Vehicle ve 2. kapitole, dostupnou po Coffee Break."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Option 2: pay",
+      "cs": "Možnost 2: zaplatit"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Open Scooter Bros on your phone (Chapter 2 and later) and request the car for a fee. You may lose stash bags in the trunk.",
+       "cs": "Otevřete Scooter Bros v telefonu (od 2. kapitoly) a vyžádejte si auto za poplatek. Stash tašky v kufru můžete ztratit."
+      },
+      {
+       "en": "Premium ($12,500) is reported to include free retrievals via daily credits, but another source says premium still charges a fee. Check the on-screen price.",
+       "cs": "Premium ($12,500) má údajně zahrnovat bezplatné vyzvednutí přes denní kredity, jiný zdroj ale tvrdí, že poplatek zůstává. Zkontrolujte cenu na obrazovce."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Avoid impounding in the first place: if you commit crimes in your personal car, do not abandon it inside the search zone.",
+      "cs": "Odtažení předejdete tím, že auto po trestném činu neopustíte uvnitř prohledávané oblasti."
+     }
+    }
+   ],
+   "related": [
+    "how-summon-personal-vehicle-gta-6",
+    "how-repair-a-car-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "PowerPyx: Impounded Vehicle walkthrough",
+     "url": "https://www.powerpyx.com/?p=369777"
+    },
+    {
+     "title": "GamerFuzion: GTA 6 personal vehicles",
+     "url": "https://www.gamerfuzion.com/gta-6-personal-vehicles-register-summon-key-cloner/"
+    },
+    {
+     "title": "PowerPyx: how to summon your personal vehicles",
+     "url": "https://www.powerpyx.com/?p=370477"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-summon-personal-vehicle-gta-6",
+   "chapter": "vozidla",
+   "kind": "howto",
+   "title": {
+    "en": "How to call your personal car in GTA 6: Joey in Chapter 1, Scooter Bros after",
+    "cs": "Jak v GTA 6 přivolat osobní auto: Joey v 1. kapitole, potom Scooter Bros"
+   },
+   "summary": {
+    "en": "Lost, destroyed or just far away? Call Joey early on, then use the Scooter Bros app from Chapter 2.",
+    "cs": "Ztracené, zničené, nebo jen daleko? Na začátku volejte Joeyho, od 2. kapitoly aplikaci Scooter Bros."
+   },
+   "tags": [
+    "personal-vehicle",
+    "joey",
+    "scooter-bros",
+    "summon",
+    "lost-car"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "h",
+     "text": {
+      "en": "Chapter 1: Joey",
+      "cs": "1. kapitola: Joey"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Call Joey (Coastal Auto Care) from your phone contacts.",
+       "cs": "Zavolejte Joeymu (Coastal Auto Care) z kontaktů v telefonu."
+      },
+      {
+       "en": "He repairs the car for free and delivers it, even if it is totaled.",
+       "cs": "Auto zdarma opraví a přistaví, i když je zničené."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "From Chapter 2: Scooter Bros",
+      "cs": "Od 2. kapitoly: Scooter Bros"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Finish the story mission with Moses that unlocks the app.",
+       "cs": "Dokončete příběhovou misi s Mosesem, která aplikaci odemkne."
+      },
+      {
+       "en": "D-pad Up > Scooter Bros (green car icon).",
+       "cs": "D-pad nahoru > Scooter Bros (zelená ikona auta)."
+      },
+      {
+       "en": "Select the vehicle and choose Request. It appears at your location for a small fee.",
+       "cs": "Vyberte vozidlo a zvolte Request. Objeví se u vás za malý poplatek."
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Premium costs $12,500 and is reported to give three free deliveries per in-game day.",
+       "cs": "Premium stojí $12,500 a údajně dává tři doručení denně zdarma."
+      },
+      {
+       "en": "A destroyed personal car can always be recovered via the app, but loot bags in the trunk are not guaranteed to come back.",
+       "cs": "Zničené osobní auto lze přes aplikaci vždy obnovit, ale tašky s kořistí z kufru se vrátit nemusí."
+      },
+      {
+       "en": "Unregistered stolen cars cannot be summoned. Once destroyed or left behind, they are gone with everything inside.",
+       "cs": "Neregistrovaná ukradená auta přivolat nejdou. Když se zničí nebo zůstanou, jsou pryč i s obsahem."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Fast travel by taxi or RydeMe, then request your car: the quickest way across the map.",
+      "cs": "Rychle cestujte taxíkem nebo přes RydeMe a pak si vyžádejte auto: nejrychlejší způsob, jak přejet mapu."
+     }
+    }
+   ],
+   "related": [
+    "how-recover-impounded-vehicle-gta-6",
+    "how-repair-a-car-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "PowerPyx: how to summon your personal vehicles",
+     "url": "https://www.powerpyx.com/?p=370477"
+    },
+    {
+     "title": "GamerFuzion: GTA 6 personal vehicles",
+     "url": "https://www.gamerfuzion.com/gta-6-personal-vehicles-register-summon-key-cloner/"
+    },
+    {
+     "title": "PowerPyx: how to get a new personal car",
+     "url": "https://www.powerpyx.com/?p=370530"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-get-slim-jim-gta-6",
+   "chapter": "vozidla",
+   "kind": "howto",
+   "title": {
+    "en": "How to get and use the Slim Jim in GTA 6: unlock cars quietly",
+    "cs": "Jak v GTA 6 získat a použít Slim Jim: tiché odemykání aut"
+   },
+   "summary": {
+    "en": "Chapter 2, from Moses. Find the sweet spot with the right stick; the trunk opens without an alarm. No instant hotwire exists.",
+    "cs": "2. kapitola, od Mosese. Najděte správný bod pravou pákou; kufr se otevře bez alarmu. Okamžité nastartování zkratem tu není."
+   },
+   "tags": [
+    "slim-jim",
+    "car-theft",
+    "hotwire",
+    "unlock",
+    "moses",
+    "chapter-2"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Unlike earlier GTAs, you cannot hotwire any car with one button. Rockstar said some cars stay locked until you get the right tool.",
+      "cs": "Na rozdíl od starších GTA nelze jedním tlačítkem nastartovat zkratem každé auto. Rockstar uvedl, že některá auta zůstanou zamčená, dokud nezískáte správný nástroj."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Get it",
+      "cs": "Jak ho získat"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "You receive the Slim Jim from Moses in Chapter 2, in the mission simply called Moses, which comes right after Lucia's Girls' Trip.",
+      "cs": "Slim Jim dostanete od Mosese ve 2. kapitole v misi nazvané Moses, která následuje hned po Lucii a misi Girls' Trip."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Use it",
+      "cs": "Jak ho použít"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Scan the car with WAiNK (hold D-pad Up) to see its security.",
+       "cs": "Naskenujte auto ve WAiNK (podržte D-pad nahoru) a zjistěte zabezpečení."
+      },
+      {
+       "en": "Walk up to the locked door and choose Slim Jim at the interact prompt.",
+       "cs": "Přistupte k zamčeným dveřím a v nápovědě zvolte Slim Jim."
+      },
+      {
+       "en": "Move the right stick to the highlighted sweet spot until the door opens.",
+       "cs": "Pravou pákou najeďte na zvýrazněný bod, dokud se dveře neotevřou."
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Bonus: unlocking the car also lets you open the trunk without triggering the alarm; trunks may hold weapons, drugs or cash.",
+       "cs": "Bonus: odemčením auta otevřete i kufr bez spuštění alarmu; v kufrech bývají zbraně, drogy či hotovost."
+      },
+      {
+       "en": "Limit: a Slim Jim does not start a car with keyless ignition. Those need the Key Cloner.",
+       "cs": "Omezení: Slim Jim nenastartuje auto s bezklíčovým startováním. Na ty je potřeba Key Cloner."
+      },
+      {
+       "en": "Some vehicles only need unlocking, and then you can start them.",
+       "cs": "Některá vozidla stačí jen odemknout a pak je lze nastartovat."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Breaking a window is faster but loud, and it raises your chance of a wanted level. Use the Slim Jim when anyone is nearby.",
+      "cs": "Rozbití okna je rychlejší, ale hlučné a zvyšuje šanci na hledanost. Slim Jim použijte, kdykoli je někdo poblíž."
+     }
+    }
+   ],
+   "related": [
+    "how-get-key-cloner-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "PC Gamer: how to get a Slim Jim in GTA 6",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-slim-jim/"
+    },
+    {
+     "title": "GamesRadar: Rockstar says GTA 6 won't let you magically hotwire every car",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-says-gta-6-wont-let-you-magically-hotwire-every-car-you-acquire-certain-tools-to-get-into-them/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-get-key-cloner-gta-6",
+   "chapter": "vozidla",
+   "kind": "howto",
+   "title": {
+    "en": "How to get the Key Cloner in GTA 6 and which cars need it",
+    "cs": "Jak v GTA 6 získat Key Cloner a která auta ho potřebují"
+   },
+   "summary": {
+    "en": "Keyless luxury cars need it. It arrives in a Chapter 3 mission for Randy and installs to your phone.",
+    "cs": "Potřebují ho luxusní auta s bezklíčovým startováním. Přijde v misi pro Randyho ve 3. kapitole a nainstaluje se do telefonu."
+   },
+   "tags": [
+    "key-cloner",
+    "keyless",
+    "car-theft",
+    "randy",
+    "advanced-tracker",
+    "chapter-3"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Play the Chapter 3 mission Clonin' Keys, Makin' GS (steal the Zorrusso for Randy), roughly halfway through the chapter.",
+       "cs": "Odehrajte misi Clonin' Keys, Makin' GS (ukradněte Zorrusso pro Randyho) ve 3. kapitole, zhruba v polovině."
+      },
+      {
+       "en": "The tool installs in your phone settings when the mission starts.",
+       "cs": "Nástroj se nainstaluje do nastavení telefonu při startu mise."
+      },
+      {
+       "en": "Scan a target with WAiNK. It shows whether it needs the Key Cloner.",
+       "cs": "Naskenujte cíl ve WAiNK. Ukáže, jestli potřebuje Key Cloner."
+      },
+      {
+       "en": "At the car, choose Clone Key and complete the sweet-spot minigame with the right stick.",
+       "cs": "U auta zvolte Clone Key a zvládněte minihru s bodem pravou pákou."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "High-end cars that need the cloner often carry Advanced Trackers, which alert police when you slow down in a stolen car. Plan the getaway before you steal.",
+      "cs": "Špičková auta, která cloner potřebují, mívají Advanced Tracker, který upozorní policii, když v ukradeném autě zpomalíte. Únik naplánujte předem."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Registering Advanced-Tracker cars only opens after Randy's follow-up missions, so selling to Randy is the safe first outlet.",
+      "cs": "Registrace aut s Advanced Trackerem se otevře až po Randyho navazujících misích, takže prodej Randymu je první bezpečná cesta."
+     }
+    }
+   ],
+   "related": [
+    "how-get-slim-jim-gta-6",
+    "how-summon-personal-vehicle-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "GamerFuzion: GTA 6 personal vehicles",
+     "url": "https://www.gamerfuzion.com/gta-6-personal-vehicles-register-summon-key-cloner/"
+    },
+    {
+     "title": "PowerPyx: how to get a new personal car",
+     "url": "https://www.powerpyx.com/?p=370530"
+    },
+    {
+     "title": "PC Gamer: GTA 6 Clone Keys",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-clone-keys/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-get-and-use-the-snap-gun-gta-6",
+   "chapter": "zbrane",
+   "kind": "howto",
+   "title": {
+    "en": "How to get and use the Snap Gun in GTA 6: padlocks and back doors",
+    "cs": "Jak v GTA 6 získat a použít Snap Gun: visací zámky a zadní dveře"
+   },
+   "summary": {
+    "en": "Chapter 3, from Yasmani after the jewelry heist. Find the sweet spot with the left stick, fill the meter with the right trigger.",
+    "cs": "3. kapitola, od Yasmaniho po loupeži klenotnictví. Najděte bod levou pákou a naplňte ukazatel pravou spouští."
+   },
+   "tags": [
+    "snap-gun",
+    "lockpick",
+    "locked-door",
+    "yasmani",
+    "chapter-3",
+    "alarm"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Small spoiler: the Snap Gun comes from Yasmani after the jewelry heist in the mission Dubious Provenance (Chapter 3).",
+      "cs": "Drobný spoiler: Snap Gun dostanete od Yasmaniho po loupeži klenotnictví v misi Dubious Provenance (3. kapitola)."
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Equip the Snap Gun and walk up to a locked door or padlocked box.",
+       "cs": "Vezměte Snap Gun a přistupte k zamčeným dveřím nebo bedně s visacím zámkem."
+      },
+      {
+       "en": "Choose Use snap gun at the prompt.",
+       "cs": "V nápovědě zvolte Use snap gun."
+      },
+      {
+       "en": "Move the left stick to find the lock's sweet spot.",
+       "cs": "Levou pákou najděte správný bod zámku."
+      },
+      {
+       "en": "Press the right trigger (R2 / RT) until the meter fills and the lock gives way.",
+       "cs": "Mačkejte pravou spoušť (R2 / RT), dokud se ukazatel nenaplní a zámek nepovolí."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Great on a shop's back door: it gets you to the office, where the alarm panel usually is.",
+      "cs": "Skvělé na zadní dveře obchodu: dostanete se do kanceláře, kde bývá panel alarmu."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "The alarm stays active while you use the Snap Gun. Kicking in other doors, smashing display cases or a clerk can still trigger it.",
+      "cs": "Alarm zůstává aktivní, i když Snap Gun používáte. Vykopnutí jiných dveří, rozbití vitrín nebo zaměstnanec ho stále mohou spustit."
+     }
+    }
+   ],
+   "related": [
+    "how-crack-a-safe-gta-6",
+    "how-rob-a-store-step-by-step-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "PC Gamer: how to get a Snap Gun in GTA 6",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-snap-gun/"
+    },
+    {
+     "title": "PlayNews: GTA 6 safe codes",
+     "url": "https://www.playnews.gg/en/guides/gta-6-safe-codes-where-to-find-them-and-what-to-do-without-them"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-crack-a-safe-gta-6",
+   "chapter": "penize",
+   "kind": "howto",
+   "title": {
+    "en": "How to crack a safe in GTA 6: find the code, pick it or blow it",
+    "cs": "Jak v GTA 6 otevřít trezor: najít kód, vypáčit ho, nebo vyhodit do vzduchu"
+   },
+   "summary": {
+    "en": "Codes are random per heist, so skip online lists. Look for notes, screens and downed guards; lockpick small safes; explosives are the loud fallback.",
+    "cs": "Kódy jsou při každé loupeži náhodné, seznamy z internetu proto zapomeňte. Hledejte lístky, obrazovky a omráčené stráže; malé trezory vypáčíte, výbušniny jsou hlasitá záloha."
+   },
+   "tags": [
+    "safe",
+    "safe-code",
+    "lockpick",
+    "explosives",
+    "vault",
+    "robbery"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Handle the crowd, cameras and guards first. Banks especially.",
+       "cs": "Nejdřív vyřešte lidi, kamery a stráže. U bank obzvlášť."
+      },
+      {
+       "en": "Find the code: check incapacitated guards, sticky notes near the safe and office computer screens. Focus (L3 + R3) highlights interactive objects nearby.",
+       "cs": "Najděte kód: prohledejte omráčené stráže, lístky u trezoru a obrazovky v kancelářích. Focus (L3 + R3) zvýrazní interaktivní předměty poblíž."
+      },
+      {
+       "en": "Open the safe with the code. The code changes every heist, even at the same location.",
+       "cs": "Otevřete trezor kódem. Kód se mění při každé loupeži, i na stejném místě."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "No code?",
+      "cs": "Bez kódu?"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Small safes: lockpick them.",
+       "cs": "Malé trezory: vypáčit."
+      },
+      {
+       "en": "Padlocked boxes: Snap Gun (unlocked through the story).",
+       "cs": "Bedny s visacím zámkem: Snap Gun (odemyká se v příběhu)."
+      },
+      {
+       "en": "Most safes: explosives, but that is noisy.",
+       "cs": "Většina trezorů: výbušniny, ale je to hlučné."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Before opening, disable the alarm (a white wall panel, often in a back room) and plan to destroy camera evidence before leaving.",
+      "cs": "Před otevřením vypněte alarm (bílý panel na zdi, často v zadní místnosti) a před odchodem zničte záznam z kamer."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Bank vaults cannot be picked or blown; they open briefly when a courier leaves an armored truck. Marked bills from banks and pawnshops carry dye packs and need a jammer plus a fence.",
+      "cs": "Bankovní trezory nejdou vypáčit ani vyhodit; krátce se otevřou, když kurýr opouští obrněný vůz. Označené bankovky z bank a zastaváren mají barvicí patrony a vyžadují jammer a překupníka."
+     }
+    }
+   ],
+   "related": [
+    "how-get-and-use-the-snap-gun-gta-6",
+    "how-launder-marked-bills-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "PlayNews: GTA 6 safe codes",
+     "url": "https://www.playnews.gg/en/guides/gta-6-safe-codes-where-to-find-them-and-what-to-do-without-them"
+    },
+    {
+     "title": "Metaforge: GTA 6 robberies & heists guide",
+     "url": "https://metaforge.app/gta-6/gta-6-robberies-heists-guide"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-rob-a-store-step-by-step-gta-6",
+   "chapter": "penize",
+   "kind": "howto",
+   "title": {
+    "en": "How to rob a store in GTA 6, step by step",
+    "cs": "Jak v GTA 6 vyloupit obchod krok za krokem"
+   },
+   "summary": {
+    "en": "No mission needed: walk in, mask up, control the clerk, grab the loot, clear your stars and fence it.",
+    "cs": "Žádná mise není potřeba: vejděte, nasaďte masku, zvládněte prodavače, vezměte kořist, zbavte se hvězd a prodejte ji."
+   },
+   "tags": [
+    "robbery",
+    "store",
+    "stick-up",
+    "mask",
+    "fence",
+    "atm"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": "medium",
+   "time": {
+    "en": "5-10 min",
+    "cs": "5-10 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Stick-ups on stores, gas stations and fast-food places are available from the start. Small businesses pay a couple thousand dollars at most; jewelry stores, pawn shops and banks open later.",
+      "cs": "Přepady obchodů, benzinek a fastfoodů jsou dostupné od začátku. Malé podniky platí nejvýš pár tisíc dolarů; klenotnictví, zastavárny a banky se otevírají později."
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Pick a target. Almost any store can be robbed, even unmarked ones.",
+       "cs": "Vyberte cíl. Vyloupit lze téměř každý obchod, i neoznačený."
+      },
+      {
+       "en": "Cover your identity: put on a mask at the door or from the quick mask wheel in the car, or walk in unmasked with a pistol drawn.",
+       "cs": "Skryjte identitu: masku nasaďte ve dveřích nebo z kolečka masek v autě, nebo vejděte bez masky s tasenou pistolí."
+      },
+      {
+       "en": "Scout the layout for cameras, the alarm panel (often a back room) and the safe.",
+       "cs": "Prozkoumejte dispozici: kamery, panel alarmu (často v zadní místnosti) a trezor."
+      },
+      {
+       "en": "Hold up the clerk and control the crowd. Wanted stars can start rising while the job is still running.",
+       "cs": "Přepadněte prodavače a držte lidi v klidu. Hvězdy hledanosti mohou růst už během loupeže."
+      },
+      {
+       "en": "Take the cash from the register and, if there is one, open the safe (see the safe guide).",
+       "cs": "Vezměte hotovost z kasy a případně otevřete trezor (viz návod na trezory)."
+      },
+      {
+       "en": "Escape, preferably through a back entrance, and lose the cops.",
+       "cs": "Utečte, nejlépe zadním východem, a ztraťte policii."
+      },
+      {
+       "en": "Change clothes. The police share your description over the radio.",
+       "cs": "Převlečte se. Policie váš popis šíří vysílačkou."
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Stolen goods go into a duffel bag. Take them to a fence; they only become cash there.",
+       "cs": "Ukradené věci jdou do tašky. Odvezte je překupníkovi; jen tak se změní na peníze."
+      },
+      {
+       "en": "Carried cash is capped at $20,000 and lost if you die, so deposit it at an ATM.",
+       "cs": "Hotovost u sebe je omezená na $20,000 a po smrti ji ztratíte, proto ji vložte u bankomatu."
+      },
+      {
+       "en": "Achievement note: Retail Therapy asks for three shops in a row with your partner without losing your wanted level.",
+       "cs": "Poznámka k úspěchu: Retail Therapy vyžaduje tři obchody po sobě s partnerem, aniž ztratíte hledanost."
+      }
+     ]
+    },
+    {
+     "type": "video",
+     "youtubeId": "5v8Uot1xQGY",
+     "title": "How to Rob Stores in GTA 6: Safe Codes, Alarms & Clean Getaways (8 Steps)",
+     "creator": "GTA6-Everything"
+    },
+    {
+     "type": "video",
+     "youtubeId": "D1o1oKRQCAA",
+     "title": "GTA 6: How to Rob Stores & Deposit Cash at the ATM",
+     "creator": "Streamelves"
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Use the interact prompt in the store. Some background details come from pre-release footage.",
+      "cs": "Přesné ovládání přepadu se v nalezených příručkách neuvádí. Použijte nápovědu v obchodě. Část podrobností pochází z předpremiérových záběrů."
+     }
+    }
+   ],
+   "related": [
+    "how-fence-stolen-loot-gta-6",
+    "how-crack-a-safe-gta-6",
+    "how-save-outfits-in-car-trunk-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "Metaforge: GTA 6 robberies & heists guide",
+     "url": "https://metaforge.app/gta-6/gta-6-robberies-heists-guide"
+    },
+    {
+     "title": "GTABase: GTA 6 will let you rob almost any store",
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-will-let-you-rob-almost-any-store"
+    },
+    {
+     "title": "AllThings: GTA 6 robberies",
+     "url": "https://allthings.how/gta-6-robberies-how-store-diner-and-jewelry-heists-work/"
+    },
+    {
+     "title": "YouTube: GTA6-Everything, store robbery 8 steps",
+     "url": "https://www.youtube.com/watch?v=5v8Uot1xQGY"
+    },
+    {
+     "title": "YouTube: Streamelves, rob stores and deposit at the ATM",
+     "url": "https://www.youtube.com/watch?v=D1o1oKRQCAA"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-rob-an-atm-gta-6",
+   "chapter": "penize",
+   "kind": "howto",
+   "title": {
+    "en": "How to rob an ATM in GTA 6: tow it out of the wall",
+    "cs": "Jak v GTA 6 vykrást bankomat: vytrhněte ho ze zdi odtahem"
+   },
+   "summary": {
+    "en": "Hook a winch to the ATM, drag it out, crack it open and collect marked bills. Yasmani's three ATM jobs are the guided version.",
+    "cs": "Zachyťte bankomat navijákem, vytáhněte ho, otevřete a seberte označené bankovky. Řízená verze jsou tři zakázky od Yasmaniho."
+   },
+   "tags": [
+    "atm",
+    "robbery",
+    "tow",
+    "winch",
+    "marked-bills",
+    "yasmani"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Spoiler: Yasmani's ATM jobs are a Chapter 3 task in Little Cuba, after the jewelry jobs and the mission Credit Check. Any outdoor ATM can be towed, not only his.",
+      "cs": "Spoiler: zakázky s bankomaty od Yasmaniho jsou úkolem 3. kapitoly v Little Cuba, po klenotnických zakázkách a misi Credit Check. Odtáhnout lze jakýkoli venkovní bankomat, nejen jeho."
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Get a vehicle with a towing hook or winch: a tow truck, a truck with a customised rear bumper, or Yasmani's '86 Rancher behind his shop.",
+       "cs": "Sežeňte vozidlo s tažným hákem nebo navijákem: odtahovku, náklaďák s upraveným zadním nárazníkem, nebo Yasmaniho '86 Rancher za jeho obchodem."
+      },
+      {
+       "en": "Reverse slowly into the ATM so the hook attaches.",
+       "cs": "Pomalu couvejte k bankomatu, aby se hák zachytil."
+      },
+      {
+       "en": "Drive forward hard until it tears out of the wall and drag it until the cash trays break loose.",
+       "cs": "Prudce vyjeďte vpřed, dokud se nevytrhne ze zdi, a vlečte ho, dokud se přihrádky s hotovostí neuvolní."
+      },
+      {
+       "en": "Unhook it (follow the on-screen prompt) and open it: shoot or melee it, or stick a bomb on it for a faster result.",
+       "cs": "Odpojte ho (podle nápovědy na obrazovce) a otevřete: střelte do něj, udeřte ho, nebo na něj nalepte nálož pro rychlejší výsledek."
+      },
+      {
+       "en": "Collect the Marked Bills. Each ATM has four cash trays shown as $ on the minimap.",
+       "cs": "Seberte Marked Bills. Každý bankomat má čtyři přihrádky zobrazené jako $ na minimapě."
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "BuckMe > ATM Finder locates ATMs; about 127 exist across Leonida, 88 of them around Vice City.",
+       "cs": "BuckMe > ATM Finder najde bankomaty; v Leonidě jich je asi 127, z toho 88 kolem Vice City."
+      },
+      {
+       "en": "Yasmani's three tips (Megamart, Casino, Xero Gas) pay about $30,000 to $40,000 in total, but the ATMs are only full for one in-game day.",
+       "cs": "Tři tipy od Yasmaniho (Megamart, Casino, Xero Gas) vynesou celkem zhruba $30,000 až $40,000, bankomaty ale jsou plné jen jeden herní den."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Marked bills need laundering at a fence and the Dye Pack Jammer. Controls were not named in the sources; trust the on-screen prompts.",
+      "cs": "Označené bankovky je nutné vyprat u překupníka a potřebujete Dye Pack Jammer. Ovládání zdroje nejmenují; věřte nápovědám na obrazovce."
+     }
+    }
+   ],
+   "related": [
+    "how-launder-marked-bills-gta-6",
+    "how-rob-a-store-step-by-step-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "PowerPyx: Yasmani's ATM jobs walkthrough",
+     "url": "https://www.powerpyx.com/gta-6-yasmanis-atm-jobs-walkthrough/"
+    },
+    {
+     "title": "Beebom: all GTA 6 towable ATM locations",
+     "url": "https://beebom.com/gta-6-towable-atms/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-fence-stolen-loot-gta-6",
+   "chapter": "penize",
+   "kind": "howto",
+   "title": {
+    "en": "How to fence stolen loot in GTA 6: who buys what and where",
+    "cs": "Jak v GTA 6 prodat ukradenou kořist: kdo co kupuje a kde"
+   },
+   "summary": {
+    "en": "Loot is worthless until a fence buys it. Clear your stars first, then match goods to the right buyer.",
+    "cs": "Kořist je bezcenná, dokud ji překupník nevykoupí. Nejdřív se zbavte hvězd, pak přiřaďte zboží ke správnému kupci."
+   },
+   "tags": [
+    "fence",
+    "loot",
+    "stash-bag",
+    "narcotics",
+    "jewelry",
+    "brian",
+    "yasmani"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Rob something. The loot goes into your stash bag with no cash value.",
+       "cs": "Něco vyloupte. Kořist jde do tašky bez peněžní hodnoty."
+      },
+      {
+       "en": "Lose your wanted level.",
+       "cs": "Zbavte se hledanosti."
+      },
+      {
+       "en": "Compare buyers on the map and drive to the best one.",
+       "cs": "Porovnejte kupce na mapě a jeďte k nejlepšímu."
+      },
+      {
+       "en": "Hand over the bag and take the cash.",
+       "cs": "Předejte tašku a vezměte peníze."
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Fence",
+       "cs": "Překupník"
+      },
+      {
+       "en": "Location",
+       "cs": "Místo"
+      },
+      {
+       "en": "Takes",
+       "cs": "Bere"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Brian (Ch. 1 only)",
+        "cs": "Brian (jen 1. kap.)"
+       },
+       {
+        "en": "South of Key Lento",
+        "cs": "Jižně od Key Lento"
+       },
+       {
+        "en": "Early loot, lowest rates",
+        "cs": "Raná kořist, nejnižší sazby"
+       }
+      ],
+      [
+       {
+        "en": "Donnie (Ch. 1 only)",
+        "cs": "Donnie (jen 1. kap.)"
+       },
+       {
+        "en": "South of Key Lento",
+        "cs": "Jižně od Key Lento"
+       },
+       {
+        "en": "Narcotics, low rates",
+        "cs": "Drogy, nízké sazby"
+       }
+      ],
+      [
+       {
+        "en": "Dunk (Ch. 2+)",
+        "cs": "Dunk (od 2. kap.)"
+       },
+       {
+        "en": "Port Gellhorn",
+        "cs": "Port Gellhorn"
+       },
+       {
+        "en": "Narcotics and jewelry",
+        "cs": "Drogy a šperky"
+       }
+      ],
+      [
+       {
+        "en": "Tyrone (Ch. 3+)",
+        "cs": "Tyrone (od 3. kap.)"
+       },
+       {
+        "en": "La Perle, Vice City",
+        "cs": "La Perle, Vice City"
+       },
+       {
+        "en": "Best for narcotics",
+        "cs": "Nejlepší na drogy"
+       }
+      ],
+      [
+       {
+        "en": "Yasmani (Ch. 3+)",
+        "cs": "Yasmani (od 3. kap.)"
+       },
+       {
+        "en": "Little Cuba, Vice City",
+        "cs": "Little Cuba, Vice City"
+       },
+       {
+        "en": "Jewelry and marked bills",
+        "cs": "Šperky a označené bankovky"
+       }
+      ],
+      [
+       {
+        "en": "Moses (Ch. 2+)",
+        "cs": "Moses (od 2. kap.)"
+       },
+       {
+        "en": "Port Gellhorn",
+        "cs": "Port Gellhorn"
+       },
+       {
+        "en": "Cars without trackers",
+        "cs": "Auta bez trackeru"
+       }
+      ],
+      [
+       {
+        "en": "Randy (Ch. 3+)",
+        "cs": "Randy (od 3. kap.)"
+       },
+       {
+        "en": "Balsero, Vice City",
+        "cs": "Balsero, Vice City"
+       },
+       {
+        "en": "High-end cars with Advanced Trackers",
+        "cs": "Špičková auta s Advanced Trackerem"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "After Yasmani's two Payday Loan jobs you can leave goods in a garage for a fence to collect, for an extra fee.",
+       "cs": "Po dvou zakázkách s Payday Loans od Yasmaniho můžete nechat zboží v garáži, aby si ho překupník vyzvedl, za příplatek."
+      },
+      {
+       "en": "You can send a bag to your partner to sell while you keep playing.",
+       "cs": "Tašku můžete poslat partnerovi, aby ji prodal, zatímco hrajete dál."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "If you die carrying loot bags in a car, you lose them and everything inside.",
+      "cs": "Pokud zemřete v autě s taškami s kořistí, přijdete o ně i o veškerý obsah."
+     }
+    }
+   ],
+   "related": [
+    "how-launder-marked-bills-gta-6",
+    "how-rob-a-store-step-by-step-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer: how to fence stolen goods in GTA 6",
+     "url": "https://www.keengamer.com/articles/guides/how-to-fence-stolen-goods-in-gta-6-all-fence-locations-and-marked-bills/"
+    },
+    {
+     "title": "Metaforge: GTA 6 robberies & heists guide",
+     "url": "https://metaforge.app/gta-6/gta-6-robberies-heists-guide"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-launder-marked-bills-gta-6",
+   "chapter": "penize",
+   "kind": "howto",
+   "title": {
+    "en": "How to launder marked bills in GTA 6: Dye Pack Jammer and the best fence",
+    "cs": "Jak v GTA 6 vyprat označené bankovky: Dye Pack Jammer a nejlepší překupník"
+   },
+   "summary": {
+    "en": "Bills from banks, pawnshops and ATMs carry dye packs. Get the jammer in Chapter 3, then sell to Yasmani.",
+    "cs": "Bankovky z bank, zastaváren a bankomatů mají barvicí patrony. Získejte jammer ve 3. kapitole a prodávejte Yasmanimu."
+   },
+   "tags": [
+    "marked-bills",
+    "dye-pack-jammer",
+    "fence",
+    "yasmani",
+    "laundering",
+    "trophy"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Play the Chapter 3 mission Credit Check to get the Dye Pack Jammer.",
+       "cs": "Odehrajte misi Credit Check ve 3. kapitole a získáte Dye Pack Jammer."
+      },
+      {
+       "en": "Rob marked-bill sources: Payday Loans, small banks, large bank vaults and towed ATMs.",
+       "cs": "Vykrádejte zdroje označených bankovek: Payday Loans, malé banky, velké bankovní trezory a vytržené bankomaty."
+      },
+      {
+       "en": "Shake the cops, then bring the bills to a fence. Yasmani in Little Cuba pays the best rate.",
+       "cs": "Setřeste policii a odvezte bankovky překupníkovi. Yasmani v Little Cuba platí nejlépe."
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "A large vault job can pay up to $205,000 in marked bills.",
+       "cs": "Velká loupež trezoru může vynést až $205,000 v označených bankovkách."
+      },
+      {
+       "en": "The Bronze trophy Dime on the Dollar asks for $250,000 in laundered marked bills.",
+       "cs": "Bronzová trofej Dime on the Dollar vyžaduje vyprání označených bankovek za $250,000."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Without the jammer, fences will not take marked bills. Do not spend them.",
+      "cs": "Bez jammeru překupníci označené bankovky nevezmou. Neutrácejte je."
+     }
+    }
+   ],
+   "related": [
+    "how-fence-stolen-loot-gta-6",
+    "how-rob-an-atm-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer: how to fence stolen goods in GTA 6",
+     "url": "https://www.keengamer.com/articles/guides/how-to-fence-stolen-goods-in-gta-6-all-fence-locations-and-marked-bills/"
+    },
+    {
+     "title": "Metaforge: GTA 6 robberies & heists guide",
+     "url": "https://metaforge.app/gta-6/gta-6-robberies-heists-guide"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-deposit-and-withdraw-cash-buckme-gta-6",
+   "chapter": "penize",
+   "kind": "howto",
+   "title": {
+    "en": "How to deposit and withdraw cash with BuckMe in GTA 6",
+    "cs": "Jak v GTA 6 vkládat a vybírat hotovost přes BuckMe"
+   },
+   "summary": {
+    "en": "Use any ATM. Deposits protect cash from death and busts; purchases over $1,000 run through the app anyway.",
+    "cs": "Použijte libovolný bankomat. Vklad chrání hotovost před smrtí a zatčením; nákupy nad $1,000 stejně jdou přes aplikaci."
+   },
+   "tags": [
+    "buckme",
+    "atm",
+    "bank",
+    "deposit",
+    "family-savings",
+    "checking"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Open BuckMe on your phone and choose ATM Finder to set a waypoint to the nearest ATM (one is near Jason's house).",
+       "cs": "Otevřete BuckMe v telefonu a zvolte ATM Finder, který nastaví cíl k nejbližšímu bankomatu (jeden je u Jasonova domu)."
+      },
+      {
+       "en": "At the ATM deposit pocket cash into checking or savings.",
+       "cs": "U bankomatu vložte hotovost do checkingu nebo spoření."
+      },
+      {
+       "en": "To withdraw, use any ATM and take from checking.",
+       "cs": "Pro výběr použijte libovolný bankomat a vezměte z checkingu."
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Pocket cash buys only up to $999; larger purchases are paid through BuckMe.",
+       "cs": "Hotovostí zaplatíte jen do $999; větší nákupy jdou přes BuckMe."
+      },
+      {
+       "en": "Family Savings deposits can never be withdrawn, but they cannot be lost either. Savings goals raise your checking limit and unlock discounts.",
+       "cs": "Vklady do Family Savings nelze vybrat, ale ani přijít o ně. Spořicí cíle zvyšují limit checkingu a odemykají slevy."
+      },
+      {
+       "en": "When checking is full, incoming payments are held until you spend or move money to Family Savings.",
+       "cs": "Když je checking plný, příchozí platby čekají, dokud neutratíte nebo nepřesunete peníze do Family Savings."
+      },
+      {
+       "en": "Dying costs you all pocket cash and a smaller part of your checking balance.",
+       "cs": "Smrt vás stojí veškerou hotovost u sebe a menší část zůstatku v checkingu."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Carrying $0 forces purchases through the app and protects you from losing a wad of cash. The optional Chapter 1 mission Deposit Cash Into BuckMe has no map marker; open the map and the storybook icon.",
+      "cs": "Nulová hotovost u sebe nutí platit přes aplikaci a chrání před ztrátou balíku peněz. Volitelná mise Deposit Cash Into BuckMe v 1. kapitole nemá značku; otevřete mapu a ikonu knihy."
+     }
+    }
+   ],
+   "related": [
+    "how-rob-a-store-step-by-step-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "PowerPyx: Deposit Cash Into BuckMe walkthrough",
+     "url": "https://www.powerpyx.com/?p=369739"
+    },
+    {
+     "title": "PowerPyx: GTA 6 beginner tips",
+     "url": "https://www.powerpyx.com/?p=370491"
+    },
+    {
+     "title": "GTABase: GTA 6 will let you rob almost any store",
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-will-let-you-rob-almost-any-store"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-check-stats-and-completion-gta-6",
+   "chapter": "zaciname",
+   "kind": "howto",
+   "title": {
+    "en": "How to check stats and your 100% completion progress in GTA 6",
+    "cs": "Jak v GTA 6 zkontrolovat statistiky a postup ke 100 %"
+   },
+   "summary": {
+    "en": "Everything lives under Progress in the pause menu. The 100% Completion list unlocks only after the story.",
+    "cs": "Všechno najdete v Progress v pauzovacím menu. Seznam 100% Completion se odemkne až po příběhu."
+   },
+   "tags": [
+    "stats",
+    "completion",
+    "100-percent",
+    "progress-menu",
+    "checklist"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "100% checklist: Progress > Stats > 100% Completion (after finishing the story).",
+       "cs": "100% seznam: Progress > Stats > 100% Completion (po dohrání příběhu)."
+      },
+      {
+       "en": "Collections: Progress > Collections (Collectible Cards, Exploration, Discovered Styles, WAiNK Locations, Kenton's Treasures).",
+       "cs": "Sbírky: Progress > Collections (Collectible Cards, Exploration, Discovered Styles, WAiNK Locations, Kenton's Treasures)."
+      },
+      {
+       "en": "Vehicles, Weapons, Animals: Progress > Vehicles, Weapons, Animals.",
+       "cs": "Vozidla, zbraně, zvířata: Progress > Vehicles, Weapons, Animals."
+      },
+      {
+       "en": "Activities: Progress > Activities (Racing, Shooting Ranges, Games, Sports, Basketball, Drone races, Stunts).",
+       "cs": "Aktivity: Progress > Activities (Racing, Shooting Ranges, Games, Sports, Basketball, Drone races, Stunts)."
+      },
+      {
+       "en": "Challenges: Progress > Challenges.",
+       "cs": "Výzvy: Progress > Challenges."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Track on the map",
+      "cs": "Sledování na mapě"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Money-bag filter shows robberies: Bank Jobs, Payday Loans, Stick Ups.",
+       "cs": "Filtr s pytlem peněz ukazuje loupeže: Bank Jobs, Payday Loans, Stick Ups."
+      },
+      {
+       "en": "Hovering a map icon shows what you have finished there, such as the cash drawer and safe at a bank.",
+       "cs": "Najetím na ikonu na mapě uvidíte, co jste tam dokončili, třeba kasu a trezor v bance."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Check the list during the story rather than at the end, so you do not miss limited-time content.",
+      "cs": "Seznam kontrolujte během příběhu, ne až na konci, ať vám neuniknou časově omezené věci."
+     }
+    }
+   ],
+   "related": [
+    "how-restart-or-skip-a-mission-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "PowerPyx: GTA 6 100% completion checklist",
+     "url": "https://www.powerpyx.com/?p=374397"
+    },
+    {
+     "title": "GTABase: GTA 6 100% completion guide",
+     "url": "https://gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-restart-or-skip-a-mission-gta-6",
+   "chapter": "zaciname",
+   "kind": "howto",
+   "title": {
+    "en": "How to retry, restart or quit a mission in GTA 6 (and skip a checkpoint)",
+    "cs": "Jak v GTA 6 zopakovat, restartovat nebo opustit misi (a přeskočit checkpoint)"
+   },
+   "summary": {
+    "en": "The Wasted / Failed screen offers Retry, Skip Checkpoint or Restart Mission. You cannot skip an entire mission.",
+    "cs": "Obrazovka Wasted / Failed nabízí Retry, Skip Checkpoint nebo Restart Mission. Celou misi přeskočit nelze."
+   },
+   "tags": [
+    "mission",
+    "retry",
+    "restart",
+    "checkpoint",
+    "skip",
+    "quit"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Action",
+       "cs": "Akce"
+      },
+      {
+       "en": "How",
+       "cs": "Jak"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Retry Checkpoint",
+        "cs": "Retry Checkpoint"
+       },
+       {
+        "en": "Pause > mission panel > Retry Checkpoint; on the fail screen Cross / A",
+        "cs": "Pauza > panel mise > Retry Checkpoint; na obrazovce selhání Cross / A"
+       }
+      ],
+      [
+       {
+        "en": "Skip Checkpoint",
+        "cs": "Skip Checkpoint"
+       },
+       {
+        "en": "Only on the fail screen after you fail an objective: Square / X",
+        "cs": "Jen na obrazovce selhání po neúspěšném cíli: Square / X"
+       }
+      ],
+      [
+       {
+        "en": "Restart Mission",
+        "cs": "Restart Mission"
+       },
+       {
+        "en": "Pause > mission panel > Restart Mission, or on the fail screen Triangle / Y",
+        "cs": "Pauza > panel mise > Restart Mission, nebo na obrazovce selhání Triangle / Y"
+       }
+      ],
+      [
+       {
+        "en": "Quit Mission",
+        "cs": "Quit Mission"
+       },
+       {
+        "en": "Pause > mission panel > Quit Mission; you return to free roam and can restart later",
+        "cs": "Pauza > panel mise > Quit Mission; vrátíte se do volného světa a můžete začít znovu"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Skipping may not clear the whole difficult encounter, so you may fail and skip again. There is no mission replay after completion.",
+      "cs": "Přeskočení nemusí vyřešit celou obtížnou pasáž, takže můžete selhat a přeskakovat znovu. Dokončené mise se opakovat nedají."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Pause menu is Options on PS5 and Menu on Xbox. Save manually before missions when the game allows it.",
+      "cs": "Pauza je Options na PS5 a Menu na Xbox. Před misemi, kdy to hra dovolí, ukládejte ručně."
+     }
+    }
+   ],
+   "related": [
+    "how-change-difficulty-and-aim-assist-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "Beebom: how to cancel or restart a mission in GTA 6",
+     "url": "https://beebom.com/gta-6-cancel-or-restart-mission/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-change-difficulty-and-aim-assist-gta-6",
+   "chapter": "zbrane",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 has no difficulty setting: use Accessible Combat, Aim Assist and Reduced Vehicle Damage",
+    "cs": "GTA 6 nemá obtížnost: využijte Accessible Combat, Aim Assist a Reduced Vehicle Damage"
+   },
+   "summary": {
+    "en": "Settings > Gameplay holds the assists that make fights and driving easier. They can be switched on and off at any time.",
+    "cs": "V Settings > Gameplay jsou pomůcky, které usnadňují boje i řízení. Lze je kdykoli zapnout a vypnout."
+   },
+   "tags": [
+    "difficulty",
+    "aim-assist",
+    "accessible-combat",
+    "settings",
+    "lock-on",
+    "vehicle-damage"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "2 min",
+    "cs": "2 min"
+   },
+   "body": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Open Settings and use the bumpers to reach the Gameplay tab.",
+       "cs": "Otevřete Settings a bumpery přejděte na záložku Gameplay."
+      },
+      {
+       "en": "Turn on Accessible Combat: enemies deal less damage and take far less to kill. The game warns it greatly changes the experience.",
+       "cs": "Zapněte Accessible Combat: nepřátelé dávají menší zranění a snesou mnohem méně. Hra varuje, že to výrazně změní zážitek."
+      },
+      {
+       "en": "Turn on Reduced Vehicle Damage to make cars harder to disable.",
+       "cs": "Zapněte Reduced Vehicle Damage, aby se auta hůř vyřazovala."
+      },
+      {
+       "en": "Under Combat set Targeting (Lock-On, Partial or Free Aim), Aim Assist Strength (0-4, default 4), Shooting Assist and Drive-By Assist.",
+       "cs": "V Combat nastavte Targeting (Lock-On, Partial nebo Free Aim), Aim Assist Strength (0-4, výchozí 4), Shooting Assist a Drive-By Assist."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Auto Drive can be switched from Restricted to Unrestricted in the accessibility options, and Simplified Mini Games are Off by default.",
+      "cs": "Auto Drive lze v přístupnosti přepnout z Restricted na Unrestricted a Simplified Mini Games jsou ve výchozím stavu vypnuté."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Guides advise using the big assists for tough missions or clean-up runs, since they shift the balance heavily.",
+      "cs": "Příručky radí používat velké pomůcky na těžké mise nebo dočišťování, protože výrazně mění vyváženost. Zda ovlivňují trofeje, zdroje neuvádějí."
+     }
+    }
+   ],
+   "related": [
+    "how-use-cover-and-counter-in-gta-6",
+    "gta-6-control-schemes-default-classic-left-handed"
+   ],
+   "sources": [
+    {
+     "title": "VGC: GTA 6 easy mode and difficulty options",
+     "url": "https://www.videogameschronicle.com/guide/gta-6-easy-mode-does-gta-6-have-difficulty-options/"
+    },
+    {
+     "title": "Playday: all in-game options in GTA 6",
+     "url": "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "how-change-subtitles-and-language-gta-6",
+   "chapter": "technika",
+   "kind": "howto",
+   "title": {
+    "en": "How to turn on subtitles and change language in GTA 6 (no Czech)",
+    "cs": "Jak v GTA 6 zapnout titulky a změnit jazyk (bez češtiny)"
+   },
+   "summary": {
+    "en": "Subtitles live under Settings > UI. Thirteen languages, English is the only voiceover, and Czech is not supported.",
+    "cs": "Titulky jsou v Settings > UI. Třináct jazyků, mluvené slovo jen anglicky a čeština není podporována."
+   },
+   "tags": [
+    "subtitles",
+    "language",
+    "czech",
+    "captions",
+    "settings",
+    "localization"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "1 min",
+    "cs": "1 min"
+   },
+   "body": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Pause > Settings > UI > Subtitles & Captions.",
+       "cs": "Pauza > Settings > UI > Subtitles & Captions."
+      },
+      {
+       "en": "Subtitles: Off, Mission Only or On. Closed Captions: Off, Non-Speech, Environment or On.",
+       "cs": "Titulky: Off, Mission Only nebo On. Closed Captions: Off, Non-Speech, Environment nebo On."
+      },
+      {
+       "en": "Adjust Size (Small, Medium, Large), Speaker Names and Background (Off, Transparent, Solid).",
+       "cs": "Upravte Size (Small, Medium, Large), Speaker Names a Background (Off, Transparent, Solid)."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Supported languages",
+      "cs": "Podporované jazyky"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Reported list: English, French, Italian, German, Russian, Japanese, Polish, Korean, Simplified and Traditional Chinese, Spanish (Spain), Spanish (Mexico) and Portuguese (Brazil). English (US) is the only voice language; the others get subtitles and menus. On PS5 some regional listings omit Japanese.",
+      "cs": "Uváděný seznam: angličtina, francouzština, italština, němčina, ruština, japonština, polština, korejština, zjednodušená a tradiční čínština, španělština (Španělsko), španělština (Mexiko) a portugalština (Brazílie). Hlas je jen v angličtině (US); ostatní mají titulky a nabídky. Na PS5 některé regionální nabídky japonštinu vynechávají."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Czech is not among the supported languages, and no additional languages had been announced as of late October 2026. Polish is the closest option for many Czech players; otherwise play in English with subtitles on.",
+      "cs": "Čeština mezi podporovanými jazyky není a k poslednímu říjnu 2026 nebyly oznámeny další jazyky. Pro řadu českých hráčů je nejbližší polština; jinak hrajte anglicky se zapnutými titulky."
+     }
+    }
+   ],
+   "related": [
+    "how-change-difficulty-and-aim-assist-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "GamerMarkt: GTA 6 confirmed with 13 languages",
+     "url": "https://www.gamermarkt.com/blog/?p=6402"
+    },
+    {
+     "title": "GTABoom: GTA 6 is getting 13 languages at launch",
+     "url": "https://www.gtaboom.com/gta-6-is-getting-13-languages-at-launch-5ced"
+    },
+    {
+     "title": "Playday: all in-game options in GTA 6",
+     "url": "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/"
+    }
+   ],
+   "updated": "2026-11-28"
+  }
+ ]
+}

@@ -1,0 +1,445 @@
+{
+  "updated": "2026-11-28",
+  "sources": [
+    {
+      "title": "PlayDay – GTA 6 hunting guide",
+      "url": "https://playday.one/2026/11/18/gta-6-hunting-guide-animals-locations/"
+    },
+    {
+      "title": "GamesRadar – GTA 6 animals",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-animals/"
+    },
+    {
+      "title": "Game Informer – Over 170 animal species",
+      "url": "https://gameinformer.com/exclusive/2026/09/29/exclusive-grand-theft-auto-vi-includes-over-170-animal-species"
+    },
+    {
+      "title": "Beebom – GTA 6 animals",
+      "url": "https://beebom.com/gta-6-animals/"
+    }
+  ],
+  "items": [
+    {
+      "id": "american-alligator",
+      "name": "American Alligator",
+      "habitat": {
+        "en": "Wetland",
+        "cs": "Mokřady"
+      },
+      "note": {
+        "en": "The swamp's signature predator and a dangerous huntable. Best engaged from range with a heavy rifle.",
+        "cs": "Typický predátor bažin a nebezpečná lovná zvěř. Nejlépe z dálky těžkou puškou."
+      },
+      "status": "confirmed",
+      "sources": [
+        "https://playday.one/2026/11/18/gta-6-hunting-guide-animals-locations/",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-animals/",
+        "https://gameinformer.com/exclusive/2026/09/29/exclusive-grand-theft-auto-vi-includes-over-170-animal-species"
+      ]
+    },
+    {
+      "id": "american-crocodile",
+      "name": "American Crocodile",
+      "habitat": {
+        "en": "Coastal",
+        "cs": "Pobřeží"
+      },
+      "note": {
+        "en": "A huntable coastal reptile that needs a heavy rifle.",
+        "cs": "Lovný pobřežní plaz, na kterého je třeba těžká puška."
+      },
+      "status": "reported",
+      "sources": [
+        "https://playday.one/2026/11/18/gta-6-hunting-guide-animals-locations/"
+      ]
+    },
+    {
+      "id": "american-black-bear",
+      "name": "American Black Bear",
+      "habitat": {
+        "en": "Forest, wetland",
+        "cs": "Les, mokřady"
+      },
+      "note": {
+        "en": "A big, dangerous huntable animal that is better hit from a distance.",
+        "cs": "Velké a nebezpečné lovné zvíře, vhodné zasáhnout z odstupu."
+      },
+      "status": "confirmed",
+      "sources": [
+        "https://playday.one/2026/11/18/gta-6-hunting-guide-animals-locations/",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-animals/"
+      ]
+    },
+    {
+      "id": "cougar",
+      "name": "Cougar (Florida panther)",
+      "habitat": {
+        "en": "Northern wilderness",
+        "cs": "Severní divočina"
+      },
+      "note": {
+        "en": "Seen in the game's list and said to prowl the Mount Kalaga wilds. Exact spawn spots are not documented.",
+        "cs": "Je v herním seznamu a údajně se potuluje v divočině kolem Mount Kalaga. Přesná místa výskytu nejsou zdokumentována."
+      },
+      "status": "reported",
+      "sources": [
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-animals/",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-locations",
+        "https://beebom.com/gta-6-animals/"
+      ]
+    },
+    {
+      "id": "wild-boar",
+      "name": "Wild Boar",
+      "habitat": {
+        "en": "Forest, Westland",
+        "cs": "Les, Westland"
+      },
+      "note": {
+        "en": "A huntable, dangerous animal. It is too large to carry, so you photograph it for Bret.",
+        "cs": "Lovná, nebezpečná zvěř. Je příliš velká na odnesení, proto ji pro Breta vyfotíte."
+      },
+      "status": "confirmed",
+      "sources": [
+        "https://playday.one/2026/11/18/gta-6-hunting-guide-animals-locations/",
+        "https://beebom.com/gta-6-animals/",
+        "https://www.powerpyx.com/?p=370569"
+      ]
+    },
+    {
+      "id": "whitetail-deer",
+      "name": "Whitetail Deer",
+      "habitat": {
+        "en": "Wetland",
+        "cs": "Mokřady"
+      },
+      "note": {
+        "en": "A common huntable deer; rain makes animals vanish, so sleep to the next day.",
+        "cs": "Běžný lovný jelen; déšť zvířata odeže, proto přespěte do dalšího dne."
+      },
+      "status": "confirmed",
+      "sources": [
+        "https://playday.one/2026/11/18/gta-6-hunting-guide-animals-locations/",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-animals/",
+        "https://www.powerpyx.com/?p=370569"
+      ]
+    },
+    {
+      "id": "piebald-whitetail-buck",
+      "name": "Piebald Whitetail Buck",
+      "habitat": {
+        "en": "Forest, wetland",
+        "cs": "Les, mokřady"
+      },
+      "note": {
+        "en": "A rare piebald deer variant.",
+        "cs": "Vzácná strakatá varianta jelena."
+      },
+      "status": "reported",
+      "sources": [
+        "https://playday.one/2026/11/18/gta-6-hunting-guide-animals-locations/"
+      ]
+    },
+    {
+      "id": "red-fox",
+      "name": "American Red Fox",
+      "habitat": {
+        "en": "Forest, Westland",
+        "cs": "Les, Westland"
+      },
+      "note": {
+        "en": "A huntable fox; the game suggests a lighter rifle so the pelt survives.",
+        "cs": "Lovná liška; hra doporučuje lehčí pušku, aby se nepoškodila kožešina."
+      },
+      "status": "reported",
+      "sources": [
+        "https://playday.one/2026/11/18/gta-6-hunting-guide-animals-locations/"
+      ]
+    },
+    {
+      "id": "gray-fox",
+      "name": "Gray Fox",
+      "habitat": {
+        "en": "Forest, Westland",
+        "cs": "Les, Westland"
+      },
+      "note": {
+        "en": "A huntable fox, similar to the red fox.",
+        "cs": "Lovná liška podobná té červené."
+      },
+      "status": "reported",
+      "sources": [
+        "https://playday.one/2026/11/18/gta-6-hunting-guide-animals-locations/"
+      ]
+    },
+    {
+      "id": "northern-coyote",
+      "name": "Northern Coyote",
+      "habitat": {
+        "en": "Forest, wetland",
+        "cs": "Les, mokřady"
+      },
+      "note": {
+        "en": "A huntable canine of forests and wetlands.",
+        "cs": "Lovný psovitý predátor lesů a mokřadů."
+      },
+      "status": "reported",
+      "sources": [
+        "https://playday.one/2026/11/18/gta-6-hunting-guide-animals-locations/"
+      ]
+    },
+    {
+      "id": "leonida-bobcat",
+      "name": "Leonida Bobcat",
+      "habitat": {
+        "en": "Forest, wetland",
+        "cs": "Les, mokřady"
+      },
+      "note": {
+        "en": "A huntable wild cat.",
+        "cs": "Lovná divoká kočka."
+      },
+      "status": "confirmed",
+      "sources": [
+        "https://playday.one/2026/11/18/gta-6-hunting-guide-animals-locations/",
+        "https://beebom.com/gta-6-animals/"
+      ]
+    },
+    {
+      "id": "white-river-otter",
+      "name": "White River Otter",
+      "habitat": {
+        "en": "Wetland",
+        "cs": "Mokřady"
+      },
+      "note": {
+        "en": "An uncommon white-furred otter.",
+        "cs": "Neobvyklá vydra s bílou srstí."
+      },
+      "status": "reported",
+      "sources": [
+        "https://playday.one/2026/11/18/gta-6-hunting-guide-animals-locations/"
+      ]
+    },
+    {
+      "id": "nutria",
+      "name": "Nutria",
+      "habitat": {
+        "en": "Wetland",
+        "cs": "Mokřady"
+      },
+      "note": {
+        "en": "A small wetland rodent, huntable with a light rifle.",
+        "cs": "Malý hlodavec mokřadů, lovný lehkou puškou."
+      },
+      "status": "reported",
+      "sources": [
+        "https://playday.one/2026/11/18/gta-6-hunting-guide-animals-locations/"
+      ]
+    },
+    {
+      "id": "nine-banded-armadillo",
+      "name": "Nine-Banded Armadillo",
+      "habitat": {
+        "en": "Forest",
+        "cs": "Les"
+      },
+      "note": {
+        "en": "A small forest animal listed among huntable species.",
+        "cs": "Malé lesní zvíře, které patří mezi lovné druhy."
+      },
+      "status": "confirmed",
+      "sources": [
+        "https://playday.one/2026/11/18/gta-6-hunting-guide-animals-locations/",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-animals/",
+        "https://beebom.com/gta-6-animals/"
+      ]
+    },
+    {
+      "id": "leonida-wild-turkey",
+      "name": "Leonida Wild Turkey",
+      "habitat": {
+        "en": "Forest, wetland",
+        "cs": "Les, mokřady"
+      },
+      "note": {
+        "en": "A huntable bird; a rare white variant, the Wild White Tom, also exists.",
+        "cs": "Lovný pták; existuje i vzácná bílá varianta Wild White Tom."
+      },
+      "status": "reported",
+      "sources": [
+        "https://playday.one/2026/11/18/gta-6-hunting-guide-animals-locations/"
+      ]
+    },
+    {
+      "id": "mottled-duck",
+      "name": "Mottled Duck",
+      "habitat": {
+        "en": "Wetland",
+        "cs": "Mokřady"
+      },
+      "note": {
+        "en": "A wetland duck; a rare Mosaic variant turns up near fresh water.",
+        "cs": "Kachna mokřadů; u sladké vody se občas objeví vzácná varianta Mosaic."
+      },
+      "status": "reported",
+      "sources": [
+        "https://playday.one/2026/11/18/gta-6-hunting-guide-animals-locations/",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-animals/"
+      ]
+    },
+    {
+      "id": "eastern-diamondback-rattlesnake",
+      "name": "Eastern Diamondback Rattlesnake",
+      "habitat": {
+        "en": "Coastal, forest",
+        "cs": "Pobřeží, les"
+      },
+      "note": {
+        "en": "A venomous huntable snake.",
+        "cs": "Jedovatý lovný had."
+      },
+      "status": "reported",
+      "sources": [
+        "https://playday.one/2026/11/18/gta-6-hunting-guide-animals-locations/"
+      ]
+    },
+    {
+      "id": "leonida-cottonmouth",
+      "name": "Leonida Cottonmouth",
+      "habitat": {
+        "en": "Coastal, Westland",
+        "cs": "Pobřeží, Westland"
+      },
+      "note": {
+        "en": "A venomous water snake in the huntable list.",
+        "cs": "Jedovatý vodní had v seznamu lovné zvěře."
+      },
+      "status": "reported",
+      "sources": [
+        "https://playday.one/2026/11/18/gta-6-hunting-guide-animals-locations/"
+      ]
+    },
+    {
+      "id": "green-iguana",
+      "name": "Green Iguana",
+      "habitat": {
+        "en": "Coastal, urban, Westland",
+        "cs": "Pobřeží, města, Westland"
+      },
+      "note": {
+        "en": "One of the invasive species Rockstar named. A rare electric-blue axanthic variant also appears in warmer southern areas.",
+        "cs": "Jeden z invazních druhů, které Rockstar zmínil. V teplejších jižních oblastech se objevuje i vzácná modrá varianta."
+      },
+      "status": "confirmed",
+      "sources": [
+        "https://gameinformer.com/exclusive/2026/09/29/exclusive-grand-theft-auto-vi-includes-over-170-animal-species",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-animals/",
+        "https://playday.one/2026/11/18/gta-6-hunting-guide-animals-locations/"
+      ]
+    },
+    {
+      "id": "cane-toad",
+      "name": "Cane Toad",
+      "habitat": {
+        "en": "Coastal, Westland",
+        "cs": "Pobřeží, Westland"
+      },
+      "note": {
+        "en": "An invasive toad named by Rockstar.",
+        "cs": "Invazní ropucha, kterou Rockstar zmiňuje."
+      },
+      "status": "confirmed",
+      "sources": [
+        "https://gameinformer.com/exclusive/2026/09/29/exclusive-grand-theft-auto-vi-includes-over-170-animal-species",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-animals/",
+        "https://playday.one/2026/11/18/gta-6-hunting-guide-animals-locations/"
+      ]
+    },
+    {
+      "id": "nile-monitor",
+      "name": "Nile Monitor",
+      "habitat": {
+        "en": "Wetland",
+        "cs": "Mokřady"
+      },
+      "note": {
+        "en": "A monitor lizard of the wetlands in the huntable list.",
+        "cs": "Varan nilský z mokřadů v seznamu lovné zvěře."
+      },
+      "status": "reported",
+      "sources": [
+        "https://playday.one/2026/11/18/gta-6-hunting-guide-animals-locations/"
+      ]
+    },
+    {
+      "id": "rhesus-macaque",
+      "name": "Rhesus Macaque",
+      "habitat": {
+        "en": "Not documented",
+        "cs": "Není zdokumentováno"
+      },
+      "note": {
+        "en": "Rockstar names rhesus macaques as invasive species in Leonida. Where they live is not specified.",
+        "cs": "Rockstar uvádí makaky rézus jako invazní druh v Leonidě. Kde žijí, zdroje neuvádějí."
+      },
+      "status": "confirmed",
+      "sources": [
+        "https://gameinformer.com/exclusive/2026/09/29/exclusive-grand-theft-auto-vi-includes-over-170-animal-species",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-animals/"
+      ]
+    },
+    {
+      "id": "manatee",
+      "name": "Manatee",
+      "habitat": {
+        "en": "Coastal waters, rivers",
+        "cs": "Pobřežní vody, řeky"
+      },
+      "note": {
+        "en": "A native Florida species Rockstar highlights.",
+        "cs": "Domácí floridský druh, který Rockstar vyzdvihuje."
+      },
+      "status": "confirmed",
+      "sources": [
+        "https://gameinformer.com/exclusive/2026/09/29/exclusive-grand-theft-auto-vi-includes-over-170-animal-species",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-animals/"
+      ]
+    },
+    {
+      "id": "flamingo",
+      "name": "Flamingo",
+      "habitat": {
+        "en": "Wetlands, coast",
+        "cs": "Mokřady, pobřeží"
+      },
+      "note": {
+        "en": "A native bird. Garden flamingos with hidden cocaine are a separate collectible.",
+        "cs": "Domácí pták. Zahradní plameňáci se skrytým kokainem jsou samostatný sběratelský předmět."
+      },
+      "status": "confirmed",
+      "sources": [
+        "https://gameinformer.com/exclusive/2026/09/29/exclusive-grand-theft-auto-vi-includes-over-170-animal-species",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-animals/",
+        "https://www.powerpyx.com/?p=373486"
+      ]
+    },
+    {
+      "id": "pelican",
+      "name": "Pelican",
+      "habitat": {
+        "en": "Coast",
+        "cs": "Pobřeží"
+      },
+      "note": {
+        "en": "A native seabird named by Rockstar.",
+        "cs": "Domácí mořský pták, kterého Rockstar zmiňuje."
+      },
+      "status": "confirmed",
+      "sources": [
+        "https://gameinformer.com/exclusive/2026/09/29/exclusive-grand-theft-auto-vi-includes-over-170-animal-species",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-animals/"
+      ]
+    }
+  ]
+}

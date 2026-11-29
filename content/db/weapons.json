@@ -1,0 +1,1483 @@
+{
+ "updated": "2026-11-28",
+ "sources": [
+  {
+   "title": "MetaForge – best weapons and prices",
+   "url": "https://metaforge.app/gta-6/best-weapons-gta-6"
+  },
+  {
+   "title": "Playday – all weapons in GTA 6 (stats table)",
+   "url": "https://playday.one/2026/11/18/all-weapons-in-gta-6/"
+  },
+  {
+   "title": "eGamers – launcher and sniper prices (citing PowerPyx)",
+   "url": "https://egamers.io/gta-6-weapons-guide-every-class-launcher-and-sniper-prices-and-which-ammu-nation-stores-sell-them/"
+  },
+  {
+   "title": "Dexerto – GTA 6 weapons wiki",
+   "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+  },
+  {
+   "title": "GTABase – throwables",
+   "url": "https://www.gtabase.com/gta-6/weapons/best-throwables/"
+  },
+  {
+   "title": "GTABase – melee weapons",
+   "url": "https://www.gtabase.com/gta-6/weapons/best-melee-weapons/"
+  }
+ ],
+ "statsNote": {
+  "en": "Damage, Accuracy and Range are the in-game 0–10 ratings for the base weapon with no attachments; the game also shows a Handling rating, which is given in each note because there is no Fire Rate stat in the sources, so fireRate is null. Where two sources disagree by more than a few tenths the value is left null. Magazine sizes come from one stats table. Prices are Ammu-Nation prices where known; many weapons have no verified price yet. Throwables and melee weapons are listed by name only because no stats have been published.",
+  "cs": "Damage, Accuracy a Range jsou hodnocení 0–10 ze hry pro základní zbraň bez doplňků; hra ukazuje i hodnocení Handling, které je uvedené v poznámce u každé zbraně, protože zdroje statistiku Fire Rate nemají, a proto je fireRate null. Pokud se dva zdroje liší o víc než pár desetin, hodnota zůstává null. Velikosti zásobníků jsou z jedné tabulky. Ceny jsou ceny z Ammu-Nation, pokud jsou známé; u řady zbraní zatím ověřená cena chybí. Vrhací zbraně a zbraně na blízko jsou uvedené jen jménem, protože statistiky nejsou zveřejněné."
+ },
+ "items": [
+  {
+   "id": "nipper-38",
+   "name": "Scorpio Nipper .38",
+   "category": "pistol",
+   "damage": 2.8,
+   "fireRate": null,
+   "accuracy": 3.0,
+   "range": 3.0,
+   "magazine": 8,
+   "price": null,
+   "where": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "slot": {
+    "en": "Short weapon (handgun)",
+    "cs": "Krátká zbraň (pistole)"
+   },
+   "note": {
+    "en": "In-game Handling rating: 9.0. Revolver-style light handgun with the best handling of the pistols.",
+    "cs": "Hodnocení Handling ve hře: 9.0. Lehká zbraň s nejlepší ovladatelností mezi pistolemi."
+   },
+   "unique": false,
+   "status": "confirmed",
+   "sources": [
+    "https://metaforge.app/gta-6/best-weapons-gta-6",
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/"
+   ]
+  },
+  {
+   "id": "klose-k17",
+   "name": "Klose K17",
+   "category": "pistol",
+   "damage": 4.0,
+   "fireRate": null,
+   "accuracy": 4.2,
+   "range": 3.8,
+   "magazine": 17,
+   "price": null,
+   "where": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "slot": {
+    "en": "Short weapon (handgun)",
+    "cs": "Krátká zbraň (pistole)"
+   },
+   "note": {
+    "en": "In-game Handling rating: 8.5. Reliable backup pistol, semi-auto.",
+    "cs": "Hodnocení Handling ve hře: 8.5. Spolehlivá záložní pistole, poloautomat."
+   },
+   "unique": false,
+   "status": "confirmed",
+   "sources": [
+    "https://metaforge.app/gta-6/best-weapons-gta-6",
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/"
+   ]
+  },
+  {
+   "id": "girardi-es9",
+   "name": "Girardi ES9",
+   "category": "pistol",
+   "damage": 4.2,
+   "fireRate": null,
+   "accuracy": 5.2,
+   "range": 4.4,
+   "magazine": 15,
+   "price": null,
+   "where": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "slot": {
+    "en": "Short weapon (handgun)",
+    "cs": "Krátká zbraň (pistole)"
+   },
+   "note": {
+    "en": "In-game Handling rating: 8.4. Semi-auto; a good all-round sidearm.",
+    "cs": "Hodnocení Handling ve hře: 8.4. Poloautomat; dobrá univerzální pistole."
+   },
+   "unique": false,
+   "status": "confirmed",
+   "sources": [
+    "https://metaforge.app/gta-6/best-weapons-gta-6",
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/"
+   ]
+  },
+  {
+   "id": "girardi-es18",
+   "name": "Girardi ES18",
+   "category": "pistol",
+   "damage": 4.2,
+   "fireRate": null,
+   "accuracy": 4.4,
+   "range": 4.8,
+   "magazine": 30,
+   "price": null,
+   "where": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "slot": {
+    "en": "Short weapon (handgun)",
+    "cs": "Krátká zbraň (pistole)"
+   },
+   "note": {
+    "en": "In-game Handling rating: 8.2. 3-round burst; single-source stats.",
+    "cs": "Hodnocení Handling ve hře: 8.2. Dávka po třech ranách; hodnoty z jednoho zdroje."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/"
+   ]
+  },
+  {
+   "id": "duke-1922",
+   "name": "Duke 1922",
+   "category": "pistol",
+   "damage": 5.5,
+   "fireRate": null,
+   "accuracy": 4.8,
+   "range": 4.6,
+   "magazine": 8,
+   "price": null,
+   "where": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "slot": {
+    "en": "Short weapon (handgun)",
+    "cs": "Krátká zbraň (pistole)"
+   },
+   "note": {
+    "en": "In-game Handling rating: 8.0. Semi-auto.",
+    "cs": "Hodnocení Handling ve hře: 8.0. Poloautomat."
+   },
+   "unique": false,
+   "status": "confirmed",
+   "sources": [
+    "https://metaforge.app/gta-6/best-weapons-gta-6",
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/"
+   ]
+  },
+  {
+   "id": "kalinga-50",
+   "name": "Fairview Kalinga .50",
+   "category": "pistol",
+   "damage": 7.0,
+   "fireRate": null,
+   "accuracy": null,
+   "range": 5.0,
+   "magazine": 7,
+   "price": null,
+   "where": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "slot": {
+    "en": "Short weapon (handgun)",
+    "cs": "Krátká zbraň (pistole)"
+   },
+   "note": {
+    "en": "In-game Handling rating: 7.8–7.9. Heavy hand cannon; sources differ slightly on Accuracy (4.0 vs 4.3), so it is left blank.",
+    "cs": "Hodnocení Handling ve hře: 7.8–7.9. Těžká pistole; zdroje se v Accuracy mírně liší (4.0 vs 4.3), proto je pole prázdné."
+   },
+   "unique": false,
+   "status": "confirmed",
+   "sources": [
+    "https://metaforge.app/gta-6/best-weapons-gta-6",
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/"
+   ]
+  },
+  {
+   "id": "duke-mustang-357",
+   "name": "Duke Mustang .357",
+   "category": "pistol",
+   "damage": 5.7,
+   "fireRate": null,
+   "accuracy": 4.5,
+   "range": 5.5,
+   "magazine": 6,
+   "price": null,
+   "where": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "slot": {
+    "en": "Short weapon (handgun)",
+    "cs": "Krátká zbraň (pistole)"
+   },
+   "note": {
+    "en": "In-game Handling rating: 8.0. Revolver; single-source stats.",
+    "cs": "Hodnocení Handling ve hře: 8.0. Revolver; hodnoty z jednoho zdroje."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/"
+   ]
+  },
+  {
+   "id": "hawk-little-38",
+   "name": "Hawk & Little .38",
+   "category": "pistol",
+   "damage": 2.5,
+   "fireRate": null,
+   "accuracy": 5.0,
+   "range": 4.5,
+   "magazine": 6,
+   "price": null,
+   "where": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "slot": {
+    "en": "Short weapon (handgun)",
+    "cs": "Krátká zbraň (pistole)"
+   },
+   "note": {
+    "en": "In-game Handling rating: 8.6. Revolver; single-source stats.",
+    "cs": "Hodnocení Handling ve hře: 8.6. Revolver; hodnoty z jednoho zdroje."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/"
+   ]
+  },
+  {
+   "id": "scorpio-akulus",
+   "name": "Scorpio Akulus",
+   "category": "pistol",
+   "damage": 7.0,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "magazine": 6,
+   "price": null,
+   "where": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "slot": {
+    "en": "Short weapon (handgun)",
+    "cs": "Krátká zbraň (pistole)"
+   },
+   "note": {
+    "en": "In-game Handling rating: 6.9–7.6. Revolver; sources disagree on Accuracy and Range, so those are left blank.",
+    "cs": "Hodnocení Handling ve hře: 6.9–7.6. Revolver; zdroje se liší v Accuracy a Range, proto jsou pole prázdná."
+   },
+   "unique": false,
+   "status": "confirmed",
+   "sources": [
+    "https://metaforge.app/gta-6/best-weapons-gta-6",
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/"
+   ]
+  },
+  {
+   "id": "hawk-little-morgan",
+   "name": "Hawk & Little Morgan",
+   "category": "pistol",
+   "damage": 5.7,
+   "fireRate": null,
+   "accuracy": 5.4,
+   "range": 6.0,
+   "magazine": 6,
+   "price": null,
+   "where": {
+    "en": "Reward for owners of the Ultimate Edition.",
+    "cs": "Odměna pro majitele Ultimate Edition."
+   },
+   "slot": {
+    "en": "Short weapon (handgun)",
+    "cs": "Krátká zbraň (pistole)"
+   },
+   "note": {
+    "en": "In-game Handling rating: 7.8. Revolver; single-source stats.",
+    "cs": "Hodnocení Handling ve hře: 7.8. Revolver; hodnoty z jednoho zdroje."
+   },
+   "unique": true,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/"
+   ]
+  },
+  {
+   "id": "vom-feuer-vf5",
+   "name": "Vom Feuer VF5",
+   "category": "smg",
+   "damage": 4.2,
+   "fireRate": null,
+   "accuracy": 5.0,
+   "range": 4.5,
+   "magazine": 30,
+   "price": null,
+   "where": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "slot": {
+    "en": "Not verified",
+    "cs": "Neověřeno"
+   },
+   "note": {
+    "en": "In-game Handling rating: 6.7. Full-auto SMG, best accuracy of the SMGs listed.",
+    "cs": "Hodnocení Handling ve hře: 6.7. Samopal s plnou palbou, v seznamu nejlepší přesnost mezi samopaly."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/",
+    "https://www.dexerto.com/wikis/gta-6/weapons/"
+   ]
+  },
+  {
+   "id": "wortham-w10",
+   "name": "Wortham W-10",
+   "category": "smg",
+   "damage": 4.2,
+   "fireRate": null,
+   "accuracy": 3.2,
+   "range": 3.5,
+   "magazine": 20,
+   "price": null,
+   "where": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "slot": {
+    "en": "Not verified",
+    "cs": "Neověřeno"
+   },
+   "note": {
+    "en": "In-game Handling rating: 7.5. Full-auto.",
+    "cs": "Hodnocení Handling ve hře: 7.5. Plná palba."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/",
+    "https://www.dexerto.com/wikis/gta-6/weapons/"
+   ]
+  },
+  {
+   "id": "zhang-wu-type-9",
+   "name": "Zhang Wu Type 9",
+   "category": "smg",
+   "damage": 4.2,
+   "fireRate": null,
+   "accuracy": 3.8,
+   "range": 3.5,
+   "magazine": 10,
+   "price": null,
+   "where": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "slot": {
+    "en": "Not verified",
+    "cs": "Neověřeno"
+   },
+   "note": {
+    "en": "In-game Handling rating: 7.8. Full-auto, small magazine.",
+    "cs": "Hodnocení Handling ve hře: 7.8. Plná palba, malý zásobník."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/",
+    "https://www.dexerto.com/wikis/gta-6/weapons/"
+   ]
+  },
+  {
+   "id": "deever-tech-dsg",
+   "name": "Deever Tech DSG",
+   "category": "smg",
+   "damage": 4.2,
+   "fireRate": null,
+   "accuracy": 4.2,
+   "range": 4.0,
+   "magazine": 30,
+   "price": null,
+   "where": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "slot": {
+    "en": "Not verified",
+    "cs": "Neověřeno"
+   },
+   "note": {
+    "en": "In-game Handling rating: 6.9. 3-round burst.",
+    "cs": "Hodnocení Handling ve hře: 6.9. Dávka po třech ranách."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/",
+    "https://www.dexerto.com/wikis/gta-6/weapons/"
+   ]
+  },
+  {
+   "id": "adb-pd-80",
+   "name": "ADB PD-80",
+   "category": "smg",
+   "damage": 4.2,
+   "fireRate": null,
+   "accuracy": 4.8,
+   "range": 4.2,
+   "magazine": 30,
+   "price": null,
+   "where": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "slot": {
+    "en": "Not verified",
+    "cs": "Neověřeno"
+   },
+   "note": {
+    "en": "In-game Handling rating: 6.6. Full-auto; single-source stats.",
+    "cs": "Hodnocení Handling ve hře: 6.6. Plná palba; hodnoty z jednoho zdroje."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/"
+   ]
+  },
+  {
+   "id": "moreland-850",
+   "name": "Fortune & Son Moreland 850",
+   "category": "shotgun",
+   "damage": 7.5,
+   "fireRate": null,
+   "accuracy": 4.2,
+   "range": 2.5,
+   "magazine": 5,
+   "price": 700,
+   "where": {
+    "en": "Chuck's Tackle & Shot in Key Lento. During the Chapter 1 mission Gear Up it costs $350 instead of $700.",
+    "cs": "Chuck's Tackle & Shot v Key Lento. Během mise Gear Up v kapitole 1 stojí $350 místo $700."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "In-game Handling rating: 5.6. Pump-action; the usual first shotgun purchase.",
+    "cs": "Hodnocení Handling ve hře: 5.6. Pumpa; obvyklý první nákup brokovnice."
+   },
+   "unique": false,
+   "status": "confirmed",
+   "sources": [
+    "https://metaforge.app/gta-6/best-weapons-gta-6",
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/",
+    "https://www.dexerto.com/wikis/gta-6/weapons/"
+   ]
+  },
+  {
+   "id": "shrewsbury-drifter",
+   "name": "Shrewsbury Drifter",
+   "category": "shotgun",
+   "damage": 8.0,
+   "fireRate": null,
+   "accuracy": 4.1,
+   "range": 2.5,
+   "magazine": 2,
+   "price": 1150,
+   "where": {
+    "en": "Chuck's Tackle & Shot in Key Lento (the first store in the game).",
+    "cs": "Chuck's Tackle & Shot v Key Lento (první obchod ve hře)."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "In-game Handling rating: 5.0. Break-action double barrel.",
+    "cs": "Hodnocení Handling ve hře: 5.0. Zalamovací dvouhlaveň."
+   },
+   "unique": false,
+   "status": "confirmed",
+   "sources": [
+    "https://metaforge.app/gta-6/best-weapons-gta-6",
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/",
+    "https://egamers.io/gta-6-weapons-guide-every-class-launcher-and-sniper-prices-and-which-ammu-nation-stores-sell-them/"
+   ]
+  },
+  {
+   "id": "shrewsbury-hobo",
+   "name": "Shrewsbury Hobo",
+   "category": "shotgun",
+   "damage": 8.0,
+   "fireRate": null,
+   "accuracy": 3.6,
+   "range": 2.0,
+   "magazine": 2,
+   "price": 1325,
+   "where": {
+    "en": "Chuck's Tackle & Shot in Key Lento (the first store in the game).",
+    "cs": "Chuck's Tackle & Shot v Key Lento (první obchod ve hře)."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "In-game Handling rating: 6.4. Break-action, compact.",
+    "cs": "Hodnocení Handling ve hře: 6.4. Zalamovací, kompaktní."
+   },
+   "unique": false,
+   "status": "confirmed",
+   "sources": [
+    "https://metaforge.app/gta-6/best-weapons-gta-6",
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/"
+   ]
+  },
+  {
+   "id": "girardi-verro",
+   "name": "Girardi Verro",
+   "category": "shotgun",
+   "damage": 7.4,
+   "fireRate": null,
+   "accuracy": 3.9,
+   "range": 2.0,
+   "magazine": 5,
+   "price": null,
+   "where": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "In-game Handling rating: 6.5. Semi-auto.",
+    "cs": "Hodnocení Handling ve hře: 6.5. Poloautomat."
+   },
+   "unique": false,
+   "status": "confirmed",
+   "sources": [
+    "https://metaforge.app/gta-6/best-weapons-gta-6",
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/"
+   ]
+  },
+  {
+   "id": "goodwin-comshot-12",
+   "name": "Goodwin Comshot 12",
+   "category": "shotgun",
+   "damage": 7.7,
+   "fireRate": null,
+   "accuracy": 4.2,
+   "range": 2.5,
+   "magazine": 7,
+   "price": null,
+   "where": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "In-game Handling rating: 4.0. Semi-auto; single-source stats.",
+    "cs": "Hodnocení Handling ve hře: 4.0. Poloautomat; hodnoty z jednoho zdroje."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/",
+    "https://www.dexerto.com/wikis/gta-6/weapons/"
+   ]
+  },
+  {
+   "id": "kozlov-kvga-12",
+   "name": "Kozlov KVGA-12",
+   "category": "shotgun",
+   "damage": 7.2,
+   "fireRate": null,
+   "accuracy": 4.5,
+   "range": 2.5,
+   "magazine": 8,
+   "price": null,
+   "where": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "In-game Handling rating: 5.1. Full-auto shotgun.",
+    "cs": "Hodnocení Handling ve hře: 5.1. Brokovnice s plnou palbou."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/",
+    "https://www.dexerto.com/wikis/gta-6/weapons/"
+   ]
+  },
+  {
+   "id": "duke-556",
+   "name": "Duke 556",
+   "category": "rifle",
+   "damage": 5.0,
+   "fireRate": null,
+   "accuracy": 6.0,
+   "range": 6.2,
+   "magazine": 30,
+   "price": 1450,
+   "where": {
+    "en": "Chuck's Tackle & Shot in Key Lento (the first store in the game).",
+    "cs": "Chuck's Tackle & Shot v Key Lento (první obchod ve hře)."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "In-game Handling rating: 5.8. Full-auto carbine; the all-round primary weapon for most of the game.",
+    "cs": "Hodnocení Handling ve hře: 5.8. Karabina s plnou palbou; univerzální hlavní zbraň na většinu hry."
+   },
+   "unique": false,
+   "status": "confirmed",
+   "sources": [
+    "https://metaforge.app/gta-6/best-weapons-gta-6",
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/",
+    "https://www.dexerto.com/wikis/gta-6/weapons/"
+   ]
+  },
+  {
+   "id": "kozlov-kz-59",
+   "name": "Kozlov KZ-59",
+   "category": "rifle",
+   "damage": 5.4,
+   "fireRate": null,
+   "accuracy": 5.2,
+   "range": 6.5,
+   "magazine": 30,
+   "price": null,
+   "where": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "In-game Handling rating: 5.2. Full-auto assault rifle.",
+    "cs": "Hodnocení Handling ve hře: 5.2. Útočná puška s plnou palbou."
+   },
+   "unique": false,
+   "status": "confirmed",
+   "sources": [
+    "https://metaforge.app/gta-6/best-weapons-gta-6",
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/"
+   ]
+  },
+  {
+   "id": "kozlov-hind",
+   "name": "Kozlov Hind",
+   "category": "rifle",
+   "damage": 5.4,
+   "fireRate": null,
+   "accuracy": null,
+   "range": 4.5,
+   "magazine": 30,
+   "price": null,
+   "where": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "In-game Handling rating: 6.1–7.1. Full-auto; sources disagree on Accuracy and Handling.",
+    "cs": "Hodnocení Handling ve hře: 6.1–7.1. Plná palba; zdroje se liší v Accuracy a Handlingu."
+   },
+   "unique": false,
+   "status": "confirmed",
+   "sources": [
+    "https://metaforge.app/gta-6/best-weapons-gta-6",
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/"
+   ]
+  },
+  {
+   "id": "vom-feuer-vf-g1",
+   "name": "Vom Feuer VF-G1",
+   "category": "rifle",
+   "damage": 5.0,
+   "fireRate": null,
+   "accuracy": 6.2,
+   "range": 6.5,
+   "magazine": 30,
+   "price": null,
+   "where": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "In-game Handling rating: 5.8. Full-auto assault rifle.",
+    "cs": "Hodnocení Handling ve hře: 5.8. Útočná puška s plnou palbou."
+   },
+   "unique": false,
+   "status": "confirmed",
+   "sources": [
+    "https://metaforge.app/gta-6/best-weapons-gta-6",
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/"
+   ]
+  },
+  {
+   "id": "wortham-w14",
+   "name": "Wortham W-14",
+   "category": "rifle",
+   "damage": 5.8,
+   "fireRate": null,
+   "accuracy": 7.5,
+   "range": 7.2,
+   "magazine": 20,
+   "price": 1400,
+   "where": {
+    "en": "Chuck's Tackle & Shot in Key Lento (the first store in the game).",
+    "cs": "Chuck's Tackle & Shot v Key Lento (první obchod ve hře)."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "In-game Handling rating: 5.2. Semi-auto tactical rifle for medium to long range.",
+    "cs": "Hodnocení Handling ve hře: 5.2. Poloautomatická taktická puška na střední a delší vzdálenost."
+   },
+   "unique": false,
+   "status": "confirmed",
+   "sources": [
+    "https://metaforge.app/gta-6/best-weapons-gta-6",
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/"
+   ]
+  },
+  {
+   "id": "hawk-little-mediator",
+   "name": "Hawk & Little Mediator",
+   "category": "rifle",
+   "damage": 4.8,
+   "fireRate": null,
+   "accuracy": 7.8,
+   "range": 7.0,
+   "magazine": 17,
+   "price": null,
+   "where": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "In-game Handling rating: 5.6. Semi-auto marksman rifle.",
+    "cs": "Hodnocení Handling ve hře: 5.6. Poloautomatická puška pro střelce."
+   },
+   "unique": false,
+   "status": "confirmed",
+   "sources": [
+    "https://metaforge.app/gta-6/best-weapons-gta-6",
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/"
+   ]
+  },
+  {
+   "id": "hillinger-m306-tmr",
+   "name": "Hillinger M306 TMR",
+   "category": "rifle",
+   "damage": 6.2,
+   "fireRate": null,
+   "accuracy": 7.8,
+   "range": 7.5,
+   "magazine": 20,
+   "price": null,
+   "where": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "In-game Handling rating: 5.5. Semi-auto tactical rifle; Dexerto ranks a variant of it in its top 10 by combined stats.",
+    "cs": "Hodnocení Handling ve hře: 5.5. Poloautomatická taktická puška; Dexerto řadí její variantu do top 10 podle součtu statistik."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/",
+    "https://www.dexerto.com/wikis/gta-6/weapons/"
+   ]
+  },
+  {
+   "id": "laird-350",
+   "name": "Fortune & Son Laird 350",
+   "category": "sniper",
+   "damage": 6.5,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "magazine": 5,
+   "price": 950,
+   "where": {
+    "en": "Expanded Ammu-Nation stores only. Cheapest sniper rifle.",
+    "cs": "Jen Expanded Ammu-Nation. Nejlevnější odstřelovačka."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "In-game Handling rating: 3.6–4.5. Bolt-action. Sources disagree on Accuracy (8.0 vs 8.8) and Range (7.5 vs 8.4), so those are left blank.",
+    "cs": "Hodnocení Handling ve hře: 3.6–4.5. Opakovací. Zdroje se liší v Accuracy (8.0 vs 8.8) i Range (7.5 vs 8.4), proto jsou pole prázdná."
+   },
+   "unique": false,
+   "status": "confirmed",
+   "sources": [
+    "https://metaforge.app/gta-6/best-weapons-gta-6",
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/",
+    "https://egamers.io/gta-6-weapons-guide-every-class-launcher-and-sniper-prices-and-which-ammu-nation-stores-sell-them/"
+   ]
+  },
+  {
+   "id": "fairview-ff-50",
+   "name": "Fairview FF-50",
+   "category": "sniper",
+   "damage": 8.5,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "magazine": 5,
+   "price": 3975,
+   "where": {
+    "en": "Expanded Ammu-Nation stores only (6 on the map).",
+    "cs": "Jen Expanded Ammu-Nation (na mapě je jich 6)."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "In-game Handling rating: 3.5. Bolt-action; highest damage of the sniper rifles. Sources disagree on Accuracy and Range, so those are left blank.",
+    "cs": "Hodnocení Handling ve hře: 3.5. Opakovací; nejvyšší poškození mezi odstřelovačkami. Zdroje se liší v Accuracy a Range, proto jsou pole prázdná."
+   },
+   "unique": false,
+   "status": "confirmed",
+   "sources": [
+    "https://metaforge.app/gta-6/best-weapons-gta-6",
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/",
+    "https://egamers.io/gta-6-weapons-guide-every-class-launcher-and-sniper-prices-and-which-ammu-nation-stores-sell-them/"
+   ]
+  },
+  {
+   "id": "fairview-ff-sr",
+   "name": "Fairview FF-SR",
+   "category": "sniper",
+   "damage": 8.0,
+   "fireRate": null,
+   "accuracy": 7.5,
+   "range": null,
+   "magazine": 10,
+   "price": 2950,
+   "where": {
+    "en": "Expanded Ammu-Nation stores only (6 on the map).",
+    "cs": "Jen Expanded Ammu-Nation (na mapě je jich 6)."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "In-game Handling rating: 3.8. Bolt-action.",
+    "cs": "Hodnocení Handling ve hře: 3.8. Opakovací."
+   },
+   "unique": false,
+   "status": "confirmed",
+   "sources": [
+    "https://metaforge.app/gta-6/best-weapons-gta-6",
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/",
+    "https://egamers.io/gta-6-weapons-guide-every-class-launcher-and-sniper-prices-and-which-ammu-nation-stores-sell-them/"
+   ]
+  },
+  {
+   "id": "shrewsbury-sm-69",
+   "name": "Shrewsbury SM-69",
+   "category": "sniper",
+   "damage": 6.8,
+   "fireRate": null,
+   "accuracy": 7.6,
+   "range": 7.5,
+   "magazine": 5,
+   "price": 1850,
+   "where": {
+    "en": "Expanded Ammu-Nation stores only (6 on the map).",
+    "cs": "Jen Expanded Ammu-Nation (na mapě je jich 6)."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "In-game Handling rating: 4.0. Bolt-action; single-source stats.",
+    "cs": "Hodnocení Handling ve hře: 4.0. Opakovací; hodnoty z jednoho zdroje."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/",
+    "https://egamers.io/gta-6-weapons-guide-every-class-launcher-and-sniper-prices-and-which-ammu-nation-stores-sell-them/"
+   ]
+  },
+  {
+   "id": "shrewsbury-sms-01",
+   "name": "Shrewsbury SMS-01",
+   "category": "sniper",
+   "damage": null,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "magazine": null,
+   "price": 2150,
+   "where": {
+    "en": "Unlocks after Bret's ninth hunting quest.",
+    "cs": "Odemkne se po Bretově deváté výpravě na lov."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "No stats published yet.",
+    "cs": "Statistiky zatím nejsou zveřejněné."
+   },
+   "unique": true,
+   "status": "confirmed",
+   "sources": [
+    "https://egamers.io/gta-6-weapons-guide-every-class-launcher-and-sniper-prices-and-which-ammu-nation-stores-sell-them/",
+    "https://metaforge.app/gta-6/best-weapons-gta-6"
+   ]
+  },
+  {
+   "id": "goodwin-lmg-6",
+   "name": "Goodwin LMG 6",
+   "category": "lmg",
+   "damage": 6.8,
+   "fireRate": null,
+   "accuracy": 2.8,
+   "range": 6.5,
+   "magazine": 100,
+   "price": null,
+   "where": {
+    "en": "Expanded Ammu-Nation stores only (6 on the map).",
+    "cs": "Jen Expanded Ammu-Nation (na mapě je jich 6)."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "In-game Handling rating: 2.8. Full-auto; single-source stats.",
+    "cs": "Hodnocení Handling ve hře: 2.8. Plná palba; hodnoty z jednoho zdroje."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/",
+    "https://www.dexerto.com/wikis/gta-6/weapons/"
+   ]
+  },
+  {
+   "id": "adb-m350",
+   "name": "ADB M350",
+   "category": "lmg",
+   "damage": 6.5,
+   "fireRate": null,
+   "accuracy": 3.0,
+   "range": 6.2,
+   "magazine": 100,
+   "price": null,
+   "where": {
+    "en": "Expanded Ammu-Nation stores only (6 on the map).",
+    "cs": "Jen Expanded Ammu-Nation (na mapě je jich 6)."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "In-game Handling rating: 3.2. Full-auto machine gun.",
+    "cs": "Hodnocení Handling ve hře: 3.2. Kulomet s plnou palbou."
+   },
+   "unique": false,
+   "status": "confirmed",
+   "sources": [
+    "https://metaforge.app/gta-6/best-weapons-gta-6",
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/"
+   ]
+  },
+  {
+   "id": "hillinger-boomer",
+   "name": "Hillinger Boomer",
+   "category": "heavy",
+   "damage": 9.2,
+   "fireRate": null,
+   "accuracy": 5.0,
+   "range": 4.0,
+   "magazine": 1,
+   "price": 12000,
+   "where": {
+    "en": "Expanded Ammu-Nation stores only (6 on the map).",
+    "cs": "Jen Expanded Ammu-Nation (na mapě je jich 6)."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "In-game Handling rating: 6.0. Single-shot grenade launcher.",
+    "cs": "Hodnocení Handling ve hře: 6.0. Jednoranný granátomet."
+   },
+   "unique": false,
+   "status": "confirmed",
+   "sources": [
+    "https://metaforge.app/gta-6/best-weapons-gta-6",
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/",
+    "https://egamers.io/gta-6-weapons-guide-every-class-launcher-and-sniper-prices-and-which-ammu-nation-stores-sell-them/"
+   ]
+  },
+  {
+   "id": "deever-tech-glr40",
+   "name": "Deever Tech GLR40",
+   "category": "heavy",
+   "damage": 9.2,
+   "fireRate": null,
+   "accuracy": 6.0,
+   "range": 4.0,
+   "magazine": 6,
+   "price": 15500,
+   "where": {
+    "en": "Expanded Ammu-Nation stores only (6 on the map).",
+    "cs": "Jen Expanded Ammu-Nation (na mapě je jich 6)."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "In-game Handling rating: 5.0. Semi-auto grenade launcher; stats are from one source, the price from two.",
+    "cs": "Hodnocení Handling ve hře: 5.0. Poloautomatický granátomet; hodnoty jsou z jednoho zdroje, cena ze dvou."
+   },
+   "unique": false,
+   "status": "confirmed",
+   "sources": [
+    "https://egamers.io/gta-6-weapons-guide-every-class-launcher-and-sniper-prices-and-which-ammu-nation-stores-sell-them/",
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/",
+    "https://metaforge.app/gta-6/best-weapons-gta-6"
+   ]
+  },
+  {
+   "id": "hauners-h-at",
+   "name": "Hauners H-AT",
+   "category": "heavy",
+   "damage": 9.6,
+   "fireRate": null,
+   "accuracy": 4.5,
+   "range": 8.0,
+   "magazine": 1,
+   "price": 16000,
+   "where": {
+    "en": "Expanded Ammu-Nation stores only (6 on the map).",
+    "cs": "Jen Expanded Ammu-Nation (na mapě je jich 6)."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "In-game Handling rating: 3.0. Rocket launcher; Damage is confirmed by two sources, the other stats come from one table.",
+    "cs": "Hodnocení Handling ve hře: 3.0. Raketomet; Damage potvrzují dva zdroje, ostatní hodnoty jsou z jedné tabulky."
+   },
+   "unique": false,
+   "status": "confirmed",
+   "sources": [
+    "https://metaforge.app/gta-6/best-weapons-gta-6",
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/",
+    "https://egamers.io/gta-6-weapons-guide-every-class-launcher-and-sniper-prices-and-which-ammu-nation-stores-sell-them/"
+   ]
+  },
+  {
+   "id": "frag-grenade",
+   "name": "Frag Grenade",
+   "category": "throwable",
+   "damage": null,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "magazine": null,
+   "price": null,
+   "where": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "slot": {
+    "en": "Equipment (not a loadout gun)",
+    "cs": "Vybavení (mimo loadout zbraní)"
+   },
+   "note": {
+    "en": "Throwable. No stats or price published yet. Based on the M61.",
+    "cs": "Vrhací zbraň. Statistiky ani cena zatím nejsou zveřejněné. Vychází z M61."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/gta-6/weapons/best-throwables/"
+   ]
+  },
+  {
+   "id": "molotov",
+   "name": "Molotov",
+   "category": "throwable",
+   "damage": null,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "magazine": null,
+   "price": null,
+   "where": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "slot": {
+    "en": "Equipment (not a loadout gun)",
+    "cs": "Vybavení (mimo loadout zbraní)"
+   },
+   "note": {
+    "en": "Throwable. No stats or price published yet.",
+    "cs": "Vrhací zbraň. Statistiky ani cena zatím nejsou zveřejněné."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/gta-6/weapons/best-throwables/"
+   ]
+  },
+  {
+   "id": "sticky-bomb",
+   "name": "Sticky Bomb",
+   "category": "throwable",
+   "damage": null,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "magazine": null,
+   "price": null,
+   "where": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "slot": {
+    "en": "Equipment (not a loadout gun)",
+    "cs": "Vybavení (mimo loadout zbraní)"
+   },
+   "note": {
+    "en": "Throwable. No stats or price published yet. Based on C-4.",
+    "cs": "Vrhací zbraň. Statistiky ani cena zatím nejsou zveřejněné. Vychází z C-4."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/gta-6/weapons/best-throwables/"
+   ]
+  },
+  {
+   "id": "hawk-little-smoke-grenade",
+   "name": "Hawk & Little Smoke Grenade",
+   "category": "throwable",
+   "damage": null,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "magazine": null,
+   "price": null,
+   "where": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "slot": {
+    "en": "Equipment (not a loadout gun)",
+    "cs": "Vybavení (mimo loadout zbraní)"
+   },
+   "note": {
+    "en": "Throwable. No stats or price published yet. Based on the M18.",
+    "cs": "Vrhací zbraň. Statistiky ani cena zatím nejsou zveřejněné. Vychází z M18."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/gta-6/weapons/best-throwables/"
+   ]
+  },
+  {
+   "id": "flash-grenade",
+   "name": "Flash Grenade",
+   "category": "throwable",
+   "damage": null,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "magazine": null,
+   "price": null,
+   "where": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "slot": {
+    "en": "Equipment (not a loadout gun)",
+    "cs": "Vybavení (mimo loadout zbraní)"
+   },
+   "note": {
+    "en": "Throwable. No stats or price published yet. New to the series.",
+    "cs": "Vrhací zbraň. Statistiky ani cena zatím nejsou zveřejněné. Novinka v sérii."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/gta-6/weapons/best-throwables/"
+   ]
+  },
+  {
+   "id": "baseball-bat",
+   "name": "Baseball Bat",
+   "category": "melee",
+   "damage": null,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "magazine": null,
+   "price": null,
+   "where": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "slot": {
+    "en": "Melee slot (reported)",
+    "cs": "Slot pro zblízka (hlášeno)"
+   },
+   "note": {
+    "en": "Melee. No damage stats or price published yet.",
+    "cs": "Zbraň na blízko. Statistiky poškození ani cena zatím nejsou zveřejněné."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/gta-6/weapons/best-melee-weapons/",
+    "https://www.dexerto.com/wikis/gta-6/weapons/"
+   ]
+  },
+  {
+   "id": "baton",
+   "name": "Baton",
+   "category": "melee",
+   "damage": null,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "magazine": null,
+   "price": null,
+   "where": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "slot": {
+    "en": "Melee slot (reported)",
+    "cs": "Slot pro zblízka (hlášeno)"
+   },
+   "note": {
+    "en": "Melee. No damage stats or price published yet.",
+    "cs": "Zbraň na blízko. Statistiky poškození ani cena zatím nejsou zveřejněné."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/gta-6/weapons/best-melee-weapons/",
+    "https://www.dexerto.com/wikis/gta-6/weapons/"
+   ]
+  },
+  {
+   "id": "brass-knuckles",
+   "name": "Brass Knuckles",
+   "category": "melee",
+   "damage": null,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "magazine": null,
+   "price": null,
+   "where": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "slot": {
+    "en": "Melee slot (reported)",
+    "cs": "Slot pro zblízka (hlášeno)"
+   },
+   "note": {
+    "en": "Melee. No damage stats or price published yet.",
+    "cs": "Zbraň na blízko. Statistiky poškození ani cena zatím nejsou zveřejněné."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/gta-6/weapons/best-melee-weapons/",
+    "https://www.dexerto.com/wikis/gta-6/weapons/"
+   ]
+  },
+  {
+   "id": "combat-knife",
+   "name": "Combat Knife",
+   "category": "melee",
+   "damage": null,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "magazine": null,
+   "price": null,
+   "where": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "slot": {
+    "en": "Melee slot (reported)",
+    "cs": "Slot pro zblízka (hlášeno)"
+   },
+   "note": {
+    "en": "Melee. No damage stats or price published yet.",
+    "cs": "Zbraň na blízko. Statistiky poškození ani cena zatím nejsou zveřejněné."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/gta-6/weapons/best-melee-weapons/",
+    "https://www.dexerto.com/wikis/gta-6/weapons/"
+   ]
+  },
+  {
+   "id": "crowbar",
+   "name": "Crowbar",
+   "category": "melee",
+   "damage": null,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "magazine": null,
+   "price": null,
+   "where": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "slot": {
+    "en": "Melee slot (reported)",
+    "cs": "Slot pro zblízka (hlášeno)"
+   },
+   "note": {
+    "en": "Melee. No damage stats or price published yet.",
+    "cs": "Zbraň na blízko. Statistiky poškození ani cena zatím nejsou zveřejněné."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/gta-6/weapons/best-melee-weapons/",
+    "https://www.dexerto.com/wikis/gta-6/weapons/"
+   ]
+  },
+  {
+   "id": "switchblade",
+   "name": "Switchblade",
+   "category": "melee",
+   "damage": null,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "magazine": null,
+   "price": null,
+   "where": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "slot": {
+    "en": "Melee slot (reported)",
+    "cs": "Slot pro zblízka (hlášeno)"
+   },
+   "note": {
+    "en": "Melee. No damage stats or price published yet. Based on a WWII Italian stiletto.",
+    "cs": "Zbraň na blízko. Statistiky poškození ani cena zatím nejsou zveřejněné. Vychází z italského stiletu z druhé světové války."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/gta-6/weapons/best-melee-weapons/",
+    "https://www.dexerto.com/wikis/gta-6/weapons/"
+   ]
+  },
+  {
+   "id": "speargun",
+   "name": "Speargun",
+   "category": "other",
+   "damage": null,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "magazine": null,
+   "price": null,
+   "where": {
+    "en": "Not confirmed yet – we'll add it once verified.",
+    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+   },
+   "slot": {
+    "en": "Not verified",
+    "cs": "Neověřeno"
+   },
+   "note": {
+    "en": "Listed among the throwables; new to the series. No stats or price published yet.",
+    "cs": "Řazená mezi vrhací zbraně; novinka v sérii. Statistiky ani cena zatím nejsou zveřejněné."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/gta-6/weapons/best-throwables/"
+   ]
+  }
+ ]
+}

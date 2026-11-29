@@ -1,108 +1,264 @@
 (() => {
-  const S = window.SITE || { root: '/', preview: false, chat: '/api/chat.php' };
+  'use strict';
+  const S = window.SITE || {}; const T = S.t || {};
   const $ = (s, el = document) => el.querySelector(s);
-  const norm = (s = '') => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+  const $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const esc = (s = '') => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
-  const L = S.t || {};
-  const url = (id) => S.guide + id + '/' + (S.preview ? 'index.html' : '');
+  const norm = (s = '') => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+  const store = { get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
+  // postup příběhem: 0 = skrýt vše … 1–5 = kapitola … 6 = dohráno (starší přepínač „spoilers“ = 6)
+  const getProg = () => { let p = store.get('prog', null); if (p == null) p = store.get('spoilers', false) ? 6 : 0; return Math.max(0, Math.min(6, +p || 0)); };
+  const toast = (msg) => { const t = document.createElement('div'); t.className = 'toast'; t.textContent = msg; document.body.appendChild(t); setTimeout(() => t.remove(), 1800); };
+  const href = (p) => S.root + p.replace(/^\//, '') + (S.preview && p.endsWith('/') ? 'index.html' : '');
 
-  // ---------- index + hledání ----------
-  let IDX = null;
-  const STOP = new Set('a i v ve na je jak kde co se si to do z ze k ke o od po pro za u s by jsem jsi mam muzu lze the of and to in gta 6 vi'.split(' '));
-  const load = () => IDX ? Promise.resolve(IDX) : fetch(S.root + 'assets/search-index.' + (S.lang || 'en') + '.json').then((r) => r.json()).then((d) => (IDX = d.map((a) => ({ ...a, nt: norm(a.t), ns: norm(a.s + ' ' + a.g + ' ' + a.c), nx: norm(a.x) }))));
-  const terms = (q) => norm(q).split(/[^a-z0-9]+/).filter((w) => w.length > 1 && !STOP.has(w));
-  function search(q, n = 8) {
-    const ts = terms(q); if (!ts.length || !IDX) return [];
-    return IDX.map((a) => {
+  // ---------- motiv ----------
+  const applyTheme = (t) => { document.documentElement.dataset.theme = t; };
+  applyTheme(store.get('theme', 'dark'));
+  $$('[data-theme-toggle]').forEach((b) => b.addEventListener('click', () => { const t = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light'; applyTheme(t); store.set('theme', t); }));
+
+  // počet dní od vydání (aby nezastaral mezi sestaveními)
+  $$('[data-since]').forEach((el) => { try { const d = Math.max(0, Math.floor((Date.now() - new Date(el.dataset.since + 'T12:00:00')) / 864e5)); const f = JSON.parse(el.dataset.forms); el.textContent = (d === 1 ? f[0] : d >= 2 && d <= 4 ? f[1] : f[2]).replace('{n}', d); } catch {} });
+
+  // ---------- hlavička, menu ----------
+  const top = $('.top');
+  if (top && document.body.classList.contains('home')) { const on = () => top.classList.toggle('is-solid', scrollY > 40); on(); addEventListener('scroll', on, { passive: true }); }
+  $$('.mnav__btn[aria-haspopup]').forEach((b) => b.addEventListener('click', (e) => { const it = b.parentElement; const open = !it.classList.contains('is-open'); $$('.mnav__item.is-open').forEach((x) => x.classList.remove('is-open')); it.classList.toggle('is-open', open); b.setAttribute('aria-expanded', open); e.stopPropagation(); }));
+  document.addEventListener('click', () => $$('.mnav__item.is-open').forEach((x) => x.classList.remove('is-open')));
+  const drawer = $('.drawer');
+  $$('[data-drawer]').forEach((b) => b.addEventListener('click', () => { const o = !drawer.classList.contains('is-open'); drawer.classList.toggle('is-open', o); document.body.style.overflow = o ? 'hidden' : ''; }));
+
+  // ---------- odhalování při scrollu ----------
+  if ('IntersectionObserver' in window) { const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' }); $$('.reveal').forEach((el) => io.observe(el)); } else $$('.reveal').forEach((el) => el.classList.add('is-in'));
+
+  // ---------- vyhledávání ----------
+  let IDX = null, VOCAB = null;
+  const STOP = new Set('a an the of in on to for and or is are how what where why when do does can i my me v ve na je jak kde co se si to do z ze k ke o od po pro za u s by mam muzu lze gta 6 vi'.split(' '));
+  const tokens = (q) => norm(q).split(/[^a-z0-9]+/).filter((w) => w && !STOP.has(w));
+  const lev = (a, b) => { if (Math.abs(a.length - b.length) > 2) return 9; const d = Array.from({ length: a.length + 1 }, (_, i) => [i]); for (let j = 1; j <= b.length; j++) d[0][j] = j; for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); return d[a.length][b.length]; };
+  let LP = null; // jeden společný požadavek na index (předehřátí + otevření hledání)
+  const load = () => IDX ? Promise.resolve(IDX) : LP || (LP = fetch(S.root + 'assets/search-' + S.lang + '.json').then((r) => r.json()).then((d) => { IDX = d.map((x) => ({ ...x, nt: norm(x.t), nk: norm((x.k || '') + ' ' + (x.s || '')), nx: norm(x.x || '') })); VOCAB = new Set(); IDX.forEach((x) => (x.nt + ' ' + x.nk).split(/[^a-z0-9]+/).forEach((w) => w.length > 3 && VOCAB.add(w))); return IDX; }).catch((e) => { LP = null; throw e; }));
+  // předehřátí indexu, když uživatel míří na hledání
+  $$('[data-open-search],[data-open-chat]').forEach((b) => ['pointerenter', 'focus', 'touchstart'].forEach((ev) => b.addEventListener(ev, () => load().catch(() => {}), { once: true, passive: true })));
+  function expand(ts) { // tolerance překlepů: nahradí neznámá slova nejbližším ze slovníku
+    let fixed = false; const out = ts.map((t) => { if (t.length < 4 || !VOCAB || VOCAB.has(t) || [...VOCAB].some((v) => v.startsWith(t))) return t; let best = null, bd = 3; for (const v of VOCAB) { const d = lev(t, v); if (d < bd) { bd = d; best = v; if (d === 1) break; } } if (best && bd <= (t.length > 6 ? 2 : 1)) { fixed = true; return best; } return t; });
+    return { out, fixed };
+  }
+  function search(q, type, n = 30) {
+    if (!IDX) return { res: [], fix: null };
+    let ts = tokens(q); if (!ts.length) return { res: [], fix: null };
+    const { out, fixed } = expand(ts); ts = out;
+    const res = [];
+    for (const x of IDX) {
+      if (type && type !== 'all' && x.y !== type) continue;
       let sc = 0, hit = 0;
       for (const t of ts) {
-        const stem = t.length > 5 ? t.slice(0, t.length - 2) : t; // hrubé české „kmenování“
-        let h = 0;
-        if (a.nt.includes(stem)) { sc += 10; h = 1; }
-        if (a.ns.includes(stem)) { sc += 5; h = 1; }
-        const m = a.nx.split(stem).length - 1; if (m) { sc += Math.min(m, 5); h = 1; }
+        const st = t.length > 5 ? t.slice(0, -1) : t; let h = 0;
+        if (x.nt === norm(q)) sc += 40;
+        if (x.nt.startsWith(st)) { sc += 16; h = 1; } else if (x.nt.includes(st)) { sc += 11; h = 1; }
+        if (x.nk.includes(st)) { sc += 5; h = 1; }
+        if (!h && x.nx.includes(st)) { sc += 2; h = 1; }
         hit += h;
       }
-      sc *= hit / ts.length; if (a.sp) sc *= 0.85;
-      return { a, sc };
-    }).filter((r) => r.sc > 0).sort((x, y) => y.sc - x.sc).slice(0, n).map((r) => r.a);
+      if (!hit) continue;
+      sc *= (hit / ts.length) ** 2; sc *= x.w || 1; if (x.sp && x.sp > getProg()) sc *= 0.6;
+      res.push({ x, sc });
+    }
+    res.sort((a, b) => b.sc - a.sc);
+    return { res: res.slice(0, n).map((r) => r.x), fix: fixed ? ts.join(' ') : null };
   }
-  const mark = (txt, q) => { let h = esc(txt); for (const t of terms(q)) { const stem = t.length > 5 ? t.slice(0, -2) : t; const n = norm(h); let out = '', i = 0, k; while ((k = n.indexOf(stem, i)) > -1) { out += h.slice(i, k) + '<mark>' + h.slice(k, k + stem.length) + '</mark>'; i = k + stem.length; } h = out + h.slice(i); } return h; };
-  function snippet(a, q) {
-    const ts = terms(q); const n = a.nx; let k = -1;
-    for (const t of ts) { k = n.indexOf(t.length > 5 ? t.slice(0, -2) : t); if (k > -1) break; }
-    if (k < 0) return a.s;
-    const st = Math.max(0, k - 70); return (st ? '…' : '') + a.x.slice(st, st + 220) + '…';
+  const mark = (txt, q) => { let h = esc(txt); const ts = tokens(q).filter((t) => t.length > 1).map((t) => t.length > 5 ? t.slice(0, -1) : t); if (!ts.length) return h; const n = norm(h); const spans = []; ts.forEach((t) => { let i = 0, k; while ((k = n.indexOf(t, i)) > -1) { spans.push([k, k + t.length]); i = k + t.length; } }); spans.sort((a, b) => a[0] - b[0]); let o = '', p = 0; for (const [a, b] of spans) { if (a < p) continue; o += h.slice(p, a) + '<mark>' + h.slice(a, b) + '</mark>'; p = b; } return o + h.slice(p); };
+  const TY = (T.types || {});
+  const ov = $('[data-search]'); const inp = ov && $('input', ov); const resEl = ov && $('.palette__res', ov);
+  let sel = 0, curType = 'all', lastFocus = null;
+  function renderRes() {
+    const q = inp.value.trim();
+    if (!q) {
+      const rec = store.get('recent', []);
+      resEl.innerHTML = (rec.length ? `<li class="grp">${esc(T.recent || '')}</li>` + rec.slice(0, 5).map((r) => `<li><a href="#" data-q="${esc(r)}"><span class="ty">↺</span><b>${esc(r)}</b></a></li>`).join('') : '') + `<li class="grp">${esc(T.popular || '')}</li>` + (S.popular || []).map((r) => `<li><a href="#" data-q="${esc(r)}"><span class="ty">★</span><b>${esc(r)}</b></a></li>`).join('');
+      sel = -1; return;
+    }
+    const { res, fix } = search(q, curType);
+    sel = 0;
+    resEl.innerHTML = (fix ? `<li class="grp">${esc(T.didYouMean || '')}: <a href="#" data-q="${esc(fix)}">${esc(fix)}</a></li>` : '') + (res.length ? res.map((x, i) => `<li><a href="${href(x.u)}" aria-selected="${i === 0}"><span class="ty">${esc(TY[x.y] || x.y)}</span><b>${mark(x.t, fix || q)}</b><small>${esc(x.c || '')}${x.c && x.s ? ' · ' : ''}${mark((x.s || '').slice(0, 140), fix || q)}</small></a></li>`).join('') : `<li><p style="padding:14px;margin:0;color:var(--ink-3)">${esc(T.noResults || '')}</p></li>`);
   }
-
-  // ---------- paleta ----------
-  const ov = $('[data-search]'); const inp = ov && $('input', ov); const res = ov && $('.palette__res', ov);
-  let sel = 0, last = null;
-  const render = () => {
-    const q = inp.value; const r = search(q); sel = 0;
-    res.innerHTML = q.trim() ? (r.length ? r.map((a, i) => `<li><a href="${url(a.id)}" role="option" aria-selected="${i === 0}"><b>${mark(a.t, q)}</b><small>${esc(a.c)}${a.sp ? ' · ' + esc(L.spoiler || 'spoiler') : ''} – ${mark(a.s, q)}</small></a></li>`).join('') : `<li><p style="padding:10px 12px;margin:0;color:var(--muted)">${esc(L.noResults || '')}</p></li>`) : '';
-  };
-  const openSearch = (q = '') => { last = document.activeElement; ov.hidden = false; inp.value = q; load().then(render); inp.focus(); };
-  const closeAll = () => { document.querySelectorAll('.overlay').forEach((o) => (o.hidden = true)); last && last.focus && last.focus(); };
-  document.addEventListener('click', (e) => {
-    const t = e.target.closest('[data-open-search],[data-q],[data-open-chat],[data-close],.vid__play,.spoiler__show');
-    if (!t) { if (e.target.classList.contains('overlay')) closeAll(); return; }
-    if (t.matches('[data-open-search]')) openSearch();
-    else if (t.matches('[data-q]')) openSearch(t.dataset.q);
-    else if (t.matches('[data-open-chat]')) openChat();
-    else if (t.matches('[data-close]')) closeAll();
-    else if (t.matches('.vid__play')) { const f = document.createElement('iframe'); f.src = 'https://www.youtube-nocookie.com/embed/' + t.dataset.yt + '?autoplay=1'; f.allow = 'autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen = true; f.title = t.getAttribute('aria-label'); t.replaceWith(f); }
-    else if (t.matches('.spoiler__show')) t.parentElement.classList.add('is-open');
-  });
+  function openSearch(q = '') { if (!ov) return; lastFocus = document.activeElement; ov.hidden = false; inp.value = q; document.body.style.overflow = 'hidden'; load().then(renderRes); renderRes(); setTimeout(() => inp.focus(), 10); }
+  function closeOverlays() { $$('.overlay').forEach((o) => (o.hidden = true)); document.body.style.overflow = ''; lastFocus && lastFocus.focus && lastFocus.focus(); }
   if (inp) {
-    inp.addEventListener('input', render);
+    inp.addEventListener('input', renderRes);
     inp.addEventListener('keydown', (e) => {
-      const items = [...res.querySelectorAll('a')];
+      const items = $$('li>a[aria-selected], li>a', resEl).filter((a) => a.getAttribute('href') !== '#');
       if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); if (!items.length) return; sel = (sel + (e.key === 'ArrowDown' ? 1 : -1) + items.length) % items.length; items.forEach((a, i) => a.setAttribute('aria-selected', i === sel)); items[sel].scrollIntoView({ block: 'nearest' }); }
-      if (e.key === 'Enter' && items[sel]) { e.preventDefault(); location.href = items[sel].href; }
+      if (e.key === 'Enter') { const a = items[Math.max(sel, 0)]; if (a) { e.preventDefault(); const r = store.get('recent', []).filter((x) => x !== inp.value.trim()); r.unshift(inp.value.trim()); store.set('recent', r.slice(0, 8)); location.href = a.href; } }
     });
+    $$('.palette__types .chip', ov).forEach((c) => c.addEventListener('click', () => { curType = c.dataset.type; $$('.palette__types .chip', ov).forEach((x) => x.setAttribute('aria-pressed', x === c)); renderRes(); inp.focus(); }));
+    resEl.addEventListener('click', (e) => { const a = e.target.closest('a[data-q]'); if (a) { e.preventDefault(); inp.value = a.dataset.q; renderRes(); inp.focus(); } else if (e.target.closest('a')) { const r = store.get('recent', []).filter((x) => x !== inp.value.trim()); if (inp.value.trim()) { r.unshift(inp.value.trim()); store.set('recent', r.slice(0, 8)); } } });
   }
-  document.addEventListener('keydown', (e) => {
-    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); openSearch(); }
-    else if (e.key === '/' && !/input|textarea/i.test(document.activeElement.tagName)) { e.preventDefault(); openSearch(); }
-    else if (e.key === 'Escape') closeAll();
-  });
-
-  // stránka /hledat/
-  const sf = $('.sform');
-  if (sf) {
-    const out = $('.sresults'); const qi = $('input', sf);
-    const run = () => load().then(() => { const q = qi.value; const r = search(q, 30); out.innerHTML = r.length ? r.map((a) => `<li><a href="${url(a.id)}"><b>${mark(a.t, q)}</b></a><br><small>${esc(a.c)}</small><p>${mark(snippet(a, q), q)}</p></li>`).join('') : (q ? '<li>' + esc(L.noResults || '') + '</li>' : ''); });
-    qi.value = new URLSearchParams(location.search).get('q') || ''; run();
-    sf.addEventListener('submit', (e) => { e.preventDefault(); run(); });
-  }
+  // hero: střídající se nápověda
+  const ph = $('.bigsearch__ph');
+  if (ph && S.types && !matchMedia('(prefers-reduced-motion: reduce)').matches) { let i = 0; setInterval(() => { i = (i + 1) % S.types.length; ph.style.opacity = 0; setTimeout(() => { ph.textContent = S.types[i]; ph.style.opacity = 1; }, 250); }, 2600); ph.style.transition = 'opacity .25s'; }
+  // stránka /search/
+  const sp = $('.spage');
+  if (sp) { const qi = $('input', sp), out = $('.spage__res', sp); const run = () => load().then(() => { const q = qi.value; const { res, fix } = search(q, 'all', 60); out.innerHTML = (fix ? `<p>${esc(T.didYouMean)}: <b>${esc(fix)}</b></p>` : '') + (res.length ? res.map((x) => `<a class="g" href="${href(x.u)}"><span class="g__meta"><span class="badge b-kind">${esc(TY[x.y] || x.y)}</span>${esc(x.c || '')}</span><span class="g__t">${mark(x.t, fix || q)}</span><span class="g__s">${mark((x.s || '').slice(0, 180), fix || q)}</span></a>`).join('') : (q ? `<p class="empty">${esc(T.noResults)}</p>` : '')); }); qi.value = new URLSearchParams(location.search).get('q') || ''; run(); qi.addEventListener('input', run); $('form', sp).addEventListener('submit', (e) => { e.preventDefault(); run(); }); }
 
   // ---------- chatbot ----------
-  const cov = $('[data-chat]'); const log = cov && $('.chat__log', cov); const form = cov && $('.chat__form', cov);
-  const history = [];
-  function openChat() { last = document.activeElement; cov.hidden = false; load(); $('input', form).focus(); }
-  const add = (cls, html) => { const d = document.createElement('div'); d.className = 'msg ' + cls; d.innerHTML = html; log.appendChild(d); log.scrollTop = log.scrollHeight; return d; };
-  const links = (arr) => arr.length ? '<ul>' + arr.map((a) => `<li><a href="${url(a.id)}">${esc(a.t)}</a></li>`).join('') + '</ul>' : '';
-  function localAnswer(q) {
-    const r = search(q, 3);
-    if (!r.length) return '<p>' + esc(L.none) + ' <a href="' + S.chapters + '">' + esc(L.chapters) + '</a>.</p>';
-    const top = r[0];
-    return `<p><strong>${esc(top.t)}</strong></p><p>${esc(snippet(top, q))}</p><p>${esc(L.more)}</p>${links(r)}`;
-  }
+  const cov = $('[data-chat]'); const log = cov && $('.chat__log', cov); const form = cov && $('.chat__form', cov); const hist = [];
+  function openChat(q) { if (!cov) return; lastFocus = document.activeElement; cov.hidden = false; load(); const i = $('input', form); if (q) { i.value = q; form.requestSubmit(); } else setTimeout(() => i.focus(), 10); }
+  const addMsg = (cls, html) => { const d = document.createElement('div'); d.className = 'msg ' + cls; d.innerHTML = html; log.appendChild(d); log.scrollTop = log.scrollHeight; return d; };
+  const linkList = (arr) => arr.length ? '<ul>' + arr.map((x) => `<li><a href="${href(x.u)}">${esc(x.t)}</a></li>`).join('') + '</ul>' : '';
   if (form) form.addEventListener('submit', async (e) => {
-    e.preventDefault();
-    const q = form.q.value.trim(); if (!q) return; form.q.value = '';
-    add('msg--me', esc(q)); const wait = add('msg--bot msg--typing', '<p>' + esc(L.searching) + '</p>');
-    await load();
-    const ctx = search(q, 5);
-    let html = null;
-    if (!S.preview) {
-      try {
-        const r = await fetch(S.chat, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ q, lang: S.lang, history: history.slice(-6), ctx: ctx.map((a) => ({ id: a.id, t: a.t, x: a.x.slice(0, 2500) })) }) });
-        if (r.ok) { const j = await r.json(); if (j.answer) { html = j.answer.split(/\n{2,}/).map((p) => `<p>${esc(p).replace(/\n/g, '<br>')}</p>`).join('') + (ctx.length ? '<p>' + esc(L.sources) + '</p>' + links(ctx.slice(0, 3)) : ''); history.push({ role: 'user', content: q }, { role: 'assistant', content: j.answer }); } }
-      } catch (err) { /* spadne na lokální odpověď */ }
-    }
-    wait.classList.remove('msg--typing'); wait.innerHTML = html || localAnswer(q);
-    log.scrollTop = log.scrollHeight;
+    e.preventDefault(); const q = form.q.value.trim(); if (!q) return; form.q.value = '';
+    addMsg('msg--me', esc(q)); const w = addMsg('msg--bot msg--typing', `<p>${esc(T.searching)}</p>`); await load();
+    const ctx = search(q, 'all', 5).res; let html = null;
+    if (!S.preview) { try { const r = await fetch(S.chat, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ q, lang: S.lang, history: hist.slice(-6) }) }); if (r.ok) { const j = await r.json(); if (j.answer) { html = j.answer.split(/\n{2,}/).map((p) => `<p>${esc(p).replace(/\n/g, '<br>')}</p>`).join('') + (ctx.length ? `<p>${esc(T.sources)}</p>` + linkList(ctx.slice(0, 3)) : ''); hist.push({ role: 'user', content: q }, { role: 'assistant', content: j.answer }); } } } catch {} }
+    if (!html) html = ctx.length ? `<p><strong>${esc(ctx[0].t)}</strong></p><p>${esc((ctx[0].s || '').slice(0, 260))}</p><p>${esc(T.more)}</p>${linkList(ctx.slice(0, 4))}` : `<p>${esc(T.none)} <a href="${href(S.guidesPath)}">${esc(T.chapters)}</a>.</p>`;
+    w.classList.remove('msg--typing'); w.innerHTML = html; log.scrollTop = log.scrollHeight;
   });
+
+  // ---------- globální kliknutí ----------
+  document.addEventListener('click', (e) => {
+    const t = e.target.closest('[data-open-search],[data-open-chat],[data-close],.vid__play[data-yt],.spoiler-gate button,[data-share],[data-copy],[data-ask]');
+    if (!t) { if (e.target.classList && e.target.classList.contains('overlay')) closeOverlays(); return; }
+    if (t.matches('[data-open-search]')) { e.preventDefault(); openSearch(t.dataset.q || ''); }
+    else if (t.matches('[data-open-chat]')) openChat();
+    else if (t.matches('[data-ask]')) openChat(t.dataset.ask);
+    else if (t.matches('[data-close]')) closeOverlays();
+    else if (t.matches('.vid__play[data-yt]')) { const f = document.createElement('iframe'); f.src = 'https://www.youtube-nocookie.com/embed/' + t.dataset.yt + '?autoplay=1&rel=0'; f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; f.title = t.getAttribute('aria-label') || 'Video'; t.replaceWith(f); }
+    else if (t.matches('.spoiler-gate button')) { if (t.dataset.spSet) setProg(Math.max(getProg(), +t.dataset.spSet)); t.closest('.spoiler-wrap').classList.add('is-open'); }
+    else if (t.matches('[data-copy]')) { navigator.clipboard?.writeText(location.href.split('#')[0]).then(() => toast(T.copied || 'Copied')).catch(() => {}); }
+    else if (t.matches('[data-share]') && navigator.share) { e.preventDefault(); navigator.share({ title: document.title, url: location.href }).catch(() => {}); }
+  });
+  document.addEventListener('keydown', (e) => {
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); openSearch(); }
+    else if (e.key === '/' && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); openSearch(); }
+    else if (e.key === 'Escape') closeOverlays();
+  });
+
+  // ---------- spoilery v seznamech ----------
+  const applySp = () => { const p = getProg(); document.documentElement.classList.toggle('show-spoilers', p >= 6); $$('[data-sp-prog]').forEach((x) => (x.value = String(p))); $$('[data-spoiler-toggle]').forEach((i) => (i.checked = p >= 6)); $$('[data-sp]').forEach((el) => { const hide = +el.dataset.sp > p; el.classList.toggle('sp-hidden', hide); if (!hide) el.classList.remove('sp-peek'); }); $$('.spoiler-wrap[data-sp-ch]').forEach((w) => { if (+w.dataset.spCh <= p) w.classList.add('is-open'); }); };
+  function setProg(p) { store.set('prog', p); store.set('spoilers', p >= 6); applySp(); }
+  $$('[data-sp-prog]').forEach((x) => x.addEventListener('change', () => setProg(+x.value)));
+  $$('[data-spoiler-toggle]').forEach((i) => i.addEventListener('change', () => setProg(i.checked ? 6 : 0)));
+  applySp();
+  // rozmazaná položka: první klik/Enter jen odkryje, druhý teprve otevře odkaz
+  const peek = (e) => { const r = e.target.closest && e.target.closest('.sp-hidden:not(.sp-peek)'); if (!r || e.target.closest('input,label,button,select')) return; e.preventDefault(); e.stopPropagation(); r.classList.add('sp-peek'); };
+  document.addEventListener('click', peek, true);
+  document.addEventListener('keydown', (e) => { if (e.key === 'Enter') peek(e); }, true);
+
+  // ---------- filtry a řazení tabulek/seznamů ----------
+  $$('[data-filterable]').forEach((root) => {
+    const rows = $$('[data-row]', root); const q = $('[data-f-q]', root); const sels = $$('[data-f]', root); const chips = $$('[data-f-chip]', root); const cnt = $('[data-count]', root);
+    let chipVal = {};
+    const run = () => {
+      const qs = norm(q ? q.value : ''); let n = 0;
+      rows.forEach((r) => {
+        let ok = !qs || norm(r.dataset.text || r.textContent).includes(qs);
+        sels.forEach((s) => { if (s.value && ok) ok = (r.dataset[s.dataset.f] || '').split(' ').includes(s.value); });
+        Object.entries(chipVal).forEach(([k, v]) => { if (v && ok) ok = (r.dataset[k] || '').split(' ').includes(v); });
+        r.hidden = !ok; if (ok) n++;
+      });
+      if (cnt) cnt.textContent = (S.t.results || ((x) => x))(n);
+    };
+    S.t.results = (n) => (S.resultsTpl || '{n}').replace('{n}', n);
+    q && q.addEventListener('input', run); sels.forEach((s) => s.addEventListener('change', run));
+    chips.forEach((c) => c.addEventListener('click', () => { const k = c.dataset.fChip, v = c.dataset.v; chipVal[k] = chipVal[k] === v ? '' : v; chips.filter((x) => x.dataset.fChip === k).forEach((x) => x.setAttribute('aria-pressed', x.dataset.v === chipVal[k])); run(); }));
+    $$('[data-f-reset]', root).forEach((b) => b.addEventListener('click', () => { if (q) q.value = ''; sels.forEach((s) => (s.value = '')); chipVal = {}; chips.forEach((x) => x.setAttribute('aria-pressed', 'false')); run(); }));
+    run();
+  });
+  $$('table[data-sortable]').forEach((tbl) => {
+    $$('th[data-sort]', tbl).forEach((th, i) => th.addEventListener('click', () => {
+      const idx = [...th.parentElement.children].indexOf(th); const num = th.dataset.sort === 'num'; const asc = th.getAttribute('aria-sort') !== 'ascending' ? (num ? false : true) : false;
+      const dir = th.getAttribute('aria-sort') === (num ? 'descending' : 'ascending') ? (num ? 'ascending' : 'descending') : (num ? 'descending' : 'ascending');
+      $$('th', tbl).forEach((x) => x.removeAttribute('aria-sort')); th.setAttribute('aria-sort', dir);
+      const tb = tbl.tBodies[0]; const rs = [...tb.rows];
+      rs.sort((a, b) => { const x = a.cells[idx].dataset.v ?? a.cells[idx].textContent, y = b.cells[idx].dataset.v ?? b.cells[idx].textContent; let c = num ? (parseFloat(x) || -1) - (parseFloat(y) || -1) : x.localeCompare(y, S.lang); return dir === 'ascending' ? c : -c; });
+      rs.forEach((r) => tb.appendChild(r)); void asc;
+    }));
+  });
+
+  // ---------- porovnání ----------
+  const tray = $('.cmptray');
+  const cmpGet = () => store.get('cmp', []);
+  const cmpSync = () => { const c = cmpGet(); $$('[data-cmp]').forEach((b) => { const on = c.includes(b.dataset.cmp); b.setAttribute('aria-pressed', on); b.textContent = on ? (S.t.cmpRemove || '−') : (S.t.cmpAdd || '+'); }); if (tray) { tray.hidden = !c.length; const n = $('b', tray); if (n) n.textContent = c.length; } };
+  $$('[data-cmp]').forEach((b) => b.addEventListener('click', () => { let c = cmpGet(); const id = b.dataset.cmp; const type = id.split(':')[0]; c = c.filter((x) => x.split(':')[0] === type); c = c.includes(id) ? c.filter((x) => x !== id) : [...c, id].slice(-3); store.set('cmp', c); cmpSync(); }));
+  cmpSync();
+  const cmpRoot = $('[data-compare]');
+  if (cmpRoot && window.CMPDATA) {
+    const D = window.CMPDATA; const c = cmpGet().map((k) => D[k]).filter(Boolean);
+    if (!c.length) cmpRoot.innerHTML = `<p class="empty">${esc(S.t.cmpEmpty || '')}</p>`;
+    else { const keys = [...new Set(c.flatMap((x) => Object.keys(x.stats)))]; const max = Object.fromEntries(keys.map((k) => [k, Math.max(...c.map((x) => x.stats[k] ?? 0))]));
+      cmpRoot.innerHTML = `<div class="cmpgrid">${c.map((x) => `<div class="ent__card"><a href="${href(x.u)}"><b style="font-size:20px">${esc(x.name)}</b></a><p style="margin:2px 0 12px;color:var(--ink-3)">${esc(x.sub || '')}</p>${keys.map((k) => { const v = x.stats[k]; return `<div class="statrow"><span>${esc((S.statNames || {})[k] || k)}</span><i style="--v:${v == null ? 0 : v * 10}%"></i><b${v != null && v === max[k] && c.length > 1 ? ' style="color:var(--gulf)"' : ''}>${v == null ? '–' : v}</b></div>`; }).join('')}<button class="btn btn--ghost btn--sm" data-cmp-rm="${esc(x.key)}">${esc(S.t.cmpRemove || 'Remove')}</button></div>`).join('')}</div>`;
+      $$('[data-cmp-rm]', cmpRoot).forEach((b) => b.addEventListener('click', () => { store.set('cmp', cmpGet().filter((k) => k !== b.dataset.cmpRm)); location.reload(); })); }
+  }
+
+  // ---------- trackery ----------
+  const trk = store.get('trk', {});
+  const trkSave = () => store.set('trk', trk);
+  // jednotky postupu: zaškrtávátko = 0/1, počítadlo (sběratelské) = n/max
+  const units = (el) => (el.matches('[data-trk-n]') ? [Math.min(+trk[el.dataset.trkN] || 0, +el.dataset.max), +el.dataset.max] : [el.checked ? 1 : 0, 1]);
+  const trkUpdate = () => { $$('[data-trk-group]').forEach((g) => { const k = g.dataset.trkGroup; let done = 0, tot = 0; $$(`[data-trk^="${k}:"],[data-trk-n^="${k}:"]`).forEach((el) => { const [d, n] = units(el); done += d; tot += n; }); const ring = $('.ring', g); const p = tot ? Math.round((done / tot) * 100) : 0; if (ring) { ring.style.setProperty('--p', p); $('span', ring).textContent = p + '%'; } const txt = $('[data-trk-txt]', g); if (txt) txt.textContent = (S.progressTpl || '{a}/{b}').replace('{a}', done).replace('{b}', tot); }); };
+  $$('[data-trk]').forEach((c) => { c.checked = !!trk[c.dataset.trk]; c.closest('tr')?.classList.toggle('is-done', c.checked); c.addEventListener('change', () => { if (c.checked) trk[c.dataset.trk] = 1; else delete trk[c.dataset.trk]; trkSave(); c.closest('tr')?.classList.toggle('is-done', c.checked); trkUpdate(); }); });
+  $$('[data-trk-n]').forEach((st) => { const k = st.dataset.trkN, max = +st.dataset.max, inp = $('input', st); const put = (v) => { v = Math.max(0, Math.min(max, Math.round(+v || 0))); if (v) trk[k] = v; else delete trk[k]; trkSave(); st._paint(); trkUpdate(); }; st._paint = () => { const v = Math.min(+trk[k] || 0, max); inp.value = v; st.classList.toggle('is-full', v >= max); st.closest('tr')?.classList.toggle('is-done', v >= max); }; st._paint(); st.addEventListener('click', (e) => { const b = e.target.closest('button[data-d]'); if (b) put((+trk[k] || 0) + +b.dataset.d); }); inp.addEventListener('change', () => put(inp.value)); inp.addEventListener('focus', () => inp.select()); });
+  trkUpdate();
+  $$('[data-trk-reset]').forEach((b) => { let armed = false; b.addEventListener('click', () => { if (!armed) { armed = true; const o = b.textContent; b.textContent = S.t.resetConfirm || 'Confirm'; setTimeout(() => { armed = false; b.textContent = o; }, 3000); return; } const k = b.dataset.trkReset; Object.keys(trk).forEach((x) => (!k || x.startsWith(k + ':')) && delete trk[x]); trkSave(); $$('[data-trk]').forEach((c) => { if (!k || c.dataset.trk.startsWith(k + ':')) { c.checked = false; c.closest('tr')?.classList.remove('is-done'); } }); $$('[data-trk-n]').forEach((st) => st._paint && st._paint()); trkUpdate(); }); });
+  $$('[data-trk-export]').forEach((b) => b.addEventListener('click', () => { navigator.clipboard?.writeText(JSON.stringify(trk)).then(() => toast(T.copied || 'Copied')); }));
+  $$('[data-trk-import]').forEach((b) => b.addEventListener('click', async () => { try { const txt = await navigator.clipboard.readText(); const d = JSON.parse(txt); Object.assign(trk, d); trkSave(); location.reload(); } catch { toast('✕'); } }));
+  // přehled postupu
+  $$('[data-trk-summary]').forEach((el) => { const k = el.dataset.trkSummary; const total = +el.dataset.total || 0; const done = Math.min(total, Object.entries(trk).filter(([x]) => x.startsWith(k + ':')).reduce((n, [, v]) => n + (+v || 1), 0)); const p = total ? Math.round(done / total * 100) : 0; const ring = $('.ring', el); if (ring) { ring.style.setProperty('--p', p); $('span', ring).textContent = p + '%'; } const t = $('[data-trk-txt]', el); if (t) t.textContent = (S.progressTpl || '{a}/{b}').replace('{a}', done).replace('{b}', total); });
+
+  // rozbalení řádku tabulky (peníze za hodinu)
+  document.addEventListener('click', (e) => { const b = e.target.closest('[data-expand]'); if (!b) return; const r = b.closest('tr,[data-row]'); const open = r.classList.toggle('is-open'); b.dataset.more ||= b.textContent; b.textContent = open ? b.dataset.less : b.dataset.more; b.setAttribute('aria-expanded', open); });
+
+  // ---------- kvíz: jaká postava jsi ----------
+  const pz = $('[data-persona]');
+  if (pz && window.PERSONA) {
+    const PZ = window.PERSONA, L = PZ.t || {}; let i = 0, pts = {};
+    const start = () => { i = 0; pts = {}; history.replaceState(null, '', location.pathname + location.search); ask(); };
+    const show = (id) => { const c = PZ.chars[id]; if (!c) return; const url = location.href.split('#')[0] + '#r=' + id;
+      pz.innerHTML = `<p class="persona__k">${esc(L.result)}</p><div class="persona__res"><span class="avatar">${esc(c.ini)}</span><div><h2>${esc(c.name)}</h2><small>${esc(c.role)}</small></div></div><p class="persona__bio">${esc(c.bio)}</p><p class="persona__acts"><a class="btn btn--hot" href="${c.url}">${esc(L.read)}</a><button class="btn btn--ghost" type="button" data-p-share>${esc(L.share)}</button><button class="btn btn--ghost" type="button" data-p-again>${esc(L.again)}</button></p>`;
+      $('[data-p-share]', pz).onclick = () => { const d = { title: document.title, text: L.result + ' ' + c.name, url }; if (navigator.share) navigator.share(d).catch(() => {}); else navigator.clipboard?.writeText(url).then(() => toast(T.copied || 'Copied')); };
+      $('[data-p-again]', pz).onclick = start; $('h2', pz).setAttribute('tabindex', '-1'); $('h2', pz).focus({ preventScroll: true }); };
+    const ask = () => { if (i >= PZ.q.length) { const best = Object.keys(PZ.chars).sort((a, b) => (pts[b] || 0) - (pts[a] || 0))[0]; history.replaceState(null, '', '#r=' + best); return show(best); }
+      const it = PZ.q[i];
+      pz.innerHTML = `<div class="quiz__bar"><i style="width:${(i / PZ.q.length) * 100}%"></i></div><p style="margin:12px 0 0;color:var(--ink-3);font-size:14px">${i + 1} / ${PZ.q.length}</p><p class="quiz__q">${esc(it.q)}</p><div class="quiz__opts">${it.o.map((o, k) => `<button type="button" data-k="${k}">${esc(o[0])}</button>`).join('')}</div>`;
+      $$('.quiz__opts button', pz).forEach((b) => (b.onclick = () => { Object.entries(it.o[+b.dataset.k][1]).forEach(([id, n]) => (pts[id] = (pts[id] || 0) + n)); i++; ask(); }));
+      $('.quiz__opts button', pz)?.focus({ preventScroll: true }); };
+    $('[data-p-start]', pz)?.addEventListener('click', start);
+    const fromHash = () => { const m = location.hash.match(/^#r=([a-z0-9-]+)/); if (m && PZ.chars[m[1]]) show(m[1]); }; fromHash(); addEventListener('hashchange', fromHash);
+  }
+
+  // ---------- obsah článku + průběh čtení ----------
+  const toc = $('.toc');
+  if (toc) { const links = $$('a', toc); const heads = links.map((a) => document.getElementById(a.hash.slice(1))).filter(Boolean); const on = () => { let cur = heads[0]; heads.forEach((h) => { if (h.getBoundingClientRect().top < 140) cur = h; }); links.forEach((a) => a.classList.toggle('is-active', cur && a.hash === '#' + cur.id)); }; addEventListener('scroll', on, { passive: true }); on(); }
+  const prog = $('.progress');
+  if (prog) { const art = $('.prose'); const on = () => { const r = art.getBoundingClientRect(); const p = Math.min(1, Math.max(0, -r.top / Math.max(1, r.height - innerHeight))); prog.style.width = (p * 100).toFixed(1) + '%'; }; addEventListener('scroll', on, { passive: true }); on(); }
+
+  // ---------- karusely ----------
+  $$('[data-rail]').forEach((w) => { const rail = $('.rail', w); $$('[data-rail-btn]', w).forEach((b) => b.addEventListener('click', () => rail.scrollBy({ left: (b.dataset.railBtn === 'next' ? 1 : -1) * rail.clientWidth * 0.85, behavior: 'smooth' }))); });
+
+  // ---------- mapa ----------
+  const mapEl = $('[data-map]');
+  if (mapEl && window.REGIONS) {
+    const panel = $('[data-map-panel]');
+    const show = (id) => { const r = window.REGIONS[id]; if (!r) return; $$('.lmap__r', mapEl).forEach((a) => a.classList.toggle('is-active', a.dataset.region === id)); panel.innerHTML = r; };
+    $$('.lmap__r', mapEl).forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); show(a.dataset.region); history.replaceState(null, '', '#' + a.dataset.region); }));
+    const h = location.hash.slice(1); if (h && window.REGIONS[h]) show(h);
+  }
+
+  // ---------- kvíz ----------
+  const qz = $('[data-quiz]');
+  if (qz && window.QUIZ) {
+    const QS = window.QUIZ; const L = S.quiz || {}; let order = [], i = 0, score = 0;
+    const start = () => { order = QS.map((_, k) => k).sort(() => Math.random() - 0.5).slice(0, Math.min(10, QS.length)); i = 0; score = 0; q(); };
+    const q = () => {
+      if (i >= order.length) { const rank = (L.ranks || [])[Math.min((L.ranks || []).length - 1, Math.floor(score / order.length * (L.ranks || [1]).length))] || ''; qz.innerHTML = `<p class="script" style="font-size:40px;margin:0">${esc(rank)}</p><p class="quiz__q">${esc((L.scoreTpl || '{a}/{b}').replace('{a}', score).replace('{b}', order.length))}</p><button class="btn btn--hot" data-q-again>${esc(L.again || 'Again')}</button>`; $('[data-q-again]', qz).onclick = start; return; }
+      const it = QS[order[i]]; const opts = it.o.map((t, k) => ({ t, k })).sort(() => Math.random() - 0.5);
+      qz.innerHTML = `<div class="quiz__bar"><i style="width:${(i / order.length) * 100}%"></i></div><p style="margin:12px 0 0;color:var(--ink-3);font-size:14px">${i + 1} / ${order.length}</p><p class="quiz__q">${esc(it.q)}</p><div class="quiz__opts">${opts.map((o) => `<button data-k="${o.k}">${esc(o.t)}</button>`).join('')}</div><p class="quiz__exp" hidden></p>`;
+      $$('.quiz__opts button', qz).forEach((b) => b.onclick = () => { const ok = +b.dataset.k === it.a; if (ok) score++; $$('.quiz__opts button', qz).forEach((x) => { x.disabled = true; if (+x.dataset.k === it.a) x.classList.add('ok'); }); if (!ok) b.classList.add('bad'); const ex = $('.quiz__exp', qz); ex.hidden = false; ex.innerHTML = esc(it.e || '') + (it.u ? ` <a href="${href(it.u)}">→</a>` : '') + `<br><button class="btn btn--light btn--sm" style="margin-top:12px" data-q-next>${esc(L.next || 'Next')}</button>`; $('[data-q-next]', qz).onclick = () => { i++; q(); }; });
+    };
+    $('[data-q-start]', qz)?.addEventListener('click', start);
+  }
+
+  // ---------- PWA ----------
+  if ('serviceWorker' in navigator && !S.preview && location.protocol === 'https:') addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
+  addEventListener('offline', () => toast(S.offline || 'Offline'));
 })();

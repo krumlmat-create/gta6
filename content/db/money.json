@@ -1,0 +1,2754 @@
+[
+ {
+  "id": "vcia-takedown-heist",
+  "name": {
+   "en": "VCIA Takedown (airport heist, story finale)",
+   "cs": "VCIA Takedown (loupež na letišti, finále příběhu)"
+  },
+  "category": "heist",
+  "payout": {
+   "min": 250000,
+   "max": 250000
+  },
+  "minutes": 60,
+  "per_hour": 250000,
+  "repeatable": "once",
+  "cooldown": null,
+  "unlock": {
+   "en": "Chapter 4, after all 12 setup missions",
+   "cs": "Kapitola 4, po všech 12 přípravných misích"
+  },
+  "who": "both",
+  "risk": "high",
+  "how": {
+   "en": "The biggest single payout in the story: you play both characters through the airport vault job, the plane chase and the landing. The $250,000 is the finale only; the setup missions pay little. Minutes cover the finale, not the setups.",
+   "cs": "Největší jednorázová odměna v příběhu: za oba hrdiny projdete loupež v trezoru letiště, honičku s letadlem i přistání. Částka 250 000 $ je jen za finále, přípravné mise platí málo. Minuty počítají jen finále."
+  },
+  "guide": "mission-vcia-takedown",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "GTABase - VCIA Takedown",
+    "url": "https://www.gtabase.com/gta-6/missions/vcia-takedown"
+   },
+   {
+    "title": "GTABase - GTA 6 heists explained",
+    "url": "https://www.gtabase.com/articles/gta-6/gta-6-heists-explained-every-big-score-confirmed-so-far"
+   }
+  ]
+ },
+ {
+  "id": "cartel-heist-sinfrontera",
+  "name": {
+   "en": "The Cartel Heist (Sinfrontera National Bank)",
+   "cs": "The Cartel Heist (Sinfrontera National Bank)"
+  },
+  "category": "heist",
+  "payout": {
+   "min": 100000,
+   "max": 150000
+  },
+  "minutes": 45,
+  "per_hour": 166700,
+  "repeatable": "once",
+  "cooldown": null,
+  "unlock": {
+   "en": "Chapter 3, after the setup missions (Heist Planning, Safe Word, Hidden Charges)",
+   "cs": "Kapitola 3, po přípravných misích (Heist Planning, Safe Word, Hidden Charges)"
+  },
+  "who": "both",
+  "risk": "high",
+  "how": {
+   "en": "Bag all 10 vault stacks before the alarm for $150,000 as the first payment; the emergency escape pays $100,000. Do not knock out or kill Lex before he disables security. PowerPyx separately lists $120,000 at the end of Chapter 3 - see conflict note in the report.",
+   "cs": "Naplňte všech 10 stohů v trezoru dřív, než se spustí alarm, a první platba je 150 000 $; nouzový útěk dá 100 000 $. Lexe neomráčejte ani nezabíjejte, než vypne zabezpečení. PowerPyx zvlášť uvádí 120 000 $ na konci kapitoly 3, tedy zdroje se rozcházejí."
+  },
+  "guide": "mission-the-cartel-heist",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "GTABase - The Cartel Heist",
+    "url": "https://www.gtabase.com/gta-6/missions/the-cartel-heist"
+   },
+   {
+    "title": "MeowDB - GTA 6 money",
+    "url": "https://meowdb.com/gta6/money"
+   },
+   {
+    "title": "PowerPyx - GTA 6 money guide",
+    "url": "https://www.powerpyx.com/?p=370489"
+   }
+  ]
+ },
+ {
+  "id": "vault-lombank-top",
+  "name": {
+   "en": "Bank vault: Lombank Downtown / Ocean Beach (top tier)",
+   "cs": "Trezor banky: Lombank Downtown / Ocean Beach (nejvyšší třída)"
+  },
+  "category": "robbery",
+  "payout": {
+   "min": 135000,
+   "max": 205000
+  },
+  "minutes": 15,
+  "per_hour": 680000,
+  "repeatable": "cooldown",
+  "cooldown": {
+   "en": "Respawn is not confirmed. PowerPyx says vaults can be re-robbed after the story; AlcastHQ says do not count on repeat payouts.",
+   "cs": "Obnovení není potvrzené. PowerPyx tvrdí, že trezory jdou po příběhu vykrást znovu; AlcastHQ radí s opakováním nepočítat."
+  },
+  "unlock": {
+   "en": "Chapter 4, optional mission 'That's Where The Money Is...'",
+   "cs": "Kapitola 4, volitelná mise 'That's Where The Money Is...'"
+  },
+  "who": "both",
+  "risk": "high",
+  "how": {
+   "en": "Tail an armored truck to the bank, slip in behind the guard while the vault is open, grab the cash and smash the deposit boxes. You get 4 stars instantly; plan a bike and a swap car. Payout is marked bills, so you need the Dye Pack Jammer and a fence like Yasmani.",
+   "cs": "Sledujte pancéřovou dodávku k bance, proklouzněte za strážným, dokud je trezor otevřený, seberte hotovost a rozbijte schránky. Hned dostanete 4 hvězdy, takže si připravte motorku a výměnné auto. Odměna jsou značkované bankovky, potřebujete Dye Pack Jammer a překupníka, třeba Yasmaniho."
+  },
+  "guide": "gta-6-bank-vault-robberies-the-best-money",
+  "estimate": true,
+  "status": "confirmed",
+  "sources": [
+   {
+    "title": "PowerPyx - GTA 6 money guide",
+    "url": "https://www.powerpyx.com/?p=370489"
+   },
+   {
+    "title": "PowerPyx - GTA 6 bank jobs",
+    "url": "https://www.powerpyx.com/?p=372653"
+   },
+   {
+    "title": "Metaforge - GTA 6 bank robbery locations",
+    "url": "https://metaforge.app/gta-6/gta-6-bank-robbery-locations-every-bank-job-and-vault"
+   },
+   {
+    "title": "AlcastHQ - GTA 6 Robberies",
+    "url": "https://alcasthq.com/gta-6-robberies/"
+   }
+  ]
+ },
+ {
+  "id": "vault-upper-tier",
+  "name": {
+   "en": "Bank vault: Fleeca VCIA / Fleeca Downtown / Shorefront Ocean Beach",
+   "cs": "Trezor banky: Fleeca VCIA / Fleeca Downtown / Shorefront Ocean Beach"
+  },
+  "category": "robbery",
+  "payout": {
+   "min": 95000,
+   "max": 150000
+  },
+  "minutes": 15,
+  "per_hour": 490000,
+  "repeatable": "cooldown",
+  "cooldown": {
+   "en": "Respawn is not confirmed. PowerPyx says vaults can be re-robbed after the story; AlcastHQ says do not count on repeat payouts.",
+   "cs": "Obnovení není potvrzené. PowerPyx tvrdí, že trezory jdou po příběhu vykrást znovu; AlcastHQ radí s opakováním nepočítat."
+  },
+  "unlock": {
+   "en": "Chapter 4, optional mission 'That's Where The Money Is...'",
+   "cs": "Kapitola 4, volitelná mise 'That's Where The Money Is...'"
+  },
+  "who": "both",
+  "risk": "high",
+  "how": {
+   "en": "Same vault routine as the Lombank jobs, a notch smaller: wait for a security van, enter with the guard, loot and flee on a fast bike. Ranges are per bank and come from one data set (Fleeca VCIA and Downtown $100k-150k, Shorefront $95k-140k).",
+   "cs": "Stejný postup jako u Lombanku, jen menší kořist: počkejte na dodávku, vejděte se strážným, vyberte a ujeďte na rychlé motorce. Rozsahy platí pro jednotlivé banky a pocházejí z jedné databáze (Fleeca VCIA a Downtown 100-150 tis. $, Shorefront 95-140 tis. $)."
+  },
+  "guide": "gta-6-bank-locations-all-22-bank-jobs-payouts",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "PowerPyx - GTA 6 bank jobs",
+    "url": "https://www.powerpyx.com/?p=372653"
+   },
+   {
+    "title": "Metaforge - GTA 6 bank robbery locations",
+    "url": "https://metaforge.app/gta-6/gta-6-bank-robbery-locations-every-bank-job-and-vault"
+   },
+   {
+    "title": "Bloxodes - GTA 6 how to make money fast",
+    "url": "https://bloxodes.com/articles/gta-6-how-to-make-money-fast"
+   }
+  ]
+ },
+ {
+  "id": "vault-lower-tier",
+  "name": {
+   "en": "Bank vault: Fleeca Tequesta / Fleeca Ocean Beach / second Lombank Ocean Beach",
+   "cs": "Trezor banky: Fleeca Tequesta / Fleeca Ocean Beach / druhý Lombank Ocean Beach"
+  },
+  "category": "robbery",
+  "payout": {
+   "min": 65000,
+   "max": 135000
+  },
+  "minutes": 15,
+  "per_hour": 400000,
+  "repeatable": "cooldown",
+  "cooldown": {
+   "en": "Respawn is not confirmed. PowerPyx says vaults can be re-robbed after the story; AlcastHQ says do not count on repeat payouts.",
+   "cs": "Obnovení není potvrzené. PowerPyx tvrdí, že trezory jdou po příběhu vykrást znovu; AlcastHQ radí s opakováním nepočítat."
+  },
+  "unlock": {
+   "en": "Chapter 4, optional mission 'That's Where The Money Is...'",
+   "cs": "Kapitola 4, volitelná mise 'That's Where The Money Is...'"
+  },
+  "who": "both",
+  "risk": "high",
+  "how": {
+   "en": "The cheapest vaults: Fleeca Tequesta $65k-110k, Fleeca Ocean Beach and the second Lombank in Ocean Beach $75k-135k. Same 4-star start and fence rules as the other vaults.",
+   "cs": "Nejméně výnosné trezory: Fleeca Tequesta 65-110 tis. $, Fleeca Ocean Beach a druhý Lombank v Ocean Beach 75-135 tis. $. Platí stejná 4hvězdičková policejní reakce a pravidla překupníků."
+  },
+  "guide": "gta-6-bank-locations-all-22-bank-jobs-payouts",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "PowerPyx - GTA 6 bank jobs",
+    "url": "https://www.powerpyx.com/?p=372653"
+   },
+   {
+    "title": "Metaforge - GTA 6 bank robbery locations",
+    "url": "https://metaforge.app/gta-6/gta-6-bank-robbery-locations-every-bank-job-and-vault"
+   },
+   {
+    "title": "Bloxodes - GTA 6 how to make money fast",
+    "url": "https://bloxodes.com/articles/gta-6-how-to-make-money-fast"
+   }
+  ]
+ },
+ {
+  "id": "small-bank-premium",
+  "name": {
+   "en": "Small bank: Lombank Bayside / Lombank Ocean Beach / Druthers State Bank",
+   "cs": "Malá banka: Lombank Bayside / Lombank Ocean Beach / Druthers State Bank"
+  },
+  "category": "robbery",
+  "payout": {
+   "min": 15000,
+   "max": 45000
+  },
+  "minutes": 10,
+  "per_hour": 180000,
+  "repeatable": "cooldown",
+  "cooldown": {
+   "en": "Respawn time is not published; guides disagree on whether it comes back at all.",
+   "cs": "Čas obnovení nikde není uvedený a návody se rozcházejí v tom, jestli se cíl vůbec vrací."
+  },
+  "unlock": {
+   "en": "Chapter 3, after 'Credit Check'",
+   "cs": "Kapitola 3, po misi 'Credit Check'"
+  },
+  "who": "both",
+  "risk": "high",
+  "how": {
+   "en": "The three best-paying small banks. Loot both the cash drawer and the safe; the money is marked bills, so equip the Dye Pack Jammer first.",
+   "cs": "Tři nejlépe platící malé banky. Vyberte pokladnu i trezor; peníze jsou značkované, takže si nejdřív vezměte Dye Pack Jammer."
+  },
+  "guide": "gta-6-bank-locations-all-22-bank-jobs-payouts",
+  "estimate": true,
+  "status": "confirmed",
+  "sources": [
+   {
+    "title": "PowerPyx - GTA 6 bank jobs",
+    "url": "https://www.powerpyx.com/?p=372653"
+   },
+   {
+    "title": "Metaforge - GTA 6 robberies and heists guide",
+    "url": "https://metaforge.app/gta-6/gta-6-robberies-heists-guide"
+   },
+   {
+    "title": "Bloxodes - GTA 6 robberies wiki",
+    "url": "https://bloxodes.com/wiki/gta-6/robberies"
+   }
+  ]
+ },
+ {
+  "id": "small-bank-mid",
+  "name": {
+   "en": "Small bank: Gibson Brothers Bank / Fleeca Washington Beach",
+   "cs": "Malá banka: Gibson Brothers Bank / Fleeca Washington Beach"
+  },
+  "category": "robbery",
+  "payout": {
+   "min": 10000,
+   "max": 30000
+  },
+  "minutes": 10,
+  "per_hour": 120000,
+  "repeatable": "cooldown",
+  "cooldown": {
+   "en": "Respawn time is not published; guides disagree on whether it comes back at all.",
+   "cs": "Čas obnovení nikde není uvedený a návody se rozcházejí v tom, jestli se cíl vůbec vrací."
+  },
+  "unlock": {
+   "en": "Chapter 3, after 'Credit Check'",
+   "cs": "Kapitola 3, po misi 'Credit Check'"
+  },
+  "who": "both",
+  "risk": "high",
+  "how": {
+   "en": "Mid-sized bank job: register plus safe, marked bills. Gibson Brothers Bank in Mariana also shows up in gameplay footage at $10,000-30,000.",
+   "cs": "Středně velká bankovní loupež: pokladna plus trezor, značkované bankovky. Gibson Brothers Bank v Mariana se objevuje i v záběrech ze hry s 10-30 tis. $."
+  },
+  "guide": "gta-6-bank-locations-all-22-bank-jobs-payouts",
+  "estimate": true,
+  "status": "confirmed",
+  "sources": [
+   {
+    "title": "PowerPyx - GTA 6 bank jobs",
+    "url": "https://www.powerpyx.com/?p=372653"
+   },
+   {
+    "title": "MeowDB - GTA 6 money",
+    "url": "https://meowdb.com/gta6/money"
+   }
+  ]
+ },
+ {
+  "id": "small-bank-standard",
+  "name": {
+   "en": "Small bank: standard Fleeca / Shorefront / Lombank branches",
+   "cs": "Malá banka: běžné pobočky Fleeca / Shorefront / Lombank"
+  },
+  "category": "robbery",
+  "payout": {
+   "min": 5000,
+   "max": 20000
+  },
+  "minutes": 10,
+  "per_hour": 75000,
+  "repeatable": "cooldown",
+  "cooldown": {
+   "en": "Respawn time is not published; guides disagree on whether it comes back at all.",
+   "cs": "Čas obnovení nikde není uvedený a návody se rozcházejí v tom, jestli se cíl vůbec vrací."
+  },
+  "unlock": {
+   "en": "Chapter 3, after 'Credit Check'",
+   "cs": "Kapitola 3, po misi 'Credit Check'"
+  },
+  "who": "both",
+  "risk": "high",
+  "how": {
+   "en": "The ten low-end bank branches pay roughly $5,000-20,000 (some capped at $15,000). Mostly worth it for the 100% checklist, not for income.",
+   "cs": "Deset slabších poboček vynese zhruba 5-20 tis. $ (některé nejvýš 15 tis.). Hodí se hlavně do 100% dokončení, ne jako příjem."
+  },
+  "guide": "gta-6-bank-locations-all-22-bank-jobs-payouts",
+  "estimate": true,
+  "status": "confirmed",
+  "sources": [
+   {
+    "title": "PowerPyx - GTA 6 bank jobs",
+    "url": "https://www.powerpyx.com/?p=372653"
+   },
+   {
+    "title": "Metaforge - GTA 6 robberies and heists guide",
+    "url": "https://metaforge.app/gta-6/gta-6-robberies-heists-guide"
+   },
+   {
+    "title": "Bloxodes - GTA 6 how to make money fast",
+    "url": "https://bloxodes.com/articles/gta-6-how-to-make-money-fast"
+   }
+  ]
+ },
+ {
+  "id": "jewelry-store-top",
+  "name": {
+   "en": "Jewelry store: top tier (Vice City jewelers, Skala, Kowalski)",
+   "cs": "Klenotnictví: nejvyšší třída (jewelers ve Vice City, Skala, Kowalski)"
+  },
+  "category": "robbery",
+  "payout": {
+   "min": 14000,
+   "max": 25000
+  },
+  "minutes": 8,
+  "per_hour": 146200,
+  "repeatable": "cooldown",
+  "cooldown": {
+   "en": "Respawn time is not published; guides disagree on whether it comes back at all.",
+   "cs": "Čas obnovení nikde není uvedený a návody se rozcházejí v tom, jestli se cíl vůbec vrací."
+  },
+  "unlock": {
+   "en": "Chapter 3, after 'Yasmani's Jewelry Jobs'",
+   "cs": "Kapitola 3, po misi 'Yasmani's Jewelry Jobs'"
+  },
+  "who": "both",
+  "risk": "medium",
+  "how": {
+   "en": "Smash the display cases, then loot the back-room safe; the safe is needed for the robbery to count. Stores like Donovan Banks & Co., Icegem, Blanc & Giroux and Covgari pay best. Sell the jewelry to Yasmani.",
+   "cs": "Rozbijte vitríny a vyberte trezor v zadní místnosti; bez něj se loupež nepočítá. Nejlépe platí obchody jako Donovan Banks & Co., Icegem, Blanc & Giroux a Covgari. Šperky prodejte Yasmanimu."
+  },
+  "guide": "pawn-shops-jewelry-stores-and-payday-loans-gta-6-payouts",
+  "estimate": true,
+  "status": "confirmed",
+  "sources": [
+   {
+    "title": "PowerPyx - GTA 6 money guide",
+    "url": "https://www.powerpyx.com/?p=370489"
+   },
+   {
+    "title": "Insider Gaming - GTA 6 money making",
+    "url": "https://insider-gaming.com/gta-6-money-making/"
+   },
+   {
+    "title": "PowerPyx - GTA 6 jewelry stores and pawn shops",
+    "url": "https://www.powerpyx.com/?p=372655"
+   },
+   {
+    "title": "Bloxodes - GTA 6 robberies wiki",
+    "url": "https://bloxodes.com/wiki/gta-6/robberies"
+   }
+  ]
+ },
+ {
+  "id": "jewelry-store-mid",
+  "name": {
+   "en": "Jewelry store: mid tier ($9k-20k)",
+   "cs": "Klenotnictví: střední třída (9-20 tis. $)"
+  },
+  "category": "robbery",
+  "payout": {
+   "min": 9000,
+   "max": 20000
+  },
+  "minutes": 8,
+  "per_hour": 108800,
+  "repeatable": "cooldown",
+  "cooldown": {
+   "en": "Respawn time is not published; guides disagree on whether it comes back at all.",
+   "cs": "Čas obnovení nikde není uvedený a návody se rozcházejí v tom, jestli se cíl vůbec vrací."
+  },
+  "unlock": {
+   "en": "Chapter 3, after 'Yasmani's Jewelry Jobs'",
+   "cs": "Kapitola 3, po misi 'Yasmani's Jewelry Jobs'"
+  },
+  "who": "both",
+  "risk": "medium",
+  "how": {
+   "en": "Same routine, smaller take: Victoria Lee Jeweler, Brilliant Cuts, Plush, All That Glitters, Peacock and Marshal's.",
+   "cs": "Stejný postup, menší kořist: Victoria Lee Jeweler, Brilliant Cuts, Plush, All That Glitters, Peacock a Marshal's."
+  },
+  "guide": "pawn-shops-jewelry-stores-and-payday-loans-gta-6-payouts",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "PowerPyx - GTA 6 jewelry stores and pawn shops",
+    "url": "https://www.powerpyx.com/?p=372655"
+   },
+   {
+    "title": "Bloxodes - GTA 6 robberies wiki",
+    "url": "https://bloxodes.com/wiki/gta-6/robberies"
+   }
+  ]
+ },
+ {
+  "id": "jewelry-store-low",
+  "name": {
+   "en": "Jewelry store: low tier ($1k-12k)",
+   "cs": "Klenotnictví: nejnižší třída (1-12 tis. $)"
+  },
+  "category": "robbery",
+  "payout": {
+   "min": 1000,
+   "max": 12000
+  },
+  "minutes": 8,
+  "per_hour": 48800,
+  "repeatable": "cooldown",
+  "cooldown": {
+   "en": "Respawn time is not published; guides disagree on whether it comes back at all.",
+   "cs": "Čas obnovení nikde není uvedený a návody se rozcházejí v tom, jestli se cíl vůbec vrací."
+  },
+  "unlock": {
+   "en": "Chapter 3, after 'Yasmani's Jewelry Jobs'",
+   "cs": "Kapitola 3, po misi 'Yasmani's Jewelry Jobs'"
+  },
+  "who": "both",
+  "risk": "medium",
+  "how": {
+   "en": "The weakest jewelers (The Siren's Chest, The Jewelry Place, Crown Jewels $1k-10k; Richardson Jewelry & Diamonds $4.5k-12k). Skip them unless you are passing by.",
+   "cs": "Nejslabší klenotnictví (The Siren's Chest, The Jewelry Place, Crown Jewels 1-10 tis. $; Richardson Jewelry & Diamonds 4,5-12 tis. $). Neobjíždějte je, jen když jste poblíž."
+  },
+  "guide": "pawn-shops-jewelry-stores-and-payday-loans-gta-6-payouts",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "PowerPyx - GTA 6 jewelry stores and pawn shops",
+    "url": "https://www.powerpyx.com/?p=372655"
+   },
+   {
+    "title": "Bloxodes - GTA 6 robberies wiki",
+    "url": "https://bloxodes.com/wiki/gta-6/robberies"
+   }
+  ]
+ },
+ {
+  "id": "pawn-shop-best",
+  "name": {
+   "en": "Pawn shop: best tier ($4.5k-12k)",
+   "cs": "Zastavárna: lepší třída (4,5-12 tis. $)"
+  },
+  "category": "robbery",
+  "payout": {
+   "min": 4500,
+   "max": 12000
+  },
+  "minutes": 7,
+  "per_hour": 70700,
+  "repeatable": "cooldown",
+  "cooldown": {
+   "en": "Respawn time is not published; guides disagree on whether it comes back at all.",
+   "cs": "Čas obnovení nikde není uvedený a návody se rozcházejí v tom, jestli se cíl vůbec vrací."
+  },
+  "unlock": {
+   "en": "Chapter 2, after 'Coffee Break'",
+   "cs": "Kapitola 2, po misi 'Coffee Break'"
+  },
+  "who": "both",
+  "risk": "medium",
+  "how": {
+   "en": "Rob the display cases and back-room safe (Vice City Pawn, Hamlet Pawn, Dorado Pawn Shop and others). Clerks shoot back and breaking cases can give 2 stars; knock the clerk out instead.",
+   "cs": "Vykraďte vitríny a trezor v zadní místnosti (Vice City Pawn, Hamlet Pawn, Dorado Pawn Shop a další). Prodavači střílejí a rozbití vitrín může dát 2 hvězdy; prodavače radši omráčte."
+  },
+  "guide": "pawn-shops-jewelry-stores-and-payday-loans-gta-6-payouts",
+  "estimate": true,
+  "status": "confirmed",
+  "sources": [
+   {
+    "title": "PowerPyx - GTA 6 jewelry stores and pawn shops",
+    "url": "https://www.powerpyx.com/?p=372655"
+   },
+   {
+    "title": "Bloxodes - GTA 6 robberies wiki",
+    "url": "https://bloxodes.com/wiki/gta-6/robberies"
+   },
+   {
+    "title": "MeowDB - GTA 6 money",
+    "url": "https://meowdb.com/gta6/money"
+   }
+  ]
+ },
+ {
+  "id": "pawn-shop-low",
+  "name": {
+   "en": "Pawn shop: low tier ($1k-10k)",
+   "cs": "Zastavárna: nižší třída (1-10 tis. $)"
+  },
+  "category": "robbery",
+  "payout": {
+   "min": 1000,
+   "max": 10000
+  },
+  "minutes": 7,
+  "per_hour": 47100,
+  "repeatable": "cooldown",
+  "cooldown": {
+   "en": "Respawn time is not published; guides disagree on whether it comes back at all.",
+   "cs": "Čas obnovení nikde není uvedený a návody se rozcházejí v tom, jestli se cíl vůbec vrací."
+  },
+  "unlock": {
+   "en": "Chapter 2, after 'Coffee Break'",
+   "cs": "Kapitola 2, po misi 'Coffee Break'"
+  },
+  "who": "both",
+  "risk": "medium",
+  "how": {
+   "en": "Pawn City, Fast Cash, Down Town Pawn, Avery Pawn and Buck's Jewelry & Pawn pay the least.",
+   "cs": "Pawn City, Fast Cash, Down Town Pawn, Avery Pawn a Buck's Jewelry & Pawn platí nejméně."
+  },
+  "guide": "pawn-shops-jewelry-stores-and-payday-loans-gta-6-payouts",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "PowerPyx - GTA 6 jewelry stores and pawn shops",
+    "url": "https://www.powerpyx.com/?p=372655"
+   },
+   {
+    "title": "Bloxodes - GTA 6 robberies wiki",
+    "url": "https://bloxodes.com/wiki/gta-6/robberies"
+   }
+  ]
+ },
+ {
+  "id": "payday-loans-little-cuba",
+  "name": {
+   "en": "Payday Loans: Little Cuba store",
+   "cs": "Payday Loans: pobočka v Little Cuba"
+  },
+  "category": "robbery",
+  "payout": {
+   "min": 15000,
+   "max": 25000
+  },
+  "minutes": 8,
+  "per_hour": 150000,
+  "repeatable": "cooldown",
+  "cooldown": {
+   "en": "Respawn time is not published; guides disagree on whether it comes back at all.",
+   "cs": "Čas obnovení nikde není uvedený a návody se rozcházejí v tom, jestli se cíl vůbec vrací."
+  },
+  "unlock": {
+   "en": "Chapter 3, after 'Credit Check' (Dye Pack Jammer needed)",
+   "cs": "Kapitola 3, po misi 'Credit Check' (nutný Dye Pack Jammer)"
+  },
+  "who": "both",
+  "risk": "medium",
+  "how": {
+   "en": "The best of the seven Payday Loans stores. Marked bills, so jammer first. Robbing two of these for Yasmani also unlocks his $10,000 van tips and garage pickup.",
+   "cs": "Nejlepší ze sedmi poboček Payday Loans. Značkované bankovky, takže nejdřív jammer. Vykradení dvou poboček pro Yasmaniho navíc odemkne jeho tipy na dodávky za 10 000 $ a vyzvednutí zboží z garáže."
+  },
+  "guide": "pawn-shops-jewelry-stores-and-payday-loans-gta-6-payouts",
+  "estimate": true,
+  "status": "confirmed",
+  "sources": [
+   {
+    "title": "PowerPyx - GTA 6 payday loans",
+    "url": "https://www.powerpyx.com/?p=372654"
+   },
+   {
+    "title": "PowerPyx - GTA 6 money guide",
+    "url": "https://www.powerpyx.com/?p=370489"
+   },
+   {
+    "title": "Bloxodes - GTA 6 robberies wiki",
+    "url": "https://bloxodes.com/wiki/gta-6/robberies"
+   }
+  ]
+ },
+ {
+  "id": "payday-loans-standard",
+  "name": {
+   "en": "Payday Loans: five standard stores",
+   "cs": "Payday Loans: pět běžných poboček"
+  },
+  "category": "robbery",
+  "payout": {
+   "min": 5000,
+   "max": 15000
+  },
+  "minutes": 8,
+  "per_hour": 75000,
+  "repeatable": "cooldown",
+  "cooldown": {
+   "en": "Respawn time is not published; guides disagree on whether it comes back at all.",
+   "cs": "Čas obnovení nikde není uvedený a návody se rozcházejí v tom, jestli se cíl vůbec vrací."
+  },
+  "unlock": {
+   "en": "Chapter 3, after 'Credit Check' (Dye Pack Jammer needed)",
+   "cs": "Kapitola 3, po misi 'Credit Check' (nutný Dye Pack Jammer)"
+  },
+  "who": "both",
+  "risk": "medium",
+  "how": {
+   "en": "Quick Buck (Hamlet, La Perle), Payline Loans 247, and the Southside and Rockridge Payday Loans Stores. Marked bills.",
+   "cs": "Quick Buck (Hamlet, La Perle), Payline Loans 247 a pobočky Payday Loans Store v Southside a Rockridge. Značkované bankovky."
+  },
+  "guide": "pawn-shops-jewelry-stores-and-payday-loans-gta-6-payouts",
+  "estimate": true,
+  "status": "confirmed",
+  "sources": [
+   {
+    "title": "PowerPyx - GTA 6 payday loans",
+    "url": "https://www.powerpyx.com/?p=372654"
+   },
+   {
+    "title": "PowerPyx - GTA 6 money guide",
+    "url": "https://www.powerpyx.com/?p=370489"
+   },
+   {
+    "title": "Bloxodes - GTA 6 robberies wiki",
+    "url": "https://bloxodes.com/wiki/gta-6/robberies"
+   }
+  ]
+ },
+ {
+  "id": "payday-loans-cash-flow",
+  "name": {
+   "en": "Payday Loans: Cash Flow (Kelly)",
+   "cs": "Payday Loans: Cash Flow (Kelly)"
+  },
+  "category": "robbery",
+  "payout": {
+   "min": 2000,
+   "max": 10000
+  },
+  "minutes": 8,
+  "per_hour": 45000,
+  "repeatable": "cooldown",
+  "cooldown": {
+   "en": "Respawn time is not published; guides disagree on whether it comes back at all.",
+   "cs": "Čas obnovení nikde není uvedený a návody se rozcházejí v tom, jestli se cíl vůbec vrací."
+  },
+  "unlock": {
+   "en": "Chapter 3, after 'Credit Check'",
+   "cs": "Kapitola 3, po misi 'Credit Check'"
+  },
+  "who": "both",
+  "risk": "medium",
+  "how": {
+   "en": "The weakest of the seven Payday Loans stores; do it only for the all-seven checklist.",
+   "cs": "Nejslabší ze sedmi Payday Loans; dělejte ji jen kvůli splnění všech sedmi."
+  },
+  "guide": "pawn-shops-jewelry-stores-and-payday-loans-gta-6-payouts",
+  "estimate": true,
+  "status": "confirmed",
+  "sources": [
+   {
+    "title": "PowerPyx - GTA 6 payday loans",
+    "url": "https://www.powerpyx.com/?p=372654"
+   },
+   {
+    "title": "PowerPyx - GTA 6 money guide",
+    "url": "https://www.powerpyx.com/?p=370489"
+   },
+   {
+    "title": "Bloxodes - GTA 6 robberies wiki",
+    "url": "https://bloxodes.com/wiki/gta-6/robberies"
+   }
+  ]
+ },
+ {
+  "id": "store-back-door-snap-gun",
+  "name": {
+   "en": "Stores with a back door (Snap Gun robbery)",
+   "cs": "Obchody se zadními dveřmi (loupež se Snap Gunem)"
+  },
+  "category": "robbery",
+  "payout": {
+   "min": 6000,
+   "max": 15000
+  },
+  "minutes": 8,
+  "per_hour": 78800,
+  "repeatable": "cooldown",
+  "cooldown": {
+   "en": "Respawn time is not published; guides disagree on whether it comes back at all.",
+   "cs": "Čas obnovení nikde není uvedený a návody se rozcházejí v tom, jestli se cíl vůbec vrací."
+  },
+  "unlock": {
+   "en": "Chapter 3, after you get the Snap Gun",
+   "cs": "Kapitola 3, po získání Snap Gunu"
+  },
+  "who": "both",
+  "risk": "medium",
+  "how": {
+   "en": "Use the Snap Gun on the back-door lock and small safes to get in quietly. PC Gamer is the only source for the range, so treat it as a rough figure.",
+   "cs": "Snap Gunem tiše otevřete zámek zadních dveří a malé trezory. Rozsah uvádí jen PC Gamer, berte ho jako hrubý odhad."
+  },
+  "guide": "gta-6-robberies-every-type-from-stores",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "PC Gamer - GTA 6: The fastest ways to make money",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"
+   }
+  ]
+ },
+ {
+  "id": "stick-up-liquor-store",
+  "name": {
+   "en": "Stick-up: liquor store",
+   "cs": "Přepadení: obchod s alkoholem"
+  },
+  "category": "robbery",
+  "payout": {
+   "min": 100,
+   "max": 3000
+  },
+  "minutes": 3,
+  "per_hour": 31000,
+  "repeatable": "cooldown",
+  "cooldown": {
+   "en": "Respawn time is not published; guides disagree on whether it comes back at all.",
+   "cs": "Čas obnovení nikde není uvedený a návody se rozcházejí v tom, jestli se cíl vůbec vrací."
+  },
+  "unlock": {
+   "en": "From the start",
+   "cs": "Od začátku"
+  },
+  "who": "both",
+  "risk": "low",
+  "how": {
+   "en": "Walk in, hold up the clerk, empty the register. 14 liquor stores; one of our guides lists $100-3,000 per store.",
+   "cs": "Vejděte, přepadněte prodavače a vyprázdněte kasu. Je jich 14; jeden z našich návodů uvádí 100-3 000 $ za obchod."
+  },
+  "guide": "gta-6-robberies-every-type-from-stores",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "PowerPyx - GTA 6 bars and nightlife",
+    "url": "https://www.powerpyx.com/?p=371152"
+   },
+   {
+    "title": "VGC - How to make money in GTA 6",
+    "url": "https://www.videogameschronicle.com/guide/how-to-make-money-in-gta-6/"
+   }
+  ]
+ },
+ {
+  "id": "stick-up-convenience-store",
+  "name": {
+   "en": "Stick-up: convenience store / gas station / fast food",
+   "cs": "Přepadení: večerka / benzinka / fast food"
+  },
+  "category": "robbery",
+  "payout": {
+   "min": 50,
+   "max": 500
+  },
+  "minutes": 3,
+  "per_hour": 5500,
+  "repeatable": "cooldown",
+  "cooldown": {
+   "en": "Respawn time is not published; guides disagree on whether it comes back at all.",
+   "cs": "Čas obnovení nikde není uvedený a návody se rozcházejí v tom, jestli se cíl vůbec vrací."
+  },
+  "unlock": {
+   "en": "From the start",
+   "cs": "Od začátku"
+  },
+  "who": "both",
+  "risk": "low",
+  "how": {
+   "en": "91 small stick-ups across the map. The only hard numbers are $50-500 for Dale's Shopwell (gameplay footage) and 'a couple of thousand at most' from the guides. Good for Chapter 1 pocket cash only.",
+   "cs": "Na mapě je 91 malých přepadení. Jediná konkrétní čísla jsou 50-500 $ u Dale's Shopwell (záběry ze hry) a 'nanejvýš pár tisíc' z návodů. Vhodné jen na kapesné v kapitole 1."
+  },
+  "guide": "how-rob-a-store-step-by-step-gta-6",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "MeowDB - GTA 6 money",
+    "url": "https://meowdb.com/gta6/money"
+   },
+   {
+    "title": "GTABase - How to make money in GTA 6",
+    "url": "https://www.gtabase.com/articles/gta-6/how-to-make-money-in-gta-6-full-money-making-guide"
+   },
+   {
+    "title": "GamerFuzion - GTA 6 Money Guide",
+    "url": "https://www.gamerfuzion.com/gta-6-money-guide-how-to-make-money-fast/"
+   }
+  ]
+ },
+ {
+  "id": "gang-operation-mid",
+  "name": {
+   "en": "Gang operation: mid-tier compounds (e.g. San4San, Fishing Shacks)",
+   "cs": "Gangová operace: střední úroveň (např. San4San, Fishing Shacks)"
+  },
+  "category": "robbery",
+  "payout": {
+   "min": 4000,
+   "max": 16800
+  },
+  "minutes": 12,
+  "per_hour": 52000,
+  "repeatable": "cooldown",
+  "cooldown": {
+   "en": "Cleared operations grey out and come back after a while; no timer is published.",
+   "cs": "Vyčištěné operace zešednou a po čase se vrátí; přesný čas nikdo neuvádí."
+  },
+  "unlock": {
+   "en": "From the start; each gang opens as you meet it in the story",
+   "cs": "Od začátku; každý gang se otevírá, jak ho potkáte v příběhu"
+  },
+  "who": "both",
+  "risk": "high",
+  "how": {
+   "en": "Fight or sneak through a compound and take the safe cash plus drugs to sell at a fence (Tyrone pays best for narcotics). Reported takes: San4San Janjak's Garage $11,300-16,800, Fishing Shacks $4,000-16,000. One site lists up to $47,200 at La Cascara Motel (single source). Fence cut not included.",
+   "cs": "Probojujte se nebo proplížte areálem a vezměte hotovost ze seifu i drogy k prodeji překupníkovi (Tyrone platí za drogy nejlépe). Hlášené kořisti: San4San Janjak's Garage 11 300-16 800 $, Fishing Shacks 4 000-16 000 $. Jeden web uvádí až 47 200 $ v La Cascara Motel (jediný zdroj). Podíl překupníka není započítán."
+  },
+  "guide": "gta-6-robberies-every-type-from-stores",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "MeowDB - GTA 6 money",
+    "url": "https://meowdb.com/gta6/money"
+   },
+   {
+    "title": "Bloxodes - GTA 6 robberies wiki",
+    "url": "https://bloxodes.com/wiki/gta-6/robberies"
+   },
+   {
+    "title": "Bloxodes - GTA 6 how to make money fast",
+    "url": "https://bloxodes.com/articles/gta-6-how-to-make-money-fast"
+   },
+   {
+    "title": "KeenGamer - How to rob illegal operations in GTA 6",
+    "url": "https://www.keengamer.com/articles/guides/how-to-rob-illegal-operations-in-gta-6-all-9-gangs-and-the-pest-control-trophy/"
+   }
+  ]
+ },
+ {
+  "id": "gang-operation-low",
+  "name": {
+   "en": "Gang operation: low-tier hideouts (e.g. Exotic Animals Front, Manatee Motel)",
+   "cs": "Gangová operace: slabší úkryty (např. Exotic Animals Front, Manatee Motel)"
+  },
+  "category": "robbery",
+  "payout": {
+   "min": 900,
+   "max": 2800
+  },
+  "minutes": 8,
+  "per_hour": 13900,
+  "repeatable": "cooldown",
+  "cooldown": {
+   "en": "Cleared operations grey out and come back after a while; no timer is published.",
+   "cs": "Vyčištěné operace zešednou a po čase se vrátí; přesný čas nikdo neuvádí."
+  },
+  "unlock": {
+   "en": "From the start",
+   "cs": "Od začátku"
+  },
+  "who": "both",
+  "risk": "high",
+  "how": {
+   "en": "Small operations with Medium security: Exotic Animals Front shows a $900-1,100 take on the map, Manatee Motel about $2,800. A firefight for pocket change.",
+   "cs": "Malé operace se Střední ostrahou: Exotic Animals Front ukazuje na mapě kořist 900-1 100 $, Manatee Motel asi 2 800 $. Přestřelka za drobné."
+  },
+  "guide": "gta-6-robberies-every-type-from-stores",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "KeenGamer - How to rob illegal operations in GTA 6",
+    "url": "https://www.keengamer.com/articles/guides/how-to-rob-illegal-operations-in-gta-6-all-9-gangs-and-the-pest-control-trophy/"
+   },
+   {
+    "title": "Bloxodes - GTA 6 robberies wiki",
+    "url": "https://bloxodes.com/wiki/gta-6/robberies"
+   }
+  ]
+ },
+ {
+  "id": "yasmani-atm-jobs",
+  "name": {
+   "en": "Yasmani's ATM jobs (Megamart, Casino, Xero Gas)",
+   "cs": "Yasmaniho práce s bankomaty (Megamart, Casino, Xero Gas)"
+  },
+  "category": "robbery",
+  "payout": {
+   "min": 30000,
+   "max": 40000
+  },
+  "minutes": 25,
+  "per_hour": 84000,
+  "repeatable": "once",
+  "cooldown": null,
+  "unlock": {
+   "en": "Chapter 3, Little Cuba, after the jewelry jobs and 'Credit Check'",
+   "cs": "Kapitola 3, Little Cuba, po klenotnických pracích a misi 'Credit Check'"
+  },
+  "who": "both",
+  "risk": "high",
+  "how": {
+   "en": "Tow three tipped-off ATMs out of the wall with a winch vehicle; together they pay about $30,000-40,000 in marked bills. The ATMs are only full for one in-game day. Minutes are for all three.",
+   "cs": "Vyrvěte vyvrtným vozidlem tři ATM, na které dostanete tip; dohromady dají asi 30-40 tis. $ ve značkovaných bankovkách. Bankomaty jsou plné jen jeden herní den. Minuty platí za všechny tři."
+  },
+  "guide": "how-rob-an-atm-gta-6",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "PowerPyx - Yasmani's ATM jobs",
+    "url": "https://www.powerpyx.com/gta-6-yasmanis-atm-jobs-walkthrough/"
+   },
+   {
+    "title": "Beebom - GTA 6 towable ATMs",
+    "url": "https://beebom.com/gta-6-towable-atms/"
+   }
+  ]
+ },
+ {
+  "id": "towable-atm",
+  "name": {
+   "en": "Towable ATM (any outdoor ATM)",
+   "cs": "Vyrvatelný bankomat (libovolný venkovní)"
+  },
+  "category": "robbery",
+  "payout": null,
+  "minutes": 8,
+  "per_hour": null,
+  "repeatable": "cooldown",
+  "cooldown": {
+   "en": "Respawn time is not published; guides disagree on whether it comes back at all.",
+   "cs": "Čas obnovení nikde není uvedený a návody se rozcházejí v tom, jestli se cíl vůbec vrací."
+  },
+  "unlock": {
+   "en": "Roughly Chapter 3 (winch vehicle and Dye Pack Jammer)",
+   "cs": "Zhruba kapitola 3 (vozidlo s navijákem a Dye Pack Jammer)"
+  },
+  "who": "both",
+  "risk": "high",
+  "how": {
+   "en": "Each ATM has four cash trays, but no source publishes a payout per ATM, so it is left blank here. PC Gamer calls it very noisy and slow; the cops arrive fast.",
+   "cs": "Každý bankomat má čtyři zásobníky s hotovostí, ale výnos za bankomat nikdo neuvádí, proto je pole prázdné. PC Gamer ho označuje za hlučný a pomalý, policie dorazí rychle."
+  },
+  "guide": "how-rob-an-atm-gta-6",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "Beebom - GTA 6 towable ATMs",
+    "url": "https://beebom.com/gta-6-towable-atms/"
+   },
+   {
+    "title": "PC Gamer - GTA 6: The fastest ways to make money",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"
+   }
+  ]
+ },
+ {
+  "id": "armored-truck-robbery",
+  "name": {
+   "en": "Armored truck robbery",
+   "cs": "Přepadení pancéřové dodávky"
+  },
+  "category": "robbery",
+  "payout": null,
+  "minutes": 10,
+  "per_hour": null,
+  "repeatable": "cooldown",
+  "cooldown": {
+   "en": "Respawn time is not published; guides disagree on whether it comes back at all.",
+   "cs": "Čas obnovení nikde není uvedený a návody se rozcházejí v tom, jestli se cíl vůbec vrací."
+  },
+  "unlock": {
+   "en": "Not clearly stated",
+   "cs": "Není jasně uvedeno"
+  },
+  "who": "both",
+  "risk": "high",
+  "how": {
+   "en": "A clean getaway counts toward the A Classic Blitz Play trophy, but no guide publishes the cash take, so payout is unknown. Following a truck to a bank is the way into the vault jobs.",
+   "cs": "Čistý útěk se počítá do trofeje A Classic Blitz Play, ale výnos žádný návod neuvádí, takže je neznámý. Sledování dodávky k bance je cesta k vykradení trezorů."
+  },
+  "guide": "gta-6-robberies-every-type-from-stores",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "AlcastHQ - GTA 6 Robberies",
+    "url": "https://alcasthq.com/gta-6-robberies/"
+   }
+  ]
+ },
+ {
+  "id": "rob-criminals-mid-crime",
+  "name": {
+   "en": "Rob criminals mid-crime (muggers, dock deals, fleeing thieves)",
+   "cs": "Okrádání zločinců při činu (lupiči, obchody v docích, prchající zloději)"
+  },
+  "category": "robbery",
+  "payout": {
+   "min": 1000,
+   "max": 15000
+  },
+  "minutes": 6,
+  "per_hour": 80000,
+  "repeatable": "yes",
+  "cooldown": null,
+  "unlock": {
+   "en": "Random world encounters, best in Chapters 2-3",
+   "cs": "Náhodné události ve světě, nejlepší v kapitolách 2-3"
+  },
+  "who": "both",
+  "risk": "medium",
+  "how": {
+   "en": "Stop a crime in progress and take the loot. PC Gamer gives the $1,000-15,000 range; police attention switches to you.",
+   "cs": "Zasáhněte při probíhajícím zločinu a vezměte si kořist. Rozsah 1 000-15 000 $ uvádí PC Gamer; pozornost policie se obrátí na vás."
+  },
+  "guide": "gta-6-side-income-derby-hunting-races",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "PC Gamer - GTA 6: The fastest ways to make money",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"
+   },
+   {
+    "title": "PowerPyx - GTA 6 money guide",
+    "url": "https://www.powerpyx.com/?p=370489"
+   }
+  ]
+ },
+ {
+  "id": "street-mugging",
+  "name": {
+   "en": "Street mugging",
+   "cs": "Přepadání lidí na ulici"
+  },
+  "category": "robbery",
+  "payout": {
+   "min": 0,
+   "max": 200
+  },
+  "minutes": 2,
+  "per_hour": 3000,
+  "repeatable": "yes",
+  "cooldown": null,
+  "unlock": {
+   "en": "From the start",
+   "cs": "Od začátku"
+  },
+  "who": "both",
+  "risk": "medium",
+  "how": {
+   "en": "A couple hundred dollars at most; the cash sits in your pocket and is lost if you die. Not worth the time.",
+   "cs": "Nanejvýš pár stovek dolarů; peníze máte v kapse a při smrti o ně přijdete. Nestojí za čas."
+  },
+  "guide": "gta-6-money-methods-that-aren-t-worth",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "PC Gamer - GTA 6: The fastest ways to make money",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"
+   },
+   {
+    "title": "TimeSaver - GTA 6 Pay 'n' Spray",
+    "url": "https://timesaver.gg/tools/gta-6/money/pay-n-spray"
+   }
+  ]
+ },
+ {
+  "id": "shirleys-rum-parrot",
+  "name": {
+   "en": "Shirley's Rum (parrot robbery, Chapter 1)",
+   "cs": "Shirley's Rum (loupež s papouškem, kapitola 1)"
+  },
+  "category": "robbery",
+  "payout": {
+   "min": 1300,
+   "max": 2600
+  },
+  "minutes": 8,
+  "per_hour": 14600,
+  "repeatable": "once",
+  "cooldown": null,
+  "unlock": {
+   "en": "Chapter 1, Key Lento liquor store",
+   "cs": "Kapitola 1, obchod s alkoholem v Key Lento"
+  },
+  "who": "both",
+  "risk": "medium",
+  "how": {
+   "en": "Take out the pistol guards in the yard behind the store and talk to the parrot for about $1,300; other guides say about the same again waits in the back-room safe (upper bound is that second figure). Disappears after Chapter 1, and Chapter 1 cash does not carry over, so spend or save it.",
+   "cs": "Vyřaďte strážce s pistolemi na dvorku za obchodem a promluvte s papouškem za asi 1 300 $; podle jiných návodů je v trezoru v zadní místnosti zhruba stejně. Po kapitole 1 zmizí a peníze z kapitoly 1 se nepřenášejí, utraťte je nebo uložte."
+  },
+  "guide": "money-in-gta-6-chapter-1-dos",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "outputlag - GTA 6 Beginner Tips",
+    "url": "https://outputlag.com/guides/gta-6-beginner-tips/"
+   },
+   {
+    "title": "PowerPyx - GTA 6 money guide",
+    "url": "https://www.powerpyx.com/?p=370489"
+   },
+   {
+    "title": "PowerPyx - GTA 6 Strangers & Freaks",
+    "url": "https://www.powerpyx.com/?p=374431"
+   }
+  ]
+ },
+ {
+  "id": "pilot-pete-timed-deliveries",
+  "name": {
+   "en": "Pilot Pete deliveries (Backseat Pilot, Southpoint Airfield, Avery Allen & Co.)",
+   "cs": "Dodávky Pilota Peta (Backseat Pilot, Southpoint Airfield, Avery Allen & Co.)"
+  },
+  "category": "stranger",
+  "payout": {
+   "min": 20000,
+   "max": 20000
+  },
+  "minutes": 12,
+  "per_hour": 100000,
+  "repeatable": "once",
+  "cooldown": null,
+  "unlock": {
+   "en": "Chapter 4, after 'The Last Mile: Passing the Torch'",
+   "cs": "Kapitola 4, po misi 'The Last Mile: Passing the Torch'"
+  },
+  "who": "Jason",
+  "risk": "medium",
+  "how": {
+   "en": "Fly seven cocaine packages from a supplier to seven buyers and park at the hangar before the deadline (about two in-game hours). Three missions at $20,000 each; the run time is per mission. Miss the clock and you get nothing.",
+   "cs": "Dopravte letadlem sedm balíčků kokainu od dodavatele k sedmi kupcům a zaparkujte u hangáru před časovým limitem (asi dvě herní hodiny). Jsou to tři mise po 20 000 $; čas je za jednu misi. Když nestihnete limit, nedostanete nic."
+  },
+  "guide": "pilot-pete-missions-gta-6",
+  "estimate": true,
+  "status": "confirmed",
+  "sources": [
+   {
+    "title": "GTABase - The Last Mile: Backseat Pilot",
+    "url": "https://www.gtabase.com/gta-6/strangers/the-last-mile-backseat-pilot"
+   },
+   {
+    "title": "GTABase - Pete's Deliveries: Southpoint Airfield",
+    "url": "https://www.gtabase.com/gta-6/strangers/petes-deliveries-southpoint-airfield"
+   },
+   {
+    "title": "PowerPyx - GTA 6 money guide",
+    "url": "https://www.powerpyx.com/?p=370489"
+   },
+   {
+    "title": "PC Gamer - GTA 6: The fastest ways to make money",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"
+   }
+  ]
+ },
+ {
+  "id": "pilot-pete-passing-the-torch",
+  "name": {
+   "en": "The Last Mile: Passing the Torch (Pilot Pete)",
+   "cs": "The Last Mile: Passing the Torch (Pilot Pete)"
+  },
+  "category": "stranger",
+  "payout": {
+   "min": 12000,
+   "max": 12000
+  },
+  "minutes": 10,
+  "per_hour": 72000,
+  "repeatable": "once",
+  "cooldown": null,
+  "unlock": {
+   "en": "Chapter 4, call from Pete after the mission 'Pool Day'",
+   "cs": "Kapitola 4, hovor od Peta po misi 'Pool Day'"
+  },
+  "who": "Jason",
+  "risk": "low",
+  "how": {
+   "en": "Take Pete's plane over three marked drop points, then land at the strip south of Port Gellhorn. Pays $12,000 via BuckMe; you can also loot the hangar safe.",
+   "cs": "Proleťte s Petovým letadlem tři označená místa pro shoz a přistaňte na dráze jižně od Port Gellhorn. Platí 12 000 $ přes BuckMe; můžete také vybrat sejf v hangáru."
+  },
+  "guide": "pilot-pete-missions-gta-6",
+  "estimate": true,
+  "status": "confirmed",
+  "sources": [
+   {
+    "title": "GTABase - The Last Mile: Passing the Torch",
+    "url": "https://www.gtabase.com/gta-6/strangers/the-last-mile-passing-the-torch"
+   },
+   {
+    "title": "PowerPyx - Passing the Torch walkthrough",
+    "url": "https://www.powerpyx.com/?p=372374"
+   }
+  ]
+ },
+ {
+  "id": "pilot-pete-deliver-packages",
+  "name": {
+   "en": "Pilot Pete: repeat 'Deliver Packages' drops",
+   "cs": "Pilot Pete: opakované dodávky 'Deliver Packages'"
+  },
+  "category": "stranger",
+  "payout": {
+   "min": 10000,
+   "max": 20000
+  },
+  "minutes": 12,
+  "per_hour": 75000,
+  "repeatable": "cooldown",
+  "cooldown": {
+   "en": "Pete offers further jobs after some time; the delay is not published and repeatability is unconfirmed.",
+   "cs": "Pete nabízí další zakázky po čase; prodleva není uvedená a opakovatelnost není potvrzená."
+  },
+  "unlock": {
+   "en": "Chapter 4, after Pete's three delivery missions",
+   "cs": "Kapitola 4, po Petových třech dodávkách"
+  },
+  "who": "Jason",
+  "risk": "medium",
+  "how": {
+   "en": "PC Gamer describes ongoing timed cocaine drops for $10,000-20,000; the Strangers list names a final 'Deliver Packages' mission. We could not confirm the payout or whether it repeats.",
+   "cs": "PC Gamer popisuje průběžné časované dodávky kokainu za 10 000-20 000 $; seznam Strangers uvádí závěrečnou misi 'Deliver Packages'. Výnos ani opakovatelnost se nepodařilo potvrdit."
+  },
+  "guide": "pilot-pete-missions-gta-6",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "PC Gamer - GTA 6: The fastest ways to make money",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"
+   },
+   {
+    "title": "PowerPyx - GTA 6 Strangers & Freaks",
+    "url": "https://www.powerpyx.com/?p=374431"
+   }
+  ]
+ },
+ {
+  "id": "randys-wish-list",
+  "name": {
+   "en": "Randy's Wish List (per car)",
+   "cs": "Randy's Wish List (za auto)"
+  },
+  "category": "stranger",
+  "payout": {
+   "min": 3150,
+   "max": 20200
+  },
+  "minutes": 8,
+  "per_hour": 87600,
+  "repeatable": "once",
+  "cooldown": {
+   "en": "Each of the 15 cars can be delivered once; no cooldown mentioned.",
+   "cs": "Každé z 15 aut jde dodat jednou; o cooldownu se nic neuvádí."
+  },
+  "unlock": {
+   "en": "Chapter 3, after 'Clonin' Keys, Makin' Gs' (Key Cloner)",
+   "cs": "Kapitola 3, po misi 'Clonin' Keys, Makin' Gs' (Key Cloner)"
+  },
+  "who": "both",
+  "risk": "high",
+  "how": {
+   "en": "Steal cars from Randy's list and drive them straight to his Balsero showroom; Advanced Trackers keep the cops on you. GTABase lists $3,150 (Banshee) to $20,200 (Furia, Baller ST-D), about $196,000 for all 15. PowerPyx and others claim $30,000+ per car - that conflicts and looks too high.",
+   "cs": "Kradete auta ze seznamu Randyho a vezete je rovnou do jeho showroomu v Balsero; Advanced Tracker udrží policii za vámi. GTABase uvádí 3 150 $ (Banshee) až 20 200 $ (Furia, Baller ST-D), dohromady asi 196 000 $ za všech 15. PowerPyx a další píšou 30 000 $ a víc za auto, což je v rozporu a vypadá to přehnaně."
+  },
+  "guide": "randys-wish-list-gta-6",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "GTABase - Randy's Wish List",
+    "url": "https://www.gtabase.com/gta-6/strangers/randys-wish-list"
+   },
+   {
+    "title": "PowerPyx - GTA 6 money guide",
+    "url": "https://www.powerpyx.com/?p=370489"
+   },
+   {
+    "title": "Insider Gaming - GTA 6 money making",
+    "url": "https://insider-gaming.com/gta-6-money-making/"
+   },
+   {
+    "title": "Izoate - How to sell stolen cars in GTA 6",
+    "url": "https://www.izoate.com/blog/how-to-sell-stolen-cars-in-gta-6-match-all-3-trackers-to-the-right-buyers/"
+   }
+  ]
+ },
+ {
+  "id": "moses-car-sales",
+  "name": {
+   "en": "Selling stolen cars to Moses (no tracker)",
+   "cs": "Prodej ukradených aut Mosesovi (bez trackeru)"
+  },
+  "category": "selling",
+  "payout": {
+   "min": 1000,
+   "max": 3000
+  },
+  "minutes": 5,
+  "per_hour": 24000,
+  "repeatable": "cooldown",
+  "cooldown": {
+   "en": "Garage closes after each sale: about 2 minutes (PowerPyx, Bloxodes); VGC says sleeping at a safehouse resets it.",
+   "cs": "Garáž se po každém prodeji na chvíli zavře: asi 2 minuty (PowerPyx, Bloxodes); VGC píše, že pomůže přespat v úkrytu."
+  },
+  "unlock": {
+   "en": "Chapter 2, after the mission 'Moses'",
+   "cs": "Kapitola 2, po misi 'Moses'"
+  },
+  "who": "both",
+  "risk": "medium",
+  "how": {
+   "en": "Steal a car with no tracker and sell it at Watkins Auto Parts in Port Gellhorn. Typical $1,000-3,000 (VGC says up to $5,000). Minutes include stealing and driving.",
+   "cs": "Ukradněte auto bez trackeru a prodejte ho ve Watkins Auto Parts v Port Gellhorn. Obvykle 1 000-3 000 $ (VGC uvádí až 5 000 $). Minuty zahrnují krádež i jízdu."
+  },
+  "guide": "how-to-sell-stolen-cars-in-gta-6",
+  "estimate": true,
+  "status": "confirmed",
+  "sources": [
+   {
+    "title": "PowerPyx - GTA 6 money guide",
+    "url": "https://www.powerpyx.com/?p=370489"
+   },
+   {
+    "title": "Insider Gaming - GTA 6 money making",
+    "url": "https://insider-gaming.com/gta-6-money-making/"
+   },
+   {
+    "title": "VGC - How to make money in GTA 6",
+    "url": "https://www.videogameschronicle.com/guide/how-to-make-money-in-gta-6/"
+   },
+   {
+    "title": "Izoate - How to sell stolen cars in GTA 6",
+    "url": "https://www.izoate.com/blog/how-to-sell-stolen-cars-in-gta-6-match-all-3-trackers-to-the-right-buyers/"
+   },
+   {
+    "title": "Bloxodes - How to sell stolen cars in GTA 6",
+    "url": "https://bloxodes.com/articles/gta-6-how-to-sell-stolen-cars"
+   }
+  ]
+ },
+ {
+  "id": "pay-n-spray-sales",
+  "name": {
+   "en": "Selling stolen cars at Pay 'n' Spray (Standard Tracker)",
+   "cs": "Prodej ukradených aut v Pay 'n' Spray (Standard Tracker)"
+  },
+  "category": "selling",
+  "payout": {
+   "min": 2500,
+   "max": 4000
+  },
+  "minutes": 6,
+  "per_hour": 32500,
+  "repeatable": "cooldown",
+  "cooldown": {
+   "en": "Reported limit of 3 stolen cars per in-game day (one source); other sites give no number.",
+   "cs": "Hlášený limit 3 ukradených aut za herní den (jeden zdroj); jiné weby číslo neuvádějí."
+  },
+  "unlock": {
+   "en": "Chapter 3, early",
+   "cs": "Kapitola 3, brzy"
+  },
+  "who": "both",
+  "risk": "medium",
+  "how": {
+   "en": "Scan the car with WAiNK, drive it to any Pay 'n' Spray and sell. Payouts of $2,500 (GTABase) to $4,000+ for a good car (PowerPyx). Advanced trackers are refused until later.",
+   "cs": "Naskenujte auto přes WAiNK, zaveďte ho do libovolného Pay 'n' Spray a prodejte. Výplata od 2 500 $ (GTABase) po 4 000 $ a víc za dobré auto (PowerPyx). Advanced Tracker nepřijmou až do později."
+  },
+  "guide": "how-to-sell-stolen-cars-in-gta-6",
+  "estimate": true,
+  "status": "confirmed",
+  "sources": [
+   {
+    "title": "PowerPyx - GTA 6 money guide",
+    "url": "https://www.powerpyx.com/?p=370489"
+   },
+   {
+    "title": "Insider Gaming - GTA 6 money making",
+    "url": "https://insider-gaming.com/gta-6-money-making/"
+   },
+   {
+    "title": "TimeSaver - GTA 6 Pay 'n' Spray",
+    "url": "https://timesaver.gg/tools/gta-6/money/pay-n-spray"
+   },
+   {
+    "title": "Bloxodes - How to sell stolen cars in GTA 6",
+    "url": "https://bloxodes.com/articles/gta-6-how-to-sell-stolen-cars"
+   }
+  ]
+ },
+ {
+  "id": "moses-steal-vehicles-strand",
+  "name": {
+   "en": "Moses: Steal Vehicles for Moses (six cars)",
+   "cs": "Moses: Steal Vehicles for Moses (šest aut)"
+  },
+  "category": "stranger",
+  "payout": {
+   "min": 18610,
+   "max": 18610
+  },
+  "minutes": 40,
+  "per_hour": 27900,
+  "repeatable": "once",
+  "cooldown": null,
+  "unlock": {
+   "en": "Chapter 2, after 'Daily Driver'",
+   "cs": "Kapitola 2, po misi 'Daily Driver'"
+  },
+  "who": "both",
+  "risk": "medium",
+  "how": {
+   "en": "Steal six listed cars and deliver each to Moses in Port Gellhorn; the total of $18,610 comes with a bonus for the cars' condition. The Nightblade is in a clubhouse firefight in Ambrosia.",
+   "cs": "Ukradněte šest aut ze seznamu a každé odvezte Mosesovi do Port Gellhorn; celkem 18 610 $ plus bonus za stav aut. Nightblade je v klubovně v Ambrosii a čeká vás přestřelka."
+  },
+  "guide": "moses-steal-vehicles-strand-gta-6",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "GTABase - Steal Vehicles for Moses",
+    "url": "https://www.gtabase.com/gta-6/strangers/steal-vehicles-for-moses"
+   },
+   {
+    "title": "PowerPyx - GTA 6 Strangers & Freaks",
+    "url": "https://www.powerpyx.com/?p=374431"
+   }
+  ]
+ },
+ {
+  "id": "billy-mall-rats",
+  "name": {
+   "en": "Billy: Mall Rats",
+   "cs": "Billy: Mall Rats"
+  },
+  "category": "stranger",
+  "payout": {
+   "min": 12000,
+   "max": 12000
+  },
+  "minutes": 15,
+  "per_hour": 48000,
+  "repeatable": "once",
+  "cooldown": null,
+  "unlock": {
+   "en": "Chapter 3, Ocean Beach (behind the Malibu); solo only",
+   "cs": "Kapitola 3, Ocean Beach (za Malibu); jen sólo"
+  },
+  "who": "both",
+  "risk": "medium",
+  "how": {
+   "en": "A Strangers & Freaks job from Billy that pays $12,000. Reported by one guide.",
+   "cs": "Zakázka od Billyho v rámci Strangers & Freaks za 12 000 $. Uvádí jeden návod."
+  },
+  "guide": "billy-thrillbillies-strand-gta-6",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "GTABase - Strangers & Freaks missions",
+    "url": "https://www.gtabase.com/gta-6/strangers-missions/"
+   },
+   {
+    "title": "PowerPyx - GTA 6 Strangers & Freaks",
+    "url": "https://www.powerpyx.com/?p=374431"
+   }
+  ]
+ },
+ {
+  "id": "billy-hometown-heroes",
+  "name": {
+   "en": "Billy: Hometown Heroes (The Lone Rider)",
+   "cs": "Billy: Hometown Heroes (The Lone Rider)"
+  },
+  "category": "stranger",
+  "payout": {
+   "min": 10000,
+   "max": 10000
+  },
+  "minutes": 15,
+  "per_hour": 40000,
+  "repeatable": "once",
+  "cooldown": null,
+  "unlock": {
+   "en": "Chapter 3, Thrillbilly Mud Club",
+   "cs": "Kapitola 3, Thrillbilly Mud Club"
+  },
+  "who": "both",
+  "risk": "medium",
+  "how": {
+   "en": "Finale of Billy's strand; $10,000 plus the The Lone Rider bike.",
+   "cs": "Finále Billyho linie; 10 000 $ a motorka The Lone Rider."
+  },
+  "guide": "billy-thrillbillies-strand-gta-6",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "GTABase - Strangers & Freaks missions",
+    "url": "https://www.gtabase.com/gta-6/strangers-missions/"
+   },
+   {
+    "title": "PowerPyx - GTA 6 Strangers & Freaks",
+    "url": "https://www.powerpyx.com/?p=374431"
+   }
+  ]
+ },
+ {
+  "id": "andy-cellerichain",
+  "name": {
+   "en": "Andy: Cellerichain (Road to Rehabilitation)",
+   "cs": "Andy: Cellerichain (Road to Rehabilitation)"
+  },
+  "category": "stranger",
+  "payout": {
+   "min": 10000,
+   "max": 15000
+  },
+  "minutes": 40,
+  "per_hour": 18800,
+  "repeatable": "once",
+  "cooldown": null,
+  "unlock": {
+   "en": "Chapter 3, Lucia only",
+   "cs": "Kapitola 3, jen Lucia"
+  },
+  "who": "Lucia",
+  "risk": "medium",
+  "how": {
+   "en": "You pay a $5,000 initiation fee, climb the drug pyramid and end with $10,000 plus the fee refunded. Max assumes the refund counts as income; net gain is $10,000.",
+   "cs": "Zaplatíte vstupní poplatek 5 000 $, vyšplháte po drogové pyramidě a nakonec dostanete 10 000 $ plus vrácený poplatek. Maximum počítá vrácení poplatku; čistý zisk je 10 000 $."
+  },
+  "guide": "andy-cellerichain-strand-gta-6",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "PowerPyx - GTA 6 Strangers & Freaks",
+    "url": "https://www.powerpyx.com/?p=374431"
+   },
+   {
+    "title": "Metaforge - GTA 6 stranger missions",
+    "url": "https://metaforge.app/gta-6/gta-6-stranger-missions"
+   }
+  ]
+ },
+ {
+  "id": "tyrone-spin-on-this",
+  "name": {
+   "en": "Tyrone: Take Out Kitty Litter / Spin On This!",
+   "cs": "Tyrone: Take Out Kitty Litter / Spin On This!"
+  },
+  "category": "stranger",
+  "payout": {
+   "min": 10000,
+   "max": 10000
+  },
+  "minutes": 15,
+  "per_hour": 40000,
+  "repeatable": "once",
+  "cooldown": null,
+  "unlock": {
+   "en": "Chapter 3, Vice City",
+   "cs": "Kapitola 3, Vice City"
+  },
+  "who": "both",
+  "risk": "medium",
+  "how": {
+   "en": "Drop through the pipe hatch with Tyrone, kill Rocky and report back for $10,000.",
+   "cs": "Spusťte se s Tyronem poklopem, zabijte Rockyho a vraťte se pro 10 000 $."
+  },
+  "guide": "tyrone-kitty-litter-spin-on-this-gta-6",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "GTABase - Strangers & Freaks missions",
+    "url": "https://www.gtabase.com/gta-6/strangers-missions/"
+   }
+  ]
+ },
+ {
+  "id": "kirk-mr-mangrove",
+  "name": {
+   "en": "Kirk: Help Kirk Find Mr. Mangrove",
+   "cs": "Kirk: Help Kirk Find Mr. Mangrove"
+  },
+  "category": "stranger",
+  "payout": {
+   "min": 0,
+   "max": 10000
+  },
+  "minutes": 25,
+  "per_hour": 12000,
+  "repeatable": "once",
+  "cooldown": null,
+  "unlock": {
+   "en": "Chapter 1, night only",
+   "cs": "Kapitola 1, jen v noci"
+  },
+  "who": "both",
+  "risk": "medium",
+  "how": {
+   "en": "In the finale you pick who to shoot: shoot Mr. Mangrove for $10,000 via BuckMe, or take no money. Chapter 1 cash does not carry over.",
+   "cs": "Ve finále si vyberete, na koho vystřelíte: když zastřelíte Mr. Mangrove, dostanete 10 000 $ přes BuckMe, jinak nic. Peníze z kapitoly 1 se nepřenášejí."
+  },
+  "guide": "gta-6-bigfoot-mr-mangrove-swamp-encounter",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "PowerPyx - GTA 6 Strangers & Freaks",
+    "url": "https://www.powerpyx.com/?p=374431"
+   }
+  ]
+ },
+ {
+  "id": "kyle-mckittrick-farm",
+  "name": {
+   "en": "Kyle: McKittrick Farm (help the police)",
+   "cs": "Kyle: McKittrick Farm (pomoc policii)"
+  },
+  "category": "stranger",
+  "payout": {
+   "min": 0,
+   "max": 5000
+  },
+  "minutes": 20,
+  "per_hour": 7500,
+  "repeatable": "once",
+  "cooldown": null,
+  "unlock": {
+   "en": "Chapter 2-3, text from Kyle",
+   "cs": "Kapitola 2-3, zpráva od Kyla"
+  },
+  "who": "both",
+  "risk": "medium",
+  "how": {
+   "en": "Help the police at the sealed-off farm for $5,000, or stay out for nothing. Both count for the trophy.",
+   "cs": "Pomozte policii na uzavřené farmě za 5 000 $, nebo se nepletěte do toho a nedostanete nic. Do trofeje se počítá obojí."
+  },
+  "guide": "kyle-mckittrick-farm-missions-gta-6",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "PowerPyx - GTA 6 Strangers & Freaks",
+    "url": "https://www.powerpyx.com/?p=374431"
+   },
+   {
+    "title": "Metaforge - GTA 6 stranger missions",
+    "url": "https://metaforge.app/gta-6/gta-6-stranger-missions"
+   }
+  ]
+ },
+ {
+  "id": "dr-merle-freddie",
+  "name": {
+   "en": "Dr Merle and Freddie: Retest Freddie's Defenses",
+   "cs": "Dr Merle a Freddie: Retest Freddie's Defenses"
+  },
+  "category": "stranger",
+  "payout": {
+   "min": 5000,
+   "max": 5000
+  },
+  "minutes": 20,
+  "per_hour": 15000,
+  "repeatable": "once",
+  "cooldown": null,
+  "unlock": {
+   "en": "Chapter 1",
+   "cs": "Kapitola 1"
+  },
+  "who": "both",
+  "risk": "low",
+  "how": {
+   "en": "Finish the strand for $5,000 and one unlock. Chapter 1 cash does not carry over.",
+   "cs": "Dokončete linii za 5 000 $ a jedno odemčení. Peníze z kapitoly 1 se nepřenášejí."
+  },
+  "guide": "dr-merle-and-freddie-stamina-missions-gta-6",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "PowerPyx - GTA 6 Strangers & Freaks",
+    "url": "https://www.powerpyx.com/?p=374431"
+   }
+  ]
+ },
+ {
+  "id": "afternoon-delight",
+  "name": {
+   "en": "Afternoon Delight (Delights robbery, story)",
+   "cs": "Afternoon Delight (loupež v Delights, příběh)"
+  },
+  "category": "other",
+  "payout": {
+   "min": 10000,
+   "max": 10000
+  },
+  "minutes": 20,
+  "per_hour": 30000,
+  "repeatable": "once",
+  "cooldown": null,
+  "unlock": {
+   "en": "Chapter 2 story mission",
+   "cs": "Příběhová mise v kapitole 2"
+  },
+  "who": "both",
+  "risk": "medium",
+  "how": {
+   "en": "Rob Vicki's boss at Delights with both characters; $10,000 arrives via BuckMe the next day.",
+   "cs": "S oběma postavami vykradete Vickyina šéfa v Delights; 10 000 $ přijde přes BuckMe další den."
+  },
+  "guide": "mission-afternoon-delight",
+  "estimate": true,
+  "status": "confirmed",
+  "sources": [
+   {
+    "title": "GTABase - Afternoon Delight",
+    "url": "https://www.gtabase.com/gta-6/missions/afternoon-delight"
+   },
+   {
+    "title": "KeenGamer - GTA 6 walkthrough",
+    "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   }
+  ]
+ },
+ {
+  "id": "story-yasmani-jewelry-jobs",
+  "name": {
+   "en": "Yasmani's Jewelry Jobs (story mission)",
+   "cs": "Yasmani's Jewelry Jobs (příběhová mise)"
+  },
+  "category": "other",
+  "payout": {
+   "min": 20000,
+   "max": 20000
+  },
+  "minutes": 25,
+  "per_hour": 48000,
+  "repeatable": "once",
+  "cooldown": null,
+  "unlock": {
+   "en": "Chapter 3 story mission",
+   "cs": "Příběhová mise v kapitole 3"
+  },
+  "who": "both",
+  "risk": "medium",
+  "how": {
+   "en": "$20,000 for the requested items plus the Snap Gun; extra for additional loot. Unlocks jewelry stores.",
+   "cs": "20 000 $ za požadované předměty a Snap Gun; navíc podle další kořisti. Odemyká klenotnictví."
+  },
+  "guide": "mission-yasmanis-jewelry-jobs",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "GTABase - Yasmani's Jewelry Jobs",
+    "url": "https://www.gtabase.com/gta-6/missions/yasmanis-jewelry-jobs"
+   },
+   {
+    "title": "Bloxodes - GTA 6 how to make money fast",
+    "url": "https://bloxodes.com/articles/gta-6-how-to-make-money-fast"
+   }
+  ]
+ },
+ {
+  "id": "story-clonin-keys",
+  "name": {
+   "en": "Clonin' Keys, Makin' Gs (story mission)",
+   "cs": "Clonin' Keys, Makin' Gs (příběhová mise)"
+  },
+  "category": "other",
+  "payout": {
+   "min": 21250,
+   "max": 31250
+  },
+  "minutes": 20,
+  "per_hour": 78800,
+  "repeatable": "once",
+  "cooldown": null,
+  "unlock": {
+   "en": "Chapter 3 story mission",
+   "cs": "Příběhová mise v kapitole 3"
+  },
+  "who": "both",
+  "risk": "high",
+  "how": {
+   "en": "$21,250 plus a $10,000 bonus for delivering the Zorrusso undamaged. Unlocks Key Cloner and Randy's list.",
+   "cs": "21 250 $ plus bonus 10 000 $ za doručení Zorrussa bez poškození. Odemyká Key Cloner a Randyho seznam."
+  },
+  "guide": "mission-clonin-keys-makin-gs",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "GTABase - Clonin' Keys, Makin' Gs",
+    "url": "https://www.gtabase.com/gta-6/missions/clonin-keys-makin-gs"
+   }
+  ]
+ },
+ {
+  "id": "story-power-play",
+  "name": {
+   "en": "Power Play (armored truck job, story)",
+   "cs": "Power Play (přepadení pancéřáku, příběh)"
+  },
+  "category": "other",
+  "payout": {
+   "min": 40000,
+   "max": 40000
+  },
+  "minutes": 25,
+  "per_hour": 96000,
+  "repeatable": "once",
+  "cooldown": null,
+  "unlock": {
+   "en": "Chapter 4 story mission, after 'Child's Play'",
+   "cs": "Příběhová mise v kapitole 4, po 'Child's Play'"
+  },
+  "who": "both",
+  "risk": "high",
+  "how": {
+   "en": "Photograph Kordell's plans as Jason while Lucia helps rob an armored truck; $40,000.",
+   "cs": "Jako Jason vyfotíte Kordellovy plány, zatímco Lucia pomáhá vykrást pancéřák; 40 000 $."
+  },
+  "guide": "mission-power-play",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "GTABase - Power Play",
+    "url": "https://www.gtabase.com/gta-6/missions/power-play"
+   }
+  ]
+ },
+ {
+  "id": "story-childs-play",
+  "name": {
+   "en": "Child's Play (story)",
+   "cs": "Child's Play (příběh)"
+  },
+  "category": "other",
+  "payout": {
+   "min": 30000,
+   "max": 30000
+  },
+  "minutes": 25,
+  "per_hour": 72000,
+  "repeatable": "once",
+  "cooldown": null,
+  "unlock": {
+   "en": "Chapter 4 story mission, after 'Fresh Evidence'",
+   "cs": "Příběhová mise v kapitole 4, po 'Fresh Evidence'"
+  },
+  "who": "both",
+  "risk": "high",
+  "how": {
+   "en": "Rescue Andres's son from Gustavo's men at a quarry; $30,000.",
+   "cs": "Zachraňte Andrésova syna před Gustavovými lidmi v lomu; 30 000 $."
+  },
+  "guide": "mission-childs-play",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "GTABase - Child's Play",
+    "url": "https://www.gtabase.com/gta-6/missions/childs-play"
+   }
+  ]
+ },
+ {
+  "id": "story-headliners",
+  "name": {
+   "en": "Headliners (Club VYB launch party, story)",
+   "cs": "Headliners (párty v Club VYB, příběh)"
+  },
+  "category": "other",
+  "payout": {
+   "min": 0,
+   "max": 50000
+  },
+  "minutes": 30,
+  "per_hour": 50000,
+  "repeatable": "once",
+  "cooldown": null,
+  "unlock": {
+   "en": "Chapter 4, one of the 12 VCIA setups",
+   "cs": "Kapitola 4, jedna z 12 příprav na VCIA"
+  },
+  "who": "both",
+  "risk": "medium",
+  "how": {
+   "en": "Payout depends on your VIP table and guest choices, up to about $50,000.",
+   "cs": "Výplata závisí na výběru VIP stolů a hostů, nanejvýš kolem 50 000 $."
+  },
+  "guide": "mission-headliners",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "GTABase - Headliners",
+    "url": "https://www.gtabase.com/gta-6/missions/headliners"
+   }
+  ]
+ },
+ {
+  "id": "story-operation-savage-glory",
+  "name": {
+   "en": "Operation Savage Glory (story)",
+   "cs": "Operation Savage Glory (příběh)"
+  },
+  "category": "other",
+  "payout": {
+   "min": 50000,
+   "max": 50000
+  },
+  "minutes": 40,
+  "per_hour": 75000,
+  "repeatable": "once",
+  "cooldown": null,
+  "unlock": {
+   "en": "Chapter 5 story mission",
+   "cs": "Příběhová mise v kapitole 5"
+  },
+  "who": "both",
+  "risk": "high",
+  "how": {
+   "en": "Multi-stage assault on a cargo ship and Coast Guard base; $50,000 and three unlocks. Spoiler: it has a major character death.",
+   "cs": "Vícefázový útok na nákladní loď a základnu pobřežní stráže; 50 000 $ a tři odemčení. Spoiler: v misi umírají důležité postavy."
+  },
+  "guide": "mission-operation-savage-glory",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "GTABase - Operation Savage Glory",
+    "url": "https://www.gtabase.com/gta-6/missions/operation-savage-glory"
+   }
+  ]
+ },
+ {
+  "id": "demolition-derby-ambrosia",
+  "name": {
+   "en": "Demolition Derby at Ambrosia Raceway",
+   "cs": "Demolition Derby na Ambrosia Raceway"
+  },
+  "category": "race",
+  "payout": {
+   "min": 3800,
+   "max": 6300
+  },
+  "minutes": 6,
+  "per_hour": 50500,
+  "repeatable": "yes",
+  "cooldown": null,
+  "unlock": {
+   "en": "Chapter 2, Ambrosia Raceway, north Ambrosia",
+   "cs": "Kapitola 2, Ambrosia Raceway, severní Ambrosia"
+  },
+  "who": "both",
+  "risk": "low",
+  "how": {
+   "en": "Rent the sturdiest car (a few hundred dollars) and ram rivals from behind; a win takes eight laps or a couple of minutes if you wreck them early. The oval pays $3,000+ and the figure-eight about half of the main event.",
+   "cs": "Pronajměte nejodolnější auto (pár stovek dolarů) a narážejte do soupeřů zezadu; výhra trvá osm kol nebo pár minut, když je rychle vyřadíte. Ovál platí přes 3 000 $, osmička asi polovinu hlavního závodu."
+  },
+  "guide": "demolition-derby-and-elimination-races-gta-6",
+  "estimate": true,
+  "status": "confirmed",
+  "sources": [
+   {
+    "title": "PC Gamer - GTA 6: The fastest ways to make money",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"
+   },
+   {
+    "title": "Insider Gaming - GTA 6 money making",
+    "url": "https://insider-gaming.com/gta-6-money-making/"
+   },
+   {
+    "title": "PowerPyx - GTA 6 unique races",
+    "url": "https://www.powerpyx.com/?p=372656"
+   }
+  ]
+ },
+ {
+  "id": "yago-race-against-yago",
+  "name": {
+   "en": "Yago: Race Against Yago",
+   "cs": "Yago: Race Against Yago"
+  },
+  "category": "race",
+  "payout": {
+   "min": 0,
+   "max": 3800
+  },
+  "minutes": 15,
+  "per_hour": 7600,
+  "repeatable": "once",
+  "cooldown": null,
+  "unlock": {
+   "en": "Chapter 3, hourglass icon in Vice City; time-sensitive",
+   "cs": "Kapitola 3, ikona přesýpacích hodin ve Vice City; časově omezené"
+  },
+  "who": "Jason",
+  "risk": "low",
+  "how": {
+   "en": "Up to $3,800 for first place. Missable if you wait too long.",
+   "cs": "Až 3 800 $ za první místo. Při příliš dlouhém čekání lze zmeškat."
+  },
+  "guide": "yago-street-race-strand-gta-6",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "PowerPyx - GTA 6 Strangers & Freaks",
+    "url": "https://www.powerpyx.com/?p=374431"
+   },
+   {
+    "title": "GTABase - Join a Street Race",
+    "url": "https://www.gtabase.com/gta-6/strangers/join-a-street-race"
+   }
+  ]
+ },
+ {
+  "id": "join-a-street-race",
+  "name": {
+   "en": "Join a Street Race (Hit 'N Run VC, Salton)",
+   "cs": "Join a Street Race (Hit 'N Run VC, Salton)"
+  },
+  "category": "race",
+  "payout": {
+   "min": 0,
+   "max": 3000
+  },
+  "minutes": 12,
+  "per_hour": 7500,
+  "repeatable": "once",
+  "cooldown": null,
+  "unlock": {
+   "en": "Chapter 3, after 'Dealer's Choice' and a text from Manuel",
+   "cs": "Kapitola 3, po misi 'Dealer's Choice' a zprávě od Manuela"
+  },
+  "who": "both",
+  "risk": "low",
+  "how": {
+   "en": "Up to $3,000 by finishing position; no entry fee but a $600-900 car rental. First of the Hit 'N Run VC races you can repeat afterwards.",
+   "cs": "Až 3 000 $ podle umístění; bez startovného, ale s půjčovným auta 600-900 $. První ze závodů Hit 'N Run VC."
+  },
+  "guide": "gta-6-unique-races-all-40-venues",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "PowerPyx - GTA 6 unique races",
+    "url": "https://www.powerpyx.com/?p=372656"
+   },
+   {
+    "title": "GTABase - Join a Street Race",
+    "url": "https://www.gtabase.com/gta-6/strangers/join-a-street-race"
+   }
+  ]
+ },
+ {
+  "id": "thrillbilly-mud-club-race",
+  "name": {
+   "en": "Thrillbilly Mud Club race (dirt track)",
+   "cs": "Závod v Thrillbilly Mud Club (dirt track)"
+  },
+  "category": "race",
+  "payout": {
+   "min": 625,
+   "max": 2500
+  },
+  "minutes": 8,
+  "per_hour": 11700,
+  "repeatable": "yes",
+  "cooldown": null,
+  "unlock": {
+   "en": "Chapter 2, after 'Coffee Break', via Billy's Thrillbillies",
+   "cs": "Kapitola 2, po misi 'Coffee Break', přes Billyho Thrillbillies"
+  },
+  "who": "both",
+  "risk": "low",
+  "how": {
+   "en": "Race 13 riders; first pays $2,500, third about $625. Rental costs apply; avoid last place.",
+   "cs": "Závodíte proti 13 jezdcům; první místo 2 500 $, třetí asi 625 $. Platí se půjčovné; vyhněte se poslednímu místu."
+  },
+  "guide": "thrillbilly-mud-club-races-gta-6",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "PowerPyx - GTA 6 Strangers & Freaks",
+    "url": "https://www.powerpyx.com/?p=374431"
+   },
+   {
+    "title": "PowerPyx - GTA 6 unique races",
+    "url": "https://www.powerpyx.com/?p=372656"
+   }
+  ]
+ },
+ {
+  "id": "twist-wrist-smash-grab",
+  "name": {
+   "en": "Billy: Twist Wrist, Smash, Grab",
+   "cs": "Billy: Twist Wrist, Smash, Grab"
+  },
+  "category": "stranger",
+  "payout": {
+   "min": 2000,
+   "max": 2000
+  },
+  "minutes": 10,
+  "per_hour": 12000,
+  "repeatable": "once",
+  "cooldown": null,
+  "unlock": {
+   "en": "Chapter 2, Port Gellhorn, bench marker",
+   "cs": "Kapitola 2, Port Gellhorn, značka u lavičky"
+  },
+  "who": "both",
+  "risk": "medium",
+  "how": {
+   "en": "Short bike job for Billy that pays $2,000.",
+   "cs": "Krátká motorkářská zakázka pro Billyho za 2 000 $."
+  },
+  "guide": "billy-thrillbillies-strand-gta-6",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "PowerPyx - GTA 6 Strangers & Freaks",
+    "url": "https://www.powerpyx.com/?p=374431"
+   }
+  ]
+ },
+ {
+  "id": "unique-races-general",
+  "name": {
+   "en": "Unique Races at other venues (Gellhorn, Boone, Animal Crackers)",
+   "cs": "Unique Races na dalších tratích (Gellhorn, Boone, Animal Crackers)"
+  },
+  "category": "race",
+  "payout": null,
+  "minutes": 10,
+  "per_hour": null,
+  "repeatable": "yes",
+  "cooldown": null,
+  "unlock": {
+   "en": "Varies by venue; most are open from Chapter 2",
+   "cs": "Podle místa; většina je dostupná od kapitoly 2"
+  },
+  "who": "both",
+  "risk": "low",
+  "how": {
+   "en": "There are 40 races. Guides only say that an entry fee and rental apply and that a win leaves you in profit; no per-race prize list is published, so the payout is unknown.",
+   "cs": "Závodů je 40. Návody uvádějí jen, že se platí startovné a půjčovné a že výhra skončí ziskem; seznam cen za jednotlivé závody není zveřejněný, výnos je tedy neznámý."
+  },
+  "guide": "gta-6-unique-races-all-40-venues",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "PowerPyx - GTA 6 unique races",
+    "url": "https://www.powerpyx.com/?p=372656"
+   }
+  ]
+ },
+ {
+  "id": "race-challenge-trials",
+  "name": {
+   "en": "Race Challenge trials (13 medal trials)",
+   "cs": "Race Challenge trials (13 medailových zkoušek)"
+  },
+  "category": "race",
+  "payout": null,
+  "minutes": 5,
+  "per_hour": null,
+  "repeatable": "yes",
+  "cooldown": null,
+  "unlock": {
+   "en": "Chapter 2 onward, blue icons on the map",
+   "cs": "Od kapitoly 2, modré ikony na mapě"
+  },
+  "who": "both",
+  "risk": "low",
+  "how": {
+   "en": "Bronze, silver and gold medals by time or score. Cash rewards are not documented in any source we found, so payout is unknown.",
+   "cs": "Bronzové, stříbrné a zlaté medaile podle času nebo skóre. Peněžní odměny žádný nalezený zdroj nedokumentuje, výnos je tedy neznámý."
+  },
+  "guide": "race-challenge-trials-13-gold-medals-gta-6",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "PowerPyx - GTA 6 race challenges",
+    "url": "https://www.powerpyx.com/?p=372657"
+   }
+  ]
+ },
+ {
+  "id": "bret-hunt-decks-1-4",
+  "name": {
+   "en": "Bret's Target Decks 1-4 (per deck)",
+   "cs": "Bret's Target Decks 1-4 (za balíček)"
+  },
+  "category": "activity",
+  "payout": {
+   "min": 885,
+   "max": 3100
+  },
+  "minutes": 15,
+  "per_hour": 8000,
+  "repeatable": "once",
+  "cooldown": null,
+  "unlock": {
+   "en": "Chapter 2, after 'Veteran Hunted' (Jason only)",
+   "cs": "Kapitola 2, po misi 'Veteran Hunted' (jen Jason)"
+  },
+  "who": "Jason",
+  "risk": "low",
+  "how": {
+   "en": "Hunt the listed animals with the right rifle and deliver Good or Pristine carcasses. Deck rewards: $885, $2,350, $920 and $3,100 plus Killtelligence clothing.",
+   "cs": "Ulovte uvedená zvířata správnou puškou a doneste mršiny ve stavu Good nebo Pristine. Odměny: 885 $, 2 350 $, 920 $ a 3 100 $ plus oblečení Killtelligence."
+  },
+  "guide": "brets-target-decks-all-15-hunts-gta-6",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "PowerPyx - GTA 6 Bret hunting decks",
+    "url": "https://www.powerpyx.com/?p=374397"
+   },
+   {
+    "title": "Metaforge - GTA 6 stranger missions",
+    "url": "https://metaforge.app/gta-6/gta-6-stranger-missions"
+   }
+  ]
+ },
+ {
+  "id": "bret-hunt-decks-5-12",
+  "name": {
+   "en": "Bret's Target Decks 5-12 (per deck)",
+   "cs": "Bret's Target Decks 5-12 (za balíček)"
+  },
+  "category": "activity",
+  "payout": {
+   "min": 1100,
+   "max": 7250
+  },
+  "minutes": 20,
+  "per_hour": 12500,
+  "repeatable": "once",
+  "cooldown": null,
+  "unlock": {
+   "en": "Chapter 2-3, after earlier decks (Jason only)",
+   "cs": "Kapitola 2-3, po dřívějších balíčcích (jen Jason)"
+  },
+  "who": "Jason",
+  "risk": "low",
+  "how": {
+   "en": "Mid-game decks pay from $1,100 to $7,250 (deck 5 pays the most). Some animals appear only at night.",
+   "cs": "Balíčky ve střední části platí od 1 100 do 7 250 $ (nejvíc balíček 5). Některá zvířata se objevují jen v noci."
+  },
+  "guide": "brets-target-decks-all-15-hunts-gta-6",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "PowerPyx - GTA 6 Bret hunting decks",
+    "url": "https://www.powerpyx.com/?p=374397"
+   }
+  ]
+ },
+ {
+  "id": "bret-hunt-decks-13-15",
+  "name": {
+   "en": "Bret's Target Decks 13-15 (unique animals)",
+   "cs": "Bret's Target Decks 13-15 (unikátní zvířata)"
+  },
+  "category": "activity",
+  "payout": {
+   "min": 15000,
+   "max": 18250
+  },
+  "minutes": 25,
+  "per_hour": 39900,
+  "repeatable": "once",
+  "cooldown": null,
+  "unlock": {
+   "en": "Chapter 3 onward, after deck 12 (Jason only)",
+   "cs": "Od kapitoly 3, po balíčku 12 (jen Jason)"
+  },
+  "who": "Jason",
+  "risk": "low",
+  "how": {
+   "en": "Hunt a unique panther ($15,000), coyote ($16,750) and white fox ($18,250 plus Bret's Rebel truck). Decks 14 and 15 must be delivered yourself.",
+   "cs": "Ulovte unikátního pantera (15 000 $), kojota (16 750 $) a bílou lišku (18 250 $ plus Bretův Rebel). Balíčky 14 a 15 musíte doručit sami."
+  },
+  "guide": "brets-target-decks-all-15-hunts-gta-6",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "PowerPyx - GTA 6 Bret hunting decks",
+    "url": "https://www.powerpyx.com/?p=374397"
+   }
+  ]
+ },
+ {
+  "id": "bret-trunk-sales",
+  "name": {
+   "en": "Hunting: sell animals from your trunk to Bret",
+   "cs": "Lov: prodej zvířat Bretovi z kufru"
+  },
+  "category": "activity",
+  "payout": {
+   "min": 450,
+   "max": 2500
+  },
+  "minutes": 10,
+  "per_hour": 8800,
+  "repeatable": "yes",
+  "cooldown": null,
+  "unlock": {
+   "en": "Chapter 2, Lummox County (Jason only)",
+   "cs": "Kapitola 2, Lummox County (jen Jason)"
+  },
+  "who": "Jason",
+  "risk": "low",
+  "how": {
+   "en": "Park outside Bret's building and he buys smaller trophies from the trunk. PC Gamer saw $2,500 for a boar; Metaforge says about $450 per trip, and the first hunt Veteran Hunted pays $500 - a conflict.",
+   "cs": "Zaparkujte před Bretovou budovou a on vykoupí menší trofeje z kufru. PC Gamer viděl za kance 2 500 $; Metaforge uvádí kolem 450 $ za výlet a první lov Veteran Hunted platí 500 $, zdroje se tedy rozcházejí."
+  },
+  "guide": "gta-6-side-income-derby-hunting-races",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "PC Gamer - GTA 6: The fastest ways to make money",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"
+   },
+   {
+    "title": "Metaforge - GTA 6 stranger missions",
+    "url": "https://metaforge.app/gta-6/gta-6-stranger-missions"
+   },
+   {
+    "title": "PowerPyx - GTA 6 money guide",
+    "url": "https://www.powerpyx.com/?p=370489"
+   }
+  ]
+ },
+ {
+  "id": "kenton-treasure-diving",
+  "name": {
+   "en": "Kenton's treasure diving (per wreck)",
+   "cs": "Kentonovo potápění pro poklady (za vrak)"
+  },
+  "category": "activity",
+  "payout": {
+   "min": 1400,
+   "max": 1400
+  },
+  "minutes": 15,
+  "per_hour": 5600,
+  "repeatable": "once",
+  "cooldown": {
+   "en": "Each find sells once; wrecks are finite.",
+   "cs": "Každý nález se prodá jednou; vraků je omezený počet."
+  },
+  "unlock": {
+   "en": "Chapter 1, after 'Island Dreams'; Kenton returns in Chapter 3",
+   "cs": "Kapitola 1, po misi 'Island Dreams'; Kenton se vrací v kapitole 3"
+  },
+  "who": "Jason",
+  "risk": "low",
+  "how": {
+   "en": "Scuba with the metal detector and sell finds to Kenton. The first wreck is reported at about $1,400 and one chest at about $200; PC Gamer calls diving slow for the money. Chapter 1 cash is lost at the chapter's end.",
+   "cs": "Se šnorchlem a detektorem kovů hledejte poklady a prodávejte je Kentonovi. První vrak má vynést asi 1 400 $ a jedna truhla asi 200 $; PC Gamer potápění pro peníze považuje za pomalé. Peníze z kapitoly 1 na konci kapitoly zmizí."
+  },
+  "guide": "kenton-diving-treasure-shipwrecks-gta-6",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "GTABoom - GTA 6 treasure hunting",
+    "url": "https://www.gtaboom.com/gta-6-treasure-hunting-2b73"
+   },
+   {
+    "title": "outputlag - GTA 6 Beginner Tips",
+    "url": "https://outputlag.com/guides/gta-6-beginner-tips/"
+   },
+   {
+    "title": "PC Gamer - GTA 6: The fastest ways to make money",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"
+   }
+  ]
+ },
+ {
+  "id": "veteran-hunted",
+  "name": {
+   "en": "Bret: Veteran Hunted",
+   "cs": "Bret: Veteran Hunted"
+  },
+  "category": "stranger",
+  "payout": {
+   "min": 500,
+   "max": 500
+  },
+  "minutes": 10,
+  "per_hour": 3000,
+  "repeatable": "once",
+  "cooldown": null,
+  "unlock": {
+   "en": "Chapter 2, Jason only",
+   "cs": "Kapitola 2, jen Jason"
+  },
+  "who": "Jason",
+  "risk": "low",
+  "how": {
+   "en": "The opening hunting mission pays about $500 via BuckMe; it matters more for the checklist.",
+   "cs": "Úvodní lovecká mise platí asi 500 $ přes BuckMe; je důležitější pro splnění seznamu."
+  },
+  "guide": "brets-target-decks-all-15-hunts-gta-6",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "PowerPyx - GTA 6 money guide",
+    "url": "https://www.powerpyx.com/?p=370489"
+   }
+  ]
+ },
+ {
+  "id": "collectible-cards-pawn",
+  "name": {
+   "en": "Sell collectible cards at a Pawn Shop",
+   "cs": "Prodej sběratelských karet v zastavárně"
+  },
+  "category": "collectible",
+  "payout": {
+   "min": 20,
+   "max": 1000
+  },
+  "minutes": null,
+  "per_hour": null,
+  "repeatable": "yes",
+  "cooldown": null,
+  "unlock": {
+   "en": "Any time you find cards (18 sets, 480 cards)",
+   "cs": "Kdykoli najdete karty (18 sad, 480 karet)"
+  },
+  "who": "both",
+  "risk": "low",
+  "how": {
+   "en": "About $20 to over $1,000 per card depending on rarity; sold cards stay in your collection. Search time is too variable for a per-hour figure, so it is left blank.",
+   "cs": "Zhruba 20 až přes 1 000 $ za kartu podle vzácnosti; prodané karty zůstanou ve sbírce. Doba hledání je příliš proměnlivá pro hodnotu za hodinu, proto zůstává prázdná."
+  },
+  "guide": "gta-6-collectible-cards-all-18-sets",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "PowerPyx - GTA 6 collectible cards",
+    "url": "https://www.powerpyx.com/?p=372970"
+   }
+  ]
+ },
+ {
+  "id": "cocaine-flamingos",
+  "name": {
+   "en": "Cocaine Flamingos (sell the cocaine)",
+   "cs": "Cocaine Flamingos (prodej kokainu)"
+  },
+  "category": "collectible",
+  "payout": null,
+  "minutes": null,
+  "per_hour": null,
+  "repeatable": "once",
+  "cooldown": null,
+  "unlock": {
+   "en": "From the start; 125 flamingos in Leonida",
+   "cs": "Od začátku; 125 plameňáků v Leonidě"
+  },
+  "who": "both",
+  "risk": "medium",
+  "how": {
+   "en": "Each real flamingo drops a packet of cocaine you can sell to a fence, but no guide publishes its value.",
+   "cs": "Každý pravý plameňák upustí balíček kokainu, který jde prodat překupníkovi, ale hodnotu žádný návod neuvádí."
+  },
+  "guide": "gta-6-cocaine-flamingos-how-to-spot-them",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "PowerPyx - GTA 6 cocaine flamingos",
+    "url": "https://www.powerpyx.com/?p=373486"
+   }
+  ]
+ },
+ {
+  "id": "fence-narcotics",
+  "name": {
+   "en": "Fencing narcotics (Tyrone pays best)",
+   "cs": "Prodej drog překupníkům (nejlépe platí Tyrone)"
+  },
+  "category": "selling",
+  "payout": null,
+  "minutes": null,
+  "per_hour": null,
+  "repeatable": "yes",
+  "cooldown": null,
+  "unlock": {
+   "en": "Brian/Donnie Chapter 1, Dunk Chapter 2, Tyrone/Yasmani Chapter 3",
+   "cs": "Brian/Donnie kapitola 1, Dunk kapitola 2, Tyrone/Yasmani kapitola 3"
+  },
+  "who": "both",
+  "risk": "medium",
+  "how": {
+   "en": "Fences only publish relative rates (Tyrone High, Yasmani Medium, Dunk Low), no dollar values. 100% needs $100,000 of fenced narcotics. Drop-box payments arrive later by mailbox.",
+   "cs": "Překupníci mají zveřejněné jen relativní sazby (Tyrone vysoká, Yasmani střední, Dunk nízká), ne částky. Pro 100% je potřeba prodat drogy za 100 000 $. Platby přes schránku přijdou později."
+  },
+  "guide": "how-fence-stolen-loot-gta-6",
+  "estimate": true,
+  "status": "confirmed",
+  "sources": [
+   {
+    "title": "KeenGamer - How to fence stolen goods in GTA 6",
+    "url": "https://www.keengamer.com/articles/guides/how-to-fence-stolen-goods-in-gta-6-all-fence-locations-and-marked-bills/"
+   },
+   {
+    "title": "Bloxodes - GTA 6 fences",
+    "url": "https://bloxodes.com/wiki/gta-6/fences"
+   },
+   {
+    "title": "GTABase - How to make money in GTA 6",
+    "url": "https://www.gtabase.com/articles/gta-6/how-to-make-money-in-gta-6-full-money-making-guide"
+   }
+  ]
+ },
+ {
+  "id": "launder-marked-bills",
+  "name": {
+   "en": "Laundering marked bills (Yasmani)",
+   "cs": "Praní značkovaných bankovek (Yasmani)"
+  },
+  "category": "selling",
+  "payout": null,
+  "minutes": null,
+  "per_hour": null,
+  "repeatable": "yes",
+  "cooldown": null,
+  "unlock": {
+   "en": "Chapter 3, after 'Credit Check' (Dye Pack Jammer)",
+   "cs": "Kapitola 3, po misi 'Credit Check' (Dye Pack Jammer)"
+  },
+  "who": "both",
+  "risk": "medium",
+  "how": {
+   "en": "Not a separate income, but the step that turns bank, Payday Loans and ATM cash into money; Yasmani pays the best rate. Laundering $250,000 earns the Dime on the Dollar trophy.",
+   "cs": "Není to samostatný příjem, ale krok, který z hotovosti z bank, Payday Loans a bankomatů udělá peníze; Yasmani platí nejlépe. Vyprání 250 000 $ dá trofej Dime on the Dollar."
+  },
+  "guide": "how-launder-marked-bills-gta-6",
+  "estimate": true,
+  "status": "confirmed",
+  "sources": [
+   {
+    "title": "KeenGamer - How to fence stolen goods in GTA 6",
+    "url": "https://www.keengamer.com/articles/guides/how-to-fence-stolen-goods-in-gta-6-all-fence-locations-and-marked-bills/"
+   },
+   {
+    "title": "Bloxodes - GTA 6 fences",
+    "url": "https://bloxodes.com/wiki/gta-6/fences"
+   },
+   {
+    "title": "Metaforge - GTA 6 robberies and heists guide",
+    "url": "https://metaforge.app/gta-6/gta-6-robberies-heists-guide"
+   }
+  ]
+ },
+ {
+  "id": "pool-wagers",
+  "name": {
+   "en": "Pool wagers",
+   "cs": "Sázky v kulečníku"
+  },
+  "category": "activity",
+  "payout": null,
+  "minutes": null,
+  "per_hour": null,
+  "repeatable": "yes",
+  "cooldown": null,
+  "unlock": {
+   "en": "Pool opponents at bars",
+   "cs": "Soupeři v kulečníku v barech"
+  },
+  "who": "both",
+  "risk": "low",
+  "how": {
+   "en": "You can bet cash on pool games, but no source gives stakes or winnings. The released game has no confirmed poker, slots or casino.",
+   "cs": "V kulečníku lze sázet hotovost, ale sázky ani výhry žádný zdroj neuvádí. Vydaná hra nemá potvrzený poker, automaty ani kasino."
+  },
+  "guide": "pool-opponents-all-7-locations-gta-6",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "PokerNews - Can you play poker in GTA 6",
+    "url": "https://www.pokernews.com/news/2026/11/can-you-play-poker-in-gta-6-52836.htm"
+   }
+  ]
+ },
+ {
+  "id": "family-savings-interest",
+  "name": {
+   "en": "Family Savings / BuckMe (interest and perks)",
+   "cs": "Family Savings / BuckMe (úrok a výhody)"
+  },
+  "category": "other",
+  "payout": null,
+  "minutes": null,
+  "per_hour": null,
+  "repeatable": "yes",
+  "cooldown": null,
+  "unlock": {
+   "en": "Account from 'Buck Me' in Chapter 1",
+   "cs": "Účet z mise 'Buck Me' v kapitole 1"
+  },
+  "who": "both",
+  "risk": "low",
+  "how": {
+   "en": "No confirmed interest income; savings raise limits and give discounts (for example 20% off garages at $100,000 saved, worth about $40,000). Rockstar confirms limits grow with the story.",
+   "cs": "Žádný potvrzený úrokový příjem; spoření zvyšuje limity a dává slevy (například 20 % na garáže při 100 000 $, úspora asi 40 000 $). Rockstar potvrzuje, že limity rostou s příběhem."
+  },
+  "guide": "gta-6-buckme-limits-and-family-savings-tiers",
+  "estimate": true,
+  "status": "reported",
+  "sources": [
+   {
+    "title": "Rockstar Support - Cannot put any more money in my BuckMe account",
+    "url": "https://support.rockstargames.com/articles/5hSbxodEFeNbU1wARy1p4X/cannot-put-any-more-money-in-my-buckme-account-in-grand-theft-auto-vi"
+   },
+   {
+    "title": "eGamers - GTA 6 BuckMe guide",
+    "url": "https://egamers.io/gta-6-buckme-guide-how-family-savings-checking-limits-and-perks-work/"
+   },
+   {
+    "title": "GTABase - GTA 6 Properties & Safehouses",
+    "url": "https://gtabase.com/gta-6/properties/"
+   }
+  ]
+ },
+ {
+  "id": "no-business-income",
+  "name": {
+   "en": "Buyable businesses (none for passive income)",
+   "cs": "Kupitelné podniky (žádný pasivní příjem)"
+  },
+  "category": "business",
+  "payout": null,
+  "minutes": null,
+  "per_hour": null,
+  "repeatable": "yes",
+  "cooldown": null,
+  "unlock": {
+   "en": "Not applicable",
+   "cs": "Neplatí"
+  },
+  "who": "both",
+  "risk": "low",
+  "how": {
+   "en": "Story mode has no buyable passive-income business, house or apartment; the only things for sale are garages. Confirmed by GTABase and GTA Boss.",
+   "cs": "Příběhový režim nemá kupitelný podnik, dům ani byt s pasivním příjmem; prodávají se jen garáže. Potvrzují GTABase a GTA Boss."
+  },
+  "guide": "gta-6-businesses-and-properties",
+  "estimate": true,
+  "status": "confirmed",
+  "sources": [
+   {
+    "title": "GTABase - GTA 6 Properties & Safehouses",
+    "url": "https://gtabase.com/gta-6/properties/"
+   },
+   {
+    "title": "GTA Boss - GTA 6 businesses",
+    "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-businesses"
+   }
+  ]
+ }
+]

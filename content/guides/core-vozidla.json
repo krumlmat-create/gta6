@@ -1,0 +1,1607 @@
+{
+ "updated": "2026-11-28",
+ "articles": [
+  {
+   "id": "fastest-cars-in-gta-6-top-10",
+   "slug": {
+    "en": "fastest-cars-in-gta-6-top-10",
+    "cs": "nejrychlejsi-auta-v-gta-6-zebricek-podle-statistik"
+   },
+   "chapter": "vozidla",
+   "kind": "guide",
+   "title": {
+    "en": "Fastest cars in GTA 6: top 10 by speed stat",
+    "cs": "Nejrychlejší auta v GTA VI: žebříček podle statistik"
+   },
+   "summary": {
+    "en": "Which cars have the highest top speed in the game, why rankings differ between sites, and where to find the best ones. A table of the top cars by their in-game garage Speed rating.",
+    "cs": "Která auta mají nejvyšší rychlost ve hře, proč se žebříčky liší a kde sehnat ta nejlepší. Tabulka top aut podle hodnocení Speed z garáže ve hře."
+   },
+   "tags": [
+    "auta",
+    "rychlost",
+    "tier-list",
+    "superauta"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "GTA 6 doesn't show real top speeds in mph or km/h. Every ranking is based on the Speed rating (0–10) in the in-game vehicle log, which also lists Acceleration and Handling. Nobody has reliably published measured speeds yet, so be wary of sites quoting exact figures.",
+      "cs": "GTA VI neukazuje skutečnou maximální rychlost v km/h. Všechny žebříčky vycházejí z hodnocení Speed (0–10) ve vehicle logu ve hře, kde najdeš i Acceleration a Handling. Měřené rychlosti zatím nikdo spolehlivě nezveřejnil, takže pozor na weby, které uvádějí přesné km/h."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "The key is telling base models apart from their named variants (e.g. Seaspray Emerus or Andrew Node's Thrax). A variant is a separate car with its own stats and is often faster than the base. That's why one site says the Progen Emerus is the fastest and another says it's the Truffade Thrax: both are right, they just count differently.",
+      "cs": "Důležité je rozlišovat základní modely a jejich pojmenované varianty (např. Seaspray Emerus nebo Andrew Node's Thrax). Varianta je samostatné auto s vlastními statistikami a často je rychlejší než základ. Proto jeden web tvrdí, že nejrychlejší je Progen Emerus, a jiný, že Truffade Thrax: oba mají pravdu, jen počítají jinak."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Car",
+       "cs": "Auto"
+      },
+      {
+       "en": "Class",
+       "cs": "Třída"
+      },
+      {
+       "en": "Speed (/10)",
+       "cs": "Speed (/10)"
+      },
+      {
+       "en": "Notes",
+       "cs": "Poznámka"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Truffade Andrew Node's Thrax",
+        "cs": "Truffade Andrew Node's Thrax"
+       },
+       {
+        "en": "Super",
+        "cs": "Super"
+       },
+       {
+        "en": "9.2",
+        "cs": "9.2"
+       },
+       {
+        "en": "Fastest car in the game; unique variant, see our rare cars guide",
+        "cs": "Nejrychlejší auto ve hře; unikátní varianta, viz článek o vzácných autech"
+       }
+      ],
+      [
+       {
+        "en": "Progen Emerus (Seaspray, Black Widow, Honeycomb variants)",
+        "cs": "Progen Emerus (varianty Seaspray, Black Widow, Honeycomb)"
+       },
+       {
+        "en": "Super",
+        "cs": "Super"
+       },
+       {
+        "en": "8.9",
+        "cs": "8.9"
+       },
+       {
+        "en": "Variants spawn without an alarm; best handling",
+        "cs": "Varianty spawnují bez alarmu; nejlepší ovladatelnost"
+       }
+      ],
+      [
+       {
+        "en": "Truffade Thrax (base)",
+        "cs": "Truffade Thrax (základ)"
+       },
+       {
+        "en": "Super",
+        "cs": "Super"
+       },
+       {
+        "en": "8.7",
+        "cs": "8.7"
+       },
+       {
+        "en": "Costs $100,000 in-game; understeers in corners",
+        "cs": "Ve hře za $100 000; v zatáčkách nedotáčí"
+       }
+      ],
+      [
+       {
+        "en": "Grotti Status RSX",
+        "cs": "Grotti Status RSX"
+       },
+       {
+        "en": "Super",
+        "cs": "Super"
+       },
+       {
+        "en": "8.7",
+        "cs": "8.7"
+       },
+       {
+        "en": "Itali RSX variant",
+        "cs": "Varianta Itali RSX"
+       }
+      ],
+      [
+       {
+        "en": "Pegassi Dante's Vitello",
+        "cs": "Pegassi Dante's Vitello"
+       },
+       {
+        "en": "Super",
+        "cs": "Super"
+       },
+       {
+        "en": "8.6",
+        "cs": "8.6"
+       },
+       {
+        "en": "Vitello variant",
+        "cs": "Varianta Vitello"
+       }
+      ],
+      [
+       {
+        "en": "Pfister Class Act Comet",
+        "cs": "Pfister Class Act Comet"
+       },
+       {
+        "en": "Sports",
+        "cs": "Sports"
+       },
+       {
+        "en": "8.5",
+        "cs": "8.5"
+       },
+       {
+        "en": "Fastest car outside the supercar class",
+        "cs": "Nejrychlejší auto mimo supercars"
+       }
+      ],
+      [
+       {
+        "en": "Progen Emerus (base)",
+        "cs": "Progen Emerus (základ)"
+       },
+       {
+        "en": "Super",
+        "cs": "Super"
+       },
+       {
+        "en": "8.3",
+        "cs": "8.3"
+       },
+       {
+        "en": "Fastest base model; tops 9 when fully upgraded",
+        "cs": "Nejrychlejší základní model; po plném tuningu přes 9"
+       }
+      ],
+      [
+       {
+        "en": "Bravado Devil's Rope Gauntlet",
+        "cs": "Bravado Devil's Rope Gauntlet"
+       },
+       {
+        "en": "Muscle",
+        "cs": "Muscle"
+       },
+       {
+        "en": "8.3",
+        "cs": "8.3"
+       },
+       {
+        "en": "Fastest muscle car",
+        "cs": "Nejrychlejší muscle car"
+       }
+      ],
+      [
+       {
+        "en": "Pegassi Vitello (base)",
+        "cs": "Pegassi Vitello (základ)"
+       },
+       {
+        "en": "Super",
+        "cs": "Super"
+       },
+       {
+        "en": "8.2",
+        "cs": "8.2"
+       },
+       {
+        "en": "Has an alarm and Advanced tracker, so you'll need the Key Cloner",
+        "cs": "Má alarm a advanced tracker, potřebuješ Key Cloner"
+       }
+      ],
+      [
+       {
+        "en": "Übermacht Burning Cypher",
+        "cs": "Übermacht Burning Cypher"
+       },
+       {
+        "en": "Coupe",
+        "cs": "Coupe"
+       },
+       {
+        "en": "8.0",
+        "cs": "8.0"
+       },
+       {
+        "en": "Fastest coupe",
+        "cs": "Nejrychlejší kupé"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Fastest in other classes (Speed): Lagoon Schafter sedan 7.6, '96 Infernus sports classic 7.1, Charred Toros SUV 6.8, Smuggler Caracara pickup 5.9.",
+       "cs": "Nejrychlejší v dalších třídách (Speed): sedan Lagoon Schafter 7.6, sports classic '96 Infernus 7.1, SUV Charred Toros 6.8, pickup Smuggler Caracara 5.9."
+      },
+      {
+       "en": "Worth a mention from A tier: the Piccia Furia (often seen cruising around Peacock Estates), Pfister Comet S2 (7.7) and Grotti Itali RSX (7.5, copes better with dirt roads).",
+       "cs": "Z tieru A stojí za zmínku Piccia Furia (často jezdí kolem Peacock Estates), Pfister Comet S2 (7.7) a Grotti Itali RSX (7.5, lépe zvládá prašné úseky)."
+      },
+      {
+       "en": "The Granforma Zorrusso has the best off-road handling of any supercar.",
+       "cs": "Granforma Zorrusso má nejlepší off-road ovladatelnost ze supercars."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "For everyday driving around Vice City, the Emerus often beats the Thrax: it's only a touch slower but far more planted in corners.",
+      "cs": "Pro běžné ježdění po Vice City je často lepší Emerus než Thrax: je jen o kousek pomalejší, ale v zatáčkách mnohem jistější."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "The databases are still being filled in (dozens of cars are missing ratings), so the order may shift slightly. And the Speed stat isn't the same thing as a real top speed.",
+      "cs": "Databáze se stále doplňují (u desítek aut chybí hodnocení), takže pořadí se může mírně měnit. Statistika Speed navíc není totéž co reálná maximálka."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Dexerto – GTA 6 Fastest Cars",
+     "url": "https://www.dexerto.com/wikis/gta-6/fastest-cars/"
+    },
+    {
+     "title": "Tracker.gg – GTA 6 Fastest Cars",
+     "url": "https://tracker.gg/gta6/articles/gta-6-fastest-cars"
+    },
+    {
+     "title": "GTABase – GTA 6 Fastest Cars Ranked",
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed"
+    },
+    {
+     "title": "Power Up Gaming – GTA 6 Car Tier List",
+     "url": "https://powerupgaming.co.uk/2026/11/25/gta-6-car-tier-list-fastest-vehicles-ranked-wpdts-month-name-wpdts-year/"
+    }
+   ],
+   "updated": "2026-11-28",
+   "legacyId": "nejrychlejsi-auta"
+  },
+  {
+   "id": "fastest-bikes-in-gta-6",
+   "slug": {
+    "en": "fastest-bikes-in-gta-6",
+    "cs": "nejrychlejsi-motorky-a-kde-najit-prvni-letadlo"
+   },
+   "chapter": "vozidla",
+   "kind": "guide",
+   "title": {
+    "en": "Fastest bikes in GTA 6, plus where to find your first plane and helicopter",
+    "cs": "Nejrychlejší motorky a kde najít první letadlo a vrtulník"
+   },
+   "summary": {
+    "en": "Motorcycles ranked by Speed stat, and the exact spots where you can steal a plane and a helicopter as early as Chapter 1.",
+    "cs": "Žebříček motorek podle statistiky Speed a přesná místa, kde už v kapitole 1 ukradneš letadlo i vrtulník."
+   },
+   "tags": [
+    "motorky",
+    "letadla",
+    "vrtulniky",
+    "zacatecnik"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Bikes work the same way as cars: they're ranked by the Speed rating in the vehicle log, and named variants tend to be faster than the base model.",
+      "cs": "U motorek platí totéž co u aut: řadí se podle hodnocení Speed z vehicle logu a pojmenované varianty bývají rychlejší než základní model."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Motorcycle",
+       "cs": "Motorka"
+      },
+      {
+       "en": "Speed (/10)",
+       "cs": "Speed (/10)"
+      },
+      {
+       "en": "Notes",
+       "cs": "Poznámka"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Principe Burnished Alvino",
+        "cs": "Principe Burnished Alvino"
+       },
+       {
+        "en": "7.6",
+        "cs": "7.6"
+       },
+       {
+        "en": "Fastest variant",
+        "cs": "Nejrychlejší varianta"
+       }
+      ],
+      [
+       {
+        "en": "Principe Emilio's Lectro",
+        "cs": "Principe Emilio's Lectro"
+       },
+       {
+        "en": "7.4",
+        "cs": "7.4"
+       },
+       {
+        "en": "Lectro variant",
+        "cs": "Varianta Lectro"
+       }
+      ],
+      [
+       {
+        "en": "Nagasaki SFB 1000",
+        "cs": "Nagasaki SFB 1000"
+       },
+       {
+        "en": "7.1",
+        "cs": "7.1"
+       },
+       {
+        "en": "Fastest regular sports bike, very durable",
+        "cs": "Nejrychlejší běžná sportovní motorka, velmi odolná"
+       }
+      ],
+      [
+       {
+        "en": "Nagasaki Smokescreen Carbon RS",
+        "cs": "Nagasaki Smokescreen Carbon RS"
+       },
+       {
+        "en": "7.0",
+        "cs": "7.0"
+       },
+       {
+        "en": "Carbon RS variant",
+        "cs": "Varianta Carbon RS"
+       }
+      ],
+      [
+       {
+        "en": "Principe Alvino V1",
+        "cs": "Principe Alvino V1"
+       },
+       {
+        "en": "6.9",
+        "cs": "6.9"
+       },
+       {
+        "en": "Ranked No. 1 in Dexerto's overall motorcycle tier list",
+        "cs": "Dexerto ji v celkovém hodnocení motorek řadí na 1. místo"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "There's no reliable speed ranking for boats and planes yet, just lists. The game includes 10 types of plane (e.g. Mammoth Dodo, Bottcher Duster, Buckingham Volatus) and a range of helicopters, including the Buckingham Maverick and Sea Sparrow.",
+      "cs": "Pro boty a letadla zatím spolehlivý rychlostní žebříček neexistuje, weby mají jen seznamy. Ve hře je mimo jiné 10 typů letadel (např. Mammoth Dodo, Bottcher Duster, Buckingham Volatus) a řada vrtulníků včetně Buckingham Maverick a Sea Sparrow."
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Helicopter and seaplane: from Jason's house in Key Lento, drive about 4 km southwest along the Sunbelt Highway (Route 1), across Abismo Key to Southwind (near the Mile Zero Air Station military base).",
+       "cs": "Vrtulník a hydroplán: z Jasonova domu v Key Lento jeď po Sunbelt Highway (Route 1) asi 4 km na jihozápad přes Abismo Key do Southwind (u vojenské základny Mile Zero Air Station)."
+      },
+      {
+       "en": "Where the concrete barrier on your right ends, turn right into the parking lot for SBW (Sherwin Boatworks) and Chicki's Tiki Bar.",
+       "cs": "Kde končí betonová zábrana vpravo, odboč doprava na parkoviště SBW (Sherwin Boatworks) a Chicki's Tiki Bar."
+      },
+      {
+       "en": "Mammoth Dodo seaplanes sit in the small hangar on the right (and by the pier). Head straight east from the entrance to find an open gate leading to the pier with a Buckingham Maverick helicopter.",
+       "cs": "V malém hangáru vpravo (a u mola) stojí hydroplány Mammoth Dodo. Rovně na východ od vjezdu vede otevřená brána k molu s vrtulníkem Buckingham Maverick."
+      },
+      {
+       "en": "Bottcher Duster biplane: after the Gone Fishing mission, drive north from Jason's house towards Hamlet; it's parked at a small airfield off Boundary Road in Mariana County (about 1.4 km from the house).",
+       "cs": "Dvouplošník Bottcher Duster: po misi Gone Fishing jeď od Jasonova domu na sever k Hamletu; stojí na malém letišti u Boundary Road v Mariana County (asi 1,4 km od domu)."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Flying over unexplored areas reveals the map, so grabbing a plane early pays off. Call Paradise Taxi for a quick ride there.",
+      "cs": "Přelétnutím neprozkoumaných oblastí odkrýváš mapu, takže letadlo se vyplatí hned na začátku. Rychlé přiblížení zajistí telefonát na Paradise Taxi."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "The fighter jet at Mile Zero Air Station is faster, but stealing it will quickly crank your wanted level all the way up to six stars.",
+      "cs": "Stíhačka ze základny Mile Zero Air Station je rychlejší, ale její krádež ti rychle vyhodí hledanost až na šest hvězd."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "GTABase – GTA 6 Fastest Motorcycles",
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-fastest-motorcycles-ranked-list-by-top-speed"
+    },
+    {
+     "title": "Dexerto – GTA 6 Vehicle Tier Lists",
+     "url": "https://www.dexerto.com/wikis/gta-6/vehicle-tier-lists/"
+    },
+    {
+     "title": "PC Gamer – Where to find your first plane and helicopter",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/"
+    },
+    {
+     "title": "Beebom – How to Get a Plane Early in GTA 6",
+     "url": "https://beebom.com/how-to-get-plane-in-gta-6/"
+    },
+    {
+     "title": "GTABase – GTA 6 Helicopters List",
+     "url": "https://www.gtabase.com/gta-6/vehicles/best-helicopters/"
+    }
+   ],
+   "updated": "2026-11-28",
+   "legacyId": "motorky-letadla-vrtulniky"
+  },
+  {
+   "id": "how-to-steal-cars-in-gta-6-waink",
+   "slug": {
+    "en": "how-to-steal-cars-in-gta-6-waink",
+    "cs": "jak-krast-auta-waink-slim-jim-a-key"
+   },
+   "chapter": "vozidla",
+   "kind": "guide",
+   "title": {
+    "en": "How to steal cars in GTA 6: WAiNK, Slim Jim and Key Cloner",
+    "cs": "Jak krást auta: WAiNK, Slim Jim a Key Cloner"
+   },
+   "summary": {
+    "en": "GTA 6 no longer lets you steal any car with one button press. Here's how the tools work, when you unlock them, and how the minigames play out.",
+    "cs": "GTA VI už nedovolí ukrást každé auto jedním tlačítkem. Vysvětlujeme nástroje, kdy je dostaneš a jak fungují minihry."
+   },
+   "tags": [
+    "auta",
+    "kradez",
+    "zacatecnik",
+    "nastroje"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Car theft in GTA 6 depends on the vehicle's security. Older cars are easy to break into, while modern keyless cars need a special tool you only get later in the story. You can still drag a driver out of their car (carjacking) at any time, though.",
+      "cs": "Krádež aut je v GTA VI rozdělená podle zabezpečení vozu. Starší auta otevřeš snadno, moderní bezklíčová auta potřebují speciální nástroj, který získáš až během příběhu. Řidiče ale můžeš z auta vytáhnout (carjacking) kdykoli."
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "WAiNK (phone app) – unlocked during a Chapter 1 mission. It scans a car and shows its security type, the tool you need, its sale price and its registration cost. Hold up on the D-pad to open your phone, then hold R1/RB to scan.",
+       "cs": "WAiNK (aplikace v telefonu) – odemyká se misí v kapitole 1. Naskenuje auto a ukáže typ zabezpečení, potřebný nástroj, prodejní cenu i cenu registrace. Telefon otevřeš podržením šipky nahoru, skenuješ podržením R1/RB."
+      },
+      {
+       "en": "Smashing the window – the fastest option, but noisy and it sharply raises your chances of getting a wanted level.",
+       "cs": "Rozbití okna – nejrychlejší, ale hlučné a výrazně zvyšuje šanci na hledanost."
+      },
+      {
+       "en": "Slim Jim – you get it in Chapter 2 during a mission with Moses (playing as Lucia). It opens the doors and trunk of older cars without modern electronics; opening the trunk won't trigger the alarm.",
+       "cs": "Slim Jim – dostaneš ho v kapitole 2 v misi s Mosesem (hraješ za Lucii). Otevře dveře i kufr starších aut bez moderní elektroniky; otevření kufru nespustí alarm."
+      },
+      {
+       "en": "Key Cloner – earned in Chapter 3 during a mission for Randy where you steal a Granforma Zorrusso. It unlocks and starts keyless cars that can't be hotwired.",
+       "cs": "Key Cloner – získáš v kapitole 3 v misi pro Randyho, kde kradeš Granforma Zorrusso. Odemkne a nastartuje bezklíčová auta, která se nedají hotwirovat."
+      }
+     ]
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Scan the car with WAiNK to find out which tool you need.",
+       "cs": "Naskenuj auto přes WAiNK a zjisti, jaký nástroj potřebuješ."
+      },
+      {
+       "en": "Stand by the driver's door and press the interact button.",
+       "cs": "Postav se ke dveřím řidiče a zmáčkni tlačítko interakce."
+      },
+      {
+       "en": "Choose Slim Jim or Clone Key.",
+       "cs": "Vyber Slim Jim nebo Clone Key."
+      },
+      {
+       "en": "Use the right stick to find the sweet spot – push towards the highlighted section of the arc until the meter fills. On pricier cars the target zone is smaller or moves.",
+       "cs": "Pravou páčkou hledej sweet spot – tlač ke zvýrazněné části oblouku, dokud se ukazatel nezaplní. Na dražších autech je cílová zóna menší nebo se pohybuje."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "The Slim Jim is slower but silent. If you don't want the cops on your tail, it's a better bet than smashing a window.",
+      "cs": "Slim Jim je pomalejší, ale tichý. Když nechceš policii na krku, vyplatí se víc než rozbité okno."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Even a stolen car can have a tracker that gives you away to the police. Always scan a luxury car before stealing it – see our guide to trackers and registration.",
+      "cs": "I ukradené auto může mít tracker, který tě prozradí policii. Před krádeží luxusního auta si ho vždycky naskenuj – viz článek o trackerech a registraci."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "PC Gamer – How to clone keys in GTA 6",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-clone-keys/"
+    },
+    {
+     "title": "Gamer Guides – GTA VI Vehicles",
+     "url": "https://www.gamerguides.com/grand-theft-auto-vi/guide/vehicles"
+    },
+    {
+     "title": "GamesRadar – GTA 6 how to steal cars",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-how-to-steal-cars/"
+    },
+    {
+     "title": "GTABase – GTA 6 Car Stealing Guide",
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-car-stealing-guide-how-to-steal-sell-keep-vehicles"
+    }
+   ],
+   "updated": "2026-11-28",
+   "legacyId": "jak-krast-auta"
+  },
+  {
+   "id": "gta-6-trackers-and-registration-how-to-keep",
+   "slug": {
+    "en": "gta-6-trackers-and-registration-how-to-keep",
+    "cs": "trackery-a-registrace-jak-si-ukradene-auto-nechat"
+   },
+   "chapter": "vozidla",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 trackers and registration: how to keep a stolen car",
+    "cs": "Trackery a registrace: jak si ukradené auto nechat"
+   },
+   "summary": {
+    "en": "What yellow and red trackers mean, where and when you can register a car as your own, and why it's worth doing.",
+    "cs": "Co znamenají žluté a červené trackery, kde a kdy můžeš auto zaregistrovat jako své a proč se to vyplatí."
+   },
+   "tags": [
+    "auta",
+    "trackery",
+    "registrace",
+    "pay-n-spray"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "An unregistered stolen car is only temporary: if you wreck it, die, get busted or leave it outside a safehouse, it's gone for good, along with everything in its trunk. A registered (personal) car can always be recovered, and you can mod it.",
+      "cs": "Neregistrované ukradené auto je jen dočasné: když ho zničíš, zemřeš, jsi zatčen nebo ho necháš mimo safehouse, je pryč natrvalo a vyprázdní se i jeho kufr. Registrované (osobní) auto se dá vždycky získat zpět a můžeš ho tunit."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Tracker",
+       "cs": "Tracker"
+      },
+      {
+       "en": "What it does",
+       "cs": "Co dělá"
+      },
+      {
+       "en": "How to deal with it",
+       "cs": "Jak na něj"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "No tracker",
+        "cs": "Bez trackeru"
+       },
+       {
+        "en": "Nothing",
+        "cs": "Nic"
+       },
+       {
+        "en": "Register it with Moses in Port Gellhorn",
+        "cs": "Zaregistruješ u Mosese v Port Gellhorn"
+       }
+      ],
+      [
+       {
+        "en": "Standard (yellow)",
+        "cs": "Standard (žlutý)"
+       },
+       {
+        "en": "Doesn't reveal your location, but blocks modding until you register the car",
+        "cs": "Neprozradí polohu, ale zablokuje tuning, dokud auto nezaregistruješ"
+       },
+       {
+        "en": "Register it at Pay 'n' Spray (from Chapter 3, after meeting Randy)",
+        "cs": "Registrace v Pay 'n' Spray (od kapitoly 3, po setkání s Randym)"
+       }
+      ],
+      [
+       {
+        "en": "Advanced (red)",
+        "cs": "Advanced (červený)"
+       },
+       {
+        "en": "Reports your location to the police when you're driving slowly or stopped",
+        "cs": "Hlásí policii tvou polohu, když jedeš pomalu nebo stojíš"
+       },
+       {
+        "en": "Keep your speed up (highways are ideal); Pay 'n' Spray only registers these after Randy's '64 Declasse Mamba GT mission",
+        "cs": "Drž vysokou rychlost (ideálně dálnice); registrace v Pay 'n' Spray až po Randyho misi s '64 Declasse Mamba GT"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Registration unlocks in Chapter 2 during a mission with Moses as Lucia; your first registration is free.",
+       "cs": "Registrace se odemkne v kapitole 2 v misi s Mosesem za Lucii; první registrace je zdarma."
+      },
+      {
+       "en": "Moses only takes cars without a tracker and will turn down any car stolen too close to his shop.",
+       "cs": "Moses bere jen auta bez trackeru a odmítne auto ukradené příliš blízko jeho dílny."
+      },
+      {
+       "en": "You need to lose the cops before driving into a Pay 'n' Spray.",
+       "cs": "Před vjezdem do Pay 'n' Spray musíš setřást policii."
+      },
+      {
+       "en": "Registration cost depends on the car's value – over $20,000 for expensive sports cars (e.g. Vitello $43,750, Andrew Node's Thrax $70,000).",
+       "cs": "Cena registrace závisí na hodnotě auta – u drahých sporťáků přes $20 000 (např. Vitello $43 750, Andrew Node's Thrax $70 000)."
+      },
+      {
+       "en": "For Advanced trackers: a job to steal a '64 Declasse Mamba GT in Leaf Links appears on Randy's Wish List. Once you deliver it, Randy calls to say Pay 'n' Spray will now take cars with Advanced trackers too.",
+       "cs": "Na Advanced trackery: v Randyho Wish Listu se objeví úkol ukrást '64 Declasse Mamba GT v Leaf Links. Po doručení ti Randy zavolá, že Pay 'n' Spray od teď bere i auta s Advanced trackerem."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "You can temporarily park a stolen car in a garage you've bought before you're able to register it. A garage isn't a substitute for registration, though.",
+      "cs": "Ukradené auto můžeš dočasně zaparkovat v koupené garáži, ještě než ho budeš moci zaregistrovat. Garáž ale registraci nenahrazuje."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Registration fees come out of your BuckMe account. Major upgrades at a mod shop also require a bank account, which you get in the Chapter 1 mission Buck Me!.",
+      "cs": "Za registrovaná auta platíš ze svého BuckMe účtu. Velké upgrady v mod shopu navíc vyžadují bankovní účet, který získáš v misi Buck Me! v kapitole 1."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Shacknews – How to disable vehicle trackers in GTA 6",
+     "url": "https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6"
+    },
+    {
+     "title": "KeenGamer – GTA VI How to Register Personal Cars",
+     "url": "https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/"
+    },
+    {
+     "title": "Gamer Guides – GTA VI Vehicles",
+     "url": "https://www.gamerguides.com/grand-theft-auto-vi/guide/vehicles"
+    },
+    {
+     "title": "GTABase – GTA 6 Car Stealing Guide",
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-car-stealing-guide-how-to-steal-sell-keep-vehicles"
+    },
+    {
+     "title": "Power Up Gaming – GTA 6 Car Tier List",
+     "url": "https://powerupgaming.co.uk/2026/11/25/gta-6-car-tier-list-fastest-vehicles-ranked-wpdts-month-name-wpdts-year/"
+    }
+   ],
+   "updated": "2026-11-28",
+   "legacyId": "trackery-a-registrace"
+  },
+  {
+   "id": "how-to-sell-stolen-cars-in-gta-6",
+   "slug": {
+    "en": "how-to-sell-stolen-cars-in-gta-6",
+    "cs": "prodej-kradenych-aut-moses-pay-n-spray"
+   },
+   "chapter": "vozidla",
+   "kind": "guide",
+   "title": {
+    "en": "How to sell stolen cars in GTA 6: Moses, Pay 'n' Spray and Randy",
+    "cs": "Prodej kradených aut: Moses, Pay 'n' Spray a Randy"
+   },
+   "summary": {
+    "en": "Who buys which cars, roughly how much you'll get, the daily limits, and what to watch out for with your BuckMe account.",
+    "cs": "Komu prodat jaké auto, kolik zhruba dostaneš, jaké jsou denní limity a na co si dát pozor s BuckMe účtem."
+   },
+   "tags": [
+    "auta",
+    "penize",
+    "prodej",
+    "randy"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "The tracker type decides who'll buy the car. Scan it with the WAiNK app to find out – it'll also show an estimated sale price.",
+      "cs": "Kupce určuje typ trackeru. Zjistíš ho skenem v aplikaci WAiNK, která ukáže i odhad prodejní ceny."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Buyer",
+       "cs": "Kupec"
+      },
+      {
+       "en": "Unlock",
+       "cs": "Odemknutí"
+      },
+      {
+       "en": "What they take",
+       "cs": "Co bere"
+      },
+      {
+       "en": "Payout (approx.)",
+       "cs": "Výplata (orientačně)"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Moses Watkins (Watkins Auto Parts, Port Gellhorn)",
+        "cs": "Moses Watkins (Watkins Auto Parts, Port Gellhorn)"
+       },
+       {
+        "en": "Chapter 2",
+        "cs": "Kapitola 2"
+       },
+       {
+        "en": "Only cars with no tracker",
+        "cs": "Jen auta bez trackeru"
+       },
+       {
+        "en": "approx. $1,000–3,000",
+        "cs": "cca $1 000–3 000"
+       }
+      ],
+      [
+       {
+        "en": "Pay 'n' Spray (all over Leonida)",
+        "cs": "Pay 'n' Spray (po celé Leonidě)"
+       },
+       {
+        "en": "Sales from Chapter 3",
+        "cs": "Prodej od kapitoly 3"
+       },
+       {
+        "en": "Standard tracker; Advanced only after the Mamba GT mission",
+        "cs": "Standard tracker; Advanced až po misi s Mamba GT"
+       },
+       {
+        "en": "approx. $2,500–4,000+",
+        "cs": "cca $2 500–4 000+"
+       }
+      ],
+      [
+       {
+        "en": "Randy (exotic car fence)",
+        "cs": "Randy (fence na exotická auta)"
+       },
+       {
+        "en": "Chapter 3, mission Clonin' Keys, Makin' Gs",
+        "cs": "Kapitola 3, mise Clonin' Keys, Makin' Gs"
+       },
+       {
+        "en": "Wish List cars, even with Advanced trackers",
+        "cs": "Auta z Wish Listu, i s Advanced trackerem"
+       },
+       {
+        "en": "approx. $30,000–35,000 per car",
+        "cs": "cca $30 000–35 000 za auto"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "According to the community, Pay 'n' Spray buys three stolen cars per in-game day; the limit resets the next day.",
+       "cs": "Pay 'n' Spray vykoupí podle komunity tři kradená auta za herní den; limit se resetuje další den."
+      },
+      {
+       "en": "You get a bonus for cars in good condition. You can repair them at a gas station before selling.",
+       "cs": "Za auto v dobrém stavu je bonus. Před prodejem ho můžeš opravit na benzínce."
+      },
+      {
+       "en": "You can't sell during a police chase.",
+       "cs": "Při policejní honičce prodej nejde."
+      },
+      {
+       "en": "Moses texts you orders for 7 cars; complete them all and you get his Emperor Sultan.",
+       "cs": "Moses posílá SMS s objednávkami na 7 aut; za splnění všech dostaneš jeho Emperor Sultan."
+      },
+      {
+       "en": "You can bulk-sell your registered cars at Pay 'n' Spray via the Stored Vehicles tab.",
+       "cs": "Svá registrovaná auta můžeš hromadně prodat v Pay 'n' Spray přes záložku Stored Vehicles."
+      },
+      {
+       "en": "Selling $200,000 worth of cars counts towards 100% completion.",
+       "cs": "Prodej aut v hodnotě $200 000 se počítá do 100% dokončení."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Car money goes into your BuckMe account, which has a cap ($15,000 at the start, raised through Family Savings levels). Cash on hand is capped at $20,000. Before a big sale, check how much room you've got left in your account.",
+      "cs": "Peníze za auta jdou na BuckMe účet, který má strop (na začátku $15 000; zvyšuje se přes úrovně Family Savings). Hotovost u sebe je omezená na $20 000. Před velkým prodejem si zkontroluj, kolik se ti na účet vejde."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Randy's Wish List is the fastest way to make money from cars in the first half of the game – one car for him earns more than ten sales to Moses.",
+      "cs": "Randyho Wish List je nejrychlejší zdroj peněz z aut v první polovině hry – jedno auto od něj vydělá víc než deset prodejů Mosesovi."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Izoate – How to Sell Stolen Cars in GTA 6",
+     "url": "https://www.izoate.com/blog/how-to-sell-stolen-cars-in-gta-6-match-all-3-trackers-to-the-right-buyers/"
+    },
+    {
+     "title": "Shacknews – How to disable vehicle trackers in GTA 6",
+     "url": "https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6"
+    },
+    {
+     "title": "KeenGamer – GTA VI How to Register Personal Cars",
+     "url": "https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/"
+    },
+    {
+     "title": "PC Gamer – GTA 6: The fastest ways to make money",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"
+    },
+    {
+     "title": "Insider Gaming – GTA 6 money making",
+     "url": "https://insider-gaming.com/gta-6-money-making/"
+    },
+    {
+     "title": "PowerPyx – GTA 6 money guide",
+     "url": "https://www.powerpyx.com/?p=370489"
+    },
+    {
+     "title": "VGC – How to make money in GTA 6",
+     "url": "https://www.videogameschronicle.com/guide/how-to-make-money-in-gta-6/"
+    },
+    {
+     "title": "GTA Boss – GTA 6 businesses",
+     "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-businesses"
+    }
+   ],
+   "updated": "2026-11-28",
+   "legacyId": "prodej-aut"
+  },
+  {
+   "id": "gta-6-garages-safehouses-and-getting-your-car",
+   "slug": {
+    "en": "gta-6-garages-safehouses-and-getting-your-car",
+    "cs": "garaze-safehousy-a-vyzvednuti-auta"
+   },
+   "chapter": "vozidla",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 garages, safehouses and getting your car back",
+    "cs": "Garáže, safehousy a vyzvednutí auta"
+   },
+   "summary": {
+    "en": "How many garages are in the game, what they cost, where to buy them, and how to recover a destroyed or impounded car.",
+    "cs": "Kolik garáží je ve hře, kolik stojí, kde je koupíš a jak dostaneš zpět zničené nebo odtažené auto."
+   },
+   "tags": [
+    "auta",
+    "garaze",
+    "safehouse",
+    "nemovitosti"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Safehouses can't be bought – they unlock through the story (Jason's house after the Chapter 1 mission Gone Fishing). Garages are bought through the Vice City Real Estate app, which unlocks in Chapter 2, or on-site. The number of registered cars you can own is limited by your garage space.",
+      "cs": "Safehousy nejdou koupit, odemykají se příběhem (Jasonův dům po misi Gone Fishing v kapitole 1). Garáže si kupuješ přes aplikaci Vice City Real Estate, která se odemkne v kapitole 2, nebo přímo na místě. Počet registrovaných aut je omezen místem v garážích."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Garage",
+       "cs": "Garáž"
+      },
+      {
+       "en": "Price",
+       "cs": "Cena"
+      },
+      {
+       "en": "Area",
+       "cs": "Oblast"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Port Gellhorn Station Garage",
+        "cs": "Port Gellhorn Station Garage"
+       },
+       {
+        "en": "free (from Moses)",
+        "cs": "zdarma (od Mosese)"
+       },
+       {
+        "en": "Port Gellhorn",
+        "cs": "Port Gellhorn"
+       }
+      ],
+      [
+       {
+        "en": "Paradise Garage",
+        "cs": "Paradise Garage"
+       },
+       {
+        "en": "free (from Wyman)",
+        "cs": "zdarma (od Wymana)"
+       },
+       {
+        "en": "Watson Bay",
+        "cs": "Watson Bay"
+       }
+      ],
+      [
+       {
+        "en": "Mitchel Auto Center",
+        "cs": "Mitchel Auto Center"
+       },
+       {
+        "en": "$4,000",
+        "cs": "$4 000"
+       },
+       {
+        "en": "Kelly County",
+        "cs": "Kelly County"
+       }
+      ],
+      [
+       {
+        "en": "Persistence Road Garage",
+        "cs": "Persistence Road Garage"
+       },
+       {
+        "en": "$9,500",
+        "cs": "$9 500"
+       },
+       {
+        "en": "Leonard County",
+        "cs": "Leonard County"
+       }
+      ],
+      [
+       {
+        "en": "7th Avenue Garage",
+        "cs": "7th Avenue Garage"
+       },
+       {
+        "en": "$12,000",
+        "cs": "$12 000"
+       },
+       {
+        "en": "Vice-Dale County, near the airport",
+        "cs": "Vice-Dale County, u letiště"
+       }
+      ],
+      [
+       {
+        "en": "Store 'N' Bolt",
+        "cs": "Store 'N' Bolt"
+       },
+       {
+        "en": "$16,800",
+        "cs": "$16 800"
+       },
+       {
+        "en": "Ambrosia",
+        "cs": "Ambrosia"
+       }
+      ],
+      [
+       {
+        "en": "Wyatt Motors",
+        "cs": "Wyatt Motors"
+       },
+       {
+        "en": "$21,600",
+        "cs": "$21 600"
+       },
+       {
+        "en": "Ambrosia, next to Pay 'n' Spray",
+        "cs": "Ambrosia, vedle Pay 'n' Spray"
+       }
+      ],
+      [
+       {
+        "en": "Vela Rota Drive Garage",
+        "cs": "Vela Rota Drive Garage"
+       },
+       {
+        "en": "$30,000",
+        "cs": "$30 000"
+       },
+       {
+        "en": "Capri",
+        "cs": "Capri"
+       }
+      ],
+      [
+       {
+        "en": "Bonita Court Garage",
+        "cs": "Bonita Court Garage"
+       },
+       {
+        "en": "$34,000",
+        "cs": "$34 000"
+       },
+       {
+        "en": "Washington Island",
+        "cs": "Washington Island"
+       }
+      ],
+      [
+       {
+        "en": "Atlantic Court Garage",
+        "cs": "Atlantic Court Garage"
+       },
+       {
+        "en": "$40,000",
+        "cs": "$40 000"
+       },
+       {
+        "en": "Ocean Beach",
+        "cs": "Ocean Beach"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "There are no garages for sale in Lummox County.",
+       "cs": "V Lummox County žádnou garáž koupit nejde."
+      },
+      {
+       "en": "Scooter Bros (an app unlocked by Moses) will deliver a registered car to you for a fee. For a higher fee, they'll also restore a destroyed or impounded personal car.",
+       "cs": "Scooter Bros (aplikace, odemkne ji Moses) ti za poplatek přiveze registrované auto. Za vyšší poplatek obnoví i zničené nebo odtažené osobní auto."
+      },
+      {
+       "en": "Joey at Coastal Auto Care does the same if you call him – he'll repair or return your personal car.",
+       "cs": "Joey z Coastal Auto Care udělá po zavolání totéž – opraví nebo vrátí osobní auto."
+      },
+      {
+       "en": "Impounded cars show up on the map under Personal; you can steal yours back from the impound lot, but you risk drawing police attention.",
+       "cs": "Odtažené auto najdeš na mapě v sekci Personal; můžeš ho z odtahovky i ukrást, ale riskuješ pozornost policie."
+      },
+      {
+       "en": "A car trunk holds a few duffel bags, vans and trucks hold a lot more, and motorcycles hold none.",
+       "cs": "Do kufru auta se vejde pár tašek (duffel bags), do dodávek a nákladních aut výrazně víc; motorka žádné."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Restoring a car through Scooter Bros doesn't guarantee you'll get back any loot bags or items that were in the trunk.",
+      "cs": "Obnovení auta přes Scooter Bros nezaručuje, že se vrátí i tašky s lupem nebo věci z kufru."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "XboxPlay – GTA 6 All Garage Locations & Prices",
+     "url": "https://xboxplay.games/gta-6/gta-6-all-garage-locations-prices-full-map-guide-77414"
+    },
+    {
+     "title": "GTABoom – GTA 6 Safehouses, Garages and Personal Storage",
+     "url": "https://www.gtaboom.com/gta-6-safehouses-garages-and-personal-storage-d312"
+    },
+    {
+     "title": "KeenGamer – GTA VI How to Register Personal Cars",
+     "url": "https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/"
+    },
+    {
+     "title": "DTGRE – GTA 6 missing weapons, stash bags, trunk & impound",
+     "url": "https://www.dtgre.com/2026/11/gta-6-missing-weapons-stash-bags-trunk-impound.html"
+    }
+   ],
+   "updated": "2026-11-28",
+   "legacyId": "garaze-a-uskladneni"
+  },
+  {
+   "id": "gta-6-car-customization-and-repairs-all-14",
+   "slug": {
+    "en": "gta-6-car-customization-and-repairs-all-14",
+    "cs": "tuning-a-opravy-vsech-14-mod-shopu"
+   },
+   "chapter": "vozidla",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 car customization and repairs: all 14 mod shops",
+    "cs": "Tuning a opravy: všech 14 mod shopů"
+   },
+   "summary": {
+    "en": "Where to mod your car, what each mod shop specializes in, what you need for major upgrades, and how to fix your car fast.",
+    "cs": "Kde auto upravíš, na co se který mod shop specializuje, co je potřeba k velkým upgradům a jak auto rychle opravit."
+   },
+   "tags": [
+    "auta",
+    "tuning",
+    "mod-shop",
+    "opravy"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Leonida has 14 mod shops, each specializing in a different style. They appear on the map automatically once you uncover the area (orange car icon, filter via Map > Vehicles > Mod Shops). The first one is Coastal Auto Care in Key Lento.",
+      "cs": "V Leonidě je 14 mod shopů a každý se specializuje na jiný styl. Na mapě se objeví automaticky, jakmile odkryješ oblast (oranžová ikona auta, filtr Map > Vehicles > Mod Shops). První je Coastal Auto Care v Key Lento."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Mod shop",
+       "cs": "Mod shop"
+      },
+      {
+       "en": "County",
+       "cs": "Okres"
+      },
+      {
+       "en": "Specialty",
+       "cs": "Specializace"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Coastal Auto Care",
+        "cs": "Coastal Auto Care"
+       },
+       {
+        "en": "Mariana",
+        "cs": "Mariana"
+       },
+       {
+        "en": "Retro",
+        "cs": "Retro"
+       }
+      ],
+      [
+       {
+        "en": "Capri Classic",
+        "cs": "Capri Classic"
+       },
+       {
+        "en": "Mariana",
+        "cs": "Mariana"
+       },
+       {
+        "en": "American muscle cars",
+        "cs": "Americké muscle cars"
+       }
+      ],
+      [
+       {
+        "en": "Two Wheel Fury Motorsport",
+        "cs": "Two Wheel Fury Motorsport"
+       },
+       {
+        "en": "Vice-Dale",
+        "cs": "Vice-Dale"
+       },
+       {
+        "en": "Sports bikes",
+        "cs": "Sportovní motorky"
+       }
+      ],
+      [
+       {
+        "en": "Euroform Automotive",
+        "cs": "Euroform Automotive"
+       },
+       {
+        "en": "Vice-Dale",
+        "cs": "Vice-Dale"
+       },
+       {
+        "en": "Luxury cars",
+        "cs": "Luxusní auta"
+       }
+      ],
+      [
+       {
+        "en": "Vice Auto Customs",
+        "cs": "Vice Auto Customs"
+       },
+       {
+        "en": "Vice-Dale",
+        "cs": "Vice-Dale"
+       },
+       {
+        "en": "Tuner / street racing",
+        "cs": "Tuner / street racing"
+       }
+      ],
+      [
+       {
+        "en": "Lowballers Customs",
+        "cs": "Lowballers Customs"
+       },
+       {
+        "en": "Vice-Dale",
+        "cs": "Vice-Dale"
+       },
+       {
+        "en": "Lowriders",
+        "cs": "Lowridery"
+       }
+      ],
+      [
+       {
+        "en": "Vice Vinyl",
+        "cs": "Vice Vinyl"
+       },
+       {
+        "en": "Vice-Dale",
+        "cs": "Vice-Dale"
+       },
+       {
+        "en": "Decals and liveries",
+        "cs": "Polepy a livreje"
+       }
+      ],
+      [
+       {
+        "en": "Stockyard Speedshop",
+        "cs": "Stockyard Speedshop"
+       },
+       {
+        "en": "Vice-Dale",
+        "cs": "Vice-Dale"
+       },
+       {
+        "en": "Hot rods",
+        "cs": "Hot rody"
+       }
+      ],
+      [
+       {
+        "en": "Rideout Customs",
+        "cs": "Rideout Customs"
+       },
+       {
+        "en": "Vice-Dale",
+        "cs": "Vice-Dale"
+       },
+       {
+        "en": "Donks (Ultimate Edition only)",
+        "cs": "Donky (jen Ultimate Edition)"
+       }
+      ],
+      [
+       {
+        "en": "Whisler Motorsport",
+        "cs": "Whisler Motorsport"
+       },
+       {
+        "en": "Kelly",
+        "cs": "Kelly"
+       },
+       {
+        "en": "Race cars",
+        "cs": "Závodní auta"
+       }
+      ],
+      [
+       {
+        "en": "Dirt Merchants",
+        "cs": "Dirt Merchants"
+       },
+       {
+        "en": "Kelly",
+        "cs": "Kelly"
+       },
+       {
+        "en": "Dirt bikes",
+        "cs": "Krosky"
+       }
+      ],
+      [
+       {
+        "en": "Wasteland Off-Road",
+        "cs": "Wasteland Off-Road"
+       },
+       {
+        "en": "Kelly",
+        "cs": "Kelly"
+       },
+       {
+        "en": "Off-road",
+        "cs": "Off-road"
+       }
+      ],
+      [
+       {
+        "en": "One-Eyed Willie's Auto Shop",
+        "cs": "One-Eyed Willie's Auto Shop"
+       },
+       {
+        "en": "Leonard",
+        "cs": "Leonard"
+       },
+       {
+        "en": "Off-road, hand-painted liveries (Ultimate Edition only)",
+        "cs": "Off-road, ručně malované livreje (jen Ultimate Edition)"
+       }
+      ],
+      [
+       {
+        "en": "Ledford Motorcycle Workshop",
+        "cs": "Ledford Motorcycle Workshop"
+       },
+       {
+        "en": "Lummox",
+        "cs": "Lummox"
+       },
+       {
+        "en": "Choppers and classic American bikes",
+        "cs": "Choppery a klasické americké motorky"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "You can only mod registered (personal) cars; a car with a Standard tracker has to be registered first.",
+       "cs": "Tunit jde jen registrované (osobní) auto; auto se Standard trackerem musíš nejdřív zaregistrovat."
+      },
+      {
+       "en": "Bigger upgrades (e.g. Engine Upgrade Stage 2, liveries, camper shell) require the bank account from the Chapter 1 mission Buck Me!.",
+       "cs": "Větší upgrady (např. Engine Upgrade Stage 2, livreje, camper shell) vyžadují bankovní účet z mise Buck Me! v kapitole 1."
+      },
+      {
+       "en": "Standout vehicles (named variants) have unique parts. Remove them at a mod shop and they're gone for good.",
+       "cs": "Standout vozidla (pojmenované varianty) mají unikátní díly. Když je v mod shopu sundáš, už je nevrátíš."
+      },
+      {
+       "en": "Repairs: mod shop = full repair; Pay 'n' Spray = quick fix and respray (also helps you lose the cops); gas station = minor patch-up to keep the car running; Joey over the phone for a fee.",
+       "cs": "Opravy: mod shop = plná oprava; Pay 'n' Spray = rychlá oprava a přestříkání (pomůže i setřást policii); benzínka = drobná oprava, aby auto jelo; Joey po telefonu za poplatek."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Think twice before swapping parts on a standout car – you can't restore its original look or bonus stats.",
+      "cs": "Než na standout autě vyměníš díly, rozmysli si to – originální vzhled i bonusové statistiky už neobnovíš."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "PowerPyx – GTA 6 All Mod Shops",
+     "url": "https://www.powerpyx.com/gta-6-all-mod-shops/"
+    },
+    {
+     "title": "MetaForge – How to repair your car in GTA 6",
+     "url": "https://metaforge.app/gta-6/how-to-repair-your-car-gta-6"
+    },
+    {
+     "title": "GTABase – GTA 6 Car Stealing Guide",
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-car-stealing-guide-how-to-steal-sell-keep-vehicles"
+    },
+    {
+     "title": "Gfinity – GTA 6 Car Customization and Vehicle Mod Shops Explained",
+     "url": "https://www.gfinityesports.com/article/gta-6-car-customization-and-vehicle-mod-shops-explained"
+    }
+   ],
+   "updated": "2026-11-28",
+   "legacyId": "tuning-a-mod-shopy"
+  },
+  {
+   "id": "rare-and-unique-cars-in-gta-6",
+   "slug": {
+    "en": "rare-and-unique-cars-in-gta-6",
+    "cs": "kde-najit-vzacna-a-unikatni-auta"
+   },
+   "chapter": "vozidla",
+   "kind": "guide",
+   "title": {
+    "en": "Rare and unique cars in GTA 6: where to find them",
+    "cs": "Kde najít vzácná a unikátní auta"
+   },
+   "summary": {
+    "en": "Exact locations and missions for the fastest Thrax, a cheap Emerus, the Coquette D10, the Mamba GT and the Ultimate Edition bonus cars.",
+    "cs": "Konkrétní místa a mise, kde získáš nejrychlejší Thrax, levný Emerus, Coquette D10, Mamba GT a bonusová auta z Ultimate Edition."
+   },
+   "tags": [
+    "auta",
+    "vzacna-auta",
+    "lokace",
+    "ultimate-edition"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Truffade Andrew Node's Thrax (Speed 9.2, fastest car) – the No Flusher side quest in Vice Beach leads you to it; the car sits in Andrew Node's garage on Starfish Island (Chapter 3). No alarm or tracker, so you don't need the Key Cloner. Registration: $70,000.",
+       "cs": "Truffade Andrew Node's Thrax (Speed 9.2, nejrychlejší auto) – vede k němu vedlejší úkol No Flusher ve Vice Beach; auto stojí v garáži Andrewa Node na Starfish Island (kapitola 3). Nemá alarm ani tracker, Key Cloner nepotřebuješ. Registrace $70 000."
+      },
+      {
+       "en": "Truffade Thrax (base) – the community farms it from a trailer near Boone Speedway in Hamlet.",
+       "cs": "Truffade Thrax (základ) – komunita ho farmí z přívěsu u Boone Speedway v Hamletu."
+      },
+      {
+       "en": "Progen Emerus – rarely appears in traffic; its special variants spawn unlocked and without an alarm (registration $29,900, sells for around $33,000).",
+       "cs": "Progen Emerus – v provozu se objevuje vzácně; jeho speciální varianty spawnují odemčené a bez alarmu (registrace $29 900, prodej kolem $33 000)."
+      },
+      {
+       "en": "Granforma Zorrusso – appears in the mission Clonin' Keys, Makin' Gs near Hathaway Apartments (Chapter 3).",
+       "cs": "Granforma Zorrusso – objeví se v misi Clonin' Keys, Makin' Gs u Hathaway Apartments (kapitola 3)."
+      },
+      {
+       "en": "Invetero Coquette D10 – a Randy's Wish List job: a red container on the west docks at the Chatfield construction yard on Waxman Island.",
+       "cs": "Invetero Coquette D10 – úkol z Randyho Wish Listu: červený kontejner na západních docích v Chatfield construction yard na Waxman Island."
+      },
+      {
+       "en": "'64 Declasse Mamba GT – a Randy's Wish List job in Leaf Links; delivering it unlocks selling cars with Advanced trackers.",
+       "cs": "'64 Declasse Mamba GT – úkol z Randyho Wish Listu v Leaf Links; po doručení odemkne prodej aut s Advanced trackerem."
+      },
+      {
+       "en": "Emperor Sultan – Moses' reward for completing all 7 of his orders.",
+       "cs": "Emperor Sultan – odměna od Mosese za splnění všech 7 jeho objednávek."
+      },
+      {
+       "en": "Piccia Furia – often cruises around Peacock Estates and NINE1NINE.",
+       "cs": "Piccia Furia – často jezdí kolem Peacock Estates a NINE1NINE."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Ultimate Edition owners also get: a Dinka Enduro and a kayak at Jason's safehouse (Chapter 1), the '67 Vapid Dominator Buggy at Paradise Garage (Chapter 2, via Wyman), the Classic Car Collection after you pick up the buggy, a Shitzu Squalo boat at the Washington Beach pier (Chapter 4) and a '95 Grotti Cheetah in the underground garage at Pegassi Residences in Tequesta Retreat (Chapter 5).",
+      "cs": "Majitelé Ultimate Edition mají navíc: Dinka Enduro a kajak u Jasonova safehousu (kapitola 1), '67 Vapid Dominator Buggy v Paradise Garage (kapitola 2, přes Wymana), Classic Car Collection po vyzvednutí bugyny, člun Shitzu Squalo na molu ve Washington Beach (kapitola 4) a '95 Grotti Cheetah v podzemních garážích Pegassi Residences v Tequesta Retreat (kapitola 5)."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Before you go after a rare car, scan it with WAiNK – it shows the tracker and registration cost, so you'll know whether you've got enough in your account.",
+      "cs": "Než se za vzácným autem vydáš, naskenuj ho přes WAiNK – ukáže ti tracker i cenu registrace, takže víš, jestli máš na účtu dost peněz."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Power Up Gaming – GTA 6 Car Tier List",
+     "url": "https://powerupgaming.co.uk/2026/11/25/gta-6-car-tier-list-fastest-vehicles-ranked-wpdts-month-name-wpdts-year/"
+    },
+    {
+     "title": "GTABase – GTA 6 Fastest Cars Ranked",
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed"
+    },
+    {
+     "title": "Shacknews – How to disable vehicle trackers in GTA 6",
+     "url": "https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6"
+    },
+    {
+     "title": "GTABoom – GTA 6 Ultimate Edition Unlock Guide",
+     "url": "https://www.gtaboom.com/gta-6-ultimate-edition-unlock-guide-5081"
+    },
+    {
+     "title": "Izoate – How to Sell Stolen Cars in GTA 6",
+     "url": "https://www.izoate.com/blog/how-to-sell-stolen-cars-in-gta-6-match-all-3-trackers-to-the-right-buyers/"
+    }
+   ],
+   "updated": "2026-11-28",
+   "legacyId": "vzacna-auta"
+  }
+ ]
+}

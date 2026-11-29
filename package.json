@@ -1,18 +1,20 @@
 {
   "name": "gta6fanpage",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "version": "2.0.0",
+  "description": "GTA6 Fanpage – complete unofficial GTA 6 companion (static site, EN + CS)",
   "scripts": {
     "build": "node src/build.mjs",
     "preview": "PREVIEW=1 node src/build.mjs",
-    "qa": "node qa.mjs"
+    "qa": "node qa.mjs",
+    "functest": "node tools/functest.mjs"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@fontsource/overpass": "^5.3.0"
+    "@fontsource-variable/archivo": "^5.3.0",
+    "@fontsource/jetbrains-mono": "^5.3.0",
+    "@fontsource/mr-dafoe": "^5.3.0"
   },
   "type": "module",
   "engines": {

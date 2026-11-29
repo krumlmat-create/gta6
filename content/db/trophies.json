@@ -1,0 +1,1386 @@
+{
+ "updated": "2026-11-28",
+ "sources": [
+  {
+   "title": "GTABase - GTA 6 achievements and trophies list",
+   "url": "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series"
+  },
+  {
+   "title": "Insider Gaming - Complete GTA 6 trophy list",
+   "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/"
+  },
+  {
+   "title": "KeenGamer - Trophy guide and platinum roadmap",
+   "url": "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/"
+  },
+  {
+   "title": "Of Zen and Computing - GTA 6 trophy list",
+   "url": "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+  }
+ ],
+ "summary": {
+  "total": 55,
+  "platinum": 1,
+  "gold": 2,
+  "silver": 6,
+  "bronze": 46,
+  "estimatedHours": {
+   "en": "About 200 hours for the Platinum (roughly 60-80 for the story and key side content, around 100 for 100% completion)",
+   "cs": "Zhruba 200 hodin na platinu (asi 60-80 na příběh a klíčové vedlejšáky, kolem 100 na 100% dokončení)"
+  },
+  "difficulty": {
+   "en": "About 4/10: long rather than hard, with no online trophies and only one possibly missable trophy",
+   "cs": "Zhruba 4/10: spíš zdlouhavé než těžké, žádné online trofeje a jen jedna potenciálně promeškatelná"
+  }
+ },
+ "items": [
+  {
+   "id": "vice-got-a-price",
+   "name": "Vice Got a Price!",
+   "desc": {
+    "en": "Earn every other trophy in the game.",
+    "cs": "Získej všechny ostatní trofeje ve hře."
+   },
+   "how": {
+    "en": "Save it for last; the real work is A Long Road. On Xbox this is the 0G Mythic achievement.",
+    "cs": "Přijde nakonec; hlavní práce je A Long Road. Na Xboxu jde o Mythic achievement za 0 G."
+   },
+   "grade": "platinum",
+   "gamerscore": 0,
+   "hidden": false,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "just-like-paradise",
+   "name": "Just Like Paradise",
+   "desc": {
+    "en": "Finish the opening mission, Gone Fishing.",
+    "cs": "Dokonči úvodní misi Gone Fishing."
+   },
+   "how": {
+    "en": "Comes with the first mission.",
+    "cs": "Dostaneš ji s první misí."
+   },
+   "grade": "bronze",
+   "gamerscore": 5,
+   "hidden": true,
+   "missable": false,
+   "story": true,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "paradise-lost",
+   "name": "Paradise Lost",
+   "desc": {
+    "en": "Finish Chapter 1.",
+    "cs": "Dokonči 1. kapitolu."
+   },
+   "how": {
+    "en": "Save before the last mission of Chapter 1 and clear leftover side content first.",
+    "cs": "Před poslední misí 1. kapitoly ulož a dodělej zbylé vedlejšáky."
+   },
+   "grade": "bronze",
+   "gamerscore": 20,
+   "hidden": true,
+   "missable": false,
+   "story": true,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "tits-ass-drug-money",
+   "name": "T**s Ass Drug Money",
+   "desc": {
+    "en": "Finish Chapter 2.",
+    "cs": "Dokonči 2. kapitolu."
+   },
+   "how": {
+    "en": "Story progress only.",
+    "cs": "Stačí postupovat v příběhu."
+   },
+   "grade": "bronze",
+   "gamerscore": 20,
+   "hidden": true,
+   "missable": false,
+   "story": true,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "vice-city-baby",
+   "name": "Vice City, Baby!",
+   "desc": {
+    "en": "Finish Chapter 3.",
+    "cs": "Dokonči 3. kapitolu."
+   },
+   "how": {
+    "en": "Story progress only.",
+    "cs": "Stačí postupovat v příběhu."
+   },
+   "grade": "bronze",
+   "gamerscore": 20,
+   "hidden": true,
+   "missable": false,
+   "story": true,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "top-of-the-world-ma",
+   "name": "Top Of The World, Ma",
+   "desc": {
+    "en": "Finish Chapter 4.",
+    "cs": "Dokonči 4. kapitolu."
+   },
+   "how": {
+    "en": "Story progress only.",
+    "cs": "Stačí postupovat v příběhu."
+   },
+   "grade": "bronze",
+   "gamerscore": 20,
+   "hidden": true,
+   "missable": false,
+   "story": true,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "you-gotta-know-when-to-get-off",
+   "name": "You Gotta Know When to Get Off",
+   "desc": {
+    "en": "Finish the final story mission.",
+    "cs": "Dokonči poslední příběhovou misi."
+   },
+   "how": {
+    "en": "Triggers when the credits roll; Cheats open up afterwards. One source words it as finishing Chapter 5.",
+    "cs": "Padne při titulcích; poté se odemknou cheaty. Jeden zdroj to popisuje jako dokončení 5. kapitoly."
+   },
+   "grade": "gold",
+   "gamerscore": 50,
+   "hidden": true,
+   "missable": false,
+   "story": true,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "trust",
+   "name": "Trust",
+   "desc": {
+    "en": "Complete the mission Breakfast Run.",
+    "cs": "Dokonči misi Breakfast Run."
+   },
+   "how": {
+    "en": "Story mission in Chapter 2.",
+    "cs": "Příběhová mise ve 2. kapitole."
+   },
+   "grade": "bronze",
+   "gamerscore": 10,
+   "hidden": true,
+   "missable": false,
+   "story": true,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "break-the-bank",
+   "name": "Break the Bank",
+   "desc": {
+    "en": "Complete The Cartel Heist.",
+    "cs": "Dokonči misi The Cartel Heist."
+   },
+   "how": {
+    "en": "End of Chapter 3; save beforehand.",
+    "cs": "Konec 3. kapitoly; předtím ulož."
+   },
+   "grade": "bronze",
+   "gamerscore": 25,
+   "hidden": true,
+   "missable": false,
+   "story": true,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "family-matters",
+   "name": "Family Matters",
+   "desc": {
+    "en": "Complete the mission Child's Play.",
+    "cs": "Dokonči misi Child's Play."
+   },
+   "how": {
+    "en": "Story mission in Chapter 4.",
+    "cs": "Příběhová mise ve 4. kapitole."
+   },
+   "grade": "bronze",
+   "gamerscore": 15,
+   "hidden": true,
+   "missable": false,
+   "story": true,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "dwnfall",
+   "name": "DWNFALL",
+   "desc": {
+    "en": "Complete the mission Headliners.",
+    "cs": "Dokonči misi Headliners."
+   },
+   "how": {
+    "en": "Story mission in Chapter 4.",
+    "cs": "Příběhová mise ve 4. kapitole."
+   },
+   "grade": "bronze",
+   "gamerscore": 15,
+   "hidden": true,
+   "missable": false,
+   "story": true,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "hi-jacked",
+   "name": "Hi-Jacked",
+   "desc": {
+    "en": "Complete the mission VCIA Takedown.",
+    "cs": "Dokonči misi VCIA Takedown."
+   },
+   "how": {
+    "en": "Story mission in Chapter 4.",
+    "cs": "Příběhová mise ve 4. kapitole."
+   },
+   "grade": "bronze",
+   "gamerscore": 25,
+   "hidden": true,
+   "missable": false,
+   "story": true,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "snow-storm",
+   "name": "Snow Storm",
+   "desc": {
+    "en": "Complete the mission Operation Savage Glory.",
+    "cs": "Dokonči misi Operation Savage Glory."
+   },
+   "how": {
+    "en": "Story mission in Chapter 5.",
+    "cs": "Příběhová mise v 5. kapitole."
+   },
+   "grade": "bronze",
+   "gamerscore": 25,
+   "hidden": true,
+   "missable": false,
+   "story": true,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "a-long-road",
+   "name": "A Long Road",
+   "desc": {
+    "en": "Reach 100% completion.",
+    "cs": "Dosáhni 100% dokončení hry."
+   },
+   "how": {
+    "en": "The longest grind. Follow the in-game checklist (Progress > Stats), which unlocks after the story. Most categories need less than the total.",
+    "cs": "Nejdelší grind. Řiď se checklistem ve hře (Progress > Stats), který se odemkne po příběhu. Většina kategorií chce méně než celkový počet."
+   },
+   "grade": "gold",
+   "gamerscore": 100,
+   "hidden": false,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "cunning-stunts",
+   "name": "Cunning Stunts",
+   "desc": {
+    "en": "Complete 250 stunts.",
+    "cs": "Splň 250 stuntů."
+   },
+   "how": {
+    "en": "Pick them up as you drive; 100% needs 300 of the 397.",
+    "cs": "Sbírej je při jízdě; na 100 % je potřeba 300 z 397."
+   },
+   "grade": "silver",
+   "gamerscore": 40,
+   "hidden": false,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "master-of-none",
+   "name": "Master of None",
+   "desc": {
+    "en": "Try every type of activity at least once.",
+    "cs": "Vyzkoušej každý typ aktivity alespoň jednou."
+   },
+   "how": {
+    "en": "Sample all nine activity types as you come across them.",
+    "cs": "Vyzkoušej všech devět typů aktivit, jak na ně narazíš."
+   },
+   "grade": "bronze",
+   "gamerscore": 20,
+   "hidden": false,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "the-shootist",
+   "name": "The Shootist",
+   "desc": {
+    "en": "Earn a gold medal in every Shooting Range challenge.",
+    "cs": "Získej zlatou medaili ve všech výzvách na střelnicích."
+   },
+   "how": {
+    "en": "42 gold medals across 14 ranges; also needed for 100%.",
+    "cs": "42 zlatých medailí na 14 střelnicích; počítá se i do 100 %."
+   },
+   "grade": "silver",
+   "gamerscore": 40,
+   "hidden": false,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "top-fun",
+   "name": "Top Fun",
+   "desc": {
+    "en": "Win a drone race at every location.",
+    "cs": "Vyhraj dronový závod na každém místě."
+   },
+   "how": {
+    "en": "14 locations; the drone time trials count toward 100% too.",
+    "cs": "14 míst; dronové časovky se počítají i do 100 %."
+   },
+   "grade": "bronze",
+   "gamerscore": 15,
+   "hidden": false,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "earn-cash-not-kudos",
+   "name": "Earn Cash, Not Kudos",
+   "desc": {
+    "en": "Win 20 different races.",
+    "cs": "Vyhraj 20 různých závodů."
+   },
+   "how": {
+    "en": "Win each race once; 30 unique wins are needed for 100%.",
+    "cs": "Každý závod stačí vyhrát jednou; na 100 % je potřeba 30 unikátních výher."
+   },
+   "grade": "bronze",
+   "gamerscore": 20,
+   "hidden": false,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "baited-my-tackle",
+   "name": "Baited My Tackle",
+   "desc": {
+    "en": "Beat Cal in a fishing challenge.",
+    "cs": "Poraz Cala v rybářské výzvě."
+   },
+   "how": {
+    "en": "Go fishing with Cal and out-catch him.",
+    "cs": "Vyraz s Calem na ryby a nachytej víc ryb než on."
+   },
+   "grade": "bronze",
+   "gamerscore": 10,
+   "hidden": false,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "stick-fiddler",
+   "name": "Stick Fiddler",
+   "desc": {
+    "en": "Complete an arcade game.",
+    "cs": "Dohraj jednu arkádovou hru."
+   },
+   "how": {
+    "en": "Any one of the four arcade games will do.",
+    "cs": "Stačí kterákoli ze čtyř arkádových her."
+   },
+   "grade": "bronze",
+   "gamerscore": 10,
+   "hidden": false,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "strangers-freaks",
+   "name": "Strangers & Freaks",
+   "desc": {
+    "en": "Complete 8 stranger mission strands across Leonida.",
+    "cs": "Dokonči 8 sérií misí od cizích postav v celé Leonidě."
+   },
+   "how": {
+    "en": "Finish the full strands (Andy, Kenton, Billy, Randy, Tyrone, Bret, Kirk and others) as they appear.",
+    "cs": "Dokonči celé série (Andy, Kenton, Billy, Randy, Tyrone, Bret, Kirk a další), jak se objeví."
+   },
+   "grade": "silver",
+   "gamerscore": 30,
+   "hidden": false,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "positive-mental-attitude",
+   "name": "Positive Mental Attitude",
+   "desc": {
+    "en": "Meditate at every meditation spot.",
+    "cs": "Medituj na každém meditačním místě."
+   },
+   "how": {
+    "en": "Meditate with Lucia on the balcony in Chapter 1 before it ends, then visit all 18 spots with both characters.",
+    "cs": "Medituj s Lucií na balkoně v 1. kapitole, než skončí, a pak navštiv všech 18 míst oběma postavami."
+   },
+   "grade": "bronze",
+   "gamerscore": 10,
+   "hidden": false,
+   "missable": true,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "dont-touch-my-deck",
+   "name": "Don't Touch My Deck",
+   "desc": {
+    "en": "Complete 3 Collectible Card sets.",
+    "cs": "Dokonči 3 sady sběratelských karet."
+   },
+   "how": {
+    "en": "Easiest with smaller sets; 15 of 18 sets are needed for 100%.",
+    "cs": "Nejsnáze s menšími sadami; na 100 % je potřeba 15 z 18 sad."
+   },
+   "grade": "silver",
+   "gamerscore": 30,
+   "hidden": false,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "you-wainker",
+   "name": "You WAiNKer!",
+   "desc": {
+    "en": "Use WAiNK at 100 locations.",
+    "cs": "Použij WAiNK na 100 místech."
+   },
+   "how": {
+    "en": "Scan landmarks, curiosities and sculptures as you explore.",
+    "cs": "Skenuj památky, kuriozity a sochy při průzkumu."
+   },
+   "grade": "silver",
+   "gamerscore": 30,
+   "hidden": false,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "one-last-thing",
+   "name": "One Last Thing",
+   "desc": {
+    "en": "Complete 50 challenges.",
+    "cs": "Splň 50 výzev."
+   },
+   "how": {
+    "en": "Most come naturally; 70 of 80 are needed for 100%.",
+    "cs": "Většina přijde sama; na 100 % je potřeba 70 z 80."
+   },
+   "grade": "bronze",
+   "gamerscore": 5,
+   "hidden": false,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "hot-together",
+   "name": "Hot Together",
+   "desc": {
+    "en": "Lose a 4-star wanted level with your partner.",
+    "cs": "Setřes spolu s partnerem 4hvězdičkovou hledanost."
+   },
+   "how": {
+    "en": "Break line of sight and swap cars; the cops know your ride.",
+    "cs": "Zlom přímou viditelnost a vyměň auto; policie zná tvé vozidlo."
+   },
+   "grade": "bronze",
+   "gamerscore": 20,
+   "hidden": false,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "retail-therapy",
+   "name": "Retail Therapy",
+   "desc": {
+    "en": "Rob 3 shops in a row with your partner without losing your wanted level.",
+    "cs": "Vykraď s partnerem 3 obchody po sobě, aniž bys přišel o hledanost."
+   },
+   "how": {
+    "en": "Choose three close shops beforehand and move fast.",
+    "cs": "Vyber si předem tři blízké obchody a jeď rychle."
+   },
+   "grade": "bronze",
+   "gamerscore": 20,
+   "hidden": false,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "whip-it-good",
+   "name": "Whip It Good",
+   "desc": {
+    "en": "Discover 100 vehicles.",
+    "cs": "Objev 100 vozidel."
+   },
+   "how": {
+    "en": "Scanning with WAiNK counts, so you do not have to drive them.",
+    "cs": "Počítá se i sken přes WAiNK, auta nemusíš řídit."
+   },
+   "grade": "bronze",
+   "gamerscore": 20,
+   "hidden": false,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "gunslinger",
+   "name": "Gunslinger",
+   "desc": {
+    "en": "Take down 5 enemies in a single use of Combat Focus.",
+    "cs": "Vyřaď 5 nepřátel během jediného použití Combat Focus."
+   },
+   "how": {
+    "en": "Use it in a firefight with grouped enemies.",
+    "cs": "Použij ho v přestřelce se shlukem nepřátel."
+   },
+   "grade": "bronze",
+   "gamerscore": 10,
+   "hidden": false,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "catch-me-if-you-can",
+   "name": "Catch Me If You Can",
+   "desc": {
+    "en": "Make an unscheduled departure at Vice City International Airport.",
+    "cs": "Proveď neplánovaný odlet z Vice City International Airport."
+   },
+   "how": {
+    "en": "Steal a passenger plane about to depart; expect 4 stars.",
+    "cs": "Ukradni odlétající dopravní letadlo; počítej se 4 hvězdami."
+   },
+   "grade": "bronze",
+   "gamerscore": 10,
+   "hidden": true,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "challenging-tank",
+   "name": "Challenging Tank",
+   "desc": {
+    "en": "Use a stolen Rhino tank to take out enemies.",
+    "cs": "Vyřaď nepřátele z ukradeného tanku Rhino."
+   },
+   "how": {
+    "en": "The Rhino is at Mile Zero Air Station in the south of the Keys.",
+    "cs": "Rhino stojí na Mile Zero Air Station na jihu Keys."
+   },
+   "grade": "bronze",
+   "gamerscore": 10,
+   "hidden": true,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "sneakthief",
+   "name": "Sneakthief",
+   "desc": {
+    "en": "Rob a jewelry store without being detected.",
+    "cs": "Vykraď klenotnictví, aniž bys byl odhalen."
+   },
+   "how": {
+    "en": "Wear a mask, open the back door quietly and disable the alarm in the office.",
+    "cs": "Nasaď masku, tiše otevři zadní dveře a vypni alarm v kanceláři."
+   },
+   "grade": "bronze",
+   "gamerscore": 10,
+   "hidden": false,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "maximum-withdrawal",
+   "name": "Maximum Withdrawal",
+   "desc": {
+    "en": "Rob 5 bank vaults and escape.",
+    "cs": "Vykraď 5 bankovních trezorů a uteč."
+   },
+   "how": {
+    "en": "Vaults open up in Chapter 4; eight exist for 100%.",
+    "cs": "Trezory se odemykají ve 4. kapitole; na 100 % jich je osm."
+   },
+   "grade": "silver",
+   "gamerscore": 40,
+   "hidden": false,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "a-classic-blitz-play",
+   "name": "A Classic Blitz Play",
+   "desc": {
+    "en": "Rob an armored truck and escape.",
+    "cs": "Přepadni obrněný vůz a uteč."
+   },
+   "how": {
+    "en": "Plan your getaway route before hitting the truck.",
+    "cs": "Před přepadením si naplánuj únikovou trasu."
+   },
+   "grade": "bronze",
+   "gamerscore": 10,
+   "hidden": false,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "the-goodtime-state",
+   "name": "The Goodtime State",
+   "desc": {
+    "en": "Explore all of Leonida.",
+    "cs": "Prozkoumej celou Leonidu."
+   },
+   "how": {
+    "en": "Fill in the map; flying or boating covers ground faster.",
+    "cs": "Odkryj celou mapu; letadlem či lodí to jde rychleji."
+   },
+   "grade": "bronze",
+   "gamerscore": 20,
+   "hidden": false,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "pest-control",
+   "name": "Pest Control",
+   "desc": {
+    "en": "Rob an Illegal Operation belonging to each gang.",
+    "cs": "Vykraď nelegální operaci každého gangu."
+   },
+   "how": {
+    "en": "Gang operations also feed 100% (39 total).",
+    "cs": "Gangové operace se počítají i do 100 % (celkem 39)."
+   },
+   "grade": "bronze",
+   "gamerscore": 20,
+   "hidden": false,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "dime-on-the-dollar",
+   "name": "Dime on the Dollar",
+   "desc": {
+    "en": "Earn $250,000 laundering Marked Bills through your contacts.",
+    "cs": "Vyper přes své kontakty 250 000 $ z označených bankovek."
+   },
+   "how": {
+    "en": "Fence Marked Bills from robberies; the total is cumulative.",
+    "cs": "Překupníkům prodávej označené bankovky z loupeží; částka se sčítá."
+   },
+   "grade": "bronze",
+   "gamerscore": 20,
+   "hidden": false,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "treat-yo-self",
+   "name": "Treat Yo Self",
+   "desc": {
+    "en": "Spend $100,000 across all shops.",
+    "cs": "Utrať v obchodech celkem 100 000 $."
+   },
+   "how": {
+    "en": "Robbery money covers it; buying clothes and gear adds up.",
+    "cs": "Peníze z loupeží stačí; počítají se nákupy oblečení i vybavení."
+   },
+   "grade": "bronze",
+   "gamerscore": 15,
+   "hidden": false,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "little-boxes",
+   "name": "Little Boxes",
+   "desc": {
+    "en": "Purchase all garage properties.",
+    "cs": "Kup všechny garáže."
+   },
+   "how": {
+    "en": "Eight garages are for sale; save up robbery cash.",
+    "cs": "K mání je osm garáží; našetři si peníze z loupeží."
+   },
+   "grade": "bronze",
+   "gamerscore": 15,
+   "hidden": false,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "on-the-spot",
+   "name": "On the Spot",
+   "desc": {
+    "en": "Register 10 vehicles in the Scooter Bros app.",
+    "cs": "Zaregistruj 10 vozidel v aplikaci Scooter Bros."
+   },
+   "how": {
+    "en": "Moses unlocks vehicle registration in Chapter 2.",
+    "cs": "Registraci vozidel odemkne Moses ve 2. kapitole."
+   },
+   "grade": "bronze",
+   "gamerscore": 15,
+   "hidden": false,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "road-to-rehabilitation",
+   "name": "Road to Rehabilitation",
+   "desc": {
+    "en": "Complete Andy's final mission.",
+    "cs": "Dokonči Andyho poslední misi."
+   },
+   "how": {
+    "en": "Finish the whole Andy strand; it also counts toward Strangers & Freaks.",
+    "cs": "Dokonči celou Andyho sérii; počítá se i do Strangers & Freaks."
+   },
+   "grade": "bronze",
+   "gamerscore": 15,
+   "hidden": true,
+   "missable": false,
+   "story": true,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "this-was-no-boat-accident",
+   "name": "This Was No Boat Accident",
+   "desc": {
+    "en": "Complete Kenton's final mission.",
+    "cs": "Dokonči Kentonovu poslední misi."
+   },
+   "how": {
+    "en": "Kenton is unavailable after Chapter 1 but returns later.",
+    "cs": "Kenton je po 1. kapitole dočasně nedostupný, ale později se vrátí."
+   },
+   "grade": "bronze",
+   "gamerscore": 15,
+   "hidden": true,
+   "missable": false,
+   "story": true,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "the-lone-rider",
+   "name": "The Lone Rider",
+   "desc": {
+    "en": "Complete Billy's final mission.",
+    "cs": "Dokonči Billyho poslední misi."
+   },
+   "how": {
+    "en": "Billy's strand starts in Chapter 2.",
+    "cs": "Billyho série začíná ve 2. kapitole."
+   },
+   "grade": "bronze",
+   "gamerscore": 15,
+   "hidden": true,
+   "missable": false,
+   "story": true,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "supply-demand",
+   "name": "Supply & Demand",
+   "desc": {
+    "en": "Complete Randy's final mission.",
+    "cs": "Dokonči Randyho poslední misi."
+   },
+   "how": {
+    "en": "Randy appears from Chapter 3.",
+    "cs": "Randy se objeví od 3. kapitoly."
+   },
+   "grade": "bronze",
+   "gamerscore": 20,
+   "hidden": true,
+   "missable": false,
+   "story": true,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "spin-on-this",
+   "name": "Spin On This!",
+   "desc": {
+    "en": "Complete Tyrone's final mission.",
+    "cs": "Dokonči Tyroneovu poslední misi."
+   },
+   "how": {
+    "en": "Tyrone appears from Chapter 3.",
+    "cs": "Tyrone se objeví od 3. kapitoly."
+   },
+   "grade": "bronze",
+   "gamerscore": 15,
+   "hidden": true,
+   "missable": false,
+   "story": true,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "fair-game",
+   "name": "Fair Game",
+   "desc": {
+    "en": "Hunt a unique animal for Bret.",
+    "cs": "Ulov pro Breta unikátní zvíře."
+   },
+   "how": {
+    "en": "Hunting jobs start after the mission Veteran Hunted; only Jason hunts.",
+    "cs": "Lovecké úkoly začnou po misi Veteran Hunted; loví jen Jason."
+   },
+   "grade": "bronze",
+   "gamerscore": 15,
+   "hidden": true,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "in-the-beginning",
+   "name": "In The Beginning…",
+   "desc": {
+    "en": "Enjoy a cocktail with a view on Ocean Beach.",
+    "cs": "Vychutnej si koktejl s výhledem na Ocean Beach."
+   },
+   "how": {
+    "en": "Exact trigger not confirmed by the major guides yet.",
+    "cs": "Přesný spouštěč zatím velké průvodce nepotvrdily."
+   },
+   "grade": "bronze",
+   "gamerscore": 5,
+   "hidden": true,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "capital-offense",
+   "name": "Capital Offense",
+   "desc": {
+    "en": "Smash your way out of a vehicle showroom in classic style.",
+    "cs": "Vyraz z autosalonu stylem známým z klasiky."
+   },
+   "how": {
+    "en": "Exact trigger not confirmed yet; crashing out of a showroom in a car is the best reading.",
+    "cs": "Přesný postup zatím není potvrzen; nejlepší výklad je vyrazit autem z autosalonu."
+   },
+   "grade": "bronze",
+   "gamerscore": 5,
+   "hidden": true,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "lets-go-bowling",
+   "name": "Let's Go Bowling",
+   "desc": {
+    "en": "Follow through at the Kolt & Associates bowling alley.",
+    "cs": "Dotáhni to do konce v bowlingu Kolt & Associates."
+   },
+   "how": {
+    "en": "Reportedly means stealing the three key valuables and escaping.",
+    "cs": "Podle jednoho zdroje jde o ukradení tří klíčových cenností a útěk."
+   },
+   "grade": "bronze",
+   "gamerscore": 5,
+   "hidden": true,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "personal-best",
+   "name": "Personal Best",
+   "desc": {
+    "en": "Max out the Strength stat for both Jason and Lucia.",
+    "cs": "Vymaxuj statistiku Strength u Jasona i Lucie."
+   },
+   "how": {
+    "en": "Train at gyms and workouts with each character.",
+    "cs": "Cvič v posilovnách a tréninky za každou postavu."
+   },
+   "grade": "bronze",
+   "gamerscore": 5,
+   "hidden": true,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "actions-speak-louder",
+   "name": "Actions Speak Louder",
+   "desc": {
+    "en": "Make 500 actions that shape your Criminal Profile.",
+    "cs": "Proveď 500 činů, které ovlivní tvůj Criminal Profile."
+   },
+   "how": {
+    "en": "Comes naturally with normal play; save before extreme violence, since Irredeemable cannot be undone.",
+    "cs": "Přijde samo při běžném hraní; před extrémním násilím ulož, stav Irredeemable je nevratný."
+   },
+   "grade": "bronze",
+   "gamerscore": 5,
+   "hidden": true,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "bad-luck-i-guess",
+   "name": "Bad Luck, I Guess",
+   "desc": {
+    "en": "Succeed at something on your second try.",
+    "cs": "Uspěj v něčem na druhý pokus."
+   },
+   "how": {
+    "en": "Exact trigger unconfirmed; the description hints at a retry.",
+    "cs": "Přesný spouštěč není potvrzen; popis naznačuje opakovaný pokus."
+   },
+   "grade": "bronze",
+   "gamerscore": 5,
+   "hidden": true,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "the-truth-is-out-there",
+   "name": "The Truth Is Out There",
+   "desc": {
+    "en": "Witness a strange event in Leonida.",
+    "cs": "Staň se svědkem podivné události v Leonidě."
+   },
+   "how": {
+    "en": "Reported as the UFO event near Starlet Motel after 2:00 AM; spawns are partly random.",
+    "cs": "Podle zdrojů jde o UFO u Starlet Motel po 2:00; výskyt je částečně náhodný."
+   },
+   "grade": "bronze",
+   "gamerscore": 5,
+   "hidden": true,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "ten-pin",
+   "name": "Ten Pin",
+   "desc": {
+    "en": "Knock people down with a melee drive-by.",
+    "cs": "Sraž lidi útokem zblízka z jedoucího vozidla."
+   },
+   "how": {
+    "en": "Exact method still being confirmed; guides read it as a melee attack from a moving vehicle.",
+    "cs": "Přesný postup se stále ověřuje; průvodci to vykládají jako útok zblízka z jedoucího vozidla."
+   },
+   "grade": "bronze",
+   "gamerscore": 5,
+   "hidden": true,
+   "missable": false,
+   "story": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+   ]
+  }
+ ]
+}

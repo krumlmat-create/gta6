@@ -1,0 +1,962 @@
+{
+ "updated": "2026-11-28",
+ "sources": [
+  {
+   "title": "GTABase – GTA 6 Characters Guide",
+   "url": "https://gtabase.com/gta-6/characters"
+  },
+  {
+   "title": "PC Gamer – GTA 6 characters",
+   "url": "https://pcgamer.com/games/action/grand-theft-auto/gta6-characters"
+  },
+  {
+   "title": "SVG – GTA 6 Map Guide",
+   "url": "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+  },
+  {
+   "title": "PowerPyx – Help Kirk find Mr. Mangrove",
+   "url": "https://www.powerpyx.com/gta-6-help-kirk-find-mr-mangrove/"
+  },
+  {
+   "title": "KeenGamer – How to register personal cars",
+   "url": "https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/"
+  }
+ ],
+ "items": [
+  {
+   "id": "jason-duval",
+   "name": "Jason Duval",
+   "role": {
+    "en": "Playable protagonist",
+    "cs": "Hratelná hlavní postava"
+   },
+   "bio": {
+    "en": "Jason grew up around hustlers and crooks and joined the military to escape that life, but it did not stick. When the game opens he is living in Key Lento and doing muscle work for local smugglers.",
+    "cs": "Jason vyrůstal mezi podvodníky a kriminálníky a do armády šel, aby tomu utekl, ale nevydrželo to. Na začátku hry žije v Key Lento a dělá hrubou práci pro místní pašeráky."
+   },
+   "region": "Leonida Keys",
+   "voice": "Dylan Rourke",
+   "missionGiver": null,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gtabase.com/gta-6/characters",
+    "https://pcgamer.com/games/action/grand-theft-auto/gta6-characters",
+    {
+     "title": "KeenGamer – GTA 6 cast and voice actors (launch credits)",
+     "url": "https://www.keengamer.com/articles/news/rockstar-reveals-grand-theft-auto-vis-full-cast-with-dylan-rourke-as-jason/"
+    }
+   ]
+  },
+  {
+   "id": "lucia-caminos",
+   "name": "Lucia Caminos",
+   "role": {
+    "en": "Playable protagonist",
+    "cs": "Hratelná hlavní postava"
+   },
+   "bio": {
+    "en": "Lucia is the first female lead of the modern-era games. She ended up behind bars trying to look after her family, and Rockstar says she got out mostly on luck.",
+    "cs": "Lucia je první hlavní hrdinka moderní éry série. Do vězení se dostala, když se snažila postarat o rodinu, a ven se podle Rockstaru dostala hlavně díky štěstí."
+   },
+   "region": "Leonida Keys",
+   "voice": "Manni L. Perez",
+   "missionGiver": null,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gtabase.com/gta-6/characters",
+    "https://pcgamer.com/games/action/grand-theft-auto/gta6-characters",
+    {
+     "title": "KeenGamer – GTA 6 cast and voice actors (launch credits)",
+     "url": "https://www.keengamer.com/articles/news/rockstar-reveals-grand-theft-auto-vis-full-cast-with-dylan-rourke-as-jason/"
+    }
+   ]
+  },
+  {
+   "id": "brian-heder",
+   "name": "Brian Heder",
+   "role": {
+    "en": "Drug runner and Jason's landlord",
+    "cs": "Pašerák drog a Jasonův pronajímatel"
+   },
+   "bio": {
+    "en": "An old-school smuggler from the Keys' glory days who moves product through his boatyard. He expects loyalty from the people who work for him.",
+    "cs": "Pašerák ze staré školy z časů slávy Keys, který pašuje zboží přes svou loděnici. Od lidí, kteří pro něj pracují, čeká loajalitu."
+   },
+   "region": "Leonida Keys",
+   "voice": "Stephen Root",
+   "missionGiver": null,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gtabase.com/gta-6/characters",
+    "https://pcgamer.com/games/action/grand-theft-auto/gta6-characters",
+    {
+     "title": "KeenGamer – GTA 6 cast and voice actors (launch credits)",
+     "url": "https://www.keengamer.com/articles/news/rockstar-reveals-grand-theft-auto-vis-full-cast-with-dylan-rourke-as-jason/"
+    }
+   ]
+  },
+  {
+   "id": "lori-heder",
+   "name": "Lori Heder",
+   "role": {
+    "en": "Brian's wife and partner in the business",
+    "cs": "Brianova manželka a společnice v byznysu"
+   },
+   "bio": {
+    "en": "Lori works at the family boatyard and helps run the smuggling side of things.",
+    "cs": "Lori pracuje v rodinné loděnici a pomáhá řídit pašerácké obchody."
+   },
+   "region": "Leonida Keys",
+   "voice": "Orlagh Cassidy",
+   "missionGiver": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gtabase.com/gta-6/characters",
+    "https://pcgamer.com/games/action/grand-theft-auto/gta6-characters",
+    {
+     "title": "KeenGamer – GTA 6 cast and voice actors (launch credits)",
+     "url": "https://www.keengamer.com/articles/news/rockstar-reveals-grand-theft-auto-vis-full-cast-with-dylan-rourke-as-jason/"
+    }
+   ]
+  },
+  {
+   "id": "cal-hampton",
+   "name": "Cal Hampton",
+   "role": {
+    "en": "Jason's friend",
+    "cs": "Jasonův kamarád"
+   },
+   "bio": {
+    "en": "Cal stays home, listening in on Coast Guard radio and digging around online. He handles tech and admin for Brian while Jason does the heavy lifting.",
+    "cs": "Cal zůstává doma, odposlouchává vysílačky pobřežní stráže a hrabe se na internetu. Pro Briana řeší techniku a papírování, zatímco Jason dělá fyzickou práci."
+   },
+   "region": "Leonida Keys",
+   "voice": "Bobby Moynihan",
+   "missionGiver": null,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gtabase.com/gta-6/characters",
+    "https://pcgamer.com/games/action/grand-theft-auto/gta6-characters",
+    {
+     "title": "KeenGamer – GTA 6 cast and voice actors (launch credits)",
+     "url": "https://www.keengamer.com/articles/news/rockstar-reveals-grand-theft-auto-vis-full-cast-with-dylan-rourke-as-jason/"
+    }
+   ]
+  },
+  {
+   "id": "donnie",
+   "name": "Donnie",
+   "role": {
+    "en": "Pilot and smuggler",
+    "cs": "Pilot a pašerák"
+   },
+   "bio": {
+    "en": "Donnie flies drug runs out of the Keys for Brian, and is said to skim a little for himself.",
+    "cs": "Donnie létá pro Briana s drogami z Keys a podle zdrojů si občas něco odloží i pro sebe."
+   },
+   "region": "Leonida Keys",
+   "voice": "Brad Carter",
+   "missionGiver": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gtabase.com/gta-6/characters",
+    "https://pcgamer.com/games/action/grand-theft-auto/gta6-characters",
+    {
+     "title": "KeenGamer – GTA 6 cast and voice actors (launch credits)",
+     "url": "https://www.keengamer.com/articles/news/rockstar-reveals-grand-theft-auto-vis-full-cast-with-dylan-rourke-as-jason/"
+    }
+   ]
+  },
+  {
+   "id": "mandy",
+   "name": "Mandy",
+   "role": {
+    "en": "Jason's neighbor",
+    "cs": "Jasonova sousedka"
+   },
+   "bio": {
+    "en": "A tenant near Jason's place in Key Lento who has a clear crush on him.",
+    "cs": "Nájemnice poblíž Jasonova domu v Key Lento, která do něj očividně je zamilovaná."
+   },
+   "region": "Leonida Keys",
+   "voice": "Lexie Shoaibi",
+   "missionGiver": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gtabase.com/gta-6/characters",
+    "https://pcgamer.com/games/action/grand-theft-auto/gta6-characters",
+    {
+     "title": "KeenGamer – GTA 6 cast and voice actors (launch credits)",
+     "url": "https://www.keengamer.com/articles/news/rockstar-reveals-grand-theft-auto-vis-full-cast-with-dylan-rourke-as-jason/"
+    }
+   ]
+  },
+  {
+   "id": "shirley",
+   "name": "Shirley",
+   "role": {
+    "en": "Jason's neighbor",
+    "cs": "Jasonova sousedka"
+   },
+   "bio": {
+    "en": "Shirley lives next door in Key Lento and sends Jason on odd errands. She offers two optional side missions in Chapter 1.",
+    "cs": "Shirley bydlí vedle v Key Lento a posílá Jasona na podivné pochůzky. V kapitole 1 nabízí dvě volitelné mise."
+   },
+   "region": "Leonida Keys",
+   "voice": "Carolee Carmello",
+   "missionGiver": true,
+   "spoiler": false,
+   "status": "reported",
+   "sources": [
+    "https://pcgamer.com/games/action/grand-theft-auto/gta6-characters",
+    "https://gtabase.com/gta-6/characters"
+   ]
+  },
+  {
+   "id": "andy",
+   "name": "Andy",
+   "role": {
+    "en": "Lucia's best friend, Stranger",
+    "cs": "Luciina nejlepší kamarádka, Stranger"
+   },
+   "bio": {
+    "en": "Andy is ready to back Lucia up once she is out. She also gives a chain of Strangers & Freaks missions.",
+    "cs": "Andy je připravená Lucii podržet, jakmile je venku. Zadává také sérii misí Strangers & Freaks."
+   },
+   "region": "Leonida",
+   "voice": "Mallory Wu",
+   "missionGiver": true,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gtabase.com/gta-6/characters",
+    "https://pcgamer.com/games/action/grand-theft-auto/gta6-characters",
+    {
+     "title": "KeenGamer – GTA 6 cast and voice actors (launch credits)",
+     "url": "https://www.keengamer.com/articles/news/rockstar-reveals-grand-theft-auto-vis-full-cast-with-dylan-rourke-as-jason/"
+    }
+   ]
+  },
+  {
+   "id": "kat-rosselli",
+   "name": "Katerina \"Kat\" Rosselli",
+   "role": {
+    "en": "Lucia's former cellmate",
+    "cs": "Luciina bývalá spolubydlící z cely"
+   },
+   "bio": {
+    "en": "Kat gets back in touch with Lucia after the release and points her toward opportunities in Vice City.",
+    "cs": "Kat se Lucii ozve po propuštění a ukáže jí příležitosti ve Vice City."
+   },
+   "region": "Vice City",
+   "voice": "Edwina Rai",
+   "missionGiver": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gtabase.com/gta-6/characters",
+    "https://pcgamer.com/games/action/grand-theft-auto/gta6-characters",
+    {
+     "title": "KeenGamer – GTA 6 cast and voice actors (launch credits)",
+     "url": "https://www.keengamer.com/articles/news/rockstar-reveals-grand-theft-auto-vis-full-cast-with-dylan-rourke-as-jason/"
+    }
+   ]
+  },
+  {
+   "id": "mattia-tauro",
+   "name": "Mattia Tauro",
+   "role": {
+    "en": "Kat's wealthy boyfriend",
+    "cs": "Katin movitý přítel"
+   },
+   "bio": {
+    "en": "Rich and well connected to the criminal underworld, and tied to shipping magnate Giorgio Gallo.",
+    "cs": "Bohatý a dobře propojený s podsvětím, napojený na lodního magnáta Giorgia Galla."
+   },
+   "region": "Vice City",
+   "voice": "Massi Pregoni",
+   "missionGiver": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gtabase.com/gta-6/characters",
+    "https://pcgamer.com/games/action/grand-theft-auto/gta6-characters",
+    {
+     "title": "KeenGamer – GTA 6 cast and voice actors (launch credits)",
+     "url": "https://www.keengamer.com/articles/news/rockstar-reveals-grand-theft-auto-vis-full-cast-with-dylan-rourke-as-jason/"
+    }
+   ]
+  },
+  {
+   "id": "stefanie-gates",
+   "name": "Stefanie Gates",
+   "role": {
+    "en": "Social worker at the Department of Corrections",
+    "cs": "Sociální pracovnice z Department of Corrections"
+   },
+   "bio": {
+    "en": "Gates meets Lucia in the prologue, in the Leonida prison system.",
+    "cs": "Gatesová se s Lucií setkává v prologu, v leonidském vězeňském systému."
+   },
+   "region": "Leonida",
+   "voice": "Kimberly S. Fairbanks",
+   "missionGiver": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gtabase.com/gta-6/characters",
+    "https://pcgamer.com/games/action/grand-theft-auto/gta6-characters"
+   ]
+  },
+  {
+   "id": "boobie-ike",
+   "name": "Boobie Ike",
+   "role": {
+    "en": "Vice City businessman",
+    "cs": "Podnikatel z Vice City"
+   },
+   "bio": {
+    "en": "Ike runs a drug-money-backed empire of real estate, a strip club and a music label in Vice City.",
+    "cs": "Ike ve Vice City vede impérium financované drogovými penězi: nemovitosti, striptýzový klub a hudební label."
+   },
+   "region": "Vice City",
+   "voice": "Mike Forbs",
+   "missionGiver": null,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gtabase.com/gta-6/characters",
+    "https://pcgamer.com/games/action/grand-theft-auto/gta6-characters",
+    {
+     "title": "KeenGamer – GTA 6 cast and voice actors (launch credits)",
+     "url": "https://www.keengamer.com/articles/news/rockstar-reveals-grand-theft-auto-vis-full-cast-with-dylan-rourke-as-jason/"
+    }
+   ]
+  },
+  {
+   "id": "dre-quan-priest",
+   "name": "Dre'Quan Priest",
+   "role": {
+    "en": "Music executive, Only Raw Records",
+    "cs": "Hudební manažer, Only Raw Records"
+   },
+   "bio": {
+    "en": "A former street dealer who now runs his own label with Boobie Ike behind him. More hustler than gangster.",
+    "cs": "Bývalý pouliční dealer, který s Boobiem Ikem za zády vede vlastní label. Spíš hustler než gangster."
+   },
+   "region": "Vice City",
+   "voice": "Naiqui Macabroad",
+   "missionGiver": null,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gtabase.com/gta-6/characters",
+    "https://pcgamer.com/games/action/grand-theft-auto/gta6-characters",
+    {
+     "title": "KeenGamer – GTA 6 cast and voice actors (launch credits)",
+     "url": "https://www.keengamer.com/articles/news/rockstar-reveals-grand-theft-auto-vis-full-cast-with-dylan-rourke-as-jason/"
+    }
+   ]
+  },
+  {
+   "id": "bae-luxe",
+   "name": "Bae-Luxe",
+   "role": {
+    "en": "Rapper, Real Dimez",
+    "cs": "Rapperka, Real Dimez"
+   },
+   "bio": {
+    "en": "Bae-Luxe turned criminal hustles into a rap career with her high school friend Roxy. The duo is signed to Only Raw Records.",
+    "cs": "Bae-Luxe přetavila kriminální kšefty v rapovou kariéru se svou kamarádkou ze střední Roxy. Duo je pod smlouvou u Only Raw Records."
+   },
+   "region": "Vice City",
+   "voice": "Hood Brat",
+   "missionGiver": null,
+   "spoiler": false,
+   "status": "reported",
+   "sources": [
+    "https://pcgamer.com/games/action/grand-theft-auto/gta6-characters",
+    "https://gtabase.com/gta-6/characters",
+    {
+     "title": "KeenGamer – GTA 6 cast and voice actors (launch credits)",
+     "url": "https://www.keengamer.com/articles/news/rockstar-reveals-grand-theft-auto-vis-full-cast-with-dylan-rourke-as-jason/"
+    }
+   ]
+  },
+  {
+   "id": "roxy-rashad",
+   "name": "Roxy Rashad",
+   "role": {
+    "en": "Rapper, Real Dimez",
+    "cs": "Rapperka, Real Dimez"
+   },
+   "bio": {
+    "en": "Bae-Luxe's rap partner and best friend since school.",
+    "cs": "Rapová partnerka a nejlepší kamarádka Bae-Luxe ze školy."
+   },
+   "region": "Vice City",
+   "voice": "Krissy Celess",
+   "missionGiver": null,
+   "spoiler": false,
+   "status": "reported",
+   "sources": [
+    "https://pcgamer.com/games/action/grand-theft-auto/gta6-characters",
+    "https://gtabase.com/gta-6/characters",
+    {
+     "title": "KeenGamer – GTA 6 cast and voice actors (launch credits)",
+     "url": "https://www.keengamer.com/articles/news/rockstar-reveals-grand-theft-auto-vis-full-cast-with-dylan-rourke-as-jason/"
+    }
+   ]
+  },
+  {
+   "id": "raul-bautista",
+   "name": "Raul Bautista",
+   "role": {
+    "en": "Veteran bank robber",
+    "cs": "Zkušený bankovní lupič"
+   },
+   "bio": {
+    "en": "Raul takes on ever riskier heists and recruits fresh talent. His crew includes Andrea, Felipe and Karim.",
+    "cs": "Raul se pouští do stále riskantnějších loupeží a hledá nové talenty. V jeho týmu jsou Andrea, Felipe a Karim."
+   },
+   "region": "Vice City",
+   "voice": "Manny Perez",
+   "missionGiver": null,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gtabase.com/gta-6/characters",
+    "https://pcgamer.com/games/action/grand-theft-auto/gta6-characters",
+    {
+     "title": "KeenGamer – GTA 6 cast and voice actors (launch credits)",
+     "url": "https://www.keengamer.com/articles/news/rockstar-reveals-grand-theft-auto-vis-full-cast-with-dylan-rourke-as-jason/"
+    }
+   ]
+  },
+  {
+   "id": "kordell-grant",
+   "name": "Kordell Grant",
+   "role": {
+    "en": "Crew leader",
+    "cs": "Šéf lupičské party"
+   },
+   "bio": {
+    "en": "A bodybuilder who runs a rival heist crew out of Ajax Gym in Vice City. Cisco and Nate work with him.",
+    "cs": "Kulturista, který z posilovny Ajax Gym ve Vice City vede konkurenční loupežný tým. Pracují s ním Cisco a Nate."
+   },
+   "region": "Vice City",
+   "voice": "Michael Jai White",
+   "missionGiver": null,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gtabase.com/gta-6/characters",
+    "https://pcgamer.com/games/action/grand-theft-auto/gta6-characters",
+    {
+     "title": "KeenGamer – GTA 6 cast and voice actors (launch credits)",
+     "url": "https://www.keengamer.com/articles/news/rockstar-reveals-grand-theft-auto-vis-full-cast-with-dylan-rourke-as-jason/"
+    }
+   ]
+  },
+  {
+   "id": "captain-mendez",
+   "name": "Captain Aldo Méndez",
+   "role": {
+    "en": "VCPD police captain",
+    "cs": "Kapitán policie VCPD"
+   },
+   "bio": {
+    "en": "A Vice City Police Department captain who spells trouble for the protagonists.",
+    "cs": "Kapitán Vice City Police Department, který pro hlavní hrdiny znamená potíže."
+   },
+   "region": "Vice City",
+   "voice": "Chris McKinney",
+   "missionGiver": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gtabase.com/gta-6/characters",
+    "https://pcgamer.com/games/action/grand-theft-auto/gta6-characters",
+    {
+     "title": "KeenGamer – GTA 6 cast and voice actors (launch credits)",
+     "url": "https://www.keengamer.com/articles/news/rockstar-reveals-grand-theft-auto-vis-full-cast-with-dylan-rourke-as-jason/"
+    }
+   ]
+  },
+  {
+   "id": "abe-gonzalez",
+   "name": "Abe Gonzalez",
+   "role": {
+    "en": "Lawyer, Lucretia Law Group",
+    "cs": "Právník, Lucretia Law Group"
+   },
+   "bio": {
+    "en": "A Vice City lawyer who connects Jason and Lucia with legal help.",
+    "cs": "Právník z Vice City, který Jasonovi a Lucii zprostředkuje právní pomoc."
+   },
+   "region": "Vice City",
+   "voice": "Nick Pupo",
+   "missionGiver": false,
+   "spoiler": false,
+   "status": "reported",
+   "sources": [
+    "https://gtabase.com/gta-6/characters",
+    {
+     "title": "KeenGamer – GTA 6 cast and voice actors (launch credits)",
+     "url": "https://www.keengamer.com/articles/news/rockstar-reveals-grand-theft-auto-vis-full-cast-with-dylan-rourke-as-jason/"
+    }
+   ]
+  },
+  {
+   "id": "valentina",
+   "name": "Valentina",
+   "role": {
+    "en": "Megamundo figure, returning from GTA Online",
+    "cs": "Postava z Megamundo, známá z GTA Online"
+   },
+   "bio": {
+    "en": "Valentina hires Jason and Lucia for a security job escorting Andrés de León. Petra Navarro, Megamundo's COO, is introduced through her.",
+    "cs": "Valentina najme Jasona a Lucii na ochranku, mají doprovázet Andrése de León. Skrze ni se poznají s Petrou Navarro, provozní ředitelkou Megamundo."
+   },
+   "region": "Vice City",
+   "voice": "Josephine Phoenix",
+   "missionGiver": true,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gtabase.com/gta-6/characters",
+    "https://pcgamer.com/games/action/grand-theft-auto/gta6-characters",
+    {
+     "title": "KeenGamer – GTA 6 cast and voice actors (launch credits)",
+     "url": "https://www.keengamer.com/articles/news/rockstar-reveals-grand-theft-auto-vis-full-cast-with-dylan-rourke-as-jason/"
+    }
+   ]
+  },
+  {
+   "id": "petra-navarro",
+   "name": "Petra Navarro",
+   "role": {
+    "en": "COO of Megamundo",
+    "cs": "Provozní ředitelka Megamundo"
+   },
+   "bio": {
+    "en": "Jason and Lucia meet Petra through Valentina.",
+    "cs": "Jason a Lucia se s Petrou seznámí přes Valentinu."
+   },
+   "region": "Vice City",
+   "voice": "Elaine Del Valle",
+   "missionGiver": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gtabase.com/gta-6/characters",
+    "https://pcgamer.com/games/action/grand-theft-auto/gta6-characters",
+    {
+     "title": "KeenGamer – GTA 6 cast and voice actors (launch credits)",
+     "url": "https://www.keengamer.com/articles/news/rockstar-reveals-grand-theft-auto-vis-full-cast-with-dylan-rourke-as-jason/"
+    }
+   ]
+  },
+  {
+   "id": "moses-watkins",
+   "name": "Moses \"Mo\" Watkins",
+   "role": {
+    "en": "Mechanic and fence for stolen cars",
+    "cs": "Mechanik a překupník kradených aut"
+   },
+   "bio": {
+    "en": "Runs an auto shop in Port Gellhorn that buys untracked stolen vehicles, handles car registration and asks for specific models.",
+    "cs": "Provozuje autoservis v Port Gellhorn, který vykupuje kradená auta bez trackeru, řeší registraci vozidel a zadává objednávky na konkrétní modely."
+   },
+   "region": "Kelly County",
+   "voice": "Aaron Morton",
+   "missionGiver": true,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gtabase.com/gta-6/characters",
+    "https://pcgamer.com/games/action/grand-theft-auto/gta6-characters",
+    "https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/",
+    {
+     "title": "KeenGamer – GTA 6 cast and voice actors (launch credits)",
+     "url": "https://www.keengamer.com/articles/news/rockstar-reveals-grand-theft-auto-vis-full-cast-with-dylan-rourke-as-jason/"
+    }
+   ]
+  },
+  {
+   "id": "vicki",
+   "name": "Vicki",
+   "role": {
+    "en": "Bartender and dancer",
+    "cs": "Barmanka a tanečnice"
+   },
+   "bio": {
+    "en": "Works at Delights in Port Gellhorn and lives near the Starlet Motel.",
+    "cs": "Pracuje v podniku Delights v Port Gellhorn a bydlí poblíž Starlet Motelu."
+   },
+   "region": "Kelly County",
+   "voice": "Taryn Manning",
+   "missionGiver": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gtabase.com/gta-6/characters",
+    "https://pcgamer.com/games/action/grand-theft-auto/gta6-characters",
+    {
+     "title": "KeenGamer – GTA 6 cast and voice actors (launch credits)",
+     "url": "https://www.keengamer.com/articles/news/rockstar-reveals-grand-theft-auto-vis-full-cast-with-dylan-rourke-as-jason/"
+    }
+   ]
+  },
+  {
+   "id": "linda",
+   "name": "Linda",
+   "role": {
+    "en": "Manager of the Starlet Motel",
+    "cs": "Správkyně Starlet Motelu"
+   },
+   "bio": {
+    "en": "Linda runs the faded Starlet Motel in Kelly County.",
+    "cs": "Linda vede omšelý Starlet Motel v Kelly County."
+   },
+   "region": "Kelly County",
+   "voice": "Lisa Emery",
+   "missionGiver": false,
+   "spoiler": false,
+   "status": "reported",
+   "sources": [
+    "https://gtabase.com/gta-6/characters",
+    {
+     "title": "KeenGamer – GTA 6 cast and voice actors (launch credits)",
+     "url": "https://www.keengamer.com/articles/news/rockstar-reveals-grand-theft-auto-vis-full-cast-with-dylan-rourke-as-jason/"
+    }
+   ]
+  },
+  {
+   "id": "randy",
+   "name": "Randy",
+   "role": {
+    "en": "Stranger, exotic car fence",
+    "cs": "Stranger, překupník exotických aut"
+   },
+   "bio": {
+    "en": "Randy hands out a series of Strangers & Freaks missions. He is the contact for stealing cars to order.",
+    "cs": "Randy zadává sérii misí Strangers & Freaks a je kontaktem pro krádeže aut na objednávku."
+   },
+   "region": "Leonida",
+   "voice": "Serge Didenko",
+   "missionGiver": true,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gtabase.com/gta-6/characters",
+    "https://pcgamer.com/games/action/grand-theft-auto/gta6-characters",
+    {
+     "title": "KeenGamer – GTA 6 cast and voice actors (launch credits)",
+     "url": "https://www.keengamer.com/articles/news/rockstar-reveals-grand-theft-auto-vis-full-cast-with-dylan-rourke-as-jason/"
+    }
+   ]
+  },
+  {
+   "id": "yasmani",
+   "name": "Yasmani",
+   "role": {
+    "en": "Robbery contact",
+    "cs": "Kontakt pro loupeže"
+   },
+   "bio": {
+    "en": "Hands out robbery jobs, including jewelry store heists, from Chapter 3.",
+    "cs": "Zadává loupeže včetně klenotnictví, a to od kapitoly 3."
+   },
+   "region": "Leonida",
+   "voice": "Hiram Delgado",
+   "missionGiver": true,
+   "spoiler": false,
+   "status": "reported",
+   "sources": [
+    "https://gtabase.com/gta-6/characters",
+    {
+     "title": "KeenGamer – GTA 6 cast and voice actors (launch credits)",
+     "url": "https://www.keengamer.com/articles/news/rockstar-reveals-grand-theft-auto-vis-full-cast-with-dylan-rourke-as-jason/"
+    }
+   ]
+  },
+  {
+   "id": "kenton-rees",
+   "name": "Kenton Rees",
+   "role": {
+    "en": "Treasure hunter, Stranger",
+    "cs": "Lovec pokladů, Stranger"
+   },
+   "bio": {
+    "en": "Introduces Jason to scuba diving and sunken treasure around the Keys, and gives a string of dive jobs.",
+    "cs": "Seznámí Jasona s potápěním a potopenými poklady kolem Keys a zadává řadu potápěčských zakázek."
+   },
+   "region": "Leonida Keys",
+   "voice": "Machel Montano",
+   "missionGiver": true,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gtabase.com/gta-6/characters",
+    "https://pcgamer.com/games/action/grand-theft-auto/gta6-characters",
+    {
+     "title": "KeenGamer – GTA 6 cast and voice actors (launch credits)",
+     "url": "https://www.keengamer.com/articles/news/rockstar-reveals-grand-theft-auto-vis-full-cast-with-dylan-rourke-as-jason/"
+    }
+   ]
+  },
+  {
+   "id": "bret-vogel",
+   "name": "Bret Vogel",
+   "role": {
+    "en": "CEO of Killtelligence, hunting contact",
+    "cs": "Šéf Killtelligence, kontakt pro lov"
+   },
+   "bio": {
+    "en": "Bret runs a hunting business in Leonida and sets the hunting target-deck tasks, which Jason takes on from Chapter 2.",
+    "cs": "Bret vede v Leonidě lovecký byznys a zadává lovecké úkoly (Target Decks), které Jason plní od kapitoly 2."
+   },
+   "region": "Lummox County",
+   "voice": "Jariko Denman",
+   "missionGiver": true,
+   "spoiler": false,
+   "status": "reported",
+   "sources": [
+    "https://gtabase.com/gta-6/characters",
+    "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+    {
+     "title": "KeenGamer – GTA 6 cast and voice actors (launch credits)",
+     "url": "https://www.keengamer.com/articles/news/rockstar-reveals-grand-theft-auto-vis-full-cast-with-dylan-rourke-as-jason/"
+    }
+   ]
+  },
+  {
+   "id": "kirk",
+   "name": "Kirk",
+   "role": {
+    "en": "Eccentric hunter, Stranger",
+    "cs": "Výstřední lovec, Stranger"
+   },
+   "bio": {
+    "en": "Kirk is out to hunt the Skunk Ape known as Mister Mangrove. His questline starts near Cottonmouth Lake in Mariana County.",
+    "cs": "Kirk chce ulovit skunk ape zvaného Mister Mangrove. Jeho linie začíná u Cottonmouth Lake v Mariana County."
+   },
+   "region": "Mariana County",
+   "voice": "Jim Burke",
+   "missionGiver": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gtabase.com/gta-6/characters",
+    "https://www.powerpyx.com/gta-6-help-kirk-find-mr-mangrove/"
+   ]
+  },
+  {
+   "id": "pilot-pete",
+   "name": "Pilot Pete",
+   "role": {
+    "en": "Pilot, airdrop jobs",
+    "cs": "Pilot, letecké shozy"
+   },
+   "bio": {
+    "en": "Offers airdrop delivery jobs to Jason from Chapter 4.",
+    "cs": "Od kapitoly 4 nabízí Jasonovi letecké doručovací zakázky."
+   },
+   "region": "Leonida",
+   "voice": "Carl Palmer",
+   "missionGiver": true,
+   "spoiler": false,
+   "status": "reported",
+   "sources": [
+    "https://gtabase.com/gta-6/characters",
+    {
+     "title": "KeenGamer – GTA 6 cast and voice actors (launch credits)",
+     "url": "https://www.keengamer.com/articles/news/rockstar-reveals-grand-theft-auto-vis-full-cast-with-dylan-rourke-as-jason/"
+    }
+   ]
+  },
+  {
+   "id": "freddie",
+   "name": "Freddie",
+   "role": {
+    "en": "Doomsday prepper and podcaster",
+    "cs": "Prepper a podcaster"
+   },
+   "bio": {
+    "en": "Lives in a fortified compound in northern Leonard County. Played by rapper Freddie Gibbs as himself.",
+    "cs": "Žije v opevněném areálu na severu Leonard County. Hraje ho rapper Freddie Gibbs sám sebe."
+   },
+   "region": "Leonard County",
+   "voice": "Freddie Gibbs",
+   "missionGiver": null,
+   "spoiler": false,
+   "status": "reported",
+   "sources": [
+    "https://gtabase.com/gta-6/characters",
+    {
+     "title": "KeenGamer – GTA 6 cast and voice actors (launch credits)",
+     "url": "https://www.keengamer.com/articles/news/rockstar-reveals-grand-theft-auto-vis-full-cast-with-dylan-rourke-as-jason/"
+    }
+   ]
+  },
+  {
+   "id": "rita",
+   "name": "Rita",
+   "role": {
+    "en": "Psychic",
+    "cs": "Věštkyně"
+   },
+   "bio": {
+    "en": "A psychic who lives in a house in Grayson.",
+    "cs": "Věštkyně, která bydlí v domě v Grayson."
+   },
+   "region": "Lummox County",
+   "voice": null,
+   "missionGiver": null,
+   "spoiler": false,
+   "status": "reported",
+   "sources": [
+    "https://gtabase.com/gta-6/characters"
+   ]
+  },
+  {
+   "id": "yvonne",
+   "name": "Yvonne \"Mother Dodo\"",
+   "role": {
+    "en": "Leader of Dodos Rising",
+    "cs": "Vůdkyně Dodos Rising"
+   },
+   "bio": {
+    "en": "Leads the Dodos Rising protest group, which campaigns on animal and environmental causes.",
+    "cs": "Vede protestní skupinu Dodos Rising, která bojuje za práva zvířat a ochranu přírody."
+   },
+   "region": "Leonida",
+   "voice": "Kit Flanagan",
+   "missionGiver": false,
+   "spoiler": false,
+   "status": "reported",
+   "sources": [
+    "https://gtabase.com/gta-6/characters"
+   ]
+  },
+  {
+   "id": "wyman",
+   "name": "Wyman",
+   "role": {
+    "en": "Salvage owner and car collector",
+    "cs": "Majitel vrakoviště a sběratel aut"
+   },
+   "bio": {
+    "en": "Runs Wyman's World Auto Salvage and pays well for rare vehicles. Ultimate Edition owners collect the Dominator Buggy through him.",
+    "cs": "Provozuje Wyman's World Auto Salvage a dobře platí za vzácná auta. Majitelé Ultimate Edition si přes něj vyzvedávají Dominator Buggy."
+   },
+   "region": "Leonida",
+   "voice": "David Stishan",
+   "missionGiver": null,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gtabase.com/gta-6/characters",
+    "https://pcgamer.com/games/action/grand-theft-auto/gta6-characters",
+    {
+     "title": "KeenGamer – GTA 6 cast and voice actors (launch credits)",
+     "url": "https://www.keengamer.com/articles/news/rockstar-reveals-grand-theft-auto-vis-full-cast-with-dylan-rourke-as-jason/"
+    }
+   ]
+  },
+  {
+   "id": "tomas-caminos",
+   "name": "Tomas Caminos",
+   "role": {
+    "en": "Son of Jason and Lucia",
+    "cs": "Syn Jasona a Lucie"
+   },
+   "bio": {
+    "en": "Jason and Lucia's son. Jason did not know about him until Lucia's imprisonment.",
+    "cs": "Syn Jasona a Lucie. Jason o něm nevěděl, dokud Lucii nezavřeli."
+   },
+   "region": "Vice City",
+   "voice": null,
+   "missionGiver": false,
+   "spoiler": true,
+   "status": "reported",
+   "sources": [
+    "https://gtabase.com/gta-6/characters"
+   ]
+  },
+  {
+   "id": "mia-caminos",
+   "name": "Mia Caminos",
+   "role": {
+    "en": "Lucia's mother",
+    "cs": "Luciina matka"
+   },
+   "bio": {
+    "en": "Lucia's mother, who runs a business of her own in Vice City.",
+    "cs": "Luciina matka, která ve Vice City vede vlastní podnik."
+   },
+   "region": "Vice City",
+   "voice": "Roselyn Sanchez",
+   "missionGiver": false,
+   "spoiler": true,
+   "status": "reported",
+   "sources": [
+    "https://gtabase.com/gta-6/characters",
+    {
+     "title": "KeenGamer – GTA 6 cast and voice actors (launch credits)",
+     "url": "https://www.keengamer.com/articles/news/rockstar-reveals-grand-theft-auto-vis-full-cast-with-dylan-rourke-as-jason/"
+    }
+   ]
+  },
+  {
+   "id": "niko-bellic",
+   "name": "Niko Bellic",
+   "role": {
+    "en": "Returning GTA IV protagonist",
+    "cs": "Postava vracející se z GTA IV"
+   },
+   "bio": {
+    "en": "The GTA IV hero is credited in the cast, played by Michael Hollick. Details of his appearance are best left for you to find.",
+    "cs": "Hrdina GTA IV je uveden v obsazení, hraje ho Michael Hollick. Podrobnosti jeho výskytu raději nechte na vlastním objevování."
+   },
+   "region": "Leonida",
+   "voice": "Michael Hollick",
+   "missionGiver": false,
+   "spoiler": true,
+   "status": "reported",
+   "sources": [
+    "https://gtabase.com/gta-6/characters"
+   ]
+  },
+  {
+   "id": "mister-mangrove",
+   "name": "Mister Mangrove",
+   "role": {
+    "en": "Skunk Ape, Kirk's quarry",
+    "cs": "Skunk ape, Kirkova kořist"
+   },
+   "bio": {
+    "en": "A swamp creature in the Mariana County wilds, hunted by Kirk. You can also spot it on your own south of Hamlet.",
+    "cs": "Tvor z bažin Mariana County, na kterého Kirk loví. Můžete na něj narazit i sami jižně od Hamletu."
+   },
+   "region": "Mariana County",
+   "voice": null,
+   "missionGiver": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gtabase.com/gta-6/characters",
+    "https://www.powerpyx.com/gta-6-help-kirk-find-mr-mangrove/",
+    "https://www.dreadcentral.com/news/598338/gta-vi-has-a-full-blown-bigfoot-horror-mystery-hidden-in-its-swamps/"
+   ]
+  }
+ ]
+}

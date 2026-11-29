@@ -1,263 +1,657 @@
-// Generátor webu gta6fanpage.com – Node.js bez frameworku, vícejazyčný.
-// node src/build.mjs            → dist/ (ostrý web, hezké URL)
-// PREVIEW=1 node src/build.mjs  → dist-preview/ (relativní odkazy na index.html, pro náhled)
-// Hlavní jazyk (LANGS[0]) je na kořeni, ostatní na /<kód>/.
+// Generátor webu gta6fanpage.com v2 – Node.js bez frameworku, vícejazyčný, data-driven.
+// node src/build.mjs            → dist/ (ostrý web)
+// PREVIEW=1 node src/build.mjs  → dist-preview/ (relativní odkazy na index.html)
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { site, support, chat, chapterIds } from './config.mjs';
-import { LANGS, T, CH, SEG, CHSLUG } from './i18n.mjs';
-import { SUNSET } from './sunset.mjs';
+import { site, support, chat } from './config.mjs';
+import { LANGS, T, CH, CHAPTERS, SEG } from './i18n.mjs';
+import { heroScene, motif, leonidaMap } from './art.mjs';
+import { PERSONA_IDS, PERSONA_Q } from './persona.mjs';
+import { esc, readJson, norm, slugify, writer, typoCs, words, uniq } from './lib.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const PREVIEW = process.env.PREVIEW === '1';
+// FLAT=1 (jen s PREVIEW): všechny stránky jako p/<n>.html – náhled do artifactu s krátkými cestami (sestavit 2×, první běh vytvoří mapu)
+const FLAT = PREVIEW && process.env.FLAT === '1';
+const FLATMAP = FLAT ? readJson(path.join(ROOT, 'tmp_build/flatmap.json')) || {} : {};
+const flatFile = (u) => { const n = FLATMAP[u]; return n == null ? null : n === 0 ? 'index.html' : n < 0 ? 'p/x.html' : `p/${n}.html`; };
+// artifact unese max. 512 souborů: v náhledu celé EN bez detailů aut a zbraní + CS rozcestníky a kapitoly; zbytek vede na p/x.html
+const flatKeep = (p) => { const s = p.split('/').filter(Boolean); if (s[0] === 'cs') return s.length <= 2 || (s.length === 3 && s[1] === SEG.cs.chapter); return s.length < 2 || !['vehicle', 'weapon'].includes(s[0]); };
+const VERCEL = !!process.env.VERCEL;
 const OUT = path.join(ROOT, PREVIEW ? 'dist-preview' : 'dist');
 fs.rmSync(OUT, { recursive: true, force: true });
+const write = writer(OUT);
 
-const esc = (s = '') => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
-const abs = (p) => site.url.replace(/\/$/, '') + p;
-const write = (rel, content) => { const f = path.join(OUT, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, content); };
-const readJson = (f) => (fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : null);
-function typoCs(html) {
-  return html.split(/(<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<svg[\s\S]*?<\/svg>|<[^>]+>)/g).map((p) => {
-    if (!p || p.startsWith('<')) return p;
-    return p.replace(/(^|[\s(„>])([vkszouaiVKSZOUAI]) (?=\S)/g, '$1$2\u00a0').replace(/(\d) (Kč|%|GB|dní|let|hvězd|\$)/g, '$1\u00a0$2').replace(/ – /g, '\u00a0– ');
-  }).join('');
-}
+// ================= DATA =================
+const dbf = (n) => readJson(path.join(ROOT, 'content/db', n + '.json')) || { items: [] };
+const D = {}; for (const n of ['vehicles', 'weapons', 'characters', 'factions', 'regions', 'places', 'animals', 'missions', 'trophies', 'collectibles', 'cheats', 'radio', 'timeline', 'faq', 'glossary', 'videos']) D[n] = dbf(n);
+D.game = readJson(path.join(ROOT, 'content/db/game.json')) || { facts: [], editions: [], ratings: [] };
+const MEDIA = readJson(path.join(ROOT, 'content/db/media-core.json')) || { creators: [], videos: [], communities: [] };
+const ITEMS = (n) => D[n].items || [];
+const MONEY = (() => { const d = readJson(path.join(ROOT, 'content/db/money.json')); return (Array.isArray(d) ? d : d?.items || []).filter((m) => m && m.id && m.name); })();
+const CHANGELOG = (() => { const d = readJson(path.join(ROOT, 'content/changelog.json')); return (Array.isArray(d) ? d : []).filter((c) => c && c.date && c.en).sort((a, b) => b.date.localeCompare(a.date)); })();
 
-// ---------- obsah všech jazyků ----------
-const DB = {};
-for (const lang of LANGS) {
-  const byChapter = {}; const articles = [];
-  for (const id of chapterIds) {
-    byChapter[id] = [];
-    const data = readJson(path.join(ROOT, 'content', lang, id + '.json'));
-    for (const a of data?.articles || []) { a.chapter = id; byChapter[id].push(a); articles.push(a); }
+// návody
+let GUIDES = [];
+const gdir = path.join(ROOT, 'content/guides');
+for (const f of fs.readdirSync(gdir).filter((x) => x.endsWith('.json')).sort()) {
+  let data; try { data = JSON.parse(fs.readFileSync(path.join(gdir, f), 'utf8')); } catch (e) { console.warn('SKIP invalid', f, e.message); continue; }
+  for (const a of data.articles || []) {
+    if (!a?.id || !a.title?.en || !Array.isArray(a.body)) continue;
+    if (!CHAPTERS.includes(a.chapter)) a.chapter = a.kind === 'walkthrough' ? 'pribeh' : 'novinky';
+    a._file = f; GUIDES.push(a);
   }
-  const media = readJson(path.join(ROOT, 'content', lang, 'tvurci.json')) || readJson(path.join(ROOT, 'content', 'tvurci.json')) || { creators: [], videos: [], communities: [] };
-  media.videos = (media.videos || []).filter((v) => /^[A-Za-z0-9_-]{11}$/.test(v.youtubeId || ''));
-  // slug v URL: Czech id pro cs, jinak z nadpisu v jazyce stránky (lepší SEO); id zůstává klíčem mezi jazyky
-  const used = new Set();
-  for (const a of articles) {
-    let sl = a.slug || (lang === 'cs' ? a.id : a.title.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/gta\s*vi\b/g, 'gta 6').replace(/[^a-z0-9]+/g, '-').split('-').filter(Boolean).slice(0, 8).join('-').replace(/(-(and|in|the|of|by|to|a|for|with|or|how|where|what|you|can|plus|it|is))+$/, ''));
-    while (used.has(sl)) sl += '-2';
-    used.add(sl); a.slug = sl;
-  }
-  DB[lang] = { byChapter, articles, media, ids: new Set(articles.map((a) => a.id)), slugOf: Object.fromEntries(articles.map((a) => [a.id, a.slug])) };
 }
-const daysOut = Math.floor((new Date(site.updated + 'T12:00:00') - new Date(site.releaseDate + 'T12:00:00')) / 864e5);
+GUIDES = uniq(GUIDES, (a) => a.id);
+for (const lang of LANGS) { const used = new Set(); for (const a of GUIDES) { let s = a.slug?.[lang] || slugify(a.title[lang] || a.title.en) || a.id; while (used.has(s)) s += '-2'; used.add(s); (a._slug ||= {})[lang] = s; } }
+const WALK = {}; for (const a of GUIDES) { const mid = a.missionId || (a.kind === 'walkthrough' && a.id.startsWith('mission-') ? a.id.slice(8) : null); if (mid) WALK[mid] = a; }
+const missionOrder = ITEMS('missions').slice().sort((a, b) => (a.chapter - b.chapter) || (a.order - b.order));
+for (const a of GUIDES) if (a.kind === 'walkthrough') { const m = missionOrder.find((x) => WALK[x.id] === a); a._order = m ? m.chapter * 1000 + m.order : 99999; }
+// spoilerová kapitola: u průchodů podle mise, jinak nejvyšší zmíněná kapitola v textu (bez zmínky = až po dohrání)
+for (const a of GUIDES) if (a.spoiler) { if (a.kind === 'walkthrough' && a._order < 99999) a._spch = Math.floor(a._order / 1000); else { const m = [...JSON.stringify([a.title.en, a.summary?.en, a.body]).matchAll(/[Cc]hapter (\d)/g)].map((x) => +x[1]).filter((n) => n >= 1 && n <= 5); a._spch = a.spoilerChapter || (m.length ? Math.max(...m) : 6); } }
+// pořadí: kapitoly podle menu, ve kapitole nejdřív bez spoilerů, jinak pořadí v souborech
+GUIDES.forEach((a, i) => (a._i = i));
+GUIDES.sort((a, b) => CHAPTERS.indexOf(a.chapter) - CHAPTERS.indexOf(b.chapter) || (a.spoiler ? 1 : 0) - (b.spoiler ? 1 : 0) || a._i - b._i);
 
-const base = (lang) => (lang === LANGS[0] ? '/' : `/${lang}/`);
-const P = (lang) => {
-  const b = base(lang), s = SEG[lang];
-  return { home: b, guides: `${b}${s.guides}/`, chapter: (id) => `${b}${s.chapter}/${(CHSLUG[lang] || {})[id] || id}/`, guide: (id) => `${b}${s.guide}/${id}/`, videos: `${b}${s.videos}/`, support: `${b}${s.support}/`, about: `${b}${s.about}/`, search: `${b}${s.search}/` };
+const VIDEOS = uniq([...(MEDIA.videos || []), ...ITEMS('videos')].filter((v) => /^[A-Za-z0-9_-]{11}$/.test(v.youtubeId || '')), (v) => v.youtubeId);
+const DBCOUNT = ['vehicles', 'weapons', 'characters', 'factions', 'regions', 'places', 'animals', 'missions', 'trophies', 'collectibles', 'cheats', 'radio', 'faq', 'glossary'].reduce((s, n) => s + ITEMS(n).length, 0);
+const daysOut = Math.max(0, Math.floor((new Date(site.updated + 'T12:00:00') - new Date(site.releaseDate + 'T12:00:00')) / 864e5));
+const CH_PAL = { zaciname: 'sun', penize: 'orange', pribeh: 'pink', mapa: 'teal', vozidla: 'violet', zbrane: 'rust', policie: 'blue', tajemstvi: 'pink', aktivity: 'green', postava: 'orange', technika: 'blue', novinky: 'violet' };
+
+const ICONS = {
+  search: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M16.5 16.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>',
+  chat: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>',
+  theme: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>',
+  menu: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+  close: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+  home: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>',
+  book: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h10a4 4 0 0 1 4 4v12H9a4 4 0 0 1-4-4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 8h6M9 12h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+  check: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 12l3 3 5-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  link: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+  x: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+  fb: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v6h4v-6h3l1-4h-4V8z" fill="currentColor"/></svg>',
+  rd: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="7" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="9.5" cy="13" r="1.2" fill="currentColor"/><circle cx="14.5" cy="13" r="1.2" fill="currentColor"/><path d="M12 6l1.5-3 3.5 1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+  wa: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.5-4A8 8 0 1 1 8 18.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>',
+  tools: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6a4 4 0 0 0 5 5l-8 8a2.8 2.8 0 0 1-4-4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>',
 };
+Object.assign(ICONS, {
+  bsky: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.3 4.7C8.6 6.4 11 9.9 12 11.9c1-2 3.4-5.5 5.7-7.2 1.6-1.2 4.3-2.2 4.3.9 0 .6-.4 5.2-.6 5.9-.7 2.6-3.3 3.2-5.6 2.8 4 .7 5 2.9 2.8 5.2-4.2 4.3-6-1.1-6.5-2.5l-.1-.4-.1.4c-.5 1.4-2.3 6.8-6.5 2.5-2.2-2.3-1.2-4.5 2.8-5.2-2.3.4-4.9-.2-5.6-2.8C2.4 10.6 2 6 2 5.4c0-3.1 2.7-2.1 4.3-.7z" fill="currentColor"/></svg>',
+  mail: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>',
+});
+const TOOL_ICO = { compare: '<svg viewBox="0 0 24 24"><path d="M4 18V9M10 18V5M16 18v-7M22 18H2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"/></svg>', tracker: ICONS.check, quiz: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"/></svg>', map: '<svg viewBox="0 0 24 24"><path d="M9 4l-5 2v14l5-2 6 2 5-2V4l-5 2z M9 4v14M15 6v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>', search: ICONS.search, chat: ICONS.chat };
+Object.assign(TOOL_ICO, {
+  money: '<svg viewBox="0 0 24 24"><path d="M12 3v18M16.5 7.5c-.8-1.3-2.4-2-4.5-2-2.6 0-4.3 1.3-4.3 3.1 0 4.4 9 2.3 9 6.8 0 1.9-1.8 3.1-4.7 3.1-2.2 0-3.9-.8-4.8-2.3" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"/></svg>',
+  persona: '<svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M4 21c1.2-4 4.3-6 8-6s6.8 2 8 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"/></svg>',
+  trailers: '<svg viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"/></svg>',
+  cast: '<svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"/></svg>',
+  whatsnew: '<svg viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M19 16v4M17 18h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+});
 
-const pages = [];
+// ================= RENDER PO JAZYCÍCH =================
+const PAGES = [];
+const SEARCH = {};
 for (const lang of LANGS) {
-  const t = T[lang], p = P(lang), { byChapter, articles, media } = DB[lang];
-  const chName = (id) => CH[lang][id][0];
-  const exitNo = Object.fromEntries(chapterIds.map((c, i) => [c, i + 1]));
-  const fmtDate = (iso) => { const d = new Date(iso + 'T12:00:00'); return t.fmt(d.getDate(), d.getMonth(), d.getFullYear(), t.months); };
+  const t = T[lang], S = SEG[lang], C = CH[lang];
+  const tx = (o) => (o == null ? '' : typeof o === 'string' ? o : (o[lang] ?? o.en ?? ''));
+  const base = lang === LANGS[0] ? '/' : `/${lang}/`;
+  const P = {
+    home: base, guides: `${base}${S.guides}/`, chapter: (id) => `${base}${S.chapter}/${C[id][2]}/`, guide: (a) => `${base}${S.guide}/${a._slug[lang]}/`,
+    missions: `${base}${S.missions}/`, vehicles: `${base}${S.vehicles}/`, vehicle: (id) => `${base}${S.vehicle}/${id}/`, weapons: `${base}${S.weapons}/`, weapon: (id) => `${base}${S.weapon}/${id}/`,
+    characters: `${base}${S.characters}/`, character: (id) => `${base}${S.character}/${id}/`, factions: `${base}${S.factions}/`, map: `${base}${S.map}/`, region: (id) => `${base}${S.region}/${id}/`,
+    wildlife: `${base}${S.wildlife}/`, trophies: `${base}${S.trophies}/`, collectibles: `${base}${S.collectibles}/`, cheats: `${base}${S.cheats}/`, radio: `${base}${S.radio}/`, timeline: `${base}${S.timeline}/`,
+    game: `${base}${S.game}/`, faq: `${base}${S.faq}/`, glossary: `${base}${S.glossary}/`, compare: `${base}${S.compare}/`, quiz: `${base}${S.quiz}/`, tracker: `${base}${S.tracker}/`, search: `${base}${S.search}/`,
+    videos: `${base}${S.videos}/`, creators: `${base}${S.creators}/`, support: `${base}${S.support}/`, about: `${base}${S.about}/`, privacy: `${base}${S.privacy}/`,
+    money: `${base}${S.money}/`, cast: `${base}${S.cast}/`, trailers: `${base}${S.trailers}/`, persona: `${base}${S.persona}/`, whatsnew: `${base}${S.whatsnew}/`,
+  };
+  const PL = Object.fromEntries(LANGS.map((l) => [l, l])); void PL;
+  const altOf = (fn) => Object.fromEntries(LANGS.map((l) => { try { return [l, fn(l)]; } catch { return [l, null]; } }).filter(([, u]) => u));
+  const OTHER = (l) => { const b = l === LANGS[0] ? '/' : `/${l}/`; const s = SEG[l], c = CH[l]; return { home: b, guides: `${b}${s.guides}/`, chapter: (id) => `${b}${s.chapter}/${c[id][2]}/`, guide: (a) => `${b}${s.guide}/${a._slug[l]}/`, seg: (k, id) => `${b}${s[k]}/${id ? id + '/' : ''}` }; };
+  const altSeg = (k, id) => altOf((l) => OTHER(l).seg(k, id));
   let depth = 0;
-  const rootRel = () => (depth ? '../'.repeat(depth) : './');
-  const href = (u) => {
-    if (/^(https?:|mailto:|#)/.test(u)) return u;
-    if (!PREVIEW) return u;
-    let rel = u.replace(/^\//, ''); if (rel === '' || rel.endsWith('/')) rel += 'index.html';
-    return rootRel() + rel;
-  };
-  const asset = (u) => (PREVIEW ? rootRel() + u.replace(/^\//, '') : u);
+  const rel = () => (depth ? '../'.repeat(depth) : './');
+  const href = (u) => { if (!u || /^(https?:|mailto:|#)/.test(u)) return u; if (!PREVIEW) return u; const [p, h] = u.split('#'); if (FLAT && flatFile(p)) return rel() + flatFile(p) + (h ? '#' + h : ''); let r = p.replace(/^\//, ''); if (r === '' || r.endsWith('/')) r += 'index.html'; return rel() + r + (h ? '#' + h : ''); };
+  const asset = (u) => (PREVIEW ? rel() + u.replace(/^\//, '') : u);
+  const fmtDate = (iso) => { if (!iso) return ''; const d = new Date(iso + 'T12:00:00'); return t.fmt(d.getDate(), d.getMonth(), d.getFullYear(), t.months); };
+  const abs = (u) => site.url.replace(/\/$/, '') + u;
+  const SI = []; SEARCH[lang] = SI;
+  const fu = (u) => { if (!FLAT || !u) return u; const [p, h] = u.split('#'); const f = flatFile(p); return f ? '/' + f + (h ? '#' + h : '') : u; };
+  const addS = (o) => SI.push(FLAT ? { ...o, u: fu(o.u) } : o);
 
-  const icon = {
-    search: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M16.5 16.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>',
-    chat: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>',
+  // ---------- komponenty ----------
+  const badge = (st) => st === 'confirmed' ? `<span class="badge b-ok" title="${esc(t.verifiedT)}">${t.verified}</span>` : `<span class="badge b-rep" title="${esc(t.reportedT)}">${t.reported}</span>`;
+  const gcard = (a) => `<a class="g" href="${href(P.guide(a))}" data-row data-chapter="${a.chapter}" data-kind="${a.kind || 'guide'}"${a.spoiler ? ` data-sp="${spCh(a)}"` : ''} data-text="${esc(norm(tx(a.title) + ' ' + tx(a.summary) + ' ' + (a.tags || []).join(' ')))}"><span class="g__meta"><span class="g__ch">${esc(C[a.chapter][0])}</span><span class="badge b-kind">${esc(t.kinds[a.kind] || t.kinds.guide)}</span>${a.spoiler ? `<span class="badge b-spoil">${t.spoiler}</span>` : ''}${badge(a.status)}</span><span class="g__t">${esc(tx(a.title))}</span><span class="g__s">${esc(tx(a.summary))}</span></a>`;
+  const yt = (v, cls = '') => {
+    const inner = `<img src="https://i.ytimg.com/vi/${esc(v.youtubeId)}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360" onerror="this.remove()"><span class="vid__btn" aria-hidden="true"></span>`;
+    const play = PREVIEW ? `<a class="vid__play" href="https://www.youtube.com/watch?v=${esc(v.youtubeId)}" target="_blank" rel="noopener" aria-label="YouTube: ${esc(v.title)}">${inner}</a>` : `<button class="vid__play" type="button" data-yt="${esc(v.youtubeId)}" aria-label="▶ ${esc(v.title)}">${inner}</button>`;
+    return `<figure class="vid ${cls}" data-row data-topic="${esc(v.topic || '')}" data-lang="${esc(v.lang || '')}" data-text="${esc(norm((v.title || '') + ' ' + (v.creator || '')))}">${play}<figcaption><b>${esc(v.title)}</b><span>${esc(v.creator || '')}${v.summary ? ' · ' + esc(tx(v.summary)) : ''}</span></figcaption></figure>`;
   };
-  const exitSign = (id) => { const n = byChapter[id].length; return `<a class="exit" href="${href(p.chapter(id))}"><span class="exit__tab">${t.exit} ${exitNo[id]}</span><span class="exit__name">${esc(chName(id))}</span><span class="exit__blurb">${esc(CH[lang][id][1])}</span><span class="exit__count">${n ? t.count(n) : t.soon}</span></a>`; };
-  const badge = (a) => `<span class="badge badge--${a.status === 'potvrzeno' ? 'ok' : 'rep'}" title="${a.status === 'potvrzeno' ? t.verifiedT : t.reportedT}">${a.status === 'potvrzeno' ? t.verified : t.reported}</span>`;
-  const card = (a) => `<a class="guide" href="${href(p.guide(a.slug))}"><span class="guide__meta"><span class="guide__ch">${esc(chName(a.chapter))}</span>${a.spoiler ? `<span class="badge badge--spoil">${t.spoiler}</span>` : ''}${badge(a)}</span><span class="guide__title">${esc(a.title)}</span><span class="guide__sum">${esc(a.summary)}</span></a>`;
+  const hid = (s) => 's-' + slugify(s, 6);
   const block = (b) => {
     switch (b.type) {
-      case 'p': return `<p>${esc(b.text)}</p>`;
-      case 'steps': return `<ol class="steps">${b.items.map((i) => `<li>${esc(i)}</li>`).join('')}</ol>`;
-      case 'list': return `<ul>${b.items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>`;
-      case 'tip': return `<aside class="note note--tip"><strong>${t.tip}</strong><p>${esc(b.text)}</p></aside>`;
-      case 'warn': return `<aside class="note note--warn"><strong>${t.warn}</strong><p>${esc(b.text)}</p></aside>`;
-      case 'table': return `<div class="tbl"><table><thead><tr>${b.head.map((h) => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${b.rows.map((r) => `<tr>${r.map((c) => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
-      case 'h': return `<h2>${esc(b.text)}</h2>`;
-      default: return b.text ? `<p>${esc(b.text)}</p>` : '';
+      case 'p': return `<p>${esc(tx(b.text))}</p>`;
+      case 'h': return `<h2 id="${hid(tx(b.text))}">${esc(tx(b.text))}</h2>`;
+      case 'steps': return `<ol class="steps">${(b.items || []).map((i) => `<li>${esc(tx(i))}</li>`).join('')}</ol>`;
+      case 'list': return `<ul>${(b.items || []).map((i) => `<li>${esc(tx(i))}</li>`).join('')}</ul>`;
+      case 'tip': return `<aside class="note"><strong>${t.tip}</strong><p>${esc(tx(b.text))}</p></aside>`;
+      case 'warn': return `<aside class="note note--warn"><strong>${t.warn}</strong><p>${esc(tx(b.text))}</p></aside>`;
+      case 'table': return `<div class="tbl"><table><thead><tr>${(b.head || []).map((h) => `<th>${esc(tx(h))}</th>`).join('')}</tr></thead><tbody>${(b.rows || []).map((r) => `<tr>${r.map((c) => `<td>${esc(tx(c))}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+      case 'video': return /^[A-Za-z0-9_-]{11}$/.test(b.youtubeId || '') ? yt({ youtubeId: b.youtubeId, title: b.title || 'Video', creator: b.creator }) : '';
+      default: return b.text ? `<p>${esc(tx(b.text))}</p>` : '';
     }
   };
-  const yt = (v) => {
-    const inner = `<img src="https://i.ytimg.com/vi/${esc(v.youtubeId)}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360" onerror="this.remove()"><span class="vid__btn" aria-hidden="true"></span>`;
-    const play = PREVIEW
-      ? `<a class="vid__play" href="https://www.youtube.com/watch?v=${esc(v.youtubeId)}" target="_blank" rel="noopener" aria-label="YouTube: ${esc(v.title)}">${inner}</a>`
-      : `<button class="vid__play" data-yt="${esc(v.youtubeId)}" aria-label="▶ ${esc(v.title)}">${inner}</button>`;
-    return `<figure class="vid">${play}<figcaption><span class="vid__title">${esc(v.title)}</span><span class="vid__by">${esc(v.creator || '')}</span></figcaption></figure>`;
-  };
+  const statbar = (v) => (v == null ? '<td data-v="-1"><span style="color:var(--ink-3)">–</span></td>' : `<td data-v="${v}"><div class="bar"><i style="width:${v * 9}px"></i><span>${v}</span></div></td>`);
+  const crumbs = (items) => `<nav class="crumbs" aria-label="Breadcrumb"><a href="${href(P.home)}">${t.home}</a>${items.map(([u, l]) => `<span aria-hidden="true">/</span>${u ? `<a href="${href(u)}">${esc(l)}</a>` : `<span>${esc(l)}</span>`}`).join('')}</nav>`;
+  const ldCrumbs = (items) => ({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [[P.home, t.home], ...items].map(([u, n], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: abs(u) })) });
+  const srcList = (srcs) => { const arr = (srcs || []).map((s) => typeof s === 'string' ? { url: s } : s).filter((s) => s && s.url); if (!arr.length) return ''; return `<section class="box"><h2>${t.sources}</h2><ul class="srcs">${arr.slice(0, 12).map((s) => { let h = s.url; try { h = new URL(s.url).hostname.replace(/^www\./, ''); } catch {} return `<li><a href="${esc(s.url)}" rel="nofollow noopener" target="_blank">${esc(s.title || h)}</a></li>`; }).join('')}</ul></section>`; };
+  const pageHead = (title, lead, cr, extra = '') => `<section class="page-head"><div class="wrap">${crumbs(cr)}<h1 class="h-page">${esc(title)}</h1>${lead ? `<p class="lead">${esc(lead)}</p>` : ''}${extra}</div></section>`;
+  const spCh = (a) => (a.spoiler ? a._spch || 6 : 0);
+  const spSwitch = `<label class="spsel"><span>${esc(t.spProgLabel)}</span><select class="finput" data-sp-prog aria-label="${esc(t.spProgLabel)}">${t.spProg.map((l, i) => `<option value="${i}">${esc(l)}</option>`).join('')}</select></label>`;
+  const spGate = (n) => `<div class="spoiler-gate"><div class="spoiler-gate__box"><b>${esc(t.spGate(n))}</b><small>${esc(t.spGateHint)}</small><span class="spoiler-gate__acts"><button class="btn btn--hot" type="button">${t.showSpoilers}</button><button class="btn btn--ghost btn--sm" type="button" data-sp-set="${n}">${esc(t.spRemember(n))}</button></span></div></div>`;
+  const filterBar = (opts = {}) => `<div class="filters">${opts.q !== false ? `<div class="grow"><input class="finput" type="search" data-f-q placeholder="${esc(t.filter)}…" aria-label="${esc(t.filter)}"></div>` : ''}${opts.extra || ''}${opts.sp ? spSwitch : ''}<span class="count" data-count></span></div>`;
 
-  const layout = ({ title, description, pathName, body, ld = null, noindex = false, alt = {} }) => {
-    const full = title ? `${title} | ${site.name}` : `${site.name}: ${t.homeTitle}`;
-    const navItems = [[p.guides, t.nav.guides], [p.videos, t.nav.videos], [p.chapter('novinky'), t.nav.news], [p.support, t.nav.support]];
-    const langSwitch = LANGS.length > 1 ? `<nav class="langs" aria-label="${t.langLabel}">${LANGS.map((l) => (l === lang ? `<span aria-current="true">${l.toUpperCase()}</span>` : `<a href="${href(alt[l] || base(l))}" hreflang="${l}" lang="${l}">${l.toUpperCase()}</a>`)).join('')}</nav>` : '';
-    const SITE = { root: PREVIEW ? rootRel() : '/', lang, preview: PREVIEW, chat: chat.endpoint, guide: PREVIEW ? rootRel() + p.guide('').replace(/^\//, '') : p.guide(''), chapters: href(p.guides), t: { noResults: t.noResults, spoiler: t.spoiler, searching: t.chatSearching, none: t.chatNone, chapters: t.chatChapters, more: t.chatMore, sources: t.chatSources } };
+  // ---------- layout ----------
+  const navGuides = CHAPTERS.map((id) => `<a href="${href(P.chapter(id))}">${motif(id)}<span><b>${esc(C[id][0])}</b><small>${esc(C[id][1])}</small></span></a>`).join('');
+  const dbLinks = [['missions', P.missions], ['vehicles', P.vehicles], ['weapons', P.weapons], ['characters', P.characters], ['factions', P.factions], ['map', P.map], ['trophies', P.trophies], ['collectibles', P.collectibles], ['cheats', P.cheats], ['radio', P.radio], ['wildlife', P.wildlife]];
+  const toolLinks = [['tracker', P.tracker], ['compare', P.compare], ...(MONEY.length ? [['money', P.money]] : []), ['quiz', P.quiz], ['persona', P.persona], ['map', P.map], ['search', P.search]];
+  const gameLinks = [['game', P.game], ['trailers', P.trailers], ['timeline', P.timeline], ['cast', P.cast], ['faq', P.faq], ['glossary', P.glossary], ['videos', P.videos], ['creators', P.creators], ['whatsnew', P.whatsnew]];
+  const megaItem = ([k, u]) => `<a href="${href(u)}">${TOOL_ICO[k] || ICONS.book}<span><b>${esc(t.dbNames[k])}</b><small>${esc(t.dbDesc[k] || '')}</small></span></a>`;
+  const layout = ({ pathName, title, desc, body, ld = null, alt = {}, bodyClass = '', noindex = false, scripts = '', progress = false, ogType = 'website' }) => {
+    const full = title ? `${title} | ${site.name}` : `${t.homeTitle} | ${site.name}`;
+    const langSwitch = `<nav class="langs" aria-label="${t.langLabel}">${LANGS.map((l) => (l === lang ? `<span aria-current="true">${l.toUpperCase()}</span>` : `<a href="${href(alt[l] || (l === LANGS[0] ? '/' : `/${l}/`))}" hreflang="${l}" lang="${l}">${l.toUpperCase()}</a>`)).join('')}</nav>`;
+    const SITE = { root: PREVIEW ? rel() : '/', lang, preview: PREVIEW, chat: VERCEL ? '/api/chat' : chat.endpoint, types: t.searchTypes, popular: t.searchTypes, guidesPath: P.guides.slice(1), statNames: t.stats, progressTpl: t.progress('{a}', '{b}'), resultsTpl: t.results('{n}'), offline: t.offline, quiz: { next: t.quiz.next, again: t.quiz.again, ranks: t.quiz.ranks, scoreTpl: t.quiz.score('{a}', '{b}') }, t: { types: t.searchUi.types, recent: t.searchUi.recent, popular: t.searchUi.popular, didYouMean: t.searchUi.didYouMean, noResults: t.noResults, copied: t.copied, searching: t.chat.searching, none: t.chat.none, chapters: t.chat.chapters, more: t.chat.more, sources: t.chat.sources, cmpAdd: t.compareAdd, cmpRemove: t.compareRemove, cmpEmpty: t.compareEmpty, resetConfirm: t.resetConfirm } };
+    const types = ['all', 'guide', 'mission', 'vehicle', 'weapon', 'trophy', 'character', 'place', 'faq'];
     const html = `<!doctype html>
-<html lang="${t.htmlLang}"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="${t.htmlLang}" data-theme="dark"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>${esc(full)}</title>
-<meta name="description" content="${esc(description)}">
+<meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${abs(pathName)}">
 ${Object.entries(alt).map(([l, u]) => `<link rel="alternate" hreflang="${l}" href="${abs(u)}">`).join('')}${alt[LANGS[0]] ? `<link rel="alternate" hreflang="x-default" href="${abs(alt[LANGS[0]])}">` : ''}
-${noindex ? '<meta name="robots" content="noindex">' : ''}
-<meta property="og:type" content="website"><meta property="og:title" content="${esc(full)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${abs(pathName)}"><meta property="og:locale" content="${t.locale}">
-<meta name="theme-color" content="${site.themeColor}">
-<link rel="icon" href="${asset('/assets/favicon.svg')}" type="image/svg+xml">
-<link rel="preload" href="${asset('/assets/fonts/overpass-latin-900-normal.woff2')}" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="${asset('/assets/site.css')}">
-${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>` : ''}
-</head><body>
+${noindex ? '<meta name="robots" content="noindex">' : '<meta name="robots" content="max-image-preview:large">'}
+<meta property="og:type" content="${ogType}"><meta property="og:site_name" content="${site.name}"><meta property="og:title" content="${esc(full)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${abs(pathName)}"><meta property="og:locale" content="${t.locale}"><meta property="og:image" content="${abs('/assets/og.jpg')}"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#140B2E">
+<link rel="icon" href="${asset('/assets/favicon.svg')}" type="image/svg+xml"><link rel="apple-touch-icon" href="${asset('/assets/icon-192.png')}"><link rel="manifest" href="${asset('/manifest.webmanifest')}">
+<link rel="preload" href="${asset('/assets/fonts/archivo-latin-wdth-normal.woff2')}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="${asset('/assets/site.css')}?v=${site.updated}">
+<script>document.documentElement.classList.add('js');try{var th=localStorage.getItem('theme');if(th)document.documentElement.dataset.theme=JSON.parse(th)}catch(e){}</script>
+${ld ? (Array.isArray(ld) ? ld : [ld]).map((x) => `<script type="application/ld+json">${JSON.stringify(x).replace(/</g, '\\u003c')}</script>`).join('') : ''}
+</head><body class="${bodyClass}">
 <a class="skip" href="#main">${t.skip}</a>
-<header class="top"><div class="wrap top__in">
-  <a class="logo" href="${href(p.home)}" aria-label="${site.name}"><span class="logo__shield">VI</span><span class="logo__txt">GTA6<b>Fanpage</b></span></a>
-  <nav class="top__nav" aria-label="Menu">${navItems.map(([u, l]) => `<a href="${href(u)}"${pathName.startsWith(u) ? ' aria-current="page"' : ''}>${esc(l)}</a>`).join('')}</nav>
-  ${langSwitch}
-  <button class="top__search" type="button" data-open-search>${icon.search}<span>${t.search}</span><kbd>Ctrl K</kbd></button>
+${progress ? '<div class="progress" aria-hidden="true"></div>' : ''}
+<header class="top${bodyClass.includes('home') ? '' : ' top--solid'}"><div class="wrap top__in">
+  <a class="logo" href="${href(P.home)}" aria-label="${site.name}"><span class="logo__mark">VI</span><span class="logo__txt">GTA6<span>Fanpage</span></span></a>
+  <nav class="mnav" aria-label="${t.menu}">
+    <div class="mnav__item"><a class="mnav__btn" href="${href(P.guides)}" aria-haspopup="true" aria-expanded="false">${t.nav.guides}</a><div class="mega">${navGuides}</div></div>
+    <div class="mnav__item"><button class="mnav__btn" type="button" aria-haspopup="true" aria-expanded="false">${t.nav.database}</button><div class="mega">${dbLinks.map(megaItem).join('')}</div></div>
+    <div class="mnav__item"><button class="mnav__btn" type="button" aria-haspopup="true" aria-expanded="false">${t.nav.tools}</button><div class="mega">${toolLinks.map(megaItem).join('')}</div></div>
+    <div class="mnav__item"><button class="mnav__btn" type="button" aria-haspopup="true" aria-expanded="false">${t.nav.game}</button><div class="mega">${gameLinks.map(megaItem).join('')}</div></div>
+  </nav>
+  <div class="top__tools">
+    <button class="searchbtn" type="button" data-open-search>${ICONS.search}<span>${t.searchUi.title}</span><kbd>Ctrl K</kbd></button>
+    ${langSwitch}
+    <button class="iconbtn" type="button" data-theme-toggle aria-label="${t.theme}">${ICONS.theme}</button>
+    <a class="btn btn--hot btn--sm" href="${href(P.support)}" style="display:none" data-desk>${t.nav.support}</a>
+    <button class="iconbtn burger" type="button" data-drawer aria-label="${t.menu}">${ICONS.menu}</button>
+  </div>
 </div></header>
+<div class="drawer" aria-label="${t.menu}"><div class="drawer__head"><a class="logo" href="${href(P.home)}"><span class="logo__mark">VI</span><span class="logo__txt">GTA6<span>Fanpage</span></span></a><button class="iconbtn" type="button" data-drawer aria-label="${t.close}">${ICONS.close}</button></div>
+<div class="drawer__row">${langSwitch}<button class="btn btn--ghost btn--sm" type="button" data-theme-toggle>${ICONS.theme} ${t.theme}</button><a class="btn btn--hot btn--sm" href="${href(P.support)}">${t.nav.support}</a></div>
+<h3>${t.nav.guides}</h3>${CHAPTERS.map((id) => `<a href="${href(P.chapter(id))}">${esc(C[id][0])}<span>›</span></a>`).join('')}
+<h3>${t.navDb}</h3>${dbLinks.map(([k, u]) => `<a href="${href(u)}">${esc(t.dbNames[k])}<span>›</span></a>`).join('')}
+<h3>${t.navTools}</h3>${toolLinks.map(([k, u]) => `<a href="${href(u)}">${esc(t.dbNames[k])}<span>›</span></a>`).join('')}
+<h3>${t.navGame}</h3>${gameLinks.map(([k, u]) => `<a href="${href(u)}">${esc(t.dbNames[k])}<span>›</span></a>`).join('')}<a href="${href(P.support)}">${t.nav.support}<span>›</span></a></div>
 <main id="main">${body}</main>
-<footer class="foot"><div class="wrap foot__in">
-  <div><a class="logo" href="${href(p.home)}"><span class="logo__shield">VI</span><span class="logo__txt">GTA6<b>Fanpage</b></span></a><p class="foot__claim">${esc(t.tagline)}</p></div>
-  <nav aria-label="Footer"><a href="${href(p.guides)}">${t.footAll}</a><a href="${href(p.videos)}">${t.nav.videos}</a><a href="${href(p.support)}">${t.supTitle}</a><a href="${href(p.about)}">${t.footAbout}</a></nav>
-  <p class="foot__legal">${esc(t.legal(fmtDate(site.updated)))}</p>
+<footer class="foot"><div class="wrap">
+ <div class="foot__grid">
+  <div><a class="logo" href="${href(P.home)}"><span class="logo__mark">VI</span><span class="logo__txt">GTA6<span>Fanpage</span></span></a><p class="foot__claim">${esc(t.tagline)}</p><p><a class="btn btn--hot btn--sm" href="${href(P.support)}">${t.supportBtn}</a></p></div>
+  <div><h3>${t.footCols[0]}</h3><ul>${CHAPTERS.slice(0, 8).map((id) => `<li><a href="${href(P.chapter(id))}">${esc(C[id][0])}</a></li>`).join('')}</ul></div>
+  <div><h3>${t.footCols[1]}</h3><ul>${dbLinks.slice(0, 8).map(([k, u]) => `<li><a href="${href(u)}">${esc(t.dbNames[k])}</a></li>`).join('')}</ul></div>
+  <div><h3>${t.footCols[2]}</h3><ul>${toolLinks.map(([k, u]) => `<li><a href="${href(u)}">${esc(t.dbNames[k])}</a></li>`).join('')}<li><a href="${href(P.videos)}">${esc(t.dbNames.videos)}</a></li></ul></div>
+  <div><h3>${t.footCols[3]}</h3><ul>${gameLinks.slice(0, 4).map(([k, u]) => `<li><a href="${href(u)}">${esc(t.dbNames[k])}</a></li>`).join('')}<li><a href="${href(P.about)}">${esc(t.about.title)}</a></li><li><a href="${href(P.privacy)}">${esc(t.privacy.title)}</a></li></ul></div>
+ </div>
+ <div class="foot__legal"><span>${esc(t.legal(fmtDate(site.updated)))}</span><span>© ${new Date(site.updated).getFullYear()} ${site.name}</span></div>
 </div></footer>
-<button class="chatfab" type="button" data-open-chat>${icon.chat}<span>${t.chatBtn}</span></button>
-<div class="overlay" data-search hidden><div class="palette" role="dialog" aria-modal="true" aria-label="${t.search}">
-  <div class="palette__bar">${icon.search}<input type="search" placeholder="${esc(t.searchPh)}" autocomplete="off" aria-label="${t.search}"><button type="button" data-close aria-label="${t.close}">Esc</button></div>
-  <ul class="palette__res" role="listbox"></ul><p class="palette__hint">${esc(t.searchHint)}</p></div></div>
-<div class="overlay overlay--chat" data-chat hidden><section class="chat" role="dialog" aria-modal="true" aria-label="${t.chatH}">
-  <header class="chat__head"><strong>${t.chatH}</strong><span>${t.chatSub}</span><button type="button" data-close aria-label="${t.close}">×</button></header>
-  <div class="chat__log" aria-live="polite"><div class="msg msg--bot"><p>${esc(t.chatHello)}</p></div></div>
-  <form class="chat__form"><input name="q" placeholder="${esc(t.chatPh)}" autocomplete="off" aria-label="${esc(t.chatPh)}" required><button type="submit">${t.chatSend}</button></form>
+<button class="chatfab" type="button" data-open-chat>${ICONS.chat}<span>${t.chat.btn}</span></button>
+<nav class="tabbar" aria-label="${t.menu}"><a href="${href(P.home)}"${pathName === P.home ? ' aria-current="page"' : ''}>${ICONS.home}<span>${t.home}</span></a><a href="${href(P.guides)}"${pathName.startsWith(P.guides) ? ' aria-current="page"' : ''}>${ICONS.book}<span>${t.nav.guides}</span></a><button type="button" data-open-search>${ICONS.search}<span>${t.searchUi.title}</span></button><a href="${href(P.tracker)}"${pathName.startsWith(P.tracker) ? ' aria-current="page"' : ''}>${ICONS.check}<span>${esc(t.dbNames.tracker)}</span></a><button type="button" data-open-chat>${ICONS.chat}<span>${t.chat.btn}</span></button></nav>
+<div class="cmptray" hidden><span>${t.compareAdd}: <b>0</b>/3</span><a class="btn btn--light btn--sm" href="${href(P.compare)}">${t.compareGo}</a></div>
+<div class="overlay" data-search hidden><div class="palette" role="dialog" aria-modal="true" aria-label="${t.searchUi.title}">
+ <div class="palette__bar">${ICONS.search}<input type="search" placeholder="${esc(t.searchUi.ph)}" autocomplete="off" aria-label="${t.searchUi.title}"><button class="iconbtn" type="button" data-close aria-label="${t.close}">${ICONS.close}</button></div>
+ <div class="palette__types">${types.map((k, i) => `<button type="button" class="chip" data-type="${k}" aria-pressed="${i === 0}">${esc(k === 'all' ? t.all : t.searchUi.types[k])}</button>`).join('')}</div>
+ <ul class="palette__res" role="listbox"></ul><div class="palette__foot"><span>${esc(t.searchUi.hint)}</span><a href="${href(P.search)}">${t.searchUi.title} →</a></div></div></div>
+<div class="overlay overlay--chat" data-chat hidden><section class="chat" role="dialog" aria-modal="true" aria-label="${t.chat.h}">
+ <header class="chat__head"><b>${t.chat.h}</b><small>${t.chat.sub}</small><button class="iconbtn" type="button" data-close aria-label="${t.close}">${ICONS.close}</button></header>
+ <div class="chat__log" aria-live="polite"><div class="msg msg--bot"><p>${esc(t.chat.hello)}</p></div></div>
+ <div class="chat__sugg">${t.searchTypes.slice(0, 3).map((q) => `<button class="chip" type="button" data-ask="${esc(q)}">${esc(q)}</button>`).join('')}</div>
+ <form class="chat__form"><input name="q" placeholder="${esc(t.chat.ph)}" autocomplete="off" aria-label="${esc(t.chat.ph)}" required><button class="btn btn--hot btn--sm" type="submit">${t.chat.send}</button></form>
 </section></div>
 <script>window.SITE=${JSON.stringify(SITE).replace(/</g, '\\u003c')};</script>
-<script src="${asset('/assets/site.js')}" defer></script>
+${scripts}
+<script src="${asset('/assets/site.js')}?v=${site.updated}" defer></script>
 </body></html>`;
     return lang === 'cs' ? typoCs(html) : html;
   };
+  const page = (pathName, opts) => { const ff = FLAT ? flatFile(pathName) : null; if (ff === 'p/x.html') { PAGES.push({ pathName, noindex: !!opts.noindex, alt: opts.alt || {} }); return; } depth = ff ? (ff === 'index.html' ? 0 : 1) : pathName.split('/').filter(Boolean).length; PAGES.push({ pathName, noindex: !!opts.noindex, alt: opts.alt || {} }); write(ff || pathName.replace(/^\//, '') + 'index.html', layout({ ...opts, pathName })); };
+  const json = (o) => JSON.stringify(o).replace(/</g, '\\u003c');
 
-  const page = (pathName, opts) => {
-    depth = pathName.split('/').filter(Boolean).length;
-    pages.push({ pathName, noindex: opts.noindex, alt: opts.alt });
-    write(pathName.replace(/^\//, '') + 'index.html', layout({ ...opts, pathName }));
-  };
-  const altFor = (fn) => Object.fromEntries(LANGS.map((l) => [l, fn(P(l), l)]).filter(([, u]) => u));
-
-  // domů
-  const starters = ['zaciname', 'penize', 'policie'].flatMap((c) => byChapter[c].slice(0, 2));
-  const newest = byChapter.novinky.slice(0, 3);
-  page(p.home, {
-    title: '', description: t.homeDesc(articles.length), alt: altFor((q) => q.home),
-    ld: { '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: abs(p.home), inLanguage: lang, potentialAction: { '@type': 'SearchAction', target: abs(p.search) + '?q={q}', 'query-input': 'required name=q' } },
+  // ================= DOMŮ =================
+  const startIds = GUIDES.filter((a) => a.chapter === 'zaciname').slice(0, 3).concat(GUIDES.filter((a) => a.chapter === 'penize').slice(0, 3));
+  const fastest = ITEMS('vehicles').filter((v) => v.speed != null && !['boat', 'plane', 'helicopter'].includes(v.class)).sort((a, b) => b.speed - a.speed).slice(0, 8);
+  const news = GUIDES.filter((a) => a.chapter === 'novinky').sort((a, b) => (b.updated || '').localeCompare(a.updated || '')).slice(0, 8);
+  const homeVids = VIDEOS.filter((v) => v.topic !== 'pribeh' && !v.spoiler).slice(0, 12);
+  const segIcon = { zaciname: motif('zaciname'), penize: motif('penize'), missions: motif('pribeh'), trophies: motif('tajemstvi'), vehicles: motif('vozidla'), map: motif('mapa') };
+  const segHref = { zaciname: P.chapter('zaciname'), penize: P.chapter('penize'), missions: P.missions, trophies: P.trophies, vehicles: P.vehicles, map: P.map };
+  page(P.home, {
+    title: '', desc: t.homeDesc(GUIDES.length, DBCOUNT), alt: altOf((l) => OTHER(l).home), bodyClass: 'home',
+    ld: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: abs(P.home), inLanguage: lang, potentialAction: { '@type': 'SearchAction', target: abs(P.search) + '?q={q}', 'query-input': 'required name=q' } }, { '@context': 'https://schema.org', '@type': 'VideoGame', name: 'Grand Theft Auto VI', gamePlatform: ['PlayStation 5', 'Xbox Series X|S'], publisher: 'Rockstar Games', datePublished: site.releaseDate }],
     body: `
-<section class="hero"><div class="wrap hero__in">
-  <div class="hero__copy">
-    <p class="hero__kicker">${esc(t.daysOut(daysOut))}</p>
-    <h1>${esc(t.heroH)}</h1>
-    <p class="hero__lead">${esc(t.heroLead)}</p>
-    <button class="hero__search" type="button" data-open-search>${icon.search}<span>${esc(t.searchIn(articles.length))}</span><kbd>Ctrl K</kbd></button>
-    <p class="hero__try">${t.tryLabel} ${t.tries.map(([q, l]) => `<button type="button" data-q="${esc(q)}">${esc(l)}</button>`).join(' ')}</p>
-  </div>
-  <div class="hero__art">${SUNSET}</div>
+<section class="hero">${heroScene()}
+ <div class="wrap hero__in">
+  <p class="kick"><span class="dot" style="width:8px;height:8px;border-radius:50%;background:var(--gulf);box-shadow:0 0 10px var(--gulf)"></span><span data-since="${site.releaseDate}" data-forms="${esc(JSON.stringify(t.daysForms))}">${esc(t.daysOut(daysOut))}</span></p><br>
+  <p class="script">${esc(t.welcome)}</p>
+  <h1 class="display"><span class="l1">${esc(t.heroH[0])}</span><span class="l2 grad-text">${esc(t.heroH[1])}</span></h1>
+  <p class="hero__lead">${esc(t.heroLead)}</p>
+  <button class="bigsearch" type="button" data-open-search>${ICONS.search}<span class="bigsearch__ph">${esc(t.searchTypes[0])}</span><span class="bigsearch__go">${t.searchUi.title}</span></button>
+  <div class="hero__chips">${t.searchTypes.slice(1, 5).map((q) => `<button class="chip" type="button" data-open-search data-q="${esc(q)}">${esc(q)}</button>`).join('')}</div>
+ </div>
+ <div class="trust">${t.trust(GUIDES.length, DBCOUNT).map((x, i) => `<span>${i === 2 ? '<i class="dot"></i>' : ''}${esc(x)}</span>`).join('')}</div>
+</section>
+<section class="band band--tight"><div class="wrap"><div class="segs">${t.quickItems.map(([l, k]) => `<a class="seg" href="${href(segHref[k])}">${segIcon[k]}<b>${esc(l)}</b></a>`).join('')}</div></div></section>
+${news.length ? `<div class="wrap"><div class="ticker"><span class="ticker__label">${esc(t.newsH)}</span><div class="ticker__track">${[...news, ...news].map((a) => `<a href="${href(P.guide(a))}">${esc(tx(a.title))}</a>`).join('')}</div></div></div>` : ''}
+<section class="band"><div class="wrap"><div class="sec-head reveal"><div><h2 class="h-sec">${t.chaptersH}</h2><p class="lead">${t.chaptersLead}</p></div><a class="more" href="${href(P.guides)}">${t.allGuides}</a></div>
+<div class="cards">${CHAPTERS.map((id) => { const n = GUIDES.filter((a) => a.chapter === id).length; return `<a class="pc pal-${CH_PAL[id]} reveal" href="${href(P.chapter(id))}">${motif(id)}<span class="pc__stamp">${n ? t.count(n) : '—'}</span><span><span class="pc__name" style="display:block">${esc(C[id][0])}</span><span class="pc__blurb">${esc(C[id][1])}</span></span></a>`; }).join('')}</div></div></section>
+<section class="band band--tint"><div class="wrap"><div class="sec-head reveal"><div><h2 class="h-sec">${t.toolsH}</h2><p class="lead">${t.toolsLead}</p></div></div>
+<div class="tools">${[['tracker', P.tracker], ['compare', P.compare], ...(MONEY.length ? [['money', P.money]] : []), ['persona', P.persona], ['map', P.map], ['quiz', P.quiz], ['search', P.search], ['chat', null]].map(([k, u]) => { const pv = { money: '<span class="pv-bars"><i style="height:34%"></i><i style="height:58%"></i><i style="height:96%"></i></span><span class="pv-cash">$/h</span>', persona: '<span class="pv-ava">JD</span><span class="pv-ava">LC</span><span class="pv-ava pv-ava--q">?</span>', tracker: '<span class="pv-ring"></span><span class="pv-lines"><i></i><i></i><i></i></span>', compare: '<span class="pv-bars"><i style="height:60%"></i><i style="height:92%"></i><i style="height:74%"></i></span><span class="pv-bars" style="opacity:.55"><i style="height:40%"></i><i style="height:66%"></i><i style="height:88%"></i></span>', map: '<svg class="pv-map" viewBox="0 0 200 58" aria-hidden="true"><path d="M20 10 L80 6 L96 20 L70 30 L40 28Z" fill="var(--card-hi)"/><path d="M70 30 L96 20 L120 34 L100 50 L80 44Z" fill="var(--flamingo)" opacity=".7"/><path d="M40 28 L70 30 L80 44 L60 54 L36 44Z" fill="var(--card-hi)"/><circle cx="104" cy="38" r="4" fill="var(--sun)"/></svg>', quiz: '<span class="pv-q">?</span><span class="pv-lines"><i></i><i></i><i></i></span>', search: `<span class="pv-input">${esc(t.searchTypes[2])}<b>⌘K</b></span>`, chat: '<span class="pv-bub"><i></i><i></i></span>' }[k]; return u ? `<a class="tool reveal" href="${href(u)}"><span class="tool__ico">${TOOL_ICO[k]}</span><b>${esc(t.dbNames[k])}</b><p>${esc(t.dbDesc[k] || '')}</p><span class="tool__pv" aria-hidden="true">${pv}</span></a>` : `<button class="tool reveal" type="button" data-open-chat style="text-align:left;font:inherit"><span class="tool__ico">${TOOL_ICO.chat}</span><b>${esc(t.chat.h)}</b><p>${esc(t.chat.sub)}</p><span class="tool__pv" aria-hidden="true">${pv}</span></button>`; }).join('')}</div></div></section>
+${startIds.length ? `<section class="band"><div class="wrap"><div class="sec-head reveal"><div><h2 class="h-sec">${t.quick}</h2></div><a class="more" href="${href(P.chapter('zaciname'))}">${esc(C.zaciname[0])}</a></div><div class="glist">${startIds.map(gcard).join('')}</div></div></section>` : ''}
+<section class="band band--tint"><div class="wrap"><div class="sec-head reveal"><div><h2 class="h-sec">${t.dbH}</h2><p class="lead">${t.dbLead}</p></div></div>
+<div class="dbgrid">${dbLinks.slice(0, 9).map(([k, u]) => `<a class="dbc reveal" href="${href(u)}"><span class="dbc__n">${k === 'map' ? ITEMS('regions').length + ITEMS('places').length : ITEMS(k).length}</span><span><b>${esc(t.dbNames[k])}</b><small>${esc(t.dbDesc[k] || '')}</small></span></a>`).join('')}</div>
+${fastest.length ? `<div class="sec-head" style="margin-top:44px"><h3 class="h-sec" style="font-size:28px">${t.fastestH}</h3><a class="more" href="${href(P.vehicles)}">${t.seeAll}</a></div><div class="tblwrap"><table><thead><tr><th>${t.cols.name}</th><th>${t.cols.class}</th><th>${t.stats.speed}</th><th>${t.stats.acceleration}</th><th>${t.stats.handling}</th></tr></thead><tbody>${fastest.map((v) => `<tr><td><a href="${href(P.vehicle(v.id))}">${esc(v.name)}</a></td><td>${esc(v.class)}</td>${statbar(v.speed)}${statbar(v.acceleration)}${statbar(v.handling)}</tr>`).join('')}</tbody></table></div>` : ''}
 </div></section>
-<section class="band"><div class="wrap"><h2 class="h-sec">${t.exitsH}</h2><div class="exits">${chapterIds.map(exitSign).join('')}</div></div></section>
-${starters.length ? `<section class="band band--alt"><div class="wrap"><h2 class="h-sec">${t.startH}</h2><p class="sec-lead">${t.startLead}</p><div class="guides">${starters.map(card).join('')}</div></div></section>` : ''}
-${media.videos.length ? `<section class="band"><div class="wrap"><h2 class="h-sec">${t.vidsH}</h2><div class="vids">${media.videos.filter((v) => v.topic !== 'pribeh').slice(0, 6).map(yt).join('')}</div><p><a class="more" href="${href(p.videos)}">${t.allVids}</a></p></div></section>` : ''}
-${newest.length ? `<section class="band band--alt"><div class="wrap"><h2 class="h-sec">${t.newsH}</h2><div class="guides">${newest.map(card).join('')}</div></div></section>` : ''}
-<section class="band"><div class="wrap support-cta"><div><h2 class="h-sec">${t.supportH}</h2><p>${t.supportP}</p></div><a class="btn btn--sun" href="${href(p.support)}">${t.supportBtn}</a></div></section>`,
+${homeVids.length ? `<section class="band" data-rail><div class="wrap"><div class="sec-head reveal"><div><h2 class="h-sec">${t.vidsH}</h2></div><div class="railnav"><button class="iconbtn" type="button" data-rail-btn="prev" aria-label="${t.prev}">‹</button><button class="iconbtn" type="button" data-rail-btn="next" aria-label="${t.next}">›</button><a class="more" href="${href(P.videos)}" style="margin-left:10px">${t.seeAll}</a></div></div><div class="rail">${homeVids.map((v) => yt(v)).join('')}</div></div></section>` : ''}
+<section class="band band--tight"><div class="wrap"><div class="quizcta reveal"><span class="quizcta__ico">?</span><div><b>${esc(t.quizCta[0])}</b><p>${esc(t.quizCta[1])}</p></div><a class="btn btn--hot" href="${href(P.quiz)}">${esc(t.quizCta[2])}</a></div></div></section>
+${news.length ? `<section class="band"><div class="wrap"><div class="sec-head reveal"><div><h2 class="h-sec">${t.newsH}</h2></div><a class="more" href="${href(P.chapter('novinky'))}">${t.seeAll}</a></div><div class="glist">${news.slice(0, 6).map(gcard).join('')}</div></div></section>` : ''}
+${ITEMS('faq').length ? `<section class="band band--tint"><div class="wrap narrow"><div class="sec-head reveal"><div><h2 class="h-sec">${t.faqH}</h2></div><a class="more" href="${href(P.faq)}">${t.seeAll}</a></div><div class="faq">${ITEMS('faq').slice(0, 6).map((f) => `<details><summary>${esc(tx(f.q))}</summary><div>${esc(tx(f.a))}</div></details>`).join('')}</div></div></section>` : ''}
+<section class="band"><div class="wrap"><div class="support-cta reveal"><div><h2 class="h-sec">${t.supportH}</h2><p>${t.supportP}</p></div><a class="btn btn--hot" href="${href(P.support)}">${t.supportBtn}</a></div></div></section>`,
   });
 
-  page(p.guides, { title: t.allGuidesH, description: t.allGuidesLead(articles.length, chapterIds.length), alt: altFor((q) => q.guides),
-    body: `<section class="band"><div class="wrap"><h1 class="h-page">${t.allGuidesH}</h1><p class="sec-lead">${t.allGuidesLead(articles.length, chapterIds.length)}</p><div class="exits">${chapterIds.map(exitSign).join('')}</div></div></section>` });
+  // ================= NÁVODY =================
+  const kinds = [...new Set(GUIDES.map((a) => a.kind || 'guide'))];
+  page(P.guides, {
+    title: t.allGuides, desc: t.chaptersLead, alt: altOf((l) => OTHER(l).guides),
+    body: `${pageHead(t.allGuides, `${t.count(GUIDES.length)} · ${t.chaptersLead}`, [[null, t.guides]])}
+<section class="band band--tight"><div class="wrap"><div class="cards">${CHAPTERS.map((id) => `<a class="pc pal-${CH_PAL[id]}" href="${href(P.chapter(id))}">${motif(id)}<span class="pc__stamp">${t.count(GUIDES.filter((a) => a.chapter === id).length)}</span><span><span class="pc__name" style="display:block">${esc(C[id][0])}</span><span class="pc__blurb">${esc(C[id][1])}</span></span></a>`).join('')}</div></div></section>
+<section class="band"><div class="wrap" data-filterable>${filterBar({ sp: true, extra: `<select class="finput" data-f="chapter" aria-label="${t.filter}"><option value="">${t.all}</option>${CHAPTERS.map((id) => `<option value="${id}">${esc(C[id][0])}</option>`).join('')}</select><select class="finput" data-f="kind" aria-label="${t.filter}"><option value="">${t.all}</option>${kinds.map((k) => `<option value="${k}">${esc(t.kinds[k] || k)}</option>`).join('')}</select>` })}<div class="glist">${GUIDES.map(gcard).join('')}</div></div></section>`,
+  });
+  for (const id of CHAPTERS) {
+    let list = GUIDES.filter((a) => a.chapter === id);
+    if (id === 'pribeh') list = list.sort((a, b) => (a._order || 0) - (b._order || 0));
+    if (id === 'novinky') list = list.sort((a, b) => (b.updated || '').localeCompare(a.updated || ''));
+    page(P.chapter(id), {
+      title: `${C[id][0]} – GTA 6`, desc: `${C[id][1]} ${t.count(list.length)}.`, alt: altOf((l) => OTHER(l).chapter(id)), ld: ldCrumbs([[P.guides, t.guides], [P.chapter(id), C[id][0]]]),
+      body: `${pageHead(C[id][0], C[id][1], [[P.guides, t.guides], [null, C[id][0]]])}
+<section class="band band--tight"><div class="wrap" data-filterable>${filterBar({ sp: list.some((a) => a.spoiler), extra: [...new Set(list.map((a) => a.kind || 'guide'))].length > 1 ? [...new Set(list.map((a) => a.kind || 'guide'))].map((k) => `<button class="chip" type="button" data-f-chip="kind" data-v="${k}">${esc(t.kinds[k] || k)}</button>`).join('') : '' })}
+${id === 'pribeh' ? `<p><a class="btn btn--ghost btn--sm" href="${href(P.missions)}">${esc(t.dbNames.missions)} – ${esc(t.dbDesc.missions)}</a></p>` : ''}
+${list.length ? `<div class="glist">${list.map(gcard).join('')}</div>` : `<p class="empty">${t.noResults}</p>`}</div></section>`,
+    });
+  }
+  for (const a of GUIDES) {
+    const chList = GUIDES.filter((x) => x.chapter === a.chapter).sort((x, y) => (x._order || 0) - (y._order || 0));
+    const idx = chList.indexOf(a); const prev = chList[idx - 1], next = chList[idx + 1];
+    const relIds = (a.related || []).map((r) => GUIDES.find((x) => x.id === r)).filter(Boolean);
+    const tagScore = (x) => (x.tags || []).filter((tg) => (a.tags || []).includes(tg)).length;
+    const related = uniq([...relIds, ...GUIDES.filter((x) => x !== a && x.chapter === a.chapter).sort((x, y) => tagScore(y) - tagScore(x))], (x) => x.id).filter((x) => x !== a).slice(0, 5);
+    const heads = a.body.filter((b) => b.type === 'h');
+    const bodyTxt = a.body.map((b) => tx(b.text) + ' ' + (b.items || []).map(tx).join(' ')).join(' ');
+    const mins = Math.max(1, Math.round(words(bodyTxt) / 220));
+    const mid = Object.keys(WALK).find((k) => WALK[k] === a); const mission = mid ? ITEMS('missions').find((m) => m.id === mid) : null;
+    const shareU = encodeURIComponent(abs(P.guide(a))), shareT = encodeURIComponent(tx(a.title));
+    page(P.guide(a), {
+      title: tx(a.title), desc: tx(a.summary), progress: true, ogType: 'article', alt: altOf((l) => OTHER(l).guide(a)),
+      ld: [{ '@context': 'https://schema.org', '@type': a.kind === 'howto' ? 'HowTo' : 'Article', ...(a.kind === 'howto' ? { name: tx(a.title), step: a.body.filter((b) => b.type === 'steps').flatMap((b) => b.items.map((i, k) => ({ '@type': 'HowToStep', position: k + 1, text: tx(i) }))) } : { headline: tx(a.title) }), description: tx(a.summary), inLanguage: lang, dateModified: a.updated || site.updated, author: { '@type': 'Organization', name: site.name }, publisher: { '@type': 'Organization', name: site.name }, mainEntityOfPage: abs(P.guide(a)), about: { '@type': 'VideoGame', name: 'Grand Theft Auto VI' } }, ldCrumbs([[P.chapter(a.chapter), C[a.chapter][0]], [P.guide(a), tx(a.title)]])],
+      body: `<article><section class="page-head"><div class="wrap art__head">${crumbs([[P.guides, t.guides], [P.chapter(a.chapter), C[a.chapter][0]]])}
+<h1 class="h-art">${esc(tx(a.title))}</h1><p class="art__lead">${esc(tx(a.summary))}</p>
+<p class="art__meta">${badge(a.status)}<span class="badge b-kind">${esc(t.kinds[a.kind] || t.kinds.guide)}</span>${a.spoiler ? `<span class="badge b-spoil">${t.hasSpoilers}</span>` : ''}${a.difficulty ? `<span class="badge b-kind">${esc(t.difficulty[a.difficulty] || a.difficulty)}</span>` : ''}${mission ? `<span>${t.cols.chapter} ${mission.chapter}${mission.protagonist ? ' · ' + esc(mission.protagonist) : ''}</span>` : ''}<span>${t.readTime(mins)}</span><span>${t.updated(fmtDate(a.updated || site.updated))}</span></p></div></section>
+<section class="band band--tight"><div class="wrap art"><div>
+<div class="prose${a.spoiler ? ' spoiler-wrap' : ''}"${a.spoiler ? ` data-sp-ch="${spCh(a)}"` : ''}>${a.spoiler ? spGate(spCh(a)) : ''}${a.body.map(block).join('\n')}</div>
+${mission ? `<p style="margin-top:28px"><label class="switch" style="font-size:16px"><input type="checkbox" class="check" data-trk="missions:${esc(mission.id)}"> ${t.done}</label></p>` : ''}
+${prev || next ? `<nav class="prevnext">${prev ? `<a href="${href(P.guide(prev))}"><small>← ${t.prev}</small><b>${esc(tx(prev.title))}</b></a>` : '<span></span>'}${next ? `<a href="${href(P.guide(next))}"><small>${t.next} →</small><b>${esc(tx(next.title))}</b></a>` : ''}</nav>` : ''}
+</div><aside class="side">
+${heads.length >= 2 ? `<section class="box"><h2>${t.onThisPage}</h2><ul class="toc">${heads.map((h) => `<li><a href="#${hid(tx(h.text))}">${esc(tx(h.text))}</a></li>`).join('')}</ul></section>` : ''}
+<section class="box"><h2>${t.share}</h2><div class="share"><a href="https://twitter.com/intent/tweet?url=${shareU}&amp;text=${shareT}" target="_blank" rel="noopener" aria-label="X">${ICONS.x}</a><a href="https://www.facebook.com/sharer/sharer.php?u=${shareU}" target="_blank" rel="noopener" aria-label="Facebook">${ICONS.fb}</a><a href="https://www.reddit.com/submit?url=${shareU}&amp;title=${shareT}" target="_blank" rel="noopener" aria-label="Reddit">${ICONS.rd}</a><a href="https://wa.me/?text=${shareT}%20${shareU}" target="_blank" rel="noopener" aria-label="WhatsApp">${ICONS.wa}</a><a href="https://bsky.app/intent/compose?text=${shareT}%20${shareU}" target="_blank" rel="noopener" aria-label="Bluesky">${ICONS.bsky}</a><a href="mailto:?subject=${shareT}&amp;body=${shareU}" aria-label="E-mail">${ICONS.mail}</a><button type="button" data-copy aria-label="${t.copyLink}">${ICONS.link}</button></div></section>
+${srcList(a.sources)}
+${related.length ? `<section class="box"><h2>${t.related}</h2><ul class="srcs">${related.map((r) => `<li><a href="${href(P.guide(r))}">${esc(tx(r.title))}</a></li>`).join('')}</ul></section>` : ''}
+<p style="font-size:13px;color:var(--ink-3);margin:0">${esc(t.sourcesNote)}</p>
+</aside></div></section></article>`,
+    });
+    addS({ y: 'guide', t: tx(a.title), s: tx(a.summary), c: C[a.chapter][0], k: (a.tags || []).join(' '), x: bodyTxt.slice(0, 5000), u: P.guide(a), sp: spCh(a), w: a.kind === 'walkthrough' ? 0.9 : 1 });
+  }
 
-  for (const id of chapterIds) {
-    const list = byChapter[id];
-    page(p.chapter(id), {
-      title: `${chName(id)} – GTA VI`, description: `${CH[lang][id][1]} ${t.count(list.length)}.`, alt: altFor((q) => q.chapter(id)),
-      ld: { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: t.home, item: abs(p.home) }, { '@type': 'ListItem', position: 2, name: chName(id), item: abs(p.chapter(id)) }] },
-      body: `<section class="band"><div class="wrap">
-<nav class="crumbs" aria-label="Breadcrumb"><a href="${href(p.home)}">${t.home}</a><span aria-hidden="true">/</span><a href="${href(p.guides)}">${t.guides}</a></nav>
-<h1 class="h-page">${esc(chName(id))}</h1><p class="sec-lead">${esc(CH[lang][id][1])}</p>
-${list.length ? `<div class="guides">${list.map(card).join('')}</div>` : `<p class="empty">${t.emptyCh}</p>`}
+  // ================= MISE =================
+  const mByCh = {}; for (const m of missionOrder) (mByCh[m.chapter] ||= []).push(m);
+  page(P.missions, {
+    title: t.dbNames.missions, desc: t.dbDesc.missions, alt: altSeg('missions'), ld: ldCrumbs([[P.missions, t.dbNames.missions]]),
+    body: `${pageHead(t.dbNames.missions, t.dbDesc.missions, [[null, t.dbNames.missions]])}
+<section class="band band--tight"><div class="wrap" data-filterable>
+<div class="trk" data-trk-group="missions"><div class="ring"><span>0%</span></div><div class="trk__txt"><b data-trk-txt></b><small>${t.trackerNote}</small></div><button class="btn btn--ghost btn--sm" type="button" data-trk-reset="missions">${t.resetP}</button></div>
+${filterBar({ sp: true, extra: `<select class="finput" data-f="type" aria-label="${t.filter}"><option value="">${t.all}</option>${[...new Set(ITEMS('missions').map((m) => m.type))].map((k) => `<option value="${k}">${esc(k)}</option>`).join('')}</select>` })}
+${Object.entries(mByCh).map(([ch, ms]) => `<div class="chgroup"><h2>${t.cols.chapter} ${ch}</h2><span class="badge b-kind">${t.items(ms.length)}</span></div><div class="tblwrap"><table><thead><tr><th></th><th class="num">#</th><th>${t.cols.name}</th><th>${t.cols.protagonist}</th><th>${t.cols.giver}</th><th>${t.cols.category}</th></tr></thead><tbody>${ms.map((m) => { const w = WALK[m.id]; return `<tr id="${esc(m.id)}" data-row data-type="${esc(m.type)}"${m.spoiler ? ` data-sp="${m.chapter || 6}"` : ''} data-text="${esc(norm(m.name + ' ' + (m.giver || '')))}"><td><input type="checkbox" class="check" data-trk="missions:${esc(m.id)}" aria-label="${t.done}: ${esc(m.name)}"></td><td class="num">${m.order}</td><td><span class="name">${w ? `<a href="${href(P.guide(w))}">${esc(m.name)}</a>` : esc(m.name)}</span>${m.missable ? ` <span class="badge b-spoil">${t.missable}</span>` : ''}${w ? ` <span class="badge b-ok">${t.walkthrough}</span>` : ''}${m.tip ? `<br><small style="color:var(--ink-3)">${esc(tx(m.tip))}</small>` : ''}</td><td>${esc(m.protagonist || '–')}</td><td>${esc(m.giver || '–')}</td><td><span class="badge b-kind">${esc(m.type)}</span></td></tr>`; }).join('')}</tbody></table></div>`).join('')}
+</div></section>`,
+  });
+  for (const m of ITEMS('missions')) { const w = WALK[m.id]; addS({ y: 'mission', t: m.name, s: `${t.cols.chapter} ${m.chapter}${m.giver ? ' · ' + m.giver : ''}${m.protagonist ? ' · ' + m.protagonist : ''}`, c: t.dbNames.missions, k: m.type, u: w ? P.guide(w) : P.missions + '#' + m.id, sp: m.spoiler ? m.chapter || 6 : 0, w: 1.1 }); }
+
+  // ================= VOZIDLA =================
+  const CMPDATA = {};
+  const vclasses = [...new Set(ITEMS('vehicles').map((v) => v.class))].sort();
+  page(P.vehicles, {
+    title: t.dbNames.vehicles, desc: t.dbDesc.vehicles, alt: altSeg('vehicles'), ld: ldCrumbs([[P.vehicles, t.dbNames.vehicles]]),
+    body: `${pageHead(t.dbNames.vehicles, `${t.items(ITEMS('vehicles').length)} · ${t.dbDesc.vehicles}`, [[null, t.dbNames.vehicles]])}
+<section class="band band--tight"><div class="wrap" data-filterable>${filterBar({ extra: `<select class="finput" data-f="cls" aria-label="${t.cols.class}"><option value="">${t.cols.class}: ${t.all}</option>${vclasses.map((c) => `<option value="${esc(c)}">${esc(c)}</option>`).join('')}</select>` })}
+<div class="tblwrap"><table data-sortable><thead><tr><th data-sort="txt">${t.cols.name}</th><th data-sort="txt">${t.cols.class}</th><th data-sort="txt">${t.cols.manufacturer}</th><th data-sort="num">${t.stats.speed}</th><th data-sort="num">${t.stats.acceleration}</th><th data-sort="num">${t.stats.handling}</th><th></th></tr></thead><tbody>
+${ITEMS('vehicles').slice().sort((a, b) => (b.speed ?? -1) - (a.speed ?? -1)).map((v) => `<tr data-row data-cls="${esc(v.class)}" data-text="${esc(norm(v.name + ' ' + (v.manufacturer || '') + ' ' + v.class))}"><td><a href="${href(P.vehicle(v.id))}">${esc(v.name)}</a>${v.edition === 'ultimate' ? ` <span class="badge b-spoil">UE</span>` : ''}${v.unique ? ` <span class="badge b-ok">${t.unique}</span>` : ''}</td><td>${esc(v.class)}</td><td>${esc(v.manufacturer || '–')}</td>${statbar(v.speed)}${statbar(v.acceleration)}${statbar(v.handling)}<td><button class="cmpbtn" type="button" data-cmp="vehicle:${esc(v.id)}">${t.compareAdd}</button></td></tr>`).join('')}
+</tbody></table></div><p style="color:var(--ink-3);font-size:14px;margin-top:12px">${esc(t.statsSource)}</p></div></section>`,
+  });
+  for (const v of ITEMS('vehicles')) {
+    CMPDATA['vehicle:' + v.id] = { key: 'vehicle:' + v.id, name: v.name, sub: `${v.class} · ${v.manufacturer || ''}`, u: fu(P.vehicle(v.id)), stats: { speed: v.speed, acceleration: v.acceleration, handling: v.handling, braking: v.braking } };
+    const similar = ITEMS('vehicles').filter((x) => x !== v && x.class === v.class).sort((a, b) => Math.abs((a.speed ?? 0) - (v.speed ?? 0)) - Math.abs((b.speed ?? 0) - (v.speed ?? 0))).slice(0, 6);
+    const guides = GUIDES.filter((a) => (a.chapter === 'vozidla' || a.chapter === 'tajemstvi') && norm(JSON.stringify(a.body)).includes(norm(v.name))).slice(0, 5);
+    page(P.vehicle(v.id), {
+      title: `${v.name} – GTA 6`, desc: `${v.name} (${v.class}) ${tx(v.how).slice(0, 140)}`, alt: altSeg('vehicle', v.id), ld: ldCrumbs([[P.vehicles, t.dbNames.vehicles], [P.vehicle(v.id), v.name]]),
+      body: `${pageHead(v.name, `${v.class}${v.manufacturer ? ' · ' + v.manufacturer : ''}`, [[P.vehicles, t.dbNames.vehicles], [null, v.name]])}
+<section class="band band--tight"><div class="wrap ent"><div class="prose">
+<h2>${t.howGet}</h2><p>${esc(tx(v.how))}</p>${v.note ? `<aside class="note"><strong>${t.tip}</strong><p>${esc(tx(v.note))}</p></aside>` : ''}
+${guides.length ? `<h2>${t.related}</h2><ul>${guides.map((g) => `<li><a href="${href(P.guide(g))}">${esc(tx(g.title))}</a></li>`).join('')}</ul>` : ''}
+${similar.length ? `<h2>${t.similar}</h2><ul>${similar.map((s) => `<li><a href="${href(P.vehicle(s.id))}">${esc(s.name)}</a>${s.speed != null ? ` <span class="mono">${t.stats.speed} ${s.speed}</span>` : ''}</li>`).join('')}</ul>` : ''}
+</div><aside class="side"><div class="ent__card">${['speed', 'acceleration', 'handling', 'braking'].map((k) => `<div class="statrow"><span>${t.stats[k]}</span><i style="--v:${v[k] == null ? 0 : v[k] * 10}%"></i><b>${v[k] ?? '–'}</b></div>`).join('')}
+<dl class="kv" style="margin-top:16px"><dt>${t.cols.class}</dt><dd>${esc(v.class)}</dd>${v.manufacturer ? `<dt>${t.cols.manufacturer}</dt><dd>${esc(v.manufacturer)}</dd>` : ''}${v.seats ? `<dt>${t.cols.seats}</dt><dd>${v.seats}</dd>` : ''}${v.edition ? `<dt>${t.kv.edition}</dt><dd>${t.ultimate}</dd>` : ''}<dt>${t.kv.status}</dt><dd>${badge(v.status)}</dd></dl>
+<p style="margin:16px 0 0"><button class="cmpbtn" type="button" data-cmp="vehicle:${esc(v.id)}">${t.compareAdd}</button></p></div>${srcList(v.sources)}</aside></div></section>`,
+    });
+    addS({ y: 'vehicle', t: v.name, s: tx(v.how).slice(0, 160), c: v.class, k: (v.manufacturer || '') + ' ' + v.class, u: P.vehicle(v.id), w: 1.05 });
+  }
+
+  // ================= ZBRANĚ =================
+  const wcats = [...new Set(ITEMS('weapons').map((w) => w.category))];
+  page(P.weapons, {
+    title: t.dbNames.weapons, desc: t.dbDesc.weapons, alt: altSeg('weapons'), ld: ldCrumbs([[P.weapons, t.dbNames.weapons]]),
+    body: `${pageHead(t.dbNames.weapons, `${t.items(ITEMS('weapons').length)} · ${t.dbDesc.weapons}`, [[null, t.dbNames.weapons]])}
+<section class="band band--tight"><div class="wrap" data-filterable>${filterBar({ extra: wcats.map((c) => `<button class="chip" type="button" data-f-chip="cat" data-v="${esc(c)}">${esc(c)}</button>`).join('') })}
+<div class="tblwrap"><table data-sortable><thead><tr><th data-sort="txt">${t.cols.name}</th><th data-sort="txt">${t.cols.category}</th><th data-sort="num">${t.stats.damage}</th><th data-sort="num">${t.stats.accuracy}</th><th data-sort="num">${t.stats.range}</th><th data-sort="num" class="num">${t.cols.magazine}</th><th data-sort="num" class="num">${t.cols.price}</th><th></th></tr></thead><tbody>
+${ITEMS('weapons').map((w) => `<tr data-row data-cat="${esc(w.category)}" data-text="${esc(norm(w.name + ' ' + w.category))}"><td><a href="${href(P.weapon(w.id))}">${esc(w.name)}</a></td><td>${esc(w.category)}</td>${statbar(w.damage)}${statbar(w.accuracy)}${statbar(w.range)}<td class="num" data-v="${w.magazine ?? -1}">${w.magazine ?? '–'}</td><td class="num" data-v="${w.price ?? -1}">${w.price != null ? '$' + w.price.toLocaleString('en-US') : '–'}</td><td><button class="cmpbtn" type="button" data-cmp="weapon:${esc(w.id)}">${t.compareAdd}</button></td></tr>`).join('')}
+</tbody></table></div><p style="color:var(--ink-3);font-size:14px;margin-top:12px">${esc(t.statsSource)}</p></div></section>`,
+  });
+  for (const w of ITEMS('weapons')) {
+    CMPDATA['weapon:' + w.id] = { key: 'weapon:' + w.id, name: w.name, sub: w.category, u: fu(P.weapon(w.id)), stats: { damage: w.damage, accuracy: w.accuracy, range: w.range, fireRate: w.fireRate } };
+    const similar = ITEMS('weapons').filter((x) => x !== w && x.category === w.category).slice(0, 6);
+    page(P.weapon(w.id), {
+      title: `${w.name} – GTA 6`, desc: `${w.name} (${w.category}). ${tx(w.where).slice(0, 140)}`, alt: altSeg('weapon', w.id), ld: ldCrumbs([[P.weapons, t.dbNames.weapons], [P.weapon(w.id), w.name]]),
+      body: `${pageHead(w.name, `${w.category}${w.slot ? ' · ' + tx(w.slot) : ''}`, [[P.weapons, t.dbNames.weapons], [null, w.name]])}
+<section class="band band--tight"><div class="wrap ent"><div class="prose"><h2>${t.where}</h2><p>${esc(tx(w.where))}</p>${w.note ? `<aside class="note"><strong>${t.tip}</strong><p>${esc(tx(w.note))}</p></aside>` : ''}
+${similar.length ? `<h2>${t.similar}</h2><ul>${similar.map((s) => `<li><a href="${href(P.weapon(s.id))}">${esc(s.name)}</a></li>`).join('')}</ul>` : ''}</div>
+<aside class="side"><div class="ent__card">${['damage', 'accuracy', 'range', 'fireRate'].map((k) => `<div class="statrow"><span>${t.stats[k]}</span><i style="--v:${w[k] == null ? 0 : w[k] * 10}%"></i><b>${w[k] ?? '–'}</b></div>`).join('')}<dl class="kv" style="margin-top:16px"><dt>${t.cols.category}</dt><dd>${esc(w.category)}</dd>${w.magazine ? `<dt>${t.cols.magazine}</dt><dd>${w.magazine}</dd>` : ''}${w.price != null ? `<dt>${t.cols.price}</dt><dd>$${w.price.toLocaleString('en-US')}</dd>` : ''}<dt>${t.kv.status}</dt><dd>${badge(w.status)}</dd></dl><p style="margin:16px 0 0"><button class="cmpbtn" type="button" data-cmp="weapon:${esc(w.id)}">${t.compareAdd}</button></p></div>${srcList(w.sources)}</aside></div></section>`,
+    });
+    addS({ y: 'weapon', t: w.name, s: tx(w.where).slice(0, 160), c: w.category, k: w.category, u: P.weapon(w.id), w: 1.05 });
+  }
+
+  // ================= POSTAVY, FRAKCE =================
+  const initials = (n) => n.split(/\s+/).map((x) => x[0]).join('').slice(0, 2).toUpperCase();
+  page(P.characters, {
+    title: t.dbNames.characters, desc: t.dbDesc.characters, alt: altSeg('characters'), ld: ldCrumbs([[P.characters, t.dbNames.characters]]),
+    body: `${pageHead(t.dbNames.characters, `${t.items(ITEMS('characters').length)} · ${t.dbDesc.characters}`, [[null, t.dbNames.characters]], `<p class="head-links"><a class="chip" href="${href(P.cast)}">${TOOL_ICO.cast}${esc(t.dbNames.cast)}</a><a class="chip" href="${href(P.persona)}">${TOOL_ICO.persona}${esc(t.dbNames.persona)}</a></p>`)}
+<section class="band band--tight"><div class="wrap" data-filterable>${filterBar({ sp: true })}<div class="ppl">${ITEMS('characters').map((c) => `<a class="person" href="${href(P.character(c.id))}" data-row${c.spoiler ? ' data-sp="6"' : ''} data-text="${esc(norm(c.name + ' ' + tx(c.role)))}"><span class="avatar">${esc(initials(c.name))}</span><span><b class="name">${esc(c.name)}</b><small>${esc(tx(c.role))}</small><p>${esc(tx(c.bio).slice(0, 120))}${tx(c.bio).length > 120 ? '…' : ''}</p></span></a>`).join('')}</div></div></section>`,
+  });
+  for (const c of ITEMS('characters')) {
+    const given = ITEMS('missions').filter((m) => m.giver && norm(m.giver).includes(norm(c.name.split(' ')[0])));
+    const reg = ITEMS('regions').find((r) => r.id === c.region || norm(r.name) === norm(c.region || ''));
+    page(P.character(c.id), {
+      title: `${c.name} – GTA 6`, desc: `${c.name}: ${tx(c.role)}. ${tx(c.bio).slice(0, 120)}`, alt: altSeg('character', c.id), ld: [ldCrumbs([[P.characters, t.dbNames.characters], [P.character(c.id), c.name]]), { '@context': 'https://schema.org', '@type': 'Person', name: c.name, description: tx(c.role) }],
+      body: `${pageHead(c.name, tx(c.role), [[P.characters, t.dbNames.characters], [null, c.name]])}
+<section class="band band--tight"><div class="wrap ent"><div class="prose${c.spoiler ? ' spoiler-wrap' : ''}"${c.spoiler ? ' data-sp-ch="6"' : ''}>${c.spoiler ? spGate(6) : ''}<p>${esc(tx(c.bio))}</p>
+${given.length ? `<h2>${t.dbNames.missions}</h2><ul>${given.map((m) => `<li>${WALK[m.id] ? `<a href="${href(P.guide(WALK[m.id]))}">${esc(m.name)}</a>` : esc(m.name)} <small>(${t.cols.chapter} ${m.chapter})</small></li>`).join('')}</ul>` : ''}</div>
+<aside class="side"><div class="ent__card"><span class="avatar" style="width:72px;height:72px;font-size:30px">${esc(initials(c.name))}</span><dl class="kv" style="margin-top:16px">${reg ? `<dt>${t.kv.region}</dt><dd><a href="${href(P.region(reg.id))}">${esc(reg.name)}</a></dd>` : c.region ? `<dt>${t.kv.region}</dt><dd>${esc(c.region)}</dd>` : ''}${c.voice ? `<dt>${t.kv.voice}</dt><dd>${esc(c.voice)}</dd>` : ''}<dt>${t.kv.status}</dt><dd>${badge(c.status)}</dd></dl></div>${srcList(c.sources)}</aside></div></section>`,
+    });
+    addS({ y: 'character', t: c.name, s: tx(c.role) + ' – ' + tx(c.bio).slice(0, 120), c: t.dbNames.characters, u: P.character(c.id), sp: c.spoiler ? 6 : 0, w: 1.1 });
+  }
+  page(P.factions, {
+    title: t.dbNames.factions, desc: t.dbDesc.factions, alt: altSeg('factions'),
+    body: `${pageHead(t.dbNames.factions, t.dbDesc.factions, [[null, t.dbNames.factions]])}
+<section class="band band--tight"><div class="wrap" data-filterable>${filterBar({ sp: true, extra: ['gang', 'law', 'business', 'other'].map((k) => `<button class="chip" type="button" data-f-chip="ftype" data-v="${k}">${k}</button>`).join('') })}<div class="ppl">${ITEMS('factions').map((f) => `<div class="person" id="${esc(f.id)}" data-row data-ftype="${esc(f.type)}"${f.spoiler ? ' data-sp="6"' : ''} data-text="${esc(norm(f.name + ' ' + tx(f.area)))}"><span class="avatar" style="background:${f.type === 'law' ? 'linear-gradient(135deg,#6EA8FF,#5B4BD6)' : ''}">${esc(initials(f.name))}</span><span><b class="name">${esc(f.name)}</b><small>${esc(f.type)} · ${esc(tx(f.area))}</small><p>${esc(tx(f.desc))}</p></span></div>`).join('')}</div></div></section>`,
+  });
+
+  // ================= MAPA + REGIONY + MÍSTA =================
+  const counties = ITEMS('regions').filter((r) => r.type === 'county' || (!r.parent && r.type === 'island'));
+  const regPanel = (r) => { const kids = ITEMS('regions').filter((x) => x.parent === r.id); const pl = ITEMS('places').filter((p) => p.region === r.id || kids.some((k) => k.id === p.region)); return `<div class="box"><h3 style="font-size:22px;color:var(--ink);font-weight:850">${esc(r.name)}</h3><p style="color:var(--ink-2);font-size:15px">${esc(tx(r.desc))}</p>${kids.length ? `<p style="font-size:14px">${kids.map((k) => `<a class="chip" href="${href(P.region(k.id))}" style="margin:0 4px 6px 0">${esc(k.name)}</a>`).join('')}</p>` : ''}${pl.length ? `<p style="font-size:14px;color:var(--ink-3)">${pl.slice(0, 8).map((p) => esc(p.name)).join(' · ')}</p>` : ''}<a class="btn btn--light btn--sm" href="${href(P.region(r.id))}">${esc(r.name)} →</a></div>`; };
+  const REG = Object.fromEntries(counties.map((r) => [r.id, regPanel(r)]));
+  page(P.map, {
+    title: t.dbNames.map, desc: t.dbDesc.map, alt: altSeg('map'), ld: ldCrumbs([[P.map, t.dbNames.map]]),
+    scripts: `<script>window.REGIONS=${json(REG)};</script>`,
+    body: `${pageHead(t.dbNames.map, t.dbDesc.map, [[null, t.dbNames.map]])}
+<section class="band band--tight"><div class="wrap mapgrid"><div data-map>${leonidaMap(counties)}<p style="color:var(--ink-3);font-size:13px;margin-top:8px">${esc(t.mapNote)}</p></div><div data-map-panel>${counties[0] ? regPanel(counties.find((c) => c.id === 'vice-dale-county') || counties[0]) : ''}</div></div></section>
+<section class="band band--tight"><div class="wrap"><div class="cards">${counties.map((r) => `<a class="pc pal-${esc(r.palette || 'pink')}" href="${href(P.region(r.id))}">${motif('mapa')}<span class="pc__stamp">${esc(r.type)}</span><span><span class="pc__name" style="display:block">${esc(r.name)}</span><span class="pc__blurb">${esc(tx(r.desc).slice(0, 110))}…</span></span></a>`).join('')}</div></div></section>
+<section class="band"><div class="wrap" data-filterable><h2 class="h-sec">${esc(t.searchUi.types.place)}</h2>${filterBar({ extra: [...new Set(ITEMS('places').map((p) => p.kind))].map((k) => `<button class="chip" type="button" data-f-chip="kind" data-v="${esc(k)}">${esc(k)}</button>`).join('') })}
+<div class="tblwrap"><table data-sortable><thead><tr><th data-sort="txt">${t.cols.name}</th><th data-sort="txt">Region</th><th data-sort="txt">${t.cols.category}</th><th>${t.cols.effect === 'Effect' ? 'Info' : 'Info'}</th></tr></thead><tbody>${ITEMS('places').map((p) => { const r = ITEMS('regions').find((x) => x.id === p.region); return `<tr id="${esc(p.id)}" data-row data-kind="${esc(p.kind)}" data-text="${esc(norm(p.name + ' ' + (r ? r.name : '')))}"><td><b>${esc(p.name)}</b></td><td>${r ? `<a href="${href(P.region(r.id))}">${esc(r.name)}</a>` : '–'}</td><td><span class="badge b-kind">${esc(p.kind)}</span></td><td style="min-width:260px;color:var(--ink-2)">${esc(tx(p.desc))}</td></tr>`; }).join('')}</tbody></table></div></div></section>`,
+  });
+  for (const r of ITEMS('regions')) {
+    const parent = ITEMS('regions').find((x) => x.id === r.parent); const kids = ITEMS('regions').filter((x) => x.parent === r.id);
+    const pl = ITEMS('places').filter((p) => p.region === r.id || kids.some((k) => k.id === p.region));
+    const chars = ITEMS('characters').filter((c) => c.region && (c.region === r.id || norm(c.region).includes(norm(r.name))));
+    page(P.region(r.id), {
+      title: `${r.name} – GTA 6 map`, desc: tx(r.desc).slice(0, 155), alt: altSeg('region', r.id), ld: ldCrumbs([[P.map, t.dbNames.map], [P.region(r.id), r.name]]),
+      body: `${pageHead(r.name, `${r.type}${parent ? ' · ' + parent.name : ''}`, [[P.map, t.dbNames.map], ...(parent ? [[P.region(parent.id), parent.name]] : []), [null, r.name]])}
+<section class="band band--tight"><div class="wrap ent"><div class="prose"><p>${esc(tx(r.desc))}</p>${(r.highlights || []).length ? `<h2>Highlights</h2><ul>${r.highlights.map((h) => `<li>${esc(tx(h))}</li>`).join('')}</ul>` : ''}
+${pl.length ? `<h2>${esc(t.searchUi.types.place)}</h2><ul>${pl.map((p) => `<li><b>${esc(p.name)}</b> – ${esc(tx(p.desc))}</li>`).join('')}</ul>` : ''}
+${chars.length ? `<h2>${t.dbNames.characters}</h2><ul>${chars.map((c) => `<li><a href="${href(P.character(c.id))}">${esc(c.name)}</a></li>`).join('')}</ul>` : ''}</div>
+<aside class="side"><div class="ent__card"><dl class="kv"><dt>${t.kv.type}</dt><dd>${esc(r.type)}</dd>${parent ? `<dt>${t.kv.region}</dt><dd><a href="${href(P.region(parent.id))}">${esc(parent.name)}</a></dd>` : ''}<dt>${t.kv.status}</dt><dd>${badge(r.status)}</dd></dl>${kids.length ? `<p style="margin:14px 0 0">${kids.map((k) => `<a class="chip" href="${href(P.region(k.id))}" style="margin:0 6px 6px 0">${esc(k.name)}</a>`).join('')}</p>` : ''}<p style="margin:14px 0 0"><a class="btn btn--ghost btn--sm" href="${href(P.map + (counties.includes(r) ? '#' + r.id : ''))}">${esc(t.dbNames.map)}</a></p></div>${srcList(r.sources)}</aside></div></section>`,
+    });
+    addS({ y: 'place', t: r.name, s: tx(r.desc).slice(0, 160), c: r.type, u: P.region(r.id), w: 1.05 });
+  }
+  for (const p of ITEMS('places')) addS({ y: 'place', t: p.name, s: tx(p.desc).slice(0, 160), c: p.kind, u: P.map + '#' + p.id });
+
+  // ================= ZVÍŘATA =================
+  page(P.wildlife, { title: t.dbNames.wildlife, desc: t.dbDesc.wildlife, alt: altSeg('wildlife'),
+    body: `${pageHead(t.dbNames.wildlife, t.dbDesc.wildlife, [[null, t.dbNames.wildlife]])}<section class="band band--tight"><div class="wrap" data-filterable><div class="trk" data-trk-group="wildlife"><div class="ring"><span>0%</span></div><div class="trk__txt"><b data-trk-txt></b><small>${esc(t.wildlifeTrk)} ${t.trackerNote}</small></div><button class="btn btn--ghost btn--sm" type="button" data-trk-reset="wildlife">${t.resetP}</button></div>${filterBar({})}<div class="ppl">${ITEMS('animals').map((a) => `<div class="person" id="${esc(a.id)}" data-row data-text="${esc(norm(a.name))}"><span class="avatar" style="background:linear-gradient(135deg,#7BD389,#1E8E6B)">${esc(initials(a.name))}</span><span><b>${esc(a.name)}</b><small>${esc(tx(a.habitat))}</small><p>${esc(tx(a.note))}</p></span><input type="checkbox" class="check person__chk" data-trk="wildlife:${esc(a.id)}" aria-label="${esc(t.seen)}: ${esc(a.name)}" title="${esc(t.seen)}"></div>`).join('')}</div></div></section>` });
+
+  // ================= TROFEJE =================
+  const tr = D.trophies; const sum = tr.summary || {};
+  page(P.trophies, {
+    title: t.dbNames.trophies, desc: t.dbDesc.trophies, alt: altSeg('trophies'), ld: ldCrumbs([[P.trophies, t.dbNames.trophies]]),
+    body: `${pageHead(t.dbNames.trophies, `${sum.total || ITEMS('trophies').length} · ${t.platinum} ${sum.platinum ?? ''} · ${t.gold} ${sum.gold ?? ''} · ${t.silver} ${sum.silver ?? ''} · ${t.bronze} ${sum.bronze ?? ''}${sum.estimatedHours ? ' · ' + tx(sum.estimatedHours) : ''}${sum.difficulty ? ' · ' + tx(sum.difficulty) : ''}`, [[null, t.dbNames.trophies]])}
+<section class="band band--tight"><div class="wrap" data-filterable>
+<div class="trk" data-trk-group="trophies"><div class="ring"><span>0%</span></div><div class="trk__txt"><b data-trk-txt></b><small>${t.trackerNote}</small></div><button class="btn btn--ghost btn--sm" type="button" data-trk-reset="trophies">${t.resetP}</button></div>
+${filterBar({ sp: true, extra: ['platinum', 'gold', 'silver', 'bronze'].map((g) => `<button class="chip" type="button" data-f-chip="grade" data-v="${g}"><i class="grade grade--${g}"></i>${t[g]}</button>`).join('') + `<button class="chip" type="button" data-f-chip="flag" data-v="missable">${t.missable}</button><button class="chip" type="button" data-f-chip="flag" data-v="hidden">${t.hidden}</button>` })}
+<div class="tblwrap"><table><thead><tr><th></th><th>${t.cols.name}</th><th>${t.cols.grade}</th><th>${t.tip}</th></tr></thead><tbody>${ITEMS('trophies').map((x) => `<tr id="${esc(x.id)}" data-row data-grade="${esc(x.grade)}" data-flag="${[x.missable ? 'missable' : '', x.hidden ? 'hidden' : '', x.story ? 'story' : ''].join(' ')}"${x.spoiler || x.hidden ? ' data-sp="6"' : ''} data-text="${esc(norm(x.name + ' ' + tx(x.desc)))}"><td><input type="checkbox" class="check" data-trk="trophies:${esc(x.id)}" aria-label="${t.done}: ${esc(x.name)}"></td><td><b class="name">${esc(x.name)}</b>${x.missable ? ` <span class="badge b-spoil">${t.missable}</span>` : ''}${x.hidden ? ` <span class="badge b-kind">${t.hidden}</span>` : ''}<br><small class="name" style="color:var(--ink-2)">${esc(tx(x.desc))}</small></td><td style="white-space:nowrap"><i class="grade grade--${esc(x.grade)}"></i>${t[x.grade] || x.grade}${x.gamerscore ? ` <span class="mono">${x.gamerscore}G</span>` : ''}</td><td class="name" style="min-width:240px;color:var(--ink-2);font-size:14.5px">${esc(tx(x.how))}</td></tr>`).join('')}</tbody></table></div></div></section>`,
+  });
+  for (const x of ITEMS('trophies')) addS({ y: 'trophy', t: x.name, s: tx(x.desc) + ' – ' + tx(x.how), c: t[x.grade] || x.grade, u: P.trophies + '#' + x.id, sp: x.spoiler || x.hidden ? 6 : 0, w: 1.05 });
+
+  // ================= SBĚRATELSKÉ PŘEDMĚTY =================
+  const collN = (c) => { const n = Number(c.count); return Number.isInteger(n) && n > 1 ? n : 0; };
+  const collCtl = (c) => (collN(c) ? `<span class="stepper" data-trk-n="collectibles:${esc(c.id)}" data-max="${collN(c)}"><button type="button" data-d="-1" aria-label="−1 ${esc(c.name)}">−</button><input type="number" min="0" max="${collN(c)}" value="0" inputmode="numeric" aria-label="${esc(c.name)}: ${t.found}"><span class="stepper__max">/${collN(c)}</span><button type="button" data-d="1" aria-label="+1 ${esc(c.name)}">+</button></span>` : `<input type="checkbox" class="check" data-trk="collectibles:${esc(c.id)}" aria-label="${t.done}: ${esc(c.name)}">`);
+  page(P.collectibles, { title: t.dbNames.collectibles, desc: t.dbDesc.collectibles, alt: altSeg('collectibles'),
+    body: `${pageHead(t.dbNames.collectibles, t.dbDesc.collectibles, [[null, t.dbNames.collectibles]])}
+<section class="band band--tight"><div class="wrap" data-filterable><div class="trk" data-trk-group="collectibles"><div class="ring"><span>0%</span></div><div class="trk__txt"><b data-trk-txt></b><small>${t.trackerNote}</small></div><button class="btn btn--ghost btn--sm" type="button" data-trk-reset="collectibles">${t.resetP}</button></div>${filterBar({})}
+<div class="tblwrap"><table><thead><tr><th></th><th>${t.cols.name}</th><th class="num">${t.cols.count}</th><th>${t.kv.reward}</th><th>${t.tip}</th></tr></thead><tbody>${ITEMS('collectibles').map((c) => `<tr id="${esc(c.id)}" data-row data-text="${esc(norm(c.name))}"><td>${collCtl(c)}</td><td><b class="name">${esc(c.name)}</b>${c.trophy ? `<br><a href="${href(P.trophies + '#' + c.trophy)}" style="font-size:13px">${esc((ITEMS('trophies').find((x) => x.id === c.trophy) || {}).name || c.trophy)}</a>` : ''}</td><td class="num">${c.count ?? '–'}</td><td style="min-width:200px;font-size:14.5px">${esc(tx(c.reward))}</td><td style="min-width:240px;font-size:14.5px;color:var(--ink-2)">${esc(tx(c.tips))}</td></tr>`).join('')}</tbody></table></div></div></section>` });
+  for (const c of ITEMS('collectibles')) addS({ y: 'page', t: c.name, s: tx(c.tips).slice(0, 160), c: t.dbNames.collectibles, u: P.collectibles + '#' + c.id });
+
+  // ================= CHEATY =================
+  page(P.cheats, { title: t.dbNames.cheats, desc: t.dbDesc.cheats, alt: altSeg('cheats'),
+    body: `${pageHead(t.dbNames.cheats, t.dbDesc.cheats, [[null, t.dbNames.cheats]])}
+<section class="band band--tight"><div class="wrap">${D.cheats.howTo ? `<aside class="note"><strong>${t.tip}</strong><p>${esc(tx(D.cheats.howTo))}</p></aside>` : ''}${D.cheats.warning ? `<aside class="note note--warn"><strong>${t.warn}</strong><p>${esc(tx(D.cheats.warning))}</p></aside>` : ''}
+<div class="tblwrap"><table><thead><tr><th>${t.cols.name}</th><th>${t.cols.effect}</th><th>PS5</th><th>Xbox</th></tr></thead><tbody>${ITEMS('cheats').map((c) => `<tr id="${esc(c.id)}"><td><b>${esc(c.name)}</b> ${badge(c.status)}</td><td style="min-width:220px">${esc(tx(c.effect))}</td><td class="mono" style="min-width:200px">${esc(c.ps || '–')}</td><td class="mono" style="min-width:200px">${esc(c.xbox || '–')}</td></tr>`).join('')}</tbody></table></div></div></section>` });
+  for (const c of ITEMS('cheats')) addS({ y: 'cheat', t: c.name, s: tx(c.effect), c: t.dbNames.cheats, k: 'cheat code', u: P.cheats + '#' + c.id });
+
+  // ================= RÁDIA =================
+  page(P.radio, { title: t.dbNames.radio, desc: t.dbDesc.radio, alt: altSeg('radio'),
+    body: `${pageHead(t.dbNames.radio, D.radio.soundtrack ? tx(D.radio.soundtrack).slice(0, 260) : t.dbDesc.radio, [[null, t.dbNames.radio]])}
+<section class="band band--tight"><div class="wrap"><div class="ppl">${ITEMS('radio').map((r) => `<div class="person" id="${esc(r.id)}" style="flex-direction:column"><span style="display:flex;gap:12px;align-items:center"><span class="avatar">${esc(initials(r.name))}</span><span><b>${esc(r.name)}</b><small>${esc(tx(r.genre))}${r.host ? ' · ' + esc(r.host) : ''}</small></span></span><p>${esc(tx(r.desc))}</p>${(r.tracks || []).length ? `<ul style="margin:6px 0 0;padding-left:1.1em;font-size:14px;color:var(--ink-2)">${r.tracks.slice(0, 6).map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}</div>`).join('')}</div>${D.radio.soundtrack ? `<div class="prose" style="margin-top:32px"><p>${esc(tx(D.radio.soundtrack))}</p></div>` : ''}</div></section>` });
+  for (const r of ITEMS('radio')) addS({ y: 'radio', t: r.name, s: tx(r.genre) + ' – ' + tx(r.desc).slice(0, 120), c: t.dbNames.radio, k: (r.tracks || []).join(' '), u: P.radio + '#' + r.id });
+
+  // ================= ČASOVÁ OSA, HRA, FAQ, SLOVNÍČEK =================
+  page(P.timeline, { title: t.dbNames.timeline, desc: t.dbDesc.timeline, alt: altSeg('timeline'),
+    body: `${pageHead(t.dbNames.timeline, t.dbDesc.timeline, [[null, t.dbNames.timeline]])}<section class="band band--tight"><div class="wrap narrow"><ol class="tl">${ITEMS('timeline').slice().sort((a, b) => b.date.localeCompare(a.date)).map((e) => `<li id="${esc(e.id)}"><time datetime="${esc(e.date)}">${esc(fmtDate(e.date))}</time><h3>${esc(tx(e.title))}</h3><p>${esc(tx(e.desc))}</p>${e.youtubeId && /^[A-Za-z0-9_-]{11}$/.test(e.youtubeId) ? yt({ youtubeId: e.youtubeId, title: tx(e.title), creator: 'Rockstar Games' }) : ''}</li>`).join('')}</ol></div></section>` });
+  const G = D.game;
+  page(P.game, { title: t.dbNames.game, desc: t.dbDesc.game, alt: altSeg('game'),
+    body: `${pageHead(t.dbNames.game, t.dbDesc.game, [[null, t.dbNames.game]])}<section class="band band--tight"><div class="wrap"><h2 class="h-sec">${t.facts}</h2><div class="facts">${(G.facts || []).map((f) => `<div class="fact"><small>${esc(tx(f.label))}</small><b>${esc(tx(f.value))}</b></div>`).join('')}</div>
+${(G.editions || []).length ? `<h2 class="h-sec" style="margin-top:48px">${t.editions}</h2><div class="tiers" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">${G.editions.map((e) => `<div class="tier"><h2>${esc(e.name)}</h2><p class="mono">${e.price?.usd != null ? '$' + e.price.usd : ''}${e.price?.eur != null ? ' · €' + e.price.eur : ''}${e.price?.gbp != null ? ' · £' + e.price.gbp : ''}</p><ul>${(e.contents?.[lang] || e.contents?.en || []).map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}</div>` : ''}
+${(G.ratings || []).length ? `<h2 class="h-sec" style="margin-top:48px">${t.ratings}</h2><div class="facts">${G.ratings.map((r) => `<a class="fact" href="${esc(r.url || '#')}" target="_blank" rel="noopener" style="text-decoration:none;color:var(--ink)"><small>${esc(r.source)}</small><b style="font-size:28px">${esc(r.score)}</b></a>`).join('')}</div>` : ''}</div></section>` });
+  const faqTopics = [...new Set(ITEMS('faq').map((f) => f.topic))];
+  page(P.faq, { title: t.dbNames.faq, desc: t.dbDesc.faq, alt: altSeg('faq'), ld: { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: ITEMS('faq').map((f) => ({ '@type': 'Question', name: tx(f.q), acceptedAnswer: { '@type': 'Answer', text: tx(f.a) } })) },
+    body: `${pageHead(t.dbNames.faq, t.dbDesc.faq, [[null, t.dbNames.faq]])}<section class="band band--tight"><div class="wrap narrow" data-filterable>${filterBar({ extra: faqTopics.map((k) => `<button class="chip" type="button" data-f-chip="topic" data-v="${esc(k)}">${esc(k)}</button>`).join('') })}<div class="faq">${ITEMS('faq').map((f) => `<details id="${esc(f.id)}" data-row data-topic="${esc(f.topic)}" data-text="${esc(norm(tx(f.q) + ' ' + tx(f.a)))}"><summary>${esc(tx(f.q))}</summary><div>${esc(tx(f.a))}</div></details>`).join('')}</div></div></section>` });
+  for (const f of ITEMS('faq')) addS({ y: 'faq', t: tx(f.q), s: tx(f.a), c: t.dbNames.faq, u: P.faq + '#' + f.id, w: 1.15 });
+  const gl = ITEMS('glossary').slice().sort((a, b) => a.term.localeCompare(b.term));
+  const letters = [...new Set(gl.map((g) => g.term[0].toUpperCase()))];
+  page(P.glossary, { title: t.dbNames.glossary, desc: t.dbDesc.glossary, alt: altSeg('glossary'), ld: { '@context': 'https://schema.org', '@type': 'DefinedTermSet', name: t.dbNames.glossary, hasDefinedTerm: gl.map((g) => ({ '@type': 'DefinedTerm', name: g.term, description: tx(g.def) })) },
+    body: `${pageHead(t.dbNames.glossary, t.dbDesc.glossary, [[null, t.dbNames.glossary]])}<section class="band band--tight"><div class="wrap narrow" data-filterable>${filterBar({})}<p>${letters.map((l) => `<a class="chip" href="#l-${l}" style="margin:0 4px 6px 0">${l}</a>`).join('')}</p><div class="faq">${letters.map((l) => `<h2 id="l-${l}" class="h-sec" style="margin-top:28px">${l}</h2>${gl.filter((g) => g.term[0].toUpperCase() === l).map((g) => `<div id="${esc(g.id)}" data-row data-text="${esc(norm(g.term + ' ' + tx(g.def)))}" style="padding:14px 0;border-bottom:1px solid var(--line)"><b style="font-size:17px">${esc(g.term)}</b><p style="margin:4px 0 0;color:var(--ink-2)">${esc(tx(g.def))}</p></div>`).join('')}`).join('')}</div></div></section>` });
+  for (const g of gl) addS({ y: 'term', t: g.term, s: tx(g.def), c: t.dbNames.glossary, u: P.glossary + '#' + g.id });
+
+  // ================= NÁSTROJE =================
+  page(P.compare, { title: t.dbNames.compare, desc: t.dbDesc.compare, alt: altSeg('compare'), scripts: `<script>window.CMPDATA=${json(CMPDATA)};</script>`,
+    body: `${pageHead(t.dbNames.compare, t.compareEmpty, [[null, t.dbNames.compare]], `<p><a class="btn btn--ghost btn--sm" href="${href(P.vehicles)}">${t.dbNames.vehicles}</a> <a class="btn btn--ghost btn--sm" href="${href(P.weapons)}">${t.dbNames.weapons}</a></p>`)}<section class="band band--tight"><div class="wrap" data-compare></div></section>` });
+  const sumBox = (k, total, u) => `<a class="trk" data-trk-summary="${k}" data-total="${total}" href="${href(u)}" style="text-decoration:none;color:var(--ink)"><div class="ring"><span>0%</span></div><div class="trk__txt"><b>${esc(t.dbNames[k])}</b><small data-trk-txt></small></div><span class="more">${t.seeAll}</span></a>`;
+  page(P.tracker, { title: t.dbNames.tracker, desc: t.dbDesc.tracker, alt: altSeg('tracker'), noindex: false,
+    body: `${pageHead(t.dbNames.tracker, t.trackerNote, [[null, t.dbNames.tracker]])}<section class="band band--tight"><div class="wrap narrow">${sumBox('missions', ITEMS('missions').length, P.missions)}${sumBox('trophies', ITEMS('trophies').length, P.trophies)}${sumBox('collectibles', ITEMS('collectibles').reduce((n, c) => n + (collN(c) || 1), 0), P.collectibles)}${sumBox('wildlife', ITEMS('animals').length, P.wildlife)}
+<p style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px"><button class="btn btn--ghost btn--sm" type="button" data-trk-export>${t.exportP}</button><button class="btn btn--ghost btn--sm" type="button" data-trk-import>${t.importP}</button><button class="btn btn--ghost btn--sm" type="button" data-trk-reset="">${t.resetP}</button></p></div></section>` });
+  // kvíz: otázky z ověřených dat
+  const ed = (G.editions || []).find((e) => /ultimate/i.test(e.name) && !/upgrade/i.test(e.name));
+  const Q = (q, o, a, e, u) => ({ q: tx(q), o: o.map(tx), a, e: tx(e), u });
+  const quiz = [
+    Q({ en: 'When did GTA 6 release?', cs: 'Kdy vyšlo GTA 6?' }, ['19 Nov 2026', '26 May 2026', '17 Sep 2025', '1 Dec 2026'], 0, { en: 'It launched worldwide on 19 November 2026 after two delays.', cs: 'Vyšlo celosvětově 19. listopadu 2026 po dvou odkladech.' }, P.timeline),
+    Q({ en: 'What is the fictional state called?', cs: 'Jak se jmenuje fiktivní stát?' }, ['Leonida', 'San Andreas', 'Liberty', 'Vice State'], 0, { en: 'Leonida is the game’s Florida stand-in.', cs: 'Leonida je herní obdoba Floridy.' }, P.map),
+    Q({ en: 'Who are the two protagonists?', cs: 'Kdo jsou dvě hlavní postavy?' }, ['Jason & Lucia', 'Jason & Mia', 'Lucia & Tomas', 'Niko & Lucia'], 0, { en: 'Jason Duval and Lucia Caminos.', cs: 'Jason Duval a Lucia Caminos.' }, P.characters),
+    Q({ en: 'How many wanted stars can you get?', cs: 'Kolik hvězd hledanosti můžeš mít?' }, ['6', '5', '4', '7'], 0, { en: 'Six – and at six there is no real escape.', cs: 'Šest – a při šesti není úniku.' }, P.chapter('policie')),
+    Q({ en: 'Which app scans places, cars and animals?', cs: 'Která aplikace skenuje místa, auta a zvířata?' }, ['WAiNK', 'BuckMe', 'RydeMe', 'Paradise Taxi'], 0, { en: 'WAiNK – also handy for checking a car’s tracker.', cs: 'WAiNK – hodí se i na kontrolu trackeru v autě.' }, P.chapter('tajemstvi')),
+    Q({ en: 'Which app handles your bank account?', cs: 'Která aplikace spravuje tvůj účet?' }, ['BuckMe', 'WAiNK', 'Lifeinvader', 'RydeMe'], 0, { en: 'BuckMe is the banking app.', cs: 'BuckMe je bankovní aplikace.' }, P.chapter('penize')),
+    Q({ en: 'Who buys stolen cars?', cs: 'Kdo vykupuje kradená auta?' }, ['Moses', 'Kenton', 'Bret', 'Pilot Pete'], 0, { en: 'Moses buys them – with a cooldown between sales.', cs: 'Moses – mezi prodeji je prodleva.' }, P.chapter('vozidla')),
+    Q({ en: 'What frame rate does GTA 6 target on consoles?', cs: 'Na kolik snímků za sekundu cílí GTA 6 na konzolích?' }, ['30 fps', '60 fps', '40 fps', '120 fps'], 0, { en: '30 fps on every console.', cs: '30 fps na všech konzolích.' }, P.chapter('technika')),
+    Q({ en: 'How many story chapters are there?', cs: 'Kolik má příběh kapitol?' }, ['5', '3', '7', '9'], 0, { en: 'Five chapters.', cs: 'Pět kapitol.' }, P.missions),
+    Q({ en: 'Where can you find a fighter jet?', cs: 'Kde najdeš stíhačku?' }, ['Mile Zero Air Station', 'Port Gellhorn', 'Ambrosia', 'Grassrivers'], 0, { en: 'Mile Zero Air Station – expect a heavy police response.', cs: 'Na Mile Zero Air Station – počítej s tvrdou reakcí policie.' }, P.map),
+    Q({ en: 'Which county is Vice City in?', cs: 'Ve kterém okrese leží Vice City?' }, ['Vice-Dale County', 'Kelly County', 'Mariana County', 'Lummox County'], 0, { en: 'Vice-Dale County.', cs: 'Vice-Dale County.' }, P.region('vice-city')),
+    Q({ en: 'How many save slots do you get?', cs: 'Kolik máš slotů na uložení?' }, ['15', '10', '20', '5'], 0, { en: '15 manual slots.', cs: '15 slotů.' }, P.chapter('zaciname')),
+  ];
+  if (sum.total) quiz.push(Q({ en: 'How many trophies does GTA 6 have?', cs: 'Kolik trofejí má GTA 6?' }, [String(sum.total), String(sum.total - 10), String(sum.total + 11), String(sum.total + 22)], 0, { en: `${sum.total} including the platinum.`, cs: `${sum.total} včetně platinové.` }, P.trophies));
+  if (ed?.price?.usd) quiz.push(Q({ en: 'How much is the Ultimate Edition in the US?', cs: 'Kolik stojí Ultimate Edition v USA?' }, [`$${ed.price.usd}`, `$${ed.price.usd - 30}`, `$${ed.price.usd + 20}`, `$${ed.price.usd - 10}`], 0, { en: 'See all editions on the game facts page.', cs: 'Všechny edice najdeš na stránce s fakty.' }, P.game));
+  page(P.quiz, { title: t.dbNames.quiz, desc: t.quizCta[1], alt: altSeg('quiz'), scripts: `<script>window.QUIZ=${json(quiz)};</script>`,
+    body: `${pageHead(t.dbNames.quiz, t.quizCta[1], [[null, t.dbNames.quiz]])}<section class="band band--tight"><div class="wrap"><div class="quiz" data-quiz><p class="script" style="font-size:40px;margin:0">${esc(t.welcome)}</p><p class="quiz__q">${esc(t.quizCta[0])}</p><button class="btn btn--hot" type="button" data-q-start>${t.quiz.start}</button></div>
+<a class="quizcta" href="${href(P.persona)}" style="margin-top:22px;max-width:720px;text-decoration:none;color:var(--ink)"><span class="quizcta__ico">${TOOL_ICO.persona}</span><div><b>${esc(t.dbNames.persona)}</b><p>${esc(t.dbDesc.persona)}</p></div><span class="btn btn--ghost">${esc(t.persona.start)}</span></a></div></section>` });
+  page(P.search, { title: t.searchUi.title, desc: t.searchUi.ph, alt: altSeg('search'), noindex: true,
+    body: `${pageHead(t.searchUi.title, '', [[null, t.searchUi.title]])}<section class="band band--tight"><div class="wrap narrow spage"><form role="search" style="display:flex;gap:10px;margin-bottom:20px"><input class="finput" type="search" name="q" placeholder="${esc(t.searchUi.ph)}" aria-label="${esc(t.searchUi.title)}"><button class="btn btn--hot">${t.searchUi.title}</button></form><div class="glist spage__res" style="grid-template-columns:1fr"></div></div></section>` });
+
+  // ================= VIDEA, TVŮRCI =================
+  const vtopics = [...new Set(VIDEOS.map((v) => v.topic).filter(Boolean))];
+  page(P.videos, { title: t.dbNames.videos, desc: t.dbDesc.videos, alt: altSeg('videos'),
+    body: `${pageHead(t.dbNames.videos, `${VIDEOS.length} · ${t.dbDesc.videos}`, [[null, t.dbNames.videos]])}<section class="band band--tight"><div class="wrap" data-filterable>${filterBar({ extra: vtopics.map((k) => `<button class="chip" type="button" data-f-chip="topic" data-v="${esc(k)}">${esc(C[k]?.[0] || (k === 'trailer' ? 'Trailer' : k))}</button>`).join('') })}<div class="vgrid">${VIDEOS.map((v) => yt(v)).join('')}</div><p style="margin-top:28px"><a class="btn btn--ghost" href="${href(P.creators)}">${esc(t.dbNames.creators)}</a></p></div></section>` });
+  page(P.creators, { title: t.dbNames.creators, desc: t.dbDesc.creators, alt: altSeg('creators'),
+    body: `${pageHead(t.dbNames.creators, t.dbDesc.creators, [[null, t.dbNames.creators]])}<section class="band band--tight"><div class="wrap" data-filterable>${filterBar({ extra: [...new Set((MEDIA.creators || []).map((c) => c.lang))].map((k) => `<button class="chip" type="button" data-f-chip="lng" data-v="${esc(k)}">${esc(String(k).toUpperCase())}</button>`).join('') })}<div class="ppl">${(MEDIA.creators || []).map((c) => `<a class="person" href="${esc(c.url)}" target="_blank" rel="noopener" data-row data-lng="${esc(c.lang)}" data-text="${esc(norm(c.name))}"><span class="avatar">${esc(initials(c.name))}</span><span><b>${esc(c.name)}</b><small>${esc(c.platform)} · ${esc(String(c.lang || '').toUpperCase())}</small><p>${esc(tx(c.focus))}</p></span></a>`).join('')}</div>
+${(MEDIA.communities || []).length ? `<h2 class="h-sec" style="margin-top:48px">Community</h2><div class="ppl">${MEDIA.communities.map((c) => `<a class="person" href="${esc(c.url)}" target="_blank" rel="noopener"><span><b>${esc(c.name)}</b><p>${esc(tx(c.what))}</p></span></a>`).join('')}</div>` : ''}</div></section>` });
+
+  // ================= PENÍZE ZA HODINU =================
+  if (MONEY.length) {
+    const mt = t.money; const usd = (n) => (n == null ? '–' : '$' + Math.round(n).toLocaleString(lang === 'cs' ? 'cs-CZ' : 'en-US'));
+    const avg = (m) => (m.payout && m.payout.min != null ? (m.payout.min + (m.payout.max ?? m.payout.min)) / 2 : null);
+    const ph = (m) => (m.repeatable === 'once' ? null : m.per_hour ?? (avg(m) != null && m.minutes ? Math.round((avg(m) * 60) / m.minutes / 100) * 100 : null));
+    const rows = MONEY.slice().sort((a, b) => (ph(b) ?? -1) - (ph(a) ?? -1) || (avg(b) ?? -1) - (avg(a) ?? -1));
+    const maxPh = Math.max(1, ...rows.map((m) => ph(m) || 0));
+    const top = []; for (const m of rows) { if (ph(m) && !top.some((x) => x.category === m.category)) top.push(m); if (top.length === 3) break; }
+    const cats = [...new Set(rows.map((m) => m.category).filter(Boolean))];
+    const gOf = (m) => (m.guide && GUIDES.find((x) => x.id === m.guide)) || null;
+    const onceSum = MONEY.filter((m) => m.repeatable === 'once' && avg(m) != null).reduce((n, m) => n + avg(m), 0);
+    page(P.money, {
+      title: `${t.dbNames.money} – GTA 6`, desc: mt.lead, alt: altSeg('money'), ld: [ldCrumbs([[P.money, t.dbNames.money]])],
+      body: `${pageHead(t.dbNames.money, mt.lead, [[null, t.dbNames.money]])}
+<section class="band band--tight"><div class="wrap">
+${top.length ? `<h2 class="h-sec" style="font-size:28px">${esc(mt.top)}</h2><div class="mtop">${top.map((m, i) => `<a class="mtop__c" href="#${esc(m.id)}"><span class="mtop__rank" aria-hidden="true">${i + 1}</span><span class="mtop__n">${usd(ph(m))}<small>/h</small></span><b>${esc(tx(m.name))}</b><small>${esc(mt.cat[m.category] || m.category)} · ${esc(mt.rep[m.repeatable] || '')}${m.estimate !== false ? ' · ' + esc(mt.est) : ''}</small>${m.cooldown ? `<span class="mtop__note">${esc(tx(m.cooldown))}</span>` : ''}</a>`).join('')}</div>` : ''}
+<aside class="note"><strong>${t.tip}</strong><p>${esc(mt.note(usd(Math.round(onceSum / 10000) * 10000)))}</p></aside>
+<div data-filterable style="margin-top:22px">${filterBar({ extra: `<button class="chip chip--key" type="button" data-f-chip="rep" data-v="1">${esc(mt.repeatOnly)}</button>` + cats.map((k) => `<button class="chip" type="button" data-f-chip="cat" data-v="${esc(k)}">${esc(mt.cat[k] || k)}</button>`).join('') })}
+<div class="tblwrap"><table data-sortable class="mtable"><thead><tr><th data-sort="txt">${mt.cols.method}</th><th data-sort="txt">${t.kv.type}</th><th data-sort="num" class="num">${mt.cols.payout}</th><th data-sort="num" class="num">${mt.cols.time}</th><th data-sort="num" class="num">${mt.cols.perHour}</th><th>${mt.cols.repeat}</th><th>${mt.cols.unlock}</th><th>${mt.cols.risk}</th></tr></thead><tbody>
+${rows.map((m) => { const v = ph(m); const g = gOf(m); return `<tr id="${esc(m.id)}" data-row data-cat="${esc(m.category || '')}" data-rep="${m.repeatable === 'once' ? '0' : '1'}" data-text="${esc(norm(tx(m.name) + ' ' + tx(m.how)))}"><td class="mcell"><b class="name">${esc(tx(m.name))}</b> ${badge(m.status)}<p class="mhow">${esc(tx(m.how))}</p>${m.cooldown ? `<p class="mhow mcool">${esc(mt.cols.repeat)}: ${esc(tx(m.cooldown))}</p>` : ''}${g ? `<a class="mlink" href="${href(P.guide(g))}">${esc(mt.guide)}: ${esc(tx(g.title))}</a>` : ''}<button class="mmore" type="button" data-expand data-less="${esc(t.less)}">${esc(t.more)}</button></td><td data-label="${esc(t.kv.type)}">${esc(mt.cat[m.category] || m.category || '')}</td><td class="num" data-label="${esc(mt.cols.payout)}" data-v="${avg(m) ?? -1}">${m.payout && m.payout.min != null ? usd(m.payout.min) + (m.payout.max != null && m.payout.max !== m.payout.min ? '–' + usd(m.payout.max) : '') : `<small>${mt.unknown}</small>`}</td><td class="num" data-label="${esc(mt.cols.time)}" data-v="${m.minutes ?? -1}">${m.minutes ? m.minutes + ' min' : '–'}</td><td class="num mph" data-label="${esc(mt.cols.perHour)}" data-v="${v ?? -1}">${v ? `<span class="mbar"><i style="width:${Math.max(3, Math.round((v / maxPh) * 100))}%"></i></span><b>${usd(v)}</b>${m.estimate !== false ? ` <small class="est">${mt.est}</small>` : ''}` : `<small>${m.repeatable === 'once' ? esc(mt.rep.once) : mt.unknown}</small>`}</td><td data-label="${esc(mt.cols.repeat)}">${esc(mt.rep[m.repeatable] || '')}</td><td class="munlock" data-label="${esc(mt.cols.unlock)}">${esc(tx(m.unlock))}${m.who && m.who !== 'both' ? ` <small class="mhow">(${esc(m.who)})</small>` : ''}</td><td data-label="${esc(mt.cols.risk)}">${esc(mt.risk[m.risk] || '')}</td></tr>`; }).join('')}
+</tbody></table></div><p class="fcount" data-count></p></div>
+${srcList(uniq(MONEY.flatMap((m) => m.sources || []), (x) => x.url))}
 </div></section>`,
     });
+    for (const m of MONEY) addS({ y: 'page', t: tx(m.name), s: tx(m.how), c: t.dbNames.money, k: m.category, u: P.money + '#' + m.id, w: 0.9 });
   }
 
-  for (const a of articles) {
-    const related = byChapter[a.chapter].filter((x) => x.id !== a.id).slice(0, 4);
-    page(p.guide(a.slug), {
-      title: a.title, description: a.summary, alt: altFor((q, l) => (DB[l].ids.has(a.id) ? q.guide(DB[l].slugOf[a.id]) : null)),
-      ld: { '@context': 'https://schema.org', '@type': 'Article', headline: a.title, description: a.summary, inLanguage: lang, dateModified: a.updated || site.updated, author: { '@type': 'Organization', name: site.name }, publisher: { '@type': 'Organization', name: site.name }, mainEntityOfPage: abs(p.guide(a.slug)), about: { '@type': 'VideoGame', name: 'Grand Theft Auto VI' } },
-      body: `<article class="band"><div class="wrap art">
-<div class="art__main">
-<nav class="crumbs" aria-label="Breadcrumb"><a href="${href(p.home)}">${t.home}</a><span aria-hidden="true">/</span><a href="${href(p.chapter(a.chapter))}">${esc(chName(a.chapter))}</a></nav>
-<h1 class="h-art">${esc(a.title)}</h1>
-<p class="art__lead">${esc(a.summary)}</p>
-<p class="art__meta">${badge(a)}${a.spoiler ? `<span class="badge badge--spoil">${t.hasSpoilers}</span>` : ''}<span>${t.updated(fmtDate(a.updated || site.updated))}</span></p>
-<div class="prose${a.spoiler ? ' spoiler' : ''}">${a.spoiler ? `<button class="spoiler__show" type="button">${t.showSpoilers}</button>` : ''}${a.body.map(block).join('\n')}</div>
-</div>
-<aside class="art__side">
-  <section class="side"><h2>${t.sources}</h2><ul class="srcs">${(a.sources || []).map((s) => { let h = s.url; try { h = new URL(s.url).hostname.replace(/^www\./, ''); } catch {} return `<li><a href="${esc(s.url)}" rel="nofollow noopener" target="_blank">${esc(s.title || h)}</a></li>`; }).join('')}</ul><p class="side__note">${t.sourcesNote}</p></section>
-  ${related.length ? `<section class="side"><h2>${t.moreInCh}</h2><ul class="rel">${related.map((r) => `<li><a href="${href(p.guide(r.slug))}">${esc(r.title)}</a></li>`).join('')}</ul></section>` : ''}
-</aside>
-</div></article>`,
+  // ================= HERCI A HLASY =================
+  const castRows = ITEMS('characters').slice().sort((a, b) => (a.spoiler ? 1 : 0) - (b.spoiler ? 1 : 0) || (b.voice ? 1 : 0) - (a.voice ? 1 : 0));
+  page(P.cast, {
+    title: `${t.dbNames.cast} – GTA 6`, desc: t.cast.lead, alt: altSeg('cast'), ld: [ldCrumbs([[P.characters, t.dbNames.characters], [P.cast, t.dbNames.cast]])],
+    body: `${pageHead(t.dbNames.cast, t.cast.lead, [[P.characters, t.dbNames.characters], [null, t.dbNames.cast]])}
+<section class="band band--tight"><div class="wrap" data-filterable>${filterBar({ sp: true })}<div class="tblwrap"><table data-sortable><thead><tr><th data-sort="txt">${t.cast.cols.character}</th><th data-sort="txt">${t.cast.cols.actor}</th><th>${t.cast.cols.role}</th><th>${t.kv.status}</th></tr></thead><tbody>
+${castRows.map((c) => `<tr data-row${c.spoiler ? ' data-sp="6"' : ''} data-text="${esc(norm(c.name + ' ' + (c.voice || '')))}"><td><a class="name" href="${href(P.character(c.id))}"><b>${esc(c.name)}</b></a></td><td><span class="name">${c.voice ? esc(c.voice) : `<span class="mhow">${esc(t.cast.none)}</span>`}</span></td><td style="min-width:240px"><small class="mhow">${esc(tx(c.role))}</small></td><td>${badge(c.status)}</td></tr>`).join('')}
+</tbody></table></div><p class="fcount" data-count></p></div></section>`,
+  });
+  addS({ y: 'page', t: t.dbNames.cast, s: t.cast.lead, c: t.dbNames.characters, k: ITEMS('characters').map((c) => c.voice).filter(Boolean).join(' '), u: P.cast, w: 1.3 });
+
+  // ================= TRAILERY =================
+  const TRAILERS = ITEMS('timeline').filter((e) => /^[A-Za-z0-9_-]{11}$/.test(e.youtubeId || '')).sort((a, b) => b.date.localeCompare(a.date));
+  const songsGuide = GUIDES.find((a) => /trailer songs/i.test(a.title.en));
+  page(P.trailers, {
+    title: `${t.dbNames.trailers} – GTA 6`, desc: t.trailers.lead, alt: altSeg('trailers'),
+    ld: [ldCrumbs([[P.trailers, t.dbNames.trailers]]), ...TRAILERS.map((e) => ({ '@context': 'https://schema.org', '@type': 'VideoObject', name: tx(e.title), description: tx(e.desc) || tx(e.title), uploadDate: e.date, thumbnailUrl: `https://i.ytimg.com/vi/${e.youtubeId}/hqdefault.jpg`, embedUrl: `https://www.youtube-nocookie.com/embed/${e.youtubeId}`, publisher: { '@type': 'Organization', name: 'Rockstar Games' } }))],
+    body: `${pageHead(t.dbNames.trailers, t.trailers.lead, [[null, t.dbNames.trailers]])}
+<section class="band band--tight"><div class="wrap"><div class="trailers">${TRAILERS.map((e) => `<div class="trl">${yt({ youtubeId: e.youtubeId, title: tx(e.title), creator: 'Rockstar Games' })}<p class="trl__meta"><time datetime="${e.date}">${fmtDate(e.date)}</time>${e.desc ? ` ${esc(tx(e.desc))}` : ''}</p></div>`).join('')}</div>
+${songsGuide ? `<p style="margin-top:30px"><a class="btn btn--ghost btn--wrap" href="${href(P.guide(songsGuide))}">${esc(t.trailers.songs)} – ${esc(tx(songsGuide.title))}</a></p>` : ''}
+<p style="margin-top:22px"><a class="more" href="${href(P.timeline)}">${esc(t.dbNames.timeline)}</a></p></div></section>`,
+  });
+
+  // ================= JAKÁ POSTAVA JSI =================
+  const PCH = PERSONA_IDS.map((id) => ITEMS('characters').find((c) => c.id === id && !c.spoiler)).filter(Boolean);
+  if (PCH.length >= 4) {
+    const ids = new Set(PCH.map((c) => c.id));
+    const PQ = PERSONA_Q.map((q) => ({ q: tx(q.q), o: q.o.map(([o, w]) => [tx(o), Object.fromEntries(Object.entries(w).filter(([id]) => ids.has(id)))]) }));
+    const PZ = { q: PQ, chars: Object.fromEntries(PCH.map((c) => [c.id, { name: c.name, role: tx(c.role), bio: tx(c.bio).slice(0, 240), url: href(P.character(c.id)), ini: initials(c.name) }])), t: t.persona };
+    page(P.persona, {
+      title: `${t.dbNames.persona} – GTA 6`, desc: t.persona.lead, alt: altSeg('persona'), scripts: `<script>window.PERSONA=${json(PZ)};</script>`,
+      ld: [ldCrumbs([[P.quiz, t.dbNames.quiz], [P.persona, t.dbNames.persona]])],
+      body: `${pageHead(t.dbNames.persona, t.persona.lead, [[P.quiz, t.dbNames.quiz], [null, t.dbNames.persona]])}
+<section class="band band--tight"><div class="wrap"><div class="quiz persona" data-persona><div class="persona__cast" aria-hidden="true">${PCH.map((c) => `<span class="avatar">${esc(initials(c.name))}</span>`).join('')}</div><p class="quiz__q">${esc(t.dbDesc.persona)}</p><button class="btn btn--hot" type="button" data-p-start>${esc(t.persona.start)}</button></div></div></section>`,
     });
   }
 
-  const topics = [...new Set(media.videos.map((v) => v.topic))].sort((x, y) => chapterIds.indexOf(x) - chapterIds.indexOf(y));
-  page(p.videos, { title: t.vidsTitle, description: t.vidsDesc, alt: altFor((q) => q.videos),
-    body: `<section class="band"><div class="wrap">
-<h1 class="h-page">${t.vidsTitle}</h1><p class="sec-lead">${t.vidsLead}</p>
-${topics.map((tp) => `<h2 class="h-sub">${esc(CH[lang][tp]?.[0] || t.other)}</h2><div class="vids">${media.videos.filter((v) => v.topic === tp).map(yt).join('')}</div>`).join('')}
-${media.creators?.length ? `<h2 class="h-sec">${t.creatorsH}</h2><ul class="creators">${media.creators.map((c) => `<li><a href="${esc(c.url)}" rel="noopener" target="_blank"><strong>${esc(c.name)}</strong><span class="cr__pf">${esc(c.platform)}${c.lang ? ' · ' + esc(c.lang.toUpperCase()) : ''}</span></a><p>${esc(c.focus)}</p></li>`).join('')}</ul>` : ''}
-${media.communities?.length ? `<h2 class="h-sec">${t.communitiesH}</h2><ul class="creators">${media.communities.map((c) => `<li><a href="${esc(c.url)}" rel="noopener" target="_blank"><strong>${esc(c.name)}</strong></a><p>${esc(c.what)}</p></li>`).join('')}</ul>` : ''}
-</div></section>` });
+  // ================= CO JE NOVÉHO =================
+  const recent = GUIDES.slice().sort((a, b) => (b.updated || '').localeCompare(a.updated || '') || tx(a.title).localeCompare(tx(b.title))).slice(0, 24);
+  page(P.whatsnew, {
+    title: t.dbNames.whatsnew, desc: t.whatsnew.lead, alt: altSeg('whatsnew'),
+    body: `${pageHead(t.dbNames.whatsnew, t.whatsnew.lead, [[null, t.dbNames.whatsnew]])}
+<section class="band band--tight"><div class="wrap">${CHANGELOG.length ? `<h2 class="h-sec" style="font-size:28px">${esc(t.whatsnew.log)}</h2><ol class="log">${CHANGELOG.slice(0, 60).map((c) => `<li><time datetime="${c.date}">${fmtDate(c.date)}</time><p>${esc(tx(c))}</p></li>`).join('')}</ol>` : ''}
+<h2 class="h-sec" style="font-size:28px;margin-top:44px">${esc(t.whatsnew.recent)}</h2><div class="glist">${recent.map(gcard).join('')}</div></div></section>`,
+  });
 
-  const payBtn = (u, label) => (u ? `<a class="btn btn--sun" href="${esc(u)}" rel="noopener">${label}</a>` : `<span class="btn btn--off" aria-disabled="true">${label} (${t.supSoon})</span>`);
-  page(p.support, { title: t.supTitle, description: t.supDesc, alt: altFor((q) => q.support),
-    body: `<section class="band"><div class="wrap narrow">
-<h1 class="h-page">${t.supTitle}</h1><p class="sec-lead">${t.supLead}</p>
-<div class="tiers"><div class="tier"><h2>${t.supOneH}</h2><p>${t.supOneP}</p>${payBtn(support.oneTime, t.supOneBtn)}</div><div class="tier tier--hi"><h2>${t.supMonH}</h2><p>${t.supMonP}</p>${payBtn(support.monthly, t.supMonBtn)}</div></div>
-<h2 class="h-sub">${t.supHowH}</h2><ul>${t.supHow.map((x) => `<li>${x}</li>`).join('')}</ul>
-</div></section>` });
+  // ================= PODPORA, O WEBU, SOUKROMÍ =================
+  const pay = (u, l) => (u ? `<a class="btn btn--hot" href="${esc(u)}" rel="noopener">${l}</a>` : `<span class="btn btn--off" aria-disabled="true">${l} (${t.support.soon})</span>`);
+  page(P.support, { title: t.support.title, desc: t.support.desc, alt: altSeg('support'),
+    body: `${pageHead(t.support.title, t.support.lead, [[null, t.support.title]])}<section class="band band--tight"><div class="wrap narrow"><div class="tiers"><div class="tier"><h2>${t.support.oneH}</h2><p>${t.support.oneP}</p>${pay(support.oneTime, t.support.oneBtn)}</div><div class="tier tier--hi"><h2>${t.support.monH}</h2><p>${t.support.monP}</p>${pay(support.monthly, t.support.monBtn)}</div></div><h2 class="h-sec" style="font-size:28px">${t.support.howH}</h2><ul class="prose">${t.support.how.map((x) => `<li>${x}</li>`).join('')}</ul></div></section>` });
+  page(P.about, { title: t.about.title, desc: t.about.desc, alt: altSeg('about'), body: `${pageHead(t.about.title, '', [[null, t.about.title]])}<section class="band band--tight"><div class="wrap narrow prose">${t.about.body(support.email ? esc(support.email) : null)}</div></section>` });
+  page(P.privacy, { title: t.privacy.title, desc: t.privacy.title, alt: altSeg('privacy'), body: `${pageHead(t.privacy.title, '', [[null, t.privacy.title]])}<section class="band band--tight"><div class="wrap narrow prose">${t.privacy.body}</div></section>` });
+  if (lang === LANGS[0]) { depth = 0; write('404.html', layout({ pathName: '/404.html', title: t.notFound[0], desc: t.notFound[1], noindex: true, body: `${pageHead(t.notFound[0], t.notFound[1], [])}<section class="band band--tight"><div class="wrap"><button class="bigsearch" type="button" data-open-search>${ICONS.search}<span class="bigsearch__ph">${esc(t.searchUi.ph)}</span></button></div></section>` })); }
 
-  page(p.about, { title: t.aboutTitle, description: t.aboutDesc, alt: altFor((q) => q.about),
-    body: `<section class="band"><div class="wrap narrow prose"><h1 class="h-page">${t.aboutTitle}</h1>${t.about(support.email ? esc(support.email) : null)}</div></section>` });
-
-  page(p.search, { title: t.searchTitle, description: t.searchDesc, noindex: true, alt: altFor((q) => q.search),
-    body: `<section class="band"><div class="wrap narrow"><h1 class="h-page">${t.searchTitle}</h1><form class="sform" role="search"><input type="search" name="q" aria-label="${t.search}" placeholder="${esc(t.searchPagePh)}"><button class="btn btn--sun">${t.searchBtn}</button></form><ul class="sresults"></ul></div></section>` });
-
-  if (lang === LANGS[0]) {
-    depth = 0;
-    write('404.html', layout({ title: t.notFoundH, description: t.notFoundH, pathName: '/404.html', noindex: true, body: `<section class="band"><div class="wrap narrow"><h1 class="h-page">${t.notFoundH}</h1><p class="sec-lead">${t.notFound} <a href="${href(p.home)}">${t.notFoundLink}</a>.</p></div></section>` }));
-  }
-
-  const textOf = (a) => a.body.map((b) => b.text || (b.items || []).join(' ') || (b.rows || []).flat().join(' ')).join(' ');
-  write(`assets/search-index.${lang}.json`, JSON.stringify(articles.map((a) => ({ id: a.slug, t: a.title, s: a.summary, c: chName(a.chapter), g: (a.tags || []).join(' '), sp: !!a.spoiler, x: textOf(a).slice(0, 6000) }))));
-  console.log(`${lang}: ${articles.length} návodů, ${media.videos.length} videí, ${(media.creators || []).length} tvůrců`);
+  // stránky do vyhledávání
+  for (const [k, u] of [...dbLinks, ...toolLinks, ...gameLinks]) addS({ y: 'page', t: t.dbNames[k], s: t.dbDesc[k] || '', c: '', u, w: 1.3 });
+  for (const id of CHAPTERS) addS({ y: 'page', t: C[id][0], s: C[id][1], c: t.guides, u: P.chapter(id), w: 1.3 });
+  write(`assets/search-${lang}.json`, JSON.stringify(SI));
+  console.log(`${lang}: ${GUIDES.length} návodů, ${SI.length} položek ve vyhledávání`);
 }
 
-// ---------- assety ----------
+// ================= ASSETY, PWA, SEO =================
 fs.mkdirSync(path.join(OUT, 'assets/fonts'), { recursive: true });
-for (const f of fs.readdirSync(path.join(ROOT, 'src/assets'))) fs.copyFileSync(path.join(ROOT, 'src/assets', f), path.join(OUT, 'assets', f));
-const fontsDir = path.join(ROOT, 'node_modules/@fontsource/overpass/files');
-for (const w of [400, 700, 900]) for (const sub of ['latin', 'latin-ext']) fs.copyFileSync(path.join(fontsDir, `overpass-${sub}-${w}-normal.woff2`), path.join(OUT, `assets/fonts/overpass-${sub}-${w}-normal.woff2`));
-
+for (const f of fs.readdirSync(path.join(ROOT, 'src/assets'))) { const p = path.join(ROOT, 'src/assets', f); if (fs.statSync(p).isFile()) fs.copyFileSync(p, path.join(OUT, 'assets', f)); }
+const nm = (p) => path.join(ROOT, 'node_modules', p);
+for (const [src, dst] of [['@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2', 'archivo-latin-wdth-normal.woff2'], ['@fontsource-variable/archivo/files/archivo-latin-ext-wdth-normal.woff2', 'archivo-latin-ext-wdth-normal.woff2'], ['@fontsource/mr-dafoe/files/mr-dafoe-latin-400-normal.woff2', 'mr-dafoe-latin-400-normal.woff2'], ['@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff2', 'jetbrains-mono-latin-500-normal.woff2']]) fs.copyFileSync(nm(src), path.join(OUT, 'assets/fonts', dst));
+write('manifest.webmanifest', JSON.stringify({ name: 'GTA6 Fanpage – complete GTA 6 guide', short_name: 'GTA6 Guide', start_url: '/', display: 'standalone', background_color: '#140B2E', theme_color: '#140B2E', icons: [{ src: '/assets/icon-192.png', sizes: '192x192', type: 'image/png' }, { src: '/assets/icon-512.png', sizes: '512x512', type: 'image/png' }, { src: '/assets/favicon.svg', sizes: 'any', type: 'image/svg+xml' }] }));
 if (!PREVIEW) {
-  const urls = pages.filter((x) => !x.noindex);
-  write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.map((x) => `<url><loc>${abs(x.pathName)}</loc><lastmod>${site.updated}</lastmod>${Object.entries(x.alt || {}).map(([l, u]) => `<xhtml:link rel="alternate" hreflang="${l}" href="${abs(u)}"/>`).join('')}</url>`).join('\n')}\n</urlset>\n`);
-  write('robots.txt', `User-agent: *\nAllow: /\nDisallow: /api/\nSitemap: ${abs('/sitemap.xml')}\n`);
-  write('llms.txt', `# ${site.name}\n\n> Unofficial, verified GTA VI guides (released ${site.releaseDate}, PS5 and Xbox Series X|S). Languages: ${LANGS.join(', ')}. Updated ${site.updated}.\n\n${chapterIds.map((id) => `## ${CH[LANGS[0]][id][0]}\n${DB[LANGS[0]].byChapter[id].map((a) => `- [${a.title}](${abs(P(LANGS[0]).guide(a.slug))}): ${a.summary}`).join('\n')}`).join('\n\n')}\n`);
-  write('.htaccess', `Options -Indexes\nErrorDocument 404 /404.html\nAddDefaultCharset UTF-8\nDirectoryIndex index.html\n<IfModule mod_rewrite.c>\nRewriteEngine On\nRewriteCond %{HTTPS} off\nRewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]\nRewriteCond %{HTTP_HOST} ^gta6fanpage\\.com$ [NC]\nRewriteRule ^ https://www.gta6fanpage.com%{REQUEST_URI} [L,R=301]\n</IfModule>\n<IfModule mod_expires.c>\nExpiresActive On\nExpiresByType font/woff2 "access plus 1 year"\nExpiresByType text/css "access plus 1 week"\nExpiresByType application/javascript "access plus 1 week"\n</IfModule>\n<IfModule mod_headers.c>\nHeader set X-Content-Type-Options nosniff\nHeader set Referrer-Policy strict-origin-when-cross-origin\n</IfModule>\n`);
-  if (!process.env.VERCEL) fs.mkdirSync(path.join(OUT, 'api'), { recursive: true });
-  if (!process.env.VERCEL) for (const f of fs.readdirSync(path.join(ROOT, 'server-php'))) if (f !== 'config.php') fs.copyFileSync(path.join(ROOT, 'server-php', f), path.join(OUT, 'api', f));
+  write('sw.js', `const V='gta6-${site.updated}-${Date.now().toString(36)}';const CORE=['/','/assets/site.css','/assets/site.js','/assets/fonts/archivo-latin-wdth-normal.woff2','/assets/search-en.json'];
+self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
+self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
+self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||new URL(r.url).origin!==location.origin||r.url.includes('/api/'))return;
+if(r.mode==='navigate'){e.respondWith(fetch(r).then(res=>{const c=res.clone();caches.open(V).then(x=>x.put(r,c));return res}).catch(()=>caches.match(r).then(m=>m||caches.match('/'))));return}
+e.respondWith(caches.match(r).then(m=>m||fetch(r).then(res=>{const c=res.clone();caches.open(V).then(x=>x.put(r,c));return res})))});`);
+  const urls = PAGES.filter((x) => !x.noindex);
+  write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.map((x) => `<url><loc>${site.url}${x.pathName}</loc><lastmod>${site.updated}</lastmod>${Object.entries(x.alt).map(([l, u]) => `<xhtml:link rel="alternate" hreflang="${l}" href="${site.url}${u}"/>`).join('')}</url>`).join('\n')}\n</urlset>\n`);
+  write('robots.txt', `User-agent: *\nAllow: /\nDisallow: /api/\nSitemap: ${site.url}/sitemap.xml\n`);
+  write('llms.txt', `# ${site.name}\n\n> The complete unofficial GTA 6 companion (released ${site.releaseDate}, PS5 and Xbox Series X|S): ${GUIDES.length} verified guides, a full mission walkthrough and databases of vehicles, weapons, characters, regions, trophies, collectibles, cheats and radio stations. English at /, Czech at /cs/. Updated ${site.updated}.\n\n## Guides\n${GUIDES.slice(0, 400).map((a) => `- [${a.title.en}](${site.url}/guide/${a._slug.en}/): ${a.summary?.en || ''}`).join('\n')}\n\n## Databases\n${['missions', 'vehicles', 'weapons', 'characters', 'map', 'trophies', 'collectibles', 'cheats', 'radio', 'timeline', 'game', 'faq', 'glossary'].map((k) => `- [${T.en.dbNames[k]}](${site.url}/${SEG.en[k]}/)`).join('\n')}\n`);
+  if (!VERCEL) {
+    write('.htaccess', `Options -Indexes\nErrorDocument 404 /404.html\nAddDefaultCharset UTF-8\nDirectoryIndex index.html\nAddType application/manifest+json .webmanifest\n<IfModule mod_rewrite.c>\nRewriteEngine On\nRewriteCond %{HTTPS} off\nRewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]\nRewriteCond %{HTTP_HOST} ^gta6fanpage\\.com$ [NC]\nRewriteRule ^ https://www.gta6fanpage.com%{REQUEST_URI} [L,R=301]\n</IfModule>\n<IfModule mod_expires.c>\nExpiresActive On\nExpiresByType font/woff2 "access plus 1 year"\nExpiresByType text/css "access plus 1 week"\nExpiresByType application/javascript "access plus 1 week"\n</IfModule>\n`);
+    fs.mkdirSync(path.join(OUT, 'api'), { recursive: true });
+    for (const f of fs.readdirSync(path.join(ROOT, 'server-php'))) if (f !== 'config.php') fs.copyFileSync(path.join(ROOT, 'server-php', f), path.join(OUT, 'api', f));
+  }
 }
-console.log(`OK ${PREVIEW ? 'preview' : 'dist'}: ${pages.length} stránek`);
+if (FLAT) { fs.mkdirSync(path.join(ROOT, 'tmp_build'), { recursive: true }); const m = {}; let n = 1; PAGES.forEach((x) => (m[x.pathName] = x.pathName === '/' ? 0 : flatKeep(x.pathName) ? ++n : -1)); fs.writeFileSync(path.join(ROOT, 'tmp_build/flatmap.json'), JSON.stringify(m));
+  write('p/x.html', `<!DOCTYPE html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Jen v plné verzi webu</title><link rel="stylesheet" href="../assets/site.css"></head><body><main class="band"><div class="wrap narrow" style="padding:80px 0"><h1 class="h-page">Jen v plné verzi</h1><p class="lead">Tato stránka (detail auta či zbraně nebo český návod) je součástí plného webu. Náhled obsahuje celou anglickou verzi bez detailů aut a zbraní a české rozcestníky – limit náhledu je 512 souborů.</p><p class="lead" lang="en">This page is part of the full site. The preview holds the whole English site except vehicle and weapon detail pages.</p><p style="display:flex;gap:10px;flex-wrap:wrap;margin-top:24px"><a class="btn btn--hot" href="../index.html">Home</a><a class="btn btn--ghost" href="javascript:history.back()">Zpět / Back</a></p></div></main></body></html>`); }
+console.log(`OK ${PREVIEW ? 'preview' : 'dist'}: ${PAGES.length} stránek, ${GUIDES.length} návodů, ${DBCOUNT} položek databáze, ${VIDEOS.length} videí`);

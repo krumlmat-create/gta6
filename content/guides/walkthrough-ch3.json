@@ -1,0 +1,3327 @@
+{
+ "updated": "2026-11-28",
+ "articles": [
+  {
+   "id": "mission-welcome-to-vice-city",
+   "missionId": "welcome-to-vice-city",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Welcome to Vice City – GTA 6 mission walkthrough",
+    "cs": "Welcome to Vice City – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Welcome to Vice City in GTA 6 Chapter 3: objectives, tips, choices and rewards.",
+    "cs": "Postup misí Welcome to Vice City v GTA 6 (3. kapitola): úkoly, tipy, volby a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "chapter-3",
+    "mission",
+    "welcome-to-vice-city"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Story mission, Chapter 3, played as both Jason and Lucia. Dre'Quan Priest calls Jason after the previous mission and sends you to the Jack of Hearts, a Crosstown strip club where he runs a record label. Unlocked by finishing the last Chapter 2 mission.",
+      "cs": "Příběhová mise 3. kapitoly, hraješ za Jasona i Lucii. Dre'Quan Priest po předchozí misi zavolá Jasonovi a pošle vás do Jack of Hearts, striptýzového klubu v Crosstownu, kde provozuje hudební label. Odemkne se dokončením poslední mise 2. kapitoly."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Drive to the Jack of Hearts in Crosstown.",
+       "cs": "Dojeď do Jack of Hearts v Crosstownu."
+      },
+      {
+       "en": "Go inside and find Dre'Quan at the entrance on the far side of the building.",
+       "cs": "Vejdi dovnitř a najdi Dre'Quana u vchodu na protější straně budovy."
+      },
+      {
+       "en": "Throw money at the dancers, or decline and let Lucia walk off on her own, which shortens the scene.",
+       "cs": "Hoď tanečnicím peníze, nebo odmítni a nech Lucii odejít samotnou, což scénu zkrátí."
+      },
+      {
+       "en": "Follow Dre'Quan upstairs to meet his boss, Boobie Ike.",
+       "cs": "Následuj Dre'Quana nahoru za jeho šéfem Boobie Ikem."
+      },
+      {
+       "en": "Drive to the nearby apartment, park in the covered spot and enter the first door on the second floor.",
+       "cs": "Dojeď k nedalekému bytu, zaparkuj na krytém stání a vejdi do prvních dveří ve druhém patře."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Your owned cars are stored in the covered parking spot for the rest of the chapter. On later visits the door opposite the parking spots is handy.",
+      "cs": "Tvoje vlastní auta se po zbytek kapitoly ukládají na krytém stání. Při dalších návštěvách se hodí dveře naproti parkovacím místům."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemknutí"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Completing it earns a trophy/achievement and afterwards Moses texts Jason that Pay 'n' Sprays can now register cars with Standard Trackers (example: Ubermacht '85 Sentinel, about $1,760).",
+      "cs": "Dokončení odemkne trofej/achievement a poté Moses napíše Jasonovi, že Pay 'n' Sprays nově registrují auta se Standard Trackery (příklad: Ubermacht '85 Sentinel, asi $1,760)."
+     }
+    }
+   ],
+   "related": [
+    "mission-dealers-choice"
+   ],
+   "sources": [
+    {
+     "title": "GTABase - Welcome To Vice City walkthrough",
+     "url": "https://www.gtabase.com/gta-6/missions/welcome-to-vice-city"
+    },
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-dealers-choice",
+   "missionId": "dealers-choice",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Dealer's Choice – GTA 6 mission walkthrough",
+    "cs": "Dealer's Choice – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Dealer's Choice in GTA 6 Chapter 3: objectives, tips, choices and rewards.",
+    "cs": "Postup misí Dealer's Choice v GTA 6 (3. kapitola): úkoly, tipy, volby a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "chapter-3",
+    "mission",
+    "dealers-choice"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as Jason. Dre'Quan sends you on a drug deal that Boobie Ike arranged as payment for the apartment. Starts at the Jack of Hearts studio in Crosstown after Welcome to Vice City.",
+      "cs": "Hraješ za Jasona. Dre'Quan tě pošle na drogový obchod, který Boobie Ike domluvil jako platbu za byt. Začíná ve studiu Jack of Hearts v Crosstownu po misi Welcome to Vice City."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Meet Dre'Quan in the studio.",
+       "cs": "Sejdi se s Dre'Quanem ve studiu."
+      },
+      {
+       "en": "Drive to the pick-up location and collect the product from the dealer Tyrone.",
+       "cs": "Dojeď na místo vyzvednutí a převezmi zboží od dealera Tyrona."
+      },
+      {
+       "en": "Choose which product to take: cut or pure.",
+       "cs": "Vyber, které zboží vezmeš: ředěné (cut), nebo čisté (pure)."
+      },
+      {
+       "en": "Drive to the deal spot, just south of the Jack of Hearts, and take the money.",
+       "cs": "Dojeď na místo obchodu kousek jižně od Jack of Hearts a vezmi peníze."
+      },
+      {
+       "en": "Deal with the man who confronts you over the bag.",
+       "cs": "Vyřeš muže, který se tě kvůli tašce zeptá."
+      },
+      {
+       "en": "Take Dre'Quan to Southside.",
+       "cs": "Odvez Dre'Quana do Southside."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Cut product makes the buyer suspicious; offer half price to settle it peacefully and keep the product and money. Waiting too long defaults to a shootout.",
+      "cs": "Ředěné zboží kupce znervózní; nabídni poloviční cenu a vyřešíš to v klidu. Když budeš váhat příliš dlouho, skončí to přestřelkou."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "If shooting starts, grab the money bag from the car trunk first and leave fast; staying brings a 2-star Wanted level, but you are still paid if you took the money.",
+      "cs": "Když začne střelba, nejdřív vezmi tašku s penězi z kufru a rychle odjeď; zdržení přinese 2 hvězdy, ale zaplaceno dostaneš, pokud peníze máš."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "The man who confronts you will attack regardless, so knock him out in melee and leave.",
+      "cs": "Muž, který se tě ptá, zaútočí tak jako tak, takže ho složit v pěstním souboji a odjeď."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Skipping the studio chat to go see Boobie costs you one of Dre'Quan's choices.",
+      "cs": "Když vynecháš pokec ve studiu a půjdeš rovnou za Boobiem, přijdeš o jednu Dre'Quanovu volbu."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Cut vs. pure has no lasting effect on the main story, but Tyrone remembers it later.",
+      "cs": "Volba cut/pure nemá trvalý vliv na hlavní příběh, ale Tyrone si ji později pamatuje."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemknutí"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "A peaceful resolution gives a Professional criminal-profile bonus. Sources disagree on the cash payout (one lists $1,500 for pure product, another none), so treat it as unclear. The mission ends with Cal failing to crack the hard drive and pointing you to a Vice City contact.",
+      "cs": "Mírné vyřešení dá bonus Professional do kriminálního profilu. Zdroje se rozcházejí v odměně (jeden uvádí $1,500 za čisté zboží, jiný nic), berte to jako nejasné. Mise končí tím, že Cal nezvládne hard disk prolomit a odkáže vás na kontakt ve Vice City."
+     }
+    }
+   ],
+   "related": [
+    "mission-welcome-to-vice-city",
+    "mission-meet-the-heders"
+   ],
+   "sources": [
+    {
+     "title": "GTABase - Dealers Choice walkthrough",
+     "url": "https://www.gtabase.com/gta-6/missions/dealers-choice"
+    },
+    {
+     "title": "PowerPyx - Dealer's Choice (Go See Dre'Quan)",
+     "url": "https://www.powerpyx.com/?p=369783"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-meet-the-heders",
+   "missionId": "meet-the-heders",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Meet the Heders – GTA 6 mission walkthrough",
+    "cs": "Meet the Heders – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Meet the Heders in GTA 6 Chapter 3: objectives, tips, choices and rewards.",
+    "cs": "Postup misí Meet the Heders v GTA 6 (3. kapitola): úkoly, tipy, volby a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "chapter-3",
+    "mission",
+    "meet-the-heders"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as Jason and Lucia. Brian Heder is the giver. Unlock: finish Dealer's Choice, let Cal check the hard drive at the Bayside apartment (about a day), then wait for Brian to contact you. Start by interacting with the bag of clothes in the bedroom.",
+      "cs": "Hraješ za Jasona a Lucii. Zadavatelem je Brian Heder. Odemknutí: dokonči Dealer's Choice, nech Cala podívat se na hard disk v bytě v Bayside (zhruba den) a počkej, až se ti Brian ozve. Misi spustíš interakcí s taškou s oblečením v ložnici."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Go to the rooftop bar of the restaurant on Vice City's east side, ride the elevator up and grab two drinks, handing one to Lucia.",
+       "cs": "Jeď do střešního baru restaurace na východní straně Vice City, vyjeď výtahem a vezmi dva drinky, jeden dej Lucii."
+      },
+      {
+       "en": "Join Brian at the railing, accept or decline his cigar, then switch to Lucia when prompted.",
+       "cs": "Připoj se k Brianovi u zábradlí, přijmi nebo odmítni doutník a po výzvě přepni na Lucii."
+      },
+      {
+       "en": "Find the white van in the parking lot past the bridge, open its rear doors for a disguise, and drive it to the dockyard gate.",
+       "cs": "Najdi bílou dodávku na parkovišti za mostem, otevři zadní dveře pro převlek a dojeď s ní k bráně doků."
+      },
+      {
+       "en": "Search the dockyard for the SCOOP containers. The one on top of the middle stack is the target; open it with the new cut-off tool.",
+       "cs": "Prohledej doky a najdi kontejnery SCOOP. Cílový je ten na vrcholu prostředního stohu; otevři ho novým řezacím nástrojem."
+      },
+      {
+       "en": "Steal the car from the container, break it free, and chase the gang's truck on a bike. Jump onto the trailer and drive the car off.",
+       "cs": "Vezmi auto z kontejneru, vysvoboď ho a na motorce dohoň náklaďák gangu. Naskoč na návěs a odjeď s autem."
+      },
+      {
+       "en": "Lose the cops by staying on the highway without crashing, then drive into the lockup in the northwest corner of the city.",
+       "cs": "Zbav se policie tím, že zůstaneš na dálnici a nenabouráš, a pak zajeď do garáže v severozápadním rohu města."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "At the table, order the Surf and Turf that Lucia asks for for a small relationship bonus; rushing her too often hurts it.",
+      "cs": "U stolu si objednej Surf and Turf, který chce Lucia, za malý bonus ke vztahu; příliš časté popohánění ho naopak zhorší."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Cutting: keep the fill bar lined up with the outer section to open the lock faster.",
+      "cs": "Řezání: drž ukazatel plnění zarovnaný s vnější částí, zámek povolí rychleji."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Skip the lower containers unless you want loot: the first extra one holds a cigar and $600.",
+      "cs": "Spodní kontejnery vynech, pokud nechceš kořist: první navíc obsahuje doutník a $600."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Nitrous is introduced here; hold L3 while driving.",
+      "cs": "Nitro se představuje tady; při jízdě drž L3."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "If you lose the truck during the chase it ends up in Salton.",
+      "cs": "Pokud náklaďák ztratíš, skončí v Salton."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemknutí"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Unlocks the Cut-off Tool, which opens orange SCOOP containers.",
+      "cs": "Odemkne Cut-off Tool, kterým otevřeš oranžové kontejnery SCOOP."
+     }
+    }
+   ],
+   "related": [
+    "mission-dealers-choice",
+    "mission-dubious-provenance"
+   ],
+   "sources": [
+    {
+     "title": "GTABase - Meet The Heders walkthrough",
+     "url": "https://www.gtabase.com/gta-6/missions/meet-the-heders"
+    },
+    {
+     "title": "PowerPyx - Meet the Heders (Meet Brian & Lori)",
+     "url": "https://www.powerpyx.com/?p=374603"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-dubious-provenance",
+   "missionId": "dubious-provenance",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Dubious Provenance – GTA 6 mission walkthrough",
+    "cs": "Dubious Provenance – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Dubious Provenance in GTA 6 Chapter 3: objectives, tips, choices and rewards.",
+    "cs": "Postup misí Dubious Provenance v GTA 6 (3. kapitola): úkoly, tipy, volby a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "chapter-3",
+    "mission",
+    "dubious-provenance"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as Jason and Lucia. Starts from a bag in the Bayside apartment closet after Dealer's Choice, then moves to Evelyn Andrews Antiques in Capri (Mariana County, far west of the map).",
+      "cs": "Hraješ za Jasona a Lucii. Začíná u tašky ve skříni bytu v Bayside po Dealer's Choice a pokračuje do Evelyn Andrews Antiques v Capri (Mariana County, daleko na západě mapy)."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Go to the antique store in Capri; a RideMe or any car saves time.",
+       "cs": "Jeď do starožitnictví v Capri; RideMe nebo jakékoli auto ušetří čas."
+      },
+      {
+       "en": "Meet Evelyn and Halifax, and accept or decline his offer.",
+       "cs": "Seznam se s Evelyn a Halifaxem a přijmi, nebo odmítni jeho nabídku."
+      },
+      {
+       "en": "Break into the shop: avoid the front door, take the stairs, drop to the lower roof and use the window above the air conditioner. Let Jason in and check the north desk drawer for the statue.",
+       "cs": "Vloupej se do obchodu: přední dveře nech být, vyjdi po schodech, seskoč na nižší střechu a použij okno nad klimatizací. Pusť dovnitř Jasona a prohledej severní zásuvku stolu, kde je socha."
+      },
+      {
+       "en": "Search the neighboring Sweet Bay Inn motel for Halifax (room 111), and choose whether to trust him.",
+       "cs": "Prohledej sousední motel Sweet Bay Inn kvůli Halifaxovi (pokoj 111) a rozhodni se, jestli mu věříš."
+      },
+      {
+       "en": "Go to Maryam's house in the northwest and chase Halifax by boat, then on foot and by golf cart.",
+       "cs": "Jeď k domu Maryam na severozápadě a honi Halifaxe na lodi, pak pěšky a na golfovém vozíku."
+      },
+      {
+       "en": "Stop him and call Jason on Lucia's phone to finish; decide whether to shoot or spare Halifax.",
+       "cs": "Zastav ho a zavolej Jasonovi z Luciina telefonu; rozhodni se, jestli Halifaxe zastřelíš, nebo ušetříš."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Chase: jump onto his boat when close. On foot he pepper-sprays Jason and you switch to Lucia; use Focus and shoot him in the leg.",
+      "cs": "Honička: když je loď blízko, naskoč na ni. Pěšky Halifax postříká Jasona pepřákem a ty přepneš na Lucii; použij Focus a střel ho do nohy."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Trusting Halifax at the motel pauses the mission until you return to the store; not trusting goes straight to the chase.",
+      "cs": "Když Halifaxovi v motelu uvěříš, mise se pozastaví, dokud se nevrátíš do obchodu; bez důvěry jdeš rovnou na honičku."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Declining Halifax's offer makes the watch missable and adds an optional call-back for parts 2 and 3. If you ignore it, it expires at the end of Chapter 3 and those parts are lost.",
+      "cs": "Odmítnutí Halifaxovy nabídky z hodinek udělá zmeškatelný předmět a přidá volitelné zavolání zpět pro části 2 a 3. Když ho ignoruješ, vyprší na konci 3. kapitoly a části přijdeš."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Shoot or spare is the final choice and only affects your Criminal Profile.",
+      "cs": "Zastřelit, nebo ušetřit je závěrečná volba a ovlivní jen tvůj Criminal Profile."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemknutí"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "About $2,500 in jewelry and cash from a storage container and a '32 Hustler to keep or sell. Accepting Halifax's offer gets the Crowex Octane Bobby Ambrose watch (Accessories > Watches). Finishing the first part unlocks Here, Kitty Kitty and Boobie Time.",
+      "cs": "Asi $2,500 v špercích a hotovosti ze skladového kontejneru a '32 Hustler k ponechání nebo prodeji. Přijetí Halifaxovy nabídky dá hodinky Crowex Octane Bobby Ambrose (Accessories > Watches). Dokončení první části odemkne Here, Kitty Kitty a Boobie Time."
+     }
+    }
+   ],
+   "related": [
+    "mission-here-kitty-kitty",
+    "mission-boobie-time"
+   ],
+   "sources": [
+    {
+     "title": "GTABase - Dubious Provenance walkthrough",
+     "url": "https://www.gtabase.com/gta-6/missions/dubious-provenance"
+    },
+    {
+     "title": "PowerPyx - Dubious Provenance (Visit the Antique Store)",
+     "url": "https://www.powerpyx.com/?p=369784"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-mami-knows-best",
+   "missionId": "mami-knows-best",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Mami Knows Best – GTA 6 mission walkthrough",
+    "cs": "Mami Knows Best – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Mami Knows Best in GTA 6 Chapter 3: objectives, tips, choices and rewards.",
+    "cs": "Postup misí Mami Knows Best v GTA 6 (3. kapitola): úkoly, tipy, volby a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "chapter-3",
+    "mission",
+    "mami-knows-best"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as Lucia. Mia Caminos, Lucia's mother, wants help with her first property for sale. You meet her in Peacock Bay and drive to a house in Hamlet.",
+      "cs": "Hraješ za Lucii. Matka Mia Caminos potřebuje pomoc s prvním nemovitostním prodejem. Sejdete se v Peacock Bay a pojedete k domu v Hamlet."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Meet Mia in Peacock Bay and drive to the property in Hamlet.",
+       "cs": "Sejdi se s Mií v Peacock Bay a dojeď k nemovitosti v Hamlet."
+      },
+      {
+       "en": "Explore the house, then clear junk from the front lawn into the blue dumpster.",
+       "cs": "Prohlédni dům a pak uklidi harampádí z předního trávníku do modrého kontejneru."
+      },
+      {
+       "en": "Help Mia pull a mattress out of the backyard pool.",
+       "cs": "Pomoz Mii vytáhnout matraci z bazénu na zahradě."
+      },
+      {
+       "en": "Shoot the alligator that grabs Mia.",
+       "cs": "Zastřel aligátora, který Mii popadne."
+      },
+      {
+       "en": "Optionally wreck the neighboring M7 gang house with the excavator.",
+       "cs": "Volitelně zdemoluj sousední dům gangu M7 bagrem."
+      },
+      {
+       "en": "Drive Mia's car to her office.",
+       "cs": "Odvez Miino auto do její kanceláře."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Wrecking the gang's house is optional, but any damage is permanent.",
+      "cs": "Zničení domu gangu je volitelné, ale jakékoli škody jsou trvalé."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Shoot the alligator quickly: if you are too slow, Mia dies and the mission fails.",
+      "cs": "Aligátora zastřel rychle: když to trvá příliš dlouho, Mia zemře a mise selže."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemknutí"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "No specific reward listed. Afterwards Lucia's call to aunt Lorena unlocks sending $5,000 through the BuckMe app, all at once or in smaller payments.",
+      "cs": "Žádná konkrétní odměna není uvedena. Po misi Luciin hovor tetě Loreně odemkne posílání $5,000 přes aplikaci BuckMe, najednou nebo po částech."
+     }
+    }
+   ],
+   "related": [
+    "mission-south-leonida-real-estate"
+   ],
+   "sources": [
+    {
+     "title": "GTABase - Mami Knows Best walkthrough",
+     "url": "https://www.gtabase.com/gta-6/missions/mami-knows-best"
+    },
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-tyrone",
+   "missionId": "tyrone",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Tyrone – GTA 6 mission walkthrough",
+    "cs": "Tyrone – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Tyrone in GTA 6 Chapter 3: objectives, tips, choices and rewards.",
+    "cs": "Postup misí Tyrone v GTA 6 (3. kapitola): úkoly, tipy, volby a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "chapter-3",
+    "mission",
+    "tyrone"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as Jason. Tyrone, the dealer who supplies Boobie, wants to talk at his apartment, the same one Jason visited with Dre'Quan in Dealer's Choice.",
+      "cs": "Hraješ za Jasona. Tyrone, dealer zásobující Boobieho, chce mluvit ve svém bytě, stejném, který Jason navštívil s Dre'Quanem v Dealer's Choice."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Go to Tyrone's apartment.",
+       "cs": "Jeď k Tyronovu bytu."
+      },
+      {
+       "en": "Knock, wait a moment to be let in, and talk to Tyrone.",
+       "cs": "Zaklepej, chvíli počkej, než tě pustí, a promluv si s Tyronem."
+      },
+      {
+       "en": "Listen to his pitch about Kitty Litter, a synthetic drug of unknown origin, and follow the lead from the woman doing his hair.",
+       "cs": "Poslechni si jeho nabídku ohledně Kitty Litter, syntetické drogy neznámého původu, a vezmi si stopu od ženy, která mu dělá vlasy."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "His greeting depends on whether you sold pure or cut product in Dealer's Choice.",
+      "cs": "Jeho přivítání závisí na tom, jestli jsi v Dealer's Choice prodal čisté, nebo ředěné zboží."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Tyrone buys whatever Jason picks up on the street, except Kitty Litter.",
+      "cs": "Tyrone vykoupí vše, co Jason sebere na ulici, kromě Kitty Litter."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemknutí"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "No reward listed; the mission leads straight into Here, Kitty Kitty.",
+      "cs": "Odměna není uvedena; mise plynule navazuje na Here, Kitty Kitty."
+     }
+    }
+   ],
+   "related": [
+    "mission-here-kitty-kitty"
+   ],
+   "sources": [
+    {
+     "title": "GTABase - Tyrone walkthrough",
+     "url": "https://www.gtabase.com/gta-6/missions/tyrone"
+    },
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-here-kitty-kitty",
+   "missionId": "here-kitty-kitty",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Here, Kitty Kitty – GTA 6 mission walkthrough",
+    "cs": "Here, Kitty Kitty – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Here, Kitty Kitty in GTA 6 Chapter 3: objectives, tips, choices and rewards.",
+    "cs": "Postup misí Here, Kitty Kitty v GTA 6 (3. kapitola): úkoly, tipy, volby a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "chapter-3",
+    "mission",
+    "here-kitty-kitty"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as Jason for Tyrone. Unlock: finish the first part of Dubious Provenance, then return to Tyrone's apartment complex in La Perle. Goal: track down Charles, who may know where Kitty Litter comes from.",
+      "cs": "Hraješ za Jasona pro Tyrona. Odemknutí: dokonči první část Dubious Provenance a vrať se do Tyronova bytového komplexu v La Perle. Cíl: vystopovat Charlese, který možná ví, odkud Kitty Litter pochází."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Go to Charles' apartment in Rockridge; Dook texts you his photo and address.",
+       "cs": "Jeď k Charlesovu bytu v Rockridge; Dook ti pošle jeho fotku a adresu."
+      },
+      {
+       "en": "Either bribe the neighbor for $20 (he points you to a friend in the shop downstairs) or break in and read the Aline's Thrift Store receipt in the bedroom for the next address.",
+       "cs": "Buď podplať souseda za $20 (pošle tě za kamarádem v obchodě dole), nebo se vloupej a v ložnici si přečti účtenku z Aline's Thrift Store s další adresou."
+      },
+      {
+       "en": "Head to the homeless camp on the northwest edge of La Perle and break open the ground-floor door.",
+       "cs": "Zamiř do tábora bezdomovců na severozápadním okraji La Perle a vyraž dveře v přízemí."
+      },
+      {
+       "en": "Chase Charles up the stairs on the far side of the building.",
+       "cs": "Pronásleduj Charlese po schodech na vzdálené straně budovy."
+      },
+      {
+       "en": "Once he goes over the wall, return down the stairs and search his body.",
+       "cs": "Až přeskočí zeď, vrať se po schodech dolů a prohledej jeho tělo."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Carry at least $20 in cash for the bribe.",
+      "cs": "Měj u sebe aspoň $20 v hotovosti na úplatek."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "If vagrants attack during the chase, use melee, not guns.",
+      "cs": "Pokud tě během honičky napadnou bezdomovci, použij pěsti místo zbraní."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemknutí"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "One unlock is listed but not named by the source.",
+      "cs": "Zdroj uvádí jedno odemknutí, ale nejmenuje ho."
+     }
+    }
+   ],
+   "related": [
+    "mission-tyrone"
+   ],
+   "sources": [
+    {
+     "title": "GTABase - Here Kitty Kitty walkthrough",
+     "url": "https://www.gtabase.com/gta-6/missions/here-kitty-kitty"
+    },
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-car-service",
+   "missionId": "car-service",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Car Service – GTA 6 mission walkthrough",
+    "cs": "Car Service – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Car Service in GTA 6 Chapter 3: objectives, tips, choices and rewards.",
+    "cs": "Postup misí Car Service v GTA 6 (3. kapitola): úkoly, tipy, volby a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "chapter-3",
+    "mission",
+    "car-service"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as Lucia for Raul Bautista. Unlock: finish Meet the Heders and wait about a day for a message from Raul on a blocked number. Starts at a marker in Salton, south Vice City.",
+      "cs": "Hraješ za Lucii pro Raula Bautistu. Odemknutí: dokonči Meet the Heders a asi den počkej na zprávu od Raula z blokovaného čísla. Začíná u značky v Salton v jižní části Vice City."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Take the gear from a car trunk: flash grenades and a silenced Klose K17 pistol.",
+       "cs": "Vezmi z kufru auta výbavu: oslepující granáty a Klose K17 s tlumičem."
+      },
+      {
+       "en": "Get into the chop shop yard; one approach is climbing the white van on the north side and walking the metal roof.",
+       "cs": "Dostaň se do dvora vrakoviště; jedna cesta vede přes bílou dodávku na severní straně a po plechové střeše."
+      },
+      {
+       "en": "Steal the Schafter V12 from the covered area next to a small room.",
+       "cs": "Ukradni Schafter V12 z krytého prostoru vedle malé místnosti."
+      },
+      {
+       "en": "Deliver the car to Leonida Auto World in the far northwest of Vice City; entering the lot triggers the cutscene.",
+       "cs": "Doruč auto do Leonida Auto World v daleko severozápadním rohu Vice City; vjezd na parkoviště spustí závěrečnou scénu."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "The silenced pistol keeps you hidden; if a fight starts, gang members arrive by car.",
+      "cs": "Pistole s tlumičem tě udrží skrytou; když začne boj, členové gangu přijedou autem."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "A dog often waits by a gate guard. Don't shoot it unless it attacks: harming dogs hurts your criminal profile a lot.",
+      "cs": "U strážného u brány často čeká pes. Nestřílej na něj, pokud neútočí: ublížení psům výrazně poškodí tvůj kriminální profil."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Leave before the police arrive and lose them if spotted.",
+      "cs": "Odjeď dřív, než dorazí policie, a při spatření se jí zbav."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemknutí"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "$3,000 and two unlocks; afterwards Randy becomes a vehicle drop-off contact.",
+      "cs": "$3,000 a dvě odemknutí; po misi se Randy stane kontaktem pro odvoz vozidel."
+     }
+    }
+   ],
+   "related": [
+    "mission-first-impressions",
+    "mission-top-billing"
+   ],
+   "sources": [
+    {
+     "title": "GTABase - Car Service walkthrough",
+     "url": "https://www.gtabase.com/gta-6/missions/car-service"
+    },
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-top-billing",
+   "missionId": "top-billing",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Top Billing – GTA 6 mission walkthrough",
+    "cs": "Top Billing – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Top Billing in GTA 6 Chapter 3: objectives, tips, choices and rewards.",
+    "cs": "Postup misí Top Billing v GTA 6 (3. kapitola): úkoly, tipy, volby a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "chapter-3",
+    "mission",
+    "top-billing"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as both characters for Dre'Quan Priest. Unlock: finish Car Service; Dre'Quan then invites you to the Jack of Hearts to see the Real Dimez perform.",
+      "cs": "Hraješ za obě postavy pro Dre'Quana Priesta. Odemknutí: dokonči Car Service; Dre'Quan vás pozve do Jack of Hearts na vystoupení Real Dimez."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Go backstage at the Jack of Hearts and meet Dre'Quan.",
+       "cs": "Jdi backstage v Jack of Hearts a sejdi se s Dre'Quanem."
+      },
+      {
+       "en": "Find the Dimez: ask the host at the door, then go to the parking lot.",
+       "cs": "Najdi Dimez: zeptej se hostitele u dveří a pak jdi na parkoviště."
+      },
+      {
+       "en": "Follow Roxy until a passing train cuts you off.",
+       "cs": "Sleduj Roxy, dokud vás nepřeruší projíždějící vlak."
+      },
+      {
+       "en": "Stop at Peewees, order food and return to Bae-Luxe's car.",
+       "cs": "Zastav u Peewees, objednej jídlo a vrať se k autu Bae-Luxe."
+      },
+      {
+       "en": "Get past Jacki at the south-side house party.",
+       "cs": "Dostaň se přes Jacki na domácí party na jihu."
+      },
+      {
+       "en": "Deal with Kamal, then cut the power at the green power box.",
+       "cs": "Vyřiď Kamala a pak vypni proud u zelené elektrické skříně."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "At the party, let Jacki's dog out through the kitchen so she leaves the doorway.",
+      "cs": "Na party vypusť Jackin pes kuchyní ven, aby se Jacki odlepila od dveří."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Knock Kamal out with a melee attack when he stands up to persuade Roxy to leave; miss the prompt and you must break into the room.",
+      "cs": "Kamala složit pěstí, když vstane a přemlouvá Roxy k odchodu; když prompt zmeškáš, musíš vyrazit dveře místnosti."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Power box: flip the switch on its left side (Jason does this while Lucia waits to follow Roxy out).",
+      "cs": "Elektrická skříň: přepni vypínač na její levé straně (dělá to Jason, zatímco Lucia čeká, aby odvedla Roxy)."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "The man begging at Peewees only changes the conversation, whatever you choose.",
+      "cs": "Žebrák u Peewees mění jen dialog, ať se rozhodneš jakkoli."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemknutí"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "One unlock, unnamed by the source.",
+      "cs": "Jedno odemknutí, zdroj ho nejmenuje."
+     }
+    }
+   ],
+   "related": [
+    "mission-car-service",
+    "mission-boobie-time"
+   ],
+   "sources": [
+    {
+     "title": "GTABase - Top Billing walkthrough",
+     "url": "https://www.gtabase.com/gta-6/missions/top-billing"
+    },
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-boobie-time",
+   "missionId": "boobie-time",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Boobie Time – GTA 6 mission walkthrough",
+    "cs": "Boobie Time – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Boobie Time in GTA 6 Chapter 3: objectives, tips, choices and rewards.",
+    "cs": "Postup misí Boobie Time v GTA 6 (3. kapitola): úkoly, tipy, volby a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "chapter-3",
+    "mission",
+    "boobie-time"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as Jason for Boobie Ike, with Yasmani featured. Unlock: finish the first part of Dubious Provenance, then go to the Jack of Hearts as Jason.",
+      "cs": "Hraješ za Jasona pro Boobieho Ikea, vystupuje i Yasmani. Odemknutí: dokonči první část Dubious Provenance a jdi jako Jason do Jack of Hearts."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Drive Boobie around and make the pickups: a parking lot a few blocks south, then stairs a short drive southwest.",
+       "cs": "Vozíš Boobieho a děláš vyzvednutí: parkoviště pár bloků na jih, pak schody kousek na jihozápad."
+      },
+      {
+       "en": "Go to the club building by the river in south-central Vice City.",
+       "cs": "Jeď k budově klubu u řeky v jižní části centra Vice City."
+      },
+      {
+       "en": "Chase the thieves on a Seashark along the river and get the cash bag back.",
+       "cs": "Pronásleduj zloděje na Seasharku po řece a získej zpět tašku s penězi."
+      },
+      {
+       "en": "Return to Boobie, then meet Yasmani at the smoke shop across the river.",
+       "cs": "Vrať se k Boobiemu a pak se sejdi s Yasmanim v obchodě s kouřením přes řeku."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Hold R3 during pickups to watch from inside the car, and honk at the second stop.",
+      "cs": "Při vyzvednutích drž R3 a sleduj z auta; u druhé zastávky zatroub."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "The thieves circle into a dead end while shooting, which makes them easy targets.",
+      "cs": "Zloději při střelbě zajíždějí do slepé uličky, takže jsou snadné cíle."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "If you shoot the thief from range, use Focus to spot the bag in the water.",
+      "cs": "Pokud zloděje sundáš z dálky, použij Focus a vyhledej tašku ve vodě."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Killing the thieves matters little for a Professional profile; recovering the money is what counts.",
+      "cs": "Zabití zlodějů pro profil Professional příliš nevadí; rozhoduje získání peněz zpět."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemknutí"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "One unlock, unnamed by the source. It leads to Yasmani's Jewelry Jobs.",
+      "cs": "Jedno odemknutí, zdroj ho nejmenuje. Navazují Yasmani's Jewelry Jobs."
+     }
+    }
+   ],
+   "related": [
+    "mission-yasmanis-jewelry-jobs"
+   ],
+   "sources": [
+    {
+     "title": "GTABase - Boobie Time walkthrough",
+     "url": "https://www.gtabase.com/gta-6/missions/boobie-time"
+    },
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-yasmanis-jewelry-jobs",
+   "missionId": "yasmanis-jewelry-jobs",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Yasmani's Jewelry Jobs – GTA 6 mission walkthrough",
+    "cs": "Yasmani's Jewelry Jobs – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Yasmani's Jewelry Jobs in GTA 6 Chapter 3: objectives, tips, choices and rewards.",
+    "cs": "Postup misí Yasmani's Jewelry Jobs v GTA 6 (3. kapitola): úkoly, tipy, volby a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "chapter-3",
+    "mission",
+    "yasmanis-jewelry-jobs"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Heist-style mission, played as both characters for Yasmani. Unlocked after Boobie Ike's Boobie Time. You rob three Vice City jewelry stores for specific items from their safes.",
+      "cs": "Loupežná mise za obě postavy pro Yasmaniho. Odemkne se po Boobie Time. Vykradeš tři klenotnictví ve Vice City kvůli konkrétním kouskům z jejich trezorů."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Plan the order: Yasmani wants one item per store. Deliver the first item to receive the Snap Gun.",
+       "cs": "Naplánuj pořadí: Yasmani chce jeden předmět z každého obchodu. První dodaný předmět ti vynese Snap Gun."
+      },
+      {
+       "en": "Casa de Empeño: steal a buffalo skull chain from the safe (code 1680).",
+       "cs": "Casa de Empeño: ukradni řetěz s býčí lebkou z trezoru (kód 1680)."
+      },
+      {
+       "en": "Richardson Jewelry: steal a diamond ring (code 6815).",
+       "cs": "Richardson Jewelry: ukradni diamantový prsten (kód 6815)."
+      },
+      {
+       "en": "Donovan Banks & Co.: steal an amethyst necklace (code 0104).",
+       "cs": "Donovan Banks & Co.: ukradni ametystový náhrdelník (kód 0104)."
+      },
+      {
+       "en": "Return to Yasmani's shop and sell the loot.",
+       "cs": "Vrať se do Yasmaniho obchodu a kořist prodej."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Do Casa de Empeño first: it's the smallest, has no back door, and is a quick loud job.",
+      "cs": "Začni v Casa de Empeño: je nejmenší, nemá zadní vchod a jde o rychlou hlasitou akci."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "The Snap Gun opens the back doors at Richardson and Donovan Banks without alarms.",
+      "cs": "Snap Gun otevře zadní dveře u Richardson a Donovan Banks bez alarmu."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Use the security boxes to erase footage so police don't get your description.",
+      "cs": "Přes bezpečnostní skříně smaž záznamy, aby policie nedostala tvůj popis."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "At Richardson and Donovan you can leave after the safe or clear the display cases for extra cash.",
+      "cs": "U Richardson a Donovan můžeš odejít po trezoru, nebo vybrat vitríny za další peníze."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "If you die or get arrested, you lose everything you stole.",
+      "cs": "Když zemřeš nebo tě zatknou, přijdeš o všechno, co jsi ukradl."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemknutí"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "$20,000 for the requested items plus the Snap Gun (the source mentions a second, unnamed unlock).",
+      "cs": "$20,000 za požadované předměty plus Snap Gun (zdroj zmiňuje druhé nepojmenované odemknutí)."
+     }
+    }
+   ],
+   "related": [
+    "mission-boobie-time"
+   ],
+   "sources": [
+    {
+     "title": "GTABase - Yasmanis Jewelry Jobs walkthrough",
+     "url": "https://www.gtabase.com/gta-6/missions/yasmanis-jewelry-jobs"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-first-impressions",
+   "missionId": "first-impressions",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "First Impressions – GTA 6 mission walkthrough",
+    "cs": "First Impressions – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of First Impressions in GTA 6 Chapter 3: objectives, tips, choices and rewards.",
+    "cs": "Postup misí First Impressions v GTA 6 (3. kapitola): úkoly, tipy, volby a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "chapter-3",
+    "mission",
+    "first-impressions"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": "hard",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as both characters for Raul Bautista. Unlock: finish Car Service, collect a car and meet Raul at the Waxman Island garage with both Jason and Lucia.",
+      "cs": "Hraješ za obě postavy pro Raula Bautistu. Odemknutí: dokonči Car Service, vezmi auto a sejdi se s Raulem v garáži na Waxman Island s Jasonem i Lucií."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Enter code 2404 on the garage wall panel; you then switch to Lucia.",
+       "cs": "Zadej na panelu u garáže kód 2404; poté přepneš na Lucii."
+      },
+      {
+       "en": "Drive to the Ocean Beach meeting point and pick up Raul; police arrive once he is in.",
+       "cs": "Dojeď na místo srazu v Ocean Beach a vyzvedni Raula; jakmile nastoupí, dorazí policie."
+      },
+      {
+       "en": "Hold off the cops: Jason shoots while Lucia drives. After the crash, keep officers away, then reverse out to the street.",
+       "cs": "Odrážej policii: Jason střílí, Lucia řídí. Po nehodě udrž policisty od auta a pak vycouvej na ulici."
+      },
+      {
+       "en": "Escape toward Rialto Islands, avoiding police cars, and jump the partly raised bridge to shake them.",
+       "cs": "Uteč směrem k Rialto Islands, vyhýbej se policejním autům a přeskoč částečně zdvižený most, abys je setřásl."
+      },
+      {
+       "en": "Park in the marked lot, leave quickly and take the nearby van.",
+       "cs": "Zaparkuj v označeném parkovišti, rychle vystup a vezmi blízkou dodávku."
+      },
+      {
+       "en": "Drive Raul to Bayside; the mission ends when he gets out.",
+       "cs": "Odvez Raula do Bayside; mise končí, když vystoupí."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "To keep a Professional or Hardened rating, shoot tires and engines and hit officers in the legs. Shooting drivers pushes you toward Violent.",
+      "cs": "Pro rating Professional nebo Hardened střílej do pneumatik a motorů a policisty zasahuj do nohou. Střelba do řidičů tě posouvá k Violent."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Heal Jason from your inventory if his health drops.",
+      "cs": "Pokud Jasonovi klesne zdraví, vyléčíš ho z inventáře."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemknutí"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "$3,000.",
+      "cs": "$3,000."
+     }
+    }
+   ],
+   "related": [
+    "mission-caught-slipping"
+   ],
+   "sources": [
+    {
+     "title": "GTABase - First Impressions walkthrough",
+     "url": "https://www.gtabase.com/gta-6/missions/first-impressions"
+    },
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-caught-slipping",
+   "missionId": "caught-slipping",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Caught Slipping – GTA 6 mission walkthrough",
+    "cs": "Caught Slipping – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Caught Slipping in GTA 6 Chapter 3: objectives, tips, choices and rewards.",
+    "cs": "Postup misí Caught Slipping v GTA 6 (3. kapitola): úkoly, tipy, volby a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "chapter-3",
+    "mission",
+    "caught-slipping"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as both characters, no giver. It triggers automatically the next time you try to enter the Bayside apartment in Chapter 3, once Boobie Time and First Impressions are done.",
+      "cs": "Hraješ za obě postavy, bez zadavatele. Spustí se automaticky, když se v 3. kapitole příště pokusíš vejít do bytu v Bayside, po dokončení Boobie Time a First Impressions."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Find the apartment door jammed and chase the first thief through the construction site next door.",
+       "cs": "Najdi zaseknuté dveře bytu a pronásleduj prvního zloděje přes sousední staveniště."
+      },
+      {
+       "en": "Search the thief's bag.",
+       "cs": "Prohledej zlodějovu tašku."
+      },
+      {
+       "en": "Catch the second thief; if you lose him, you switch to the other character at his parked car.",
+       "cs": "Chyť druhého zloděje; když ho ztratíš, přepneš na druhou postavu u jeho zaparkovaného auta."
+      },
+      {
+       "en": "Go to Big House Storage south of the apartment and take the elevator to your storage unit.",
+       "cs": "Jeď do Big House Storage jižně od bytu a výtahem vyjeď ke svému skladu."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Draw a gun and use Focus to aim at the thieves' legs, then run up to search the bag.",
+      "cs": "Vytáhni zbraň a pomocí Focusu mířit na nohy zlodějů, pak k nim doběhni a prohledej tašku."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Threaten the thief at the parked car and he drops the bag as he runs.",
+      "cs": "Pohrozit zloději u zaparkovaného auta a při útěku upustí tašku."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemknutí"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "One unlock, unnamed by the source.",
+      "cs": "Jedno odemknutí, zdroj ho nejmenuje."
+     }
+    }
+   ],
+   "related": [
+    "mission-first-impressions",
+    "mission-crosstown-traffic"
+   ],
+   "sources": [
+    {
+     "title": "GTABase - Caught Slipping walkthrough",
+     "url": "https://www.gtabase.com/gta-6/missions/caught-slipping"
+    },
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-crosstown-traffic",
+   "missionId": "crosstown-traffic",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Crosstown Traffic – GTA 6 mission walkthrough",
+    "cs": "Crosstown Traffic – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Crosstown Traffic in GTA 6 Chapter 3: objectives, tips, choices and rewards.",
+    "cs": "Postup misí Crosstown Traffic v GTA 6 (3. kapitola): úkoly, tipy, volby a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "chapter-3",
+    "mission",
+    "crosstown-traffic"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": "hard",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as both characters; Raul Bautista is the contact and Karim features. Unlock: finish Car Service and take Raul's call. Starting it as either character starts it for both: Lucia at the Courtyard Bar in Stockyard, or Jason at the boatyard in La Perle.",
+      "cs": "Hraješ za obě postavy; kontaktem je Raul Bautista a objeví se Karim. Odemknutí: dokonči Car Service a vezmi Raulův hovor. Spuštění za kteroukoli postavu spustí misi pro obě: Lucia v Courtyard Bar ve Stockyard, nebo Jason v loděnici v La Perle."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "As Jason, follow the boats down the river.",
+       "cs": "Jako Jason sleduj lodě po řece."
+      },
+      {
+       "en": "As Lucia, catch the metro.",
+       "cs": "Jako Lucia stihni metro."
+      },
+      {
+       "en": "Confront the Guardia brother on the train.",
+       "cs": "Konfrontuj bratra Guardiových ve vlaku."
+      },
+      {
+       "en": "As Jason, hijack the boat.",
+       "cs": "Jako Jason unes loď."
+      },
+      {
+       "en": "As Lucia, stop the train.",
+       "cs": "Jako Lucia zastav vlak."
+      },
+      {
+       "en": "Defend the boat during the chase.",
+       "cs": "Braň loď během pronásledování."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Stick to the dirt paths along the bank to keep up with the boats.",
+      "cs": "Drž se hliněných cest podél břehu, abys lodím stačil."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "If you miss the train, grab a nearby scooter or bike, or sprint to the next station.",
+      "cs": "Když vlak minneš, vezmi blízký skútr nebo kolo, nebo se rozběhni na další stanici."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "On the train, knock out attackers in melee and hit the emergency Stop button at the back before the next station.",
+      "cs": "Ve vlaku složit útočníky v ráně a před další stanicí stiskni nouzové tlačítko Stop vzadu."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Boat assault: take out the nearest boat's crew first, then the gunner on the target boat. Open the rear seats for an assault rifle and body armor; ammo is unlimited.",
+      "cs": "Útok na loď: nejdřív vyřaď posádku nejbližší lodi, pak střelce na cílové lodi. V zadních sedadlech je útočná puška a neprůstřelná vesta; střelivo je neomezené."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Shoot the helicopter pilot through the windshield to bring it down quickly.",
+      "cs": "Pilota vrtulníku střel přes čelní sklo a sestřelíš ho rychle."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemknutí"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "$3,000.",
+      "cs": "$3,000."
+     }
+    }
+   ],
+   "related": [
+    "mission-credit-check"
+   ],
+   "sources": [
+    {
+     "title": "GTABase - Crosstown Traffic walkthrough",
+     "url": "https://www.gtabase.com/gta-6/missions/crosstown-traffic"
+    },
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-credit-check",
+   "missionId": "credit-check",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Credit Check – GTA 6 mission walkthrough",
+    "cs": "Credit Check – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Credit Check in GTA 6 Chapter 3: objectives, tips, choices and rewards.",
+    "cs": "Postup misí Credit Check v GTA 6 (3. kapitola): úkoly, tipy, volby a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "chapter-3",
+    "mission",
+    "credit-check"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": "hard",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as both characters for Raul Bautista. Unlock: finish Crosstown Traffic and take Raul's call. Starts at the marker near the Vice Vinyl mod shop, where you use the intercom with both characters.",
+      "cs": "Hraješ za obě postavy pro Raula Bautistu. Odemknutí: dokonči Crosstown Traffic a vezmi Raulův hovor. Začíná u značky poblíž tuningového obchodu Vice Vinyl, kde na interkom zazvoníte oběma postavami."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Meet the crew at Raul's base: Andrea upstairs, Karim across the room.",
+       "cs": "Seznam se s partou v Raulově základně: Andrea nahoře, Karim na druhé straně místnosti."
+      },
+      {
+       "en": "Rob the Fleeca branch in Washington Beach.",
+       "cs": "Vykradni pobočku Fleeca ve Washington Beach."
+      },
+      {
+       "en": "Hit the second Fleeca, which Karim marks while police search around the first.",
+       "cs": "Přepadni druhou Fleecu, kterou označí Karim, zatímco policie prohledává okolí první."
+      },
+      {
+       "en": "Hit the largest Fleeca branch further south.",
+       "cs": "Přepadni největší pobočku Fleeca dál na jih."
+      },
+      {
+       "en": "Escape and regroup at the Bayside apartment, then open the door.",
+       "cs": "Uteč a sejdi se v bytě v Bayside, pak otevři dveře."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Take the masks from Andrea and the Dye Pack Jammer from Karim; the jammer lets you steal marked bills from banks and Payday Loans stores. Sticky bombs are on the desk next to Karim.",
+      "cs": "Vezmi masky od Andrey a Dye Pack Jammer od Karima; jammer umožní krást označené bankovky z bank i obchodů Payday Loans. Lepicí bomby leží na stole vedle Karima."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Raul judges professionalism: avoid killing civilians and don't linger. If a guard draws, disarm him or shoot his knees to keep a Professional rating.",
+      "cs": "Raul hodnotí profesionalitu: nezabíjej civilisty a nezdržuj se. Když strážný tasí zbraň, odzbroj ho nebo mu střel do kolen kvůli ratingu Professional."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Second bank: go alone via the back door, use the teller's safe code and explosives.",
+      "cs": "Druhá banka: jdi sám zadním vchodem, použij kód trezoru od pokladní a výbušniny."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Final bank: park facing the road. Swap characters if one bag is full; a single bag loots faster.",
+      "cs": "Poslední banka: zaparkuj čelem k silnici. Přepni postavu, když je jedna taška plná; jedna taška se plní rychleji."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "A large police response can make Raul call off the job.",
+      "cs": "Velká reakce policie může způsobit, že Raul akci odvolá."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemknutí"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "$6,000 and two unlocks (unnamed by the source). You pick up the robbery masks here.",
+      "cs": "$6,000 a dvě odemknutí (zdroj je nejmenuje). Tady získáš loupežné masky."
+     }
+    }
+   ],
+   "related": [
+    "mission-clonin-keys-makin-gs"
+   ],
+   "sources": [
+    {
+     "title": "GTABase - Credit Check walkthrough",
+     "url": "https://www.gtabase.com/gta-6/missions/credit-check"
+    },
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-clonin-keys-makin-gs",
+   "missionId": "clonin-keys-makin-gs",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Clonin' Keys, Makin' Gs – GTA 6 mission walkthrough",
+    "cs": "Clonin' Keys, Makin' Gs – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Clonin' Keys, Makin' Gs in GTA 6 Chapter 3: objectives, tips, choices and rewards.",
+    "cs": "Postup misí Clonin' Keys, Makin' Gs v GTA 6 (3. kapitola): úkoly, tipy, volby a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "chapter-3",
+    "mission",
+    "clonin-keys-makin-gs"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as both characters for Randy. Unlock: finish Crosstown Traffic. The target Zorrusso sits in the walled parking garage of Hathaway Apartments in Ocean Beach.",
+      "cs": "Hraješ za obě postavy pro Randyho. Odemknutí: dokonči Crosstown Traffic. Cílové Zorrusso stojí v oploceném parkovacím domě Hathaway Apartments v Ocean Beach."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Get into the garage by climbing the wall; the car is on the ground floor, east side.",
+       "cs": "Dostaň se do garáže přes zeď; auto stojí v přízemí na východní straně."
+      },
+      {
+       "en": "Install the Key Cloner app (key_cloner_v1.6.9), which the mission gives both characters.",
+       "cs": "Nainstaluj aplikaci Key Cloner (key_cloner_v1.6.9), kterou mise dá oběma postavám."
+      },
+      {
+       "en": "Steal the Zorrusso by cloning its key.",
+       "cs": "Ukradni Zorrusso naklonováním klíče."
+      },
+      {
+       "en": "Drive it to Randy's showroom.",
+       "cs": "Odvez ho do Randyho showroomu."
+      },
+      {
+       "en": "Follow Randy to his board and review his Wish List of rare cars.",
+       "cs": "Následuj Randyho k jeho tabuli a prohlédni si jeho Wish List vzácných aut."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Use the door, then the Key Cloner. When the indicator turns pink, push in the correct direction.",
+      "cs": "Použij dveře a pak Key Cloner. Když indikátor zrůžoví, zatlač správným směrem."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "The car has a tracker (red minimap icon). Driving too slowly fills its bar and alerts police; near the showroom the icon turns grey and the tracker shuts off.",
+      "cs": "Auto má tracker (červená ikona na minimapě). Pomalá jízda plní jeho ukazatel a přivolá policii; u showroomu ikona zešedne a tracker se vypne."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "If it triggers you get 2 stars; moving to another district clears them if no one is chasing you.",
+      "cs": "Když se spustí, dostaneš 2 hvězdy; přesun do jiné čtvrti je smaže, pokud tě nikdo nepronásleduje."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Wish List cars are optional but needed for the Supply & Demand trophy; locations start unknown, and Randy gives hints one at a time.",
+      "cs": "Auta z Wish Listu jsou volitelná, ale potřebná na trofej Supply & Demand; polohy zprvu neznáš a Randy dává nápovědy po jedné."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemknutí"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "$21,250 plus a $10,000 bonus for delivering the car undamaged, and three unlocks (unnamed). Unlocks the Key Cloner app for keyless-ignition cars.",
+      "cs": "$21,250 plus bonus $10,000 za doručení bez poškození a tři odemknutí (nepojmenovaná). Odemkne aplikaci Key Cloner pro auta s bezklíčovým zapalováním."
+     }
+    }
+   ],
+   "related": [
+    "mission-sinfrontera-national-bank"
+   ],
+   "sources": [
+    {
+     "title": "GTABase - Clonin Keys Makin Gs walkthrough",
+     "url": "https://www.gtabase.com/gta-6/missions/clonin-keys-makin-gs"
+    },
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-sinfrontera-national-bank",
+   "missionId": "sinfrontera-national-bank",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Sinfrontera National Bank – GTA 6 mission walkthrough",
+    "cs": "Sinfrontera National Bank – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Sinfrontera National Bank in GTA 6 Chapter 3: objectives, tips, choices and rewards.",
+    "cs": "Postup misí Sinfrontera National Bank v GTA 6 (3. kapitola): úkoly, tipy, volby a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "chapter-3",
+    "mission",
+    "sinfrontera-national-bank"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Heist setup, played as both characters for Raul Bautista, with Andrea featured. Unlock: finish Credit Check and take Raul's call. The bank is in Tequesta, where the La Polilla Negra cartel launders money. Enter by the main stairs.",
+      "cs": "Příprava loupeže, hraješ za obě postavy pro Raula Bautistu, objeví se Andrea. Odemknutí: dokonči Credit Check a vezmi Raulův hovor. Banka je v Tequestě, kde kartel La Polilla Negra pere peníze. Vstup po hlavních schodech."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Go to the bank.",
+       "cs": "Jeď do banky."
+      },
+      {
+       "en": "As Lucia, stand at a nearby table with Jason to blend in with customers.",
+       "cs": "Jako Lucia stůj s Jasonem u blízkého stolu, abyste splynuli se zákazníky."
+      },
+      {
+       "en": "Spot the security features: cameras above the counter, the man in the pink suit, two guards by the elevators and the security panel between them.",
+       "cs": "Najdi bezpečnostní prvky: kamery nad přepážkou, muže v růžovém obleku, dva strážné u výtahů a bezpečnostní panel mezi nimi."
+      },
+      {
+       "en": "When Raul calls you upstairs, sit in the chair to end the mission.",
+       "cs": "Když tě Raul zavolá nahoru, sedni si na židli a mise skončí."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Turn on Focus to highlight points of interest and hold the inspect button on each.",
+      "cs": "Zapni Focus pro zvýraznění bodů zájmu a u každého drž tlačítko prohlídky."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Stay away from the elevators and secure areas or a guard will question you.",
+      "cs": "Drž se dál od výtahů a zabezpečených prostor, jinak tě strážný vyslechne."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemknutí"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "No reward listed. Next you must find security expert Nicole Park.",
+      "cs": "Odměna není uvedena. Dále musíš najít bezpečnostní expertku Nicole Park."
+     }
+    }
+   ],
+   "related": [
+    "mission-security-expert"
+   ],
+   "sources": [
+    {
+     "title": "GTABase - Sinfrontera National Bank walkthrough",
+     "url": "https://www.gtabase.com/gta-6/missions/sinfrontera-national-bank"
+    },
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-security-expert",
+   "missionId": "security-expert",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Security Expert – GTA 6 mission walkthrough",
+    "cs": "Security Expert – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Security Expert in GTA 6 Chapter 3: objectives, tips, choices and rewards.",
+    "cs": "Postup misí Security Expert v GTA 6 (3. kapitola): úkoly, tipy, volby a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "chapter-3",
+    "mission",
+    "security-expert"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as both characters for Raul Bautista, with Nicole Park featured. It starts immediately after Sinfrontera National Bank. Goal: pick up Nicole, the bank's security expert, from a house in Waning Sands.",
+      "cs": "Hraješ za obě postavy pro Raula Bautistu, objeví se Nicole Park. Začíná hned po Sinfrontera National Bank. Cíl: vyzvednout Nicole, bezpečnostní expertku banky, z domu ve Waning Sands."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Drive to Waning Sands and park near the marked house.",
+       "cs": "Dojeď do Waning Sands a zaparkuj poblíž označeného domu."
+      },
+      {
+       "en": "Sneak in through the back door to the northeast bedroom.",
+       "cs": "Vkradni se zadním vchodem do severovýchodní ložnice."
+      },
+      {
+       "en": "Carry Nicole out and put her in the trunk at the front of the house.",
+       "cs": "Vynes Nicole ven a ulož ji do kufru před domem."
+      },
+      {
+       "en": "Bring her to the planning room in Stockyard.",
+       "cs": "Odvez ji do plánovací místnosti ve Stockyard."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Stealth: follow Jason closely while carrying Nicole so guards don't notice.",
+      "cs": "Stealth: při nošení Nicole jdi těsně za Jasonem, ať si strážní nevšimnou."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Loud: guards at the front, back and arriving by car react to gunfire, which also draws police.",
+      "cs": "Hlučně: strážní vpředu, vzadu i přijíždějící autem reagují na střelbu, která přivolá i policii."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "A watch (collectible) is in the bedroom; grab it before taking Nicole. Use a car with room for three.",
+      "cs": "V ložnici leží hodinky (sběratelský předmět); vezmi je před odnesením Nicole. Použij auto s místem pro tři."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemknutí"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "No reward listed; Nicole agrees to join the crew.",
+      "cs": "Odměna není uvedena; Nicole souhlasí, že se přidá k partě."
+     }
+    }
+   ],
+   "related": [
+    "mission-heist-planning"
+   ],
+   "sources": [
+    {
+     "title": "GTABase - Security Expert walkthrough",
+     "url": "https://www.gtabase.com/gta-6/missions/security-expert"
+    },
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-heist-planning",
+   "missionId": "heist-planning",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Heist Planning – GTA 6 mission walkthrough",
+    "cs": "Heist Planning – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Heist Planning in GTA 6 Chapter 3: objectives, tips, choices and rewards.",
+    "cs": "Postup misí Heist Planning v GTA 6 (3. kapitola): úkoly, tipy, volby a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "chapter-3",
+    "mission",
+    "heist-planning"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Heist tracker rather than a mission with its own tasks. Raul Bautista is assembling the crew; the in-game card reads Complete prep work. This is based on a single source.",
+      "cs": "Jde o sledovač loupeže, ne o misi s vlastními úkoly. Raul Bautista sestavuje partu; karta ve hře říká Complete prep work. Údaje vycházejí z jediného zdroje."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Play the prep missions as they appear on the map: Company Property, Safe Word, The Missing Link and Hidden Charges.",
+       "cs": "Hraj přípravné mise, jak se objevují na mapě: Company Property, Safe Word, The Missing Link a Hidden Charges."
+      },
+      {
+       "en": "When all prep work is complete, Raul contacts you to start The Cartel Heist.",
+       "cs": "Po dokončení všech příprav se Raul ozve a spustí The Cartel Heist."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "There is nothing to do for Heist Planning itself; it completes along the way.",
+      "cs": "Na samotném Heist Planning není co dělat; dokončí se průběžně."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemknutí"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "No rewards listed.",
+      "cs": "Odměny nejsou uvedeny."
+     }
+    }
+   ],
+   "related": [
+    "mission-company-property",
+    "mission-the-cartel-heist"
+   ],
+   "sources": [
+    {
+     "title": "GTABase - Heist Planning walkthrough",
+     "url": "https://www.gtabase.com/gta-6/missions/heist-planning"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-ride-or-die",
+   "missionId": "ride-or-die",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Ride or Die – GTA 6 mission walkthrough",
+    "cs": "Ride or Die – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Ride or Die in GTA 6 Chapter 3: objectives, tips, choices and rewards.",
+    "cs": "Postup misí Ride or Die v GTA 6 (3. kapitola): úkoly, tipy, volby a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "chapter-3",
+    "mission",
+    "ride-or-die"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as Jason for Dre'Quan Priest. Unlock: finish Credit Check, wait about a day for Dre'Quan's text, then go alone as Jason to the Jack of Hearts in Crosstown.",
+      "cs": "Hraješ za Jasona pro Dre'Quana Priesta. Odemknutí: dokonči Credit Check, asi den počkej na Dre'Quanovu zprávu a jdi sám jako Jason do Jack of Hearts v Crosstownu."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Meet Dre'Quan outside the Jack of Hearts.",
+       "cs": "Sejdi se s Dre'Quanem před Jack of Hearts."
+      },
+      {
+       "en": "Get a pair of DWNPLY's sneakers (Eris store, Downtown waterfront).",
+       "cs": "Sežeň botasky od DWNPLY (obchod Eris, nábřeží v Downtownu)."
+      },
+      {
+       "en": "Enter the VIP lounge upstairs.",
+       "cs": "Vejdi do VIP salonku v patře."
+      },
+      {
+       "en": "Lift DWNPLY's keys while he signs the sneakers.",
+       "cs": "Zvedni DWNPLY klíče, zatímco podepisuje botasky."
+      },
+      {
+       "en": "Find his car on the east side of the lot.",
+       "cs": "Najdi jeho auto na východní straně parkoviště."
+      },
+      {
+       "en": "Deliver it to the Stockyard Speedshop.",
+       "cs": "Doruč ho do Stockyard Speedshop."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Throw a basketball at the sneaker seller after he walks off so he drops the bag and you get the sneakers free.",
+      "cs": "Hoď po prodavači botasek basketbal, až odejde; upustí tašku a botasky máš zadarmo."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "No sneakers? Pay the bouncer $250 and have DWNPLY sign a coaster. Choosing Show Shoes gets you past the bouncer free.",
+      "cs": "Žádné botasky? Zaplať vyhazovači $250 a nech DWNPLY podepsat podtácek. Volba Show Shoes tě projde zdarma."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Answering For Me when asked who the signature is for shortens the signing and misses the first key-lift window; you still get two more.",
+      "cs": "Odpověď For Me na otázku, komu podpis patří, zkrátí podepisování a zmešká první okno ke krádeži klíčů; máš ještě dvě."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Escape: swerve left and right to shake the gang member on the hood; leave the red map area to lose pursuers.",
+      "cs": "Útěk: kličkováním doleva a doprava setřes člena gangu z kapoty; opuštěním červené oblasti na mapě se zbavíš pronásledovatelů."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "A Vice City Narcos collectible card is in the first-floor staff room.",
+      "cs": "V zázemí v prvním patře leží sběratelská karta Vice City Narcos."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemknutí"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "No reward listed by the source.",
+      "cs": "Zdroj neuvádí odměnu."
+     }
+    }
+   ],
+   "related": [
+    "mission-cooties"
+   ],
+   "sources": [
+    {
+     "title": "GTABase - Ride Or Die walkthrough",
+     "url": "https://www.gtabase.com/gta-6/missions/ride-or-die"
+    },
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-company-property",
+   "missionId": "company-property",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Company Property – GTA 6 mission walkthrough",
+    "cs": "Company Property – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Company Property in GTA 6 Chapter 3: objectives, tips, choices and rewards.",
+    "cs": "Postup misí Company Property v GTA 6 (3. kapitola): úkoly, tipy, volby a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "chapter-3",
+    "mission",
+    "company-property"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": "hard",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as both characters for Brian Heder. Unlock: finish Security Expert, then meet Brian at Skeeter's bar in south Hamlet. It is a heist prep mission.",
+      "cs": "Hraješ za obě postavy pro Briana Hedera. Odemknutí: dokonči Security Expert a sejdi se s Brianem v baru Skeeter's v jižním Hamlet. Jde o přípravnou misi loupeže."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Meet Brian at Skeeter's.",
+       "cs": "Sejdi se s Brianem v Skeeter's."
+      },
+      {
+       "en": "Load the weapons at the airfield south of Hamlet.",
+       "cs": "Naložte zbraně na letišti jižně od Hamletu."
+      },
+      {
+       "en": "Fight off the IAA.",
+       "cs": "Odraz IAA."
+      },
+      {
+       "en": "Take off.",
+       "cs": "Vzlétněte."
+      },
+      {
+       "en": "Protect the cargo.",
+       "cs": "Chraň náklad."
+      },
+      {
+       "en": "Crash-land the plane in the colorful field right of the river.",
+       "cs": "Nouzově přistaň s letadlem na barevném poli napravo od řeky."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Reload only when no vehicle is right behind you.",
+      "cs": "Přebíjej jen tehdy, když ti nikdo nejede těsně za zády."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Don't leave Pete behind during the escape, or you permanently lose access to some optional content.",
+      "cs": "Nenechávej Peta při útěku za sebou, jinak trvale přijdeš o část volitelného obsahu."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "The cargo you save sets how many explosives you get in Hidden Charges, and the crew's gun mods in The Cartel Heist. Saving all of it earns a Professional bonus.",
+      "cs": "Zachráněný náklad určuje počet výbušnin v Hidden Charges i modifikace zbraní party v The Cartel Heist. Záchrana všeho přinese bonus Professional."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemknutí"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "One unlock, unnamed by the source.",
+      "cs": "Jedno odemknutí, zdroj ho nejmenuje."
+     }
+    }
+   ],
+   "related": [
+    "mission-heist-planning",
+    "mission-hidden-charges"
+   ],
+   "sources": [
+    {
+     "title": "GTABase - Company Property walkthrough",
+     "url": "https://www.gtabase.com/gta-6/missions/company-property"
+    },
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-the-missing-link",
+   "missionId": "the-missing-link",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "The Missing Link – GTA 6 mission walkthrough",
+    "cs": "The Missing Link – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of The Missing Link in GTA 6 Chapter 3: objectives, tips, choices and rewards.",
+    "cs": "Postup misí The Missing Link v GTA 6 (3. kapitola): úkoly, tipy, volby a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "chapter-3",
+    "mission",
+    "the-missing-link"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as Lucia for Andrea. Unlock: finish Company Property, then go alone as Lucia to Sloppy Molly's in Watson Bay. Another heist prep mission.",
+      "cs": "Hraješ za Lucii pro Andreu. Odemknutí: dokonči Company Property a jdi sama jako Lucia do Sloppy Molly's ve Watson Bay. Další přípravná mise loupeže."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Meet Andrea in Watson Bay.",
+       "cs": "Sejdi se s Andreou ve Watson Bay."
+      },
+      {
+       "en": "Get to Monty at the warehouse cockfight venue and knock him out.",
+       "cs": "Dostaň se v hale s kohoutími zápasy k Montymu a složit ho."
+      },
+      {
+       "en": "Fight your way out.",
+       "cs": "Prostřílej se ven."
+      },
+      {
+       "en": "Drive to Vice City, interrogate Monty, then decide his fate at the backyard alligator pool.",
+       "cs": "Odjeď do Vice City, vyslechni Montyho a pak rozhodni o jeho osudu u bazénu s aligátory na dvorku."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "After killing the first enemy, return to the photo room for Monty's pistol, a variant weapon you can only get this way.",
+      "cs": "Po zabití prvního nepřítele se vrať do fotokomory pro Montyho pistoli, variantní zbraň, kterou jinak nezískáš."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Ignore the gang members chasing you on the drive; you lose them shortly after leaving Hamlet.",
+      "cs": "Honící členy gangu při jízdě ignoruj; kousek za Hamletem se jich zbavíš."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Answer every question without killing Monty to earn the Professional bonus.",
+      "cs": "Když odpovíš na všechny otázky a Montyho nezabiješ, získáš bonus Professional."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Dropping Monty fully into the pool kills him; the mission ends either way once you decide.",
+      "cs": "Úplné spuštění Montyho do bazénu ho zabije; mise skončí tak či onak, jakmile se rozhodneš."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemknutí"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "One unlock, unnamed by the source.",
+      "cs": "Jedno odemknutí, zdroj ho nejmenuje."
+     }
+    }
+   ],
+   "related": [
+    "mission-heist-planning",
+    "mission-safe-word"
+   ],
+   "sources": [
+    {
+     "title": "GTABase - The Missing Link walkthrough",
+     "url": "https://www.gtabase.com/gta-6/missions/the-missing-link"
+    },
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-safe-word",
+   "missionId": "safe-word",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Safe Word – GTA 6 mission walkthrough",
+    "cs": "Safe Word – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Safe Word in GTA 6 Chapter 3: objectives, tips, choices and rewards.",
+    "cs": "Postup misí Safe Word v GTA 6 (3. kapitola): úkoly, tipy, volby a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "chapter-3",
+    "mission",
+    "safe-word"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as both characters for Nicole Park. Unlock: finish Company Property, then talk to Nicole at Raul's compound in Stockyard. A heist prep mission that teaches safecracking.",
+      "cs": "Hraješ za obě postavy pro Nicole Park. Odemknutí: dokonči Company Property a promluv s Nicole v Raulově areálu ve Stockyard. Přípravná mise loupeže, která tě učí páčit trezory."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Talk to Nicole at the compound.",
+       "cs": "Promluv s Nicole v areálu."
+      },
+      {
+       "en": "Sneak onto the film set at Gil's mansion in Peacock Estates, far south.",
+       "cs": "Vkradni se na filmové place u Gilova sídla v Peacock Estates na dalekém jihu."
+      },
+      {
+       "en": "Play your part, then find the safe (the remote is in the left drawer of Gil's office desk).",
+       "cs": "Zahraj svou roli a najdi trezor (dálkový ovladač je v levé zásuvce stolu v Gilově kanceláři)."
+      },
+      {
+       "en": "Pull the safe out and deliver it to Felipe's garage in the west, passing the cemetery.",
+       "cs": "Vytáhni trezor a doruč ho do Felipeho garáže na západě, cestou kolem hřbitova."
+      },
+      {
+       "en": "Practice safecracking on the practice safe.",
+       "cs": "Vyzkoušej si páčení trezoru na cvičném trezoru."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Practice as often as you like: the mechanics match the chapter's final heist, and Nicole resets any failed step. You can postpone it and return before the heist.",
+      "cs": "Cvič, kolikrát chceš: mechanika odpovídá závěrečné loupeži kapitoly a Nicole každý nepovedený krok resetuje. Můžeš to odložit a vrátit se před loupeží."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "The Simplified Mini Games setting makes the minigames easier.",
+      "cs": "Nastavení Simplified Mini Games zjednoduší minihry."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "During the safe delivery drive, hitting cyclists or gravestones gives you a Psycho criminal rating.",
+      "cs": "Při převozu trezoru srážka cyklistů nebo náhrobků dá rating Psycho."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Choosing to take part in the film shoot makes Lucia unhappy.",
+      "cs": "Rozhodnutí zúčastnit se natáčení Lucii znelíbí."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemknutí"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "$1,500 and Gil's Kalinga .50 variant pistol from the practice safe, plus one unnamed unlock.",
+      "cs": "$1,500 a variantní pistole Gil's Kalinga .50 z cvičného trezoru, plus jedno nepojmenované odemknutí."
+     }
+    }
+   ],
+   "related": [
+    "mission-heist-planning",
+    "mission-the-missing-link"
+   ],
+   "sources": [
+    {
+     "title": "GTABase - Safe Word walkthrough",
+     "url": "https://www.gtabase.com/gta-6/missions/safe-word"
+    },
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-cooties",
+   "missionId": "cooties",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Cooties – GTA 6 mission walkthrough",
+    "cs": "Cooties – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Cooties in GTA 6 Chapter 3: objectives, tips, choices and rewards.",
+    "cs": "Postup misí Cooties v GTA 6 (3. kapitola): úkoly, tipy, volby a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "chapter-3",
+    "mission",
+    "cooties"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as Lucia for Dre'Quan Priest, with Bae-Luxe featured. Unlock: finish Ride or Die, wait a couple of in-game days for Dre'Quan to call, then go to the marker in Crosstown.",
+      "cs": "Hraješ za Lucii pro Dre'Quana Priesta, objeví se Bae-Luxe. Odemknutí: dokonči Ride or Die, počkej pár herních dní na Dre'Quanův hovor a jdi k značce v Crosstownu."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Meet Dre'Quan in Crosstown.",
+       "cs": "Sejdi se s Dre'Quanem v Crosstownu."
+      },
+      {
+       "en": "Shoot the music video for the Dimez' song Cooties using DWNPLY's stolen car.",
+       "cs": "Natoč videoklip k písni Cooties od Dimez s ukradeným autem DWNPLY."
+      },
+      {
+       "en": "Escape DWNPLY's crew; leave the red area on the map.",
+       "cs": "Uteč partě DWNPLY; opusť červenou oblast na mapě."
+      },
+      {
+       "en": "Drop the car off at the studio.",
+       "cs": "Odstav auto u studia."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "During driving segments, hold the accelerator and use the stick to drift around the circle.",
+      "cs": "V jízdních částech drž plyn a pákou driftuj kolem kruhu."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "When the car stops, get out, pull the man off Roxy and fight the second attacker.",
+      "cs": "Když auto zastaví, vystup, strhni muže z Roxy a poraz druhého útočníka."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "After the women smash the car Lucia gets a bat and can join in; to finish the shoot, shake the spray can and paint the car's side.",
+      "cs": "Poté co ženy auto rozbijí, dostane Lucia pálku a může se přidat; pro dokončení natáčení protřepej sprej a pomaluj bok auta."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "The car is too damaged to reach the studio, so the mission ends with a cutscene when it breaks down.",
+      "cs": "Auto je příliš poškozené, než aby dojelo do studia, takže mise skončí scénou, když se porouchá."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemknutí"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "One unlock, unnamed by the source.",
+      "cs": "Jedno odemknutí, zdroj ho nejmenuje."
+     }
+    }
+   ],
+   "related": [
+    "mission-ride-or-die",
+    "mission-hidden-charges"
+   ],
+   "sources": [
+    {
+     "title": "GTABase - Cooties walkthrough",
+     "url": "https://www.gtabase.com/gta-6/missions/cooties"
+    },
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-south-leonida-real-estate",
+   "missionId": "south-leonida-real-estate",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "South Leonida Real Estate – GTA 6 mission walkthrough",
+    "cs": "South Leonida Real Estate – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of South Leonida Real Estate in GTA 6 Chapter 3: objectives, tips, choices and rewards.",
+    "cs": "Postup misí South Leonida Real Estate v GTA 6 (3. kapitola): úkoly, tipy, volby a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "chapter-3",
+    "mission",
+    "south-leonida-real-estate"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as Lucia for Mia Caminos. Unlock: finish Mami Knows Best, wait several in-game days, then start from the note on the door of Mia's office in Hamlet. Lucia has another run-in with the M7 gang.",
+      "cs": "Hraješ za Lucii pro Miu Caminos. Odemknutí: dokonči Mami Knows Best, počkej několik herních dní a začni u vzkazu na dveřích Miiny kanceláře v Hamlet. Lucia se znovu střetne s gangem M7."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Go to Mia's house and look for her.",
+       "cs": "Jeď k Miinu domu a hledej ji."
+      },
+      {
+       "en": "Follow the kidnappers' vehicle.",
+       "cs": "Sleduj vozidlo únosců."
+      },
+      {
+       "en": "Search the building through the alley door blocked by a van.",
+       "cs": "Prohledej budovu dveřmi v uličce zablokované dodávkou."
+      },
+      {
+       "en": "Show M7 boss Terro the properties Mia suggests, driving the group carefully.",
+       "cs": "Ukaž šéfovi M7 Terrovi nemovitosti, které Mia navrhuje, a vez skupinu opatrně."
+      },
+      {
+       "en": "Deal with Viper and his crew, then save Mia.",
+       "cs": "Vypořádej se s Viperem a jeho lidmi a zachraň Miu."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Keep your distance when tailing: if the marker above the car fills with yellow, you are too close. If you lose them, Mia calls Lucia.",
+      "cs": "Při sledování drž odstup: když se značka nad autem zaplní žlutě, jsi příliš blízko. Když je ztratíš, Mia Lucii zavolá."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "You start with a pistol only; take weapons from fallen enemies. The gang member on the left carries a Kozlov Hind assault rifle, and a trauma kit is in the master bedroom.",
+      "cs": "Začínáš jen s pistolí; zbraně sbírej z padlých nepřátel. Člen gangu vlevo má útočnou pušku Kozlov Hind a v hlavní ložnici je trauma kit."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Against Viper, shoot him while he holds Mia hostage, or wait and let Mia open a gap.",
+      "cs": "Proti Viperovi ho můžeš zastřelit, zatímco drží Miu jako rukojmí, nebo počkat a nechat Miu vytvořit příležitost."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemknutí"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "$2,000 from Mia, sent many in-game days after completion.",
+      "cs": "$2,000 od Mii, odeslaných mnoho herních dní po dokončení."
+     }
+    }
+   ],
+   "related": [
+    "mission-mami-knows-best"
+   ],
+   "sources": [
+    {
+     "title": "GTABase - South Leonida Real Estate walkthrough",
+     "url": "https://www.gtabase.com/gta-6/missions/south-leonida-real-estate"
+    },
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-hidden-charges",
+   "missionId": "hidden-charges",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Hidden Charges – GTA 6 mission walkthrough",
+    "cs": "Hidden Charges – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Hidden Charges in GTA 6 Chapter 3: objectives, tips, choices and rewards.",
+    "cs": "Postup misí Hidden Charges v GTA 6 (3. kapitola): úkoly, tipy, volby a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "chapter-3",
+    "mission",
+    "hidden-charges"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as both characters, with Raul Bautista featured. Karim calls you to the planning room in Stockyard after you finish Company Property and Cooties. Heist prep: plant charges on three cell towers.",
+      "cs": "Hraješ za obě postavy, objeví se Raul Bautista. Karim vás zavolá do plánovací místnosti ve Stockyard po dokončení Company Property a Cooties. Příprava loupeže: nastražit nálože na tři vysílače."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Meet Karim at the planning room.",
+       "cs": "Sejdi se s Karimem v plánovací místnosti."
+      },
+      {
+       "en": "Drive the van to the marked garage in a downtown alley.",
+       "cs": "Odvez dodávku do označené garáže v uličce v centru."
+      },
+      {
+       "en": "East tower: front of the west building with the helipad, elevator to the roof, then a walkway to the next rooftop.",
+       "cs": "Východní vysílač: před západní budovou s heliportem, výtahem na střechu a pak lávkou na další střechu."
+      },
+      {
+       "en": "South tower: past the pool, elevator to the roof, then a ladder.",
+       "cs": "Jižní vysílač: kolem bazénu, výtahem na střechu a pak po žebříku."
+      },
+      {
+       "en": "West tower: north-side construction site, elevator inside on the left, then around the grey tower on the roof.",
+       "cs": "Západní vysílač: staveniště na severní straně, výtah uvnitř vlevo, pak kolem šedé věže na střeše."
+      },
+      {
+       "en": "Escape the police search area; a rooftop box holds a parachute.",
+       "cs": "Unikni z oblasti prohledávané policií; v boxu na střeše je padák."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "You get up to three charges, one fewer for each cargo box lost in Company Property. Each planted charge adds time to The Cartel Heist.",
+      "cs": "Dostaneš až tři nálože, o jednu méně za každou ztracenou bednu v Company Property. Každá nastražená nálož přidá čas v The Cartel Heist."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Using both characters is faster and raises their relationship; switch to get back to the van quickly.",
+      "cs": "Použití obou postav je rychlejší a zvyšuje jejich vztah; přepnutím se rychle vrátíš k dodávce."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "At the West tower construction workers report you for trespassing immediately, so move fast.",
+      "cs": "U západního vysílače tě stavbaři okamžitě nahlásí za neoprávněný vstup, takže si pospěš."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "If you die or get arrested while carrying a charge, that charge is lost permanently.",
+      "cs": "Když zemřeš nebo tě zatknou s nálozí u sebe, nálož je trvale ztracena."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemknutí"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "One unlock, unnamed by the source.",
+      "cs": "Jedno odemknutí, zdroj ho nejmenuje."
+     }
+    }
+   ],
+   "related": [
+    "mission-company-property",
+    "mission-the-cartel-heist"
+   ],
+   "sources": [
+    {
+     "title": "GTABase - Hidden Charges walkthrough",
+     "url": "https://www.gtabase.com/gta-6/missions/hidden-charges"
+    },
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-bricked-up",
+   "missionId": "bricked-up",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "Bricked Up – GTA 6 mission walkthrough",
+    "cs": "Bricked Up – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of Bricked Up in GTA 6 Chapter 3: objectives, tips, choices and rewards.",
+    "cs": "Postup misí Bricked Up v GTA 6 (3. kapitola): úkoly, tipy, volby a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "chapter-3",
+    "mission",
+    "bricked-up"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": "hard",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Played as both characters for Boobie Ike, with Mendez and Raymond featured. Unlock: finish Hidden Charges and the other remaining Chapter 3 main missions, then return to the Bayside apartment when Boobie gets in touch.",
+      "cs": "Hraješ za obě postavy pro Boobieho Ikea, objeví se Mendez a Raymond. Odemknutí: dokonči Hidden Charges a ostatní zbývající hlavní mise 3. kapitoly a vrať se do bytu v Bayside, až se Boobie ozve."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Back at the apartment, get the job from Boobie.",
+       "cs": "V bytě převezmi práci od Boobieho."
+      },
+      {
+       "en": "Go to Venture Apartments in Rockridge and ask for Raymond.",
+       "cs": "Jeď do Venture Apartments v Rockridge a zeptej se na Raymonda."
+      },
+      {
+       "en": "Escape the police raid, then get out through the window.",
+       "cs": "Uteč před policejní razií a vylez oknem."
+      },
+      {
+       "en": "Lose the cops and drive to the Jack of Hearts, where Boobie waits.",
+       "cs": "Zbav se policie a jeď do Jack of Hearts, kde čeká Boobie."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Park out of sight outside the red map area or the car gets impounded.",
+      "cs": "Zaparkuj mimo dohled mimo červenou oblast na mapě, jinak auto zabaví."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "You start with pistols only; use the longarms police drop. Grab the red bag of Boobie's bricks before leaving the first room.",
+      "cs": "Začínáš jen s pistolemi; využij odhozené dlouhé zbraně od policie. Vezmi červenou tašku s Boobieho cihlami, než opustíš první místnost."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "On the dark third floor, a police gun with a flashlight helps; if the elevator stops, mash the button to force the doors.",
+      "cs": "Ve tmavém třetím patře pomůže policejní zbraň se svítilnou; když se výtah zastaví, mačkáním tlačítka vynutíš otevření dveří."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Harder route: the roof, where you can steal a landing police helicopter. Bring body armor and Adrenaline; it gives no extra reward.",
+      "cs": "Těžší cesta: střecha, kde můžeš ukrást přistávající policejní vrtulník. Vezmi neprůstřelnou vestu a Adrenaline; extra odměnu nedává."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Don't leave your partner behind, it damages their relationship.",
+      "cs": "Neopouštěj parťáka, poškodí to jejich vztah."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemknutí"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "$3,500 from Boobie, but only if you take the bricks, plus a Professional bonus for taking the red bag.",
+      "cs": "$3,500 od Boobieho, ale jen pokud vezmeš cihly, a bonus Professional za červenou tašku."
+     }
+    }
+   ],
+   "related": [
+    "mission-the-cartel-heist"
+   ],
+   "sources": [
+    {
+     "title": "GTABase - Bricked Up walkthrough",
+     "url": "https://www.gtabase.com/gta-6/missions/bricked-up"
+    },
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-the-cartel-heist",
+   "missionId": "the-cartel-heist",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "The Cartel Heist – GTA 6 mission walkthrough",
+    "cs": "The Cartel Heist – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Step-by-step walkthrough of The Cartel Heist in GTA 6 Chapter 3: objectives, tips, choices and rewards.",
+    "cs": "Postup misí The Cartel Heist v GTA 6 (3. kapitola): úkoly, tipy, volby a odměny."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "chapter-3",
+    "mission",
+    "the-cartel-heist"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": "hard",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Chapter 3 finale heist, played as both characters for Raul Bautista. Unlock: finish Hidden Charges and every other Chapter 3 main mission, then meet Raul at the Stockyard planning room. Ocean Beach is the next mission.",
+      "cs": "Závěrečná loupež 3. kapitoly, hraješ za obě postavy pro Raula Bautistu. Odemknutí: dokonči Hidden Charges a každou další hlavní misi 3. kapitoly a sejdi se s Raulem v plánovací místnosti ve Stockyard. Další mise je v Ocean Beach."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Objectives",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Blow the downtown cell towers.",
+       "cs": "Odpal vysílače v centru."
+      },
+      {
+       "en": "Take the bank lobby, then go down to the vault floor.",
+       "cs": "Obsaď halu banky a sestup do patra s trezorem."
+      },
+      {
+       "en": "Clear the building and roof, then crack the vault.",
+       "cs": "Vyčisti budovu i střechu a pak otevři trezor."
+      },
+      {
+       "en": "Perfect heist or emergency escape, depending on the vault; hold off police only if Felipe doesn't show.",
+       "cs": "Perfektní loupež, nebo nouzový útěk podle trezoru; policii odrážej jen tehdy, když Felipe nedorazí."
+      },
+      {
+       "en": "Smoke out the street and get Nicole out.",
+       "cs": "Zakuř ulici a dostaň ven Nicole."
+      },
+      {
+       "en": "Defend the bus, then escape on the freeway.",
+       "cs": "Braň autobus a uteč po dálnici."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Bring your own modded weapons; lost cargo in Company Property can leave the crew's guns without mods.",
+      "cs": "Přines vlastní zbraně s modifikacemi; ztracený náklad v Company Property může nechat zbraně party bez modů."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Shoot guns out of guards' hands to keep a Professional rating; Combat Focus headshots and a clean safecrack help.",
+      "cs": "Střílej strážným zbraně z rukou kvůli ratingu Professional; pomůžou headshoty s Combat Focusem a čisté otevření trezoru."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "A perfect run needs prep: save all cargo in Company Property and blow every tower in Hidden Charges.",
+      "cs": "Perfektní průběh vyžaduje přípravu: zachraň všechen náklad v Company Property a odpal všechny vysílače v Hidden Charges."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Bag all 10 stacks before the alarm for the perfect heist (Felipe brings the truck). Miss even one and he doesn't show, forcing the emergency escape.",
+      "cs": "Nacpi všech 10 hromad před alarmem pro perfektní loupež (Felipe přiveze náklaďák). Když jedinou vynecháš, nedorazí a nastane nouzový útěk."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Knocking out or killing Lex before he disables security sets off the alarm and cuts your payout.",
+      "cs": "Složení nebo zabití Lexe dřív, než vypne zabezpečení, spustí alarm a sníží výplatu."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Nicole dies only in the emergency escape. Save before starting; if things go wrong, restart or reload an earlier save. Finishing unlocks the Break the Bank trophy.",
+      "cs": "Nicole zemře jen při nouzovém útěku. Ulož před začátkem; když se věci pokazí, začni znovu nebo načti starší save. Dokončení odemkne trofej Break the Bank."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards and unlocks",
+      "cs": "Odměny a odemknutí"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Perfect heist: $150,000 first payment. Emergency escape: $100,000 first payment.",
+      "cs": "Perfektní loupež: první platba $150,000. Nouzový útěk: první platba $100,000."
+     }
+    }
+   ],
+   "related": [
+    "mission-hidden-charges",
+    "mission-bricked-up"
+   ],
+   "sources": [
+    {
+     "title": "GTABase - The Cartel Heist walkthrough",
+     "url": "https://www.gtabase.com/gta-6/missions/the-cartel-heist"
+    },
+    {
+     "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    }
+   ],
+   "updated": "2026-11-28"
+  }
+ ]
+}

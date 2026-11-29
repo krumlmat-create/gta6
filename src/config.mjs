@@ -7,7 +7,7 @@ export const site = {
   lang: 'cs',
   locale: 'cs_CZ',
   themeColor: '#15122B',
-  updated: '2026-11-28',
+  updated: process.env.SITE_UPDATED || new Date().toISOString().slice(0, 10), // datum sestavení (sitemap, „dní od vydání“)
   releaseDate: '2026-11-19', // GTA VI vyšlo 19. 11. 2026 (PS5, Xbox Series X|S)
 };
 

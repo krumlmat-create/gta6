@@ -1,0 +1,111 @@
+// Vlastní ilustrace (žádné materiály Rockstaru): Vice-City-like soumrak, motivy kapitol.
+// Deterministický pseudonáhodný generátor, aby se build neměnil mezi běhy.
+let seed = 7;
+const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+
+function towers(n, x0, x1, base, hMin, hMax, fill, lit) {
+  let out = '', x = x0;
+  while (x < x1) {
+    const w = 38 + rnd() * 70, h = hMin + rnd() * (hMax - hMin), top = base - h;
+    const step = rnd() > 0.6;
+    out += `<path d="M${x.toFixed(0)} ${base}V${(top + (step ? 22 : 0)).toFixed(0)}${step ? `h${(w * 0.18).toFixed(0)}v-12h${(w * 0.64).toFixed(0)}v12h${(w * 0.18).toFixed(0)}` : `h${w.toFixed(0)}`}V${base}Z" fill="${fill}"/>`;
+    if (lit) {
+      for (let wy = top + 30; wy < base - 12; wy += 14) for (let wx = x + 7; wx < x + w - 8; wx += 11) {
+        if (rnd() < lit) out += `<rect x="${wx.toFixed(0)}" y="${wy.toFixed(0)}" width="5" height="7" fill="${rnd() > 0.82 ? '#FF9ED2' : '#FFD98A'}" opacity="${(0.35 + rnd() * 0.6).toFixed(2)}"/>`;
+      }
+    }
+    x += w + 4 + rnd() * 10;
+  }
+  return out;
+}
+
+const palm = `<symbol id="palm" viewBox="0 0 200 400"><path d="M104 400c3-90 2-190-10-270l9-2c13 82 15 182 11 272z" fill="currentColor"/><g fill="currentColor"><path d="M99 132C70 104 34 98 2 112c38-4 68 4 96 26z"/><path d="M101 128c10-36 40-62 86-66-40 12-66 34-80 72z"/><path d="M98 134c-36 8-62 36-70 74 18-32 42-54 74-66z"/><path d="M104 132c38 4 66 30 78 70-20-30-46-50-80-60z"/><path d="M100 126c-12-34-4-66 22-90-14 30-16 58-12 92z"/><path d="M98 130c-28-20-60-22-86-10 30 0 58 8 84 18z"/></g></symbol>`;
+
+export function heroScene() {
+  seed = 7;
+  const far = towers(0, 560, 1600, 640, 70, 210, '#2B1656', 0.16);
+  const mid = towers(0, 640, 1560, 668, 50, 150, '#1F0F42', 0.28);
+  return `<svg class="scene" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#140B2E"/><stop offset=".34" stop-color="#3A1460"/><stop offset=".58" stop-color="#A12E73"/><stop offset=".76" stop-color="#FF6F4A"/><stop offset=".9" stop-color="#FFB861"/></linearGradient>
+ <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".55" stop-color="#FFB45E"/><stop offset="1" stop-color="#FF4F7B"/></linearGradient>
+ <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C2477E"/><stop offset=".35" stop-color="#4A1C6B"/><stop offset="1" stop-color="#140B2E"/></linearGradient>
+ <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#140B2E" stop-opacity="0"/><stop offset="1" stop-color="#140B2E"/></linearGradient>
+ <linearGradient id="lside" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#140B2E" stop-opacity=".92"/><stop offset=".55" stop-color="#140B2E" stop-opacity=".25"/><stop offset="1" stop-color="#140B2E" stop-opacity="0"/></linearGradient>
+ <mask id="sunStripes"><rect width="1600" height="900" fill="#fff"/><g fill="#000"><rect x="0" y="470" width="1600" height="6"/><rect x="0" y="500" width="1600" height="9"/><rect x="0" y="533" width="1600" height="12"/><rect x="0" y="570" width="1600" height="15"/><rect x="0" y="610" width="1600" height="18"/></g></mask>
+ <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="bigglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 0"/></filter>
+ ${palm}
+</defs>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<g fill="#FFE9F4" opacity=".7">${Array.from({ length: 36 }, () => `<circle cx="${(rnd() * 1600).toFixed(0)}" cy="${(rnd() * 260).toFixed(0)}" r="${(0.6 + rnd() * 1.4).toFixed(1)}"/>`).join('')}</g>
+<circle cx="1110" cy="470" r="330" fill="#FF7A59" opacity=".38" filter="url(#bigglow)"/>
+<circle cx="1110" cy="470" r="230" fill="url(#sun)" mask="url(#sunStripes)"/>
+<g>${far}</g>
+<g>${mid}</g>
+<!-- art deco hotely s neonem -->
+<g class="deco">
+ <path d="M980 668V470h36v-26h20v-30h40v30h20v26h36v198z" fill="#1A0C38"/>
+ <path d="M998 668V490M1132 668V490" stroke="#2EE6D6" stroke-width="3" filter="url(#glow)" opacity=".9"/>
+ <path d="M1036 444h40M1056 414v-26" stroke="#FF3E9A" stroke-width="3" filter="url(#glow)"/>
+ <text x="1066" y="530" fill="#FF3E9A" font-family="Archivo Variable, Arial" font-weight="800" font-size="22" text-anchor="middle" letter-spacing="6" filter="url(#glow)" style="font-stretch:70%">HOTEL</text>
+ <g fill="#FFD98A" opacity=".75">${Array.from({ length: 24 }, (_, i) => `<rect x="${1010 + (i % 6) * 18}" y="${560 + Math.floor(i / 6) * 22}" width="8" height="10"/>`).join('')}</g>
+ <path d="M1190 668V540q0-40 60-40t60 40v128z" fill="#1A0C38"/>
+ <path d="M1190 560q0-48 60-48t60 48" fill="none" stroke="#FFD36E" stroke-width="3" filter="url(#glow)"/>
+ <text x="1250" y="600" fill="#2EE6D6" font-family="Archivo Variable, Arial" font-weight="800" font-size="18" text-anchor="middle" letter-spacing="4" filter="url(#glow)" style="font-stretch:70%">OCEAN</text>
+ <path d="M820 668V560h120v108z" fill="#1A0C38"/><path d="M820 576h120" stroke="#FF8A3D" stroke-width="3" filter="url(#glow)"/>
+</g>
+<rect y="668" width="1600" height="232" fill="url(#sea)"/>
+<g opacity=".85">${Array.from({ length: 14 }, (_, i) => { const y = 690 + i * 13; const w = 300 - i * 16; return `<rect x="${(1110 - w / 2 + (rnd() - 0.5) * 30).toFixed(0)}" y="${y}" width="${w.toFixed(0)}" height="${(2 + i * 0.25).toFixed(1)}" rx="2" fill="#FFC56B" opacity="${(0.75 - i * 0.045).toFixed(2)}"/>`; }).join('')}</g>
+<g stroke="#FF9ED2" stroke-width="1.5" opacity=".35">${Array.from({ length: 18 }, () => { const x = rnd() * 1500, y = 700 + rnd() * 160; return `<path d="M${x.toFixed(0)} ${y.toFixed(0)}h${(20 + rnd() * 60).toFixed(0)}"/>`; }).join('')}</g>
+<!-- most se světelnými stopami -->
+<path d="M0 742 L1600 700 L1600 716 L0 772Z" fill="#12082A"/>
+<path d="M0 752 L1600 704" stroke="#FF3E9A" stroke-width="3" filter="url(#glow)" stroke-dasharray="60 26" class="trail"/>
+<path d="M0 764 L1600 711" stroke="#FFD36E" stroke-width="2.5" filter="url(#glow)" stroke-dasharray="40 30" class="trail trail--b"/>
+<g color="#0E0722">
+ <use href="#palm" x="-40" y="300" width="300" height="600"/>
+ <use href="#palm" x="150" y="420" width="200" height="420"/>
+ <use href="#palm" x="1380" y="380" width="260" height="520"/>
+ <use href="#palm" x="1260" y="500" width="160" height="330"/>
+</g>
+<rect width="1600" height="900" fill="url(#lside)"/>
+<rect width="1600" height="900" fill="url(#fade)"/>
+<rect width="1600" height="900" filter="url(#grain)" opacity=".07"/>
+</svg>`;
+}
+
+// Motivy kapitol (malé ilustrace na pohlednice)
+const M = {
+  zaciname: '<path d="M30 90V52l30-22 30 22v38z" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/><path d="M52 90V68h16v22" fill="none" stroke="currentColor" stroke-width="6"/>',
+  penize: '<rect x="18" y="40" width="84" height="46" rx="8" fill="none" stroke="currentColor" stroke-width="6"/><circle cx="60" cy="63" r="12" fill="none" stroke="currentColor" stroke-width="6"/><path d="M28 30h64" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>',
+  pribeh: '<circle cx="44" cy="44" r="14" fill="none" stroke="currentColor" stroke-width="6"/><circle cx="78" cy="44" r="14" fill="none" stroke="currentColor" stroke-width="6"/><path d="M22 96c2-18 12-28 22-28s20 10 22 28M56 96c2-18 12-28 22-28s20 10 22 28" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>',
+  mapa: '<path d="M60 98S30 66 30 46a30 30 0 0 1 60 0c0 20-30 52-30 52z" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/><circle cx="60" cy="46" r="10" fill="currentColor"/>',
+  vozidla: '<path d="M16 76V62l12-20h52l16 20h8v14z" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/><circle cx="36" cy="80" r="9" fill="currentColor"/><circle cx="88" cy="80" r="9" fill="currentColor"/>',
+  zbrane: '<circle cx="60" cy="60" r="32" fill="none" stroke="currentColor" stroke-width="6"/><path d="M60 18v24M60 78v24M18 60h24M78 60h24" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>',
+  policie: '<path d="M60 16l12 26 28 3-21 19 6 28-25-15-25 15 6-28-21-19 28-3z" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/>',
+  tajemstvi: '<path d="M60 20c-20 0-34 16-34 34 0 26 34 46 34 46s34-20 34-46c0-18-14-34-34-34z" fill="none" stroke="currentColor" stroke-width="6"/><circle cx="60" cy="54" r="9" fill="currentColor"/>',
+  aktivity: '<circle cx="60" cy="60" r="34" fill="none" stroke="currentColor" stroke-width="6"/><path d="M42 74l12-28 8 18 8-10 10 20" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>',
+  postava: '<circle cx="60" cy="40" r="16" fill="none" stroke="currentColor" stroke-width="6"/><path d="M28 100c4-24 16-36 32-36s28 12 32 36" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>',
+  technika: '<rect x="20" y="34" width="80" height="52" rx="10" fill="none" stroke="currentColor" stroke-width="6"/><path d="M40 60h16M48 52v16" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><circle cx="76" cy="54" r="4" fill="currentColor"/><circle cx="84" cy="64" r="4" fill="currentColor"/>',
+  novinky: '<path d="M22 30h62v60H30a8 8 0 0 1-8-8z" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/><path d="M84 46h14v36a8 8 0 0 1-8 8H30M34 46h36M34 60h36M34 74h22" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>',
+};
+export const motif = (id) => `<svg viewBox="0 0 120 120" aria-hidden="true" focusable="false">${M[id] || M.novinky}</svg>`;
+
+// Schematická mapa Leonidy (není v měřítku, jen orientace regionů)
+export function leonidaMap(regions = []) {
+  const shapes = {
+    'lummox-county': { d: 'M60 60 L420 40 L470 120 L300 170 L120 160 Z', lx: 250, ly: 105 },
+    'leonard-county': { d: 'M300 170 L470 120 L520 260 L390 330 L330 260 Z', lx: 420, ly: 230 },
+    'kelly-county': { d: 'M120 160 L300 170 L330 260 L390 330 L330 420 L200 360 L160 260 Z', lx: 250, ly: 290 },
+    'vice-dale-county': { d: 'M390 330 L520 260 L560 420 L520 560 L430 560 L400 440 Z', lx: 475, ly: 430 },
+    'mariana-county': { d: 'M200 360 L330 420 L400 440 L430 560 L330 600 L250 520 Z', lx: 320, ly: 500 },
+    'leonida-keys': { d: 'M330 620 l40 10 l60 -6 l70 -20 l40 -14 l-8 18 l-70 26 l-70 10 l-58 -4 z', lx: 450, ly: 640 },
+  };
+  const known = new Set(regions.map((r) => r.id));
+  return `<svg class="lmap" viewBox="0 0 640 700" role="group" aria-label="Leonida">
+<defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0v8" stroke="currentColor" stroke-opacity=".08" stroke-width="3"/></pattern></defs>
+<rect width="640" height="700" fill="url(#hatch)"/>
+${Object.entries(shapes).map(([id, s]) => `<a class="lmap__r" data-region="${id}" href="#${id}"${known.size && !known.has(id) ? ' aria-disabled="true"' : ''}><path d="${s.d}"/><text x="${s.lx}" y="${s.ly}" text-anchor="middle">${id.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase()).replace('Vice Dale', 'Vice-Dale')}</text></a>`).join('')}
+</svg>`;
+}

@@ -1,0 +1,1032 @@
+{
+ "updated": "2026-11-28",
+ "sources": [
+  {
+   "title": "Take-Two press release",
+   "url": "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records"
+  },
+  {
+   "title": "Rockstar Support – Platforms, Editions and Versions",
+   "url": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions?pubDate=20260728"
+  },
+  {
+   "title": "Rockstar Newswire – GTA VI Now Available",
+   "url": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available"
+  }
+ ],
+ "items": [
+  {
+   "id": "release-date",
+   "q": {
+    "en": "When was GTA VI released?",
+    "cs": "Kdy vyšlo GTA VI?"
+   },
+   "a": {
+    "en": "Grand Theft Auto VI went on sale worldwide on 19 November 2026. It followed two delays, from fall 2025 to May 2026 and then to November 2026.",
+    "cs": "Grand Theft Auto VI vyšlo celosvětově 19. listopadu 2026. Předcházely mu dva odklady, nejdřív z podzimu 2025 na květen 2026 a poté na listopad 2026."
+   },
+   "topic": "game",
+   "status": "confirmed",
+   "sources": [
+    "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records",
+    "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available",
+    "https://www.pcgamer.com/games/action/grand-theft-auto-6-is-delayed-to-november-these-extra-months-will-allow-us-to-finish-the-game-with-the-level-of-polish-you-have-come-to-expect-and-deserve"
+   ]
+  },
+  {
+   "id": "platforms",
+   "q": {
+    "en": "What platforms is GTA VI on?",
+    "cs": "Na jakých platformách GTA VI vyšlo?"
+   },
+   "a": {
+    "en": "It is available on PlayStation 5 (including PS5 Pro) and Xbox Series X|S. There is no PS4 version, and Xbox One owners can only play through cloud streaming.",
+    "cs": "Hra je na PlayStation 5 (včetně PS5 Pro) a Xbox Series X|S. Verze pro PS4 neexistuje a majitelé Xboxu One mohou hrát jen přes cloudové streamování."
+   },
+   "topic": "game",
+   "status": "confirmed",
+   "sources": [
+    "https://www.playstation.com/en-ca/games/grand-theft-auto-vi/",
+    "https://www.videogameschronicle.com/news/rockstar-confirms-gta-6-targets-30-fps-with-ps5-pro-exclusive-ray-tracing/"
+   ]
+  },
+  {
+   "id": "ps4",
+   "q": {
+    "en": "Can I play GTA VI on PS4?",
+    "cs": "Jde GTA VI hrát na PS4?"
+   },
+   "a": {
+    "en": "No. The PlayStation Store lists the game for PS5 and PS5 Pro only and says it is not playable on PS4.",
+    "cs": "Ne. PlayStation Store hru uvádí jen pro PS5 a PS5 Pro a výslovně píše, že na PS4 hratelná není."
+   },
+   "topic": "game",
+   "status": "confirmed",
+   "sources": [
+    "https://www.playstation.com/en-ca/games/grand-theft-auto-vi/",
+    "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions?pubDate=20260728"
+   ]
+  },
+  {
+   "id": "pc-version",
+   "q": {
+    "en": "Is there a PC version of GTA VI?",
+    "cs": "Existuje GTA VI na PC?"
+   },
+   "a": {
+    "en": "Not yet. Rockstar lists only PS5 and Xbox Series X|S and has not announced a PC version or date. Take-Two's CEO has only said that PC is increasingly important and that most of its big games reach all platforms eventually.",
+    "cs": "Zatím ne. Rockstar uvádí jen PS5 a Xbox Series X|S a PC verzi ani datum neoznámil. Šéf Take-Two řekl jen to, že PC je pro firmu stále důležitější a velké hry se časem dostanou na všechny platformy."
+   },
+   "topic": "game",
+   "status": "confirmed",
+   "sources": [
+    "https://allthings.how/gta-6-pc-release-date/",
+    "https://wccftech.com/gta-6-november-19-date-holds-take-two-beats-earnings-zelnick-pc-port/"
+   ]
+  },
+  {
+   "id": "pc-download-scam",
+   "q": {
+    "en": "Is a 'GTA 6 PC download' or beta real?",
+    "cs": "Je „GTA 6 ke stažení na PC“ nebo beta pravé?"
+   },
+   "a": {
+    "en": "No. No official PC version exists, so any PC download, crack or beta invite is fake. Such files often carry malware, so do not run them or enter account details.",
+    "cs": "Ne. Oficiální PC verze neexistuje, takže jakékoli stažení pro PC, crack nebo pozvánka do bety je podvod. Takové soubory často obsahují malware, nespouštěj je a nezadávej přihlašovací údaje."
+   },
+   "topic": "game",
+   "status": "confirmed",
+   "sources": [
+    "https://allthings.how/gta-6-pc-release-date/",
+    "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions?pubDate=20260728"
+   ]
+  },
+  {
+   "id": "price",
+   "q": {
+    "en": "How much does GTA VI cost?",
+    "cs": "Kolik GTA VI stojí?"
+   },
+   "a": {
+    "en": "The Standard Edition costs 79.99 in USD and EUR and 69.99 in GBP. The Ultimate Edition costs 99.99 in USD and EUR and 89.99 in GBP.",
+    "cs": "Standard Edition stojí 79,99 USD a 79,99 EUR, ve Velké Británii 69,99 GBP. Ultimate Edition stojí 99,99 USD a 99,99 EUR, ve Velké Británii 89,99 GBP."
+   },
+   "topic": "money",
+   "status": "confirmed",
+   "sources": [
+    "https://beebom.com/gta-6-global-prices-list/",
+    "https://pcgamer.com/games/grand-theft-auto/gta-6-pre-order-editions-standard-ultimate/"
+   ]
+  },
+  {
+   "id": "editions",
+   "q": {
+    "en": "What is the difference between Standard and Ultimate?",
+    "cs": "Jaký je rozdíl mezi Standard a Ultimate?"
+   },
+   "a": {
+    "en": "The Ultimate Edition adds cosmetic and convenience content: vehicles such as the '95 Grotti Cheetah, extra weapons, mod shops, clothing and tattoo shops, a salon and the Classic Car Collection activity. It does not add story missions.",
+    "cs": "Ultimate Edition přidává hlavně kosmetiku a pohodlí: auta jako '95 Grotti Cheetah, další zbraně, mod shopy, obchody s oblečením a tetováním, kadeřnictví a aktivitu Classic Car Collection. Příběhové mise nepřidává."
+   },
+   "topic": "game",
+   "status": "confirmed",
+   "sources": [
+    "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions?pubDate=20260728",
+    "https://pcgamer.com/games/grand-theft-auto/gta-6-pre-order-editions-standard-ultimate/"
+   ]
+  },
+  {
+   "id": "ultimate-upgrade",
+   "q": {
+    "en": "Can I upgrade from Standard to Ultimate later?",
+    "cs": "Dá se z Standard později přejít na Ultimate?"
+   },
+   "a": {
+    "en": "Yes. A separate Ultimate Edition Upgrade is sold digitally through the PlayStation and Microsoft stores once the Standard code is redeemed. It is a roughly 20 USD difference in the launch pricing.",
+    "cs": "Ano. Samostatný Upgrade na Ultimate Edition se prodává digitálně v obchodech PlayStation a Microsoft po uplatnění kódu Standard Edition. Rozdíl v cenách při startu je zhruba 20 USD."
+   },
+   "topic": "money",
+   "status": "confirmed",
+   "sources": [
+    "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions?pubDate=20260728",
+    "https://pcgamer.com/games/grand-theft-auto/gta-6-pre-order-editions-standard-ultimate/"
+   ]
+  },
+  {
+   "id": "ultimate-unlock",
+   "q": {
+    "en": "How do I claim Ultimate Edition content?",
+    "cs": "Jak získám obsah z Ultimate Edition?"
+   },
+   "a": {
+    "en": "The content is not handed over in one go. Items such as vehicles, shops and salons appear as you progress, and the game tells you when something unlocks. Guides on VGC and Dexerto list where each item shows up.",
+    "cs": "Obsah se nepřidá najednou. Auta, obchody a salony se objevují s postupem hrou a hra ti dá vědět, když se něco odemkne. Kde se co objeví, rozepisují návody na VGC a Dexerto."
+   },
+   "topic": "game",
+   "status": "confirmed",
+   "sources": [
+    "https://www.videogameschronicle.com/guide/gta-6-ultimate-edition-how-to-claim-your-ultimate-edition-benefits-in-gta-6/",
+    "https://www.dexerto.com/wikis/gta-6/how-to-get-ultimate-edition-content/"
+   ]
+  },
+  {
+   "id": "preorder-bonus",
+   "q": {
+    "en": "Can I still get the Vintage Vice City Pack?",
+    "cs": "Dá se ještě získat Vintage Vice City Pack?"
+   },
+   "a": {
+    "en": "Rockstar's support page says the pack and one month of GTA+ were included with digital pre-orders and with purchases made before 20 November 2026. For anything bought later, check the store listing or Rockstar Support.",
+    "cs": "Podle podpory Rockstaru byl balíček a měsíc GTA+ součástí digitálních předobjednávek a nákupů před 20. listopadem 2026. U pozdějších nákupů zkontroluj nabídku v obchodě nebo Rockstar Support."
+   },
+   "topic": "money",
+   "status": "reported",
+   "sources": [
+    "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions?pubDate=20260728"
+   ]
+  },
+  {
+   "id": "physical-copy",
+   "q": {
+    "en": "Is there a disc?",
+    "cs": "Je hra na disku?"
+   },
+   "a": {
+    "en": "No. The physical edition is a box with a download code, not a disc. Physical copies are Standard Edition only, so the Ultimate upgrade must be bought digitally.",
+    "cs": "Ne. Fyzická edice je krabice s kódem ke stažení, ne disk. Fyzicky existuje jen Standard Edition, upgrade na Ultimate se proto kupuje digitálně."
+   },
+   "topic": "game",
+   "status": "confirmed",
+   "sources": [
+    "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions?pubDate=20260728",
+    "https://news.instant-gaming.com/en/articles/20394-upd-gta-vi-will-indeed-cost-eur79-99-and-the-online-will-not-be-available-at-launch"
+   ]
+  },
+  {
+   "id": "gta-plus",
+   "q": {
+    "en": "Is GTA+ included?",
+    "cs": "Je v ceně GTA+?"
+   },
+   "a": {
+    "en": "Digital pre-orders and purchases before 20 November 2026 included one month of GTA+ membership. Rockstar has not described what GTA+ offers in GTA VI itself.",
+    "cs": "Digitální předobjednávky a nákupy před 20. listopadem 2026 zahrnovaly měsíc členství GTA+. Co GTA+ nabízí přímo v GTA VI, Rockstar nepopsal."
+   },
+   "topic": "money",
+   "status": "confirmed",
+   "sources": [
+    "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions?pubDate=20260728",
+    "https://www.playstation.com/en-ca/games/grand-theft-auto-vi/"
+   ]
+  },
+  {
+   "id": "age-rating",
+   "q": {
+    "en": "What is the age rating?",
+    "cs": "Jaké je věkové hodnocení?"
+   },
+   "a": {
+    "en": "The ESRB rating is M (Mature 17+), and PEGI rates it 18. PEGI cites strong graphic violence, strong sexual themes and frequent drug use.",
+    "cs": "Hra má od ESRB hodnocení M (Mature 17+) a od PEGI 18. PEGI uvádí silné explicitní násilí, silná sexuální témata a časté užívání drog."
+   },
+   "topic": "game",
+   "status": "confirmed",
+   "sources": [
+    "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records",
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-has-detailed-decapitation-and-cocaine-can-be-snorted-directly-from-your-hand-says-uk-ratings-board/"
+   ]
+  },
+  {
+   "id": "czech-language",
+   "q": {
+    "en": "Does GTA VI have Czech subtitles?",
+    "cs": "Má GTA VI české titulky?"
+   },
+   "a": {
+    "en": "No. The game supports 13 languages and Czech is not one of them, so there are no Czech subtitles or menus. The list includes Polish, German, Russian and English, among others.",
+    "cs": "Ne. Hra podporuje 13 jazyků a čeština mezi nimi není, takže nemá české titulky ani menu. V seznamu je například polština, němčina, ruština a angličtina."
+   },
+   "topic": "game",
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtaboom.com/gta-6-is-getting-13-languages-at-launch-5ced",
+    "https://timesaver.gg/blog/gta-6-languages"
+   ]
+  },
+  {
+   "id": "languages",
+   "q": {
+    "en": "Which languages are supported?",
+    "cs": "Jaké jazyky hra podporuje?"
+   },
+   "a": {
+    "en": "The 13 languages are English, French, Italian, German, Russian, Japanese, Polish, Korean, Simplified and Traditional Chinese, Spanish (Mexico and Spain) and Portuguese (Brazil). One report says English is the only voiced language.",
+    "cs": "Podporovaných 13 jazyků je angličtina, francouzština, italština, němčina, ruština, japonština, polština, korejština, zjednodušená a tradiční čínština, španělština (Mexiko a Španělsko) a portugalština (Brazílie). Podle jednoho zdroje je namluvená jen angličtina."
+   },
+   "topic": "game",
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtaboom.com/gta-6-is-getting-13-languages-at-launch-5ced",
+    "https://timesaver.gg/blog/gta-6-languages"
+   ]
+  },
+  {
+   "id": "game-length",
+   "q": {
+    "en": "How long is GTA VI?",
+    "cs": "Jak dlouhá je hra GTA VI?"
+   },
+   "a": {
+    "en": "A playthrough by Rockstar North's co-studio head covering the story and some optional goals took about 80 hours. Players who chase side content and collectibles will need considerably longer.",
+    "cs": "Průchod spoluředitele Rockstaru North příběhem a některými volitelnými cíli trval zhruba 80 hodin. Kdo se pustí do vedlejšího obsahu a sběratelských předmětů, potřebuje podstatně víc."
+   },
+   "topic": "gameplay",
+   "status": "reported",
+   "sources": [
+    "https://www.gamesradar.com/games/grand-theft-auto/how-long-is-gta-6-about-80-hours-according-to-one-rockstar-devs-playthrough/"
+   ]
+  },
+  {
+   "id": "chapters-missions",
+   "q": {
+    "en": "How many chapters and missions are there?",
+    "cs": "Kolik má hra kapitol a misí?"
+   },
+   "a": {
+    "en": "The story is split into five chapters. Guide sites count 91 required missions, with a few more if you include optional ones.",
+    "cs": "Příběh je rozdělený do pěti kapitol. Návodové weby počítají 91 povinných misí, s volitelnými o něco víc."
+   },
+   "topic": "story",
+   "status": "confirmed",
+   "sources": [
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/",
+    "https://www.g2a.com/news/gta-6-news/gta-6-mission-and-chapter-list/"
+   ]
+  },
+  {
+   "id": "protagonists",
+   "q": {
+    "en": "Who are the main characters?",
+    "cs": "Kdo jsou hlavní postavy?"
+   },
+   "a": {
+    "en": "You play as Jason Duval and Lucia Caminos, a couple. Jason is voiced by Dylan Rourke and Lucia by Manni L. Perez.",
+    "cs": "Hraješ za Jasona Duvala a Lucii Caminos, kteří jsou pár. Jasona namluvil Dylan Rourke a Lucii Manni L. Perez."
+   },
+   "topic": "story",
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/characters",
+    "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records"
+   ]
+  },
+  {
+   "id": "setting",
+   "q": {
+    "en": "Where is the game set?",
+    "cs": "Kde se hra odehrává?"
+   },
+   "a": {
+    "en": "The game takes place in the state of Leonida, with Vice City as its major city. The map also covers swamps, beaches and the Keys, where the story begins.",
+    "cs": "Hra se odehrává ve státě Leonida a hlavním městem je Vice City. Mapa zahrnuje i bažiny, pláže a souostroví Keys, kde příběh začíná."
+   },
+   "topic": "story",
+   "status": "confirmed",
+   "sources": [
+    "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records",
+    "https://www.gtabase.com/gta-6/characters"
+   ]
+  },
+  {
+   "id": "switch-characters",
+   "q": {
+    "en": "Can I switch between Jason and Lucia?",
+    "cs": "Dá se přepínat mezi Jasonem a Lucií?"
+   },
+   "a": {
+    "en": "In free roam you can switch at any time with the D-pad. During story missions the game sometimes decides who you play, and some missions are for only one of them.",
+    "cs": "Ve volné hře můžeš kdykoli přepnout křížkem. V příběhových misích někdy rozhodne hra a některé mise jsou jen pro jednu postavu."
+   },
+   "topic": "gameplay",
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/characters",
+    "https://www.techspot.com/news/113726-gta-6-extended-look-draws-over-50-million.html"
+   ]
+  },
+  {
+   "id": "review-score",
+   "q": {
+    "en": "What are the review scores?",
+    "cs": "Jaké má hra hodnocení?"
+   },
+   "a": {
+    "en": "Metacritic shows 99, level with Ocarina of Time as the highest on the site. OpenCritic's top critic average is also 99. IGN, Push Square, VGC and GamesRadar+ gave full marks.",
+    "cs": "Metacritic ukazuje 99, stejně jako Ocarina of Time nejvíc na webu. Průměr špičkových kritiků na OpenCritic je také 99. IGN, Push Square, VGC a GamesRadar+ dali plný počet."
+   },
+   "topic": "game",
+   "status": "confirmed",
+   "sources": [
+    "https://www.dexerto.com/gta/gta-6-is-the-joint-best-reviewed-game-of-the-all-time-3429300/",
+    "https://www.gamerfuzion.com/gta-6-reviews-metacritic-99-opencritic-roundup/"
+   ]
+  },
+  {
+   "id": "sales",
+   "q": {
+    "en": "How well has GTA VI sold?",
+    "cs": "Jak se GTA VI prodává?"
+   },
+   "a": {
+    "en": "Take-Two estimates 3.79 billion dollars in retail sales on day one and 32.5 million units sold before release. An Alinea Analytics estimate of about 53 million copies in week one is unconfirmed.",
+    "cs": "Take-Two odhaduje tržby 3,79 miliardy dolarů první den a 32,5 milionu kusů prodaných před vydáním. Odhad Alinea Analytics o zhruba 53 milionech kopií za první týden je nepotvrzený."
+   },
+   "topic": "money",
+   "status": "confirmed",
+   "sources": [
+    "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records",
+    "https://maketecheasier.com/alinea-analytics-gta-6-53-million-first-week/"
+   ]
+  },
+  {
+   "id": "why-delayed",
+   "q": {
+    "en": "Why was GTA VI delayed?",
+    "cs": "Proč byla hra odložena?"
+   },
+   "a": {
+    "en": "Rockstar said the extra months would let it finish the game with the polish players expect. The first delay (May 2025) moved it to 26 May 2026, the second (6 November 2025) to 19 November 2026.",
+    "cs": "Rockstar uvedl, že díky dalším měsícům hru dotáhne s kvalitou, jakou hráči čekají. První odklad (květen 2025) ji posunul na 26. května 2026, druhý (6. listopadu 2025) na 19. listopadu 2026."
+   },
+   "topic": "game",
+   "status": "confirmed",
+   "sources": [
+    "https://www.pcgamer.com/games/action/grand-theft-auto-6-is-delayed-to-november-these-extra-months-will-allow-us-to-finish-the-game-with-the-level-of-polish-you-have-come-to-expect-and-deserve",
+    "https://www.gamerguides.com/grand-theft-auto-vi/timeline"
+   ]
+  },
+  {
+   "id": "trailers",
+   "q": {
+    "en": "How many trailers did GTA VI get?",
+    "cs": "Kolik trailerů GTA VI mělo?"
+   },
+   "a": {
+    "en": "Trailer 1 came out on 4 December 2023 and Trailer 2 on 6 May 2025. An Extended Look with gameplay followed on 27 August 2026, and a shorter launch trailer in October.",
+    "cs": "První trailer vyšel 4. prosince 2023 a druhý 6. května 2025. Ukázka Extended Look s hratelností následovala 27. srpna 2026 a v říjnu vyšel kratší launch trailer."
+   },
+   "topic": "game",
+   "status": "confirmed",
+   "sources": [
+    "https://www.gamerguides.com/grand-theft-auto-vi/timeline",
+    "https://engadget.com/2244813/how-to-watch-gta-6-extended-look-netflix-youtube/"
+   ]
+  },
+  {
+   "id": "dlc",
+   "q": {
+    "en": "Will there be DLC or story expansions?",
+    "cs": "Budou DLC nebo příběhová rozšíření?"
+   },
+   "a": {
+    "en": "Rockstar has not announced any story DLC. It usually announces new content on Rockstar Newswire, so watch there.",
+    "cs": "Rockstar žádné příběhové DLC neoznámil. Nový obsah obvykle ohlašuje na Rockstar Newswire, tam sleduj novinky."
+   },
+   "topic": "game",
+   "status": "reported",
+   "sources": [
+    "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available",
+    "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions?pubDate=20260728"
+   ]
+  },
+  {
+   "id": "file-size",
+   "q": {
+    "en": "How much space does GTA VI need?",
+    "cs": "Kolik místa GTA VI potřebuje?"
+   },
+   "a": {
+    "en": "Plan for about 210 GB on PS5, PS5 Pro and Xbox Series X|S, and Rockstar lists up to 212 GB of free space on PS5. Updates add more, so leave extra room.",
+    "cs": "Počítej s asi 210 GB na PS5, PS5 Pro i Xbox Series X|S, Rockstar u PS5 uvádí až 212 GB volného místa. Aktualizace velikost zvětšují, nech si proto rezervu."
+   },
+   "topic": "tech",
+   "status": "confirmed",
+   "sources": [
+    "https://outof.games/realms/gta/guides/639-gta-6-could-take-over-half-your-xbox-series-s-storage-full-file-sizes-by-console/",
+    "https://www.ofzenandcomputing.com/gta-6-download-size-revealed-to-be-210-gb-on-ps5/"
+   ]
+  },
+  {
+   "id": "series-s-space",
+   "q": {
+    "en": "Will it fit on an Xbox Series S?",
+    "cs": "Vejde se hra na Xbox Series S?"
+   },
+   "a": {
+    "en": "Yes, but barely. A 512 GB Series S has around 364 GB usable, so the roughly 210 GB install takes more than half of it.",
+    "cs": "Ano, ale s námahou. Series S s 512 GB má využitelných asi 364 GB, takže instalace o velikosti zhruba 210 GB zabere víc než polovinu."
+   },
+   "topic": "tech",
+   "status": "reported",
+   "sources": [
+    "https://outof.games/realms/gta/guides/639-gta-6-could-take-over-half-your-xbox-series-s-storage-full-file-sizes-by-console/"
+   ]
+  },
+  {
+   "id": "fps",
+   "q": {
+    "en": "What frame rate does GTA VI run at?",
+    "cs": "S jakým počtem snímků hra běží?"
+   },
+   "a": {
+    "en": "Rockstar confirmed a target of 30 fps on all consoles, including PS5 Pro. There is no 60 fps or performance mode at launch.",
+    "cs": "Rockstar potvrdil cíl 30 snímků za sekundu na všech konzolích včetně PS5 Pro. Režim 60 fps ani režim výkonu při startu není."
+   },
+   "topic": "tech",
+   "status": "confirmed",
+   "sources": [
+    "https://www.videogameschronicle.com/news/rockstar-confirms-gta-6-targets-30-fps-with-ps5-pro-exclusive-ray-tracing/",
+    "https://beebom.com/gta-6-officially-targets-30-fps-on-ps5-and-xbox-confirms-rockstar/"
+   ]
+  },
+  {
+   "id": "ps5-pro",
+   "q": {
+    "en": "What does PS5 Pro add?",
+    "cs": "Co přidává PS5 Pro?"
+   },
+   "a": {
+    "en": "Rockstar says the PS5 Pro version has ray-traced shadows and PSSR upscaling for a cleaner image. It still targets 30 fps.",
+    "cs": "Podle Rockstaru má verze pro PS5 Pro ray-tracované stíny a upscaling PSSR pro čistější obraz. Stále cílí na 30 fps."
+   },
+   "topic": "tech",
+   "status": "confirmed",
+   "sources": [
+    "https://www.videogameschronicle.com/news/rockstar-confirms-gta-6-targets-30-fps-with-ps5-pro-exclusive-ray-tracing/",
+    "https://www.dexerto.com/gta/gta-6s-ps5-pro-upgrade-is-bigger-than-you-might-expect-3429387"
+   ]
+  },
+  {
+   "id": "series-s-performance",
+   "q": {
+    "en": "How does it run on Xbox Series S?",
+    "cs": "Jak hra běží na Xboxu Series S?"
+   },
+   "a": {
+    "en": "Reports say it is the weakest console version, with lower resolution and a less stable frame rate than Series X or PS5. Xbox Series X is broadly comparable to the base PS5.",
+    "cs": "Podle zpráv jde o nejslabší konzolovou verzi, s nižším rozlišením a méně stabilním snímkováním než Series X nebo PS5. Xbox Series X je zhruba srovnatelný se základní PS5."
+   },
+   "topic": "tech",
+   "status": "reported",
+   "sources": [
+    "https://www.techpowerup.com/355004/gta-6-reportedly-plays-best-on-ps5-pro-xbox-series-s-struggles",
+    "https://www.videogameschronicle.com/news/gta-6-base-ps5-performance-analysis-shows-struggle-to-maintain-30-fps-at-all-times/"
+   ]
+  },
+  {
+   "id": "ps5-firmware",
+   "q": {
+    "en": "Do I need a system update on PS5?",
+    "cs": "Potřebuji na PS5 aktualizaci systému?"
+   },
+   "a": {
+    "en": "Yes. System software 26.07-14.23.00, released on 17 November, is described as mandatory to run the game. Pre-loading the game does not install it, so check it manually.",
+    "cs": "Ano. Systémový software 26.07-14.23.00 z 17. listopadu je ke spuštění hry povinný. Předstažení hry ho neinstaluje, zkontroluj ho ručně."
+   },
+   "topic": "tech",
+   "status": "reported",
+   "sources": [
+    "https://beebom.com/gta-6-patch-notes-updates-tracker/"
+   ]
+  },
+  {
+   "id": "latest-patch",
+   "q": {
+    "en": "What is the latest patch?",
+    "cs": "Jaký je poslední patch?"
+   },
+   "a": {
+    "en": "The latest listed update is 01.002.002, released on 23 November. It fixed crashes, weather that stopped changing, autosave errors, missing phone calls and wanted levels that would not clear.",
+    "cs": "Poslední uvedená aktualizace je 01.002.002 z 23. listopadu. Opravila pády, počasí, které přestalo měnit, chyby autosave, nespouštějící se telefonáty a hledanost, kterou nešlo ztratit."
+   },
+   "topic": "tech",
+   "status": "confirmed",
+   "sources": [
+    "https://beebom.com/gta-6-patch-notes-updates-tracker/",
+    "https://www.complex.com/pop-culture/a/tracewilliamcowen/gta-vi-updates-announced"
+   ]
+  },
+  {
+   "id": "preload",
+   "q": {
+    "en": "When could I pre-load?",
+    "cs": "Kdy šlo hru předstáhnout?"
+   },
+   "a": {
+    "en": "Digital pre-loading opened on 10 November 2026, nine days before launch. The physical box contains only a code, so it also downloads the game.",
+    "cs": "Předstahování digitální verze začalo 10. listopadu 2026, devět dní před vydáním. Fyzická krabice obsahuje jen kód, hra se tedy stahuje i z ní."
+   },
+   "topic": "tech",
+   "status": "reported",
+   "sources": [
+    "https://beebom.com/gta-6-preload-start-date-confirmed/",
+    "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions?pubDate=20260728"
+   ]
+  },
+  {
+   "id": "psn-outage",
+   "q": {
+    "en": "Was there a launch-day outage?",
+    "cs": "Byl při startu výpadek?"
+   },
+   "a": {
+    "en": "PlayStation Network had login and launch problems for several hours on release day because of heavy traffic. It calmed down by morning.",
+    "cs": "Síť PlayStation Network měla v den vydání několik hodin potíže s přihlášením a spouštěním kvůli velkému náporu. Do rána se uklidnila."
+   },
+   "topic": "tech",
+   "status": "reported",
+   "sources": [
+    "https://www.sdxcentral.com/news/playstation-network-struggles-with-gta-vi-launch-traffic/"
+   ]
+  },
+  {
+   "id": "remote-play",
+   "q": {
+    "en": "Does Remote Play work?",
+    "cs": "Funguje Remote Play?"
+   },
+   "a": {
+    "en": "Yes. The PlayStation Store lists Remote Play support, and Rockstar confirmed it for both PlayStation and Xbox.",
+    "cs": "Ano. PlayStation Store uvádí podporu Remote Play a Rockstar ji potvrdil pro PlayStation i Xbox."
+   },
+   "topic": "tech",
+   "status": "confirmed",
+   "sources": [
+    "https://www.playstation.com/en-ca/games/grand-theft-auto-vi/",
+    "https://www.videogameschronicle.com/news/rockstar-confirms-gta-6-targets-30-fps-with-ps5-pro-exclusive-ray-tracing/"
+   ]
+  },
+  {
+   "id": "saving",
+   "q": {
+    "en": "How does saving work?",
+    "cs": "Jak funguje ukládání?"
+   },
+   "a": {
+    "en": "You can save manually from the pause menu into one of 15 slots, plus a separate autosave slot. You cannot save during a mission or a police chase.",
+    "cs": "Ruční uložení najdeš v pauze, k dispozici je 15 slotů a samostatný slot pro autosave. Během mise ani policejní honičky se ukládat nedá."
+   },
+   "topic": "gameplay",
+   "status": "confirmed",
+   "sources": [
+    "https://www.gamerfuzion.com/gta-6-how-to-save-manual-save-slots-mission-replay/",
+    "https://www.videogameschronicle.com/guide/gta-6-psa-heres-how-gta-6-autosave-works/"
+   ]
+  },
+  {
+   "id": "mission-replay",
+   "q": {
+    "en": "Can I replay story missions in GTA 6?",
+    "cs": "Dají se v GTA 6 znovu hrát příběhové mise?"
+   },
+   "a": {
+    "en": "No. The game has no mission replay or chapter select, so finished story missions cannot be started again. That is why manual saves matter.",
+    "cs": "Ne. Hra nemá opakování misí ani výběr kapitol, dokončené příběhové mise tedy znovu nespustíš. Proto jsou ruční uložení důležitá."
+   },
+   "topic": "gameplay",
+   "status": "confirmed",
+   "sources": [
+    "https://www.gamerfuzion.com/gta-6-how-to-save-manual-save-slots-mission-replay/",
+    "https://www.videogameschronicle.com/guide/gta-6-psa-heres-how-gta-6-autosave-works/"
+   ]
+  },
+  {
+   "id": "fast-travel",
+   "q": {
+    "en": "Is there fast travel?",
+    "cs": "Je tu rychlé cestování?"
+   },
+   "a": {
+    "en": "Not in the classic sense. You travel by calling Paradise Taxi or using the RydeMe app, and you can pay extra to skip the ride.",
+    "cs": "Ne v klasické podobě. Cestuje se přes Paradise Taxi nebo aplikaci RydeMe a za příplatek lze jízdu přeskočit."
+   },
+   "topic": "gameplay",
+   "status": "confirmed",
+   "sources": [
+    "https://www.videogameschronicle.com/guide/gta-6-fast-travel-explained-how-to-fast-travel-in-gta-6/",
+    "https://www.gtabase.com/gta-6/articles/how-to-fast-travel-in-gta-6"
+   ]
+  },
+  {
+   "id": "wanted-levels",
+   "q": {
+    "en": "How does the wanted system work?",
+    "cs": "Jak funguje hledanost?"
+   },
+   "a": {
+    "en": "GTA VI has six stars. Police react only to crimes that were reported, caught on camera or set off an alarm, and cops do not show on the minimap.",
+    "cs": "GTA VI má šest hvězd. Policie zasahuje jen u zločinů, které někdo nahlásil, zachytila kamera nebo spustily alarm, a policisté nejsou vidět na minimapě."
+   },
+   "topic": "gameplay",
+   "status": "confirmed",
+   "sources": [
+    "https://www.dexerto.com/wikis/gta-6/wanted-system-explained/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide"
+   ]
+  },
+  {
+   "id": "lose-cops",
+   "q": {
+    "en": "How do I lose the police?",
+    "cs": "Jak se zbavit policie?"
+   },
+   "a": {
+    "en": "Break line of sight, leave the search area unseen, and change your car, clothes or face with a mask. Police remember what they saw, so switching your look matters.",
+    "cs": "Přeruš zrakový kontakt, opusť oblast pátrání nepozorovaně a změň auto, oblečení nebo obličej pomocí masky. Policie si pamatuje, co viděla, takže změna vzhledu pomáhá."
+   },
+   "topic": "gameplay",
+   "status": "confirmed",
+   "sources": [
+    "https://beebom.com/gta-6-how-to-lose-cops-avoid-arrest/",
+    "https://metaforge.app/gta-6/gta-6-pay-n-spray-locations-how-to-lose-the-cops"
+   ]
+  },
+  {
+   "id": "death-penalty",
+   "q": {
+    "en": "What do I lose if I die or get arrested?",
+    "cs": "O co přijdu při smrti nebo zatčení?"
+   },
+   "a": {
+    "en": "Death and arrest cost you the cash you carry and weapons you picked up. Money in your bank account is safe, so deposit before risky jobs.",
+    "cs": "Smrt i zatčení stojí hotovost v kapse a sebrané zbraně. Peníze na bankovním účtu jsou v bezpečí, takže před riskantní akcí je ulož."
+   },
+   "topic": "money",
+   "status": "confirmed",
+   "sources": [
+    "https://metaforge.app/gta-6/what-happens-when-you-die-gta-6",
+    "https://vandal.elespanol.com/noticia/2026270007/asi-te-penalizara-gta-6-si-te-arrestan-o-mueres-en-combate-adios-a-tus-armas-y-a-una-buena-suma-de-dinero/"
+   ]
+  },
+  {
+   "id": "cheats",
+   "q": {
+    "en": "Does GTA VI have cheats?",
+    "cs": "Má GTA VI cheaty?"
+   },
+   "a": {
+    "en": "Yes, 61 of them, but they unlock only after you finish the main story and most require a challenge. Using one disables saving and trophies for that session.",
+    "cs": "Ano, 61, ale odemknou se až po dohrání hlavního příběhu a většina vyžaduje splnit výzvu. Použití cheatu vypne pro danou relaci ukládání i trofeje."
+   },
+   "topic": "gameplay",
+   "status": "reported",
+   "sources": [
+    "https://www.redbull.com/gb-en/gta-6-cheat-codes",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/"
+   ]
+  },
+  {
+   "id": "after-credits",
+   "q": {
+    "en": "Can I keep playing after the credits?",
+    "cs": "Dá se hrát i po titulcích?"
+   },
+   "a": {
+    "en": "Yes. After the story ends you can continue in free roam to finish the map, collectibles and challenges.",
+    "cs": "Ano. Po konci příběhu můžeš pokračovat ve volné hře a dokončit mapu, sběratelské předměty a výzvy."
+   },
+   "topic": "story",
+   "status": "confirmed",
+   "sources": [
+    "https://kotaku.com/yes-you-can-keep-playing-gta-6-after-the-credits-roll-and-dont-worry-thats-not-a-spoiler-2000756333",
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "new-game-plus",
+   "q": {
+    "en": "Is there New Game Plus?",
+    "cs": "Je ve hře New Game Plus?"
+   },
+   "a": {
+    "en": "No. Trophy guides note there is no New Game Plus and that a single playthrough is enough for the Platinum.",
+    "cs": "Ne. Návody k trofejím uvádějí, že New Game Plus neexistuje a k platině stačí jedno hraní."
+   },
+   "topic": "gameplay",
+   "status": "reported",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "trophies",
+   "q": {
+    "en": "How many trophies are there?",
+    "cs": "Kolik je ve hře trofejí?"
+   },
+   "a": {
+    "en": "There are 55 trophies, including one Platinum, and none need online play. One trophy can be missed if you skip a specific scene in chapter 1.",
+    "cs": "Ve hře je 55 trofejí včetně jedné platinové a žádná nevyžaduje online hraní. Jednu lze promeškat, pokud v 1. kapitole vynecháš konkrétní scénu."
+   },
+   "topic": "gameplay",
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/"
+   ]
+  },
+  {
+   "id": "steal-cars",
+   "q": {
+    "en": "Can I steal any car?",
+    "cs": "Dá se ukrást každé auto?"
+   },
+   "a": {
+    "en": "Not with one button. Many cars need tools or a short minigame, and some carry trackers that put the police on your trail.",
+    "cs": "Ne jedním tlačítkem. U mnoha aut potřebuješ nástroje nebo krátkou minihru a některá mají tracker, který na tebe navede policii."
+   },
+   "topic": "gameplay",
+   "status": "confirmed",
+   "sources": [
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-how-to-steal-cars/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-car-stealing-guide-how-to-steal-sell-keep-vehicles"
+   ]
+  },
+  {
+   "id": "criminal-profile",
+   "q": {
+    "en": "What is the Criminal Profile?",
+    "cs": "Co je Criminal Profile?"
+   },
+   "a": {
+    "en": "It tracks how violent you are and works like Red Dead Redemption 2's honor system. It has several tiers, and an extreme rating changes how the game treats you.",
+    "cs": "Sleduje, jak jsi násilný, a funguje podobně jako systém cti v Red Dead Redemption 2. Má několik stupňů a extrémní hodnocení mění, jak s tebou hra zachází."
+   },
+   "topic": "gameplay",
+   "status": "confirmed",
+   "sources": [
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-criminal-profile-will-track-how-heinous-your-crimes-are-just-like-red-dead-redemption-2s-honor-system/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-criminal-profile-explained-professional-to-psycho"
+   ]
+  },
+  {
+   "id": "online-launch",
+   "q": {
+    "en": "Does GTA VI have online multiplayer?",
+    "cs": "Má GTA VI online multiplayer?"
+   },
+   "a": {
+    "en": "Not at launch. Rockstar describes the game as a single-player experience and has not announced an online mode or date.",
+    "cs": "Při vydání ne. Rockstar hru označuje za zážitek pro jednoho hráče a online režim ani datum neoznámil."
+   },
+   "topic": "online",
+   "status": "confirmed",
+   "sources": [
+    "https://www.ggrecon.com/articles/gta-6-single-player-no-online-at-launch/",
+    "https://www.playstation.com/en-ca/games/grand-theft-auto-vi/"
+   ]
+  },
+  {
+   "id": "online-date",
+   "q": {
+    "en": "When will GTA VI Online come?",
+    "cs": "Kdy přijde GTA VI Online?"
+   },
+   "a": {
+    "en": "Rockstar has given no date. Bloomberg's Jason Schreier reported that multiplayer is expected in 2027, but that is a report, not an announcement.",
+    "cs": "Rockstar žádné datum nedal. Jason Schreier z Bloombergu uvedl, že multiplayer se čeká v roce 2027, jde ale o zprávu, ne o oznámení."
+   },
+   "topic": "online",
+   "status": "reported",
+   "sources": [
+    "https://www.ggrecon.com/articles/gta-6-single-player-no-online-at-launch/"
+   ]
+  },
+  {
+   "id": "gta-online-v",
+   "q": {
+    "en": "Is GTA Online from GTA V still supported?",
+    "cs": "Je GTA Online z GTA V dál podporováno?"
+   },
+   "a": {
+    "en": "Take-Two's CEO said in August that Rockstar will keep supporting the current GTA Online after GTA VI launches.",
+    "cs": "Šéf Take-Two v srpnu řekl, že Rockstar bude současné GTA Online podporovat i po vydání GTA VI."
+   },
+   "topic": "online",
+   "status": "reported",
+   "sources": [
+    "https://www.ggrecon.com/articles/gta-6-single-player-no-online-at-launch/"
+   ]
+  },
+  {
+   "id": "online-scams",
+   "q": {
+    "en": "Is the GTA VI Online beta invite real?",
+    "cs": "Je pozvánka do bety GTA VI Online pravá?"
+   },
+   "a": {
+    "en": "No. There is no online mode on console, so any beta or mod offer is a scam. Never share your PSN, Xbox or Rockstar login.",
+    "cs": "Ne. Na konzolích žádný online režim není, takže nabídky bety nebo módů jsou podvod. Nikdy nesdílej přihlašovací údaje k PSN, Xboxu ani Rockstaru."
+   },
+   "topic": "online",
+   "status": "confirmed",
+   "sources": [
+    "https://www.ggrecon.com/articles/gta-6-single-player-no-online-at-launch/",
+    "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions?pubDate=20260728"
+   ]
+  },
+  {
+   "id": "microtransactions",
+   "q": {
+    "en": "Are there microtransactions?",
+    "cs": "Jsou ve hře mikrotransakce?"
+   },
+   "a": {
+    "en": "The PlayStation Store listing flags optional in-game purchases, but Rockstar has not detailed what they are for the single-player game.",
+    "cs": "Nabídka v PlayStation Store uvádí volitelné nákupy ve hře, ale Rockstar nepopsal, co přesně nabízejí v hře pro jednoho hráče."
+   },
+   "topic": "money",
+   "status": "reported",
+   "sources": [
+    "https://www.playstation.com/en-ca/games/grand-theft-auto-vi/"
+   ]
+  },
+  {
+   "id": "buckme",
+   "q": {
+    "en": "What is BuckMe?",
+    "cs": "Co je BuckMe?"
+   },
+   "a": {
+    "en": "BuckMe is the in-game banking app. Cash is deposited at ATMs, and Family Savings can raise your checking limit and unlock discounts.",
+    "cs": "BuckMe je herní bankovní aplikace. Hotovost se ukládá u bankomatů a Family Savings může zvýšit limit běžného účtu a odemknout slevy."
+   },
+   "topic": "money",
+   "status": "confirmed",
+   "sources": [
+    "https://support.rockstargames.com/articles/5hSbxodEFeNbU1wARy1p4X/cannot-put-any-more-money-in-my-buckme-account-in-grand-theft-auto-vi",
+    "https://egamers.io/gta-6-buckme-guide-how-family-savings-checking-limits-and-perks-work/"
+   ]
+  },
+  {
+   "id": "buckme-limit",
+   "q": {
+    "en": "Why can't I put more money in BuckMe?",
+    "cs": "Proč nemohu vložit víc peněz na BuckMe?"
+   },
+   "a": {
+    "en": "Your checking account has a limit that rises with story progress. Moving money into Family Savings frees room, and Rockstar has a support article on the issue.",
+    "cs": "Běžný účet má limit, který roste s příběhem. Převod do Family Savings uvolní místo a Rockstar k tomu má podpůrný článek."
+   },
+   "topic": "money",
+   "status": "confirmed",
+   "sources": [
+    "https://support.rockstargames.com/articles/5hSbxodEFeNbU1wARy1p4X/cannot-put-any-more-money-in-my-buckme-account-in-grand-theft-auto-vi",
+    "https://egamers.io/gta-6-buckme-guide-how-family-savings-checking-limits-and-perks-work/"
+   ]
+  },
+  {
+   "id": "make-money",
+   "q": {
+    "en": "How do I make money fast?",
+    "cs": "Jak rychle vydělat peníze?"
+   },
+   "a": {
+    "en": "Guides point to heists and bank vault jobs, selling stolen cars and fencing loot. Early on, avoid farming in chapter 1 and save your main income for later chapters.",
+    "cs": "Návody doporučují loupeže a trezory, prodej kradených aut a prodej kořisti. Na začátku nefarmi v 1. kapitole a hlavní výdělky si nech na pozdější kapitoly."
+   },
+   "topic": "money",
+   "status": "confirmed",
+   "sources": [
+    "https://insider-gaming.com/gta-6-money-making/",
+    "https://www.videogameschronicle.com/guide/how-to-make-money-in-gta-6/"
+   ]
+  },
+  {
+   "id": "start-money",
+   "q": {
+    "en": "Do I have to pay for everything in cash?",
+    "cs": "Platí se všechno hotově?"
+   },
+   "a": {
+    "en": "No. Large purchases go through your BuckMe account, while cash in your pocket covers small buys and is lost if you die or are arrested.",
+    "cs": "Ne. Velké nákupy jdou přes účet BuckMe, hotovost v kapse stačí na drobnosti a při smrti nebo zatčení o ni přijdeš."
+   },
+   "topic": "money",
+   "status": "confirmed",
+   "sources": [
+    "https://egamers.io/gta-6-buckme-guide-how-family-savings-checking-limits-and-perks-work/",
+    "https://metaforge.app/gta-6/what-happens-when-you-die-gta-6"
+   ]
+  },
+  {
+   "id": "soundtrack",
+   "q": {
+    "en": "What music is in GTA VI?",
+    "cs": "Jaká hudba je v GTA VI?"
+   },
+   "a": {
+    "en": "The game has 25 radio stations including two talk stations. Rockstar released GTA VI: The Album around launch, and an original score by Justice is due on 11 December 2026.",
+    "cs": "Hra má 25 rádií včetně dvou mluvených. Rockstar vydal GTA VI: The Album kolem startu hry a původní hudba od dua Justice vyjde 11. prosince 2026."
+   },
+   "topic": "other",
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-radio-stations-and-full-soundtrack-list/",
+    "https://gamerant.com/gta-6-original-score-release-december-11-2026"
+   ]
+  },
+  {
+   "id": "radio-stations",
+   "q": {
+    "en": "What radio stations are there?",
+    "cs": "Jaká jsou ve hře rádia?"
+   },
+   "a": {
+    "en": "Highlights include Vice City Rap Radio, Flash FM, V-Rock, The Chamber 106.6, Honey FM and Cocoteo FM. Talk stations are WKTT and The Wipe.",
+    "cs": "Mezi nejvýraznější patří Vice City Rap Radio, Flash FM, V-Rock, The Chamber 106.6, Honey FM a Cocoteo FM. Mluvená rádia jsou WKTT a The Wipe."
+   },
+   "topic": "other",
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-radio-stations-and-full-soundtrack-list/",
+    "https://gta.wiki/w/Radio_Stations_in_GTA_VI"
+   ]
+  },
+  {
+   "id": "news-source",
+   "q": {
+    "en": "Where do I find official news?",
+    "cs": "Kde najdu oficiální novinky?"
+   },
+   "a": {
+    "en": "Rockstar Newswire is the official source for announcements, and Rockstar Support publishes patch notes and known issues. Treat leaks and social media rumors as unconfirmed.",
+    "cs": "Oficiálním zdrojem oznámení je Rockstar Newswire, poznámky k patchům a známé problémy zveřejňuje Rockstar Support. Úniky a drby ze sociálních sítí ber jako nepotvrzené."
+   },
+   "topic": "other",
+   "status": "reported",
+   "sources": [
+    "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available",
+    "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions?pubDate=20260728"
+   ]
+  },
+  {
+   "id": "record-launch",
+   "q": {
+    "en": "Did GTA VI break records?",
+    "cs": "Překonalo GTA VI rekordy?"
+   },
+   "a": {
+    "en": "Take-Two says it had the biggest entertainment launch ever, with about 3.79 billion dollars on day one. It also matched Ocarina of Time for the highest Metacritic score.",
+    "cs": "Take-Two uvádí největší start zábavního produktu v historii, asi 3,79 miliardy dolarů první den. Hra také vyrovnala Ocarinu of Time v nejvyšším skóre na Metacritic."
+   },
+   "topic": "other",
+   "status": "confirmed",
+   "sources": [
+    "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records",
+    "https://www.dexerto.com/gta/gta-6-is-the-joint-best-reviewed-game-of-the-all-time-3429300/"
+   ]
+  }
+ ]
+}

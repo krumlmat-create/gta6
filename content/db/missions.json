@@ -1,0 +1,2325 @@
+{
+ "updated": "2026-11-28",
+ "sources": [
+  {
+   "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
+   "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+  },
+  {
+   "title": "GTABase - GTA 6 Story Missions Guide",
+   "url": "https://www.gtabase.com/gta-6/missions"
+  },
+  {
+   "title": "TechNerdiness - All GTA 6 chapters and missions",
+   "url": "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+  },
+  {
+   "title": "GTABoss - GTA 6 Story Missions",
+   "url": "https://www.gtaboss.gg/gta-6/story-missions"
+  }
+ ],
+ "items": [
+  {
+   "id": "prologue",
+   "name": "Prologue",
+   "chapter": 1,
+   "order": 1,
+   "protagonist": "Lucia",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "gone-fishing",
+   "name": "Gone Fishing",
+   "chapter": 1,
+   "order": 2,
+   "protagonist": "Jason",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "gear-up",
+   "name": "Gear Up",
+   "chapter": 1,
+   "order": 3,
+   "protagonist": "Jason",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "unwanted-attention",
+   "name": "Unwanted Attention",
+   "chapter": 1,
+   "order": 4,
+   "protagonist": "Jason",
+   "giver": "Cal",
+   "type": "main",
+   "missable": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "lab-fees",
+   "name": "Lab Fees",
+   "chapter": 1,
+   "order": 5,
+   "protagonist": "Jason",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "pipework",
+   "name": "Pipework",
+   "chapter": 1,
+   "order": 6,
+   "protagonist": "Jason",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "just-a-scratch",
+   "name": "Just a Scratch",
+   "chapter": 1,
+   "order": 7,
+   "protagonist": "Jason",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "get-shirleys-rum",
+   "name": "Get Shirley's Rum",
+   "chapter": 1,
+   "order": 8,
+   "protagonist": "Jason",
+   "giver": "Shirley",
+   "type": "optional",
+   "missable": true,
+   "tip": {
+    "en": "Optional errand for your neighbor that can lapse as the story moves on. Do it as soon as it shows up.",
+    "cs": "Volitelný úkol pro sousedku, který může časem propadnout. Splň ho hned, jak se objeví."
+   },
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions"
+   ]
+  },
+  {
+   "id": "steal-the-scooter",
+   "name": "Steal the Scooter",
+   "chapter": 1,
+   "order": 9,
+   "protagonist": "Jason",
+   "giver": "Shirley",
+   "type": "optional",
+   "missable": true,
+   "tip": {
+    "en": "Second optional errand for Shirley and also missable. Take it right after the rum run.",
+    "cs": "Druhý volitelný úkol pro Shirley, také promeškatelný. Vezmi ho hned po rumu."
+   },
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions"
+   ]
+  },
+  {
+   "id": "hey-arnold",
+   "name": "Hey Arnold!",
+   "chapter": 1,
+   "order": 10,
+   "protagonist": "Jason",
+   "giver": "Brian and Cal",
+   "type": "main",
+   "missable": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "island-dreams",
+   "name": "Island Dreams",
+   "chapter": 1,
+   "order": 11,
+   "protagonist": "Jason",
+   "giver": "Kenton",
+   "type": "main",
+   "missable": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "feng-shui",
+   "name": "Feng Shui",
+   "chapter": 1,
+   "order": 12,
+   "protagonist": "Jason",
+   "giver": "Cal",
+   "type": "main",
+   "missable": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "pick-up-groceries",
+   "name": "Pick Up Groceries",
+   "chapter": 1,
+   "order": 13,
+   "protagonist": "Jason",
+   "giver": null,
+   "type": "optional",
+   "missable": false,
+   "spoiler": false,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions"
+   ]
+  },
+  {
+   "id": "buy-flowers",
+   "name": "Buy Flowers",
+   "chapter": 1,
+   "order": 14,
+   "protagonist": "Jason",
+   "giver": null,
+   "type": "optional",
+   "missable": false,
+   "spoiler": false,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions"
+   ]
+  },
+  {
+   "id": "buy-lucia-a-necklace",
+   "name": "Buy Lucia a Necklace",
+   "chapter": 1,
+   "order": 15,
+   "protagonist": "Jason",
+   "giver": null,
+   "type": "optional",
+   "missable": false,
+   "spoiler": false,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions"
+   ]
+  },
+  {
+   "id": "get-the-chop",
+   "name": "Get The Chop",
+   "chapter": 1,
+   "order": 16,
+   "protagonist": "Jason",
+   "giver": null,
+   "type": "optional",
+   "missable": false,
+   "spoiler": false,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions"
+   ]
+  },
+  {
+   "id": "get-lucias-clothes",
+   "name": "Get Lucia's Clothes",
+   "chapter": 1,
+   "order": 17,
+   "protagonist": "Jason",
+   "giver": null,
+   "type": "optional",
+   "missable": false,
+   "spoiler": false,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions"
+   ]
+  },
+  {
+   "id": "catch-a-bigger-fish",
+   "name": "Catch a Bigger Fish",
+   "chapter": 1,
+   "order": 18,
+   "protagonist": "Jason",
+   "giver": null,
+   "type": "optional",
+   "missable": false,
+   "spoiler": false,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions"
+   ]
+  },
+  {
+   "id": "coming-home",
+   "name": "Coming Home",
+   "chapter": 1,
+   "order": 19,
+   "protagonist": "Jason",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "clean-up-after-donnie",
+   "name": "Clean Up After Donnie",
+   "chapter": 1,
+   "order": 20,
+   "protagonist": "Jason",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "buck-me",
+   "name": "Buck Me",
+   "chapter": 1,
+   "order": 21,
+   "protagonist": "Jason",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "down-to-earth",
+   "name": "Down to Earth",
+   "chapter": 1,
+   "order": 22,
+   "protagonist": null,
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "meditate-with-lucia",
+   "name": "Meditate with Lucia",
+   "chapter": 1,
+   "order": 23,
+   "protagonist": "Jason",
+   "giver": "Lucia",
+   "type": "optional",
+   "missable": true,
+   "tip": {
+    "en": "Accept Lucia's invitation to meditate on the balcony. It is gone after Chapter 1 and may be needed for the Positive Mental Attitude trophy, so do it, then save.",
+    "cs": "Přijmi Luciino pozvání k meditaci na balkoně. Po 1. kapitole zmizí a může být potřeba k trofeji Positive Mental Attitude, tak ji splň a ulož."
+   },
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions"
+   ]
+  },
+  {
+   "id": "find-the-lost-drugs",
+   "name": "Find the Lost Drugs",
+   "chapter": 1,
+   "order": 24,
+   "protagonist": "Jason",
+   "giver": null,
+   "type": "optional",
+   "missable": false,
+   "spoiler": false,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions"
+   ]
+  },
+  {
+   "id": "day-release",
+   "name": "Day Release",
+   "chapter": 1,
+   "order": 25,
+   "protagonist": "Both",
+   "giver": "Mattia and Kat",
+   "type": "main",
+   "missable": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "clock-out",
+   "name": "Clock Out",
+   "chapter": 1,
+   "order": 26,
+   "protagonist": "Jason",
+   "giver": null,
+   "type": "optional",
+   "missable": false,
+   "spoiler": false,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions"
+   ]
+  },
+  {
+   "id": "clear-skies",
+   "name": "Clear Skies",
+   "chapter": 1,
+   "order": 27,
+   "protagonist": "Jason",
+   "giver": "Donnie",
+   "type": "main",
+   "missable": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "ring-the-bell",
+   "name": "Ring the Bell!",
+   "chapter": 1,
+   "order": 28,
+   "protagonist": "Jason",
+   "giver": null,
+   "type": "optional",
+   "missable": true,
+   "tip": {
+    "en": "Flagged as missable; do not skip it while it is offered.",
+    "cs": "Označeno jako promeškatelné; dokud je nabízeno, nevynechávej ho."
+   },
+   "spoiler": false,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions"
+   ]
+  },
+  {
+   "id": "swamped",
+   "name": "Swamped",
+   "chapter": 1,
+   "order": 29,
+   "protagonist": null,
+   "giver": "Brian and Lori",
+   "type": "main",
+   "missable": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "don-gone",
+   "name": "Don Gone",
+   "chapter": 1,
+   "order": 30,
+   "protagonist": "Jason",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "donnies-lost-drugs",
+   "name": "Donnie's Lost Drugs",
+   "chapter": 1,
+   "order": 31,
+   "protagonist": "Jason",
+   "giver": null,
+   "type": "optional",
+   "missable": false,
+   "spoiler": false,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions"
+   ]
+  },
+  {
+   "id": "recalibration",
+   "name": "Recalibration",
+   "chapter": 1,
+   "order": 32,
+   "protagonist": "Jason",
+   "giver": "Cal",
+   "type": "main",
+   "missable": false,
+   "spoiler": false,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "tourist-trap",
+   "name": "Tourist Trap",
+   "chapter": 1,
+   "order": 33,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "tip": {
+    "en": "Point of no return for this chapter: finish leftover side content and save before you play on.",
+    "cs": "Poslední místo, odkud se dá v kapitole ještě volně hrát: dodělej zbylé vedlejšáky a ulož, než budeš pokračovat."
+   },
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "home-sweet-home",
+   "name": "Home Sweet Home",
+   "chapter": 1,
+   "order": 34,
+   "protagonist": "Lucia",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "discharge-time",
+   "name": "Discharge Time",
+   "chapter": 1,
+   "order": 35,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "whats-in-the-bag",
+   "name": "What's in the Bag?",
+   "chapter": 2,
+   "order": 36,
+   "protagonist": "Lucia",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "ambulance-chaser",
+   "name": "Ambulance Chaser",
+   "chapter": 2,
+   "order": 37,
+   "protagonist": "Lucia",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "play-nurse",
+   "name": "Play Nurse",
+   "chapter": 2,
+   "order": 38,
+   "protagonist": "Lucia",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions"
+   ]
+  },
+  {
+   "id": "overnight-charges",
+   "name": "Overnight Charges",
+   "chapter": 2,
+   "order": 39,
+   "protagonist": "Lucia",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.gtaboss.gg/gta-6/story-missions"
+   ]
+  },
+  {
+   "id": "just-moved-in",
+   "name": "Just Moved In",
+   "chapter": 2,
+   "order": 40,
+   "protagonist": "Lucia",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "girls-trip",
+   "name": "Girls' Trip",
+   "chapter": 2,
+   "order": 41,
+   "protagonist": "Lucia",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "pick-up-a-gun",
+   "name": "Pick Up a Gun",
+   "chapter": 2,
+   "order": 42,
+   "protagonist": "Lucia",
+   "giver": null,
+   "type": "optional",
+   "missable": false,
+   "spoiler": true,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions"
+   ]
+  },
+  {
+   "id": "moses",
+   "name": "Moses",
+   "chapter": 2,
+   "order": 43,
+   "protagonist": "Lucia",
+   "giver": "Moses",
+   "type": "main",
+   "missable": false,
+   "tip": {
+    "en": "Moses gives you the Slim Jim here, which quietly opens locked cars and trunks.",
+    "cs": "Moses ti tu dá Slim Jim, kterým tiše otevřeš zamčená auta i kufry."
+   },
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "new-look",
+   "name": "New Look",
+   "chapter": 2,
+   "order": 44,
+   "protagonist": "Lucia",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions"
+   ]
+  },
+  {
+   "id": "how-do-i-look",
+   "name": "How Do I Look?",
+   "chapter": 2,
+   "order": 45,
+   "protagonist": "Lucia",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions"
+   ]
+  },
+  {
+   "id": "got-pills",
+   "name": "Got Pills?",
+   "chapter": 2,
+   "order": 46,
+   "protagonist": "Lucia",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions"
+   ]
+  },
+  {
+   "id": "daily-driver",
+   "name": "Daily Driver",
+   "chapter": 2,
+   "order": 47,
+   "protagonist": "Lucia",
+   "giver": "Moses",
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "behind-on-payments",
+   "name": "Behind on Payments",
+   "chapter": 2,
+   "order": 48,
+   "protagonist": "Lucia",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.gtaboss.gg/gta-6/story-missions"
+   ]
+  },
+  {
+   "id": "slam-dunk",
+   "name": "Slam Dunk",
+   "chapter": 2,
+   "order": 49,
+   "protagonist": "Lucia",
+   "giver": "Dunk",
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "breakfast-run",
+   "name": "Breakfast Run",
+   "chapter": 2,
+   "order": 50,
+   "protagonist": null,
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "coffee-break",
+   "name": "Coffee Break",
+   "chapter": 2,
+   "order": 51,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "tip": {
+    "en": "From here on you can meditate with both characters, which counts separately for each.",
+    "cs": "Odsud můžeš meditovat oběma postavami a každá se počítá zvlášť."
+   },
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "thrillbillies",
+   "name": "Thrillbillies",
+   "chapter": 2,
+   "order": 52,
+   "protagonist": "Both",
+   "giver": "Billy",
+   "type": "strangers",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions"
+   ]
+  },
+  {
+   "id": "twist-wrist-smash-grab",
+   "name": "Twist Wrist, Smash, Grab",
+   "chapter": 2,
+   "order": 53,
+   "protagonist": "Both",
+   "giver": "Billy",
+   "type": "strangers",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions"
+   ]
+  },
+  {
+   "id": "hit-avery-pawn",
+   "name": "Hit Avery Pawn",
+   "chapter": 2,
+   "order": 54,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "side",
+   "missable": false,
+   "spoiler": true,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions"
+   ]
+  },
+  {
+   "id": "hit-kingpin-bowling",
+   "name": "Hit Kingpin Bowling",
+   "chapter": 2,
+   "order": 55,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "side",
+   "missable": false,
+   "spoiler": true,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions"
+   ]
+  },
+  {
+   "id": "impounded-vehicle",
+   "name": "Impounded Vehicle",
+   "chapter": 2,
+   "order": 56,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "side",
+   "missable": false,
+   "spoiler": true,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions"
+   ]
+  },
+  {
+   "id": "check-out-mckittrick-farm",
+   "name": "Check Out McKittrick Farm",
+   "chapter": 2,
+   "order": 57,
+   "protagonist": null,
+   "giver": "Kyle",
+   "type": "strangers",
+   "missable": false,
+   "spoiler": true,
+   "status": "reported",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "id": "veteran-hunted",
+   "name": "Veteran Hunted",
+   "chapter": 2,
+   "order": 58,
+   "protagonist": null,
+   "giver": "Bret",
+   "type": "strangers",
+   "missable": false,
+   "tip": {
+    "en": "Starts Bret's hunting job line. Only Jason can run the hunts.",
+    "cs": "Spouští Bretovy lovecké úkoly. Lovit může jen Jason."
+   },
+   "spoiler": true,
+   "status": "reported",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "id": "prepare-for-vice-city",
+   "name": "Prepare for Vice City",
+   "chapter": 2,
+   "order": 59,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions"
+   ]
+  },
+  {
+   "id": "afternoon-delight",
+   "name": "Afternoon Delight",
+   "chapter": 2,
+   "order": 60,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "checking-out",
+   "name": "Checking Out",
+   "chapter": 2,
+   "order": 61,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "tip": {
+    "en": "Point of no return for this chapter: finish leftover side content and save before you play on.",
+    "cs": "Poslední místo, odkud se dá v kapitole ještě volně hrát: dodělej zbylé vedlejšáky a ulož, než budeš pokračovat."
+   },
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "welcome-to-vice-city",
+   "name": "Welcome to Vice City",
+   "chapter": 3,
+   "order": 62,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "dealers-choice",
+   "name": "Dealer's Choice",
+   "chapter": 3,
+   "order": 63,
+   "protagonist": "Jason",
+   "giver": "Dre'Quan",
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "meet-the-heders",
+   "name": "Meet the Heders",
+   "chapter": 3,
+   "order": 64,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "dubious-provenance",
+   "name": "Dubious Provenance",
+   "chapter": 3,
+   "order": 65,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "tip": {
+    "en": "Yasmani hands over the Snap Gun after this one.",
+    "cs": "Po této misi ti Yasmani dá Snap Gun."
+   },
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "mami-knows-best",
+   "name": "Mami Knows Best",
+   "chapter": 3,
+   "order": 66,
+   "protagonist": "Lucia",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "get-your-wheels",
+   "name": "Get Your Wheels",
+   "chapter": 3,
+   "order": 67,
+   "protagonist": null,
+   "giver": null,
+   "type": "optional",
+   "missable": false,
+   "spoiler": true,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions"
+   ]
+  },
+  {
+   "id": "tyrone",
+   "name": "Tyrone",
+   "chapter": 3,
+   "order": 68,
+   "protagonist": "Jason",
+   "giver": "Tyrone",
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions"
+   ]
+  },
+  {
+   "id": "here-kitty-kitty",
+   "name": "Here, Kitty Kitty",
+   "chapter": 3,
+   "order": 69,
+   "protagonist": "Jason",
+   "giver": "Tyrone",
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "car-service",
+   "name": "Car Service",
+   "chapter": 3,
+   "order": 70,
+   "protagonist": "Lucia",
+   "giver": "Raul",
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "top-billing",
+   "name": "Top Billing",
+   "chapter": 3,
+   "order": 71,
+   "protagonist": "Both",
+   "giver": "Dre'Quan",
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "boobie-time",
+   "name": "Boobie Time",
+   "chapter": 3,
+   "order": 72,
+   "protagonist": "Jason",
+   "giver": "Boobie",
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "yasmanis-jewelry-jobs",
+   "name": "Yasmani's Jewelry Jobs",
+   "chapter": 3,
+   "order": 73,
+   "protagonist": "Both",
+   "giver": "Yasmani",
+   "type": "heist",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "first-impressions",
+   "name": "First Impressions",
+   "chapter": 3,
+   "order": 74,
+   "protagonist": "Both",
+   "giver": "Raul",
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "caught-slipping",
+   "name": "Caught Slipping",
+   "chapter": 3,
+   "order": 75,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "crosstown-traffic",
+   "name": "Crosstown Traffic",
+   "chapter": 3,
+   "order": 76,
+   "protagonist": null,
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "credit-check",
+   "name": "Credit Check",
+   "chapter": 3,
+   "order": 77,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "tip": {
+    "en": "You pick up the robbery masks in this mission.",
+    "cs": "V této misi získáš loupežné masky."
+   },
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "clonin-keys-makin-gs",
+   "name": "Clonin' Keys, Makin' Gs",
+   "chapter": 3,
+   "order": 78,
+   "protagonist": "Both",
+   "giver": "Randy",
+   "type": "main",
+   "missable": false,
+   "tip": {
+    "en": "Unlocks the Key Cloner app for keyless-ignition cars.",
+    "cs": "Odemkne aplikaci Key Cloner pro auta s bezklíčovým zapalováním."
+   },
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "race-against-yago",
+   "name": "Race Against Yago",
+   "chapter": 3,
+   "order": 79,
+   "protagonist": "Jason",
+   "giver": "Yago",
+   "type": "optional",
+   "missable": true,
+   "tip": {
+    "en": "Missable optional race. Take it when it appears before pressing on with the heist missions.",
+    "cs": "Promeškatelný volitelný závod. Splň ho, jakmile se objeví, než budeš pokračovat v loupežích."
+   },
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions"
+   ]
+  },
+  {
+   "id": "brother-to-brother",
+   "name": "Brother to Brother",
+   "chapter": 3,
+   "order": 80,
+   "protagonist": null,
+   "giver": "Yago",
+   "type": "strangers",
+   "missable": false,
+   "spoiler": true,
+   "status": "reported",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "id": "sinfrontera-national-bank",
+   "name": "Sinfrontera National Bank",
+   "chapter": 3,
+   "order": 81,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "heist",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "security-expert",
+   "name": "Security Expert",
+   "chapter": 3,
+   "order": 82,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "heist-planning",
+   "name": "Heist Planning",
+   "chapter": 3,
+   "order": 83,
+   "protagonist": null,
+   "giver": null,
+   "type": "heist",
+   "missable": false,
+   "spoiler": true,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions"
+   ]
+  },
+  {
+   "id": "ride-or-die",
+   "name": "Ride or Die",
+   "chapter": 3,
+   "order": 84,
+   "protagonist": "Jason",
+   "giver": "Dre'Quan",
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "company-property",
+   "name": "Company Property",
+   "chapter": 3,
+   "order": 85,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "the-missing-link",
+   "name": "The Missing Link",
+   "chapter": 3,
+   "order": 86,
+   "protagonist": null,
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "safe-word",
+   "name": "Safe Word",
+   "chapter": 3,
+   "order": 87,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "cooties",
+   "name": "Cooties",
+   "chapter": 3,
+   "order": 88,
+   "protagonist": "Lucia",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "south-leonida-real-estate",
+   "name": "South Leonida Real Estate",
+   "chapter": 3,
+   "order": 89,
+   "protagonist": "Lucia",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "pick-up-shayna",
+   "name": "Pick Up Shayna",
+   "chapter": 3,
+   "order": 90,
+   "protagonist": "Lucia",
+   "giver": "Shayna",
+   "type": "optional",
+   "missable": true,
+   "tip": {
+    "en": "Missable optional pickup for Lucia. Do it before the chapter's finale.",
+    "cs": "Promeškatelné volitelné vyzvednutí pro Lucii. Splň ho před finále kapitoly."
+   },
+   "spoiler": true,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions"
+   ]
+  },
+  {
+   "id": "hidden-charges",
+   "name": "Hidden Charges",
+   "chapter": 3,
+   "order": 91,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "bricked-up",
+   "name": "Bricked Up",
+   "chapter": 3,
+   "order": 92,
+   "protagonist": "Both",
+   "giver": "Boobie",
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "the-cartel-heist",
+   "name": "The Cartel Heist",
+   "chapter": 3,
+   "order": 93,
+   "protagonist": "Both",
+   "giver": "Raul",
+   "type": "heist",
+   "missable": false,
+   "tip": {
+    "en": "Completing it unlocks the Break the Bank trophy. Save before starting.",
+    "cs": "Jeho dokončení odemkne trofej Break the Bank. Před začátkem ulož."
+   },
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "ocean-beach",
+   "name": "Ocean Beach",
+   "chapter": 4,
+   "order": 94,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "another-life",
+   "name": "Another Life",
+   "chapter": 4,
+   "order": 95,
+   "protagonist": "Lucia",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "this-is-a-free-call-from",
+   "name": "This Is a Free Call From…",
+   "chapter": 4,
+   "order": 96,
+   "protagonist": "Lucia",
+   "giver": "Shayna",
+   "type": "optional",
+   "missable": true,
+   "tip": {
+    "en": "Missable optional call-in mission for Lucia in this chapter.",
+    "cs": "Promeškatelná volitelná mise pro Lucii v této kapitole."
+   },
+   "spoiler": true,
+   "status": "reported",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "id": "pool-day",
+   "name": "Pool Day",
+   "chapter": 4,
+   "order": 97,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "attend-eddie-acostas-party",
+   "name": "Attend Eddie Acosta's Party",
+   "chapter": 4,
+   "order": 98,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "optional",
+   "missable": false,
+   "spoiler": true,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions"
+   ]
+  },
+  {
+   "id": "company-cars",
+   "name": "Company Cars",
+   "chapter": 4,
+   "order": 99,
+   "protagonist": "Both",
+   "giver": "Concierge",
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "lawyer-up",
+   "name": "Lawyer Up",
+   "chapter": 4,
+   "order": 100,
+   "protagonist": "Both",
+   "giver": "Abe Gonzalez",
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "its-a-date",
+   "name": "It's a Date!",
+   "chapter": 4,
+   "order": 101,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "optional",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "party-hard",
+   "name": "Party Hard",
+   "chapter": 4,
+   "order": 102,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "heavy-lifting",
+   "name": "Heavy Lifting",
+   "chapter": 4,
+   "order": 103,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "photo-shoot",
+   "name": "Photo/Shoot",
+   "chapter": 4,
+   "order": 104,
+   "protagonist": "Both",
+   "giver": "Dre'Quan",
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "bad-driver",
+   "name": "Bad Driver!",
+   "chapter": 4,
+   "order": 105,
+   "protagonist": null,
+   "giver": null,
+   "type": "optional",
+   "missable": false,
+   "spoiler": true,
+   "status": "reported",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions"
+   ]
+  },
+  {
+   "id": "making-gainz",
+   "name": "Making Gainz",
+   "chapter": 4,
+   "order": 106,
+   "protagonist": "Lucia",
+   "giver": "Raul",
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "too-much-baggage",
+   "name": "Too Much Baggage",
+   "chapter": 4,
+   "order": 107,
+   "protagonist": "Jason",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "watch-it",
+   "name": "Watch It",
+   "chapter": 4,
+   "order": 108,
+   "protagonist": "Jason",
+   "giver": "Dre'Quan",
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "cash-injections",
+   "name": "Cash Injections",
+   "chapter": 4,
+   "order": 109,
+   "protagonist": "Lucia",
+   "giver": "Nate",
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "amateur-hour",
+   "name": "Amateur Hour",
+   "chapter": 4,
+   "order": 110,
+   "protagonist": "Lucia",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "dirty-work",
+   "name": "Dirty Work",
+   "chapter": 4,
+   "order": 111,
+   "protagonist": "Both",
+   "giver": "Raina",
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "adventures-in-babysitting",
+   "name": "Adventures in Babysitting",
+   "chapter": 4,
+   "order": 112,
+   "protagonist": "Jason",
+   "giver": "Andrés",
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "fresh-evidence",
+   "name": "Fresh Evidence",
+   "chapter": 4,
+   "order": 113,
+   "protagonist": "Jason",
+   "giver": "Dre'Quan",
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "power-play",
+   "name": "Power Play",
+   "chapter": 4,
+   "order": 114,
+   "protagonist": null,
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "childs-play",
+   "name": "Child's Play",
+   "chapter": 4,
+   "order": 115,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "tip": {
+    "en": "Completing it unlocks the Family Matters trophy.",
+    "cs": "Dokončení odemkne trofej Family Matters."
+   },
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "headliners",
+   "name": "Headliners",
+   "chapter": 4,
+   "order": 116,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "tip": {
+    "en": "Completing it unlocks the DWNFALL trophy.",
+    "cs": "Dokončení odemkne trofej DWNFALL."
+   },
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "close-surveillance",
+   "name": "Close Surveillance",
+   "chapter": 4,
+   "order": 117,
+   "protagonist": "Jason",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "delivery-method",
+   "name": "Delivery Method",
+   "chapter": 4,
+   "order": 118,
+   "protagonist": "Jason",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "team-building",
+   "name": "Team Building",
+   "chapter": 4,
+   "order": 119,
+   "protagonist": "Lucia",
+   "giver": "Kordell",
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "fully-catered",
+   "name": "Fully Catered",
+   "chapter": 4,
+   "order": 120,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "vcia-takedown",
+   "name": "VCIA Takedown",
+   "chapter": 4,
+   "order": 121,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "tip": {
+    "en": "Completing it unlocks the Hi-Jacked trophy.",
+    "cs": "Dokončení odemkne trofej Hi-Jacked."
+   },
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "tie-up-loose-ends",
+   "name": "Tie Up Loose Ends",
+   "chapter": 4,
+   "order": 122,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "thats-where-the-money-is",
+   "name": "That's Where the Money Is…",
+   "chapter": 4,
+   "order": 123,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "optional",
+   "missable": false,
+   "tip": {
+    "en": "Introduces the bank robberies. Maximum Withdrawal needs 5 vaults and more unlock in this chapter.",
+    "cs": "Uvádí bankovní loupeže. Pro Maximum Withdrawal je potřeba 5 trezorů a další se odemykají v této kapitole."
+   },
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "id": "sunset",
+   "name": "Sunset",
+   "chapter": 4,
+   "order": 124,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "tip": {
+    "en": "Point of no return for this chapter: finish leftover side content and save before you play on.",
+    "cs": "Poslední místo, odkud se dá v kapitole ještě volně hrát: dodělej zbylé vedlejšáky a ulož, než budeš pokračovat."
+   },
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "starting-from-zero",
+   "name": "Starting From Zero",
+   "chapter": 4,
+   "order": 125,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "bird-in-the-hand",
+   "name": "Bird in the Hand",
+   "chapter": 5,
+   "order": 126,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "taking-liberties",
+   "name": "Taking Liberties",
+   "chapter": 5,
+   "order": 127,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "doggie-bag",
+   "name": "Doggie Bag",
+   "chapter": 5,
+   "order": 128,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "vc-baby",
+   "name": "VC Baby",
+   "chapter": 5,
+   "order": 129,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "operation-savage-glory",
+   "name": "Operation Savage Glory",
+   "chapter": 5,
+   "order": 130,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "tip": {
+    "en": "Completing it unlocks the Snow Storm trophy.",
+    "cs": "Dokončení odemkne trofej Snow Storm."
+   },
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "honest-abe",
+   "name": "Honest Abe",
+   "chapter": 5,
+   "order": 131,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "unfinished-business",
+   "name": "Unfinished Business",
+   "chapter": 5,
+   "order": 132,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "tip": {
+    "en": "Point of no return for this chapter: finish leftover side content and save before you play on.",
+    "cs": "Poslední místo, odkud se dá v kapitole ještě volně hrát: dodělej zbylé vedlejšáky a ulož, než budeš pokračovat."
+   },
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "protective-custody",
+   "name": "Protective Custody",
+   "chapter": 5,
+   "order": 133,
+   "protagonist": "Both",
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  },
+  {
+   "id": "the-end-of-the-road",
+   "name": "The End of the Road",
+   "chapter": 5,
+   "order": 134,
+   "protagonist": null,
+   "giver": null,
+   "type": "main",
+   "missable": false,
+   "tip": {
+    "en": "Finishing it unlocks the final story trophy and the cheat menu.",
+    "cs": "Dokončení odemkne závěrečnou příběhovou trofej a nabídku cheatů."
+   },
+   "spoiler": true,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/missions",
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+   ]
+  }
+ ]
+}

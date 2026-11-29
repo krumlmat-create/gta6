@@ -1,0 +1,3534 @@
+{
+ "updated": "2026-11-28",
+ "articles": [
+  {
+   "id": "vid-gta-6-money-methods-ranked",
+   "chapter": "penize",
+   "kind": "list",
+   "title": {
+    "en": "GTA 6 money methods ranked: 12 ways to earn, worst to best",
+    "cs": "Metody výdělku v GTA 6 v žebříčku: 12 způsobů od nejhoršího po nejlepší"
+   },
+   "summary": {
+    "en": "A ranking of twelve story-mode income methods, based on a launch-week video and checked against written guides, with what each one needs and pays.",
+    "cs": "Žebříček dvanácti příjmů v příběhu podle videa z prvního týdne po vydání, ověřený písemnými průvodci: co která metoda vyžaduje a kolik dává."
+   },
+   "tags": [
+    "money",
+    "ranking",
+    "robberies",
+    "chapter-3"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Six Radar's ranking video lists twelve ways to earn money in story mode, ordered from weakest to strongest. The video notes that payouts come from launch-week guides and can shift with patches, so treat the numbers below as ranges, not promises.",
+      "cs": "Video od Six Radar řadí dvanáct způsobů výdělku v příběhu od nejslabšího po nejsilnější. Autor upozorňuje, že částky pocházejí z průvodců z prvního týdne a po patchích se mohou změnit, takže čísla ber jako rozmezí, ne jako slib."
+     }
+    },
+    {
+     "type": "video",
+     "youtubeId": "oQP64sfnJNY",
+     "title": "GTA 6 Money Guide: 12 Ways To Make Money Fast, Ranked Worst To Best",
+     "creator": "Six Radar"
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Rank",
+       "cs": "Pořadí"
+      },
+      {
+       "en": "Method",
+       "cs": "Metoda"
+      },
+      {
+       "en": "What to know",
+       "cs": "Co je dobré vědět"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "12",
+        "cs": "12"
+       },
+       {
+        "en": "Muggings",
+        "cs": "Přepadání chodců"
+       },
+       {
+        "en": "Small cash, easy, but you carry it in your pocket and can lose it.",
+        "cs": "Malá hotovost, snadné, ale peníze máš u sebe a můžeš o ně přijít."
+       }
+      ],
+      [
+       {
+        "en": "11",
+        "cs": "11"
+       },
+       {
+        "en": "Store stick-ups",
+        "cs": "Loupeže v obchodech"
+       },
+       {
+        "en": "Convenience stores, gas stations and phone shops pay a couple of thousand dollars at most.",
+        "cs": "Večerky, benzínky a opravny telefonů dají nejvýš pár tisíc dolarů."
+       }
+      ],
+      [
+       {
+        "en": "8–7",
+        "cs": "8–7"
+       },
+       {
+        "en": "Donnie's packages, Brian's lockup",
+        "cs": "Donnieho balíky, Brianův sklad"
+       },
+       {
+        "en": "Fence jobs in the Keys: sell drugs, jewelry and marked bills to them.",
+        "cs": "Práce pro překupníky na Keys: prodáváš jim drogy, šperky a označené bankovky."
+       }
+      ],
+      [
+       {
+        "en": "5",
+        "cs": "5"
+       },
+       {
+        "en": "Moses buys cars",
+        "cs": "Moses vykupuje auta"
+       },
+       {
+        "en": "Unlocks after Moses's quest in Chapter 2; accepts only cars without trackers, from $1,000 up.",
+        "cs": "Odemkne se po Mosesově úkolu ve 2. kapitole; bere jen auta bez trackeru, od 1 000 $."
+       }
+      ],
+      [
+       {
+        "en": "4",
+        "cs": "4"
+       },
+       {
+        "en": "Kenton's treasure dives",
+        "cs": "Kentonovy potápěčské poklady"
+       },
+       {
+        "en": "A reliable side income that starts in Chapter 1.",
+        "cs": "Spolehlivý vedlejší příjem, který začíná už v 1. kapitole."
+       }
+      ],
+      [
+       {
+        "en": "3–2",
+        "cs": "3–2"
+       },
+       {
+        "en": "Pawn shops and jewelry stores",
+        "cs": "Zastavárny a klenotnictví"
+       },
+       {
+        "en": "Jewelry store jobs from Yasmani pay about $10,000–$25,000 each.",
+        "cs": "Zakázky na klenotnictví od Yasmaniho vynášejí zhruba 10 000–25 000 $ za kus."
+       }
+      ],
+      [
+       {
+        "en": "1",
+        "cs": "1"
+       },
+       {
+        "en": "Banks plus the Dye Pack Jammer",
+        "cs": "Banky a Dye Pack Jammer"
+       },
+       {
+        "en": "The video puts bank jobs at around $45,000 and advises equipping the jammer first.",
+        "cs": "Video odhaduje banky na zhruba 45 000 $ a radí nejdřív sehnat jammer."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What backs this up",
+      "cs": "Co to potvrzuje"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Written guides agree on the shape of the ladder: small stores pay little, jewelry stores need Chapter 3, and the biggest vault jobs come at the end of Chapter 4 and pay up to $205,000.",
+      "cs": "Písemné průvodce se shodují na tvaru žebříčku: malé obchody platí málo, klenotnictví vyžadují 3. kapitolu a největší trezorové loupeže přicházejí na konci 4. kapitoly a vynesou až 205 000 $."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Banks and vaults give an immediate high wanted level. Plan an escape vehicle first and see the cops article linked below.",
+      "cs": "Banky a trezory okamžitě dají vysokou hledanost. Nejdřív si připrav únikové vozidlo a přečti si článek o policii níže."
+     }
+    }
+   ],
+   "related": [
+    "best-ways-to-make-money-in-gta-6",
+    "gta-6-bank-vault-robberies-the-best-money"
+   ],
+   "sources": [
+    {
+     "title": "YouTube – GTA 6 Money Guide: 12 Ways To Make Money Fast, Ranked Worst To Best (Six Radar)",
+     "url": "https://www.youtube.com/watch?v=oQP64sfnJNY"
+    },
+    {
+     "title": "PowerPyx – GTA 6 money guide",
+     "url": "https://www.powerpyx.com/?p=370489"
+    },
+    {
+     "title": "GTABase – How to make money in GTA 6",
+     "url": "https://www.gtabase.com/articles/gta-6/how-to-make-money-in-gta-6-full-money-making-guide"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "vid-gta-6-money-route-by-chapter",
+   "chapter": "penize",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 money route by chapter: what to do in Chapters 1 to 4",
+    "cs": "Cesta za penězi po kapitolách v GTA 6: co dělat v kapitolách 1 až 4"
+   },
+   "summary": {
+    "en": "A chapter-by-chapter route assembled from two launch-week money videos and the PowerPyx guide, including the Chapter 1 trap that wipes your cash.",
+    "cs": "Postup po kapitolách ze dvou videí o penězích z prvního týdne a z průvodce PowerPyx, včetně pasti v 1. kapitole, která ti smaže hotovost."
+   },
+   "tags": [
+    "money",
+    "chapters",
+    "bank",
+    "moses",
+    "randy"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Both videos below split the economy by chapter, which is the right way to think about it: what pays well early is not what pays well later, and Chapter 1 money does not follow you.",
+      "cs": "Obě videa níže dělí ekonomiku podle kapitol, což je správný pohled: co se vyplácí na začátku, není to, co se vyplácí později, a peníze z 1. kapitoly s tebou nezůstanou."
+     }
+    },
+    {
+     "type": "video",
+     "youtubeId": "6xIBKeTNOZM",
+     "title": "GTA 6 Money Guide: Every Chapter, Where to Go, Who to Sell To",
+     "creator": "ViceVaultClips"
+    },
+    {
+     "type": "video",
+     "youtubeId": "zlhZkYhwtDc",
+     "title": "GTA 6 Money Guide: 7 Fastest Ways to Get Rich Early (+ the Money Glitch)",
+     "creator": "Beaver Brief"
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Chapter",
+       "cs": "Kapitola"
+      },
+      {
+       "en": "Best income",
+       "cs": "Nejlepší příjem"
+      },
+      {
+       "en": "Notes",
+       "cs": "Poznámky"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "1",
+        "cs": "1"
+       },
+       {
+        "en": "Story first; small robberies, Kenton's dives, fences in the Keys",
+        "cs": "Příběh; drobné loupeže, Kentonovy ponory, překupníci na Keys"
+       },
+       {
+        "en": "Pocket cash and floor stash do not carry over, so only send money to Family Savings.",
+        "cs": "Hotovost a skrýš na podlaze se nepřenášejí, posílej peníze jen do Family Savings."
+       }
+      ],
+      [
+       {
+        "en": "2",
+        "cs": "2"
+       },
+       {
+        "en": "Selling stolen cars to Moses; the Hamlet warehouse",
+        "cs": "Prodej ukradených aut Mosesovi; sklad v Hamlet"
+       },
+       {
+        "en": "Moses wants cars without trackers and takes about two minutes between sales.",
+        "cs": "Moses chce auta bez trackeru a mezi prodeji čeká zhruba dvě minuty."
+       }
+      ],
+      [
+       {
+        "en": "3",
+        "cs": "3"
+       },
+       {
+        "en": "Jewelry stores, Pay 'n' Spray flips, supercars for Randy",
+        "cs": "Klenotnictví, přeprodej přes Pay 'n' Spray, supercary pro Randyho"
+       },
+       {
+        "en": "Perfect-condition cars from Randy's wish list pay $30,000+; the story pays $120,000 at the end.",
+        "cs": "Auta v perfektním stavu z Randyho seznamu platí 30 000 $ a více; příběh na konci vyplatí 120 000 $."
+       }
+      ],
+      [
+       {
+        "en": "4",
+        "cs": "4"
+       },
+       {
+        "en": "Large bank vaults",
+        "cs": "Velké bankovní trezory"
+       },
+       {
+        "en": "Unlocked late in Chapter 4; up to $205,000 for about five minutes of work.",
+        "cs": "Odemknou se pozdě ve 4. kapitole; až 205 000 $ za zhruba pět minut práce."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "The Chapter 1 trap",
+      "cs": "Past v 1. kapitole"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "ViceVaultClips flags a Chapter 1 trap that wipes your cash. PowerPyx explains the cause: money earned in Chapter 1 is lost when the chapter ends, so grinding there is wasted time.",
+      "cs": "ViceVaultClips upozorňuje na past v 1. kapitole, která smaže hotovost. PowerPyx vysvětluje příčinu: peníze z 1. kapitoly zmizí na konci kapitoly, takže tam grindovat nemá smysl."
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Spend Chapter 1 cash on clothes, a long gun and gear you want to keep.",
+       "cs": "Hotovost z 1. kapitoly utrať za oblečení, dlouhou zbraň a výbavu, kterou chceš mít."
+      },
+      {
+       "en": "Send the remainder to Family Savings before the chapter closes.",
+       "cs": "Zbytek pošli do Family Savings, než se kapitola uzavře."
+      },
+      {
+       "en": "Start Chapter 2 with Moses and stolen cars, then move to jewelry stores in Chapter 3.",
+       "cs": "Do 2. kapitoly vstup s Mosesem a ukradenými auty, ve 3. kapitole přejdi na klenotnictví."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "This article contains light chapter progression details but no story spoilers.",
+      "cs": "Článek obsahuje lehké informace o postupu kapitolami, ale žádné spoilery příběhu."
+     }
+    }
+   ],
+   "related": [
+    "money-in-gta-6-chapter-1-dos",
+    "how-to-sell-stolen-cars-in-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "YouTube – GTA 6 Money Guide: Every Chapter, Where to Go, Who to Sell To (ViceVaultClips)",
+     "url": "https://www.youtube.com/watch?v=6xIBKeTNOZM"
+    },
+    {
+     "title": "YouTube – GTA 6 Money Guide: 7 Fastest Ways to Get Rich Early (Beaver Brief)",
+     "url": "https://www.youtube.com/watch?v=zlhZkYhwtDc"
+    },
+    {
+     "title": "PowerPyx – GTA 6 money guide",
+     "url": "https://www.powerpyx.com/?p=370489"
+    },
+    {
+     "title": "outputlag – GTA 6 Beginner Tips",
+     "url": "https://outputlag.com/guides/gta-6-beginner-tips/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "vid-keep-your-money-in-gta-6-five-rules",
+   "chapter": "penize",
+   "kind": "howto",
+   "title": {
+    "en": "How to keep your money in GTA 6: stash, ATM and what you lose on death",
+    "cs": "Jak v GTA 6 neztratit peníze: skrýš, bankomat a co ztratíš při smrti"
+   },
+   "summary": {
+    "en": "What several launch-week videos agree on: carried cash is lost when you are Wasted or Busted, so bank it, and loot is not money until a fence buys it.",
+    "cs": "V čem se shodují videa z prvního týdne: hotovost u sebe ztratíš při Wasted i Busted, tak ji ukládej, a kořist není peníze, dokud ji nevykoupí překupník."
+   },
+   "tags": [
+    "money",
+    "atm",
+    "stash",
+    "buckme",
+    "death"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Four videos explain the same safety logic from different angles. Cash you carry is at risk, money in the bank is not, and the stash you hid is only safe in the places the game protects.",
+      "cs": "Čtyři videa vysvětlují stejnou logiku z různých stran. Hotovost u sebe je v ohrožení, peníze v bance ne a skrýš je bezpečná jen na místech, která hra chrání."
+     }
+    },
+    {
+     "type": "video",
+     "youtubeId": "yaSH04Awhkk",
+     "title": "GTA 6 Money Can Be LOST. Here's How to Keep It",
+     "creator": "Lucid Leonida"
+    },
+    {
+     "type": "video",
+     "youtubeId": "H_rNxB9utMM",
+     "title": "GTA 6: Full MONEY GUIDE (Watch Before Launch Day)",
+     "creator": "Hype Vault"
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "The rules",
+      "cs": "Pravidla"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Pocket cash is capped at $20,000 per character and you lose all of it if you die or are arrested.",
+       "cs": "Hotovost u sebe je omezená na 20 000 $ na postavu a při smrti nebo zatčení o ni celou přijdeš."
+      },
+      {
+       "en": "Deposit at an ATM before any risky job; the BuckMe app's ATM Finder shows the nearest one. Jason and Lucia share one bank account.",
+       "cs": "Před každou riskantní akcí vlož peníze v bankomatu; ATM Finder v aplikaci BuckMe ukáže nejbližší. Jason a Lucia mají společný účet."
+      },
+      {
+       "en": "Treat bags of loot as unsold goods: they only turn into cash at a fence.",
+       "cs": "Tašky s kořistí ber jako neprodané zboží: v hotovost se mění až u překupníka."
+      },
+      {
+       "en": "Do not leave bags or guns in the open or in a car you may lose; a garage and your own parked vehicle are the safe options.",
+       "cs": "Tašky a zbraně nenechávej venku ani v autě, o které můžeš přijít; bezpečná je garáž a tvé vlastní zaparkované auto."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Lucid Leonida also points out that some story missions require a minimum amount of cash to start, and Hype Vault closes with five rules for protecting income. Their exact wording is in the videos.",
+      "cs": "Lucid Leonida také upozorňuje, že některé příběhové mise vyžadují k zahájení minimální částku, a Hype Vault končí pěti pravidly ochrany příjmu. Přesné znění najdeš ve videích."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Before a risky job, hit an ATM and keep only a few hundred dollars on you for small purchases.",
+      "cs": "Před riskantní akcí zajdi do bankomatu a nech si u sebe jen pár stovek na drobné nákupy."
+     }
+    }
+   ],
+   "related": [
+    "how-money-works-in-gta-6-cash-stash",
+    "gta-6-fence-locations-and-loot-bags"
+   ],
+   "sources": [
+    {
+     "title": "YouTube – GTA 6 Money Can Be LOST. Here's How to Keep It (Lucid Leonida)",
+     "url": "https://www.youtube.com/watch?v=yaSH04Awhkk"
+    },
+    {
+     "title": "YouTube – GTA 6: Full MONEY GUIDE (Watch Before Launch Day) (Hype Vault)",
+     "url": "https://www.youtube.com/watch?v=H_rNxB9utMM"
+    },
+    {
+     "title": "YouTube – HOW TO STASH MONEY IN GTA 6! (Imack Studios)",
+     "url": "https://www.youtube.com/watch?v=9ArFecnP8gc"
+    },
+    {
+     "title": "GamesFuze – How to avoid losing money when you die",
+     "url": "https://gamesfuze.com/guides/gta-6-how-to-avoid-losing-money-when-you-die/"
+    },
+    {
+     "title": "GTABase – How to make money in GTA 6",
+     "url": "https://www.gtabase.com/articles/gta-6/how-to-make-money-in-gta-6-full-money-making-guide"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "vid-gta-6-money-farm-apollo-aggregates-van",
+   "chapter": "penize",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 supply money farm at Apollo Aggregates: how the video does it",
+    "cs": "Farma peněz v GTA 6 u Apollo Aggregates: jak ji dělá video"
+   },
+   "summary": {
+    "en": "A van-based supply loop that a creator says earns over $500,000 an hour; the figure is unverified and a patch could change the method.",
+    "cs": "Smyčka se zásobami a dodávkou, která má podle autora vydělat přes 500 000 $ za hodinu; číslo není ověřené a patch může metodu změnit."
+   },
+   "tags": [
+    "money",
+    "farm",
+    "glitch",
+    "apollo-aggregates",
+    "van"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": "medium",
+   "time": {
+    "en": "Per loop, see video",
+    "cs": "Na jedno kolo, viz video"
+   },
+   "body": [
+    {
+     "type": "warn",
+     "text": {
+      "en": "This is a reported method from one video. The earnings claim comes from the creator, no written guide confirms it, and Rockstar patches exploits. Do not rely on it.",
+      "cs": "Jde o nahlášenou metodu z jediného videa. Výdělek uvádí autor, žádný písemný průvodce ho nepotvrzuje a Rockstar exploity opravuje. Nespoléhej na ni."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "NIXNE's video breaks the farm into short chapters. From the description, the loop runs like this.",
+      "cs": "Video od NIXNE dělí farmu na krátké kapitoly. Podle popisu smyčka vypadá takto."
+     }
+    },
+    {
+     "type": "video",
+     "youtubeId": "Fm1S8aGWpy8",
+     "title": "GTA 6 - The Best Money Farm to Make Millions Fast",
+     "creator": "NIXNE"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Prepare a van first; it is the base of the whole method.",
+       "cs": "Nejdřív si připrav dodávku, je základem celé metody."
+      },
+      {
+       "en": "Fast travel to Apollo Aggregates and farm supplies there.",
+       "cs": "Rychle cestuj k Apollo Aggregates a farmi tam zásoby."
+      },
+      {
+       "en": "Use the character swap trick shown at 1:08 to keep the loop moving.",
+       "cs": "Využij trik s přepnutím postavy z času 1:08, aby smyčka běžela."
+      },
+      {
+       "en": "Fill your storage to the maximum (the video calls it the 12 bags trick) before selling.",
+       "cs": "Před prodejem naplň úložiště na maximum (video tomu říká trik s 12 taškami)."
+      },
+      {
+       "en": "Compare the two buyers, Tyrone and Dunk, and deliver safely.",
+       "cs": "Porovnej dva odběratele, Tyrona a Dunka, a doruč zboží bezpečně."
+      },
+      {
+       "en": "Reset and repeat.",
+       "cs": "Resetuj a opakuj."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Tyrone and Dunk are fences: Dunk in Port Gellhorn (from Chapter 2) and Tyrone in La Perle, Vice City (from Chapter 3). Each pays different rates, so hover over them on the map before choosing.",
+      "cs": "Tyrone a Dunk jsou překupníci: Dunk v Port Gellhorn (od 2. kapitoly) a Tyrone v La Perle ve Vice City (od 3. kapitoly). Každý platí jinak, proto před volbou najeď na mapě na jejich ikonu."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Remember that loot in bags is lost if you die or are busted while carrying it.",
+      "cs": "Pamatuj, že kořist v taškách ztratíš, když umřeš nebo tě zatknou."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-fence-locations-and-loot-bags"
+   ],
+   "sources": [
+    {
+     "title": "YouTube – GTA 6 - The Best Money Farm to Make Millions Fast (NIXNE)",
+     "url": "https://www.youtube.com/watch?v=Fm1S8aGWpy8"
+    },
+    {
+     "title": "PC Gamer – GTA 6 fence locations",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fence-locations/"
+    },
+    {
+     "title": "GTABase – How to make money in GTA 6",
+     "url": "https://www.gtabase.com/articles/gta-6/how-to-make-money-in-gta-6-full-money-making-guide"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "vid-gta-6-money-glitch-claims-what-to-expect",
+   "chapter": "penize",
+   "kind": "news",
+   "title": {
+    "en": "GTA 6 money glitch videos: what they claim and what to check first",
+    "cs": "Videa o money glitchi v GTA 6: co tvrdí a co ověřit dřív"
+   },
+   "summary": {
+    "en": "Several viral videos promise infinite money, but their descriptions give no steps and one admits it is not a glitch. Here is how to judge them.",
+    "cs": "Několik virálních videí slibuje nekonečné peníze, ale popisy nedávají postup a jedno přiznává, že o glitch nejde. Takto je posuď."
+   },
+   "tags": [
+    "money",
+    "glitch",
+    "patch",
+    "warning"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "warn",
+     "text": {
+      "en": "Treat every money glitch as reported only. Rockstar fixed many early bugs in the November 23 patch (01.002.002) and will keep patching. Back up your save and expect that a trick can vanish or break a mission.",
+      "cs": "Každý money glitch ber jen jako nahlášený. Rockstar opravil mnoho raných chyb v patchi z 23. listopadu (01.002.002) a bude opravovat dál. Zálohuj si save a počítej s tím, že trik může zmizet nebo rozbít misi."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "A search for GTA 6 money glitches returns many videos with the same pattern: a loud title, a big number and a description that never says how it works.",
+      "cs": "Hledání money glitchů pro GTA 6 vrací mnoho videí se stejným vzorem: hlasitý název, velké číslo a popis, který nikdy neřekne, jak to funguje."
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "B Man's video is titled as working after patch 1.0.2.2 on Xbox, yet its description says it is not an actual glitch and mentions duplicating teddy bear vans without explaining it.",
+       "cs": "Video od B Man se v názvu chlubí funkčností po patchi 1.0.2.2 na Xboxu, ale popis říká, že nejde o skutečný glitch, a zmiňuje duplikaci dodávek s plyšáky bez vysvětlení."
+      },
+      {
+       "en": "KackisHD claims an early-game infinite money glitch, but gives no steps in the description.",
+       "cs": "KackisHD tvrdí, že existuje glitch s nekonečnými penězi v rané hře, ale popis neobsahuje postup."
+      },
+      {
+       "en": "Caspahz claims $500,000 per hour at any chapter, again without steps in the description.",
+       "cs": "Caspahz tvrdí 500 000 $ za hodinu v libovolné kapitole, opět bez postupu v popisu."
+      },
+      {
+       "en": "A Czech video from TB242 points to an early-game storage location with cash, with no mission required.",
+       "cs": "České video od TB242 ukazuje skrýš s penězi v rané hře, kde není potřeba žádná mise."
+      }
+     ]
+    },
+    {
+     "type": "video",
+     "youtubeId": "V4TiOFEiqcw",
+     "title": "NEW GTA6 MONEY GLITCH - FULLY OPTIMIZED - WORKING AFTER PATCH 1.0.2.2 ON XBOX - INFINITE MONEY GTA",
+     "creator": "B Man"
+    },
+    {
+     "type": "video",
+     "youtubeId": "vSVn-_t7r74",
+     "title": "GTA 6: Best Early Game INFINITE MONEY GLITCH!",
+     "creator": "KackisHD"
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "A short checklist",
+      "cs": "Krátký kontrolní seznam"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Check the upload date against the latest patch notes.",
+       "cs": "Porovnej datum nahrání s nejnovějšími poznámkami k patchi."
+      },
+      {
+       "en": "Look for steps in the video itself, not only in the title.",
+       "cs": "Hledej postup přímo ve videu, ne jen v názvu."
+      },
+      {
+       "en": "Make a manual save in a spare slot before trying anything.",
+       "cs": "Před zkoušením si ručně ulož do volného slotu."
+      },
+      {
+       "en": "Prefer legitimate loops: the sources below list what pays without exploits.",
+       "cs": "Dej přednost legitimním smyčkám: zdroje níže uvádějí, co platí bez exploitů."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "The Czech video is a clear example of a location tip rather than a code exploit; confirm it by following the map yourself.",
+      "cs": "České video je spíš tip na místo než exploit; ověř si ho sám podle mapy."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-known-bugs-and-workarounds",
+    "gta-6-money-methods-that-aren-t-worth"
+   ],
+   "sources": [
+    {
+     "title": "YouTube – NEW GTA6 MONEY GLITCH (B Man)",
+     "url": "https://www.youtube.com/watch?v=V4TiOFEiqcw"
+    },
+    {
+     "title": "YouTube – GTA 6: Best Early Game INFINITE MONEY GLITCH! (KackisHD)",
+     "url": "https://www.youtube.com/watch?v=vSVn-_t7r74"
+    },
+    {
+     "title": "YouTube – GTA 6: Make $500,000 Per Hour (Caspahz)",
+     "url": "https://www.youtube.com/watch?v=ZrtuF9Gx9Bk"
+    },
+    {
+     "title": "YouTube – GTA 6 MONEY GLITCH! Jak získat peníze hned na začátku hry! (TB242)",
+     "url": "https://www.youtube.com/watch?v=Rvyi9gHV41o"
+    },
+    {
+     "title": "Beebom – GTA 6 Patch Notes and Updates Tracker",
+     "url": "https://beebom.com/gta-6-patch-notes-updates-tracker/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "vid-first-person-touchpad-glitch-ps5",
+   "chapter": "technika",
+   "kind": "howto",
+   "title": {
+    "en": "How to switch GTA 6 to first person with the PS5 touchpad glitch",
+    "cs": "Jak v GTA 6 přepnout do první osoby glitchem s touchpadem na PS5"
+   },
+   "summary": {
+    "en": "A reported PS5 trick that uses the touchpad map setting and the in-game phone to enter first person; the standard button shortcut is safer.",
+    "cs": "Nahlášený trik na PS5, který využívá nastavení touchpadu a herní telefon pro přechod do první osoby; standardní zkratka na tlačítkách je bezpečnější."
+   },
+   "tags": [
+    "first-person",
+    "glitch",
+    "ps5",
+    "touchpad",
+    "camera"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": "easy",
+   "time": {
+    "en": "2 min",
+    "cs": "2 min"
+   },
+   "body": [
+    {
+     "type": "warn",
+     "text": {
+      "en": "This is a reported glitch from one video and a patch can remove it. Make a manual save first and use the normal shortcut below if the glitch no longer works.",
+      "cs": "Jde o nahlášený glitch z jednoho videa a patch ho může odstranit. Nejdřív si ručně ulož a pokud glitch nefunguje, použij normální zkratku níže."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "ZacCoxTV credits the trick to @Oneboyler. The description gives this sequence.",
+      "cs": "ZacCoxTV připisuje trik uživateli @Oneboyler. Popis uvádí tento postup."
+     }
+    },
+    {
+     "type": "video",
+     "youtubeId": "vwZSvZsQ5pM",
+     "title": "How to Play GTA 6 in FIRST PERSON! (GLITCH)",
+     "creator": "ZacCoxTV"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Make a manual save.",
+       "cs": "Ručně ulož hru."
+      },
+      {
+       "en": "In Settings, change the touchpad map setting from 1/2 to 2/2.",
+       "cs": "V Settings změň nastavení mapy na touchpadu z 1/2 na 2/2."
+      },
+      {
+       "en": "Get into a vehicle.",
+       "cs": "Nastup do vozidla."
+      },
+      {
+       "en": "Open the in-game phone, close it, then press the touchpad. Repeat that sequence three times to unlock first-person mode.",
+       "cs": "Otevři herní telefon, zavři ho a stiskni touchpad. Tuto sekvenci zopakuj třikrát, čímž se odemkne pohled z první osoby."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "The normal way",
+      "cs": "Normální způsob"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Without any glitch, first-person view is available from the controls: hold L2 and click R3 on PS5, or hold LT and click RS on Xbox.",
+      "cs": "Bez jakéhokoli glitche jde první osobu zapnout ovládáním: na PS5 podrž L2 a klikni na R3, na Xboxu podrž LT a klikni na RS."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "SpawnPoiint's 40-tip video and BennyCentral's 63-tip video also cover first-person mode and first-person aim.",
+      "cs": "Video 40 tipů od SpawnPoiint i 63 tipů od BennyCentral se také věnují první osobě a míření z první osoby."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-control-tricks-the-game-doesn-t"
+   ],
+   "sources": [
+    {
+     "title": "YouTube – How to Play GTA 6 in FIRST PERSON! (GLITCH) (ZacCoxTV)",
+     "url": "https://www.youtube.com/watch?v=vwZSvZsQ5pM"
+    },
+    {
+     "title": "outputlag – GTA 6 Beginner Tips",
+     "url": "https://outputlag.com/guides/gta-6-beginner-tips/"
+    },
+    {
+     "title": "The Tab – 37 helpful GTA 6 tips",
+     "url": "https://thetab.com/2026/11/27/37-helpful-gta-6-tips-i-wish-i-knew-from-the-start-and-you-will-too"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "vid-xbox-quick-resume-fps-trick-tested",
+   "chapter": "technika",
+   "kind": "news",
+   "title": {
+    "en": "GTA 6 Xbox Quick Resume 60 FPS trick: what a test actually shows",
+    "cs": "Trik s Quick Resume na Xboxu pro 60 FPS v GTA 6: co ukázal test"
+   },
+   "summary": {
+    "en": "A creator tests a community glitch that seems to lift frame rate above 30 on Xbox Series X|S, but it breaks animation speed.",
+    "cs": "Autor testuje komunitní glitch, který zdánlivě zvedne snímkování nad 30 na Xboxu Series X|S, ale rozbije rychlost animací."
+   },
+   "tags": [
+    "fps",
+    "xbox",
+    "glitch",
+    "performance",
+    "quick-resume"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "warn",
+     "text": {
+      "en": "Rockstar targets 30 fps on every console at launch. The trick below is a reported glitch with side effects and may stop working after a patch.",
+      "cs": "Rockstar cílí na všech konzolích při vydání na 30 fps. Trik níže je nahlášený glitch s vedlejšími efekty a po patchi může přestat fungovat."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Destin's video tests a community-discovered glitch said to exceed the normal cap on Xbox Series X and Series S. It reportedly combines Xbox Quick Resume with 120Hz display settings.",
+      "cs": "Video od Destina testuje komunitní glitch, který údajně překročí běžný strop na Xboxu Series X a Series S. Údajně kombinuje Xbox Quick Resume s nastavením 120Hz."
+     }
+    },
+    {
+     "type": "video",
+     "youtubeId": "UUEbPW_vYcU",
+     "title": "GTA 6 60 FPS Glitch Tested - The Results Are Surprising",
+     "creator": "Destin"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "The creator's own measurement found the game generally hovering around 40 FPS on Series X, consistent with Digital Foundry's findings.",
+       "cs": "Autorovo vlastní měření ukázalo, že hra na Series X obvykle osciluje kolem 40 FPS, což odpovídá zjištěním Digital Foundry."
+      },
+      {
+       "en": "On the base Series S, heavy action caused extra frame drops.",
+       "cs": "Na základní Series S způsobují náročné akční scény další propady."
+      },
+      {
+       "en": "The glitch can raise FPS readings but makes animations and gameplay run faster than intended.",
+       "cs": "Glitch může zvýšit hodnoty FPS, ale animace i hra běží rychleji, než mají."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "The video's own conclusion is cautious: the picture looks smoother only on paper, and the speed-up makes the game feel wrong.",
+      "cs": "Závěr videa je opatrný: obraz je plynulejší jen na papíře a zrychlení způsobí, že hra působí špatně."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "For a smoother 30 fps feel without any glitch, switch on Game Mode on your TV and turn off motion smoothing.",
+      "cs": "Pro plynulejší pocit ze 30 fps bez glitche zapni na TV herní režim a vypni vyhlazování pohybu."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-performance-on-ps5-ps5-pro"
+   ],
+   "sources": [
+    {
+     "title": "YouTube – GTA 6 60 FPS Glitch Tested (Destin)",
+     "url": "https://www.youtube.com/watch?v=UUEbPW_vYcU"
+    },
+    {
+     "title": "Beebom – GTA 6 officially targets 30 FPS on PS5 and Xbox",
+     "url": "https://beebom.com/gta-6-officially-targets-30-fps-on-ps5-and-xbox-confirms-rockstar/"
+    },
+    {
+     "title": "Insider Gaming – Rockstar confirms 30 FPS on console",
+     "url": "https://insider-gaming.com/rockstar-games-confirms-30-fps-on-console-all-ps5-pro-features/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "vid-benny-63-chapter-1-tips-explained",
+   "chapter": "zaciname",
+   "kind": "guide",
+   "title": {
+    "en": "63 Chapter 1 tips for GTA 6: weapons, cash and gear, grouped",
+    "cs": "63 tipů pro 1. kapitolu GTA 6: zbraně, peníze a výbava po skupinách"
+   },
+   "summary": {
+    "en": "BennyCentral's 63-tip video has a detailed chapter list. Here it is regrouped into what to do first, with cross-checks from written guides.",
+    "cs": "Video 63 tipů od BennyCentral má podrobné kapitoly. Zde jsou přeskupené do toho, co dělat jako první, s ověřením podle písemných průvodců."
+   },
+   "tags": [
+    "tips",
+    "chapter-1",
+    "beginner",
+    "weapons",
+    "money"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "BennyCentral's video covers only Chapter 1 and says it contains no story spoilers. Its chapter list shows the topics below; for exact locations, watch the matching timestamp.",
+      "cs": "Video od BennyCentral se věnuje jen 1. kapitole a podle popisu neobsahuje spoilery příběhu. Seznam kapitol ukazuje níže uvedená témata; přesné polohy najdeš u příslušné časové značky."
+     }
+    },
+    {
+     "type": "video",
+     "youtubeId": "od4yuK67yhk",
+     "title": "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)",
+     "creator": "BennyCentral"
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Money",
+      "cs": "Peníze"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Fast cash at the start, a parrot robbery, gold doubloons and banking (0:37 to 8:11).",
+       "cs": "Rychlá hotovost na začátku, loupež s papouškem, zlaté dublony a bankovnictví (0:37 až 8:11)."
+      },
+      {
+       "en": "Scout before robberies and take the most valuable loot first (12:33).",
+       "cs": "Před loupeží prozkoumej cíl a nejdřív bereš nejcennější kořist (12:33)."
+      },
+      {
+       "en": "Avoid early bank jobs: the video warns about dye packs (13:07).",
+       "cs": "Vyhni se raným bankovním loupežím: video varuje před barevnými patronami (13:07)."
+      },
+      {
+       "en": "A trap house robbery and plane crash loot (13:21 and 13:56).",
+       "cs": "Loupež v zajišťovacím domě a kořist z havarovaného letadla (13:21 a 13:56)."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Free weapons and gear",
+      "cs": "Zbraně a výbava zdarma"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "12 hidden weapon variants spread across the map, listed by name in the video's chapters.",
+       "cs": "12 skrytých variant zbraní rozmístěných po mapě, ve videu jmenovitě v kapitolách."
+      },
+      {
+       "en": "Free speargun and captain's hat (4:38), a free car build (5:06), police trunk loot (11:54), the SM-69 sniper and a parachute (14:14).",
+       "cs": "Harpuna a kapitánská čepice zdarma (4:38), auto zdarma (5:06), kořist z policejních kufrů (11:54), odstřelovačka SM-69 a padák (14:14)."
+      },
+      {
+       "en": "The weapon locker and what happens to guns you bought after you die (9:39 and 9:50).",
+       "cs": "Skříň na zbraně a co se stane s koupenými zbraněmi po smrti (9:39 a 9:50)."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Cars, police and settings",
+      "cs": "Auta, policie a nastavení"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Car tips: auto drive, quick map, flipping your car and gas station repair (16:28 to 22:04).",
+       "cs": "Tipy k autům: auto-řízení, rychlá mapa, převrácení auta a oprava na benzínce (16:28 až 22:04)."
+      },
+      {
+       "en": "Police: disguises, spare outfits in the trunk and talking your way out of a wanted level (19:05 to 19:55).",
+       "cs": "Policie: převleky, náhradní oblečení v kufru a vyjednání snížení hledanosti (19:05 až 19:55)."
+      },
+      {
+       "en": "Settings worth checking: motion blur, aim assist, classic controls, simplified minigames and discovery alerts (4:23, 15:08 to 15:45).",
+       "cs": "Nastavení k ověření: motion blur, asistence míření, klasické ovládání, zjednodušené minihry a upozornění na objevy (4:23, 15:08 až 15:45)."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Character",
+      "cs": "Postava"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Gym streaks, fridge buffs and sleeping at Jason's house (10:22 to 11:19).",
+       "cs": "Série v posilovně, buffy z lednice a spánek v Jasonově domě (10:22 až 11:19)."
+      },
+      {
+       "en": "Fishing as a fast way to level Focus (17:42).",
+       "cs": "Rybaření jako rychlý způsob levelování Focusu (17:42)."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Written guides repeat the money advice: Chapter 1 cash does not carry over, so spend it or send it to Family Savings.",
+      "cs": "Písemné průvodce opakují radu k penězům: hotovost z 1. kapitoly se nepřenáší, takže ji utrať nebo pošli do Family Savings."
+     }
+    }
+   ],
+   "related": [
+    "money-in-gta-6-chapter-1-dos",
+    "biggest-gta-6-beginner-mistakes"
+   ],
+   "sources": [
+    {
+     "title": "YouTube – GTA 6 - 63 HUGE Tips You NEED to Know (BennyCentral)",
+     "url": "https://www.youtube.com/watch?v=od4yuK67yhk"
+    },
+    {
+     "title": "outputlag – GTA 6 Beginner Tips",
+     "url": "https://outputlag.com/guides/gta-6-beginner-tips/"
+    },
+    {
+     "title": "Game Checklists – GTA 6 Beginner Tips",
+     "url": "https://game-checklists.com/gta6/guides/beginner-tips/"
+    },
+    {
+     "title": "Kotaku – 32 spoiler-free tips",
+     "url": "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "vid-hidden-weapon-variants-chapter-1-names",
+   "chapter": "zbrane",
+   "kind": "list",
+   "title": {
+    "en": "Hidden weapon variants in GTA 6: every named one from two location videos",
+    "cs": "Skryté varianty zbraní v GTA 6: všechny jmenované ze dvou videí s lokacemi"
+   },
+   "summary": {
+    "en": "A checklist of named variants listed in the chapters of BennyCentral's and SiNKiLLeR's videos, with advice on what to do first.",
+    "cs": "Kontrolní seznam pojmenovaných variant z kapitol videí BennyCentral a SiNKiLLeR s radou, co udělat dřív."
+   },
+   "tags": [
+    "weapons",
+    "unique",
+    "variants",
+    "locations",
+    "checklist"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Two videos list named weapon variants with timestamps for each location. BennyCentral covers 12 Chapter 1 variants; SiNKiLLeR lists 26 weapons and variants, including shop purchases and bunker finds.",
+      "cs": "Dvě videa uvádějí pojmenované varianty zbraní s časem u každé lokace. BennyCentral pokrývá 12 variant z 1. kapitoly; SiNKiLLeR uvádí 26 zbraní a variant včetně nákupů v obchodech a nálezů v bunkru."
+     }
+    },
+    {
+     "type": "video",
+     "youtubeId": "od4yuK67yhk",
+     "title": "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)",
+     "creator": "BennyCentral"
+    },
+    {
+     "type": "video",
+     "youtubeId": "e9aeG2xz5Dc",
+     "title": "GTA 6: 26 BEST Weapons You NEED to Find! (All Locations)",
+     "creator": "SiNKiLLeR"
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Variant (as named in the videos)",
+       "cs": "Varianta (jak ji pojmenovala videa)"
+      },
+      {
+       "en": "Seen in",
+       "cs": "Uvedeno v"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Crabshack VF5",
+        "cs": "Crabshack VF5"
+       },
+       {
+        "en": "Both videos",
+        "cs": "Obě videa"
+       }
+      ],
+      [
+       {
+        "en": "Conspiracist Type 9 (bunker)",
+        "cs": "Conspiracist Type 9 (bunkr)"
+       },
+       {
+        "en": "Both videos",
+        "cs": "Obě videa"
+       }
+      ],
+      [
+       {
+        "en": "Assassin Nipper .38",
+        "cs": "Assassin Nipper .38"
+       },
+       {
+        "en": "Both videos",
+        "cs": "Obě videa"
+       }
+      ],
+      [
+       {
+        "en": "Smuggler Gorse 425",
+        "cs": "Smuggler Gorse 425"
+       },
+       {
+        "en": "Both videos",
+        "cs": "Obě videa"
+       }
+      ],
+      [
+       {
+        "en": "Kingfishers Laird 350, Kingfishers W-22",
+        "cs": "Kingfishers Laird 350, Kingfishers W-22"
+       },
+       {
+        "en": "Both videos",
+        "cs": "Obě videa"
+       }
+      ],
+      [
+       {
+        "en": "Turnt Nipper .38",
+        "cs": "Turnt Nipper .38"
+       },
+       {
+        "en": "Both videos",
+        "cs": "Obě videa"
+       }
+      ],
+      [
+       {
+        "en": "Mahi Nipper .38",
+        "cs": "Mahi Nipper .38"
+       },
+       {
+        "en": "BennyCentral only",
+        "cs": "Jen BennyCentral"
+       }
+      ],
+      [
+       {
+        "en": "La Polilla Negra KZ-59",
+        "cs": "La Polilla Negra KZ-59"
+       },
+       {
+        "en": "Both videos",
+        "cs": "Obě videa"
+       }
+      ],
+      [
+       {
+        "en": "Marabunta Grande KZ-59",
+        "cs": "Marabunta Grande KZ-59"
+       },
+       {
+        "en": "Both videos",
+        "cs": "Obě videa"
+       }
+      ],
+      [
+       {
+        "en": "The Silver 1922",
+        "cs": "The Silver 1922"
+       },
+       {
+        "en": "Both videos",
+        "cs": "Obě videa"
+       }
+      ],
+      [
+       {
+        "en": "Gun Nut SMS-01",
+        "cs": "Gun Nut SMS-01"
+       },
+       {
+        "en": "Both videos",
+        "cs": "Obě videa"
+       }
+      ],
+      [
+       {
+        "en": "Unpacked Comshot 12, Drug Mule KZ-59, Swamp Bait Akulus, Cruel Huntsman, Hunter's Laird 350, Sand Storm ES9, Double Cross Vatra, Marabunta Grande Hobo, La Polilla Negra VF-G1",
+        "cs": "Unpacked Comshot 12, Drug Mule KZ-59, Swamp Bait Akulus, Cruel Huntsman, Hunter's Laird 350, Sand Storm ES9, Double Cross Vatra, Marabunta Grande Hobo, La Polilla Negra VF-G1"
+       },
+       {
+        "en": "SiNKiLLeR only",
+        "cs": "Jen SiNKiLLeR"
+       }
+      ],
+      [
+       {
+        "en": "Black Eagle M306 TMR, Kalinga .50, Soldier's Combat Knife",
+        "cs": "Black Eagle M306 TMR, Kalinga .50, Soldier's Combat Knife"
+       },
+       {
+        "en": "SiNKiLLeR only (some need to be bought or unlocked)",
+        "cs": "Jen SiNKiLLeR (některé je třeba koupit nebo odemknout)"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "How to use the list",
+      "cs": "Jak seznam použít"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Check on the map whether a weapon is a shop purchase or needs an unlock before planning a route.",
+       "cs": "Na mapě zkontroluj, zda je zbraň k nákupu nebo vyžaduje odemčení, než naplánuješ trasu."
+      },
+      {
+       "en": "Group pickups that are in the same area; SiNKiLLeR does this in shared walkthroughs.",
+       "cs": "Seskup zbraně ze stejné oblasti; SiNKiLLeR to dělá ve společných trasách."
+      },
+      {
+       "en": "Take the bunker's bonus H-AT launcher only after Chapter 2, as SiNKiLLeR advises.",
+       "cs": "Bonusový raketomet H-AT z bunkru vezmi až po 2. kapitole, jak radí SiNKiLLeR."
+      },
+      {
+       "en": "Store variants you want to keep in your weapon locker or trunk, because weapons picked up from enemies are lost on death or arrest.",
+       "cs": "Varianty, které chceš zachovat, ukládej do skříně na zbraně nebo kufru, protože zbraně sebrané nepřátelům ztratíš při smrti nebo zatčení."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "vAnother Level counts 22 unique variants overall and sorts them by source: robberies, story rewards, random encounters and secrets, store exclusives and Ultimate Edition guns.",
+      "cs": "vAnother Level napočítal celkem 22 unikátních variant a třídí je podle zdroje: loupeže, odměny z příběhu, náhodná setkání a tajemství, exkluzivity z obchodů a zbraně z Ultimate Edition."
+     }
+    },
+    {
+     "type": "video",
+     "youtubeId": "VPo_ZVih0e0",
+     "title": "Every GTA 6 Unique Weapon RANKED & Where to Find Them (All 22 So Far)",
+     "creator": "vAnother Level"
+    }
+   ],
+   "related": [
+    "rare-vehicles-and-unique-weapons-in-gta-6",
+    "what-happens-to-your-weapons-in-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "YouTube – GTA 6 - 63 HUGE Tips You NEED to Know (BennyCentral)",
+     "url": "https://www.youtube.com/watch?v=od4yuK67yhk"
+    },
+    {
+     "title": "YouTube – GTA 6: 26 BEST Weapons You NEED to Find! (SiNKiLLeR)",
+     "url": "https://www.youtube.com/watch?v=e9aeG2xz5Dc"
+    },
+    {
+     "title": "YouTube – Every GTA 6 Unique Weapon RANKED (vAnother Level)",
+     "url": "https://www.youtube.com/watch?v=VPo_ZVih0e0"
+    },
+    {
+     "title": "Insider Gaming – GTA 6 full weapons guide",
+     "url": "https://insider-gaming.com/gta-6-full-weapons-guide-types-and-how-to-buy/"
+    },
+    {
+     "title": "DTGRE – GTA 6 missing weapons, stash bags, trunk & impound",
+     "url": "https://www.dtgre.com/2026/11/gta-6-missing-weapons-stash-bags-trunk-impound.html"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "vid-free-weapons-and-gear-chapter-1",
+   "chapter": "zbrane",
+   "kind": "howto",
+   "title": {
+    "en": "Free weapons and gear in GTA 6 Chapter 1: what the videos point to",
+    "cs": "Zbraně a výbava zdarma v 1. kapitole GTA 6: na co ukazují videa"
+   },
+   "summary": {
+    "en": "Where two videos say you can get weapons and gear without spending money in Chapter 1, and how to keep what you find.",
+    "cs": "Kde podle dvou videí získáš v 1. kapitole zbraně a výbavu bez utrácení a jak si nalezené udržet."
+   },
+   "tags": [
+    "weapons",
+    "free",
+    "chapter-1",
+    "sniper",
+    "parachute"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Both videos show Chapter 1 pickups. Their descriptions name the items and timestamps but not the exact spots, so use them as a map of what to look for.",
+      "cs": "Obě videa ukazují sběr předmětů v 1. kapitole. Popisy uvádějí předměty a časy, ne přesná místa, takže je ber jako přehled toho, co hledat."
+     }
+    },
+    {
+     "type": "video",
+     "youtubeId": "O5y9VeM4cUM",
+     "title": "GTA 6 Chapter 1 Weapon Guide: 4 Secret Locations",
+     "creator": "Matoosh"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Matoosh shows four free weapon spots: sniper (0:17), shotgun (0:50), pistol (1:15) and revolver (1:38).",
+       "cs": "Matoosh ukazuje čtyři místa se zbraněmi zdarma: odstřelovačka (0:17), brokovnice (0:50), pistole (1:15) a revolver (1:38)."
+      },
+      {
+       "en": "BennyCentral adds a free speargun and captain's hat, police trunk loot, enemy loot, the SM-69 sniper and a parachute.",
+       "cs": "BennyCentral přidává harpunu a kapitánskou čepici zdarma, kořist z policejních kufrů, kořist z nepřátel, odstřelovačku SM-69 a padák."
+      }
+     ]
+    },
+    {
+     "type": "video",
+     "youtubeId": "od4yuK67yhk",
+     "title": "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)",
+     "creator": "BennyCentral"
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Weapons taken from enemies are unowned and disappear when you die or are busted. Put what you want to keep in your trunk or buy a copy at Ammu-Nation.",
+      "cs": "Zbraně sebrané nepřátelům jsou nevlastněné a při smrti nebo zatčení zmizí. Co chceš zachovat, dej do kufru nebo si kup kopii v Ammu-Nation."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "The PowerPyx guide lists the Ammu-Nation sniper and the parachute locations in detail if you want exact spots.",
+      "cs": "Průvodce PowerPyx podrobně uvádí polohy odstřelovačky v Ammu-Nation a padáku, pokud chceš přesná místa."
+     }
+    }
+   ],
+   "related": [
+    "vid-hidden-weapon-variants-chapter-1-names",
+    "useful-gear-in-gta-6-parachute-mask-slim"
+   ],
+   "sources": [
+    {
+     "title": "YouTube – GTA 6 Chapter 1 Weapon Guide: 4 Secret Locations (Matoosh)",
+     "url": "https://www.youtube.com/watch?v=O5y9VeM4cUM"
+    },
+    {
+     "title": "YouTube – GTA 6 - 63 HUGE Tips You NEED to Know (BennyCentral)",
+     "url": "https://www.youtube.com/watch?v=od4yuK67yhk"
+    },
+    {
+     "title": "PowerPyx – How to get a sniper rifle",
+     "url": "https://www.powerpyx.com/?p=373620"
+    },
+    {
+     "title": "PowerPyx – How to get a parachute",
+     "url": "https://www.powerpyx.com/?p=370481"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "vid-truffade-thrax-free-quest-and-garage-glitch",
+   "chapter": "vozidla",
+   "kind": "walkthrough",
+   "title": {
+    "en": "How to get the Truffade Thrax for free in GTA 6: quest and garage glitch",
+    "cs": "Jak v GTA 6 získat Truffade Thrax zdarma: úkol a garážový glitch"
+   },
+   "summary": {
+    "en": "Two routes from one video: a WAiNK IT tag quest in Vice Beach, and a garage glitch the creator expects may be patched.",
+    "cs": "Dvě cesty z jednoho videa: úkol se značkami přes WAiNK IT ve Vice Beach a garážový glitch, který podle autora může být opraven."
+   },
+   "tags": [
+    "thrax",
+    "free-car",
+    "waink",
+    "glitch",
+    "easter-egg"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": "hard",
+   "time": {
+    "en": "About 15 min",
+    "cs": "Zhruba 15 min"
+   },
+   "body": [
+    {
+     "type": "warn",
+     "text": {
+      "en": "Both methods come from a single video and are reported, not confirmed. The creator himself recommends the quest in case the glitch is patched.",
+      "cs": "Obě metody pocházejí z jednoho videa a jsou nahlášené, ne potvrzené. Sám autor doporučuje úkol pro případ, že bude glitch opraven."
+     }
+    },
+    {
+     "type": "video",
+     "youtubeId": "8LoN8KZyqw4",
+     "title": "How To Get The FASTEST CAR In GTA 6 FOR FREE! (Secret Thrax Bugatti Guide)",
+     "creator": "MrDalekJD"
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Quest method",
+      "cs": "Úkol"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "In Vice Beach, scan 10 of the 15 \"No Flusher\" tags with the WAiNK IT app. You do not need all 15.",
+       "cs": "Ve Vice Beach naskenuj 10 z 15 značek \"No Flusher\" aplikací WAiNK IT. Všech 15 nepotřebuješ."
+      },
+      {
+       "en": "Parked cars can hide tags, so use Focus and drive slowly.",
+       "cs": "Zaparkovaná auta mohou značky skrývat, proto použij Focus a jeď pomalu."
+      },
+      {
+       "en": "Wait for a text from CantCloneThis89 and join the NoFlush group chat.",
+       "cs": "Počkej na zprávu od CantCloneThis89 a připoj se do skupinového chatu NoFlush."
+      },
+      {
+       "en": "The HQ door code is 85540133, written on a note on the wall.",
+       "cs": "Kód ke dveřím HQ je 85540133, napsaný na papírku na zdi."
+      },
+      {
+       "en": "Take a boat to Andrew Node's house on Starfish Island, defeat the two guards and open the garage. The video says the PC there has a twist.",
+       "cs": "Odjeď lodí k domu Andrewa Nodea na Starfish Island, poraz dva strážce a otevři garáž. Podle videa má tamní počítač zvrat."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Glitch method",
+      "cs": "Glitch"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Get a car inside the gate in the middle of Starfish Island.",
+       "cs": "Dostaň auto dovnitř brány uprostřed Starfish Island."
+      },
+      {
+       "en": "Wedge the car between the garage doors, crouch-walk inside and open your phone.",
+       "cs": "Zaklínuj auto mezi vrata garáže, vejdi dovnitř v podřepu a otevři telefon."
+      },
+      {
+       "en": "Use the switch to open the doors right away.",
+       "cs": "Hned použij přepínač k otevření vrat."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Registering the Thrax costs $70,000 at Pay 'n' Spray or with Moses, so have cash banked first.",
+      "cs": "Registrace Thraxu stojí 70 000 $ u Pay 'n' Spray nebo u Mosese, takže měj peníze předem v bance."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-trackers-and-registration-how-to-keep",
+    "fastest-cars-in-gta-6-top-10"
+   ],
+   "sources": [
+    {
+     "title": "YouTube – How To Get The FASTEST CAR In GTA 6 FOR FREE! (MrDalekJD)",
+     "url": "https://www.youtube.com/watch?v=8LoN8KZyqw4"
+    },
+    {
+     "title": "Shacknews – How to disable vehicle trackers",
+     "url": "https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6"
+    },
+    {
+     "title": "KeenGamer – How to register personal cars",
+     "url": "https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "vid-ten-fast-cars-early-no-trackers",
+   "chapter": "vozidla",
+   "kind": "list",
+   "title": {
+    "en": "10 fast cars in GTA 6 you can get early without trackers or key cloning",
+    "cs": "10 rychlých aut v GTA 6, která získáš brzy bez trackerů a klonování klíčů"
+   },
+   "summary": {
+    "en": "A list of ten fast cars from DPJ's video, with chapter timestamps, plus how it fits with the tracker and registration rules.",
+    "cs": "Seznam deseti rychlých aut z videa DPJ s časy kapitol a vysvětlením, jak zapadá do pravidel o trackerech a registraci."
+   },
+   "tags": [
+    "cars",
+    "fast",
+    "early-game",
+    "trackers",
+    "locations"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "DPJ's video lists ten fast cars you can get early without trackers or key cloning. The description gives the names and timestamps, not the locations, so watch the matching chapter to see where each is.",
+      "cs": "Video od DPJ uvádí deset rychlých aut, která lze získat brzy bez trackerů a klonování klíčů. Popis dává jména a časy, ne polohy, proto se na umístění podívej v příslušné kapitole."
+     }
+    },
+    {
+     "type": "video",
+     "youtubeId": "mMRxTcvckls",
+     "title": "GTA 6 - 10 FASTEST CARS You Can Get EARLY! (No Trackers or Key Cloning)",
+     "creator": "DPJ"
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Time",
+       "cs": "Čas"
+      },
+      {
+       "en": "Car as named in the video",
+       "cs": "Auto podle názvu ve videu"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "1:19",
+        "cs": "1:19"
+       },
+       {
+        "en": "Turbo Runner muscle car with NOS",
+        "cs": "Svalovec Turbo Runner s NOS"
+       }
+      ],
+      [
+       {
+        "en": "2:18",
+        "cs": "2:18"
+       },
+       {
+        "en": "Custom Exclusive Lowrider",
+        "cs": "Custom Exclusive Lowrider"
+       }
+      ],
+      [
+       {
+        "en": "3:22",
+        "cs": "3:22"
+       },
+       {
+        "en": "Devils Rope Gauntlet",
+        "cs": "Devils Rope Gauntlet"
+       }
+      ],
+      [
+       {
+        "en": "4:08",
+        "cs": "4:08"
+       },
+       {
+        "en": "Paul Walker's Eclipse",
+        "cs": "Eclipse Paula Walkera"
+       }
+      ],
+      [
+       {
+        "en": "5:07",
+        "cs": "5:07"
+       },
+       {
+        "en": "Secret Pink Porsche",
+        "cs": "Tajné růžové Porsche"
+       }
+      ],
+      [
+       {
+        "en": "6:27",
+        "cs": "6:27"
+       },
+       {
+        "en": "Silver Porsche 911",
+        "cs": "Stříbrné Porsche 911"
+       }
+      ],
+      [
+       {
+        "en": "6:59",
+        "cs": "6:59"
+       },
+       {
+        "en": "Gold Rolls-Royce",
+        "cs": "Zlatý Rolls-Royce"
+       }
+      ],
+      [
+       {
+        "en": "8:07",
+        "cs": "8:07"
+       },
+       {
+        "en": "Searing Zombie Bobber motorbike",
+        "cs": "Motorka Searing Zombie Bobber"
+       }
+      ],
+      [
+       {
+        "en": "8:52",
+        "cs": "8:52"
+       },
+       {
+        "en": "Mitsubishi Evolution",
+        "cs": "Mitsubishi Evolution"
+       }
+      ],
+      [
+       {
+        "en": "9:31",
+        "cs": "9:31"
+       },
+       {
+        "en": "Saleen S7",
+        "cs": "Saleen S7"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Why \"no trackers\" matters",
+      "cs": "Proč záleží na „bez trackerů“"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Stolen cars can carry trackers that bring the police or force you to sell them at specific buyers. Cars without trackers are simpler to keep, and Moses only buys cars without trackers.",
+      "cs": "Ukradená auta mohou mít trackery, které přivolají policii nebo tě nutí prodat je konkrétním odkupcům. Auta bez trackerů se snadněji drží a Moses vykupuje jen auta bez trackeru."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "For a free route to the fastest car, see the Thrax article linked below.",
+      "cs": "Na cestu k nejrychlejšímu autu zdarma se podívej do článku o Thraxu níže."
+     }
+    }
+   ],
+   "related": [
+    "vid-truffade-thrax-free-quest-and-garage-glitch",
+    "fastest-cars-in-gta-6-top-10"
+   ],
+   "sources": [
+    {
+     "title": "YouTube – GTA 6 - 10 FASTEST CARS You Can Get EARLY! (DPJ)",
+     "url": "https://www.youtube.com/watch?v=mMRxTcvckls"
+    },
+    {
+     "title": "Dexerto – GTA 6 Fastest Cars",
+     "url": "https://www.dexerto.com/wikis/gta-6/fastest-cars/"
+    },
+    {
+     "title": "Shacknews – How to disable vehicle trackers",
+     "url": "https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "vid-escape-wanted-level-three-videos-compared",
+   "chapter": "policie",
+   "kind": "howto",
+   "title": {
+    "en": "How to escape the cops in GTA 6: what three videos say, and what the guides add",
+    "cs": "Jak v GTA 6 utéct policii: co říkají tři videa a co dodávají průvodce"
+   },
+   "summary": {
+    "en": "Retro Pocket's escape guide, a six-star escape clip and a beginner removal video, backed by written steps for losing the police.",
+    "cs": "Únikový průvodce od Retro Pocket, záběr úniku z šesti hvězd a úvodní video o snížení hledanosti, podložené písemným postupem."
+   },
+   "tags": [
+    "police",
+    "wanted",
+    "escape",
+    "heat",
+    "six-stars"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "The three videos stay at beginner level in their descriptions, so the steps below come from written guides, with the videos as visual examples.",
+      "cs": "Popisy tří videí zůstávají na úrovni začátečníka, proto kroky níže pocházejí z písemných průvodců a videa slouží jako názorné ukázky."
+     }
+    },
+    {
+     "type": "video",
+     "youtubeId": "qbdU8cHaTOE",
+     "title": "How to Lose Your Wanted Level in GTA 6 - Easy Escape Guide",
+     "creator": "Retro Pocket"
+    },
+    {
+     "type": "video",
+     "youtubeId": "m56VltGqlEM",
+     "title": "You Can Actually Escape a 6 Star Wanted Level in GTA 6",
+     "creator": "Rifle Gaming"
+    },
+    {
+     "type": "video",
+     "youtubeId": "92o2Wjwp0Qs",
+     "title": "HOW TO REMOVE WANTED STARS LEVEL & LOSE THE POLICE! (EASY GUIDE)",
+     "creator": "KingAlexHD"
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What Retro Pocket stresses",
+      "cs": "Co zdůrazňuje Retro Pocket"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Plan your getaway route, switch vehicles and change outfits. The video also explains that witnesses, surveillance cameras and police descriptions make escaping harder, and that losing pursuit is only part of clearing your trail.",
+      "cs": "Naplánuj únikovou trasu, vyměň vozidlo a převleč se. Video také vysvětluje, že svědci, kamery a popis pro policii ztěžují únik a že setřesení pronásledování je jen část smazání stop."
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Break line of sight with alleys, fences, ladders or woods, and leave before the police arrive.",
+       "cs": "Přeruš přímou viditelnost uličkami, ploty, žebříky či lesem a odejdi, než dorazí policie."
+      },
+      {
+       "en": "Hide: hold Circle on PS5 or B on Xbox to duck in a stationary car.",
+       "cs": "Schovej se: na PS5 podrž Circle, na Xboxu B a skrč se ve stojícím autě."
+      },
+      {
+       "en": "Clear your description by changing clothes from the trunk, switching cars or respraying, and putting your weapon away.",
+       "cs": "Vymaž popis převlekem z kufru, výměnou auta nebo přebarvením a schováním zbraně."
+      },
+      {
+       "en": "Wait for the stars to flash and leave the search area.",
+       "cs": "Počkej, až hvězdy zablikají, a opusť oblast pátrání."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "At higher star levels go on foot through narrow alleys, expect helicopters and K9 units, and avoid killing police to keep your Criminal Profile from sliding.",
+      "cs": "Při vyšším počtu hvězd jdi pěšky úzkými uličkami, počítej s vrtulníky a služebními psy a nezabíjej policisty, aby se ti nezhoršil Criminal Profile."
+     }
+    }
+   ],
+   "related": [
+    "how-to-lose-the-cops-in-gta-6",
+    "six-stars-in-gta-6-how-to-get"
+   ],
+   "sources": [
+    {
+     "title": "YouTube – How to Lose Your Wanted Level in GTA 6 - Easy Escape Guide (Retro Pocket)",
+     "url": "https://www.youtube.com/watch?v=qbdU8cHaTOE"
+    },
+    {
+     "title": "YouTube – You Can Actually Escape a 6 Star Wanted Level in GTA 6 (Rifle Gaming)",
+     "url": "https://www.youtube.com/watch?v=m56VltGqlEM"
+    },
+    {
+     "title": "Beebom – How to lose cops in GTA 6",
+     "url": "https://beebom.com/gta-6-how-to-lose-cops-avoid-arrest/"
+    },
+    {
+     "title": "GTABase – Wanted level explained",
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide"
+    },
+    {
+     "title": "Insider Gaming – Fastest 6-star wanted level escape",
+     "url": "https://insider-gaming.com/fastest-6-star-wanted-level-gta-6-escape"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "vid-settings-checklist-from-three-videos",
+   "chapter": "technika",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 settings checklist: what the best-settings videos cover",
+    "cs": "Kontrolní seznam nastavení GTA 6: co pokrývají videa o nejlepším nastavení"
+   },
+   "summary": {
+    "en": "NIXNE's 24-setting guide, Chuck's controller guide and a quick Carter2k video grouped into one order, with written values to start from.",
+    "cs": "Průvodce 24 nastavení od NIXNE, video o ovladači od Chucka a rychlé video Carter2k seřazené do jednoho postupu s písemnými hodnotami pro start."
+   },
+   "tags": [
+    "settings",
+    "controller",
+    "aim",
+    "hdr",
+    "accessibility"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "10 min",
+    "cs": "10 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "The three videos do not publish their values in the description, so this article follows NIXNE's chapter order and uses written guides for starting numbers.",
+      "cs": "Tři videa nezveřejňují hodnoty v popisu, proto článek sleduje pořadí kapitol NIXNE a pro výchozí čísla používá písemné průvodce."
+     }
+    },
+    {
+     "type": "video",
+     "youtubeId": "ldrj5hTraFY",
+     "title": "GTA 6 - Best Settings Guide: 24 Things to Change Now!",
+     "creator": "NIXNE"
+    },
+    {
+     "type": "video",
+     "youtubeId": "wL19r7tKCHg",
+     "title": "GTA 6: Best Settings for Controller, Camera & Graphics",
+     "creator": "Chuck"
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Section (NIXNE timestamp)",
+       "cs": "Sekce (čas NIXNE)"
+      },
+      {
+       "en": "What to check",
+       "cs": "Co zkontrolovat"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Controller (0:00)",
+        "cs": "Ovladač (0:00)"
+       },
+       {
+        "en": "Layout, sensitivity, stick dead zones",
+        "cs": "Rozložení, citlivost, mrtvé zóny páček"
+       }
+      ],
+      [
+       {
+        "en": "Gameplay (2:56)",
+        "cs": "Hratelnost (2:56)"
+       },
+       {
+        "en": "Aim and targeting options",
+        "cs": "Možnosti míření a zaměřování"
+       }
+      ],
+      [
+       {
+        "en": "Accessibility (3:20)",
+        "cs": "Přístupnost (3:20)"
+       },
+       {
+        "en": "Options that simplify minigames and controls",
+        "cs": "Volby zjednodušující minihry a ovládání"
+       }
+      ],
+      [
+       {
+        "en": "Display (4:04)",
+        "cs": "Obraz (4:04)"
+       },
+       {
+        "en": "SDR brightness and HDR calibration",
+        "cs": "Jas SDR a kalibrace HDR"
+       }
+      ],
+      [
+       {
+        "en": "Visual effects (4:56)",
+        "cs": "Vizuální efekty (4:56)"
+       },
+       {
+        "en": "Motion blur and similar effects",
+        "cs": "Motion blur a podobné efekty"
+       }
+      ],
+      [
+       {
+        "en": "UI, camera, audio (5:48 to 6:25)",
+        "cs": "UI, kamera, zvuk (5:48 až 6:25)"
+       },
+       {
+        "en": "Camera behaviour and sound mix",
+        "cs": "Chování kamery a zvukový mix"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Starting values from written guides",
+      "cs": "Výchozí hodnoty z písemných průvodců"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Aim Assist Strength 4 (max), Targeting Partial, Look Sensitivity 7 to 10 to taste.",
+       "cs": "Aim Assist Strength 4 (max), Targeting Partial, Look Sensitivity 7 až 10 podle chuti."
+      },
+      {
+       "en": "Motion Blur Strength 0 for the sharpest image, or 1 to 3 if 30 fps feels choppy.",
+       "cs": "Motion Blur Strength 0 pro nejostřejší obraz, případně 1 až 3, pokud ti 30 fps připadá trhané."
+      },
+      {
+       "en": "Stick Deadzones: the lowest value where your controller does not drift.",
+       "cs": "Stick Deadzones: nejnižší hodnota, při které ovladač neujíždí."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "There are no performance or quality modes and the game is locked to 30 fps, so no setting adds frames.",
+      "cs": "Neexistují režimy výkonu ani kvality a hra je uzamčena na 30 fps, takže žádné nastavení nepřidá snímky."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Calibrate HDR on the console first, then in the in-game Display tab.",
+      "cs": "HDR nejdřív zkalibruj v konzoli, potom v záložce Display ve hře."
+     }
+    }
+   ],
+   "related": [
+    "best-gta-6-settings-to-change-right-away",
+    "best-aim-settings-in-gta-6-targeting-modes"
+   ],
+   "sources": [
+    {
+     "title": "YouTube – GTA 6 - Best Settings Guide: 24 Things to Change Now! (NIXNE)",
+     "url": "https://www.youtube.com/watch?v=ldrj5hTraFY"
+    },
+    {
+     "title": "YouTube – GTA 6: Best Settings for Controller, Camera & Graphics (Chuck)",
+     "url": "https://www.youtube.com/watch?v=wL19r7tKCHg"
+    },
+    {
+     "title": "YouTube – BEST SETTINGS in GTA 6 That You Must Change! (Carter2k)",
+     "url": "https://www.youtube.com/watch?v=YPnSfhInYrs"
+    },
+    {
+     "title": "fdaytalk – Best GTA 6 settings",
+     "url": "https://www.fdaytalk.com/best-gta-6-settings/"
+    },
+    {
+     "title": "outputlag – GTA 6 Beginner Tips",
+     "url": "https://outputlag.com/guides/gta-6-beginner-tips/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "vid-cheats-catch-what-video-says",
+   "chapter": "tajemstvi",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 cheats: the catch a beginner video explains",
+    "cs": "Cheaty v GTA 6: háček, který vysvětluje video pro začátečníky"
+   },
+   "summary": {
+    "en": "Vice Signal's beginner video covers when cheats work and what they cost you, backed by a written cheat list.",
+    "cs": "Video pro začátečníky od Vice Signal vysvětluje, kdy cheaty fungují a co tě stojí, podložené písemným seznamem cheatů."
+   },
+   "tags": [
+    "cheats",
+    "trophies",
+    "save",
+    "codes"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "warn",
+     "text": {
+      "en": "Rockstar has not published an official cheat list. The codes in guides come from outlets that tested them, so treat them as reported.",
+      "cs": "Rockstar nezveřejnil oficiální seznam cheatů. Kódy v průvodcích pocházejí z webů, které je testovaly, ber je proto jako nahlášené."
+     }
+    },
+    {
+     "type": "video",
+     "youtubeId": "ExDvtlC7CCo",
+     "title": "GTA 6 Beginner Tips: Do This First (+ The Cheat Catch)",
+     "creator": "Vice Signal"
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "The video's point: cheats only work on a save where you have finished the story and unlocked each code, and using one disables saving and trophies for that session.",
+      "cs": "Hlavní sdělení videa: cheaty fungují jen na save, kde jsi dohrál příběh a odemkl každý kód, a jejich použití vypne pro danou relaci ukládání i trofeje."
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Finish the main story; a Cheats tab then appears in the Progress menu.",
+       "cs": "Dohraj hlavní příběh; poté se v nabídce Progress objeví záložka Cheats."
+      },
+      {
+       "en": "Open the phone (D-pad up), then hold L1 and press R1 on PS5, or LB and RB on Xbox.",
+       "cs": "Otevři telefon (D-pad nahoru), pak na PS5 podrž L1 a stiskni R1, na Xboxu LB a RB."
+      },
+      {
+       "en": "Enter the D-pad sequence for a cheat you unlocked.",
+       "cs": "Zadej sekvenci na D-padu u odemčeného cheatu."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "For example, the $250,000 cheat is available after beating the story.",
+      "cs": "Například cheat na 250 000 $ je dostupný po dohrání příběhu."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Save in a separate slot before cheating; the video also lists first-hours tips such as saving after the intro and banking your cash.",
+      "cs": "Před cheatováním ulož do samostatného slotu; video uvádí i tipy pro první hodiny, například uložit po intru a dát peníze do banky."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-cheats-how-to-unlock-and-enter"
+   ],
+   "sources": [
+    {
+     "title": "YouTube – GTA 6 Beginner Tips: Do This First (+ The Cheat Catch) (Vice Signal)",
+     "url": "https://www.youtube.com/watch?v=ExDvtlC7CCo"
+    },
+    {
+     "title": "Red Bull – GTA 6 cheat codes",
+     "url": "https://www.redbull.com/gb-en/gta-6-cheat-codes"
+    },
+    {
+     "title": "KeenGamer – GTA 6 trophy guide",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "vid-125-easter-eggs-secrets-checklist",
+   "chapter": "tajemstvi",
+   "kind": "list",
+   "title": {
+    "en": "GTA 6 Easter eggs and secrets checklist from a 125-item video",
+    "cs": "Seznam easter eggů a tajemství v GTA 6 ze 125položkového videa"
+   },
+   "summary": {
+    "en": "A spoiler-flagged overview of what FlubbyDubzz's hour-long video covers, which entries are confirmed by written guides, and what to find first.",
+    "cs": "Přehled hodinového videa FlubbyDubzz s označením spoilerů: co potvrzují písemné průvodce a co hledat jako první."
+   },
+   "tags": [
+    "easter-eggs",
+    "secrets",
+    "ufo",
+    "bigfoot",
+    "dexter"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "warn",
+     "text": {
+      "en": "The video's final segment (from 53:12) contains main-story spoilers, and the page lists a boss fight. Stop at 52:46 if you want to avoid them.",
+      "cs": "Poslední část videa (od 53:12) obsahuje spoilery hlavního příběhu a seznam uvádí souboj s bossem. Pokud se jim chceš vyhnout, zastav se v 52:46."
+     }
+    },
+    {
+     "type": "video",
+     "youtubeId": "5C40UgP0O_s",
+     "title": "125 Of The Craziest Easter Eggs & Secrets In GTA 6!",
+     "creator": "FlubbyDubzz"
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Structure of the video",
+      "cs": "Struktura videa"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Easter eggs 1 to 49 (0:14 to 23:31), with entries such as Cool Dog, Dexter's Apartment, Paul Walker's Eclipse, The Skunk Ape, The Abduction, The Giant Crab, The Meteor and The Kraken.",
+       "cs": "Easter eggy 1 až 49 (0:14 až 23:31), například Cool Dog, Dexter's Apartment, Paul Walker's Eclipse, The Skunk Ape, The Abduction, The Giant Crab, The Meteor a The Kraken."
+      },
+      {
+       "en": "Secrets 1 to 50 (24:17 to 41:52), including The Hyde Island Hunt, The Mar-Bell Hotel, The Ghost Ship, The Gold AK, The Plane Crash and The UFO Flyover.",
+       "cs": "Tajemství 1 až 50 (24:17 až 41:52), mezi nimi The Hyde Island Hunt, The Mar-Bell Hotel, The Ghost Ship, The Gold AK, The Plane Crash a The UFO Flyover."
+      },
+      {
+       "en": "Mechanics 1 to 25 (43:20 to 52:46): shopping carts, shooting an ATM, bike burnouts, leaving the engine running, binoculars and more.",
+       "cs": "Mechaniky 1 až 25 (43:20 až 52:46): nákupní vozíky, střelba do bankomatu, burnouty na motorce, nechání motoru běžet, dalekohled a další."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Entries other guides confirm",
+      "cs": "Položky potvrzené jinými průvodci"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Written guides cover the UFO and alien abduction, the Bigfoot-style swamp encounter and Dexter Morgan's apartment, so those three are the safest to try first.",
+      "cs": "Písemné průvodce pokrývají UFO a únos mimozemšťany, setkání s bigfootem v bažině a byt Dextera Morgana, takže tyto tři jsou nejbezpečnější k vyzkoušení jako první."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "CodeNamePizza's video adds four more entries; see the article on the clown elevator and Vice City portal below.",
+      "cs": "Video CodeNamePizza přidává čtyři další; podívej se na článek o výtahu s klaunem a portálu do Vice City níže."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-ufo-easter-egg-alien-abduction",
+    "more-gta-6-easter-eggs-dexter-s-apartment"
+   ],
+   "sources": [
+    {
+     "title": "YouTube – 125 Of The Craziest Easter Eggs & Secrets In GTA 6! (FlubbyDubzz)",
+     "url": "https://www.youtube.com/watch?v=5C40UgP0O_s"
+    },
+    {
+     "title": "PowerPyx – GTA 6 UFO aliens easter egg",
+     "url": "https://www.powerpyx.com/?p=375488"
+    },
+    {
+     "title": "PowerPyx – Bigfoot easter egg",
+     "url": "https://www.powerpyx.com/?p=373600"
+    },
+    {
+     "title": "Dexerto – Players find Dexter's apartment",
+     "url": "https://www.dexerto.com/gta/gta-6-players-find-dexters-apartment-serial-killer-kit-and-can-even-steal-his-boat-3429888/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "vid-clown-elevator-vice-city-portal-saw-trap",
+   "chapter": "tajemstvi",
+   "kind": "list",
+   "title": {
+    "en": "GTA 6 secrets: clown elevator, Vice City portal, Saw-style trap and ritual",
+    "cs": "Tajemství v GTA 6: výtah s klaunem, portál do Vice City, past ve stylu Saw a rituál"
+   },
+   "summary": {
+    "en": "Four secrets from one video, each with a timestamp, reported by a single source.",
+    "cs": "Čtyři tajemství z jednoho videa, každé s časem, hlášená jediným zdrojem."
+   },
+   "tags": [
+    "easter-eggs",
+    "vice-city",
+    "tommy-vercetti",
+    "secrets",
+    "horror"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "warn",
+     "text": {
+      "en": "These four secrets are reported by one video only and are not confirmed by a written guide in my search. The Vice City portal entry involves Tommy Vercetti, so treat it as a light story-adjacent spoiler.",
+      "cs": "Tato čtyři tajemství hlásí jen jedno video a v mém hledání je nepotvrzuje žádný písemný průvodce. Položka o portálu do Vice City zahrnuje Tommyho Vercettiho, ber ji proto jako lehký spoiler."
+     }
+    },
+    {
+     "type": "video",
+     "youtubeId": "z5UOB65obzY",
+     "title": "4 NEW GTA 6 Easter Eggs and Secrets! (Clown, Tommy Vercetti, SAW Survival and More!) [Full Guides]",
+     "creator": "CodeNamePizza"
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Time",
+       "cs": "Čas"
+      },
+      {
+       "en": "Secret",
+       "cs": "Tajemství"
+      },
+      {
+       "en": "What it is",
+       "cs": "Co to je"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "0:20",
+        "cs": "0:20"
+       },
+       {
+        "en": "Clown Elevator",
+        "cs": "Výtah s klaunem"
+       },
+       {
+        "en": "A clown-themed elevator jumpscare",
+        "cs": "Strašidelný výtah s klaunem"
+       }
+      ],
+      [
+       {
+        "en": "1:18",
+        "cs": "1:18"
+       },
+       {
+        "en": "Tommy Vercetti and the secret Vice City portal",
+        "cs": "Tommy Vercetti a tajný portál do Vice City"
+       },
+       {
+        "en": "A portal tied to Tommy Vercetti",
+        "cs": "Portál spojený s Tommym Vercettim"
+       }
+      ],
+      [
+       {
+        "en": "5:20",
+        "cs": "5:20"
+       },
+       {
+        "en": "Saw Survival Trap",
+        "cs": "Past ve stylu Saw"
+       },
+       {
+        "en": "A Saw-style survival trap",
+        "cs": "Past na přežití ve stylu Saw"
+       }
+      ],
+      [
+       {
+        "en": "6:45",
+        "cs": "6:45"
+       },
+       {
+        "en": "Ritual",
+        "cs": "Rituál"
+       },
+       {
+        "en": "A ritual encounter",
+        "cs": "Rituální setkání"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "The description names the four entries but not the locations or requirements. The video claims full guides for each.",
+      "cs": "Popis jmenuje čtyři položky, ale ne polohy ani požadavky. Video slibuje kompletní návody ke každé."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Make a manual save before trying a trap or ritual; some encounters can be dangerous.",
+      "cs": "Před zkoušením pasti nebo rituálu si ručně ulož; některá setkání mohou být nebezpečná."
+     }
+    }
+   ],
+   "related": [
+    "vid-125-easter-eggs-secrets-checklist"
+   ],
+   "sources": [
+    {
+     "title": "YouTube – 4 NEW GTA 6 Easter Eggs and Secrets! (CodeNamePizza)",
+     "url": "https://www.youtube.com/watch?v=z5UOB65obzY"
+    },
+    {
+     "title": "YouTube – 125 Of The Craziest Easter Eggs & Secrets In GTA 6! (FlubbyDubzz)",
+     "url": "https://www.youtube.com/watch?v=5C40UgP0O_s"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "vid-boomstick-pro-tips-hidden-mechanics",
+   "chapter": "zaciname",
+   "kind": "list",
+   "title": {
+    "en": "Hidden mechanics and pro tips in GTA 6: a quick-reference list",
+    "cs": "Skryté mechaniky a tipy pro pokročilé v GTA 6: rychlý přehled"
+   },
+   "summary": {
+    "en": "Boomstick Gaming's chaptered video maps out quick grenade use, robbery tips, an explosive air combo, trunk checks and more.",
+    "cs": "Video od Boomstick Gaming s kapitolami ukazuje rychlé hody granátů, tipy k loupežím, výbušné vzdušné kombo, kontrolu kufru a další."
+   },
+   "tags": [
+    "tips",
+    "mechanics",
+    "combat",
+    "driving",
+    "stunts"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Boomstick Gaming filmed everything on PS5 Pro. The description gives only chapter titles, so use this list as an index of what to try and jump to the timestamp for the how-to.",
+      "cs": "Boomstick Gaming natočil vše na PS5 Pro. Popis uvádí jen názvy kapitol, takže tento seznam použij jako rejstřík toho, co zkusit, a postup si pusť od příslušné časové značky."
+     }
+    },
+    {
+     "type": "video",
+     "youtubeId": "kfL02Hi9yZQ",
+     "title": "Pro Tips & \"Hidden\" Mechanics In Grand Theft Auto 6",
+     "creator": "Boomstick Gaming"
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Time",
+       "cs": "Čas"
+      },
+      {
+       "en": "Topic",
+       "cs": "Téma"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "0:13",
+        "cs": "0:13"
+       },
+       {
+        "en": "Quick-use grenade tips",
+        "cs": "Rychlé používání granátů"
+       }
+      ],
+      [
+       {
+        "en": "0:58",
+        "cs": "0:58"
+       },
+       {
+        "en": "Robbery tips",
+        "cs": "Tipy k loupežím"
+       }
+      ],
+      [
+       {
+        "en": "1:58",
+        "cs": "1:58"
+       },
+       {
+        "en": "Easy relationship boost",
+        "cs": "Snadné zlepšení vztahu"
+       }
+      ],
+      [
+       {
+        "en": "3:05",
+        "cs": "3:05"
+       },
+       {
+        "en": "Explosive air combo",
+        "cs": "Výbušné vzdušné kombo"
+       }
+      ],
+      [
+       {
+        "en": "3:54",
+        "cs": "3:54"
+       },
+       {
+        "en": "Advanced tricks and grinds",
+        "cs": "Pokročilé triky a grindy"
+       }
+      ],
+      [
+       {
+        "en": "6:22",
+        "cs": "6:22"
+       },
+       {
+        "en": "Dual wield... snacks",
+        "cs": "Dvě věci v rukou... svačiny"
+       }
+      ],
+      [
+       {
+        "en": "6:51",
+        "cs": "6:51"
+       },
+       {
+        "en": "Racing tips and kicks",
+        "cs": "Tipy k závodům a kopanec"
+       }
+      ],
+      [
+       {
+        "en": "8:15",
+        "cs": "8:15"
+       },
+       {
+        "en": "Quickly check the trunk",
+        "cs": "Rychlá kontrola kufru"
+       }
+      ],
+      [
+       {
+        "en": "8:48",
+        "cs": "8:48"
+       },
+       {
+        "en": "Auto-drive options",
+        "cs": "Možnosti auto-řízení"
+       }
+      ],
+      [
+       {
+        "en": "9:39",
+        "cs": "9:39"
+       },
+       {
+        "en": "Scooter Bros. Premium",
+        "cs": "Scooter Bros. Premium"
+       }
+      ],
+      [
+       {
+        "en": "10:19",
+        "cs": "10:19"
+       },
+       {
+        "en": "Play music without a car",
+        "cs": "Přehrávání hudby bez auta"
+       }
+      ],
+      [
+       {
+        "en": "10:45",
+        "cs": "10:45"
+       },
+       {
+        "en": "Trigger the rest stance",
+        "cs": "Spuštění pozice odpočinku"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Auto-drive is also explained in written guides: see the Beebom article.",
+      "cs": "Auto-řízení vysvětlují i písemné průvodce: viz článek na Beebom."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-control-tricks-the-game-doesn-t"
+   ],
+   "sources": [
+    {
+     "title": "YouTube – Pro Tips & Hidden Mechanics In Grand Theft Auto 6 (Boomstick Gaming)",
+     "url": "https://www.youtube.com/watch?v=kfL02Hi9yZQ"
+    },
+    {
+     "title": "Beebom – How to auto-drive in GTA 6",
+     "url": "https://beebom.com/how-to-auto-drive-in-gta-6/"
+    },
+    {
+     "title": "Kotaku – 32 spoiler-free tips",
+     "url": "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "vid-millzaa-30-tips-index",
+   "chapter": "zaciname",
+   "kind": "list",
+   "title": {
+    "en": "30 GTA 6 tips from Millzaa: index of combat, vehicle and loadout tricks",
+    "cs": "30 tipů k GTA 6 od Millzaa: rejstřík triků pro boj, auta a výbavu"
+   },
+   "summary": {
+    "en": "What each chapter of Millzaa's 30-tip video covers, from the Ski Mask Focus bar to cheap supercar rentals.",
+    "cs": "Co pokrývá jednotlivé kapitoly 30tipového videa od Millzaa, od Focus baru s lyžařskou maskou po levný pronájem supercarů."
+   },
+   "tags": [
+    "tips",
+    "loadout",
+    "vehicles",
+    "atm",
+    "focus"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "The video is a chapter index, so use it to find a trick fast. Written guides cover the main systems behind them: Focus, marked bills and Ammu-Nation loadouts.",
+      "cs": "Video je rejstřík kapitol, takže ho použij k rychlému nalezení triku. Písemné průvodce pokrývají hlavní systémy za nimi: Focus, označené bankovky a výbavu v Ammu-Nation."
+     }
+    },
+    {
+     "type": "video",
+     "youtubeId": "-8Vkilp7zcM",
+     "title": "30 GAME-CHANGING GTA 6 Tips & Secrets You NEED to Know",
+     "creator": "Millzaa"
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Combat and gear",
+      "cs": "Boj a výbava"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Ski Mask Focus bar (0:24), fighting moves (6:47), reticle settings (3:01), winch binoculars, stealth bonus, shoulder swap and incapacitating enemies (14:37).",
+       "cs": "Focus bar s lyžařskou maskou (0:24), bojové údery (6:47), nastavení zaměřovače (3:01), navijákový dalekohled, stealth bonus, výměna ramene a vyřazení nepřátel (14:37)."
+      },
+      {
+       "en": "Change loadouts from the driver seat (4:04) and optimise your loadout at Ammu-Nation (32:34).",
+       "cs": "Měň výbavu na místě řidiče (4:04) a optimalizuj výbavu v Ammu-Nation (32:34)."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Money and robberies",
+      "cs": "Peníze a loupeže"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Towing ATMs with C4 (1:27), marked bills and robberies (11:44), Snapmatic robberies (19:20), hidden shipping container loot (5:25).",
+       "cs": "Odtahování bankomatů pomocí C4 (1:27), označené bankovky a loupeže (11:44), loupeže přes Snapmatic (19:20), skrytá kořist v kontejnerech (5:25)."
+      },
+      {
+       "en": "Renting unique supercars for cheap (18:38).",
+       "cs": "Levný pronájem unikátních supercarů (18:38)."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Vehicles",
+      "cs": "Vozidla"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Best car configurations (13:31), shooting gates from your car (17:39), Scooterbros requesting and repairing vehicles (20:35), the best vehicle type (21:42) and cool vehicle functions (24:39).",
+       "cs": "Nejlepší konfigurace aut (13:31), střelba na brány z auta (17:39), Scooterbros: přivolání a oprava vozidel (20:35), nejlepší typ vozidla (21:42) a zajímavé funkce vozidel (24:39)."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "A Polish site has a written guide to ripping ATMs out of walls with a winch vehicle or crane, if you want to try the towing trick.",
+      "cs": "Polský web má psaný návod na vytrhávání bankomatů navijákem nebo jeřábem, pokud chceš vyzkoušet odtahování."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-robberies-every-type-from-stores",
+    "gta-6-ammu-nation-guide-store-types-stock"
+   ],
+   "sources": [
+    {
+     "title": "YouTube – 30 GAME-CHANGING GTA 6 Tips & Secrets You NEED to Know (Millzaa)",
+     "url": "https://www.youtube.com/watch?v=-8Vkilp7zcM"
+    },
+    {
+     "title": "PPE.pl – ATM ripping in GTA 6",
+     "url": "https://www.ppe.pl/poradniki/432031/gta-6-wyrywanie-i-okradanie-bankomatow-ze-sciany-pojazd-z-wyciagarka-dzwig-gdzie-jest.html"
+    },
+    {
+     "title": "Insider Gaming – GTA 6 full weapons guide",
+     "url": "https://insider-gaming.com/gta-6-full-weapons-guide-types-and-how-to-buy/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "vid-jorraptor-first-day-checklist",
+   "chapter": "zaciname",
+   "kind": "howto",
+   "title": {
+    "en": "A first-day checklist for GTA 6 from JorRaptor's chapters",
+    "cs": "Kontrolní seznam na první den v GTA 6 podle kapitol JorRaptor"
+   },
+   "summary": {
+    "en": "A practical order for your first hours: settings, workouts, purchases, robberies, stashing money and legendary weapons.",
+    "cs": "Praktické pořadí prvních hodin: nastavení, cvičení, nákupy, loupeže, ukládání peněz a legendární zbraně."
+   },
+   "tags": [
+    "beginner",
+    "checklist",
+    "settings",
+    "workout",
+    "reputation"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "JorRaptor's video orders thirteen topics from the first minute to the eighth. Combined with written beginner guides, this gives a clear first-day order.",
+      "cs": "Video JorRaptor řadí třináct témat od první do osmé minuty. Spolu s písemnými průvodci pro začátečníky vychází jasné pořadí první den."
+     }
+    },
+    {
+     "type": "video",
+     "youtubeId": "tRZu-sjvyHA",
+     "title": "GTA 6 Tips And Tricks I Wish I Knew Earlier...",
+     "creator": "JorRaptor"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Check important settings first (0:00).",
+       "cs": "Nejdřív zkontroluj důležitá nastavení (0:00)."
+      },
+      {
+       "en": "Start your workout routine (0:37); daily training caps make catching up slow later.",
+       "cs": "Začni s cvičením (0:37); denní limity tréninku později dohánění zpomalují."
+      },
+      {
+       "en": "Pick your first purchases carefully (1:45).",
+       "cs": "Pečlivě vyber první nákupy (1:45)."
+      },
+      {
+       "en": "Learn the easy robbery method and how to get rid of the police (2:36 and 3:45).",
+       "cs": "Nauč se snadný způsob loupeží a jak se zbavit policie (2:36 a 3:45)."
+      },
+      {
+       "en": "Store your money and use the free car repair and fast travel tricks (4:15 to 4:56).",
+       "cs": "Ulož peníze a využij tipy na opravu auta zdarma a rychlé cestování (4:15 až 4:56)."
+      },
+      {
+       "en": "Look for early legendary weapons and the Golden AK (5:33, 6:52) and watch your reputation (7:04).",
+       "cs": "Hledej raně dostupné legendární zbraně a Golden AK (5:33, 6:52) a sleduj reputaci (7:04)."
+      },
+      {
+       "en": "The last chapter points to a secret location with $10,000 cash and a weapon (8:09).",
+       "cs": "Poslední kapitola ukazuje tajné místo s 10 000 $ a zbraní (8:09)."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "The video description gives the topics, not the exact locations or numbers. Confirm anything money-related against the written guides.",
+      "cs": "Popis videa uvádí témata, ne přesné polohy ani čísla. Vše kolem peněz si ověř v písemných průvodcích."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Skipping training is one of the beginner mistakes that written guides flag: daily caps make late catching up slow.",
+      "cs": "Vynechání tréninku patří mezi chyby začátečníků, na které upozorňují písemné průvodce: denní limity zpomalují pozdější dohánění."
+     }
+    }
+   ],
+   "related": [
+    "your-first-hours-in-gta-6",
+    "biggest-gta-6-beginner-mistakes"
+   ],
+   "sources": [
+    {
+     "title": "YouTube – GTA 6 Tips And Tricks I Wish I Knew Earlier... (JorRaptor)",
+     "url": "https://www.youtube.com/watch?v=tRZu-sjvyHA"
+    },
+    {
+     "title": "outputlag – GTA 6 Beginner Tips",
+     "url": "https://outputlag.com/guides/gta-6-beginner-tips/"
+    },
+    {
+     "title": "Game Checklists – GTA 6 Beginner Tips",
+     "url": "https://game-checklists.com/gta6/guides/beginner-tips/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "vid-driving-and-car-tricks-from-tips-videos",
+   "chapter": "vozidla",
+   "kind": "list",
+   "title": {
+    "en": "GTA 6 driving and car tricks collected from four tips videos",
+    "cs": "Triky s řízením a auty v GTA 6 ze čtyř videí s tipy"
+   },
+   "summary": {
+    "en": "Auto-drive, free repairs, flipping a car, shooting gates from the driver seat and more, with the video timestamps to watch.",
+    "cs": "Auto-řízení, oprava zdarma, převrácení auta, střelba na brány z místa řidiče a další, s časy videí, na které se podívat."
+   },
+   "tags": [
+    "driving",
+    "cars",
+    "auto-drive",
+    "repair",
+    "tricks"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Four tips videos each cover a few vehicle tricks. Combined here with written guides so you can see which ones multiple sources agree on.",
+      "cs": "Čtyři videa s tipy pokrývají několik triků s vozidly. Zde jsou spojena s písemnými průvodci, abys viděl, na kterých se shodne více zdrojů."
+     }
+    },
+    {
+     "type": "video",
+     "youtubeId": "od4yuK67yhk",
+     "title": "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)",
+     "creator": "BennyCentral"
+    },
+    {
+     "type": "video",
+     "youtubeId": "kfL02Hi9yZQ",
+     "title": "Pro Tips & \"Hidden\" Mechanics In Grand Theft Auto 6",
+     "creator": "Boomstick Gaming"
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Trick",
+       "cs": "Trik"
+      },
+      {
+       "en": "Where it appears",
+       "cs": "Kde se objevuje"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Auto-drive",
+        "cs": "Auto-řízení"
+       },
+       {
+        "en": "BennyCentral 16:28, Boomstick 8:48; also in written guides",
+        "cs": "BennyCentral 16:28, Boomstick 8:48; také v písemných průvodcích"
+       }
+      ],
+      [
+       {
+        "en": "Free or quick car repair",
+        "cs": "Oprava auta zdarma či rychle"
+       },
+       {
+        "en": "BennyCentral: Joey car repair 5:36 and gas station repair 22:04; JorRaptor 4:36",
+        "cs": "BennyCentral: oprava u Joeyho 5:36 a na benzínce 22:04; JorRaptor 4:36"
+       }
+      ],
+      [
+       {
+        "en": "Flip an overturned car",
+        "cs": "Převrácení auta zpět"
+       },
+       {
+        "en": "BennyCentral 21:12",
+        "cs": "BennyCentral 21:12"
+       }
+      ],
+      [
+       {
+        "en": "Knock riders off bikes",
+        "cs": "Shození jezdců z motorek"
+       },
+       {
+        "en": "BennyCentral 18:11",
+        "cs": "BennyCentral 18:11"
+       }
+      ],
+      [
+       {
+        "en": "Check the trunk quickly",
+        "cs": "Rychlá kontrola kufru"
+       },
+       {
+        "en": "Boomstick 8:15",
+        "cs": "Boomstick 8:15"
+       }
+      ],
+      [
+       {
+        "en": "Scan cars with WAiNK",
+        "cs": "Skenování aut přes WAiNK"
+       },
+       {
+        "en": "BennyCentral 20:06",
+        "cs": "BennyCentral 20:06"
+       }
+      ],
+      [
+       {
+        "en": "Request or repair a vehicle with Scooterbros",
+        "cs": "Přivolání či oprava vozidla přes Scooterbros"
+       },
+       {
+        "en": "Millzaa 20:35, Boomstick 9:39",
+        "cs": "Millzaa 20:35, Boomstick 9:39"
+       }
+      ],
+      [
+       {
+        "en": "Shoot gates from your car",
+        "cs": "Střelba na brány z auta"
+       },
+       {
+        "en": "Millzaa 17:39",
+        "cs": "Millzaa 17:39"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Confirmed basics",
+      "cs": "Potvrzené základy"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "To flip an overturned car, get out and push it; Square or X adds force.",
+       "cs": "Převrácené auto překlopíš tak, že vystoupíš a tlačíš ho; Square nebo X přidá sílu."
+      },
+      {
+       "en": "You can knock pedestrians down with the car door (Square/X) and kick riders off motorcycles.",
+       "cs": "Chodce můžeš srazit dveřmi auta (Square/X) a kopnutím shodit jezdce z motorky."
+      },
+      {
+       "en": "A quick WAiNK car scan is hold D-pad up.",
+       "cs": "Rychlý sken auta přes WAiNK je podržení D-padu nahoru."
+      }
+     ]
+    },
+    {
+     "type": "video",
+     "youtubeId": "-8Vkilp7zcM",
+     "title": "30 GAME-CHANGING GTA 6 Tips & Secrets You NEED to Know",
+     "creator": "Millzaa"
+    }
+   ],
+   "related": [
+    "gta-6-car-customization-and-repairs-all-14",
+    "how-to-fast-travel-in-gta-6-paradise"
+   ],
+   "sources": [
+    {
+     "title": "YouTube – GTA 6 - 63 HUGE Tips (BennyCentral)",
+     "url": "https://www.youtube.com/watch?v=od4yuK67yhk"
+    },
+    {
+     "title": "YouTube – Pro Tips & Hidden Mechanics (Boomstick Gaming)",
+     "url": "https://www.youtube.com/watch?v=kfL02Hi9yZQ"
+    },
+    {
+     "title": "YouTube – 30 GAME-CHANGING GTA 6 Tips (Millzaa)",
+     "url": "https://www.youtube.com/watch?v=-8Vkilp7zcM"
+    },
+    {
+     "title": "YouTube – GTA 6 Tips And Tricks I Wish I Knew Earlier (JorRaptor)",
+     "url": "https://www.youtube.com/watch?v=tRZu-sjvyHA"
+    },
+    {
+     "title": "Beebom – How to auto-drive in GTA 6",
+     "url": "https://beebom.com/how-to-auto-drive-in-gta-6/"
+    },
+    {
+     "title": "The Tab – 37 helpful GTA 6 tips",
+     "url": "https://thetab.com/2026/11/27/37-helpful-gta-6-tips-i-wish-i-knew-from-the-start-and-you-will-too"
+    },
+    {
+     "title": "MetaForge – How to repair your car",
+     "url": "https://metaforge.app/gta-6/how-to-repair-your-car-gta-6"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "vid-robbery-tricks-scouting-marked-bills-atms",
+   "chapter": "penize",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 robbery tricks: scouting, marked bills, ATMs and Snapmatic jobs",
+    "cs": "Triky k loupežím v GTA 6: průzkum, označené bankovky, bankomaty a práce přes Snapmatic"
+   },
+   "summary": {
+    "en": "What BennyCentral, Millzaa, Lucid Leonida and Boomstick suggest for robberies, checked against the Chapter 1 rule about early banks.",
+    "cs": "Co k loupežím radí BennyCentral, Millzaa, Lucid Leonida a Boomstick, ověřeno proti pravidlu o raných bankách v 1. kapitole."
+   },
+   "tags": [
+    "robbery",
+    "atm",
+    "marked-bills",
+    "scouting",
+    "dye-pack"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Lucid Leonida describes a robbery as four steps and notes that stolen loot must go through a fence. The other videos add specific tricks.",
+      "cs": "Lucid Leonida popisuje loupež jako čtyři kroky a uvádí, že ukradená kořist musí projít přes překupníka. Ostatní videa přidávají konkrétní triky."
+     }
+    },
+    {
+     "type": "video",
+     "youtubeId": "yaSH04Awhkk",
+     "title": "GTA 6 Money Can Be LOST. Here's How to Keep It",
+     "creator": "Lucid Leonida"
+    },
+    {
+     "type": "video",
+     "youtubeId": "od4yuK67yhk",
+     "title": "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)",
+     "creator": "BennyCentral"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Scout the target for security level and loot value before you act (BennyCentral 12:33).",
+       "cs": "Před akcí prozkoumej cíl: úroveň zabezpečení a hodnotu kořisti (BennyCentral 12:33)."
+      },
+      {
+       "en": "Take the most valuable loot first, then leave.",
+       "cs": "Nejdřív vezmi nejcennější kořist, pak odejdi."
+      },
+      {
+       "en": "Skip early bank jobs because of dye packs (BennyCentral 13:07).",
+       "cs": "Vynech rané bankovní loupeže kvůli barevným patronám (BennyCentral 13:07)."
+      },
+      {
+       "en": "Look for safes: Lucid Leonida covers store robberies and cracking safes (3:20).",
+       "cs": "Hledej trezory: Lucid Leonida se věnuje loupežím obchodů a otevírání trezorů (3:20)."
+      },
+      {
+       "en": "Sell bagged loot at a fence; marked bills have their own handling (Millzaa 11:44).",
+       "cs": "Kořist v taškách prodej u překupníka; označené bankovky mají vlastní zacházení (Millzaa 11:44)."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Other tricks mentioned",
+      "cs": "Další zmíněné triky"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Towing ATMs with C4 (Millzaa 1:27) and shooting the ATM (FlubbyDubzz mechanics list).",
+       "cs": "Odtahování bankomatů pomocí C4 (Millzaa 1:27) a střelba do bankomatu (seznam mechanik FlubbyDubzz)."
+      },
+      {
+       "en": "Snapmatic robberies (Millzaa 19:20) and Boomstick's robbery tips (0:58).",
+       "cs": "Loupeže přes Snapmatic (Millzaa 19:20) a Boomstickovy tipy k loupežím (0:58)."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Cloud-stored camera footage cannot be destroyed and an alarm eventually sounds, so always plan a backdoor escape.",
+      "cs": "Záznam z kamer uložený v cloudu nejde zničit a nakonec se spustí alarm, proto vždy plánuj únik zadním východem."
+     }
+    },
+    {
+     "type": "video",
+     "youtubeId": "-8Vkilp7zcM",
+     "title": "30 GAME-CHANGING GTA 6 Tips & Secrets You NEED to Know",
+     "creator": "Millzaa"
+    }
+   ],
+   "related": [
+    "gta-6-robberies-every-type-from-stores",
+    "gta-6-fence-locations-and-loot-bags"
+   ],
+   "sources": [
+    {
+     "title": "YouTube – GTA 6 Money Can Be LOST (Lucid Leonida)",
+     "url": "https://www.youtube.com/watch?v=yaSH04Awhkk"
+    },
+    {
+     "title": "YouTube – GTA 6 - 63 HUGE Tips (BennyCentral)",
+     "url": "https://www.youtube.com/watch?v=od4yuK67yhk"
+    },
+    {
+     "title": "YouTube – 30 GAME-CHANGING GTA 6 Tips (Millzaa)",
+     "url": "https://www.youtube.com/watch?v=-8Vkilp7zcM"
+    },
+    {
+     "title": "YouTube – Pro Tips & Hidden Mechanics (Boomstick Gaming)",
+     "url": "https://www.youtube.com/watch?v=kfL02Hi9yZQ"
+    },
+    {
+     "title": "GTABase – How to make money in GTA 6",
+     "url": "https://www.gtabase.com/articles/gta-6/how-to-make-money-in-gta-6-full-money-making-guide"
+    },
+    {
+     "title": "AlcastHQ – GTA 6 Robberies",
+     "url": "https://alcasthq.com/gta-6-robberies/"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "vid-key-lento-shipwrecks-parrot-cash-chapter-1",
+   "chapter": "penize",
+   "kind": "howto",
+   "title": {
+    "en": "Key Lento shipwrecks and the parrot: early cash in GTA 6 Chapter 1",
+    "cs": "Vraky u Key Lento a papoušek: raná hotovost v 1. kapitole GTA 6"
+   },
+   "summary": {
+    "en": "Three early cash sources named in BennyCentral's chapters: shipwreck treasure, a parrot robbery and gold doubloons.",
+    "cs": "Tři zdroje rané hotovosti z kapitol BennyCentral: poklady z vraků, loupež s papouškem a zlaté dublony."
+   },
+   "tags": [
+    "money",
+    "chapter-1",
+    "shipwreck",
+    "parrot",
+    "kenton"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "10 min",
+    "cs": "10 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "BennyCentral's 63-tip video includes a segment on every treasure at the Key Lento shipwrecks (2:20), a parrot robbery (6:41) and gold doubloons (7:23).",
+      "cs": "Video 63 tipů od BennyCentral obsahuje část o všech pokladech u vraků na Key Lento (2:20), loupež s papouškem (6:41) a zlaté dublony (7:23)."
+     }
+    },
+    {
+     "type": "video",
+     "youtubeId": "od4yuK67yhk",
+     "title": "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)",
+     "creator": "BennyCentral"
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What written guides add",
+      "cs": "Co dodávají písemné průvodce"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Shirley's Rum: at the liquor store, go around the left wall into the yard, take out the guards (pistols only) and talk to the parrot. It pays about $1,300.",
+       "cs": "Shirley's Rum: u obchodu s alkoholem obejdi levou zeď na dvůr, vyřaď stráže (mají jen pistole) a promluv s papouškem. Vyplatí zhruba 1 300 $."
+      },
+      {
+       "en": "Treasure diving for Kenton unlocks after the mission Island Dreams; the first wreck pays around $1,400 and spots are purple chests on the map.",
+       "cs": "Potápění pro Kentona se odemkne po misi Island Dreams; první vrak vynese zhruba 1 400 $ a místa jsou fialové truhly na mapě."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Cash earned in Chapter 1 does not carry over to Chapter 2. Spend it or send it to Family Savings before the chapter ends.",
+      "cs": "Hotovost z 1. kapitoly se do 2. kapitoly nepřenáší. Utrať ji nebo ji pošli do Family Savings před koncem kapitoly."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "In Focus (L3 + R3) cash glows green, which helps around wrecks and on rooftops.",
+      "cs": "Ve Focusu (L3 + R3) hotovost svítí zeleně, což pomáhá u vraků a na střechách."
+     }
+    }
+   ],
+   "related": [
+    "money-in-gta-6-chapter-1-dos",
+    "gta-6-side-activities-kenton-s-diving-bret"
+   ],
+   "sources": [
+    {
+     "title": "YouTube – GTA 6 - 63 HUGE Tips You NEED to Know (BennyCentral)",
+     "url": "https://www.youtube.com/watch?v=od4yuK67yhk"
+    },
+    {
+     "title": "outputlag – GTA 6 Beginner Tips",
+     "url": "https://outputlag.com/guides/gta-6-beginner-tips/"
+    },
+    {
+     "title": "PowerPyx – GTA 6 money guide",
+     "url": "https://www.powerpyx.com/?p=370489"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "vid-fitness-buffs-focus-gym-fridge-fishing",
+   "chapter": "postava",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 stat buffs and Focus: gym streaks, fridge buffs, sleep and fishing",
+    "cs": "Buffy a Focus v GTA 6: série v posilovně, lednice, spánek a rybaření"
+   },
+   "summary": {
+    "en": "Where three tips videos say you can raise health, stamina and Focus early, confirmed by written fitness guides.",
+    "cs": "Kde podle tří videí s tipy zvýšíš brzy zdraví, výdrž a Focus, potvrzeno písemnými průvodci o kondici."
+   },
+   "tags": [
+    "fitness",
+    "focus",
+    "stamina",
+    "buffs",
+    "training"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "BennyCentral, JorRaptor and Vice Signal all push you to build your character early. The details below come from their chapter lists.",
+      "cs": "BennyCentral, JorRaptor i Vice Signal tě vedou k brzkému budování postavy. Detaily níže pocházejí z jejich seznamů kapitol."
+     }
+    },
+    {
+     "type": "video",
+     "youtubeId": "od4yuK67yhk",
+     "title": "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)",
+     "creator": "BennyCentral"
+    },
+    {
+     "type": "video",
+     "youtubeId": "ExDvtlC7CCo",
+     "title": "GTA 6 Beginner Tips: Do This First (+ The Cheat Catch)",
+     "creator": "Vice Signal"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Gym streaks and fridge buffs boost stats; sleeping at Jason's house is also on the list (BennyCentral 10:22 to 11:19).",
+       "cs": "Série v posilovně a buffy z lednice zlepšují staty; spánek v Jasonově domě je také na seznamu (BennyCentral 10:22 až 11:19)."
+      },
+      {
+       "en": "Fishing speeds up Focus levelling (BennyCentral 17:42), and refilling Focus has its own tip (17:22).",
+       "cs": "Rybaření urychluje levelování Focusu (BennyCentral 17:42) a doplnění Focusu má vlastní tip (17:22)."
+      },
+      {
+       "en": "Vice Signal suggests the snake and basketball hoop activities to build early Focus.",
+       "cs": "Vice Signal doporučuje na rané budování Focusu aktivity s hadem a basketbalovým košem."
+      },
+      {
+       "en": "JorRaptor puts his workout routine second, right after settings (0:37).",
+       "cs": "JorRaptor řadí cvičení hned za nastavení (0:37)."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Training has daily caps, so skipping days makes catching up slow.",
+      "cs": "Trénink má denní limity, takže vynechané dny se dohánějí pomalu."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Unlimited Focus is a cheat that unlocks only after beating the story.",
+      "cs": "Neomezený Focus je cheat, který se odemkne až po dohrání příběhu."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-health-stamina-and-training-strength-cardio"
+   ],
+   "sources": [
+    {
+     "title": "YouTube – GTA 6 - 63 HUGE Tips (BennyCentral)",
+     "url": "https://www.youtube.com/watch?v=od4yuK67yhk"
+    },
+    {
+     "title": "YouTube – GTA 6 Beginner Tips: Do This First (Vice Signal)",
+     "url": "https://www.youtube.com/watch?v=ExDvtlC7CCo"
+    },
+    {
+     "title": "YouTube – GTA 6 Tips And Tricks I Wish I Knew Earlier (JorRaptor)",
+     "url": "https://www.youtube.com/watch?v=tRZu-sjvyHA"
+    },
+    {
+     "title": "Insider Gaming – How fitness works in GTA 6",
+     "url": "https://insider-gaming.com/how-fitness-works-gta-6-strength-cardio-focus/"
+    },
+    {
+     "title": "Gfinity – GTA 6: How to increase health",
+     "url": "https://www.gfinityesports.com/article/gta-6-how-to-increase-health"
+    }
+   ],
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "vid-chapter-2-first-hour-as-lucia",
+   "chapter": "zaciname",
+   "kind": "walkthrough",
+   "title": {
+    "en": "What to do in the first hour of Chapter 2 as Lucia in GTA 6",
+    "cs": "Co dělat v první hodině 2. kapitoly za Lucii v GTA 6"
+   },
+   "summary": {
+    "en": "NorZZa's Chapter 2 opening route: gear up, a free unique car, quick cash and the new activities that unlock.",
+    "cs": "Úvodní trasa 2. kapitoly od NorZZa: výbava, unikátní auto zdarma, rychlé peníze a nové aktivity."
+   },
+   "tags": [
+    "chapter-2",
+    "lucia",
+    "start",
+    "free-car",
+    "cash"
+   ],
+   "spoiler": true,
+   "status": "reported",
+   "difficulty": "easy",
+   "time": {
+    "en": "60 min",
+    "cs": "60 min"
+   },
+   "body": [
+    {
+     "type": "warn",
+     "text": {
+      "en": "This article describes Chapter 2 content and is flagged as a light spoiler. It lists topics, not exact locations.",
+      "cs": "Článek popisuje obsah 2. kapitoly a je označen jako lehký spoiler. Uvádí témata, ne přesné polohy."
+     }
+    },
+    {
+     "type": "video",
+     "youtubeId": "oPEfbX5xwxk",
+     "title": "What EVERY Player Should Do in the First Hour of Grand Theft Auto 6 As Lucia! (Chapter 2)",
+     "creator": "NorZZa"
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Time",
+       "cs": "Čas"
+      },
+      {
+       "en": "Stage",
+       "cs": "Fáze"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "0:00",
+        "cs": "0:00"
+       },
+       {
+        "en": "Best start",
+        "cs": "Nejlepší začátek"
+       }
+      ],
+      [
+       {
+        "en": "0:16",
+        "cs": "0:16"
+       },
+       {
+        "en": "Gearing up Lucia: a route for new weapons",
+        "cs": "Vybavení Lucie: trasa k novým zbraním"
+       }
+      ],
+      [
+       {
+        "en": "11:30",
+        "cs": "11:30"
+       },
+       {
+        "en": "A free unique car",
+        "cs": "Unikátní auto zdarma"
+       }
+      ],
+      [
+       {
+        "en": "24:12",
+        "cs": "24:12"
+       },
+       {
+        "en": "Quick cash opportunities",
+        "cs": "Příležitosti k rychlému výdělku"
+       }
+      ],
+      [
+       {
+        "en": "43:07",
+        "cs": "43:07"
+       },
+       {
+        "en": "New activities in Chapter 2",
+        "cs": "Nové aktivity ve 2. kapitole"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "For cash in this chapter, written guides name Dunk in Port Gellhorn (unlocked by the mission Slam Dunk) and Moses, who buys cars without trackers.",
+      "cs": "K penězům v této kapitole písemné průvodce uvádějí Dunka v Port Gellhorn (odemčeného misí Slam Dunk) a Mosese, který vykupuje auta bez trackeru."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Before Chapter 2 starts, remember that Chapter 1 cash does not carry over.",
+      "cs": "Před začátkem 2. kapitoly pamatuj, že hotovost z 1. kapitoly se nepřenáší."
+     }
+    }
+   ],
+   "related": [
+    "your-first-hours-in-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "YouTube – What EVERY Player Should Do in the First Hour of GTA 6 As Lucia (NorZZa)",
+     "url": "https://www.youtube.com/watch?v=oPEfbX5xwxk"
+    },
+    {
+     "title": "PC Gamer – GTA 6 fence locations",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fence-locations/"
+    },
+    {
+     "title": "PowerPyx – GTA 6 money guide",
+     "url": "https://www.powerpyx.com/?p=370489"
+    }
+   ],
+   "updated": "2026-11-28"
+  }
+ ]
+}
