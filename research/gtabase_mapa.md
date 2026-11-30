@@ -72,3 +72,20 @@ Pravidla: přebíráme agendy, funkce a typy dat, ne kód, texty, grafiku ani ro
 | Čeština | ne | ano |
 | Komentáře a účty | ano | zatím ne (plánované fórum) |
 | Databáze vozidel / zbraní / zvířat | 599 / 207 / 255 | 89 / 50 / 25 (další fáze) |
+
+## 7. Mapa, druhá verze: podklad, přiblížení, klikací oblasti (29. 11. 2026 večer)
+Podnět: „mapa je oproti jejich trapná“ – chyběl podrobný podklad, přiblížení na ulice a klikací části. Majitel webu schválil jako podklad oficiální mapu Rockstaru (výjimka z pravidla „žádné assety Rockstaru“, jen pro mapu).
+
+| | GTABase | gta6fanpage.com |
+|---|---|---|
+| Podklad | podrobná mapa (podle majitele webu velmi detailní při přiblížení); stránka technické podrobnosti neuvádí | oficiální mapa Leonidy, 7 úrovní dlaždic (16 956 souborů WebP, 75 MB), nejvíc 2 px na metr, pak dál zvětšení až na úroveň 8 |
+| Klikací části | regiony jen v textu stránky, klikání jsme neověřili | 5 krajů a 93 oblastí na mapě: klik přiblíží, zvýrazní obrys a otevře seznam s postupem; v kraji seznam jeho oblastí |
+| Názvy míst | nezjištěno | 1 382 pojmenovaných míst (obchody, hotely, památky) od přiblížení 4,75, bez překryvů, obecné názvy („Parking Lot“) až zblízka; hledání míst |
+| Skutečné předlohy míst | ne | u 381 míst („Vice City Oceanarium → Miami Seaquarium“), z dat komunity gtadb.org s uvedením zdroje |
+| Přehled při oddálení | nezjištěno | shluky s počtem a barvou převažující vrstvy; popisky krajů a čtvrtí uhýbají značkám |
+| Přesnost poloh | každá značka na přesném bodě | 247 položek u pojmenovaného místa z popisu (nově i řetězce Xero, LTD, Fleeca a jediná věž nebo pumpa v oblasti), 946 přibližně (spirála kolem středu oblasti, štítek „Přibližná poloha“ a filtr), 11 bez polohy |
+| Mobil | aplikace na plochu | celá mapa na 390 px bez přetečení, zkrácené uvedení autorů |
+
+Kde je GTABase pořád lepší: přesné body u všech značek. Další krok: zpřesňovat polohy (shoda názvů z popisů s místy, ověření ve hře, návrhy přesné polohy od hráčů přes vlastní značku a „Nahlásit chybu“).
+
+Licence: dlaždice a polohy míst z repozitáře gtadb.org (data CC BY 4.0), mapa © Rockstar Games. Uvedení autorů je v rohu mapy. Leaflet (BSD-2) a Leaflet.markercluster (MIT).

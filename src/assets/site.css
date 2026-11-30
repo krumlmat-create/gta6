@@ -962,3 +962,69 @@ html.imap-lock,html.imap-lock body{overflow:hidden}
 .hrow.is-done .hrow__w{background:#1F9D6A;border-color:#1F9D6A;color:#fff}
 @media (max-width:600px){.hsum{flex-direction:column;align-items:stretch;text-align:left}.ring--big{align-self:center}.hrow{grid-template-columns:1fr auto;}.hrow__w{grid-column:2;grid-row:1}.hrow__c{grid-column:1/3}}
 .mlayer-top .btn{white-space:normal;max-width:100%;height:auto;min-height:36px;padding:7px 14px;line-height:1.3;text-align:left}
+/* mapa na Leafletu: oficiální dlaždice, značky, shluky, popisky oblastí a míst, bubliny */
+.imap__map{position:absolute;inset:0;background:#2f90b0}
+.imap .leaflet-container{background:#2f90b0;font-family:var(--ui);outline:none}
+.imap .leaflet-container:focus-visible{box-shadow:inset 0 0 0 3px var(--sun)}
+.imap .imap__tiles img{image-rendering:auto}
+.imap.is-pinning .leaflet-container{cursor:crosshair}
+.imap .leaflet-control-attribution{background:rgba(10,8,24,.62);color:#e9e2ff;font-size:10.5px;line-height:1.5;padding:2px 8px;border-radius:8px 0 0 0;max-width:70%}
+.imap .leaflet-control-attribution a{color:#fff;text-decoration:underline}
+.imap__ctl{z-index:500}
+.mki{background:none;border:0}
+.mki span{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--c);border:2px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.45);transition:transform .15s,opacity .15s}
+.mki svg{width:15px;height:15px;fill:none;stroke:#fff;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.mki:hover span,.mki.is-open span{transform:scale(1.22)}
+.mki.is-open span{box-shadow:0 0 0 4px rgba(255,255,255,.55),0 3px 10px rgba(0,0,0,.5)}
+.mki.is-approx span{border-style:dashed}
+.mki.is-done span{opacity:.5;filter:saturate(.35)}
+.mki.is-done span::after{content:"";position:absolute;width:9px;height:5px;border-left:2.5px solid #fff;border-bottom:2.5px solid #fff;transform:translate(0,-1px) rotate(-45deg)}
+.mki.is-done svg{opacity:0}
+.mki.is-fav span::before{content:"★";position:absolute;top:-9px;right:-8px;font-size:12px;line-height:1;color:#FFC233;text-shadow:0 0 3px #000}
+.mkc{background:none;border:0}
+.mkc span{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:var(--c);color:#fff;font:850 13px/1 var(--ui);border:2px solid #fff;box-shadow:0 0 0 4px color-mix(in srgb,var(--c) 35%,transparent),0 3px 8px rgba(0,0,0,.4)}
+.mkc.is-done span{opacity:.55}
+.leaflet-cluster-anim .leaflet-marker-icon,.leaflet-cluster-anim .leaflet-marker-shadow{transition:transform .3s ease-out,opacity .3s ease-in}
+.leaflet-cluster-spider-leg{transition:stroke-dashoffset .3s ease-out,stroke-opacity .3s ease-in}
+@media (prefers-reduced-motion:reduce){.leaflet-cluster-anim .leaflet-marker-icon,.leaflet-cluster-spider-leg{transition:none}}
+.imap .mal{background:none;border:0;display:none;white-space:nowrap;cursor:pointer}
+.mal span{display:block;transform:translate(-50%,calc(-50% + var(--dy,0px)));transition:transform .14s ease-out;color:#fff;font:800 12.5px/1.1 var(--ui);text-shadow:0 0 3px rgba(0,0,0,.9),0 0 6px rgba(0,0,0,.7),0 1px 1px #000;padding:2px 4px;border-radius:6px}
+.mal:hover span,.mal:focus span{background:rgba(10,8,24,.55)}
+.imap .mal.is-off{visibility:hidden;pointer-events:none}
+@media (max-width:600px){.imap .mcr-x{display:none}.mal--1 span{font-size:12.5px;letter-spacing:.05em}.imap .leaflet-control-attribution{font-size:10px;max-width:100%}}
+.mal--1 span{font:900 15px/1 var(--display);font-stretch:80%;letter-spacing:.08em;text-transform:uppercase;color:#FFF3C4}
+.mal--2 span{font-size:13.5px;font-weight:850}
+.mal--3 span{font-size:11.5px;font-weight:750;color:#F3EEFF}
+.imap [data-z="2"] .mal--1 span{opacity:.6;font-size:13px}
+.imap [data-z="4"] .mal--3 span{opacity:.85}
+.mpl{background:none;border:0;white-space:nowrap}
+.mpl i{position:absolute;left:1px;top:1px;width:6px;height:6px;border-radius:50%;background:#fff;box-shadow:0 0 0 1.5px rgba(20,14,40,.85)}
+.mpl span{position:absolute;left:10px;top:-5px;font:650 10.5px/1.2 var(--ui);color:#1d1730;text-shadow:0 0 2px #fff,0 0 3px #fff,0 0 4px #fff}
+.mpl:hover span{color:#000;font-weight:800}
+.mpl--hi span{font-weight:800;font-size:11px;color:#140d2a}
+.mpl--hi i{width:7px;height:7px;background:#FFD23F}
+.mpop--place .mpop__real{display:block;margin-top:7px;padding-top:7px;border-top:1px solid color-mix(in srgb,currentColor 18%,transparent);font-size:12px;line-height:1.35}
+@media (prefers-reduced-motion:reduce){.mal span{transition:none}}
+.mhull{stroke:#FF3E9A;stroke-width:2;stroke-dasharray:6 5;fill:#FF3E9A;fill-opacity:.07}
+.mhull.is-sticky{stroke-width:2.6;stroke-dasharray:none;fill-opacity:.1}
+.imap__map[data-z="4"] .mhull{stroke-opacity:.4;fill-opacity:0;stroke-width:2}
+.imap .leaflet-container img.leaflet-tile{mix-blend-mode:normal}
+.mpin{background:none;border:0}
+.mpin svg{width:24px;height:30px;filter:drop-shadow(0 2px 3px rgba(0,0,0,.5))}
+.mpin svg path{stroke:#fff;stroke-width:2}
+.mpin svg circle{fill:#fff}
+.mpin.is-sel svg path{stroke:var(--ink);stroke-width:3}
+.mpop .leaflet-popup-content-wrapper{background:var(--bg);color:var(--ink);border-radius:14px;border:1px solid var(--line-2);box-shadow:0 14px 36px -8px rgba(0,0,0,.55)}
+.mpop .leaflet-popup-tip{background:var(--bg);border:1px solid var(--line-2)}
+.mpop .leaflet-popup-content{margin:12px 14px 10px;font:inherit;line-height:1.4}
+.mpop a.leaflet-popup-close-button{color:var(--ink-3);font-size:20px;top:6px;right:6px}
+.mpop .mi{padding:0;border-top:0}
+.mpop .mi b{padding-right:16px}
+.mpop--place b{display:block;font-size:14px}
+.mpop--place small{display:block;color:var(--ink-3);font-size:12.5px;margin-top:2px}
+.mi__tags .t-near{color:var(--ink-2)}
+.lchip__ic,.lsrow__ic{display:inline-grid!important;place-items:center;width:18px!important;height:18px!important;border-radius:50%;background:var(--c)!important;opacity:1!important;flex:none}
+.lchip__ic svg,.lsrow__ic svg{width:11px;height:11px;fill:none;stroke:#fff;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.lchip[aria-pressed=false] .lchip__ic{opacity:.45!important;filter:saturate(.4)}
+.lsrow__n .lsrow__ic{margin-right:0}
+

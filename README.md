@@ -28,13 +28,20 @@ python3 tools/dedupe.py              # sloučí duplicitní návody (mapa duplic
   - vyhledávací index, PWA, sitemap.
 - **`src/clubs.mjs`** – data sekce Striptýzové kluby: kluby, mise, noční život, videa, FAQ a zdroje. Jen obsah o hře, žádní skuteční lidé ani screenshoty z cizích webů. Návod `gta-6-strip-clubs-locations-access` nemá vlastní stránku, vede na tuto sekci.
 - **`src/persona.mjs`** – otázky kvízu Jaká postava jsi? Jen z předstartovních oficiálních popisů, bez spoilerů.
-- **`src/mapdata.mjs`** – data mapy: oblasti (souřadnice na vlastní schematické mapě), vrstvy, rychlé sady a načítání `content/map/*.tsv`.
+- **`src/mapdata.mjs`** – data mapy: oblasti, vrstvy, rychlé sady a načítání `content/map/*.tsv`. Položky dostanou polohu v metrech hry na oficiální mapě:
+  - když popis jmenuje známé místo z `content/map/landmarks.json`, položka stojí u něj (`near`);
+  - jinak leží na spirále kolem středu oblasti a mapa ji označí „Přibližná poloha“ (příznak 8).
+- **Podklad mapy** – oficiální mapa Leonidy od Rockstar Games (majitel webu ji schválil jen pro mapu; jinak žádné assety Rockstaru):
+  - dlaždice `static/tiles/{z}/{x}/{y}.webp` (úrovně 0–6, nejvíc 2 px na metr) a `static/tiles/manifest.json` (které dlaždice existují; prázdné moře se nestahuje). Vyrábí je `python3 -I tools/tiles.py <gtadb.org/maps/tiles/6/day> static/tiles`;
+  - `content/map/landmarks.json` (1 382 pojmenovaných míst, u 381 skutečná předloha) a `content/map/areas_geo.json` (středy, ohraničení a obrysy oblastí) vyrábí `python3 -I tools/mapgeo.py <landmarks.json z gtadb.org> <areas.json> content/map`;
+  - zdroj dlaždic a poloh míst je repozitář gtadb.org (data CC BY 4.0). Uvedení autorů je v rohu mapy a nesmí zmizet.
+  - Leaflet 1.9.4 (BSD-2) a Leaflet.markercluster 1.5.3 (MIT) se kopírují z `node_modules` do `/assets/vendor/`.
   - Id položky je `<vrstva>-<hash>` a nesmí se měnit (navázané nalezené, oblíbené a poznámky uživatelů). Build hlídá duplicity a neznámé oblasti.
 - **`src/art.mjs`** – vlastní SVG grafika: hero Vice City, motivy kapitol, schematická mapa, neonová tabule klubů. Žádné assety Rockstaru.
 - **`src/assets/`**
   - `site.css` – design systém, tmavý a světlý motiv.
   - `site.js` – hledání, chat, spoilery podle postupu, trackery, porovnání, kvízy.
-  - `map.js` – interaktivní mapa: vrstvy, rychlé sady, filtry, profily hraní, oblíbené, poznámky, vlastní značky, záloha (soubor i kód), odkaz `#i=<id>`, celá obrazovka, zkratky.
+  - `map.js` – interaktivní mapa (Leaflet): oficiální podklad, shluky, klikací kraje a čtvrti s přiblížením a obrysem, názvy míst při přiblížení (bez překryvů), popisky uhýbající značkám, vrstvy, rychlé sady, filtry, profily hraní, oblíbené, poznámky, vlastní značky, záloha (soubor i kód), odkaz `#i=<id>`, celá obrazovka, zkratky.
   - `cheats.js` – přepínač PS5/Xbox, kopírování a procvičení kódu; `hundred.js` – vážený odhad 100 % a doplnění z mapy.
 - **`content/guides/*.json`** – návody `{ "articles": [...] }`, schéma v `content/guides/SCHEMA.md`.
 - **`content/db/*.json`** – databáze, schéma v `content/db/SCHEMA.md`:

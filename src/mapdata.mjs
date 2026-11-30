@@ -195,6 +195,66 @@ const hid = (...parts) => crypto.createHash('sha1').update(parts.join('|')).dige
 const bi = (en, cs) => ({ en: en || '', cs: cs || en || '' });
 const SRCNAME = { ppx: 'PowerPyx', gtadb: 'GTADB', zoom: 'GTA6Zoom', t4g: 'Tech4Gamers', bugs: 'GTA6Bugs', beebom: 'Beebom', ours: { en: 'our guide', cs: 'náš návod' } };
 
+// Souřadnice na oficiální mapě (metry ve hře; x na východ, y na sever): středy a obrysy oblastí a pojmenovaná místa.
+// Zdroj: GTA VI Landmarks Data (CC BY 4.0, https://map.gtadb.org), převedeno nástrojem tools/mapgeo.py.
+const GEO = JSON.parse(fs.readFileSync(path.join(DIR, 'areas_geo.json'), 'utf8')).areas;
+const LMK = JSON.parse(fs.readFileSync(path.join(DIR, 'landmarks.json'), 'utf8')).items; // [id, name, district, place, x, y, kind]
+const GENERIC = new Set(['house', 'pool', 'park', 'bridge', 'lake', 'beach', 'marina', 'pier', 'church', 'dock', 'docks', 'store', 'shop', 'motel', 'hotel', 'garage', 'warehouse', 'gas station', 'parking lot', 'parking garage', 'bus stop', 'water tower', 'cell tower', 'radio tower', 'radio mast', 'tunnel', 'footbridge', 'train bridge', 'train station', 'train tunnel', 'restrooms', 'public restrooms', 'tennis court', 'basketball court', 'construction site', 'cabin', 'boat ramp', 'runway', 'airfield', 'prison', 'school', 'lighthouse', 'shoreline', 'water tank', 'lock', 'car wash', 'casino', 'cove', 'billboard', 'sign', 'mansion', 'apartments', 'condos', 'trailer park', 'golf course', 'baseball field', 'playground', 'gym', 'bar', 'diner', 'restaurant', 'office', 'factory', 'farm', 'barn', 'ranch', 'swamp', 'river', 'creek', 'canal', 'island', 'key', 'keys', 'bay', 'channel', 'stadium', 'arena', 'mall', 'market', 'library', 'hospital', 'police station', 'fire station', 'court', 'museum', 'theater', 'theatre', 'cinema', 'temple', 'chapel', 'cemetery', 'tower', 'monument', 'statue', 'fountain', 'plaza', 'square', 'station', 'food mart', 'ltd food mart', 'pawn shop', 'pharmacy', 'xero gas station', 'xero gas', 'arrow gas station', 'gas', 'liquor store', 'big house', 'souvenir shop', 'gift shop', 'clothing store', 'hair salon', 'barber shop', 'car dealership', 'auto repair', 'storage', 'self storage', 'laundromat', 'convenience store', 'supermarket', 'grocery store', 'bodega', 'nightclub', 'strip club', 'the house']);
+const LMIDX = LMK.map(([id, name, , , x, y]) => ({ id, name, n: norm(name), x, y })).filter((l) => l.n.length >= 5 && !GENERIC.has(l.n) && (l.n.includes(' ') || l.n.length >= 7));
+const near = (text, c, maxD) => {
+  const t = ' ' + norm(text) + ' '; let best = null;
+  for (const l of LMIDX) {
+    if (!t.includes(' ' + l.n + ' ')) continue;
+    const dd = c ? Math.hypot(l.x - c[0], l.y - c[1]) : 0; if (c && dd > maxD) continue;
+    if (!best || l.n.length > best.l.n.length || (l.n.length === best.l.n.length && dd < best.d)) best = { l, d: dd };
+  }
+  return best && best.l;
+};
+
+// Druhé kolo pro položky bez shody: místa v oblasti položky včetně obecných názvů a značek (Xero, LTD, Fleeca…).
+// Z více stejných míst rozhodne přídavné jméno světové strany („southern Xero gas station“), jinak jen když leží u sebe.
+const BYAREA = new Map();
+for (const r of LMK) for (const k of new Set([r[2], r[3]])) { if (!k) continue; const n = norm(k); if (!BYAREA.has(n)) BYAREA.set(n, []); BYAREA.get(n).push(r); }
+const TOO_GENERIC = new Set(['house', 'home', 'building', 'shed', 'garage', 'parking lot', 'parking garage', 'parking', 'bus stop', 'bridge', 'train bridge', 'tunnel', 'train tunnel', 'park', 'lake', 'pond', 'beach', 'tank', 'construction site', 'warehouse', 'store', 'shop', 'trailer', 'dock', 'pier', 'office', 'canal', 'marina', 'pawn shop', 'restrooms', 'cabin']);
+const STOPW = new Set(['the', 'old', 'new', 'big', 'little', 'north', 'south', 'east', 'west', 'gas', 'food', 'vice', 'city', 'leonida', 'grand', 'royal', 'golden', 'blue', 'red', 'green', 'white', 'black', 'pink', 'ocean', 'beach', 'bay', 'key', 'lake', 'park', 'port', 'san', 'santa', 'los', 'las', 'la', 'el', 'de', 'del', 'saint', 'mount', 'fort', 'pawn', 'bank', 'motel', 'hotel', 'house', 'club', 'bar', 'cafe', 'shop', 'store', 'train', 'metro', 'fire', 'police', 'water', 'cell', 'radio', 'public', 'private', 'state', 'county', 'national', 'american', 'super', 'mega', 'one', 'two', 'three']);
+const DIRADJ = [[/ (southern|southernmost) /, (a, b) => a[5] - b[5]], [/ (northern|northernmost) /, (a, b) => b[5] - a[5]], [/ (eastern|easternmost) /, (a, b) => b[4] - a[4]], [/ (western|westernmost) /, (a, b) => a[4] - b[4]]];
+const CATS = ['gas station', 'motel', 'marina', 'church', 'school', 'fire station', 'police station', 'hospital', 'stadium', 'baseball field', 'lifeguard tower', 'water tower', 'trailer park', 'campground', 'quarry', 'airfield', 'airport', 'golf', 'supermarket', 'food mart', 'gym', 'diner', 'laundromat', 'car wash', 'cemetery', 'library', 'post office', 'museum', 'casino', 'lighthouse'];
+const DIRV = { north: [0, 1], south: [0, -1], east: [1, 0], west: [-1, 0] };
+const BRANDS = ['xero', 'ltd', 'fleeca', 'arrow', 'woodhatch', 'bean machine', '247', '24 7'];
+const CATS2 = ['gas station', 'water tower', 'radio tower', 'marina', 'motel', 'trailer park', 'food mart', 'airfield', 'lighthouse', 'pharmacy', 'train station', 'fire station', 'police station', 'church', 'school', 'hospital'];
+const AREANAMES = Object.values(AREAS).map((a) => norm(a[0])).filter((n) => n.length >= 4);
+const LMPLACES = new Set(LMK.flatMap((r) => [norm(r[2] || ''), norm(r[3] || '')]).filter(Boolean)); // čtvrti a místa z dat (např. Allied Crystal)
+const NAMECOUNT = new Map(); for (const r of LMK) { const n = norm(r[1]); NAMECOUNT.set(n, (NAMECOUNT.get(n) || 0) + 1); }
+const startsWithArea = (n) => AREANAMES.some((a) => n === a || n.startsWith(a + ' '));
+const nearLocal = (text, areaName, c, lvl) => {
+  const t = ' ' + norm(text) + ' ';
+  const own = BYAREA.get(norm(areaName || '')) || [];
+  const R = lvl === 3 ? 900 : lvl === 2 ? 1500 : 0;
+  const cand = c && R ? [...new Set(own.concat(LMK.filter((r) => Math.hypot(r[4] - c[0], r[5] - c[1]) < R)))] : own;
+  if (!cand.length) return null;
+  const pick = (list) => {
+    if (!list.length) return null; if (list.length === 1) return list[0];
+    for (const [re, cmp] of DIRADJ) if (re.test(t)) return list.slice().sort(cmp)[0];
+    const xs = list.map((r) => r[4]), ys = list.map((r) => r[5]);
+    return Math.max(...xs) - Math.min(...xs) < 150 && Math.max(...ys) - Math.min(...ys) < 150 ? list[0] : null;
+  };
+  // 1) celé jméno místa (ne obecné, ne jen název oblasti)
+  // názvy, které se v datech opakují (Fleeca, Water Tower…), jen z oblasti položky
+  const full = cand.filter((r) => { const n = norm(r[1]); return n.length >= 4 && !TOO_GENERIC.has(n) && !AREANAMES.includes(n) && (NAMECOUNT.get(n) < 2 || own.includes(r)) && t.includes(' ' + n + ' '); });
+  if (full.length) { const L = Math.max(...full.map((r) => norm(r[1]).length)); const p = pick(full.filter((r) => norm(r[1]).length === L)); if (p) return [p, norm(p[1])]; }
+  // 2) první dvě slova jména („Ruth & Tamar's Market…“, „Leaf Links Golf…“)
+  const pre = cand.filter((r) => { const n = norm(r[1]); const w = n.split(' '); if (w.length < 3 || STOPW.has(w[0]) || startsWithArea(n)) return false; const k = w[0] + ' ' + w[1]; return k.length >= 7 && !LMPLACES.has(k) && t.includes(' ' + k + ' '); });
+  if (pre.length) { const p = pick(pre); if (p) return [p, norm(p[1]).split(' ').slice(0, 2).join(' ')]; }
+  // 3) řetězce (Xero, LTD, Fleeca…): jen místa v oblasti položky
+  for (const b of BRANDS) { if (!t.includes(' ' + b + ' ')) continue; const p = pick(own.filter((r) => (' ' + norm(r[1]) + ' ').includes(' ' + b + ' '))); if (p) return [p, b]; }
+  // 4) „the (přídavné jméno) gas station“: jen když je takové místo v oblasti jediné
+  if (BRANDS.some((b) => t.includes(' ' + b + ' '))) return null; // značku řeší krok 3; obecné „gas station“ by mohlo trefit jinou značku
+  for (const k of CATS2) { if (!new RegExp(` the (?:[a-z]+ )?${k} `).test(t)) continue; const p = pick(own.filter((r) => norm(r[1]).includes(k))); if (p) return [p, k]; }
+  return null;
+};
+// „east of the X“ → posun o 50 m od místa X daným směrem
+const dirOffset = (text, key) => { const m = (' ' + norm(text) + ' ').match(new RegExp(` (north|south|east|west)(?: (east|west))? of (?:the )?${key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')} `)); if (!m) return [0, 0]; const v = [DIRV[m[1]][0] + (m[2] ? DIRV[m[2]][0] : 0), DIRV[m[1]][1]]; const l = Math.hypot(v[0], v[1]) || 1; return [(v[0] / l) * 50, (v[1] / l) * 50]; };
+
 export function loadMap() {
   const items = [];
   const add = (layer, area, title, desc, extra = {}) => { const id = `${layer}-${hid(layer, area || '', !title ? '' : typeof title === 'string' ? title : title.en, desc ? desc.en : '', extra.sub ? extra.sub.en || extra.sub : '')}`; items.push({ id, layer, area, title, desc, ...extra }); };
@@ -216,6 +276,20 @@ export function loadMap() {
   // kontrola: unikátní id, známé vrstvy
   const ids = new Set(); for (const it of items) { if (ids.has(it.id)) throw new Error('Duplicitní id položky mapy ' + it.id); ids.add(it.id); if (!LAYERS.some((l) => l.id === it.layer)) throw new Error('Neznámá vrstva ' + it.layer); }
   for (const l of LAYERS) { l.known = items.filter((i) => i.layer === l.id).length; }
+  // umístění na oficiální mapě: pojmenované místo z popisu, jinak spirála kolem středu oblasti (přibližné)
+  const spiral = {}; const SP = { 1: 70, 2: 26, 3: 14 };
+  for (const it of items) {
+    const g = it.area && GEO[it.area]; const c = g ? g.c : null; const lvl = it.area ? AREAS[it.area][4] : 1;
+    const text = [typeof it.title === 'string' ? it.title : it.title?.en, it.desc?.en, it.sub?.en].filter(Boolean).join(' ');
+    const hit = near(text, c, lvl === 1 ? 9000 : lvl === 2 ? 3500 : 2200);
+    if (hit) { const k = (spiral['@' + hit.id] = (spiral['@' + hit.id] || 0) + 1) - 1; const a = k * 2.39996, r = k ? 9 * Math.sqrt(k) : 0; it.xy = [Math.round((hit.x + r * Math.cos(a)) * 10) / 10, Math.round((hit.y + r * Math.sin(a)) * 10) / 10]; it.near = hit.name; continue; }
+    const loc = it.area && it.layer !== 'ahol' ? nearLocal(text, AREAS[it.area][0], c, lvl) : null;
+    if (loc) { const [r, key] = loc; if (process.env.MAPDBG) console.log(['LOC', it.layer, AREAS[it.area][0], key, '→', r[1], r[2], r[3], '|', text.slice(0, 120)].join(' ')); const [ox, oy] = dirOffset(text, key); const k = (spiral['@' + r[0]] = (spiral['@' + r[0]] || 0) + 1) - 1; const a = k * 2.39996, rr = k ? 9 * Math.sqrt(k) : 0; it.xy = [Math.round((r[4] + ox + rr * Math.cos(a)) * 10) / 10, Math.round((r[5] + oy + rr * Math.sin(a)) * 10) / 10]; it.near = r[1]; continue; }
+    if (!c) { it.xy = null; continue; }
+    const k = (spiral[it.area] = (spiral[it.area] || 0) + 1) - 1; const a = k * 2.39996; const half = Math.min(g.b[2] - g.b[0], g.b[3] - g.b[1]) / 2;
+    const r = Math.min(SP[lvl] * Math.sqrt(k + 0.5), Math.max(60, half * 0.75));
+    it.xy = [Math.round((c[0] + r * Math.cos(a)) * 10) / 10, Math.round((c[1] + r * Math.sin(a)) * 10) / 10]; it.spread = true;
+  }
   for (const p of PRESETS) for (const id of p.layers) if (!LAYERS.some((l) => l.id === id)) throw new Error('Neznámá vrstva v sadě ' + p.id + ': ' + id);
-  return { items, layers: LAYERS, areas: AREAS, counties: COUNTIES, groups: GROUPS, presets: PRESETS };
+  return { items, layers: LAYERS, areas: AREAS, counties: COUNTIES, groups: GROUPS, presets: PRESETS, geo: GEO, landmarks: LMK };
 }
