@@ -10,7 +10,8 @@ import { heroScene, motif, leonidaMap, clubBoard, leonidaBase } from './art.mjs'
 import { loadMap } from './mapdata.mjs';
 import * as CL from './clubs.mjs';
 import { PERSONA_IDS, PERSONA_Q } from './persona.mjs';
-import { esc, readJson, norm, slugify, writer, typoCs, words, uniq } from './lib.mjs';
+import { esc, readJson, norm, slugify, writer, typoCs, typoPl, words, uniq } from './lib.mjs';
+import { loadOverlay, applyOverlay, writeMissing } from './l10n.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const PREVIEW = process.env.PREVIEW === '1';
@@ -46,6 +47,14 @@ for (const f of fs.readdirSync(gdir).filter((x) => x.endsWith('.json')).sort()) 
   }
 }
 GUIDES = uniq(GUIDES, (a) => a.id);
+// další jazyky (pl…) z překryvu content/i18n/<jazyk>: doplní se do všech objektů { en, cs }
+const XL = LANGS.filter((l) => l !== 'en' && l !== 'cs');
+const OVL = {}, MISS = {};
+for (const l of XL) { OVL[l] = loadOverlay(ROOT, l); MISS[l] = new Map(); }
+const overlay = (o, label) => { for (const l of XL) applyOverlay(o, l, OVL[l], MISS[l], label); };
+for (const [n, d] of Object.entries(D)) overlay(d, 'db-' + n);
+overlay(MEDIA, 'db-media'); overlay(MONEY, 'db-money'); overlay(CHANGELOG, 'changelog');
+for (const a of GUIDES) overlay(a, 'guides-' + a._file.replace(/\.json$/, ''));
 for (const lang of LANGS) { const used = new Set(); for (const a of GUIDES) { let s = a.slug?.[lang] || slugify(a.title[lang] || a.title.en) || a.id; while (used.has(s)) s += '-2'; used.add(s); (a._slug ||= {})[lang] = s; } }
 for (const a of GUIDES) if (a.id === CL.GUIDE_IDS.guide) a._hub = 'clubs'; // návod o klubech vede na sekci Striptýzové kluby (jedna adresa pro téma)
 const WALK = {}; for (const a of GUIDES) { const mid = a.missionId || (a.kind === 'walkthrough' && a.id.startsWith('mission-') ? a.id.slice(8) : null); if (mid) WALK[mid] = a; }
@@ -59,7 +68,7 @@ GUIDES.sort((a, b) => CHAPTERS.indexOf(a.chapter) - CHAPTERS.indexOf(b.chapter) 
 
 const MAPD = loadMap();
 const TILEV = '1'; // verze dlaždic oficiální mapy (static/tiles); změnit při nové sadě dlaždic
-const COMP = dbf('completion'); // checklist na 100 %: požadavky, váhy (content/db/completion.json) // interaktivní mapa: oblasti, vrstvy, položky (content/map)
+const COMP = dbf('completion'); overlay(MAPD.layers, 'map'); overlay([MAPD.presets, MAPD.groups], 'map'); overlay(COMP, 'db-completion'); overlay(Object.fromEntries(Object.entries(CL)), 'clubs'); overlay(PERSONA_Q, 'persona'); overlay(MAPD, 'map-items'); // checklist na 100 %: požadavky, váhy (content/db/completion.json) // interaktivní mapa: oblasti, vrstvy, položky (content/map)
 const IG = social?.instagram ? `https://www.instagram.com/${String(social.instagram).trim().replace(/^@/, '').replace(/\/+$/, '')}/` : null;
 const VIDEOS = uniq([...(MEDIA.videos || []), ...ITEMS('videos')].filter((v) => /^[A-Za-z0-9_-]{11}$/.test(v.youtubeId || '')), (v) => v.youtubeId);
 const DBCOUNT = ['vehicles', 'weapons', 'characters', 'factions', 'regions', 'places', 'animals', 'missions', 'trophies', 'collectibles', 'cheats', 'radio', 'faq', 'glossary'].reduce((s, n) => s + ITEMS(n).length, 0);
@@ -102,7 +111,8 @@ const PAGES = [];
 const SEARCH = {};
 for (const lang of LANGS) {
   const t = T[lang], S = SEG[lang], C = CH[lang];
-  const tx = (o) => (o == null ? '' : typeof o === 'string' ? o : (o[lang] ?? o.en ?? ''));
+  const ovx = (o) => { if (!OVL[lang] || typeof o.en !== 'string') return undefined; if (!/[A-Za-z]/.test(o.en)) return o.en; const v = OVL[lang].get(o.en); if (v == null && o.en.trim() && !MISS[lang].has(o.en)) MISS[lang].set(o.en, 'ui'); return v; };
+  const tx = (o) => (o == null ? '' : typeof o === 'string' ? o : (o[lang] ?? ovx(o) ?? o.en ?? ''));
   const base = lang === LANGS[0] ? '/' : `/${lang}/`;
   const P = {
     home: base, guides: `${base}${S.guides}/`, chapter: (id) => `${base}${S.chapter}/${C[id][2]}/`, guide: (a) => (a._hub ? P[a._hub] : `${base}${S.guide}/${a._slug[lang]}/`),
@@ -241,7 +251,7 @@ ${progress ? '<div class="progress" aria-hidden="true"></div>' : ''}
 ${scripts}
 <script src="${asset('/assets/site.js')}?v=${site.updated}" defer></script>
 </body></html>`;
-    return lang === 'cs' ? typoCs(html) : html;
+    return lang === 'cs' ? typoCs(html) : lang === 'pl' ? typoPl(html) : html;
   };
   const page = (pathName, opts) => { const ff = FLAT ? flatFile(pathName) : null; if (ff === 'p/x.html') { PAGES.push({ pathName, noindex: !!opts.noindex, alt: opts.alt || {}, lastmod: opts.lastmod }); return; } depth = ff ? (ff === 'index.html' ? 0 : 1) : pathName.split('/').filter(Boolean).length; PAGES.push({ pathName, noindex: !!opts.noindex, alt: opts.alt || {}, lastmod: opts.lastmod }); write(ff || pathName.replace(/^\//, '') + 'index.html', fin(layout({ ...opts, pathName }))); };
   const json = (o) => JSON.stringify(o).replace(/</g, '\\u003c');
@@ -614,7 +624,7 @@ ${(MEDIA.communities || []).length ? `<h2 class="h-sec" style="margin-top:48px">
 
   // ================= PENÍZE ZA HODINU =================
   if (MONEY.length) {
-    const mt = t.money; const usd = (n) => (n == null ? '–' : '$' + Math.round(n).toLocaleString(lang === 'cs' ? 'cs-CZ' : 'en-US'));
+    const mt = t.money; const usd = (n) => (n == null ? '–' : '$' + Math.round(n).toLocaleString({ cs: 'cs-CZ', pl: 'pl-PL' }[lang] || 'en-US'));
     const avg = (m) => (m.payout && m.payout.min != null ? (m.payout.min + (m.payout.max ?? m.payout.min)) / 2 : null);
     const ph = (m) => (m.repeatable === 'once' ? null : m.per_hour ?? (avg(m) != null && m.minutes ? Math.round((avg(m) * 60) / m.minutes / 100) * 100 : null));
     const rows = MONEY.slice().sort((a, b) => (ph(b) ?? -1) - (ph(a) ?? -1) || (avg(b) ?? -1) - (avg(a) ?? -1));
@@ -777,4 +787,5 @@ e.respondWith(caches.match(r).then(m=>m||fetch(r).then(res=>{const c=res.clone()
 }
 if (FLAT) { fs.mkdirSync(path.join(ROOT, 'tmp_build'), { recursive: true }); const m = {}; let n = 1; PAGES.forEach((x) => (m[x.pathName] = x.pathName === '/' ? 0 : flatKeep(x.pathName) ? ++n : -1)); fs.writeFileSync(path.join(ROOT, 'tmp_build/flatmap.json'), JSON.stringify(m));
   write('p/x.html', `<!DOCTYPE html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Jen v plné verzi webu</title><link rel="stylesheet" href="../assets/site.css"></head><body><main class="band"><div class="wrap narrow" style="padding:80px 0"><h1 class="h-page">Jen v plné verzi</h1><p class="lead">Tato stránka (detail auta či zbraně nebo český návod) je součástí plného webu. Náhled obsahuje celou anglickou verzi bez detailů aut a zbraní a české rozcestníky – limit náhledu je 512 souborů.</p><p class="lead" lang="en">This page is part of the full site. The preview holds the whole English site except vehicle and weapon detail pages.</p><p style="display:flex;gap:10px;flex-wrap:wrap;margin-top:24px"><a class="btn btn--hot" href="../index.html">Home</a><a class="btn btn--ghost" href="javascript:history.back()">Zpět / Back</a></p></div></main></body></html>`); }
+for (const l of XL) { writeMissing(ROOT, l, MISS[l]); if (MISS[l].size) console.log(`${l}: ${MISS[l].size} textů zatím bez překladu (tmp_build/i18n-missing-${l}.json), zobrazí se anglicky`); }
 console.log(`OK ${PREVIEW ? 'preview' : 'dist'}: ${PAGES.length} stránek, ${GUIDES.length} návodů, ${DBCOUNT} položek databáze, ${VIDEOS.length} videí`);
