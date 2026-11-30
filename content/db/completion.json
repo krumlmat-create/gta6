@@ -1,0 +1,51 @@
+{
+  "updated": "2026-11-29",
+  "sources": [
+    { "title": "PowerPyx – GTA 6 100% Completion Checklist", "url": "https://www.powerpyx.com/gta-6-100-completion-checklist/" },
+    { "title": "GTABase – GTA 6 100% completion guide (category weights)", "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist" }
+  ],
+  "weightsNote": { "en": "Weights come from one guide (GTABase); the requirements and counts match in two sources. Treat the total as an estimate and check Progress in the game.", "cs": "Váhy pochází z jednoho návodu (GTABase); požadavky a počty se shodují ve dvou zdrojích. Celkové číslo ber jako odhad a ověř si ho v menu Progress ve hře." },
+  "sections": [
+    { "id": "story", "name": { "en": "Story & tasks", "cs": "Příběh a úkoly" }, "items": [
+      { "id": "story", "game": "Story Completion", "name": { "en": "Finish the story", "cs": "Dohraj příběh" }, "kind": "check", "w": 50, "link": { "page": "missions" } },
+      { "id": "tasks", "game": "Optional Tasks Completed", "name": { "en": "Optional tasks", "cs": "Volitelné úkoly" }, "need": 100, "w": 6 },
+      { "id": "gangops", "game": "Gang Operations Cleared", "name": { "en": "Gang operations", "cs": "Operace gangů" }, "need": 39, "total": 39, "w": 3, "map": ["gangops"], "link": { "map": "gangops" } },
+      { "id": "banks", "game": "Bank Jobs Fully Completed", "name": { "en": "Bank jobs", "cs": "Bankovní loupeže" }, "need": 22, "total": 22, "w": 2, "map": ["banks"], "link": { "map": "banks" } },
+      { "id": "payday", "game": "Payday Loan Jobs Fully Completed", "name": { "en": "Payday loan jobs", "cs": "Loupeže v půjčkách do výplaty" }, "need": 7, "total": 7, "w": 2, "map": ["payday"], "link": { "map": "payday" } },
+      { "id": "smash", "game": "Smash 'N' Grabs Fully Completed", "name": { "en": "Smash 'N' Grabs (pawn shops & jewelers)", "cs": "Smash 'N' Grabs (zastavárny a klenotnictví)" }, "need": 34, "total": 35, "w": 2, "map": ["pawn"], "link": { "map": "pawn" } },
+      { "id": "stickups", "game": "Stick Ups Fully Completed", "name": { "en": "Stick-ups", "cs": "Přepadení obchodů (Stick Ups)" }, "need": 50, "total": 91, "w": 2 },
+      { "id": "narcotics", "game": "Narcotics Fenced", "name": { "en": "Fence $100,000 of narcotics", "cs": "Prodej překupníkům drogy za 100 000 $" }, "kind": "check", "w": 2, "link": { "map": "fences" } },
+      { "id": "jewelry", "game": "Jewelry Fenced", "name": { "en": "Fence $100,000 of jewelry", "cs": "Prodej překupníkům šperky za 100 000 $" }, "kind": "check", "w": 2, "link": { "map": "fences" } },
+      { "id": "bills", "game": "Marked Bills Fenced", "name": { "en": "Fence $250,000 of marked bills", "cs": "Prodej překupníkům značené bankovky za 250 000 $" }, "kind": "check", "w": 2, "link": { "map": "fences" } },
+      { "id": "vaults", "game": "Vaults Hit", "name": { "en": "Vaults hit", "cs": "Vykradené trezory" }, "need": 8, "total": 8, "w": 2, "link": { "map": "banks" } },
+      { "id": "vehfence", "game": "Vehicles Fenced", "name": { "en": "Fence $200,000 of vehicles", "cs": "Prodej překupníkům auta za 200 000 $" }, "kind": "check", "w": 2 }
+    ] },
+    { "id": "explore", "name": { "en": "Exploration & activities", "cs": "Průzkum a aktivity" }, "items": [
+      { "id": "kenton", "game": "Kenton Sets Completed", "name": { "en": "Kenton sets", "cs": "Sady Kenton" }, "need": 5, "total": 7, "w": 1 },
+      { "id": "cardsets", "game": "Collectible Card Sets Found", "name": { "en": "Collectible card sets", "cs": "Sady sběratelských karet" }, "need": 15, "total": 18, "w": 1, "link": { "map": "cards" } },
+      { "id": "waink", "game": "WAiNK Locations Scanned", "name": { "en": "WAiNK locations", "cs": "Místa WAiNK" }, "need": 100, "total": 108, "w": 1, "map": ["waink"], "link": { "map": "waink" } },
+      { "id": "underwater", "game": "Underwater Discoveries Found", "name": { "en": "Underwater discoveries", "cs": "Podmořské objevy" }, "need": 33, "total": 33, "w": 1, "map": ["underwater"], "link": { "map": "underwater" } },
+      { "id": "magazines", "game": "Magazines, Books & Comics Found", "name": { "en": "Magazines, books & comics", "cs": "Časopisy, knihy a komiksy" }, "need": 30, "total": 34, "w": 1, "map": ["magazines"], "link": { "map": "magazines" } },
+      { "id": "meditation", "game": "Meditation Spots Completed", "name": { "en": "Meditations", "cs": "Meditace" }, "need": 15, "total": 18, "w": 1, "link": { "map": "meditation" } },
+      { "id": "flamingos", "game": "Cocaine Flamingos Destroyed", "name": { "en": "Cocaine Flamingos", "cs": "Kokainoví plameňáci" }, "need": 100, "total": 125, "w": 1, "map": ["flamingos"], "link": { "map": "flamingos" } },
+      { "id": "playlists", "game": "Unique Playlists Completed", "name": { "en": "Unique playlists", "cs": "Unikátní playlisty" }, "need": 2, "total": 2, "w": 1 },
+      { "id": "styles", "game": "Discovered Styles", "name": { "en": "Discovered styles", "cs": "Objevené styly" }, "need": 70, "total": 79, "w": 1 },
+      { "id": "races", "game": "Unique Races Won", "name": { "en": "Unique races won", "cs": "Vyhrané unikátní závody" }, "need": 30, "total": 40, "w": 1, "link": { "map": "races" } },
+      { "id": "racechal", "game": "Race Challenge Gold Medals", "name": { "en": "Race challenge gold medals", "cs": "Zlaté medaile v závodních výzvách" }, "need": 10, "total": 13, "w": 1, "link": { "guide": "race-challenge-trials-13-gold-medals-gta-6" } },
+      { "id": "ranges", "game": "Shooting Range Gold Medals", "name": { "en": "Shooting range gold medals", "cs": "Zlaté medaile na střelnicích" }, "need": 42, "total": 42, "w": 1, "link": { "guide": "shooting-ranges-griffin-rodgers-42-gold-medals-gta-6" } },
+      { "id": "videogames", "game": "Video Games Played", "name": { "en": "Video games played", "cs": "Zahrané videohry" }, "need": 4, "total": 4, "w": 1 },
+      { "id": "pool", "game": "Pool Opponents Defeated", "name": { "en": "Pool opponents beaten", "cs": "Poražení soupeři v kulečníku" }, "need": 5, "total": 7, "w": 1, "map": ["pool"], "link": { "map": "pool" } },
+      { "id": "minigolf", "game": "Mini Golf Locations Played", "name": { "en": "Mini golf courses played", "cs": "Odehrané minigolfy" }, "need": 2, "total": 3, "w": 1, "link": { "map": "golf" } },
+      { "id": "hoops", "game": "Basketball Hoops", "name": { "en": "Basketball hoops", "cs": "Basketbalové koše" }, "need": 90, "total": 100, "w": 1, "link": { "guide": "basketball-in-gta-6-hoops-focus" } },
+      { "id": "drones", "game": "Drone Time Trials Completed", "name": { "en": "Drone time trials", "cs": "Časovky s dronem" }, "need": 42, "total": 42, "w": 1 },
+      { "id": "stunts", "game": "Stunts Completed", "name": { "en": "Stunts (jumps, bridges, knife flights, BASE)", "cs": "Kaskadérské kousky (skoky, mosty, průlety, base jumpy)" }, "need": 300, "total": 397, "w": 1, "map": ["stuntjumps", "bridges", "knifeflights", "basejumps"], "link": { "map": "stuntjumps" } },
+      { "id": "challenges", "game": "Challenges Completed", "name": { "en": "Challenges", "cs": "Výzvy" }, "need": 70, "total": 80, "w": 1 },
+      { "id": "bret", "game": "Bret's Target Decks", "name": { "en": "Bret's Target Decks", "cs": "Bret's Target Decks (lovecké výzvy)" }, "need": 15, "total": 15, "w": 1, "link": { "guide": "brets-target-decks-all-15-hunts-gta-6" } }
+    ] },
+    { "id": "discovery", "name": { "en": "Discovery", "cs": "Objevy" }, "items": [
+      { "id": "vehscan", "game": "Base Model Vehicles Scanned", "name": { "en": "Base model vehicles scanned", "cs": "Naskenovaná základní vozidla" }, "need": 200, "total": 277, "w": 1, "link": { "page": "vehicles" } },
+      { "id": "weapons", "game": "Standard Issue Weapons Found", "name": { "en": "Standard-issue weapons found", "cs": "Nalezené standardní zbraně" }, "need": 50, "total": 66, "w": 1, "link": { "page": "weapons" } },
+      { "id": "animals", "game": "Animals Studied", "name": { "en": "Animals studied", "cs": "Prozkoumaná zvířata" }, "need": 100, "total": 255, "w": 1, "link": { "page": "wildlife" } }
+    ] }
+  ]
+}

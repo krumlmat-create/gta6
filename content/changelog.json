@@ -1,6 +1,21 @@
 [
   {
     "date": "2026-11-29",
+    "en": "The interactive map now runs on the official map of Leonida: zoom down to single streets and buildings, click a county or district to fly in and outline it, and see 1,382 named places (shops, hotels, landmarks) as you zoom in, with their real-life inspiration where the community has found it. Markers group into counts when zoomed out, and labels move out of the way of markers.",
+    "cs": "Interaktivní mapa teď běží na oficiální mapě Leonidy: přiblížíš si ji až na jednotlivé ulice a budovy, kliknutím na kraj nebo čtvrť na ni přeletíš a uvidíš její obrys a při přiblížení se ukáže 1 382 pojmenovaných míst (obchody, hotely, památky), u části i jejich skutečná předloha podle komunity. Při oddálení se značky slučují do čísel a popisky uhýbají značkám."
+  },
+  {
+    "date": "2026-11-29",
+    "en": "Interactive map upgrade: 1,204 locations in 33 layers (new: Under the Bridges, AHOL street art, Peewees billboards, book swaps), your own pins and notes, favourites, separate profiles for each playthrough, quick sets, filters for verified and missable spots, links to a single location, full screen, and a backup file or transfer code to move progress between devices. Cheats now list all 61 codes with unlock challenges, a PS5/Xbox switch, copy and practice buttons and a checklist. New interactive 100% checklist with weights and an estimate of your completion.",
+    "cs": "Velká aktualizace interaktivní mapy: 1 204 míst ve 33 vrstvách (nově průlety pod mosty, street art AHOL, billboardy Peewees a výměny knih), vlastní značky a poznámky, oblíbené, samostatné profily pro každé hraní, rychlé sady, filtry ověřených a propásnutelných míst, odkaz na konkrétní místo, celá obrazovka a záloha do souboru nebo kód pro přenos postupu mezi zařízeními. Cheaty teď obsahují všech 61 kódů s výzvami k odemčení, přepínač PS5/Xbox, kopírování, procvičení a odškrtávání. Nový interaktivní checklist na 100 % s váhami a odhadem dokončení."
+  },
+  {
+    "date": "2026-11-29",
+    "en": "New section: Strip clubs & nightlife – a page for each of the three clubs (where, access, prices, how to get in), the Jack of Hearts missions, The Vault and bars, videos and FAQ. Corrected the nightlife guide to match post-launch sources.",
+    "cs": "Nová sekce Striptýzové kluby a noční život: stránka pro každý ze tří klubů (kde je, přístup, ceny, jak se dostat dovnitř), mise v Jack of Hearts, The Vault a bary, videa a časté otázky. Návod k nočnímu životu opraven podle zdrojů po vydání."
+  },
+  {
+    "date": "2026-11-29",
     "en": "New tools: a money-per-hour ranking of 68 ways to earn, a Which character are you? quiz, a cast and voice actors table, an official trailers page, a wildlife logbook and counters for every collectible type.",
     "cs": "Nové nástroje: žebříček 68 způsobů výdělku podle peněz za hodinu, kvíz Jaká postava jsi?, tabulka herců a hlasů postav, stránka s oficiálními trailery, deník zvířat a počítadla u všech sběratelských předmětů."
   },
