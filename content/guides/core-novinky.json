@@ -330,6 +330,13 @@
      }
     },
     {
+     "type": "tip",
+     "text": {
+      "en": "A newer patch is out: version 1.003.000 from November 30 – see the separate article for its fixes.",
+      "cs": "Vyšel novější patch: verze 1.003.000 z 30. listopadu – jeho opravy najdeš v samostatném článku."
+     }
+    },
+    {
      "type": "table",
      "head": [
       {
@@ -403,6 +410,24 @@
         "en": "First official fixes",
         "cs": "první oficiální opravy"
        }
+      ],
+      [
+       {
+        "en": "1.003.000",
+        "cs": "1.003.000"
+       },
+       {
+        "en": "November 30, 2026",
+        "cs": "30. 11. 2026"
+       },
+       {
+        "en": "About 1.18 GB / about 2.34 GB",
+        "cs": "cca 1,18 GB / cca 2,34 GB"
+       },
+       {
+        "en": "About 117 fixes, see separate article",
+        "cs": "cca 117 oprav, viz samostatný článek"
+       }
       ]
      ]
     },
@@ -466,10 +491,17 @@
     {
      "title": "Red Bull – GTA 6 updates patch notes",
      "url": "https://www.redbull.com/au-en/gta-6-updates-patch-notes"
+    },
+    {
+     "title": "Rockstar Support – GTAVI Title Update 930.087.001 Notes (PS5 / Xbox Series X|S)",
+     "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
     }
    ],
-   "updated": "2026-11-28",
-   "legacyId": "aktualizace-01-002-002"
+   "updated": "2026-12-04",
+   "legacyId": "aktualizace-01-002-002",
+   "related": [
+    "gta-6-update-1-003-000"
+   ]
   },
   {
    "id": "how-not-to-lose-progress-in-gta-6",
@@ -592,8 +624,8 @@
     {
      "type": "p",
      "text": {
-      "en": "Most of the serious bugs from the first few days (crashes, broken phone calls, being unable to shake the cops) were fixed in the November 23 patch. Some players are still reporting smaller issues, though. Rockstar hasn't officially acknowledged them yet.",
-      "cs": "Většina vážných chyb z prvních dní (pády, nefunkční telefonáty, nemožnost setřást policii) byla opravena v patchi z 23. listopadu. Část hráčů ale dál hlásí drobnější problémy. Oficiální potvrzení od Rockstaru k nim zatím není."
+      "en": "Most of the serious bugs from the first two weeks were fixed in the November 23 patch (01.002.002) and the November 30 patch (1.003.000), which targeted blocked story progress, stuck weather, crashes and GPS. Some players are still reporting smaller issues that Rockstar hasn't acknowledged yet.",
+      "cs": "Většina vážných chyb z prvních dvou týdnů byla opravena v patchi z 23. listopadu (01.002.002) a 30. listopadu (1.003.000), který řešil zablokovaný postup příběhem, zaseknuté počasí, pády hry a GPS. Část hráčů ale dál hlásí drobnější problémy, které Rockstar zatím nepotvrdil."
      }
     },
     {
@@ -611,12 +643,12 @@
      "rows": [
       [
        {
-        "en": "Weather gets 'stuck' again on PS5 (reported even after 01.002.002)",
-        "cs": "Počasí se na PS5 opět „zasekne“ (hlášeno i po 01.002.002)"
+        "en": "Weather gets 'stuck' (official fixes in 1.003.000)",
+        "cs": "Počasí se „zasekne“ (oficiálně opraveno v 1.003.000)"
        },
        {
-        "en": "Sleep at a safehouse or load a save – a time change usually gets the weather moving.",
-        "cs": "Přespi v úkrytu nebo nahraj uložení – změna času obvykle počasí rozhýbe."
+        "en": "Update to 1.003.000. If it still happens, sleep at a safehouse or load a save – a time change usually gets the weather moving.",
+        "cs": "Aktualizuj na 1.003.000. Pokud se to stále děje, přespi v úkrytu nebo nahraj uložení – změna času obvykle počasí rozhýbe."
        }
       ],
       [
@@ -688,10 +720,17 @@
     {
      "title": "Beebom – GTA 6 Patch Notes and Updates Tracker",
      "url": "https://beebom.com/gta-6-patch-notes-updates-tracker/"
+    },
+    {
+     "title": "Rockstar Support – GTAVI Title Update 930.087.001 Notes (PS5 / Xbox Series X|S)",
+     "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
     }
    ],
-   "updated": "2026-11-28",
-   "legacyId": "zname-chyby-a-obchvaty"
+   "updated": "2026-12-04",
+   "legacyId": "zname-chyby-a-obchvaty",
+   "related": [
+    "gta-6-update-1-003-000"
+   ]
   },
   {
    "id": "gta-6-online-and-multiplayer-where-things-stand",
@@ -777,8 +816,8 @@
     "cs": "GTA VI na PC: zatím nic oznámeno"
    },
    "summary": {
-    "en": "There's no PC version and no release date. Here's what Take-Two has said, and why you should steer clear of 'PC downloads'.",
-    "cs": "Verze pro počítače neexistuje ani nemá datum. Co k tomu řekl Take-Two a proč se vyhnout „PC stažením“."
+    "en": "There's no official PC version or release date. Here's what Take-Two has said, what its December takedown notices hint at, and why to avoid 'PC downloads'.",
+    "cs": "Oficiální PC verze ani datum zatím nejsou. Co k tomu řekl Take-Two, co naznačují jeho prosincové žádosti o stažení a proč se vyhnout „PC stažením“."
    },
    "tags": [
     "pc",
@@ -792,8 +831,8 @@
     {
      "type": "p",
      "text": {
-      "en": "Rockstar lists only PS5 and Xbox Series X|S as GTA 6 platforms. As of November 28, 2026, a PC version hasn't been announced and has no date.",
-      "cs": "Rockstar uvádí jako platformy GTA VI pouze PS5 a Xbox Series X|S. PC verze nebyla ke 28. listopadu 2026 oznámena a nemá žádné datum."
+      "en": "Rockstar lists only PS5 and Xbox Series X|S as GTA 6 platforms. As of December 4, 2026, a PC version hasn't been officially announced and has no date.",
+      "cs": "Rockstar uvádí jako platformy GTA VI pouze PS5 a Xbox Series X|S. PC verze nebyla ke 4. prosinci 2026 oficiálně oznámena a nemá žádné datum."
      }
     },
     {
@@ -801,6 +840,13 @@
      "text": {
       "en": "Take-Two CEO Strauss Zelnick has said repeatedly that PC is increasingly important to the company and that most of its big games eventually come to all platforms. He hasn't announced anything specific about a GTA 6 PC version, though. Previous games (GTA V, Red Dead Redemption 2) got their PC versions roughly a year or more later – but that's just historical precedent, not a promise.",
       "cs": "Šéf Take-Two Strauss Zelnick opakovaně řekl, že PC je pro firmu stále důležitější a že většina jejich velkých her se časem dostane na všechny platformy. Konkrétně o PC verzi GTA VI ale nic neoznámil. U předchozích her (GTA V, Red Dead Redemption 2) vycházela PC verze s odstupem zhruba jednoho roku a víc – jde však jen o historické srovnání, ne o slib."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "On December 1, 2026, Take-Two filed copyright takedown notices on GitHub against projects that were trying to port leaked console builds to PC. The notices say the builds were spread 'prior to Take-Two's commercial release', which PC Gamer and Notebookcheck read as a hint that an official PC version is planned. It's an inference from legal wording, not an announcement – and Notebookcheck points out the phrase is common boilerplate.",
+      "cs": "Take-Two 1. prosince 2026 podal na GitHubu žádosti o stažení projektů, které se snažily převést uniklé konzolové verze na PC. V textu stojí, že se verze šířily „před komerčním vydáním Take-Two“, což PC Gamer a Notebookcheck vykládají jako náznak, že oficiální PC verze se chystá. Jde ale jen o výklad právní formulace, ne o oznámení – a Notebookcheck upozorňuje, že jde o běžnou šablonovou frázi."
      }
     },
     {
@@ -823,9 +869,17 @@
     {
      "title": "Rockstar Newswire – Grand Theft Auto VI Now Available",
      "url": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available"
+    },
+    {
+     "title": "PC Gamer – Take-Two takedowns mention its own 'commercial release' of GTA 6 on PC",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/"
+    },
+    {
+     "title": "Notebookcheck – Take-Two's own takedown notices all but confirm GTA VI is coming to PC",
+     "url": "https://www.notebookcheck.net/Take-Two-s-own-takedown-notices-all-but-confirm-GTA-VI-is-coming-to-PC.1467195.0.html"
     }
    ],
-   "updated": "2026-11-28",
+   "updated": "2026-12-04",
    "legacyId": "pc-verze-stav"
   },
   {

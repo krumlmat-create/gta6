@@ -2312,6 +2312,13 @@
       "en": "Stay out of sight: workers who spot you report you for trespassing.",
       "cs": "Zůstaň skrytý: zaměstnanci, kteří tě spatří, tě nahlásí za neoprávněný vstup."
      }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Before update 1.003.000 this mission could show up twice and refuse to complete. Update the game and restart it – Rockstar's patch notes say a reboot clears the duplicate.",
+      "cs": "Před aktualizací 1.003.000 se mise mohla zobrazit dvakrát a nešla dokončit. Aktualizuj hru a restartuj ji – podle poznámek k patchi Rockstaru restart duplicitní misi odstraní."
+     }
     }
    ],
    "related": [
@@ -2327,9 +2334,13 @@
     {
      "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
      "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "Rockstar Support – GTAVI Title Update 930.087.001 Notes (PS5 / Xbox Series X|S)",
+     "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
     }
    ],
-   "updated": "2026-11-28"
+   "updated": "2026-12-04"
   },
   {
    "id": "mission-vcia-takedown",

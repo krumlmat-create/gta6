@@ -1,0 +1,236 @@
+{
+ "updated": "2026-12-04",
+ "articles": [
+  {
+   "id": "gta-6-update-1-003-000",
+   "slug": {
+    "en": "gta-6-update-1-003-000",
+    "cs": "aktualizace-1-003-000-co-opravuje"
+   },
+   "chapter": "novinky",
+   "kind": "news",
+   "title": {
+    "en": "GTA 6 update 1.003.000: what the November 30 patch fixes",
+    "cs": "Aktualizace GTA 6 1.003.000: co opravuje patch z 30. listopadu"
+   },
+   "summary": {
+    "en": "The second post-launch patch adds no new content but fixes around 117 issues: stuck story progress, weather, crashes, GPS and the Xbox frame rate after resuming.",
+    "cs": "Druhý patch po vydání nepřidává obsah, ale opravuje zhruba 117 chyb: zaseknutý postup příběhem, počasí, pády hry, GPS a snímkovou frekvenci na Xboxu po obnovení hry."
+   },
+   "tags": [
+    "patch",
+    "aktualizace",
+    "opravy",
+    "1.003.000"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Rockstar released GTA 6 version 1.003.000 (listed on Rockstar Support as title update 930.087.001) on November 30, 2026 for PS5 and Xbox Series X|S. It doesn't add any content – it's a large bug-fix patch with roughly 117 changes, focused on things that blocked story progress.",
+      "cs": "Rockstar vydal 30. listopadu 2026 verzi GTA 6 1.003.000 (na Rockstar Support vedenou jako title update 930.087.001) pro PS5 a Xbox Series X|S. Nepřidává žádný obsah – je to velký opravný patch se zhruba 117 změnami a hlavně řeší chyby, které blokovaly postup příběhem."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Version",
+       "cs": "Verze"
+      },
+      {
+       "en": "Date",
+       "cs": "Datum"
+      },
+      {
+       "en": "Size PS5 / Xbox",
+       "cs": "Velikost PS5 / Xbox"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "1.003.000",
+        "cs": "1.003.000"
+       },
+       {
+        "en": "November 30, 2026",
+        "cs": "30. 11. 2026"
+       },
+       {
+        "en": "About 1.18 GB / about 2.34 GB",
+        "cs": "cca 1,18 GB / cca 2,34 GB"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Story and missions",
+      "cs": "Příběh a mise"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "A general fix for progress getting blocked in every chapter, including optional missions that got stuck and story missions that never became available",
+       "cs": "obecná oprava zablokovaného postupu ve všech kapitolách, včetně zaseknutých vedlejších misí a příběhových misí, které se vůbec nezpřístupnily"
+      },
+      {
+       "en": "Fully Catered could appear twice and block completion – after the patch, restart the game to clear it",
+       "cs": "mise Fully Catered se mohla objevit dvakrát a nešla dokončit – po patchi pomůže restart hry"
+      },
+      {
+       "en": "Chapter 3: you couldn't switch characters after Missing Tourists",
+       "cs": "kapitola 3: po misi Missing Tourists nešlo přepnout postavu"
+      },
+      {
+       "en": "The It's a Date! map blip could disappear",
+       "cs": "ikona mise It's a Date! mohla zmizet z mapy"
+      },
+      {
+       "en": "Jason could lose Lucia's clothes bag",
+       "cs": "Jason mohl ztratit Luciinu tašku s oblečením"
+      },
+      {
+       "en": "Time of day not moving forward in Chapter 2",
+       "cs": "v kapitole 2 se neposouvala denní doba"
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Weather, stability and technical fixes",
+      "cs": "Počasí, stabilita a technické opravy"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Several fixes for weather that stopped changing or flipped too quickly",
+       "cs": "několik oprav počasí, které se přestalo měnit nebo se střídalo příliš rychle"
+      },
+      {
+       "en": "A significant number of crash fixes, plus black-screen stalls",
+       "cs": "velké množství oprav pádů hry a zaseknutí na černé obrazovce"
+      },
+      {
+       "en": "Wrong frame rate on Xbox Series X|S after resuming the game from suspend",
+       "cs": "špatná snímková frekvence na Xbox Series X|S po obnovení hry z uspání"
+      },
+      {
+       "en": "A false 'unable to autosave' warning",
+       "cs": "falešné upozornění, že se hru nepodařilo automaticky uložit"
+      },
+      {
+       "en": "Missing or out-of-sync audio",
+       "cs": "chybějící nebo nesynchronizovaný zvuk"
+      },
+      {
+       "en": "Getting stuck in first-person view after using the phone",
+       "cs": "zaseknutí v pohledu z první osoby po použití telefonu"
+      },
+      {
+       "en": "GPS announcing turns too early, picking the wrong destination or not drawing the mini-map route",
+       "cs": "GPS hlásila odbočky příliš brzy, vybírala špatný cíl nebo nekreslila trasu na minimapě"
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Gameplay and other fixes",
+      "cs": "Hratelnost a další opravy"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "BuckMe interest payments that weren't being paid out",
+       "cs": "nevyplácené úroky v BuckMe"
+      },
+      {
+       "en": "Some Ultimate Edition store content not showing up",
+       "cs": "část obsahu z Ultimate Edition se nezobrazovala v obchodě"
+      },
+      {
+       "en": "Unrealistic crash damage when the 'reduced vehicle damage' option was on",
+       "cs": "nerealistické poškození při nehodách se zapnutou volbou snížení poškození vozidel"
+      },
+      {
+       "en": "Long-range shots that did no damage, and Wanted level bugs",
+       "cs": "střely na velkou vzdálenost, které nezpůsobily zranění, a chyby s hledaností (Wanted level)"
+      },
+      {
+       "en": "Getting stuck in stores, garages or elevators, and being thrown out of the car inside Pay 'n' Spray",
+       "cs": "zaseknutí v obchodech, garážích nebo výtazích a vyhození z auta uvnitř Pay 'n' Spray"
+      },
+      {
+       "en": "Activity fixes for the shooting range, pool, mini golf, fishing, scuba oxygen and Stunt Jump rewards",
+       "cs": "opravy aktivit: střelnice, kulečník, minigolf, rybaření, kyslík při potápění a odměny za Stunt Jumpy"
+      },
+      {
+       "en": "A phone photo gallery that wrongly reported being full",
+       "cs": "galerie fotek v telefonu, která chybně hlásila, že je plná"
+      },
+      {
+       "en": "Graphics: shadows, pop-in of distant objects, grass, water, reflections and anti-aliasing",
+       "cs": "grafika: stíny, doskakování vzdálených objektů, tráva, voda, odrazy a vyhlazování hran"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "If a mission or phone call was stuck before the update, install 1.003.000, fully close the game and load your latest save – most blocked progress should unstick on reload.",
+      "cs": "Pokud ti před aktualizací zamrzla mise nebo telefonát, nainstaluj 1.003.000, hru úplně zavři a nahraj poslední uložení – většina zablokovaného postupu se po načtení rozběhne."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Some outlets report small changes that aren't in the official notes (for example store robberies without a cooldown and a wider photo mode zoom). These haven't been confirmed by Rockstar.",
+      "cs": "Některé weby hlásí drobné změny, které v oficiálních poznámkách nejsou (např. přepadení obchodu bez prodlevy nebo širší zoom ve fotorežimu). Rockstar je nepotvrdil."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-update-01-002-002",
+    "gta-6-known-bugs-and-workarounds",
+    "mission-fully-catered"
+   ],
+   "sources": [
+    {
+     "title": "Rockstar Support – GTAVI Title Update 930.087.001 Notes (PS5 / Xbox Series X|S)",
+     "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+    },
+    {
+     "title": "Push Square – GTA 6 Patch Notes: All Updates & Fixes",
+     "url": "https://www.pushsquare.com/guides/gta-6-patch-notes"
+    },
+    {
+     "title": "GameRant – GTA 6 update made changes not mentioned in the patch notes",
+     "url": "https://gamerant.com/gta-6-update-1-003-patch-notes/"
+    },
+    {
+     "title": "Forbes – GTA 6 update 1.003.000 patch notes: 117 fixes",
+     "url": "https://www.forbes.com/sites/brianmazique/2026/12/01/rockstars-new-gta-6-update-doesnt-add-anything-it-tries-to-unstick-the-story-the-weather-and-the-crashes/"
+    },
+    {
+     "title": "OpenCritic / Respec – Grand Theft Auto VI version 1.003.000 is now available",
+     "url": "https://opencritic.com/news/40570/grand-theft-auto-vi-version-1-003-000-is-now-available-with-story-fixes-xbox-frame-rate-on-resume-and-more"
+    }
+   ],
+   "updated": "2026-12-04"
+  }
+ ]
+}
