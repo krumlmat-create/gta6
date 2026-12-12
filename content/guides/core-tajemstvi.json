@@ -1922,8 +1922,8 @@
     {
      "type": "p",
      "text": {
-      "en": "There's no cheat to lower your wanted level. Many codes (e.g., Parachute, No Fall Damage, most vehicles) haven't been published yet – the unlock requirement is known, but the sequence is still being tracked down.",
-      "cs": "Cheat na snížení hledanosti ve hře není. Řada kódů (např. Parachute, No Fall Damage, většina vozidel) zatím nebyla zveřejněna – podmínka odemčení je známá, ale sekvence se teprve dohledává."
+      "en": "There's no cheat to lower your wanted level, and none makes you invincible. Since launch, players have found the codes for all 61 cheats; our cheats database lists every one with its unlock challenge, a PS5/Xbox switch, a copy button and a checklist of what you have unlocked.",
+      "cs": "Cheat na snížení hledanosti ve hře není a žádný vás neudělá nesmrtelnými. Od vydání hráči našli kódy ke všem 61 cheatům; v naší databázi cheatů je najdete všechny i s výzvou k odemčení, přepínačem PS5/Xbox, tlačítkem pro kopírování a seznamem, co už máte odemčené."
      }
     }
    ],
@@ -1939,9 +1939,13 @@
     {
      "title": "KeenGamer – Trophy guide",
      "url": "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/"
+    },
+    {
+     "title": "GamesRadar+ – All GTA 6 cheats",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
     }
    ],
-   "updated": "2026-11-28",
+   "updated": "2026-11-29",
    "legacyId": "cheaty"
   },
   {

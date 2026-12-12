@@ -15,21 +15,38 @@ python3 tools/dedupe.py              # sloučí duplicitní návody (mapa duplic
 ```
 
 ## Struktura
-- **`src/config.mjs`** – doména, datum vydání, Stripe odkazy, e-mail.
+- **`src/config.mjs`** – doména, datum vydání, Stripe odkazy, e-mail, Instagram webu (`social.instagram`; dokud je `null`, odkaz se nezobrazí).
 - **`src/i18n.mjs`** – jazyky, URL segmenty, kapitoly a všechny texty rozhraní.
   - Nový jazyk znamená doplnit `T`, `CH`, `SEG` a pole `<jazyk>` v obsahu.
 - **`src/build.mjs`** – generátor všech stránek:
   - návody, kapitoly, mise, vozidla, zbraně, postavy, gangy, mapa, zvířata, trofeje, sběratelské, cheaty, rádia, časová osa, hra, FAQ, slovníček;
-  - nástroje: porovnání, můj postup, kvíz, Jaká postava jsi?, peníze za hodinu;
+  - nástroje: porovnání, můj postup, checklist na 100 % (`/100-percent-checklist/`), kvíz, Jaká postava jsi?, peníze za hodinu;
+  - interaktivní mapa (`/map/`, `/cs/mapa/`) a stránka každé vrstvy s odškrtávacím seznamem;
+  - cheaty: všech 61 kódů s výzvami, přepínač PS5/Xbox, kopírování, procvičení, odškrtávání;
   - herci a hlasy, trailery, co je nového, videa, tvůrci, podpora;
+  - sekce Striptýzové kluby a noční život (`/strip-clubs/`, `/cs/striptyzove-kluby/`): rozcestník a stránka každého klubu;
   - vyhledávací index, PWA, sitemap.
+- **`src/clubs.mjs`** – data sekce Striptýzové kluby: kluby, mise, noční život, videa, FAQ a zdroje. Jen obsah o hře, žádní skuteční lidé ani screenshoty z cizích webů. Návod `gta-6-strip-clubs-locations-access` nemá vlastní stránku, vede na tuto sekci.
 - **`src/persona.mjs`** – otázky kvízu Jaká postava jsi? Jen z předstartovních oficiálních popisů, bez spoilerů.
-- **`src/art.mjs`** – vlastní SVG grafika: hero Vice City, motivy kapitol, schematická mapa. Žádné assety Rockstaru.
+- **`src/mapdata.mjs`** – data mapy: oblasti, vrstvy, rychlé sady a načítání `content/map/*.tsv`. Položky dostanou polohu v metrech hry na oficiální mapě:
+  - když popis jmenuje známé místo z `content/map/landmarks.json`, položka stojí u něj (`near`);
+  - jinak leží na spirále kolem středu oblasti a mapa ji označí „Přibližná poloha“ (příznak 8).
+- **Podklad mapy** – oficiální mapa Leonidy od Rockstar Games (majitel webu ji schválil jen pro mapu; jinak žádné assety Rockstaru):
+  - dlaždice `static/tiles/{z}/{x}/{y}.webp` (úrovně 0–6, nejvíc 2 px na metr) a `static/tiles/manifest.json` (které dlaždice existují; prázdné moře se nestahuje). Vyrábí je `python3 -I tools/tiles.py <gtadb.org/maps/tiles/6/day> static/tiles`;
+  - `content/map/landmarks.json` (1 382 pojmenovaných míst, u 381 skutečná předloha) a `content/map/areas_geo.json` (středy, ohraničení a obrysy oblastí) vyrábí `python3 -I tools/mapgeo.py <landmarks.json z gtadb.org> <areas.json> content/map`;
+  - zdroj dlaždic a poloh míst je repozitář gtadb.org (data CC BY 4.0). Uvedení autorů je v rohu mapy a nesmí zmizet.
+  - Leaflet 1.9.4 (BSD-2) a Leaflet.markercluster 1.5.3 (MIT) se kopírují z `node_modules` do `/assets/vendor/`.
+  - Id položky je `<vrstva>-<hash>` a nesmí se měnit (navázané nalezené, oblíbené a poznámky uživatelů). Build hlídá duplicity a neznámé oblasti.
+- **`src/art.mjs`** – vlastní SVG grafika: hero Vice City, motivy kapitol, schematická mapa, neonová tabule klubů. Žádné assety Rockstaru.
 - **`src/assets/`**
   - `site.css` – design systém, tmavý a světlý motiv.
-  - `site.js` – hledání, chat, spoilery podle postupu, trackery, porovnání, kvízy, mapa.
+  - `site.js` – hledání, chat, spoilery podle postupu, trackery, porovnání, kvízy.
+  - `map.js` – interaktivní mapa (Leaflet): oficiální podklad, shluky, klikací kraje a čtvrti s přiblížením a obrysem, názvy míst při přiblížení (bez překryvů), popisky uhýbající značkám, vrstvy, rychlé sady, filtry, profily hraní, oblíbené, poznámky, vlastní značky, záloha (soubor i kód), odkaz `#i=<id>`, celá obrazovka, zkratky.
+  - `cheats.js` – přepínač PS5/Xbox, kopírování a procvičení kódu; `hundred.js` – vážený odhad 100 % a doplnění z mapy.
 - **`content/guides/*.json`** – návody `{ "articles": [...] }`, schéma v `content/guides/SCHEMA.md`.
 - **`content/db/*.json`** – databáze, schéma v `content/db/SCHEMA.md`:
+  - `cheats.json` – 61 cheatů (kód `U/D/L/R`, kategorie, odemčení); generuje se ověřením ve 3 zdrojích;
+  - `completion.json` – požadavky na 100 % s váhami;
   - `money.json` – peníze za hodinu;
   - `videos.json` a `media-core.json` – videa, tvůrci a komunity.
 - **`content/changelog.json`** – záznamy pro stránku „Co je nového“ (`{date, en, cs}`). Denní úloha sem přidává, co změnila.
@@ -39,6 +56,7 @@ python3 tools/dedupe.py              # sloučí duplicitní návody (mapa duplic
 - **`server-php/chat.php`** – stejný chatbot pro klasický PHP hosting. Kopíruje se do `dist/api/` jen bez Vercelu.
 - **`research/`**
   - `konkurence_v2.md` – srovnání s konkurencí a další kroky.
+  - `gtabase_mapa.md` – rozbor GTABase (mapa, cheaty, 100 %, databáze) a matice pokrytí.
   - `titles_index.tsv` – seznam všech návodů pro kontrolu duplicit.
 
 ## Spoilery
@@ -50,10 +68,17 @@ Položky se `"spoiler": true` se skryjí podle nastaveného postupu příběhem 
 1. Nahrát obsah balíku do GitHub repozitáře.
 2. Vercel → **Add New → Project** → importovat repozitář. Build `npm run build`, výstup `dist` (je v `vercel.json`).
 3. Vercel → Settings → **Environment Variables**: `ANTHROPIC_API_KEY` (klíč z console.anthropic.com). Bez klíče chatbot odpovídá úryvky z webu.
-4. Vercel → Settings → **Domains**: přidat `gta6fanpage.com` a `www.gta6fanpage.com`. Vercel ukáže DNS záznamy.
-5. Webglobe → DNS domény: nastavit záznamy přesně podle Vercelu. Obvykle je to `A` pro `@` a `CNAME` pro `www`.
+4. Vercel → Settings → **Domains**: hlavní adresa je `www.gta6fanpage.com` (Production), `gta6fanpage.com` přesměrovává na www (308). Vercel ukáže DNS záznamy.
+5. Webglobe → doména → DNS záznamy: `A` pro kořen (prázdné jméno) na `216.150.1.1` a `CNAME` pro `www` na hodnotu, kterou ukazuje Vercel (`28a31e304728349f.vercel-dns-017.com.`). AAAA záznamy pro kořen a `www` smazat. Záznamy pošty (mail, imap, pop3, smtp, MX, TXT) nechat.
+6. Doména `gta6stripclub.com`: ve Vercelu → Domains přidat `gta6stripclub.com` i `www.gta6stripclub.com` (bez přesměrování v UI) a ve Webglobe nastavit jejich DNS stejně podle Vercelu. Přesměrování na `/strip-clubs/` (a `/cs/…` na `/cs/striptyzove-kluby/`) zařídí `vercel.json`.
 
 Hesla a klíče nikdy nepatří do kódu. Klíče jdou do Environment Variables na Vercelu.
+
+## Vyhledávače (SEO)
+- Web má v hlavičce canonical, hreflang (en, cs, pl), Open Graph a strukturovaná data (WebSite + vyhledávání, Organization, VideoGame, Article, BreadcrumbList). `sitemap.xml` a `robots.txt` se generují při buildu.
+- **Google Search Console:** služba typu *Doména* `gta6fanpage.com`, ověřená TXT záznamem `google-site-verification=…` ve Webglobe (TXT záznamy, jméno prázdné). Sitemapa: `sitemap.xml`.
+- **Seznam Webmaster** (webmaster.seznam.cz): web `https://www.gta6fanpage.com`, ověření meta značkou – kód patří do `verify.seznam` v `src/config.mjs`. Stejně tak `verify.bing` pro Bing Webmaster Tools.
+- **IndexNow** (Seznam, Bing a další): klíč je v `src/config.mjs` (`indexNow.key`) a web ho vystavuje v `/<klíč>.txt`. Po nasazení nahlásí nové a změněné stránky `node tools/indexnow.mjs URL …` (bez URL pošle celou sitemapu). Když prostředí nepustí POST na api.indexnow.org, `node tools/indexnow.mjs --print URL …` vypíše odkazy na Seznam, které stačí otevřít (GET).
 
 ## Stripe
 Stripe → Payment Links → vytvořit dva odkazy: jednorázový s volitelnou částkou a měsíční. Vložit je do `support` v `src/config.mjs`.

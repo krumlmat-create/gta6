@@ -1,311 +1,1000 @@
 {
- "updated": "2026-11-28",
- "sources": [
-  {
-   "title": "Red Bull - GTA 6 cheat codes",
-   "url": "https://www.redbull.com/us-en/gta-6-cheat-codes"
+  "updated": "2026-11-29",
+  "sources": [
+    {
+      "title": "GTABase – GTA 6 cheats (PS5)",
+      "url": "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes"
+    },
+    {
+      "title": "GamesRadar+ – All GTA 6 cheats (27 Nov 2026)",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+    },
+    {
+      "title": "GTABites – GTA 6 cheats",
+      "url": "https://www.gtabites.com/cheats"
+    },
+    {
+      "title": "Red Bull – GTA 6 cheat codes",
+      "url": "https://www.redbull.com/us-en/gta-6-cheat-codes"
+    },
+    {
+      "title": "Playday – Every cheat code in GTA 6 (unlock requirements)",
+      "url": "https://playday.one/2026/11/18/every-cheat-code-in-gta-6/"
+    }
+  ],
+  "verify": {
+    "en": "Every code below matches in three independent sources (checked 29 Nov 2026).",
+    "cs": "Každý kód níže se shoduje ve třech nezávislých zdrojích (ověřeno 29. 11. 2026)."
   },
-  {
-   "title": "GTABase - GTA 6 cheats (PS5)",
-   "url": "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes"
-  }
- ],
- "howTo": {
-  "en": "Cheats unlock only after you finish the story, and most also need a challenge completed first. Press Up on the D-pad to open the phone, then hold L1 and tap R1 (PS5) or hold LB and tap RB (Xbox), and enter the D-pad sequence. Codes are identical on both consoles. GTA V phone numbers do not work.",
-  "cs": "Cheaty se odemknou až po dohrání příběhu a většina vyžaduje i splnění určité výzvy. Stiskni na D-padu nahoru pro otevření telefonu, pak na PS5 podrž L1 a stiskni R1 (na Xboxu podrž LB a stiskni RB) a zadej sekvenci na D-padu. Kódy jsou na obou konzolích stejné. Telefonní čísla z GTA V nefungují."
- },
- "warning": {
-  "en": "Using any cheat disables saving and trophies/achievements until you quit the session, and cheats are single-player only. Save manually before you enter one. Only the 18 codes confirmed by two sources are listed; the game has more cheats whose codes have not been verified yet.",
-  "cs": "Jakýkoli cheat vypne ukládání i trofeje/achievementy, dokud hru neukončíš, a funguje jen v příběhovém režimu. Před zadáním si ručně ulož. Uvedeno je jen 18 kódů potvrzených dvěma zdroji; hra má další cheaty, jejichž kódy zatím nikdo neověřil."
- },
- "items": [
-  {
-   "id": "250k-cash",
-   "name": "$250,000",
-   "effect": {
-    "en": "Instantly adds $250,000 to your cash. Unlocks once you finish the story.",
-    "cs": "Okamžitě přidá 250 000 $ v hotovosti. Odemkne se po dohrání příběhu."
-   },
-   "ps": "Up, Right, Down, Left, Up, Left, Down, Right",
-   "xbox": "Up, Right, Down, Left, Up, Left, Down, Right",
-   "phone": null,
-   "status": "confirmed",
-   "sources": [
-    "https://www.redbull.com/us-en/gta-6-cheat-codes",
-    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes"
-   ]
+  "howTo": {
+    "en": "Cheats unlock only after you finish the story, and each one then needs its own challenge. Press Up on the D-pad to open the phone, hold the left shoulder button and tap the right one, then enter the D-pad code. Codes are the same on PS5 and Xbox. GTA V phone numbers do not work.",
+    "cs": "Cheaty se odemknou až po dohrání příběhu a každý pak potřebuje vlastní výzvu. Šipkou nahoru na D-padu otevři telefon, podrž levé horní tlačítko, ťukni na pravé a zadej kód na D-padu. Kódy jsou na PS5 i Xboxu stejné. Telefonní čísla z GTA V nefungují."
   },
-  {
-   "id": "unlimited-focus",
-   "name": "Unlimited Focus",
-   "effect": {
-    "en": "Your Focus meter never drains. Unlocks after the story.",
-    "cs": "Ukazatel Focus se nikdy nevyčerpá. Odemkne se po dohrání příběhu."
-   },
-   "ps": "Down, Up, Up, Down, Up, Down, Up, Down, Up, Right",
-   "xbox": "Down, Up, Up, Down, Up, Down, Up, Down, Up, Right",
-   "phone": null,
-   "status": "confirmed",
-   "sources": [
-    "https://www.redbull.com/us-en/gta-6-cheat-codes",
-    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes"
-   ]
+  "warning": {
+    "en": "Any cheat turns off saving and trophies/achievements until you quit the session, and cheats work in story mode only. Save manually before you enter one. Attack Force and Unlimited Focus cancel each other out.",
+    "cs": "Jakýkoli cheat vypne ukládání i trofeje a achievementy, dokud hru neukončíš, a funguje jen v příběhovém režimu. Před zadáním si ručně ulož hru. Attack Force a Unlimited Focus se navzájem ruší."
   },
-  {
-   "id": "attack-force",
-   "name": "Attack Force",
-   "effect": {
-    "en": "Your bullets and melee hits send targets flying. Unlocks after the story.",
-    "cs": "Tvé kulky a údery v boji zblízka odhazují cíle do vzduchu. Odemkne se po dohrání příběhu."
-   },
-   "ps": "Down, Up, Left, Left, Right, Down, Down, Up, Down",
-   "xbox": "Down, Up, Left, Left, Right, Down, Down, Up, Down",
-   "phone": null,
-   "status": "confirmed",
-   "sources": [
-    "https://www.redbull.com/us-en/gta-6-cheat-codes",
-    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes"
-   ]
+  "pattern": {
+    "en": "Every vehicle spawn starts with ← ↑ → ↓ ←, every screen filter with ↓ ↓ ↑ → → ↑ ← ←, and the three ammo cheats with ↓ ↑ → ↓ ← ← ↑. Only the last presses differ, so learn the start once.",
+    "cs": "Každé přivolání vozidla začíná ← ↑ → ↓ ←, každý obrazový filtr ↓ ↓ ↑ → → ↑ ← ← a tři cheaty na munici ↓ ↑ → ↓ ← ← ↑. Liší se jen poslední stisky, takže začátek se stačí naučit jednou."
   },
-  {
-   "id": "cycle-weather",
-   "name": "Cycle Weather",
-   "effect": {
-    "en": "Switches through the weather types with each press. Unlocks after the story.",
-    "cs": "Každým zadáním přepne další typ počasí. Odemkne se po dohrání příběhu."
-   },
-   "ps": "Down, Right, Up, Down, Right, Up, Right",
-   "xbox": "Down, Right, Up, Down, Right, Up, Right",
-   "phone": null,
-   "status": "confirmed",
-   "sources": [
-    "https://www.redbull.com/us-en/gta-6-cheat-codes",
-    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes"
-   ]
-  },
-  {
-   "id": "raise-heat-level",
-   "name": "Raise Heat Level",
-   "effect": {
-    "en": "Raises the heat level across the whole map. Unlock: lose a 3-star wanted level 25 times.",
-    "cs": "Zvýší úroveň pozornosti policie na celé mapě. Odemčení: 25krát setřes 3hvězdičkovou hledanost."
-   },
-   "ps": "Left, Down, Right, Down, Up, Down, Up",
-   "xbox": "Left, Down, Right, Down, Up, Down, Up",
-   "phone": null,
-   "status": "confirmed",
-   "sources": [
-    "https://www.redbull.com/us-en/gta-6-cheat-codes",
-    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes"
-   ]
-  },
-  {
-   "id": "raise-wanted-level",
-   "name": "Raise Wanted Level",
-   "effect": {
-    "en": "Raises your wanted level. Unlock: lose a 3-star wanted level 50 times.",
-    "cs": "Zvýší ti hledanost. Odemčení: 50krát setřes 3hvězdičkovou hledanost."
-   },
-   "ps": "Left, Down, Right, Down, Up, Right, Up",
-   "xbox": "Left, Down, Right, Down, Up, Right, Up",
-   "phone": null,
-   "status": "confirmed",
-   "sources": [
-    "https://www.redbull.com/us-en/gta-6-cheat-codes",
-    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes"
-   ]
-  },
-  {
-   "id": "body-armor",
-   "name": "Body Armor",
-   "effect": {
-    "en": "Gives you body armor. Unlock: complete 100 workouts.",
-    "cs": "Dá ti neprůstřelnou vestu. Odemčení: dokonči 100 tréninků."
-   },
-   "ps": "Down, Up, Left, Up, Up, Up, Up, Up, Down, Down",
-   "xbox": "Down, Up, Left, Up, Up, Up, Up, Up, Down, Down",
-   "phone": null,
-   "status": "confirmed",
-   "sources": [
-    "https://www.redbull.com/us-en/gta-6-cheat-codes",
-    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes"
-   ]
-  },
-  {
-   "id": "max-ammo",
-   "name": "Max Ammo",
-   "effect": {
-    "en": "Refills ammo for all your weapons. Unlock: 25 shooting-range medals, bronze or better.",
-    "cs": "Doplní munici do všech zbraní. Odemčení: 25 medailí na střelnicích, bronzových nebo lepších."
-   },
-   "ps": "Down, Up, Right, Down, Left, Left, Up, Up, Down, Left",
-   "xbox": "Down, Up, Right, Down, Left, Left, Up, Up, Down, Left",
-   "phone": null,
-   "status": "confirmed",
-   "sources": [
-    "https://www.redbull.com/us-en/gta-6-cheat-codes",
-    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes"
-   ]
-  },
-  {
-   "id": "infinite-ammo",
-   "name": "Infinite Ammo",
-   "effect": {
-    "en": "Ammo never runs out. Unlock: 25 shooting-range medals, silver or better.",
-    "cs": "Munice nikdy nedojde. Odemčení: 25 medailí na střelnicích, stříbrných nebo lepších."
-   },
-   "ps": "Down, Up, Right, Down, Left, Left, Up, Down, Down, Down",
-   "xbox": "Down, Up, Right, Down, Left, Left, Up, Down, Down, Down",
-   "phone": null,
-   "status": "confirmed",
-   "sources": [
-    "https://www.redbull.com/us-en/gta-6-cheat-codes",
-    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes"
-   ]
-  },
-  {
-   "id": "no-reload",
-   "name": "No Reload",
-   "effect": {
-    "en": "Infinite ammo and no reloading. Unlock: 25 gold shooting-range medals.",
-    "cs": "Nekonečná munice a žádné přebíjení. Odemčení: 25 zlatých medailí na střelnicích."
-   },
-   "ps": "Down, Up, Right, Down, Left, Left, Up, Down, Down, Up",
-   "xbox": "Down, Up, Right, Down, Left, Left, Up, Down, Down, Up",
-   "phone": null,
-   "status": "confirmed",
-   "sources": [
-    "https://www.redbull.com/us-en/gta-6-cheat-codes",
-    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes"
-   ]
-  },
-  {
-   "id": "exploding-balls",
-   "name": "Exploding Balls",
-   "effect": {
-    "en": "Sports balls explode on impact. Unlock: hit 20 enemies with explosive damage.",
-    "cs": "Sportovní míče po dopadu vybuchují. Odemčení: zasáhni 20 nepřátel výbušninami."
-   },
-   "ps": "Down, Up, Left, Left, Right, Down, Down, Up, Right",
-   "xbox": "Down, Up, Left, Left, Right, Down, Down, Up, Right",
-   "phone": null,
-   "status": "confirmed",
-   "sources": [
-    "https://www.redbull.com/us-en/gta-6-cheat-codes",
-    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes"
-   ]
-  },
-  {
-   "id": "vehicle-force",
-   "name": "Vehicle Force",
-   "effect": {
-    "en": "Vehicle collisions launch people and objects. Unlock: kill 25 enemies with a vehicle.",
-    "cs": "Nárazy vozidla odhazují lidi a předměty. Odemčení: zabij 25 nepřátel autem."
-   },
-   "ps": "Down, Up, Left, Left, Right, Down, Left, Up, Down",
-   "xbox": "Down, Up, Left, Left, Right, Down, Left, Up, Down",
-   "phone": null,
-   "status": "confirmed",
-   "sources": [
-    "https://www.redbull.com/us-en/gta-6-cheat-codes",
-    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes"
-   ]
-  },
-  {
-   "id": "spawn-maibatsu-boomazoom",
-   "name": "Maibatsu Boomazoom",
-   "effect": {
-    "en": "Spawns a Maibatsu Boomazoom. Unlock: complete 5 Shopping challenges.",
-    "cs": "Přivolá vozidlo Maibatsu Boomazoom. Odemčení: dokonči 5 výzev v kategorii Shopping."
-   },
-   "ps": "Left, Up, Right, Down, Left, Left, Up, Left",
-   "xbox": "Left, Up, Right, Down, Left, Left, Up, Left",
-   "phone": null,
-   "status": "confirmed",
-   "sources": [
-    "https://www.redbull.com/us-en/gta-6-cheat-codes",
-    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes"
-   ]
-  },
-  {
-   "id": "spawn-mtl-pumper",
-   "name": "MTL Pumper",
-   "effect": {
-    "en": "Spawns an MTL Pumper fire truck. Unlock: discover it in the Progress menu.",
-    "cs": "Přivolá hasičský vůz MTL Pumper. Odemčení: objev ho v menu Progress."
-   },
-   "ps": "Left, Up, Right, Down, Left, Right, Right, Up",
-   "xbox": "Left, Up, Right, Down, Left, Right, Right, Up",
-   "phone": null,
-   "status": "confirmed",
-   "sources": [
-    "https://www.redbull.com/us-en/gta-6-cheat-codes",
-    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes"
-   ]
-  },
-  {
-   "id": "spawn-hvy-bulldozer",
-   "name": "HVY Bulldozer",
-   "effect": {
-    "en": "Spawns an HVY Bulldozer. Unlock: discover it in the Progress menu.",
-    "cs": "Přivolá buldozer HVY Bulldozer. Odemčení: objev ho v menu Progress."
-   },
-   "ps": "Left, Up, Right, Down, Left, Right, Right, Down",
-   "xbox": "Left, Up, Right, Down, Left, Right, Right, Down",
-   "phone": null,
-   "status": "confirmed",
-   "sources": [
-    "https://www.redbull.com/us-en/gta-6-cheat-codes",
-    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes"
-   ]
-  },
-  {
-   "id": "cataclysm-filter",
-   "name": "Cataclysm",
-   "effect": {
-    "en": "Screen filter: murky, smoky look. Unlock: discover Martha's Vamos in the Progress menu.",
-    "cs": "Obrazový filtr: kalný, zakouřený vzhled. Odemčení: objev Martha's Vamos v menu Progress."
-   },
-   "ps": "Down, Down, Up, Right, Right, Up, Left, Left, Right, Right",
-   "xbox": "Down, Down, Up, Right, Right, Up, Left, Left, Right, Right",
-   "phone": null,
-   "status": "confirmed",
-   "sources": [
-    "https://www.redbull.com/us-en/gta-6-cheat-codes",
-    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes"
-   ]
-  },
-  {
-   "id": "dollhouse-filter",
-   "name": "Dollhouse",
-   "effect": {
-    "en": "Screen filter: vivid colors in a narrow aspect ratio. Unlock: spend 8 hours with your partner.",
-    "cs": "Obrazový filtr: sytě barevný obraz v užším poměru stran. Odemčení: stráv s partnerem 8 hodin."
-   },
-   "ps": "Down, Down, Up, Right, Right, Up, Left, Left, Down, Right",
-   "xbox": "Down, Down, Up, Right, Right, Up, Left, Left, Down, Right",
-   "phone": null,
-   "status": "confirmed",
-   "sources": [
-    "https://www.redbull.com/us-en/gta-6-cheat-codes",
-    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes"
-   ]
-  },
-  {
-   "id": "faded-glory-filter",
-   "name": "Faded Glory",
-   "effect": {
-    "en": "Screen filter: colour CRT-TV look. Unlock: rob 50 stores with your partner.",
-    "cs": "Obrazový filtr: vzhled barevné televize s obrazovkou CRT. Odemčení: vyraboj s partnerem 50 obchodů."
-   },
-   "ps": "Down, Down, Up, Right, Right, Up, Left, Left, Left, Right",
-   "xbox": "Down, Down, Up, Right, Right, Up, Left, Left, Left, Right",
-   "phone": null,
-   "status": "confirmed",
-   "sources": [
-    "https://www.redbull.com/us-en/gta-6-cheat-codes",
-    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes"
-   ]
-  }
- ]
+  "conflicts": [
+    [
+      "attack-force",
+      "unlimited-focus"
+    ]
+  ],
+  "items": [
+    {
+      "id": "250k-cash",
+      "name": "$250,000",
+      "cat": "player",
+      "code": "URDLULDR",
+      "effect": {
+        "en": "Adds $250,000 to your cash.",
+        "cs": "Přidá ti 250 000 $ v hotovosti."
+      },
+      "unlock": {
+        "en": "Finish the story.",
+        "cs": "Dohraj příběh."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "drunk",
+      "name": "Drunk",
+      "cat": "player",
+      "code": "ULRUULRULR",
+      "effect": {
+        "en": "Makes you and your partner drunk.",
+        "cs": "Opije tebe i partnera."
+      },
+      "unlock": {
+        "en": "Spend $2,500 on alcohol.",
+        "cs": "Utrať 2 500 $ za alkohol."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "raise-heat-level",
+      "name": "Raise Heat Level",
+      "cat": "player",
+      "code": "LDRDUDU",
+      "effect": {
+        "en": "Raises your heat level across the whole map.",
+        "cs": "Zvýší úroveň pozornosti policie (heat) na celé mapě."
+      },
+      "unlock": {
+        "en": "Lose a 3-star wanted level 25 times.",
+        "cs": "25krát setřes tříhvězdičkovou hledanost."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "raise-wanted-level",
+      "name": "Raise Wanted Level",
+      "cat": "player",
+      "code": "LDRDURU",
+      "effect": {
+        "en": "Raises your wanted level.",
+        "cs": "Zvýší ti hledanost."
+      },
+      "unlock": {
+        "en": "Lose a 3-star wanted level 50 times.",
+        "cs": "50krát setřes tříhvězdičkovou hledanost."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "unlimited-focus",
+      "name": "Unlimited Focus",
+      "cat": "player",
+      "code": "DUUDUDUDUR",
+      "effect": {
+        "en": "Your Focus meter never drains.",
+        "cs": "Ukazatel Focus se nikdy nevyčerpá."
+      },
+      "unlock": {
+        "en": "Finish the story.",
+        "cs": "Dohraj příběh."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "no-fall-damage",
+      "name": "No Fall Damage",
+      "cat": "player",
+      "code": "DUUUUUUUD",
+      "effect": {
+        "en": "Falls stop hurting you.",
+        "cs": "Pády ti přestanou ubírat zdraví."
+      },
+      "unlock": {
+        "en": "Survive a fall from 40 feet or more 20 times.",
+        "cs": "20krát přežij pád z výšky aspoň 40 stop (asi 12 m)."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "parachute",
+      "name": "Parachute",
+      "cat": "player",
+      "code": "RULURULUR",
+      "effect": {
+        "en": "Puts a parachute in your loadout.",
+        "cs": "Přidá ti do výbavy padák."
+      },
+      "unlock": {
+        "en": "Complete 50 skydives or BASE jumps from 300 feet or higher.",
+        "cs": "Dokonči 50 seskoků padákem nebo base jumpů z výšky aspoň 300 stop (asi 90 m)."
+      },
+      "status": "confirmed",
+      "rel": {
+        "map": "basejumps"
+      }
+    },
+    {
+      "id": "body-armor",
+      "name": "Body Armor",
+      "cat": "player",
+      "code": "DULUUUUUDD",
+      "effect": {
+        "en": "Puts body armor in your loadout.",
+        "cs": "Přidá ti do výbavy neprůstřelnou vestu."
+      },
+      "unlock": {
+        "en": "Complete 100 workouts.",
+        "cs": "Dokonči 100 tréninků."
+      },
+      "status": "confirmed",
+      "rel": {
+        "guide": "gym-and-fitness-in-gta-6-where-to-train"
+      }
+    },
+    {
+      "id": "repair-vehicle",
+      "name": "Repair Vehicle",
+      "cat": "player",
+      "code": "RDDRDRRD",
+      "effect": {
+        "en": "Fully repairs the vehicle you are in.",
+        "cs": "Úplně opraví vozidlo, ve kterém sedíš."
+      },
+      "unlock": {
+        "en": "Win 10 races in first place at Gellhorn Raceway, Thrillbilly Mud Club and Boone Speedway.",
+        "cs": "Vyhraj 10 závodů na prvním místě na Gellhorn Raceway, v Thrillbilly Mud Clubu a na Boone Speedway."
+      },
+      "status": "confirmed",
+      "rel": {
+        "map": "races"
+      }
+    },
+    {
+      "id": "unlimited-nitrous",
+      "name": "Unlimited Nitrous",
+      "cat": "player",
+      "code": "RDDRDRRL",
+      "effect": {
+        "en": "Nitrous and fuel never run out.",
+        "cs": "Nitro ani palivo nikdy nedojdou."
+      },
+      "unlock": {
+        "en": "Complete 50 stunt jumps.",
+        "cs": "Dokonči 50 kaskadérských skoků."
+      },
+      "status": "confirmed",
+      "rel": {
+        "map": "stuntjumps"
+      }
+    },
+    {
+      "id": "max-ammo",
+      "name": "Max Ammo",
+      "cat": "combat",
+      "code": "DURDLLUUDL",
+      "effect": {
+        "en": "Refills ammo for every weapon.",
+        "cs": "Doplní munici do všech zbraní."
+      },
+      "unlock": {
+        "en": "Win 25 bronze medals or better at the shooting ranges.",
+        "cs": "Získej na střelnicích 25 medailí, bronzových nebo lepších."
+      },
+      "status": "confirmed",
+      "rel": {
+        "guide": "shooting-ranges-griffin-rodgers-42-gold-medals-gta-6"
+      }
+    },
+    {
+      "id": "infinite-ammo",
+      "name": "Infinite Ammo",
+      "cat": "combat",
+      "code": "DURDLLUDDD",
+      "effect": {
+        "en": "Ammo never runs out.",
+        "cs": "Munice nikdy nedojde."
+      },
+      "unlock": {
+        "en": "Win 25 silver medals or better at the shooting ranges.",
+        "cs": "Získej na střelnicích 25 medailí, stříbrných nebo lepších."
+      },
+      "status": "confirmed",
+      "rel": {
+        "guide": "shooting-ranges-griffin-rodgers-42-gold-medals-gta-6"
+      }
+    },
+    {
+      "id": "no-reload",
+      "name": "No Reload",
+      "cat": "combat",
+      "code": "DURDLLUDDU",
+      "effect": {
+        "en": "Infinite ammo with no reloading.",
+        "cs": "Nekonečná munice bez přebíjení."
+      },
+      "unlock": {
+        "en": "Win 25 gold medals at the shooting ranges.",
+        "cs": "Získej na střelnicích 25 zlatých medailí."
+      },
+      "status": "confirmed",
+      "rel": {
+        "guide": "shooting-ranges-griffin-rodgers-42-gold-medals-gta-6"
+      }
+    },
+    {
+      "id": "all-explosive-weapons",
+      "name": "All Explosive Weapons",
+      "cat": "combat",
+      "code": "RULURULUL",
+      "effect": {
+        "en": "Adds every explosive weapon with full ammo.",
+        "cs": "Přidá všechny výbušné zbraně s plnou municí."
+      },
+      "unlock": {
+        "en": "Throw 100 grenades.",
+        "cs": "Hoď 100 granátů."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "incendiary-ammo",
+      "name": "Incendiary Ammo",
+      "cat": "combat",
+      "code": "DURDLDURDD",
+      "effect": {
+        "en": "Your bullets set targets on fire.",
+        "cs": "Tvé kulky zapalují cíle."
+      },
+      "unlock": {
+        "en": "Burn 100 enemies with fire damage.",
+        "cs": "Upal ohněm 100 nepřátel."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "exploding-bottles",
+      "name": "Exploding Bottles",
+      "cat": "combat",
+      "code": "DULLRDDUL",
+      "effect": {
+        "en": "Bottles explode when they take damage.",
+        "cs": "Láhve po zásahu vybuchují."
+      },
+      "unlock": {
+        "en": "Throw 100 Molotovs.",
+        "cs": "Hoď 100 molotovů."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "explosive-shotgun",
+      "name": "Explosive Shotgun",
+      "cat": "combat",
+      "code": "DURDLDURDL",
+      "effect": {
+        "en": "Adds a Mason & Keen Shortstraw that fires explosive shells.",
+        "cs": "Přidá brokovnici Mason & Keen Shortstraw s výbušnými náboji."
+      },
+      "unlock": {
+        "en": "Hit 100 enemies with explosive damage.",
+        "cs": "Zasáhni výbušninami 100 nepřátel."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "hauners-h-at",
+      "name": "Hauners H-AT",
+      "cat": "combat",
+      "code": "RULURULUU",
+      "effect": {
+        "en": "Adds the Hauners H-AT to your loadout.",
+        "cs": "Přidá ti do výbavy Hauners H-AT."
+      },
+      "unlock": {
+        "en": "Blow up 100 vehicles.",
+        "cs": "Vyhoď do vzduchu 100 vozidel."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "attack-force",
+      "name": "Attack Force",
+      "cat": "combat",
+      "code": "DULLRDDUD",
+      "effect": {
+        "en": "Bullets and melee hits send targets flying.",
+        "cs": "Kulky a údery odhazují cíle do vzduchu."
+      },
+      "unlock": {
+        "en": "Finish the story.",
+        "cs": "Dohraj příběh."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "exploding-balls",
+      "name": "Exploding Balls",
+      "cat": "combat",
+      "code": "DULLRDDUR",
+      "effect": {
+        "en": "Sports balls explode on impact.",
+        "cs": "Sportovní míče při dopadu vybuchují."
+      },
+      "unlock": {
+        "en": "Hit 20 enemies with explosive damage.",
+        "cs": "Zasáhni výbušninami 20 nepřátel."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "vehicle-force",
+      "name": "Vehicle Force",
+      "cat": "combat",
+      "code": "DULLRDLUD",
+      "effect": {
+        "en": "Vehicle hits launch people and objects.",
+        "cs": "Nárazy vozidla odhazují lidi a předměty."
+      },
+      "unlock": {
+        "en": "Kill 25 enemies with a vehicle; running over civilians counts too.",
+        "cs": "Zabij vozidlem 25 nepřátel; počítá se i přejetí civilistů."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "spawn-interstate-ambulance",
+      "name": "Interstate Ambulance",
+      "cat": "vehicle",
+      "code": "LURDLRRR",
+      "effect": {
+        "en": "Spawns the Interstate Ambulance (ambulance) next to you.",
+        "cs": "Přivolá vedle tebe Interstate Ambulance (sanitka)."
+      },
+      "unlock": {
+        "en": "Discover the Interstate Ambulance so it shows in the Progress menu.",
+        "cs": "Objev Interstate Ambulance, aby se ukázala v menu Progress."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "spawn-airboat-09",
+      "name": "Airboat 09",
+      "cat": "vehicle",
+      "code": "LURDLDUR",
+      "effect": {
+        "en": "Spawns the Airboat 09 (airboat) next to you.",
+        "cs": "Přivolá vedle tebe Airboat 09 (vznášedlo)."
+      },
+      "unlock": {
+        "en": "Complete 5 Survival challenges.",
+        "cs": "Splň 5 výzev z kategorie Survival."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "spawn-bravado-banshee",
+      "name": "Bravado Banshee",
+      "cat": "vehicle",
+      "code": "LURDLRUL",
+      "effect": {
+        "en": "Spawns the Bravado Banshee (sports car) next to you.",
+        "cs": "Přivolá vedle tebe Bravado Banshee (sporťák)."
+      },
+      "unlock": {
+        "en": "Complete all Combat challenges.",
+        "cs": "Splň všechny výzvy z kategorie Combat."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "spawn-tuff-bmx",
+      "name": "Tuff BMX",
+      "cat": "vehicle",
+      "code": "LURDLLUR",
+      "effect": {
+        "en": "Spawns the Tuff BMX (BMX bike) next to you.",
+        "cs": "Přivolá vedle tebe Tuff BMX (kolo BMX)."
+      },
+      "unlock": {
+        "en": "Complete 5 Fitness challenges.",
+        "cs": "Splň 5 výzev z kategorie Fitness."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "spawn-maibatsu-boomazoom",
+      "name": "Maibatsu Boomazoom",
+      "cat": "vehicle",
+      "code": "LURDLLUL",
+      "effect": {
+        "en": "Spawns the Maibatsu Boomazoom (electric shopping scooter) next to you.",
+        "cs": "Přivolá vedle tebe Maibatsu Boomazoom (elektrický nákupní skútr)."
+      },
+      "unlock": {
+        "en": "Complete 5 Shopping challenges.",
+        "cs": "Splň 5 výzev z kategorie Shopping."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "spawn-nagasaki-carbon-rs",
+      "name": "Nagasaki Carbon RS",
+      "cat": "vehicle",
+      "code": "LURDLLUU",
+      "effect": {
+        "en": "Spawns the Nagasaki Carbon RS (motorcycle) next to you.",
+        "cs": "Přivolá vedle tebe Nagasaki Carbon RS (motorka)."
+      },
+      "unlock": {
+        "en": "Complete all Exploration challenges.",
+        "cs": "Splň všechny výzvy z kategorie Exploration."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "spawn-65-vapid-dominator",
+      "name": "'65 Vapid Dominator",
+      "cat": "vehicle",
+      "code": "LURDLRLR",
+      "effect": {
+        "en": "Spawns the '65 Vapid Dominator (muscle car) next to you.",
+        "cs": "Přivolá vedle tebe '65 Vapid Dominator (muscle car)."
+      },
+      "unlock": {
+        "en": "Complete all Fitness challenges.",
+        "cs": "Splň všechny výzvy z kategorie Fitness."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "spawn-progen-emerus",
+      "name": "Progen Emerus",
+      "cat": "vehicle",
+      "code": "LURDLRUR",
+      "effect": {
+        "en": "Spawns the Progen Emerus (supercar) next to you.",
+        "cs": "Přivolá vedle tebe Progen Emerus (superauto)."
+      },
+      "unlock": {
+        "en": "Complete all Vehicle challenges.",
+        "cs": "Splň všechny výzvy z kategorie Vehicle."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "spawn-inflatable-flamingo",
+      "name": "Inflatable Flamingo",
+      "cat": "vehicle",
+      "code": "LURDLDUD",
+      "effect": {
+        "en": "Spawns the Inflatable Flamingo next to you.",
+        "cs": "Přivolá vedle tebe Inflatable Flamingo."
+      },
+      "unlock": {
+        "en": "Destroy 50 Cocaine Flamingos.",
+        "cs": "Znič 50 kokainových plameňáků."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "spawn-mtl-pumper",
+      "name": "MTL Pumper",
+      "cat": "vehicle",
+      "code": "LURDLRRU",
+      "effect": {
+        "en": "Spawns the MTL Pumper (fire truck) next to you.",
+        "cs": "Přivolá vedle tebe MTL Pumper (hasičský vůz)."
+      },
+      "unlock": {
+        "en": "Discover the MTL Pumper so it shows in the Progress menu.",
+        "cs": "Objev MTL Pumper, aby se ukázal v menu Progress."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "spawn-vapid-stanier-g2-taxi",
+      "name": "Vapid Stanier G2 Taxi",
+      "cat": "vehicle",
+      "code": "LURDLRRL",
+      "effect": {
+        "en": "Spawns the Vapid Stanier G2 Taxi (taxi) next to you.",
+        "cs": "Přivolá vedle tebe Vapid Stanier G2 Taxi (taxík)."
+      },
+      "unlock": {
+        "en": "Complete 5 Sports challenges.",
+        "cs": "Splň 5 výzev z kategorie Sports."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "spawn-hauners-p-996-lazer",
+      "name": "Hauners P-996 Lazer",
+      "cat": "vehicle",
+      "code": "LURDLUUD",
+      "effect": {
+        "en": "Spawns the Hauners P-996 Lazer (fighter jet) next to you.",
+        "cs": "Přivolá vedle tebe Hauners P-996 Lazer (stíhačka)."
+      },
+      "unlock": {
+        "en": "Complete every challenge in the game.",
+        "cs": "Splň všechny výzvy ve hře."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "spawn-hvy-bulldozer",
+      "name": "HVY Bulldozer",
+      "cat": "vehicle",
+      "code": "LURDLRRD",
+      "effect": {
+        "en": "Spawns the HVY Bulldozer (bulldozer) next to you.",
+        "cs": "Přivolá vedle tebe HVY Bulldozer (buldozer)."
+      },
+      "unlock": {
+        "en": "Discover the HVY Bulldozer so it shows in the Progress menu.",
+        "cs": "Objev HVY Bulldozer, aby se ukázal v menu Progress."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "spawn-lapwing-mallard",
+      "name": "Lapwing Mallard",
+      "cat": "vehicle",
+      "code": "LURDLUUU",
+      "effect": {
+        "en": "Spawns the Lapwing Mallard (plane) next to you.",
+        "cs": "Přivolá vedle tebe Lapwing Mallard (letadlo)."
+      },
+      "unlock": {
+        "en": "Complete 5 Vehicle challenges.",
+        "cs": "Splň 5 výzev z kategorie Vehicle."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "spawn-brimstone-golfer",
+      "name": "Brimstone Golfer",
+      "cat": "vehicle",
+      "code": "LURDLRUD",
+      "effect": {
+        "en": "Spawns the Brimstone Golfer (golf cart) next to you.",
+        "cs": "Přivolá vedle tebe Brimstone Golfer (golfový vozík)."
+      },
+      "unlock": {
+        "en": "Complete all Sports challenges.",
+        "cs": "Splň všechny výzvy z kategorie Sports."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "spawn-hauners-rhino-tank",
+      "name": "Hauners Rhino Tank",
+      "cat": "vehicle",
+      "code": "LURDLRLU",
+      "effect": {
+        "en": "Spawns the Hauners Rhino Tank next to you.",
+        "cs": "Přivolá vedle tebe Hauners Rhino Tank."
+      },
+      "unlock": {
+        "en": "Complete all Survival challenges.",
+        "cs": "Splň všechny výzvy z kategorie Survival."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "spawn-maibatsu-sanchez",
+      "name": "Maibatsu Sanchez",
+      "cat": "vehicle",
+      "code": "LURDLLRU",
+      "effect": {
+        "en": "Spawns the Maibatsu Sanchez (dirt bike) next to you.",
+        "cs": "Přivolá vedle tebe Maibatsu Sanchez (terénní motorka)."
+      },
+      "unlock": {
+        "en": "Complete 5 Criminal challenges.",
+        "cs": "Splň 5 výzev z kategorie Criminal."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "spawn-nagasaki-sea-sparrow",
+      "name": "Nagasaki Sea Sparrow",
+      "cat": "vehicle",
+      "code": "LURDLUUR",
+      "effect": {
+        "en": "Spawns the Nagasaki Sea Sparrow (helicopter) next to you.",
+        "cs": "Přivolá vedle tebe Nagasaki Sea Sparrow (vrtulník)."
+      },
+      "unlock": {
+        "en": "Complete 5 Exploration challenges.",
+        "cs": "Splň 5 výzev z kategorie Exploration."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "spawn-speeder-700-gt",
+      "name": "Speeder 700 GT",
+      "cat": "vehicle",
+      "code": "LURDLDUU",
+      "effect": {
+        "en": "Spawns the Speeder 700 GT (speedboat) next to you.",
+        "cs": "Přivolá vedle tebe Speeder 700 GT (motorový člun)."
+      },
+      "unlock": {
+        "en": "Complete 5 Combat challenges.",
+        "cs": "Splň 5 výzev z kategorie Combat."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "spawn-truffade-thrax",
+      "name": "Truffade Thrax",
+      "cat": "vehicle",
+      "code": "LURDLRUU",
+      "effect": {
+        "en": "Spawns the Truffade Thrax (supercar) next to you.",
+        "cs": "Přivolá vedle tebe Truffade Thrax (superauto)."
+      },
+      "unlock": {
+        "en": "Complete all Shopping challenges.",
+        "cs": "Splň všechny výzvy z kategorie Shopping."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "spawn-western-zombie-bobber",
+      "name": "Western Zombie Bobber",
+      "cat": "vehicle",
+      "code": "LURDLLUD",
+      "effect": {
+        "en": "Spawns the Western Zombie Bobber (motorcycle) next to you.",
+        "cs": "Přivolá vedle tebe Western Zombie Bobber (motorka)."
+      },
+      "unlock": {
+        "en": "Complete all Criminal challenges.",
+        "cs": "Splň všechny výzvy z kategorie Criminal."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "move-time-forward",
+      "name": "Move Time Forward",
+      "cat": "environment",
+      "code": "DRUDRUU",
+      "effect": {
+        "en": "Moves the time of day forward.",
+        "cs": "Posune denní dobu dopředu."
+      },
+      "unlock": {
+        "en": "Find 10 collectible watches.",
+        "cs": "Najdi 10 sběratelských hodinek."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "pause-time-of-day",
+      "name": "Pause Time of Day",
+      "cat": "environment",
+      "code": "DRUDRUL",
+      "effect": {
+        "en": "Freezes the time of day.",
+        "cs": "Zastaví denní dobu."
+      },
+      "unlock": {
+        "en": "Find 20 collectible watches.",
+        "cs": "Najdi 20 sběratelských hodinek."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "cycle-weather",
+      "name": "Cycle Weather",
+      "cat": "environment",
+      "code": "DRUDRUR",
+      "effect": {
+        "en": "Switches to the next weather type each time.",
+        "cs": "Každým zadáním přepne na další typ počasí."
+      },
+      "unlock": {
+        "en": "Finish the story (one guide says: reveal the whole map instead).",
+        "cs": "Dohraj příběh (jeden návod místo toho uvádí odkrytí celé mapy)."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "golden-hour-filter",
+      "name": "Golden Hour",
+      "cat": "filter",
+      "code": "DDURRULLUU",
+      "effect": {
+        "en": "Screen filter: golden tint in a widescreen frame.",
+        "cs": "Obrazový filtr: zlatavý nádech v širokoúhlém rámu."
+      },
+      "unlock": {
+        "en": "Spend 4 hours holding hands with your partner.",
+        "cs": "Stráv 4 hodiny držením za ruce s partnerem."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "powdered-sugar-filter",
+      "name": "Powdered Sugar",
+      "cat": "filter",
+      "code": "DDURRULLUR",
+      "effect": {
+        "en": "Screen filter: a white world with sparkles.",
+        "cs": "Obrazový filtr: bílý svět s jiskřičkami."
+      },
+      "unlock": {
+        "en": "Scan all space debris with WAiNK.",
+        "cs": "Naskenuj aplikací WAiNK všechen vesmírný odpad."
+      },
+      "status": "confirmed",
+      "rel": {
+        "guide": "gta-6-waink-guide-scanning-locations-cars-animals"
+      }
+    },
+    {
+      "id": "pinhole-filter",
+      "name": "Pinhole",
+      "cat": "filter",
+      "code": "DDURRULLUD",
+      "effect": {
+        "en": "Screen filter: pinhole-camera look.",
+        "cs": "Obrazový filtr: vzhled dírkové komory."
+      },
+      "unlock": {
+        "en": "Clear 25 gang operations with your partner.",
+        "cs": "Vyčisti s partnerem 25 operací gangů."
+      },
+      "status": "confirmed",
+      "rel": {
+        "map": "gangops"
+      }
+    },
+    {
+      "id": "neon-jungle-filter",
+      "name": "Neon Jungle",
+      "cat": "filter",
+      "code": "DDURRULLUL",
+      "effect": {
+        "en": "Screen filter: neon highlights.",
+        "cs": "Obrazový filtr: neonové obrysy."
+      },
+      "unlock": {
+        "en": "Discover all 16 Girlypop vehicles.",
+        "cs": "Objev všech 16 vozidel Girlypop."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "yesteryear-filter",
+      "name": "Yesteryear",
+      "cat": "filter",
+      "code": "DDURRULLRU",
+      "effect": {
+        "en": "Screen filter: old black-and-white TV.",
+        "cs": "Obrazový filtr: stará černobílá televize."
+      },
+      "unlock": {
+        "en": "Discover the Ridgway (some lists spell it Ridgeway).",
+        "cs": "Objev vozidlo Ridgway (některé seznamy píší Ridgeway)."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "cataclysm-filter",
+      "name": "Cataclysm",
+      "cat": "filter",
+      "code": "DDURRULLRR",
+      "effect": {
+        "en": "Screen filter: murky smoke over everything.",
+        "cs": "Obrazový filtr: kalný kouř všude kolem."
+      },
+      "unlock": {
+        "en": "Discover Martha's Vamos so it shows in the Progress menu.",
+        "cs": "Objev Martha's Vamos, aby se ukázal v menu Progress."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "videotape-filter",
+      "name": "Videotape",
+      "cat": "filter",
+      "code": "DDURRULLRD",
+      "effect": {
+        "en": "Screen filter: old VHS tape.",
+        "cs": "Obrazový filtr: stará videokazeta."
+      },
+      "unlock": {
+        "en": "Complete 50 activities with your partner.",
+        "cs": "Dokonči s partnerem 50 aktivit."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "dark-mirror-filter",
+      "name": "Dark Mirror",
+      "cat": "filter",
+      "code": "DDURRULLRL",
+      "effect": {
+        "en": "Screen filter: a black world turned upside down.",
+        "cs": "Obrazový filtr: černý svět vzhůru nohama."
+      },
+      "unlock": {
+        "en": "Make $500,000 selling vehicles.",
+        "cs": "Vydělej 500 000 $ prodejem vozidel."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "migraine-filter",
+      "name": "Migraine",
+      "cat": "filter",
+      "code": "DDURRULLDU",
+      "effect": {
+        "en": "Screen filter: blurred, warped picture.",
+        "cs": "Obrazový filtr: rozmazaný, pokřivený obraz."
+      },
+      "unlock": {
+        "en": "Survive 6 minutes at a 6-star wanted level.",
+        "cs": "Přežij 6 minut s šestihvězdičkovou hledaností."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "dollhouse-filter",
+      "name": "Dollhouse",
+      "cat": "filter",
+      "code": "DDURRULLDR",
+      "effect": {
+        "en": "Screen filter: vivid colours in a narrow frame.",
+        "cs": "Obrazový filtr: sytě barevný obraz v užším rámu."
+      },
+      "unlock": {
+        "en": "Spend 8 hours with your partner.",
+        "cs": "Stráv s partnerem 8 hodin."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "bubblegum-filter",
+      "name": "Bubblegum",
+      "cat": "filter",
+      "code": "DDURRULLDD",
+      "effect": {
+        "en": "Screen filter: purple and yellow world with sparkles.",
+        "cs": "Obrazový filtr: fialovo-žlutý svět s jiskřičkami."
+      },
+      "unlock": {
+        "en": "Find all 24 Vice City Flamingos collectible cards.",
+        "cs": "Najdi všech 24 sběratelských karet Vice City Flamingos."
+      },
+      "status": "confirmed",
+      "rel": {
+        "map": "cards"
+      }
+    },
+    {
+      "id": "fast-forward-filter",
+      "name": "Fast Forward",
+      "cat": "filter",
+      "code": "DDURRULLDL",
+      "effect": {
+        "en": "Screen filter: motion blur and racing clouds.",
+        "cs": "Obrazový filtr: rozmazaný pohyb a rychle plující mraky."
+      },
+      "unlock": {
+        "en": "Complete 50 meditations.",
+        "cs": "Dokonči 50 meditací."
+      },
+      "status": "confirmed",
+      "rel": {
+        "guide": "gta-6-meditation-spots-all-18-meditations"
+      }
+    },
+    {
+      "id": "fisheye-filter",
+      "name": "Fisheye",
+      "cat": "filter",
+      "code": "DDURRULLLU",
+      "effect": {
+        "en": "Screen filter: fisheye lens.",
+        "cs": "Obrazový filtr: objektiv rybí oko."
+      },
+      "unlock": {
+        "en": "Catch 100 fish.",
+        "cs": "Chyť 100 ryb."
+      },
+      "status": "confirmed",
+      "rel": {
+        "guide": "fishing-in-gta-6-controls-lures-species"
+      }
+    },
+    {
+      "id": "faded-glory-filter",
+      "name": "Faded Glory",
+      "cat": "filter",
+      "code": "DDURRULLLR",
+      "effect": {
+        "en": "Screen filter: old colour TV.",
+        "cs": "Obrazový filtr: stará barevná televize."
+      },
+      "unlock": {
+        "en": "Rob 50 stores with your partner.",
+        "cs": "Vykraď s partnerem 50 obchodů."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "pixel-art-filter",
+      "name": "Pixel Art",
+      "cat": "filter",
+      "code": "DDURRULLLD",
+      "effect": {
+        "en": "Screen filter: chunky pixels.",
+        "cs": "Obrazový filtr: hrubé pixely."
+      },
+      "unlock": {
+        "en": "Make $250,000 selling collectibles.",
+        "cs": "Vydělej 250 000 $ prodejem sběratelských předmětů."
+      },
+      "status": "confirmed"
+    },
+    {
+      "id": "hellscape-filter",
+      "name": "Hellscape",
+      "cat": "filter",
+      "code": "DDURRULLLL",
+      "effect": {
+        "en": "Screen filter: red and orange world in heat haze.",
+        "cs": "Obrazový filtr: rudo-oranžový svět v rozpáleném vzduchu."
+      },
+      "unlock": {
+        "en": "Steal 100 police vehicles.",
+        "cs": "Ukradni 100 policejních vozidel."
+      },
+      "status": "confirmed"
+    }
+  ]
 }
