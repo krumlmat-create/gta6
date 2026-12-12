@@ -1,4 +1,4 @@
-// Generátor webu gta6fanpage.com v2 – Node.js bez frameworku, vícejazyčný, data-driven.
+// Generátor webu gta6fanzone.com v2 – Node.js bez frameworku, vícejazyčný, data-driven.
 // node src/build.mjs            → dist/ (ostrý web)
 // PREVIEW=1 node src/build.mjs  → dist-preview/ (relativní odkazy na index.html)
 import fs from 'node:fs';
@@ -11,7 +11,7 @@ import { loadMap } from './mapdata.mjs';
 import * as CL from './clubs.mjs';
 import { PERSONA_IDS, PERSONA_Q } from './persona.mjs';
 import { esc, readJson, norm, slugify, writer, typoCs, typoPl, words, uniq } from './lib.mjs';
-import { loadOverlay, applyOverlay, writeMissing } from './l10n.mjs';
+import { loadOverlay, applyOverlay, writeMissing, writeXref } from './l10n.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const PREVIEW = process.env.PREVIEW === '1';
@@ -50,8 +50,9 @@ GUIDES = uniq(GUIDES, (a) => a.id);
 // další jazyky (pl…) z překryvu content/i18n/<jazyk>: doplní se do všech objektů { en, cs }
 const XL = LANGS.filter((l) => l !== 'en' && l !== 'cs');
 const OVL = {}, MISS = {};
-for (const l of XL) { OVL[l] = loadOverlay(ROOT, l); MISS[l] = new Map(); }
-const overlay = (o, label) => { for (const l of XL) applyOverlay(o, l, OVL[l], MISS[l], label); };
+const XREF = {};
+for (const l of XL) { OVL[l] = loadOverlay(ROOT, l); MISS[l] = new Map(); XREF[l] = new Map(); }
+const overlay = (o, label) => { for (const l of XL) applyOverlay(o, l, OVL[l], MISS[l], label, undefined, XREF[l]); };
 for (const [n, d] of Object.entries(D)) overlay(d, 'db-' + n);
 overlay(MEDIA, 'db-media'); overlay(MONEY, 'db-money'); overlay(CHANGELOG, 'changelog');
 for (const a of GUIDES) overlay(a, 'guides-' + a._file.replace(/\.json$/, ''));
@@ -111,7 +112,7 @@ const PAGES = [];
 const SEARCH = {};
 for (const lang of LANGS) {
   const t = T[lang], S = SEG[lang], C = CH[lang];
-  const ovx = (o) => { if (!OVL[lang] || typeof o.en !== 'string') return undefined; if (!/[A-Za-z]/.test(o.en)) return o.en; const v = OVL[lang].get(o.en); if (v == null && o.en.trim() && !MISS[lang].has(o.en)) MISS[lang].set(o.en, 'ui'); return v; };
+  const ovx = (o) => { if (!OVL[lang] || typeof o.en !== 'string') return undefined; if (!/[A-Za-z]/.test(o.en)) return o.en; const v = OVL[lang].byLabel?.get('ui')?.get(o.en) ?? OVL[lang].get(o.en); if (v == null && o.en.trim() && !MISS[lang].has(o.en)) MISS[lang].set(o.en, 'ui'); return v; };
   const tx = (o) => (o == null ? '' : typeof o === 'string' ? o : (o[lang] ?? ovx(o) ?? o.en ?? ''));
   const base = lang === LANGS[0] ? '/' : `/${lang}/`;
   const P = {
@@ -157,7 +158,12 @@ for (const lang of LANGS) {
       case 'list': return `<ul>${(b.items || []).map((i) => `<li>${esc(tx(i))}</li>`).join('')}</ul>`;
       case 'tip': return `<aside class="note"><strong>${t.tip}</strong><p>${esc(tx(b.text))}</p></aside>`;
       case 'warn': return `<aside class="note note--warn"><strong>${t.warn}</strong><p>${esc(tx(b.text))}</p></aside>`;
-      case 'table': { const hd = (b.head || []).map((h) => tx(h)); return `<div class="tbl${hd.length >= 3 ? ' tbl--stack' : ''}"><table><thead><tr>${hd.map((h) => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${(b.rows || []).map((r) => `<tr>${r.map((c, i) => `<td${hd[i] ? ` data-label="${esc(hd[i])}"` : ''}>${esc(tx(c))}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`; }
+      case 'table': {
+        const hd = (b.head || []).map((h) => tx(h));
+        // a cell holding a guide id (English slug) becomes a link to that guide in the current language
+        const cell = (c) => { const k = typeof c === 'string' ? c : c && c.en; const g = typeof k === 'string' && /^[a-z0-9]+(?:-[a-z0-9]+){2,}$/.test(k) ? GUIDES.find((x) => x.id === k) : null; return g ? `<a href="${href(P.guide(g))}">${esc(tx(g.title))}</a>` : esc(tx(c)); };
+        return `<div class="tbl${hd.length >= 3 ? ' tbl--stack' : ''}"><table><thead><tr>${hd.map((h) => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${(b.rows || []).map((r) => `<tr>${r.map((c, i) => `<td${hd[i] ? ` data-label="${esc(hd[i])}"` : ''}>${cell(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+      }
       case 'video': return /^[A-Za-z0-9_-]{11}$/.test(b.youtubeId || '') ? yt({ youtubeId: b.youtubeId, title: b.title || 'Video', creator: b.creator }) : '';
       default: return b.text ? `<p>${esc(tx(b.text))}</p>` : '';
     }
@@ -778,7 +784,7 @@ e.respondWith(caches.match(r).then(m=>m||fetch(r).then(res=>{const c=res.clone()
   const urls = PAGES.filter((x) => !x.noindex);
   write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.map((x) => `<url><loc>${site.url}${x.pathName}</loc><lastmod>${x.lastmod || site.updated}</lastmod>${Object.entries(x.alt).map(([l, u]) => `<xhtml:link rel="alternate" hreflang="${l}" href="${site.url}${u}"/>`).join('')}</url>`).join('\n')}\n</urlset>\n`);
   write('robots.txt', `User-agent: *\nAllow: /\nDisallow: /api/\nSitemap: ${site.url}/sitemap.xml\n`);
-  write('llms.txt', `# ${site.name}\n\n> The complete unofficial GTA 6 companion (released ${site.releaseDate}, PS5 and Xbox Series X|S): ${GUIDES.length} verified guides, a full mission walkthrough and databases of vehicles, weapons, characters, regions, trophies, collectibles, cheats and radio stations. English at /, Czech at /cs/. Updated ${site.updated}.\n\n## Guides\n${GUIDES.slice(0, 400).map((a) => `- [${a.title.en}](${site.url}/${a._hub ? SEG.en[a._hub] : 'guide/' + a._slug.en}/): ${a.summary?.en || ''}`).join('\n')}\n\n## Databases\n${['missions', 'vehicles', 'weapons', 'characters', 'map', 'trophies', 'collectibles', 'cheats', 'radio', 'timeline', 'game', 'faq', 'glossary', 'clubs'].map((k) => `- [${T.en.dbNames[k]}](${site.url}/${SEG.en[k]}/)`).join('\n')}\n`);
+  write('llms.txt', `# ${site.name}\n\n> The complete unofficial GTA 6 companion (released ${site.releaseDate}, PS5 and Xbox Series X|S): ${GUIDES.length} verified guides, a full mission walkthrough and databases of vehicles, weapons, characters, regions, trophies, collectibles, cheats and radio stations. English at /, Czech at /cs/, Polish at /pl/. Updated ${site.updated}.\n\n## Guides\n${GUIDES.slice(0, 400).map((a) => `- [${a.title.en}](${site.url}/${a._hub ? SEG.en[a._hub] : 'guide/' + a._slug.en}/): ${a.summary?.en || ''}`).join('\n')}\n\n## Databases\n${['missions', 'vehicles', 'weapons', 'characters', 'map', 'trophies', 'collectibles', 'cheats', 'radio', 'timeline', 'game', 'faq', 'glossary', 'clubs'].map((k) => `- [${T.en.dbNames[k]}](${site.url}/${SEG.en[k]}/)`).join('\n')}\n`);
   if (!VERCEL) {
     write('.htaccess', `Options -Indexes\nErrorDocument 404 /404.html\nAddDefaultCharset UTF-8\nDirectoryIndex index.html\nAddType application/manifest+json .webmanifest\n<IfModule mod_rewrite.c>\nRewriteEngine On\nRewriteCond %{HTTPS} off\nRewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]\nRewriteCond %{HTTP_HOST} ^(www\\.)?gta6stripclub\\.com$ [NC]\nRewriteRule ^cs(/.*)?$ https://www.gta6fanpage.com/cs/${SEG.cs.clubs}/ [L,R=301]\nRewriteCond %{HTTP_HOST} ^(www\\.)?gta6stripclub\\.com$ [NC]\nRewriteRule ^ https://www.gta6fanpage.com/${SEG.en.clubs}/ [L,R=301]\nRewriteCond %{HTTP_HOST} ^gta6fanpage\\.com$ [NC]\nRewriteRule ^ https://www.gta6fanpage.com%{REQUEST_URI} [L,R=301]\n</IfModule>\n<IfModule mod_expires.c>\nExpiresActive On\nExpiresByType font/woff2 "access plus 1 year"\nExpiresByType text/css "access plus 1 week"\nExpiresByType application/javascript "access plus 1 week"\n</IfModule>\n`);
     fs.mkdirSync(path.join(OUT, 'api'), { recursive: true });
@@ -787,5 +793,5 @@ e.respondWith(caches.match(r).then(m=>m||fetch(r).then(res=>{const c=res.clone()
 }
 if (FLAT) { fs.mkdirSync(path.join(ROOT, 'tmp_build'), { recursive: true }); const m = {}; let n = 1; PAGES.forEach((x) => (m[x.pathName] = x.pathName === '/' ? 0 : flatKeep(x.pathName) ? ++n : -1)); fs.writeFileSync(path.join(ROOT, 'tmp_build/flatmap.json'), JSON.stringify(m));
   write('p/x.html', `<!DOCTYPE html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Jen v plné verzi webu</title><link rel="stylesheet" href="../assets/site.css"></head><body><main class="band"><div class="wrap narrow" style="padding:80px 0"><h1 class="h-page">Jen v plné verzi</h1><p class="lead">Tato stránka (detail auta či zbraně nebo český návod) je součástí plného webu. Náhled obsahuje celou anglickou verzi bez detailů aut a zbraní a české rozcestníky – limit náhledu je 512 souborů.</p><p class="lead" lang="en">This page is part of the full site. The preview holds the whole English site except vehicle and weapon detail pages.</p><p style="display:flex;gap:10px;flex-wrap:wrap;margin-top:24px"><a class="btn btn--hot" href="../index.html">Home</a><a class="btn btn--ghost" href="javascript:history.back()">Zpět / Back</a></p></div></main></body></html>`); }
-for (const l of XL) { writeMissing(ROOT, l, MISS[l]); if (MISS[l].size) console.log(`${l}: ${MISS[l].size} textů zatím bez překladu (tmp_build/i18n-missing-${l}.json), zobrazí se anglicky`); }
+for (const l of XL) { writeMissing(ROOT, l, MISS[l]); writeXref(ROOT, l, XREF[l]); if (MISS[l].size) console.log(`${l}: ${MISS[l].size} textů zatím bez překladu (tmp_build/i18n-missing-${l}.json), zobrazí se anglicky`); }
 console.log(`OK ${PREVIEW ? 'preview' : 'dist'}: ${PAGES.length} stránek, ${GUIDES.length} návodů, ${DBCOUNT} položek databáze, ${VIDEOS.length} videí`);

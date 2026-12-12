@@ -1,4 +1,4 @@
-# gta6fanpage.com – kompletní neoficiální průvodce GTA VI (v2)
+# gta6fanzone.com – kompletní neoficiální průvodce GTA VI (v2)
 
 Statický web: generátor v Node.js bez frameworku, data v JSON a dvojjazyčný obsah (angličtina na `/`, čeština na `/cs/`). Chatbot běží jako serverless funkce na Vercelu, záložně v PHP. Nasazení: **GitHub → Vercel**, doména u Webglobe.
 
@@ -64,12 +64,14 @@ Položky se `"spoiler": true` se skryjí podle nastaveného postupu příběhem 
 - U průchodů misemi se kapitola bere z mise.
 - U ostatních návodů se bere nejvyšší „Chapter N“ zmíněná v textu, jinak 6. Lze přepsat polem `"spoilerChapter": N`.
 
-## Nasazení (Vercel + Webglobe DNS)
+## Nasazení (Vercel + DNS u registrátora)
 1. Nahrát obsah balíku do GitHub repozitáře.
 2. Vercel → **Add New → Project** → importovat repozitář. Build `npm run build`, výstup `dist` (je v `vercel.json`).
 3. Vercel → Settings → **Environment Variables**: `ANTHROPIC_API_KEY` (klíč z console.anthropic.com). Bez klíče chatbot odpovídá úryvky z webu.
-4. Vercel → Settings → **Domains**: přidat `gta6fanpage.com` a `www.gta6fanpage.com`. Vercel ukáže DNS záznamy.
-5. Webglobe → DNS domény: nastavit záznamy přesně podle Vercelu. Obvykle je to `A` pro `@` a `CNAME` pro `www`.
+4. Vercel → Settings → **Domains**: hlavní adresa je `www.gta6fanzone.com` (Production), `gta6fanzone.com` přesměrovává na www (308). Vercel ukáže DNS záznamy.
+5. DNS u registrátora domény (`gta6fanzone.com` je u WordPress.com – Upgrades → Domains → DNS records): `A` pro `@` na `216.150.1.1` a `CNAME` pro `www` na hodnotu, kterou ukazuje Vercel (např. `28a31e304728349f.vercel-dns-017.com.`). Ostatní záznamy (např. pošta) nechat.
+   Vercel → Environment Variables: `SITE_URL=https://www.gta6fanzone.com` (Production) – adresa v odkazech, sitemapě a náhledech pro sítě.
+   Starší `gta6fanpage.com` / `www.gta6fanpage.com` přesměrovává `vercel.json` na novou adresu, pokud se u nich nastaví DNS.
 6. Doména `gta6stripclub.com`: ve Vercelu → Domains přidat `gta6stripclub.com` i `www.gta6stripclub.com` (bez přesměrování v UI) a ve Webglobe nastavit jejich DNS stejně podle Vercelu. Přesměrování na `/strip-clubs/` (a `/cs/…` na `/cs/striptyzove-kluby/`) zařídí `vercel.json`.
 
 Hesla a klíče nikdy nepatří do kódu. Klíče jdou do Environment Variables na Vercelu.

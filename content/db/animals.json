@@ -92,8 +92,8 @@
       "id": "wild-boar",
       "name": "Wild Boar",
       "habitat": {
-        "en": "Forest, Westland",
-        "cs": "Les, Westland"
+        "en": "Forest, wetland",
+        "cs": "Les, mokřady"
       },
       "note": {
         "en": "A huntable, dangerous animal. It is too large to carry, so you photograph it for Bret.",
@@ -144,8 +144,8 @@
       "id": "red-fox",
       "name": "American Red Fox",
       "habitat": {
-        "en": "Forest, Westland",
-        "cs": "Les, Westland"
+        "en": "Forest, wetland",
+        "cs": "Les, mokřady"
       },
       "note": {
         "en": "A huntable fox; the game suggests a lighter rifle so the pelt survives.",
@@ -160,8 +160,8 @@
       "id": "gray-fox",
       "name": "Gray Fox",
       "habitat": {
-        "en": "Forest, Westland",
-        "cs": "Les, Westland"
+        "en": "Forest, wetland",
+        "cs": "Les, mokřady"
       },
       "note": {
         "en": "A huntable fox, similar to the red fox.",
@@ -308,8 +308,8 @@
       "id": "leonida-cottonmouth",
       "name": "Leonida Cottonmouth",
       "habitat": {
-        "en": "Coastal, Westland",
-        "cs": "Pobřeží, Westland"
+        "en": "Coastal, wetland",
+        "cs": "Pobřeží, mokřady"
       },
       "note": {
         "en": "A venomous water snake in the huntable list.",
@@ -324,8 +324,8 @@
       "id": "green-iguana",
       "name": "Green Iguana",
       "habitat": {
-        "en": "Coastal, urban, Westland",
-        "cs": "Pobřeží, města, Westland"
+        "en": "Coastal, urban, wetland",
+        "cs": "Pobřeží, města, mokřady"
       },
       "note": {
         "en": "One of the invasive species Rockstar named. A rare electric-blue axanthic variant also appears in warmer southern areas.",
@@ -342,8 +342,8 @@
       "id": "cane-toad",
       "name": "Cane Toad",
       "habitat": {
-        "en": "Coastal, Westland",
-        "cs": "Pobřeží, Westland"
+        "en": "Coastal, wetland",
+        "cs": "Pobřeží, mokřady"
       },
       "note": {
         "en": "An invasive toad named by Rockstar.",

@@ -1,5 +1,5 @@
 <?php
-// Chatbot gta6fanpage.com – odpovídá jen z obsahu webu (assets/search-<lang>.json: návody + databáze).
+// Chatbot gta6fanzone.com – odpovídá jen z obsahu webu (assets/search-<lang>.json: návody + databáze).
 // Klíč: zkopírujte config.example.php na config.php a vložte ANTHROPIC_API_KEY (config.php nenahrávejte do Gitu).
 header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: no-store');

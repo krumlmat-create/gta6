@@ -1843,34 +1843,18 @@
      "items": [
       {
        "en": "Get Kenton's call at his shop in Key Lento.",
-       "cs": "Get Kenton's call at his shop in Key Lento."
-      },
-      {
-       "en": "Přijmi Kentonův hovor v jeho obchodě v Key Lento.",
        "cs": "Přijmi Kentonův hovor v jeho obchodě v Key Lento."
       },
       {
        "en": "Boat out to sea toward Gambit Bay and board the cargo ship, then suit up.",
-       "cs": "Boat out to sea toward Gambit Bay and board the cargo ship, then suit up."
-      },
-      {
-       "en": "Vyjeď lodí na moře k Gambit Bay, nastup na nákladní loď a obleč se do potápěčské výstroje.",
        "cs": "Vyjeď lodí na moře k Gambit Bay, nastup na nákladní loď a obleč se do potápěčské výstroje."
       },
       {
        "en": "Find the sunken plane, recover the crates and get back on board.",
-       "cs": "Find the sunken plane, recover the crates and get back on board."
-      },
-      {
-       "en": "Najdi potopené letadlo, vyzvedni bedny a vrať se na palubu.",
        "cs": "Najdi potopené letadlo, vyzvedni bedny a vrať se na palubu."
       },
       {
        "en": "Find Cargo Bay D, rescue Kenton and escape.",
-       "cs": "Find Cargo Bay D, rescue Kenton and escape."
-      },
-      {
-       "en": "Najdi Cargo Bay D, zachraň Kentona a uteč.",
        "cs": "Najdi Cargo Bay D, zachraň Kentona a uteč."
       }
      ]
@@ -5127,7 +5111,7 @@
       [
        {
         "en": "Vice-Dale (incl. Vice City and Ocean Beach)",
-        "cs": "Vice-Dale (incl. Vice City and Ocean Beach)"
+        "cs": "Vice-Dale (vč. Vice City a Ocean Beach)"
        },
        {
         "en": "103",
@@ -5427,18 +5411,10 @@
      "items": [
       {
        "en": "Ignoring texts and calls, leaving your partner behind, long stretches apart.",
-       "cs": "Ignoring texts and calls, leaving your partner behind, long stretches apart."
-      },
-      {
-       "en": "Ignorování zpráv a hovorů, opuštění partnera, dlouhé odloučení.",
        "cs": "Ignorování zpráv a hovorů, opuštění partnera, dlouhé odloučení."
       },
       {
        "en": "Hitting your partner with a car, failing a joint mission, mission choices your partner disagrees with.",
-       "cs": "Hitting your partner with a car, failing a joint mission, mission choices your partner disagrees with."
-      },
-      {
-       "en": "Přejetí partnera autem, neúspěch ve společné misi, rozhodnutí v misích, se kterými partner nesouhlasí.",
        "cs": "Přejetí partnera autem, neúspěch ve společné misi, rozhodnutí v misích, se kterými partner nesouhlasí."
       }
      ]

@@ -4277,6 +4277,16 @@
       ],
       [
        {
+        "en": "Polish text",
+        "cs": "Polský text"
+       },
+       {
+        "en": "Yes – menus and subtitles; voices stay English",
+        "cs": "Ano – menu a titulky; hlasy zůstávají anglicky"
+       }
+      ],
+      [
+       {
         "en": "Japanese",
         "cs": "Japonština"
        },
@@ -4329,7 +4339,7 @@
        "cs": "Volba"
       },
       {
-       "en": "Options",
+       "en": "Range / options",
        "cs": "Možnosti"
       },
       {
