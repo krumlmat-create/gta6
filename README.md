@@ -74,6 +74,12 @@ Položky se `"spoiler": true` se skryjí podle nastaveného postupu příběhem 
 
 Hesla a klíče nikdy nepatří do kódu. Klíče jdou do Environment Variables na Vercelu.
 
+## Vyhledávače (SEO)
+- Web má v hlavičce canonical, hreflang (en, cs, pl), Open Graph a strukturovaná data (WebSite + vyhledávání, Organization, VideoGame, Article, BreadcrumbList). `sitemap.xml` a `robots.txt` se generují při buildu.
+- **Google Search Console:** služba typu *Doména* `gta6fanpage.com`, ověřená TXT záznamem `google-site-verification=…` ve Webglobe (TXT záznamy, jméno prázdné). Sitemapa: `sitemap.xml`.
+- **Seznam Webmaster** (webmaster.seznam.cz): web `https://www.gta6fanpage.com`, ověření meta značkou – kód patří do `verify.seznam` v `src/config.mjs`. Stejně tak `verify.bing` pro Bing Webmaster Tools.
+- **IndexNow** (Seznam, Bing a další): klíč je v `src/config.mjs` (`indexNow.key`) a web ho vystavuje v `/<klíč>.txt`. Po nasazení nahlásí nové a změněné stránky `node tools/indexnow.mjs URL …` (bez URL pošle celou sitemapu). Když prostředí nepustí POST na api.indexnow.org, `node tools/indexnow.mjs --print URL …` vypíše odkazy na Seznam, které stačí otevřít (GET).
+
 ## Stripe
 Stripe → Payment Links → vytvořit dva odkazy: jednorázový s volitelnou částkou a měsíční. Vložit je do `support` v `src/config.mjs`.
 

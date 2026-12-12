@@ -4,7 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { site, support, chat, social } from './config.mjs';
+import { site, support, chat, social, verify, indexNow } from './config.mjs';
 import { LANGS, T, CH, CHAPTERS, SEG } from './i18n.mjs';
 import { heroScene, motif, leonidaMap, clubBoard, leonidaBase } from './art.mjs';
 import { loadMap } from './mapdata.mjs';
@@ -194,6 +194,7 @@ for (const lang of LANGS) {
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>${esc(full)}</title>
 <meta name="description" content="${esc(desc)}">
+${verify.google ? `<meta name="google-site-verification" content="${esc(verify.google)}">` : ''}${verify.seznam ? `<meta name="seznam-wmt" content="${esc(verify.seznam)}">` : ''}${verify.bing ? `<meta name="msvalidate.01" content="${esc(verify.bing)}">` : ''}
 <link rel="canonical" href="${abs(pathName)}">
 ${Object.entries(alt).map(([l, u]) => `<link rel="alternate" hreflang="${l}" href="${abs(u)}">`).join('')}${alt[LANGS[0]] ? `<link rel="alternate" hreflang="x-default" href="${abs(alt[LANGS[0]])}">` : ''}
 ${noindex ? '<meta name="robots" content="noindex">' : '<meta name="robots" content="max-image-preview:large">'}
@@ -783,6 +784,7 @@ if(r.mode==='navigate'){e.respondWith(fetch(r).then(res=>{const c=res.clone();ca
 e.respondWith(caches.match(r).then(m=>m||fetch(r).then(res=>{const c=res.clone();caches.open(V).then(x=>x.put(r,c));return res})))});`);
   const urls = PAGES.filter((x) => !x.noindex);
   write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.map((x) => `<url><loc>${site.url}${x.pathName}</loc><lastmod>${x.lastmod || site.updated}</lastmod>${Object.entries(x.alt).map(([l, u]) => `<xhtml:link rel="alternate" hreflang="${l}" href="${site.url}${u}"/>`).join('')}</url>`).join('\n')}\n</urlset>\n`);
+  if (indexNow.key) write(`${indexNow.key}.txt`, indexNow.key);
   write('robots.txt', `User-agent: *\nAllow: /\nDisallow: /api/\nSitemap: ${site.url}/sitemap.xml\n`);
   write('llms.txt', `# ${site.name}\n\n> The complete unofficial GTA 6 companion (released ${site.releaseDate}, PS5 and Xbox Series X|S): ${GUIDES.length} verified guides, a full mission walkthrough and databases of vehicles, weapons, characters, regions, trophies, collectibles, cheats and radio stations. English at /, Czech at /cs/, Polish at /pl/. Updated ${site.updated}.\n\n## Guides\n${GUIDES.slice(0, 400).map((a) => `- [${a.title.en}](${site.url}/${a._hub ? SEG.en[a._hub] : 'guide/' + a._slug.en}/): ${a.summary?.en || ''}`).join('\n')}\n\n## Databases\n${['missions', 'vehicles', 'weapons', 'characters', 'map', 'trophies', 'collectibles', 'cheats', 'radio', 'timeline', 'game', 'faq', 'glossary', 'clubs'].map((k) => `- [${T.en.dbNames[k]}](${site.url}/${SEG.en[k]}/)`).join('\n')}\n`);
   if (!VERCEL) {

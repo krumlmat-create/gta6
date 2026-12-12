@@ -31,3 +31,15 @@ export const chapterIds = ['zaciname', 'penize', 'pribeh', 'mapa', 'vozidla', 'z
 export const social = {
   instagram: null, // TODO název Instagramu webu o GTA
 };
+
+// Ověření webu ve vyhledávačích. null = značka se nevypíše. Vkládá se jen hodnota atributu content="…".
+// Google Search Console je ověřené přes DNS (TXT záznam ve Webglobe), takže google stačí nechat null.
+export const verify = {
+  google: null,  // <meta name="google-site-verification">
+  seznam: null,  // <meta name="seznam-wmt"> – kód z webmaster.seznam.cz (ověření meta značkou)
+  bing: null,    // <meta name="msvalidate.01"> – Bing Webmaster Tools
+};
+
+// IndexNow – okamžité nahlášení nových a změněných stránek Seznamu a Bingu (bez přihlášení).
+// Klíč je veřejný: leží v /<klíč>.txt. Odeslání: node tools/indexnow.mjs (viz README).
+export const indexNow = { key: 'd8e51e23f5cdfb8f33df816f98f89268' };
