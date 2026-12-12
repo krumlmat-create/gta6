@@ -50,3 +50,17 @@ Sledovaní konkurenti:
 
 ## Aktualizace 29. 11. 2026: GTABase
 Podrobný rozbor GTABase (mapa, cheaty, 100 %, databáze) a matice pokrytí je v `research/gtabase_mapa.md`. Mapa má nově 1 204 míst ve 33 vrstvách a funkce, které GTABase dává jen ve VIP (vlastní značky bez limitu, profily hraní), zdarma.
+
+## Aktualizace 12. 12. 2026: mapy, jazyky a SEO
+- **vice-city.app**: komunitní interaktivní mapa. PC Guide psal o více než 6 800 bodech zájmu necelý týden po vydání. My máme 1 204 míst ve 33 vrstvách, takže v počtu bodů jsme **slabší**. Doplňování bodů je proto nahoře v `research/vylepseni_backlog.md`. Zdroj: https://www.pcguide.com/news/gta-6-interactive-map-already-has-more-than-6800-points-of-interest-as-fans-discover-leonida/
+- **GTABase**: interaktivní mapa s trackerem postupu, jen anglicky. Tracker a vlastní značky máme také (zdarma), takže funkčně jsme **srovnatelní**; v jazycích jsme **lepší**. Zdroj: https://www.gtabase.com/gta-6/map/
+- **Leonida Guide** (italská aplikace): mapa se 117 ověřenými místy, wiki a tracker. V počtu míst jsme **lepší**, wiki pokrýváme návody a databázemi. Zdroj: https://www.notebookcheck.net/Italian-made-GTA-6-companion-app-offers-interactive-map-and-source-backed-tracker.1453274.0.html
+- **state-of-leonida.com / map.stateofleonida.net**: fanouškovská mapa celé Leonidy nad kartografií Yanis & gtadb.org. Psal o ní polský benchmark.pl. Sledovat. Zdroj: https://www.benchmark.pl/vice-city-to-dopiero-poczatek-zobacz-mape-calego-swiata-gta-6-7352342686115872a
+- **Polsko**:
+  - wotpack.ru/pl má jen strojově přeloženou stránku „Interaktywna mapa GTA 6“.
+  - GRYOnline.pl má poradnik, ale interaktivní mapu GTA 6 jsme v jeho navigaci nenašli.
+  - Od 12. 12. 2026 máme polsky celý web včetně mapy, takže jsme **lepší**.
+- **Česko**: české weby (např. svetandroida.cz) o mapách GTA VI jen píšou zprávy a odkazují na anglické projekty. Českou interaktivní mapu s návody máme **jen my**.
+- **SEO**:
+  - Už máme canonical, hreflang en/cs/pl, strukturovaná data a sitemapu.
+  - Nově máme ověřovací značky (Google, Seznam, Bing) a IndexNow (Seznam, Bing).
