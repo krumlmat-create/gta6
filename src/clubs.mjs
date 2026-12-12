@@ -1,4 +1,4 @@
-// Sekce Striptýzové kluby a noční život (gta6fanzone.com/strip-clubs/; doména gta6stripclub.com sem přesměrovává).
+// Sekce Striptýzové kluby a noční život (gta6fanpage.com/strip-clubs/; doména gta6stripclub.com sem přesměrovává).
 // Jen informace o hře: žádní skuteční lidé, žádná nahota, žádné screenshoty z cizích webů.
 // Texty jsou {en, cs}. Fakta mají zdroj v SRC (klíče u jednotlivých částí).
 

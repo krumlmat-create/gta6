@@ -103,6 +103,6 @@ for aid, a in areas.items():
 for cid in COUNTY_IDS:
     cty = areas[cid][1]; mem = [g for a, g in geo.items() if areas[a][1] == cty and a != cid]
     geo[cid]['b'] = [min(g['b'][0] for g in mem), min(g['b'][1] for g in mem), max(g['b'][2] for g in mem), max(g['b'][3] for g in mem)]
-json.dump({'license': 'GTA VI Landmarks Data (CC BY 4.0) — https://map.gtadb.org; filtered and shortened by gta6fanzone.com', 'fields': ['id', 'name', 'district', 'place', 'x', 'y', 'kind', 'real'], 'items': lm}, open(f'{out_dir}/landmarks.json', 'w'), separators=(',', ':'), ensure_ascii=False)
+json.dump({'license': 'GTA VI Landmarks Data (CC BY 4.0) — https://map.gtadb.org; filtered and shortened by gta6fanpage.com', 'fields': ['id', 'name', 'district', 'place', 'x', 'y', 'kind', 'real'], 'items': lm}, open(f'{out_dir}/landmarks.json', 'w'), separators=(',', ':'), ensure_ascii=False)
 json.dump({'note': 'Centres from GTA VI Landmarks Data (CC BY 4.0, map.gtadb.org) medians; s = source (lmN = N landmarks, mls = interpolated, manual)', 'areas': geo}, open(f'{out_dir}/areas_geo.json', 'w'), separators=(',', ':'), ensure_ascii=False)
 print('landmarks', len(lm), 'areas', len(geo), {s: sum(1 for g in geo.values() if g['s'].startswith(s)) for s in ('lm', 'mls', 'manual')})

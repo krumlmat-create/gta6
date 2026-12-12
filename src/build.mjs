@@ -1,4 +1,4 @@
-// Generátor webu gta6fanzone.com v2 – Node.js bez frameworku, vícejazyčný, data-driven.
+// Generátor webu gta6fanpage.com v2 – Node.js bez frameworku, vícejazyčný, data-driven.
 // node src/build.mjs            → dist/ (ostrý web)
 // PREVIEW=1 node src/build.mjs  → dist-preview/ (relativní odkazy na index.html)
 import fs from 'node:fs';

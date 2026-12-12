@@ -1,9 +1,9 @@
-// Jediné místo pro nastavení webu gta6fanzone.com.
+// Jediné místo pro nastavení webu gta6fanpage.com.
 // null = prvek se nezobrazí. TODO = doplní Matěj.
 
 export const site = {
   name: 'GTA6 Fanpage',
-  url: process.env.SITE_URL || 'https://www.gta6fanzone.com', // hlavní adresa webu (od 12. 12. 2026); na Vercelu ji přebíjí proměnná SITE_URL
+  url: process.env.SITE_URL || 'https://www.gta6fanpage.com',
   lang: 'cs',
   locale: 'cs_CZ',
   themeColor: '#15122B',
@@ -15,7 +15,7 @@ export const site = {
 export const support = {
   oneTime: null, // TODO např. 'https://buy.stripe.com/xxxx' – jednorázová podpora (zákazník volí částku)
   monthly: null, // TODO např. 'https://buy.stripe.com/yyyy' – měsíční podpora
-  email: null,   // TODO kontaktní e-mail webu (např. ahoj@gta6fanzone.com)
+  email: null,   // TODO kontaktní e-mail webu (např. ahoj@gta6fanpage.com)
 };
 
 // Chatbot: na Webglobe běží /api/chat.php (klíč v api/config.php, mimo Git).
