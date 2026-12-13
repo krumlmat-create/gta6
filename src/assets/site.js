@@ -177,17 +177,39 @@
 
   // ---------- porovnání ----------
   const tray = $('.cmptray');
+  const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const cmpGet = () => store.get('cmp', []);
   const cmpSync = () => { const c = cmpGet(); $$('[data-cmp]').forEach((b) => { const on = c.includes(b.dataset.cmp); b.setAttribute('aria-pressed', on); b.textContent = on ? (S.t.cmpRemove || '−') : (S.t.cmpAdd || '+'); }); if (tray) { tray.hidden = !c.length; const n = $('b', tray); if (n) n.textContent = c.length; } };
   $$('[data-cmp]').forEach((b) => b.addEventListener('click', () => { let c = cmpGet(); const id = b.dataset.cmp; const type = id.split(':')[0]; c = c.filter((x) => x.split(':')[0] === type); c = c.includes(id) ? c.filter((x) => x !== id) : [...c, id].slice(-3); store.set('cmp', c); cmpSync(); }));
   cmpSync();
   const cmpRoot = $('[data-compare]');
   if (cmpRoot && window.CMPDATA) {
-    const D = window.CMPDATA; const c = cmpGet().map((k) => D[k]).filter(Boolean);
+    const D = window.CMPDATA, C3 = S.t.cmp3d || {};
+    // ?c=vehicle:a,vehicle:b – sdílený odkaz má přednost před uloženým výběrem
+    const fromUrl = (new URLSearchParams(location.search).get('c') || '').split(',').filter((k) => D[k]).slice(0, 3);
+    let keysSel = fromUrl.length ? fromUrl : cmpGet().filter((k) => D[k]); let demo = false;
+    if (!keysSel.length) { demo = true; keysSel = Object.values(D).filter((x) => x.key.startsWith('vehicle:') && x.stats.speed != null).sort((x, y) => { const n = (z) => Object.values(z.stats).filter((v) => v != null).length; return n(y) - n(x) || y.stats.speed - x.stats.speed; }).slice(0, 3).map((x) => x.key); }
+    const c = keysSel.map((k) => D[k]);
     if (!c.length) cmpRoot.innerHTML = `<p class="empty">${esc(S.t.cmpEmpty || '')}</p>`;
-    else { const keys = [...new Set(c.flatMap((x) => Object.keys(x.stats)))]; const max = Object.fromEntries(keys.map((k) => [k, Math.max(...c.map((x) => x.stats[k] ?? 0))]));
-      cmpRoot.innerHTML = `<div class="cmpgrid">${c.map((x) => `<div class="ent__card"><a href="${href(x.u)}"><b style="font-size:20px">${esc(x.name)}</b></a><p style="margin:2px 0 12px;color:var(--ink-3)">${esc(x.sub || '')}</p>${keys.map((k) => { const v = x.stats[k]; return `<div class="statrow"><span>${esc((S.statNames || {})[k] || k)}</span><i style="--v:${v == null ? 0 : v * 10}%"></i><b${v != null && v === max[k] && c.length > 1 ? ' style="color:var(--gulf)"' : ''}>${v == null ? '–' : v}</b></div>`; }).join('')}<button class="btn btn--ghost btn--sm" data-cmp-rm="${esc(x.key)}">${esc(S.t.cmpRemove || 'Remove')}</button></div>`).join('')}</div>`;
-      $$('[data-cmp-rm]', cmpRoot).forEach((b) => b.addEventListener('click', () => { store.set('cmp', cmpGet().filter((k) => k !== b.dataset.cmpRm)); location.reload(); })); }
+    else { const keys = [...new Set(c.flatMap((x) => Object.keys(x.stats)))].filter((k) => c.some((x) => x.stats[k] != null)); const max = Object.fromEntries(keys.map((k) => [k, Math.max(...c.map((x) => x.stats[k] ?? 0))]));
+      const sn = (k) => (S.statNames || {})[k] || k; const COL = ['#FF3E9A', '#2EE6D6', '#FFD36E'];
+      const summary = c.map((x) => `${x.name}: ${keys.map((k) => `${sn(k)} ${x.stats[k] ?? '–'}`).join(', ')}`).join('; ');
+      const chart = `<figure class="c3d" role="img" aria-label="${esc((C3.chart || '') + ' – ' + summary)}"><div class="c3d__view"><div class="c3d__stage">${keys.map((k) => `<div class="c3d__grp">${c.map((x, i) => { const v = x.stats[k]; return `<div class="c3d__p" style="--h:${v == null ? 0 : v * 10};--c:${COL[i]}"><i class="f"><b>${v == null ? '–' : v}</b></i><i class="s"></i><i class="t"></i></div>`; }).join('')}<span class="c3d__lbl">${esc(sn(k))}</span></div>`).join('')}<div class="c3d__floor"></div></div></div>
+<figcaption class="c3d__leg">${c.map((x, i) => `<span><i style="background:${COL[i]}"></i>${esc(x.name)}</span>`).join('')}<small>${esc(C3.hint || '')}</small></figcaption></figure>`;
+      cmpRoot.innerHTML = `${demo ? `<p class="c3d__demo">${esc(C3.demo || S.t.cmpEmpty || '')}</p>` : ''}${chart}<p class="c3d__share"><button class="btn btn--ghost btn--sm" type="button" data-cmp-share>🔗 ${esc(C3.share || 'Link')}</button></p><div class="cmpgrid">${c.map((x, i) => `<div class="ent__card" style="border-top:3px solid ${COL[i]}"><a href="${href(x.u)}"><b style="font-size:20px">${esc(x.name)}</b></a><p style="margin:2px 0 12px;color:var(--ink-3)">${esc(x.sub || '')}</p>${keys.map((k) => { const v = x.stats[k]; return `<div class="statrow"><span>${esc(sn(k))}</span><i style="--v:${v == null ? 0 : v * 10}%"></i><b${v != null && v === max[k] && c.length > 1 ? ' style="color:var(--gulf)"' : ''}>${v == null ? '–' : v}</b></div>`; }).join('')}${demo ? '' : `<button class="btn btn--ghost btn--sm" data-cmp-rm="${esc(x.key)}">${esc(S.t.cmpRemove || 'Remove')}</button>`}</div>`).join('')}</div>`;
+      $$('[data-cmp-rm]', cmpRoot).forEach((b) => b.addEventListener('click', () => { store.set('cmp', cmpGet().filter((k) => k !== b.dataset.cmpRm)); location.replace(location.pathname); }));
+      $('[data-cmp-share]', cmpRoot)?.addEventListener('click', () => { const u = location.origin + location.pathname + '?c=' + keysSel.join(','); (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(() => toast(T.copied || 'Copied'), () => prompt('', u)); });
+      // 3D: růst sloupců po zobrazení, otáčení myší a náklonem telefonu
+      const fig = $('.c3d', cmpRoot), stg = $('.c3d__stage', fig);
+      const grow = () => requestAnimationFrame(() => fig.classList.add('is-in'));
+      if ('IntersectionObserver' in window) { const io = new IntersectionObserver((es) => { if (es[0].isIntersecting) { grow(); io.disconnect(); } }); io.observe(fig); } else grow();
+      if (!RM) {
+        let raf = 0; const turn = (x, y) => { cancelAnimationFrame(raf); raf = requestAnimationFrame(() => { stg.style.setProperty('--ry', (-24 + x * 22).toFixed(1) + 'deg'); stg.style.setProperty('--rx', (-16 - y * 10).toFixed(1) + 'deg'); }); };
+        fig.addEventListener('pointermove', (e) => { if (e.pointerType === 'touch') return; const r = fig.getBoundingClientRect(); turn((e.clientX - r.left) / r.width * 2 - 1, (e.clientY - r.top) / r.height * 2 - 1); });
+        fig.addEventListener('pointerleave', () => turn(0, 0));
+        if (matchMedia('(pointer: coarse)').matches && 'DeviceOrientationEvent' in window && typeof DeviceOrientationEvent.requestPermission !== 'function') { let g0 = null; addEventListener('deviceorientation', (e) => { if (e.gamma == null) return; if (g0 == null) g0 = e.gamma; turn(Math.max(-1, Math.min(1, (e.gamma - g0) / 25)), 0); }, { passive: true }); }
+      }
+    }
   }
 
   // ---------- trackery ----------
@@ -259,7 +281,6 @@
   }
 
   // ---------- Leonida ve 3D: 2D mapa hned, 3D (three.js) líně jen s WebGL, bez reduced-motion a úspory dat ----------
-  const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const conn = navigator.connection || {};
   $$('[data-l3d]').forEach((sec) => {
     const stage = $('.l3d__stage', sec);
