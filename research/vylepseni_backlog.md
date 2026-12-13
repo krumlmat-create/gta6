@@ -14,3 +14,6 @@ Stav je nové, rozpracované nebo hotové (s datem a číslem PR).
 | 7 | 3D/animované srovnání statistik aut a zbraní | Srovnání máme, chybí mu působivé zobrazení | 1–2 běhy | nové |
 
 Konkurenty ke sledování mimo seznam v zadání úkolu viz `konkurence_v2.md`, aktualizace 12. 12. 2026. Patří sem vice-city.app, state-of-leonida.com (map.stateofleonida.net), Leonida Guide a wotpack.ru/pl.
+
+## Hotovo
+- 12. 12. 2026: IndexNow se posílá automaticky při každém produkčním nasazení na Vercelu (`node tools/indexnow.mjs --deploy` ve `vercel.json`). Ruční odesílání v kroku 3 zadání už není potřeba, stačí zkontrolovat řádky „IndexNow:“ v logu produkčního buildu.
