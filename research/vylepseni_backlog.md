@@ -6,7 +6,7 @@ Stav je nové, rozpracované nebo hotové (s datem a číslem PR).
 | # | Položka | Proč | Odhad | Stav |
 |---|---|---|---|---|
 | 1 | Doplnit body na mapu (dnes 1 204 míst ve 33 vrstvách) | vice-city.app měl přes 6 800 bodů týden po vydání (viz `konkurence_v2.md`, 12. 12. 2026) | průběžně, část každého běhu, nejdřív vrstvy s největší mezerou | nové |
-| 8 | Stránky vedlejších úkolů Strangers & Freaks (PowerPyx jich má ~69) a štítky misí „zmeškatelná / jen Jason / jen Lucia“ | Za PowerPyx v rozsahu (viz `konkurence_v2.md`, 13. 12. 2026) | 2–3 běhy | nové |
+| 8 | Stránky vedlejších úkolů Strangers & Freaks (PowerPyx jich má ~69) a štítky misí „zmeškatelná / jen Jason / jen Lucia“ | Za PowerPyx v rozsahu (viz `konkurence_v2.md`, 13. 12. 2026) | 2–3 běhy | rozpracované 13. 12. 2026: seznam 69 misí od 24 zadavatelů máme zatím jen z PowerPyx (GTABase a VGC je jednotlivě neuvádějí). Bez druhého zdroje nepublikovat; zkusit Game8, IGN, Fandom |
 | 3 | 3D pohled na mapě (náklon, perspektiva, přelety mezi regiony) | Odlišení od plochých map konkurence | 2 běhy | nové |
 | 4 | Rozšířit databáze: vozidla 89→599, zbraně 50→207, zvířata 25→255 | Úplnější databáze mají GTABase a meowdb | průběžně | nové |
 | 6 | Polští tvůrci a komunity na stránce médií (db-media) | Polští návštěvníci teď vidí české YouTubery | 1 běh | nové |
