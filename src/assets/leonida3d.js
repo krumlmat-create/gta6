@@ -12,6 +12,7 @@ export default function init(sec) {
   const data = JSON.parse(sec.querySelector('.l3d__data').textContent);
   const coarse = matchMedia('(pointer: coarse)').matches;
   const FPS = coarse ? 30 : 60;
+  const sel = sec.dataset.focus || null; const spot = sec.dataset.spot ? sec.dataset.spot.split(',').map(Number) : null; const mini = !!sel;
 
   let renderer;
   try { renderer = new THREE.WebGLRenderer({ antialias: !coarse, alpha: true, powerPreference: 'low-power' }); } catch { return; }
@@ -78,15 +79,15 @@ export default function init(sec) {
   let yaw = 0, pitch = 0.95, dist = 19, auto = true, t0 = performance.now(), idleAt = 0;
   const placeCam = () => { camera.position.set(target.x + dist * Math.cos(pitch) * Math.sin(yaw), target.y + dist * Math.sin(pitch), target.z + dist * Math.cos(pitch) * Math.cos(yaw)); camera.lookAt(target); };
 
-  const resize = () => { const w = host.clientWidth, h = host.clientHeight; if (!w || !h) return; renderer.setSize(w, h, false); camera.aspect = w / h; camera.fov = w / h < 0.9 ? 44 : 38; camera.updateProjectionMatrix(); if (first) { dist = w / h < 0.9 ? 21 : w / h > 1.1 ? 17.5 : 19.5; first = false; } dirty = true; };
+  const resize = () => { const w = host.clientWidth, h = host.clientHeight; if (!w || !h) return; renderer.setSize(w, h, false); camera.aspect = w / h; camera.fov = w / h < 0.9 ? 44 : 38; camera.updateProjectionMatrix(); if (first) { dist = (w / h < 0.9 ? 21 : w / h > 1.1 ? 17.5 : 19.5) * (mini ? 1.05 : 1); first = false; } dirty = true; };
   let dirty = true, first = true; new ResizeObserver(resize).observe(host);
 
   // výběr myší / prstem
   const ray = new THREE.Raycaster(); const ndc = new THREE.Vector2(); let hot = null, pointer = null, down = null, moved = 0;
-  const setHot = (k) => {
-    if (hot === k) return; hot = k;
+  const setHot = (k0) => {
+    const k = k0 || sel; if (hot === k) return; hot = k;
     sec.querySelectorAll('.l3d__chip').forEach((c) => c.classList.toggle('is-hot', c.dataset.k === k));
-    host.classList.toggle('is-hover', !!k);
+    host.classList.toggle('is-hover', !!k0);
     labels.forEach((l) => l.s.classList.toggle('is-hot', l.k === k)); dirty = true;
   };
   const pick = () => {
@@ -138,6 +139,8 @@ export default function init(sec) {
     const step = (now) => { if (!visible || document.hidden) return; raf = requestAnimationFrame(step); if (now - last < 1000 / FPS - 2) return; last = now; frame(now); };
     raf = requestAnimationFrame(step);
   }
+  if (sel) { const r = data.regions.find((x) => x.k === sel); if (r) { const [X, Z] = W(r.l[0], r.l[1]); target.set(target.x + (X - target.x) * 0.3, 0, target.z + (Z - target.z) * 0.3); } setHot(null); }
+  if (spot) { const [X, Z] = W(spot[0], spot[1]); const h0 = (HEIGHT[sel] || 0.2) + 0.02; const beam = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 2.2, 6, 1, true), new THREE.MeshBasicMaterial({ color: 0x2ee6d6, transparent: true, opacity: 0.75 })); beam.position.set(X, h0 + 1.1, Z); const ring = new THREE.Mesh(new THREE.RingGeometry(0.16, 0.26, 18), new THREE.MeshBasicMaterial({ color: 0x2ee6d6, side: THREE.DoubleSide })); ring.rotation.x = -Math.PI / 2; ring.position.set(X, h0, Z); (byK[sel] || world).add(beam, ring); }
   resize(); placeCam(); renderer.render(scene, camera);
   stage.classList.add('is-3d');
   loop();

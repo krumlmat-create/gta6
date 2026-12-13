@@ -284,6 +284,19 @@ ${scripts}
 <script type="application/json" class="l3d__data">${json(data)}</script>
 </div></section>`;
   };
+  // malý „Kde leží“ na stránkách regionů: stejná 2D/3D Leonida se zvýrazněným okresem a bodem místa
+  const L3K = { 'lummox-county': 'lummox', 'kelly-county': 'kelly', 'leonard-county': 'leonard', 'vice-dale-county': 'vicedale', 'mariana-county': 'mariana', 'leonida-keys': 'keys' };
+  const l3dMini = (r) => {
+    let root = r; while (root && !L3K[root.id] && root.parent) root = ITEMS('regions').find((x) => x.id === root.parent);
+    const k = root && L3K[root.id]; if (!k) return '';
+    const L = t.l3d, reg = (id) => ITEMS('regions').find((x) => x.id === id);
+    const regions = Object.entries(L3K).filter(([id]) => reg(id)).map(([id, kk]) => ({ k: kk, id, name: esc(reg(id).name), href: href(P.region(id)) }));
+    const towns = Object.values(AREAS).filter((a) => a[4] === 2).map((a) => ({ name: a[0], x: a[2], y: a[3], k: a[1] }));
+    const { svg, data } = leonida3d(regions, towns, { alt: esc(L.alt) });
+    const spot = r.id !== root.id && AREAS[r.id] ? [AREAS[r.id][2], AREAS[r.id][3]] : null;
+    const svg2 = svg.replace(new RegExp(`class="l3d__r"( href="[^"]*" data-k="${k}")`), 'class="l3d__r is-sel"$1').replace('</svg>', `${spot ? `<circle class="l3d__spot" cx="${spot[0]}" cy="${spot[1]}" r="16"/>` : ''}</svg>`);
+    return `<div class="l3d l3d--mini" data-l3d data-focus="${k}"${spot ? ` data-spot="${spot.join(',')}"` : ''} data-src="${asset('/assets/leonida3d.js')}?v=${site.updated}"><p class="l3d__lbl">${esc(L.where)}</p><div class="l3d__stage" data-loading="${esc(L.loading)}">${svg2}<div class="l3d__gl" role="img" aria-label="${esc(L.alt)}" tabindex="-1"></div><span class="l3d__tip" aria-hidden="true"></span><span class="l3d__zoom"><button class="iconbtn" type="button" data-z="1" aria-label="${esc(L.zin)}">+</button><button class="iconbtn" type="button" data-z="-1" aria-label="${esc(L.zout)}">−</button></span></div><script type="application/json" class="l3d__data">${json(data)}</script></div>`;
+  };
   page(P.home, {
     title: '', desc: t.homeDesc(GUIDES.length, DBCOUNT), alt: altOf((l) => OTHER(l).home), bodyClass: 'home',
     ld: [{ '@context': 'https://schema.org', '@type': 'Organization', name: site.name, url: abs(P.home), logo: abs('/assets/icon-512.png'), ...(IG ? { sameAs: [IG] } : {}) }, { '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: abs(P.home), inLanguage: lang, potentialAction: { '@type': 'SearchAction', target: abs(P.search) + '?q={q}', 'query-input': 'required name=q' } }, { '@context': 'https://schema.org', '@type': 'VideoGame', name: 'Grand Theft Auto VI', gamePlatform: ['PlayStation 5', 'Xbox Series X|S'], publisher: 'Rockstar Games', datePublished: site.releaseDate }],
@@ -517,7 +530,7 @@ ${given.length ? `<h2>${t.dbNames.missions}</h2><ul>${given.map((m) => `<li>${WA
 <section class="band band--tight"><div class="wrap ent"><div class="prose"><p>${esc(tx(r.desc))}</p>${(r.highlights || []).length ? `<h2>Highlights</h2><ul>${r.highlights.map((h) => `<li>${esc(tx(h))}</li>`).join('')}</ul>` : ''}
 ${pl.length ? `<h2>${esc(t.searchUi.types.place)}</h2><ul>${pl.map((p) => `<li><b>${esc(p.name)}</b> – ${esc(tx(p.desc))}</li>`).join('')}</ul>` : ''}
 ${chars.length ? `<h2>${t.dbNames.characters}</h2><ul>${chars.map((c) => `<li><a href="${href(P.character(c.id))}">${esc(c.name)}</a></li>`).join('')}</ul>` : ''}</div>
-<aside class="side"><div class="ent__card"><dl class="kv"><dt>${t.kv.type}</dt><dd>${esc(r.type)}</dd>${parent ? `<dt>${t.kv.region}</dt><dd><a href="${href(P.region(parent.id))}">${esc(parent.name)}</a></dd>` : ''}<dt>${t.kv.status}</dt><dd>${badge(r.status)}</dd></dl>${kids.length ? `<p style="margin:14px 0 0">${kids.map((k) => `<a class="chip" href="${href(P.region(k.id))}" style="margin:0 6px 6px 0">${esc(k.name)}</a>`).join('')}</p>` : ''}<p style="margin:14px 0 0"><a class="btn btn--ghost btn--sm" href="${href(P.map + (counties.includes(r) ? '#' + r.id : ''))}">${esc(t.dbNames.map)}</a></p></div>${srcList(r.sources)}</aside></div></section>`,
+<aside class="side">${l3dMini(r)}<div class="ent__card"><dl class="kv"><dt>${t.kv.type}</dt><dd>${esc(r.type)}</dd>${parent ? `<dt>${t.kv.region}</dt><dd><a href="${href(P.region(parent.id))}">${esc(parent.name)}</a></dd>` : ''}<dt>${t.kv.status}</dt><dd>${badge(r.status)}</dd></dl>${kids.length ? `<p style="margin:14px 0 0">${kids.map((k) => `<a class="chip" href="${href(P.region(k.id))}" style="margin:0 6px 6px 0">${esc(k.name)}</a>`).join('')}</p>` : ''}<p style="margin:14px 0 0"><a class="btn btn--ghost btn--sm" href="${href(P.map + (counties.includes(r) ? '#' + r.id : ''))}">${esc(t.dbNames.map)}</a></p></div>${srcList(r.sources)}</aside></div></section>`,
     });
     addS({ y: 'place', t: r.name, s: tx(r.desc).slice(0, 160), c: r.type, u: P.region(r.id), w: 1.05 });
   }
