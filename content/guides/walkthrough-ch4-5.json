@@ -1677,6 +1677,13 @@
      ]
     },
     {
+     "type": "warn",
+     "text": {
+      "en": "If the game won't let you photograph the items or flip the whiteboard, install update 1.003.001 (December 8), which fixes this bug, then load your last save.",
+      "cs": "Když hra nedovolí vyfotit předměty nebo otočit tabuli, nainstaluj aktualizaci 1.003.001 (8. prosince), která tuto chybu opravuje, a nahraj poslední uložení."
+     }
+    },
+    {
      "type": "tip",
      "text": {
       "en": "Watch open building sides for cops during the escape.",
@@ -1701,7 +1708,8 @@
    "related": [
     "mission-fresh-evidence",
     "mission-childs-play",
-    "endings-all-endings-explained"
+    "endings-all-endings-explained",
+    "gta-6-update-1-003-001"
    ],
    "sources": [
     {
@@ -1711,9 +1719,13 @@
     {
      "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
      "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "Rockstar Support – GTAVI Title Update 930.087.001 Notes (PS5 / Xbox Series X|S)",
+     "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
     }
    ],
-   "updated": "2026-11-28"
+   "updated": "2026-12-13"
   },
   {
    "id": "mission-childs-play",
@@ -2316,15 +2328,16 @@
     {
      "type": "warn",
      "text": {
-      "en": "Before update 1.003.000 this mission could show up twice and refuse to complete. Update the game and restart it – Rockstar's patch notes say a reboot clears the duplicate.",
-      "cs": "Před aktualizací 1.003.000 se mise mohla zobrazit dvakrát a nešla dokončit. Aktualizuj hru a restartuj ji – podle poznámek k patchi Rockstaru restart duplicitní misi odstraní."
+      "en": "Update 1.003.001 (December 8) fixes this mission showing up twice in the mission list and the crash when it ends. If you are still on 1.003.000, restarting the game clears the duplicate entry.",
+      "cs": "Aktualizace 1.003.001 (8. prosince) opravuje zdvojení této mise v seznamu misí i pád hry na jejím konci. Pokud máš ještě verzi 1.003.000, duplicitní záznam zmizí po restartu hry."
      }
     }
    ],
    "related": [
     "mission-team-building",
     "mission-vcia-takedown",
-    "endings-all-endings-explained"
+    "endings-all-endings-explained",
+    "gta-6-update-1-003-001"
    ],
    "sources": [
     {
@@ -2340,7 +2353,7 @@
      "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
     }
    ],
-   "updated": "2026-12-04"
+   "updated": "2026-12-13"
   },
   {
    "id": "mission-vcia-takedown",
