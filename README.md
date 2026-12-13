@@ -38,6 +38,11 @@ python3 tools/dedupe.py              # sloučí duplicitní návody (mapa duplic
   - Leaflet 1.9.4 (BSD-2) a Leaflet.markercluster 1.5.3 (MIT) se kopírují z `node_modules` do `/assets/vendor/`.
   - Id položky je `<vrstva>-<hash>` a nesmí se měnit (navázané nalezené, oblíbené a poznámky uživatelů). Build hlídá duplicity a neznámé oblasti.
 - **`src/art.mjs`** – vlastní SVG grafika: hero Vice City, motivy kapitol, schematická mapa, neonová tabule klubů. Žádné assety Rockstaru.
+- **3D a hloubka (od 13. 12. 2026)** – vše je nadstavba nad rychlou 2D verzí:
+  - `src/assets/leonida3d.js` – low-poly „Leonida ve 3D“ na titulní stránce a lokátor „Kde leží v Leonidě“ na stránkách regionů. Geometrie je z vlastní schematické mapy (`leonida3d()` v `src/art.mjs`) a oblastí v `src/mapdata.mjs`. `site.js` ho načte líně (IntersectionObserver), jen s WebGL a bez `prefers-reduced-motion` a úspory dat; na mobilu 30 FPS, mimo obraz se pozastaví. Bez 3D zůstává klikací 2D SVG.
+  - `src/assets/vendor/three-r170.module.min.js` – **three.js r170 (MIT, © three.js authors, licence v `src/assets/vendor/three.LICENSE.txt`)**, vendorované, žádné CDN. Build kopíruje celou složku `src/assets/vendor` do `/assets/vendor/`.
+  - Porovnání aut a zbraní kreslí 3D sloupce čistě v CSS (bez knihovny); odkaz `?c=vehicle:id,…` sdílí výběr.
+  - Karty (`.pc`, `.tool`, `.dbc`, `.g`) se naklánějí za myší, na Androidu jemně podle náklonu telefonu.
 - **`src/assets/`**
   - `site.css` – design systém, tmavý a světlý motiv.
   - `site.js` – hledání, chat, spoilery podle postupu, trackery, porovnání, kvízy.
