@@ -42,6 +42,7 @@ python3 tools/dedupe.py              # sloučí duplicitní návody (mapa duplic
   - `src/assets/leonida3d.js` – low-poly „Leonida ve 3D“ na titulní stránce a lokátor „Kde leží v Leonidě“ na stránkách regionů. Geometrie je z vlastní schematické mapy (`leonida3d()` v `src/art.mjs`) a oblastí v `src/mapdata.mjs`. `site.js` ho načte líně (IntersectionObserver), jen s WebGL a bez `prefers-reduced-motion` a úspory dat; na mobilu 30 FPS, mimo obraz se pozastaví. Bez 3D zůstává klikací 2D SVG.
   - `src/assets/vendor/three-r170.module.min.js` – **three.js r170 (MIT, © three.js authors, licence v `src/assets/vendor/three.LICENSE.txt`)**, vendorované, žádné CDN. Build kopíruje celou složku `src/assets/vendor` do `/assets/vendor/`.
   - Porovnání aut a zbraní kreslí 3D sloupce čistě v CSS (bez knihovny); odkaz `?c=vehicle:id,…` sdílí výběr.
+  - Časová osa má nad seznamem 3D „dálnici času“ (CSS 3D, `[data-tl3d]` v `site.js`); bez JS a s reduced-motion se nezobrazí a zůstává jen seznam.
   - Karty (`.pc`, `.tool`, `.dbc`, `.g`) se naklánějí za myší, na Androidu jemně podle náklonu telefonu.
 - **`src/assets/`**
   - `site.css` – design systém, tmavý a světlý motiv.

@@ -294,6 +294,30 @@
     io.observe(sec);
   });
 
+  // ---------- 3D časová osa: dálnice času (CSS 3D, bez knihovny); bez JS a s reduced-motion jen seznam ----------
+  $$('[data-tl3d]').forEach((sec) => {
+    if (RM) return; sec.hidden = false;
+    const cards = $$('.tl3d__card', sec), range = $('[data-tl-range]', sec), now = $('.tl3d__now', sec), stage = $('.tl3d__stage', sec);
+    const max = cards.length - 1; let cur = max, tgt = max, raf = 0, shown = -1;
+    const paint = () => {
+      const m = innerWidth < 640, DZ = m ? 170 : 230, X = m ? 58 : 190;
+      cards.forEach((c, i) => { const d = cur - i; const side = i % 2 ? 1 : -1; const o = d < -0.55 ? 0 : Math.max(0, Math.min(1, 1 - d / 7)); c.style.transform = `translate3d(${side * X}px,0,${-d * DZ}px) rotateY(${-side * 14}deg)`; c.style.opacity = o.toFixed(3); c.style.zIndex = 100 - Math.round(Math.abs(d) * 4); c.style.pointerEvents = o < 0.15 ? 'none' : ''; });
+      const r = Math.round(cur); if (r !== shown) { shown = r; cards.forEach((c, i) => c.classList.toggle('is-cur', i === r)); const c = cards[r]; now.innerHTML = `<span style="color:${c.style.getPropertyValue('--k')}">${esc($('.tl3d__kind', c).textContent)}</span> · ${esc($('time', c).textContent)} – <a href="${c.getAttribute('href')}">${esc($('b', c).textContent)}</a>`; }
+    };
+    const tick = () => { cur += (tgt - cur) * 0.14; if (Math.abs(tgt - cur) < 0.002) cur = tgt; paint(); if (cur !== tgt) raf = requestAnimationFrame(tick); };
+    const go = (v) => { tgt = Math.max(0, Math.min(max, v)); range.value = Math.round(tgt); cancelAnimationFrame(raf); raf = requestAnimationFrame(tick); };
+    range.addEventListener('input', () => go(+range.value));
+    $$('[data-tl-step]', sec).forEach((b) => b.addEventListener('click', () => go(Math.round(tgt) + +b.dataset.tlStep)));
+    cards.forEach((c, i) => c.addEventListener('click', (e) => { if (Math.round(cur) !== i) { e.preventDefault(); go(i); } }));
+    let dn = null, moved = 0;
+    stage.addEventListener('pointerdown', (e) => { dn = e.clientX; moved = 0; });
+    addEventListener('pointerup', () => { if (dn != null && moved > 6) go(Math.round(tgt)); dn = null; });
+    stage.addEventListener('pointermove', (e) => { if (dn == null) return; const dx = e.clientX - dn; dn = e.clientX; moved += Math.abs(dx); tgt = Math.max(0, Math.min(max, tgt + dx / 90)); range.value = Math.round(tgt); cancelAnimationFrame(raf); raf = requestAnimationFrame(tick); });
+    stage.addEventListener('click', (e) => { if (moved > 6) { e.preventDefault(); e.stopPropagation(); } }, true);
+    addEventListener('resize', paint, { passive: true });
+    paint();
+  });
+
   // ---------- Hloubka karet: náklon za myší (desktop) a jemně podle náklonu telefonu ----------
   if (!RM) {
     const cards = $$('.pc, .tool, .dbc, .g');

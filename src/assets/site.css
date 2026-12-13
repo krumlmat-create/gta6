@@ -1108,3 +1108,22 @@ html.imap-lock,html.imap-lock body{overflow:hidden}
 .l3d__r.is-sel polygon{fill-opacity:.9;stroke:#fff;stroke-width:5}
 .l3d__spot{fill:none;stroke:#2EE6D6;stroke-width:6}
 .l3d--mini .l3d__lab{font-size:9px;padding:2px 6px}
+
+/* ===== 3D časová osa (dálnice času) ===== */
+.tl3d__stage{position:relative;height:440px;border-radius:var(--r-lg);overflow:hidden;perspective:900px;perspective-origin:50% 20%;touch-action:pan-y;cursor:grab;user-select:none;
+ background:linear-gradient(180deg,#0E0824 0%,#26154F 46%,#5B1E7A 62%,#FF6A5B 64%,#1C1040 64.4%,#140B2E 100%);border:1px solid rgba(255,236,246,.14)}
+.tl3d__stage:active{cursor:grabbing}
+.tl3d__stage::before{content:"";position:absolute;left:50%;top:39%;width:180px;height:180px;margin-left:-90px;border-radius:50%;background:linear-gradient(180deg,#FFD36E,#FF3E9A 70%);opacity:.85;mask:repeating-linear-gradient(180deg,#000 0 14px,transparent 14px 20px);pointer-events:none}
+.tl3d__world{position:absolute;left:50%;top:58%;width:0;height:0;transform-style:preserve-3d}
+.tl3d__road{position:absolute;left:-150px;top:0;width:300px;height:8000px;transform-origin:50% 0;transform:rotateX(90deg) translateY(-400px);mask:linear-gradient(0deg,transparent,#000 30%)}
+.tl3d__road{background:repeating-linear-gradient(180deg,rgba(255,211,110,.75) 0 60px,transparent 60px 120px) 50% 0/10px 100% no-repeat,linear-gradient(90deg,rgba(255,62,154,.6) 0 2%,rgba(20,11,46,.92) 2% 98%,rgba(255,62,154,.6) 98%)}
+.tl3d__card{position:absolute;left:-115px;bottom:0;width:230px;padding:14px 16px;border-radius:14px;background:rgba(20,11,46,.88);border:1px solid rgba(255,236,246,.18);border-top:3px solid var(--k);color:#FFF4EC;text-decoration:none;box-shadow:0 20px 40px -18px rgba(0,0,0,.7);transform-origin:50% 100%;backface-visibility:hidden}
+.tl3d__card.is-cur{border-color:var(--k);box-shadow:0 0 0 1px var(--k),0 24px 50px -16px rgba(255,62,154,.6)}
+.tl3d__card time{display:block;font:600 12px var(--mono);color:#2EE6D6;margin:4px 0}
+.tl3d__card b{display:block;font-size:15px;line-height:1.25}
+.tl3d__kind{display:inline-block;padding:2px 8px;border-radius:999px;background:var(--k);color:#140B2E;font:800 10px var(--ui);letter-spacing:.08em;text-transform:uppercase}
+.tl3d__ctl{display:flex;align-items:center;gap:12px;max-width:640px;margin:16px auto 6px}
+.tl3d__ctl input{flex:1;accent-color:var(--flamingo)}
+.tl3d__now{text-align:center;margin:6px 0 2px;font-weight:700;min-height:1.5em}
+.tl3d__hint{text-align:center;margin:0;font-size:13px;color:var(--ink-3)}
+@media (max-width:640px){.tl3d__stage{height:380px}.tl3d__card{width:170px;left:-85px;padding:10px 12px}.tl3d__card b{font-size:13px}}
