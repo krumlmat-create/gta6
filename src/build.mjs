@@ -6,8 +6,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { site, support, chat, social, verify, indexNow } from './config.mjs';
 import { LANGS, T, CH, CHAPTERS, SEG } from './i18n.mjs';
-import { heroScene, motif, leonidaMap, clubBoard, leonidaBase } from './art.mjs';
-import { loadMap } from './mapdata.mjs';
+import { heroScene, motif, leonidaMap, clubBoard, leonidaBase, leonida3d } from './art.mjs';
+import { loadMap, AREAS } from './mapdata.mjs';
 import * as CL from './clubs.mjs';
 import { PERSONA_IDS, PERSONA_Q } from './persona.mjs';
 import { esc, readJson, norm, slugify, writer, typoCs, typoPl, words, uniq } from './lib.mjs';
@@ -270,6 +270,20 @@ ${scripts}
   const homeVids = VIDEOS.filter((v) => v.topic !== 'pribeh' && !v.spoiler).slice(0, 12);
   const segIcon = { zaciname: motif('zaciname'), penize: motif('penize'), missions: motif('pribeh'), trophies: motif('tajemstvi'), vehicles: motif('vozidla'), map: motif('mapa') };
   const segHref = { zaciname: P.chapter('zaciname'), penize: P.chapter('penize'), missions: P.missions, trophies: P.trophies, vehicles: P.vehicles, map: P.map };
+  // Leonida ve 3D: rychlá 2D mapa s odkazy na okresy; 3D model (three.js) se dočte líně v assets/leonida3d.js
+  const l3dSection = () => {
+    const L = t.l3d, reg = (id) => ITEMS('regions').find((r) => r.id === id);
+    const regions = [['lummox', 'lummox-county'], ['kelly', 'kelly-county'], ['leonard', 'leonard-county'], ['vicedale', 'vice-dale-county'], ['mariana', 'mariana-county'], ['keys', 'leonida-keys']].filter(([, id]) => reg(id)).map(([k, id]) => ({ k, id, name: esc(reg(id).name), href: href(P.region(id)) }));
+    const towns = Object.values(AREAS).filter((a) => a[4] === 2).map((a) => ({ name: a[0], x: a[2], y: a[3], k: a[1] }));
+    const { svg, data } = leonida3d(regions, towns, { alt: esc(L.alt) });
+    return `<section class="band l3d" data-l3d data-src="${asset('/assets/leonida3d.js')}?v=${site.updated}"><div class="wrap l3d__grid">
+<div class="l3d__txt reveal"><h2 class="h-sec">${esc(L.h)}</h2><p class="lead">${esc(L.lead)}</p>
+<p class="l3d__lbl">${esc(L.counties)}</p><ul class="l3d__list">${regions.map((r) => `<li><a class="l3d__chip" href="${r.href}" data-k="${r.k}"><i style="background:${data.regions.find((x) => x.k === r.k).c}"></i>${r.name}</a></li>`).join('')}</ul>
+<p><a class="btn btn--ghost btn--sm" href="${href(P.map)}">${esc(L.map)} →</a></p><p class="l3d__note">${esc(L.note)}</p></div>
+<div class="l3d__stage" data-loading="${esc(L.loading)}">${svg}<div class="l3d__gl" role="img" aria-label="${esc(L.alt)}" tabindex="-1"></div><p class="l3d__hint" aria-hidden="true">${esc(L.hint)}</p><span class="l3d__tip" aria-hidden="true"></span><span class="l3d__zoom"><button class="iconbtn" type="button" data-z="1" aria-label="${esc(L.zin)}">+</button><button class="iconbtn" type="button" data-z="-1" aria-label="${esc(L.zout)}">−</button></span></div>
+<script type="application/json" class="l3d__data">${json(data)}</script>
+</div></section>`;
+  };
   page(P.home, {
     title: '', desc: t.homeDesc(GUIDES.length, DBCOUNT), alt: altOf((l) => OTHER(l).home), bodyClass: 'home',
     ld: [{ '@context': 'https://schema.org', '@type': 'Organization', name: site.name, url: abs(P.home), logo: abs('/assets/icon-512.png'), ...(IG ? { sameAs: [IG] } : {}) }, { '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: abs(P.home), inLanguage: lang, potentialAction: { '@type': 'SearchAction', target: abs(P.search) + '?q={q}', 'query-input': 'required name=q' } }, { '@context': 'https://schema.org', '@type': 'VideoGame', name: 'Grand Theft Auto VI', gamePlatform: ['PlayStation 5', 'Xbox Series X|S'], publisher: 'Rockstar Games', datePublished: site.releaseDate }],
@@ -287,6 +301,7 @@ ${scripts}
 </section>
 <section class="band band--tight"><div class="wrap"><div class="segs">${t.quickItems.map(([l, k]) => `<a class="seg" href="${href(segHref[k])}">${segIcon[k]}<b>${esc(l)}</b></a>`).join('')}</div></div></section>
 ${news.length ? `<div class="wrap"><div class="ticker"><span class="ticker__label">${esc(t.newsH)}</span><div class="ticker__track">${[...news, ...news].map((a) => `<a href="${href(P.guide(a))}">${esc(tx(a.title))}</a>`).join('')}</div></div></div>` : ''}
+${l3dSection()}
 <section class="band"><div class="wrap"><div class="sec-head reveal"><div><h2 class="h-sec">${t.chaptersH}</h2><p class="lead">${t.chaptersLead}</p></div><a class="more" href="${href(P.guides)}">${t.allGuides}</a></div>
 <div class="cards">${CHAPTERS.map((id) => { const n = GUIDES.filter((a) => a.chapter === id).length; return `<a class="pc pal-${CH_PAL[id]} reveal" href="${href(P.chapter(id))}">${motif(id)}<span class="pc__stamp">${n ? t.count(n) : '—'}</span><span><span class="pc__name" style="display:block">${esc(C[id][0])}</span><span class="pc__blurb">${esc(C[id][1])}</span></span></a>`; }).join('')}</div></div></section>
 <section class="band band--tint"><div class="wrap"><div class="sec-head reveal"><div><h2 class="h-sec">${t.toolsH}</h2><p class="lead">${t.toolsLead}</p></div></div>
@@ -771,6 +786,7 @@ for (const f of fs.readdirSync(path.join(ROOT, 'src/assets'))) { const p = path.
 const nm = (p) => path.join(ROOT, 'node_modules', p);
 for (const [src, dst] of [['@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2', 'archivo-latin-wdth-normal.woff2'], ['@fontsource-variable/archivo/files/archivo-latin-ext-wdth-normal.woff2', 'archivo-latin-ext-wdth-normal.woff2'], ['@fontsource/mr-dafoe/files/mr-dafoe-latin-400-normal.woff2', 'mr-dafoe-latin-400-normal.woff2'], ['@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff2', 'jetbrains-mono-latin-500-normal.woff2']]) fs.copyFileSync(nm(src), path.join(OUT, 'assets/fonts', dst));
 fs.mkdirSync(path.join(OUT, 'assets/vendor'), { recursive: true });
+fs.cpSync(path.join(ROOT, 'src/assets/vendor'), path.join(OUT, 'assets/vendor'), { recursive: true }); // three.js (MIT) pro 3D scény, načítá se jen na vyžádání
 for (const [src, dst] of [['leaflet/dist/leaflet.js', 'leaflet.js'], ['leaflet/dist/leaflet.css', 'leaflet.css'], ['leaflet.markercluster/dist/leaflet.markercluster.js', 'leaflet.markercluster.js']]) fs.copyFileSync(nm(src), path.join(OUT, 'assets/vendor', dst));
 if (fs.existsSync(path.join(ROOT, 'static'))) fs.cpSync(path.join(ROOT, 'static'), OUT, { recursive: true }); // dlaždice oficiální mapy (static/tiles)
 

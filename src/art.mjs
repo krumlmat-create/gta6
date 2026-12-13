@@ -204,3 +204,27 @@ export const leonidaBase = (areas, counties) => `<svg class="lb" viewBox="0 0 10
 </g>
 <g class="lb-mk" data-mk></g>
 </svg>`;
+
+// Úvodní 3D scéna „Leonida ve 3D“: data pro low-poly model (assets/leonida3d.js) a rychlá 2D varianta (SVG s odkazy).
+// Vše je z vlastní schematické mapy výše (LB_*) a z oblastí v src/mapdata.mjs – žádná data ani assety Rockstaru.
+const L3_COLORS = { lummox: '#8B5CF6', kelly: '#FFB04A', leonard: '#2EE6D6', vicedale: '#FF3E9A', mariana: '#FF8A3D', keys: '#FFD36E' };
+const L3_KEYS = LB_ISLANDS.filter((p) => p.every(([, y]) => y > 1220));
+const L3_OTHER = LB_ISLANDS.filter((p) => !L3_KEYS.includes(p));
+const L3_PEAKS = [[150, 300], [185, 270], [220, 300], [250, 330], [180, 345], [215, 360], [120, 330], [300, 250], [90, 260]];
+const L3_CITY = [[716, 948], [800, 940], [880, 945], [888, 1040], [893, 1100], [880, 1160], [850, 1205], [790, 1228], [730, 1230], [716, 1150]];
+// regions: [{ k, id, name, href }] – k je klíč okresu (lummox…) nebo 'keys'; towns: [{ name, x, y, k }]
+export function leonida3d(regions, towns, labels) {
+  const poly = (r) => (r.k === 'keys' ? L3_KEYS : [LB_COUNTY_FILL[r.k]]);
+  const lbl = (r) => (r.k === 'keys' ? [470, 1370] : LB_COUNTY_LABEL[r.k]);
+  const data = {
+    regions: regions.map((r) => ({ ...r, c: L3_COLORS[r.k], p: poly(r), l: lbl(r) })),
+    islands: L3_OTHER, lakes: LB_LAKES, peaks: L3_PEAKS, city: L3_CITY, towns,
+  };
+  const svg = `<svg class="l3d__svg" viewBox="0 20 1000 1460" role="group" aria-label="${labels.alt}">
+<g class="l3d__isl">${L3_OTHER.map((p) => `<polygon points="${lbPts(p)}"/>`).join('')}</g>
+${data.regions.map((r) => `<a class="l3d__r" href="${r.href}" data-k="${r.k}" style="--c:${r.c}"><title>${r.name}</title>${r.p.map((p) => `<polygon points="${lbPts(p)}"/>`).join('')}<text x="${r.l[0]}" y="${r.l[1]}">${r.name}</text></a>`).join('')}
+<g class="l3d__lakes">${LB_LAKES.map(([cx, cy, rx, ry]) => `<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}"/>`).join('')}</g>
+<g class="l3d__towns">${towns.map((t) => `<circle cx="${t.x}" cy="${t.y}" r="6"/>`).join('')}</g>
+</svg>`;
+  return { svg, data };
+}

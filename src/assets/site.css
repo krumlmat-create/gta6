@@ -1028,3 +1028,53 @@ html.imap-lock,html.imap-lock body{overflow:hidden}
 .lchip[aria-pressed=false] .lchip__ic{opacity:.45!important;filter:saturate(.4)}
 .lsrow__n .lsrow__ic{margin-right:0}
 
+
+/* ===== Leonida ve 3D (titulní stránka) – 2D SVG je výchozí, 3D canvas se přidá líně ===== */
+.l3d__grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:center}
+.l3d__lbl{margin:22px 0 10px;font:700 12px/1 var(--ui);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
+.l3d__list{list-style:none;margin:0 0 22px;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.l3d__chip{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid var(--line-2);border-radius:var(--pill);background:var(--card);color:var(--ink);font-weight:650;font-size:14px;text-decoration:none;transition:background .2s,border-color .2s,transform .2s}
+.l3d__chip i{width:10px;height:10px;border-radius:3px;transform:rotate(45deg);flex:none}
+.l3d__chip:hover,.l3d__chip.is-hot{background:var(--card-hi);border-color:var(--flamingo);transform:translateY(-2px)}
+.l3d__chip:focus-visible{outline:3px solid var(--gulf);outline-offset:2px}
+.l3d__note{margin-top:14px;font-size:13px;color:var(--ink-3)}
+.l3d__stage{position:relative;aspect-ratio:4/5;max-height:640px;width:100%;margin-inline:auto;border-radius:var(--r-lg);overflow:hidden;isolation:isolate;
+ background:radial-gradient(120% 80% at 50% 0%,#3A1B66 0%,#1C1040 45%,#0E0824 100%);border:1px solid rgba(255,236,246,.14);box-shadow:var(--shadow),inset 0 0 80px rgba(255,62,154,.08)}
+.l3d__stage::after{content:"";position:absolute;inset:auto 0 0 0;height:30%;background:linear-gradient(transparent,rgba(14,8,36,.7));pointer-events:none;z-index:1}
+.l3d__svg{position:absolute;inset:6% 10%;width:80%;height:88%;transition:opacity .6s,transform .6s}
+.l3d__svg .l3d__isl polygon{fill:#3A2A66;stroke:rgba(255,236,246,.25);stroke-width:2}
+.l3d__r polygon{fill:var(--c);fill-opacity:.42;stroke:var(--c);stroke-width:3;stroke-linejoin:round;transition:fill-opacity .2s}
+.l3d__r text{fill:#FFF4EC;font:800 30px var(--display);text-anchor:middle;paint-order:stroke;stroke:#140B2E;stroke-width:6px;pointer-events:none}
+.l3d__r:hover polygon,.l3d__r:focus-visible polygon,.l3d__r.is-hot polygon{fill-opacity:.8}
+.l3d__r:focus-visible{outline:none}.l3d__r:focus-visible polygon{stroke:#fff;stroke-width:5}
+.l3d__lakes ellipse{fill:#2EE6D6;fill-opacity:.35}
+.l3d__towns circle{fill:#FFF4EC;opacity:.85}
+.l3d__gl{position:absolute;inset:0;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .8s;touch-action:pan-y;cursor:grab}
+.l3d__gl:active{cursor:grabbing}.l3d__gl.is-hover{cursor:pointer}
+.l3d__gl canvas{display:block;width:100%!important;height:100%!important}
+.l3d__hint,.l3d__zoom{position:absolute;z-index:2;opacity:0;transition:opacity .6s}
+.l3d__hint{left:16px;top:12px;right:16px;margin:0;font-size:12px;color:#D9CCE8;pointer-events:none}
+.l3d__zoom{right:12px;bottom:10px;display:flex;gap:6px}
+.l3d__zoom .iconbtn{background:rgba(20,11,46,.75);color:#FFF4EC;border-color:rgba(255,236,246,.25)}
+.l3d__tip{position:absolute;z-index:3;left:0;top:0;padding:6px 10px;border-radius:8px;background:rgba(20,11,46,.9);border:1px solid var(--flamingo);color:#FFF4EC;font:700 13px var(--ui);pointer-events:none;opacity:0;transform:translate(-50%,-130%);white-space:nowrap;transition:opacity .15s}
+.l3d__tip.is-on{opacity:1}
+.l3d__stage.is-loading::before{content:attr(data-loading);position:absolute;z-index:2;bottom:14px;left:16px;font:600 12px var(--ui);color:#D9CCE8}
+.l3d__stage.is-3d .l3d__svg{opacity:0;transform:scale(.96);visibility:hidden;transition:opacity .6s,transform .6s,visibility 0s .6s}
+.l3d__stage.is-3d .l3d__gl,.l3d__stage.is-3d .l3d__hint,.l3d__stage.is-3d .l3d__zoom{opacity:1;visibility:visible}
+.l3d__stage.is-3d .l3d__gl{pointer-events:auto}
+.l3d__stage:not(.is-3d) .l3d__zoom,.l3d__stage:not(.is-3d) .l3d__hint{visibility:hidden}
+@media (max-width:860px){.l3d__grid{grid-template-columns:1fr;gap:22px}.l3d__stage{aspect-ratio:1/1;max-height:520px}.l3d__svg{inset:4% 18%;width:64%;height:92%}}
+@media (prefers-reduced-motion:reduce){.l3d__svg,.l3d__gl,.l3d__chip{transition:none}}
+
+/* ===== Hloubka karet (náklon za myší / telefonem) ===== */
+.tiltable{--tx:0;--ty:0}
+.js .tiltable:is(:not(.reveal),.is-in){transform:perspective(900px) rotateX(calc((var(--ty) + var(--gy,0)*.5)*-5deg)) rotateY(calc((var(--tx) + var(--gx,0)*.5)*7deg));transition:transform .45s cubic-bezier(.2,.8,.2,1),opacity .6s,border-color .15s,background .15s;transform-style:preserve-3d}
+.js .tiltable.is-tilt:is(:not(.reveal),.is-in){transform:perspective(900px) rotateX(calc(var(--ty)*-5deg)) rotateY(calc(var(--tx)*7deg)) translateY(-4px);transition:transform .1s linear,opacity .6s,border-color .15s,background .15s}
+.pc.tiltable svg{transform:translate3d(calc((var(--tx) + var(--gx,0))*-10px),calc((var(--ty) + var(--gy,0))*-10px),0);transition:transform .3s}
+.pc.tiltable::after{background:radial-gradient(120% 80% at var(--mx,100%) var(--my,0%),rgba(255,255,255,.24),transparent 55%),linear-gradient(0deg,rgba(20,11,46,.55),transparent 60%)}
+.tool.tiltable.is-tilt,.dbc.tiltable.is-tilt,.g.tiltable.is-tilt{background-image:radial-gradient(90% 70% at var(--mx) var(--my),rgba(255,255,255,.09),transparent 60%);box-shadow:0 22px 40px -24px rgba(255,62,154,.45)}
+@media (prefers-reduced-motion:reduce){.tiltable{transform:none!important}}
+.l3d__lab{position:absolute;z-index:2;left:0;top:0;padding:3px 8px;border-radius:6px;background:rgba(20,11,46,.62);color:#FFF4EC;font:800 11px/1.2 var(--ui);letter-spacing:.06em;text-transform:uppercase;pointer-events:none;white-space:nowrap;transition:background .2s,opacity .3s}
+.l3d__lab.is-hot{background:var(--flamingo)}
+.l3d__gl:focus-visible{outline:3px solid var(--gulf);outline-offset:-3px}
+@media (max-width:560px){.l3d__lab{font-size:9.5px;padding:2px 6px}}

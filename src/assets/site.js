@@ -258,6 +258,35 @@
     $('[data-q-start]', qz)?.addEventListener('click', start);
   }
 
+  // ---------- Leonida ve 3D: 2D mapa hned, 3D (three.js) líně jen s WebGL, bez reduced-motion a úspory dat ----------
+  const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const conn = navigator.connection || {};
+  $$('[data-l3d]').forEach((sec) => {
+    const stage = $('.l3d__stage', sec);
+    const hot = (k, on) => $$(`[data-k="${k}"]`, sec).forEach((el) => el.classList.toggle('is-hot', on));
+    $$('[data-k]', sec).forEach((el) => { const k = el.dataset.k; ['mouseenter', 'focus'].forEach((e) => el.addEventListener(e, () => hot(k, true))); ['mouseleave', 'blur'].forEach((e) => el.addEventListener(e, () => hot(k, false))); });
+    if (RM || conn.saveData || /(^|-)2g$/.test(conn.effectiveType || '') || !('IntersectionObserver' in window)) return;
+    let gl = null; try { const c = document.createElement('canvas'); gl = c.getContext('webgl2') || c.getContext('webgl'); } catch { gl = null; }
+    if (!gl) return;
+    const io = new IntersectionObserver((es) => { if (!es.some((e) => e.isIntersecting)) return; io.disconnect(); stage.classList.add('is-loading');
+      import(sec.dataset.src).then((m) => m.default(sec)).catch(() => {}).finally(() => stage.classList.remove('is-loading')); }, { rootMargin: '300px 0px' });
+    io.observe(sec);
+  });
+
+  // ---------- Hloubka karet: náklon za myší (desktop) a jemně podle náklonu telefonu ----------
+  if (!RM) {
+    const cards = $$('.pc, .tool, .dbc, .g');
+    if (matchMedia('(hover: hover) and (pointer: fine)').matches) cards.forEach((el) => {
+      el.classList.add('tiltable'); let raf = 0;
+      el.addEventListener('pointermove', (e) => { const r = el.getBoundingClientRect(); const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height; cancelAnimationFrame(raf); raf = requestAnimationFrame(() => { el.style.setProperty('--tx', (x * 2 - 1).toFixed(3)); el.style.setProperty('--ty', (y * 2 - 1).toFixed(3)); el.style.setProperty('--mx', (x * 100).toFixed(1) + '%'); el.style.setProperty('--my', (y * 100).toFixed(1) + '%'); el.classList.add('is-tilt'); }); });
+      el.addEventListener('pointerleave', () => { cancelAnimationFrame(raf); el.classList.remove('is-tilt'); el.style.setProperty('--tx', 0); el.style.setProperty('--ty', 0); });
+    });
+    else if (cards.length && 'DeviceOrientationEvent' in window && typeof DeviceOrientationEvent.requestPermission !== 'function') {
+      cards.forEach((el) => el.classList.add('tiltable')); let raf = 0, b0 = null, g0 = null; const root = document.documentElement;
+      addEventListener('deviceorientation', (e) => { if (e.beta == null) return; if (b0 == null) { b0 = e.beta; g0 = e.gamma; } cancelAnimationFrame(raf); raf = requestAnimationFrame(() => { const cl = (v) => Math.max(-1, Math.min(1, v)); root.style.setProperty('--gx', cl((e.gamma - g0) / 30).toFixed(3)); root.style.setProperty('--gy', cl((e.beta - b0) / 30).toFixed(3)); }); }, { passive: true });
+    }
+  }
+
   // ---------- PWA ----------
   if ('serviceWorker' in navigator && !S.preview && location.protocol === 'https:') addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
   addEventListener('offline', () => toast(S.offline || 'Offline'));
