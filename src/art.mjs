@@ -39,11 +39,11 @@ export function heroScene() {
  ${palm}
 </defs>
 <rect width="1600" height="900" fill="url(#sky)"/>
-<g fill="#FFE9F4" opacity=".7">${Array.from({ length: 36 }, () => `<circle cx="${(rnd() * 1600).toFixed(0)}" cy="${(rnd() * 260).toFixed(0)}" r="${(0.6 + rnd() * 1.4).toFixed(1)}"/>`).join('')}</g>
-<circle cx="1110" cy="470" r="330" fill="#FF7A59" opacity=".38" filter="url(#bigglow)"/>
-<circle cx="1110" cy="470" r="230" fill="url(#sun)" mask="url(#sunStripes)"/>
-<g>${far}</g>
-<g>${mid}</g>
+<g class="hz-stars" fill="#FFE9F4" opacity=".7">${Array.from({ length: 36 }, () => `<circle cx="${(rnd() * 1600).toFixed(0)}" cy="${(rnd() * 260).toFixed(0)}" r="${(0.6 + rnd() * 1.4).toFixed(1)}"/>`).join('')}</g>
+<g class="hz-sun"><circle cx="1110" cy="470" r="330" fill="#FF7A59" opacity=".38" filter="url(#bigglow)"/>
+<circle cx="1110" cy="470" r="230" fill="url(#sun)" mask="url(#sunStripes)"/></g>
+<g class="hz-far">${far}</g>
+<g class="hz-mid">${mid}</g>
 <!-- art deco hotely s neonem -->
 <g class="deco">
  <path d="M980 668V470h36v-26h20v-30h40v30h20v26h36v198z" fill="#1A0C38"/>
