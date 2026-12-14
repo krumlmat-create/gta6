@@ -3293,6 +3293,13 @@
      }
     },
     {
+     "type": "warn",
+     "text": {
+      "en": "Before update 1.003.001 (December 8), dying during the heist could leave the van without the explosive bags, and the mission couldn't continue. Update the game before you play it.",
+      "cs": "Před aktualizací 1.003.001 (8. prosince) mohly po smrti během loupeže v dodávce chybět tašky s výbušninami a mise pak nešla dokončit. Před hraním hru aktualizuj."
+     }
+    },
+    {
      "type": "h",
      "text": {
       "en": "Rewards and unlocks",
@@ -3309,7 +3316,8 @@
    ],
    "related": [
     "mission-hidden-charges",
-    "mission-bricked-up"
+    "mission-bricked-up",
+    "gta-6-update-1-003-001"
    ],
    "sources": [
     {
@@ -3319,9 +3327,13 @@
     {
      "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
      "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "Rockstar Support – GTAVI Title Update 930.087.001 Notes (PS5 / Xbox Series X|S)",
+     "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
     }
    ],
-   "updated": "2026-11-28"
+   "updated": "2026-12-13"
   }
  ]
 }
