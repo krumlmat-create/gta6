@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-14",
  "articles": [
   {
    "id": "mission-ocean-beach",
@@ -3122,7 +3122,7 @@
     "vc-baby"
    ],
    "spoiler": true,
-   "status": "reported",
+   "status": "confirmed",
    "difficulty": "easy",
    "time": {
     "en": "10 min",
@@ -3174,8 +3174,8 @@
     {
      "type": "warn",
      "text": {
-      "en": "Choice: help Mattia and he makes the birth, and he and Jason can make peace. Refuse and the mission ends at once: Mattia breaks his leg jumping off the balcony, Dardan drives him and there is no reconciliation scene. The sources give no link to the endings.",
-      "cs": "Volba: pomoz Mattiovi a stihne porod, s Jasonem se mohou usmířit. Odmítni a mise okamžitě končí: Mattia si zlomí nohu skokem z balkonu, odveze ho Dardan a žádná scéna usmíření nenásleduje. Zdroje neuvádějí vazbu na konce."
+      "en": "Choice: help Mattia and he makes the birth. At the hospital he offers Jason his hand, and whether you shake it or brush him off doesn't change what follows. Refuse and the mission ends at once: Mattia jumps off the balcony, breaks his leg and still ends up in hospital, with no reconciliation scene. None of the guides links this choice to the endings.",
+      "cs": "Volba: když Mattiovi pomůžeš, stihne porod. V nemocnici pak Jasonovi podá ruku a je jedno, jestli ji přijmeš, nebo ho odbydeš – na dalším ději to nic nemění. Když odmítneš, mise hned skončí: Mattia skočí z balkonu, zlomí si nohu a v nemocnici skončí stejně, jen bez usmíření. Žádný z návodů tuhle volbu nespojuje s konci hry."
      }
     }
    ],
@@ -3192,9 +3192,13 @@
     {
      "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
      "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "Insider Gaming – Should you help Mattia in GTA 6? (VC Baby)",
+     "url": "https://insider-gaming.com/should-you-help-mattia-in-gta-6-vc-baby/"
     }
    ],
-   "updated": "2026-11-28"
+   "updated": "2026-12-14"
   },
   {
    "id": "mission-operation-savage-glory",

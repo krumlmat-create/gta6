@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-14",
  "sources": [
   {
    "title": "Take-Two press release, 20 Nov 2026",
@@ -247,13 +247,15 @@
     "cs": "Hodnocení kritiků"
    },
    "value": {
-    "en": "Metacritic 99 (tied with Ocarina of Time as the highest on the site); OpenCritic top critic average 99.",
-    "cs": "Metacritic 99 (shodně s Ocarina of Time nejvyšší na webu); OpenCritic průměr špičkových kritiků 99."
+    "en": "Metacritic 98 on PS5 (it launched at 99, level with Ocarina of Time as the highest on the site, and slipped to 98 in December after a 7/10 review); OpenCritic top critic average 99.",
+    "cs": "Metacritic 98 na PS5 (při vydání 99, stejně jako Ocarina of Time nejvýš na webu, v prosinci po recenzi 7/10 klesl na 98); OpenCritic průměr špičkových kritiků 99."
    },
    "sources": [
     "https://www.dexerto.com/gta/gta-6-is-the-joint-best-reviewed-game-of-the-all-time-3429300/",
     "https://www.gamerfuzion.com/gta-6-reviews-metacritic-99-opencritic-roundup/",
-    "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records"
+    "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records",
+    "https://www.levelup.com/en/news/gta-6-is-no-longer-the-highest-rated-game-of-all-time-despite-winning-goty-and-beating-zelda-ocarina-of-time-at-the-game-awards-2026/",
+    "https://www.nacionale.com/en/articles/did-gta-6-lose-metacritic-record-score-98-jimquisition-review-ocarina-of-time"
    ]
   },
   {
@@ -512,7 +514,7 @@
  "ratings": [
   {
    "source": "Metacritic (PS5, out of 100)",
-   "score": 99,
+   "score": 98,
    "url": "https://www.metacritic.com/game/grand-theft-auto-vi/"
   },
   {

@@ -1,6 +1,143 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "articles": [
+  {
+   "id": "gta-6-vice-city-dreamin-circoloco-album",
+   "slug": {
+    "en": "gta-6-vice-city-dreamin-circoloco-album",
+    "cs": "gta-6-album-vice-city-dreamin-circoloco"
+   },
+   "chapter": "novinky",
+   "kind": "news",
+   "title": {
+    "en": "Vice City Dreamin': CircoLoco Records' GTA 6 album arrives in March 2027",
+    "cs": "Vice City Dreamin': album CircoLoco Records z GTA 6 vyjde v březnu 2027"
+   },
+   "summary": {
+    "en": "Rockstar has announced an album with every track from CircoLoco Records Radio, the game's house and techno station. It's due in March 2027, and pre-saves and a first single are already out.",
+    "cs": "Rockstar ohlásil album se všemi skladbami z CircoLoco Records Radio, herní stanice s house a technem. Vyjde v březnu 2027 a už teď si ho můžeš předem uložit a poslechnout první singl."
+   },
+   "tags": [
+    "hudba",
+    "soundtrack",
+    "circoloco",
+    "radio",
+    "rockstar"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "At the start of December Rockstar used its Newswire to announce Vice City Dreamin', a new album from CircoLoco Records. It collects the complete set of tracks heard on CircoLoco Records Radio – the game's home of underground house and techno, hosted by Seth Troxler and Antonio Carbonaro – and arrives in March 2027. There's no exact day yet.",
+      "cs": "Rockstar začátkem prosince na Newswire ohlásil Vice City Dreamin', nové album od CircoLoco Records. Obsahuje kompletní výběr skladeb z CircoLoco Records Radio – herního domova undergroundového house a techna, které moderují Seth Troxler a Antonio Carbonaro – a vyjde v březnu 2027. Přesný den zatím známý není."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "What",
+       "cs": "Co"
+      },
+      {
+       "en": "Details",
+       "cs": "Podrobnosti"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Release",
+        "cs": "Vydání"
+       },
+       {
+        "en": "March 2027, exact day not announced",
+        "cs": "Březen 2027, přesný den zatím neoznámen"
+       }
+      ],
+      [
+       {
+        "en": "Contents",
+        "cs": "Obsah"
+       },
+       {
+        "en": "Every track from CircoLoco Records Radio, whose official in-game list has 27 songs",
+        "cs": "Všechny skladby z CircoLoco Records Radio, jejíž oficiální seznam ve hře má 27 skladeb"
+       }
+      ],
+      [
+       {
+        "en": "Artists named so far",
+        "cs": "Zatím jmenovaní interpreti"
+       },
+       {
+        "en": "Skream, Prospa, ANOTR, Jimi Jules, PAWSA, Jamback and more",
+        "cs": "Skream, Prospa, ANOTR, Jimi Jules, PAWSA, Jamback a další"
+       }
+      ],
+      [
+       {
+        "en": "First single",
+        "cs": "První singl"
+       },
+       {
+        "en": "Addicted by Larry Latenight, already on streaming services",
+        "cs": "Addicted od Larryho Latenighta, už na streamovacích službách"
+       }
+      ],
+      [
+       {
+        "en": "Pre-save",
+        "cs": "Předuložení"
+       },
+       {
+        "en": "Open now on streaming services",
+        "cs": "Už teď na streamovacích službách"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "It's the third album tied to the game, after GTA VI: The Album (with its Deluxe Edition from November 23) and Justice's Grand Theft Auto VI: Original Score, which came out on December 11.",
+      "cs": "Jde o třetí album ke hře po GTA VI: The Album (s rozšířenou edicí z 23. listopadu) a Grand Theft Auto VI: Original Score od Justice, který vyšel 11. prosince."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Want to hear the station now? Tune in to CircoLoco Records Radio in any car – on foot you need headphones first.",
+      "cs": "Chceš stanici slyšet hned? Nalaď CircoLoco Records Radio v libovolném autě – pěšky potřebuješ nejdřív sluchátka."
+     }
+    }
+   ],
+   "related": [
+    "what-s-next-for-gta-6-soundtrack-original",
+    "how-change-radio-station-gta-6",
+    "how-listen-to-music-on-foot-gta-6",
+    "gta-6-trailer-songs-and-which-radio-station-plays-them"
+   ],
+   "sources": [
+    {
+     "title": "Rockstar Newswire – CircoLoco Records Presents Vice City Dreamin'",
+     "url": "https://www.rockstargames.com/newswire/article/o3953831k8932o/circoloco-records-presents-vice-city-dreamin"
+    },
+    {
+     "title": "Static Multimedia – Vice City Dreamin' album for March 2027",
+     "url": "https://staticmultimedia.com/circoloco-records-and-rockstar-games-announce-vice-city-dreamin-album-for-march-2027/"
+    },
+    {
+     "title": "Endgame Tools – GTA 6 Vice City Dreamin': CircoLoco radio album in March 2027",
+     "url": "https://endgametools.com/en/gta-6/news/gta-6-vice-city-dreamin"
+    }
+   ],
+   "updated": "2026-12-14"
+  },
   {
    "id": "gta-6-update-1-003-001",
    "slug": {
