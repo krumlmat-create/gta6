@@ -544,6 +544,26 @@
    ]
   },
   {
+   "id": "vice-city-dreamin",
+   "date": "2026-12-04",
+   "title": {
+    "en": "CircoLoco Records announces Vice City Dreamin'",
+    "cs": "CircoLoco Records ohlašuje Vice City Dreamin'"
+   },
+   "desc": {
+    "en": "Rockstar's Newswire announced an album with every track from the in-game station CircoLoco Records Radio, due in March 2027. Pre-saves opened alongside a first single, Addicted by Larry Latenight.",
+    "cs": "Rockstar na Newswire ohlásil album se všemi skladbami z herní stanice CircoLoco Records Radio, které vyjde v březnu 2027. Spolu s možností předuložení vyšel i první singl, Addicted od Larryho Latenighta."
+   },
+   "kind": "music",
+   "youtubeId": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.rockstargames.com/newswire/article/o3953831k8932o/circoloco-records-presents-vice-city-dreamin",
+    "https://staticmultimedia.com/circoloco-records-and-rockstar-games-announce-vice-city-dreamin-album-for-march-2027/",
+    "https://endgametools.com/en/gta-6/news/gta-6-vice-city-dreamin"
+   ]
+  },
+  {
    "id": "patch-1-003-001",
    "date": "2026-12-08",
    "title": {

@@ -988,8 +988,8 @@
     "cs": "Co nás čeká: soundtrack, Original Score a další obsah"
    },
    "summary": {
-    "en": "GTA 6's music releases – The Album, its Deluxe Edition and Justice's Original Score (out December 11) – plus what Rockstar has (and hasn't) confirmed so far.",
-    "cs": "Hudební vydání ke GTA 6 – The Album, jeho Deluxe Edition a Original Score od Justice (vyšel 11. prosince) – a přehled toho, co Rockstar zatím (ne)potvrdil."
+    "en": "GTA 6's music releases – The Album, its Deluxe Edition, Justice's Original Score (out December 11) and CircoLoco Records' Vice City Dreamin' (March 2027) – plus what Rockstar has (and hasn't) confirmed so far.",
+    "cs": "Hudební vydání ke GTA 6 – The Album, jeho rozšířená edice, Original Score od Justice (vyšel 11. prosince) a Vice City Dreamin' od CircoLoco Records (březen 2027) – a co Rockstar zatím potvrdil a co ne."
    },
    "tags": [
     "hudba",
@@ -1013,6 +1013,13 @@
      "text": {
       "en": "Grand Theft Auto VI: Original Score – the game's original music by the French duo Justice – came out on December 11, 2026. On streaming services it has 51 tracks: the 30 that are also on the 2CD and triple-vinyl editions plus 21 digital bonus tracks, more than three hours of music in total. Guests include Michael McDonald (Starting From Zero), The Weeknd (My Only Vice), Djo (The Night's Coming) and Tame Impala, SZA and King Gizzard & The Lizard Wizard (Flower in a Hurricane).",
       "cs": "Grand Theft Auto VI: Original Score – původní hudba ze hry od francouzského dua Justice – vyšel 11. prosince 2026. Na streamovacích službách má 51 skladeb: 30, které jsou i na 2CD a trojitém vinylu, a k nim 21 digitálních bonusů, dohromady přes tři hodiny hudby. Hostují Michael McDonald (Starting From Zero), The Weeknd (My Only Vice), Djo (The Night’s Coming) a Tame Impala, SZA a King Gizzard & The Lizard Wizard (Flower in a Hurricane)."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Next up is Vice City Dreamin' from CircoLoco Records, due in March 2027: an album with every track from CircoLoco Records Radio, the game's house and techno station. Pre-saves are open and the first single, Addicted by Larry Latenight, is already streaming.",
+      "cs": "Na řadě je Vice City Dreamin' od CircoLoco Records, které vyjde v březnu 2027: album se všemi skladbami z CircoLoco Records Radio, herní stanice s house a technem. Předem si ho můžeš uložit už teď a první singl, Addicted od Larryho Latenighta, je venku na streamovacích službách."
      }
     },
     {
@@ -1046,6 +1053,16 @@
        {
         "en": "Released December 11, 2026 (51 tracks digitally)",
         "cs": "vyšlo 11. 12. 2026 (digitálně 51 skladeb)"
+       }
+      ],
+      [
+       {
+        "en": "Vice City Dreamin' (CircoLoco Records)",
+        "cs": "Vice City Dreamin' (CircoLoco Records)"
+       },
+       {
+        "en": "Announced, out in March 2027",
+        "cs": "Ohlášeno, vyjde v březnu 2027"
        }
       ],
       [
@@ -1112,12 +1129,21 @@
     {
      "title": "GTASIX – GTA 6 score album out now: 51 tracks by Justice",
      "url": "https://gtasix.org/en/news/gta6-original-score-out-51-tracks/"
+    },
+    {
+     "title": "Rockstar Newswire – CircoLoco Records Presents Vice City Dreamin'",
+     "url": "https://www.rockstargames.com/newswire/article/o3953831k8932o/circoloco-records-presents-vice-city-dreamin"
+    },
+    {
+     "title": "Static Multimedia – Vice City Dreamin' album for March 2027",
+     "url": "https://staticmultimedia.com/circoloco-records-and-rockstar-games-announce-vice-city-dreamin-album-for-march-2027/"
     }
    ],
-   "updated": "2026-12-13",
+   "updated": "2026-12-14",
    "legacyId": "co-prijde-hudba-a-dalsi-obsah",
    "related": [
-    "gta-6-game-awards-2026-game-of-the-year"
+    "gta-6-game-awards-2026-game-of-the-year",
+    "gta-6-vice-city-dreamin-circoloco-album"
    ]
   }
  ]
