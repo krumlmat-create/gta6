@@ -66,6 +66,7 @@
   const PC = ['#FFD23F', '#FF3E9A', '#21C8BE', '#5B8CFF', '#FF7A1A', '#A374FF'];
   const F = Object.assign({ found: !!ls.get('map:hide', false), fav: false, ok: false, miss: false, approx: false }, ls.get('map:flt', {}) || {});
   let showNames = ls.get('map:names', true) !== false;
+  let v3 = null; // otevřený 3D pohled (map3d.js)
   let D = null, sel = new Set(), area = null, q = '', mode = null, pinning = false, flash = null, openId = null;
   const noteOpen = new Set();
 
@@ -139,7 +140,7 @@
   const visible = () => D.items.filter(pass);
   const byArea = (list) => { const m = new Map(); for (const it of list) { const a = it[2] || '_'; if (!m.has(a)) m.set(a, []); m.get(a).push(it); } return m; };
   const color = (list) => { const c = {}; for (const it of list) c[it[1]] = (c[it[1]] || 0) + 1; const top = Object.entries(c).sort((a, b) => b[1] - a[1])[0]; return top ? D.layers[+top[0]].c : '#888'; };
-  function drawMarkers() { if (!D) return; cluster.clearLayers(); cluster.addLayers(visible().filter((it) => it[7] != null).map(markerFor)); drawPins(); relayout(); }
+  function drawMarkers() { if (!D) return; cluster.clearLayers(); cluster.addLayers(visible().filter((it) => it[7] != null).map(markerFor)); drawPins(); relayout(); if (v3) v3.update(visible()); }
   const refreshAll = () => { drawMarkers(); renderList(); };
 
   // ---------- vlastní značky ----------
@@ -290,9 +291,25 @@
   document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement && root.classList.contains('is-full')) toggleFull(false); });
   $$('[data-zoom]', root).forEach((b) => b.addEventListener('click', () => { const v = b.dataset.zoom; if (v === '0') map.flyToBounds(LAND, { duration: reduce ? 0 : 0.6 }); else if (v === '+') map.zoomIn(0.75); else map.zoomOut(0.75); }));
   $('[data-full]', root)?.addEventListener('click', () => toggleFull());
+  // 3D pohled (map3d.js + three.js) se načte až po kliknutí; jen s WebGL, bez reduced-motion a úspory dat. Jinak tlačítko zůstane skryté.
+  const b3 = $('[data-3d]', root); let v3busy = false;
+  const can3d = () => { if (reduce || !cfg.map3d || (navigator.connection || {}).saveData) return false; try { const c = document.createElement('canvas'); return !!(c.getContext('webgl2') || c.getContext('webgl')); } catch { return false; } };
+  const toggle3d = async () => {
+    if (v3busy || !D) return; if (v3) { v3.close(); return; }
+    v3busy = true; b3.classList.add('is-loading'); b3.setAttribute('aria-busy', 'true');
+    try {
+      const m = await import(cfg.map3d); const c = map.getCenter(); map.closePopup(); stopPinning();
+      v3 = m.default({ stage: $('.imap__stage', root), T, D, found, tileUrl: cfg.tileUrl, hasTile, sea: MAN && MAN.sea, items: visible(), center: { x: c.lng, y: c.lat, z: map.getZoom() },
+        onArea: (a) => { area = a; mode = null; sync(); renderList(); if (D.areas[a][4] > 1) showHull(a, true); else clearHull(true); },
+        onPick: (it) => setTimeout(() => openItem(it, true), 30),
+        onClose: (view) => { v3 = null; root.classList.remove('is-3d'); b3.setAttribute('aria-pressed', 'false'); if (view) map.setView(ll(view.x, view.y), view.z, { animate: false }); b3.focus({ preventScroll: true }); } });
+      root.classList.add('is-3d'); b3.setAttribute('aria-pressed', 'true');
+    } catch { v3 = null; toast(T.v3dErr); } finally { v3busy = false; b3.classList.remove('is-loading'); b3.removeAttribute('aria-busy'); }
+  };
+  if (b3 && can3d()) { b3.hidden = false; b3.addEventListener('click', toggle3d); }
   $('.imap__ctl [data-addpin]', root)?.addEventListener('click', () => (pinning ? stopPinning() : startPinning()));
   document.addEventListener('keydown', (e) => {
-    if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey || !D) return;
+    if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey || !D || v3) return;
     if (/input|textarea|select/i.test(e.target.tagName || '') || e.target.isContentEditable) return;
     const r = root.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return;
     if (elMap.contains(e.target) && /^[-+=_]$/.test(e.key)) return; // Leaflet má vlastní +/−, když je mapa zaměřená
