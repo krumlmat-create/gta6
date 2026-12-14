@@ -64,3 +64,13 @@ Podrobný rozbor GTABase (mapa, cheaty, 100 %, databáze) a matice pokrytí je v
 - **SEO**:
   - Už máme canonical, hreflang en/cs/pl, strukturovaná data a sitemapu.
   - Nově máme ověřovací značky (Google, Seznam, Bing) a IndexNow (Seznam, Bing).
+
+## Aktualizace 13. 12. 2026: PowerPyx a VGC
+- **PowerPyx** (https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/, https://www.powerpyx.com/guide/gta-6-grand-theft-auto-vi/)
+  - **Lépe než my:** rozsah. Průchod má kolem 150 položek (prolog a kapitoly 1–5, značky „Optional“, „Missable“, „Jason/Lucia only“), zhruba 69 vedlejších úkolů Strangers & Freaks a desítky stránek sběratelských předmětů a „Standout“ vozidel. Silná značka (YouTube 1,25 mil. odběratelů).
+  - **Hůř než my:** dlouhé ploché seznamy bez vyhledávání a filtrů v rámci stránky, duplicitní položky, žádné interaktivní nástroje (mapa, porovnání, tracker), jen angličtina, žádné 3D ani vizualizace.
+  - **Co převzít jako nápad (vlastními slovy):** jednotné štítky misí „zmeškatelná / jen Jason / jen Lucia“ a varování „bez opakování misí, ukládej ručně“.
+- **Video Games Chronicle** (https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/, aktualizováno 10. 12. 2026)
+  - **Lépe:** jeden přehledný rozcestník se sekcí „co potřebuješ vědět“ a jasnými upozorněními na body bez návratu (konec kapitoly 1, Sunset v kapitole 4).
+  - **Hůř:** sběratelské předměty skoro chybí (3 položky), žádná mapa ani nástroje, komentáře za Patreonem, cenové tabulky hardwaru v návodu, jen angličtina.
+- **Závěr:** v interaktivitě, jazycích a vizuálu jsme napřed; nově máme 3D Leonidu, 3D porovnání a lokátor regionů, které žádný z nich nemá. V počtu stránek vedlejších úkolů (Strangers & Freaks) a sběratelských předmětů jsme za PowerPyx – přidáno do backlogu.
