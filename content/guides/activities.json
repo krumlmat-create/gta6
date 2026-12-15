@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-14",
  "articles": [
   {
    "id": "pilot-pete-missions-gta-6",
@@ -3398,22 +3398,28 @@
   },
   {
    "id": "fishing-in-gta-6-controls-lures-species",
+   "slug": {
+    "en": "fishing-gta-6-controls-lures-where-fish",
+    "cs": "rybareni-gta-6-ovladani-nastrahy-kde-rybarit"
+   },
    "chapter": "aktivity",
    "kind": "guide",
    "title": {
-    "en": "Fishing in GTA 6: controls, lures, where to fish and what counts",
-    "cs": "Rybaření v GTA 6: ovládání, nástrahy, kde rybařit a co se počítá"
+    "en": "Fishing in GTA 6: controls, every lure, the Candy fish and what counts",
+    "cs": "Rybaření v GTA 6: ovládání, všechny nástrahy, Candy fish a co se počítá"
    },
    "summary": {
-    "en": "Fishing is open from the start as Jason. Controls on PS5/Xbox, the starter lures, where to buy better ones and how the 35 fish are tracked.",
-    "cs": "Rybaření je dostupné hned od začátku za Jasona. Ovládání na PS5/Xbox, startovní nástrahy, kde koupit lepší a jak se sleduje 35 ryb."
+    "en": "Fishing is open from the start as Jason. Controls on PS5/Xbox, every lure with its price, how to get the free Candy Cane Lure and catch the rare Candy fish, and how the 35 fish are tracked.",
+    "cs": "Rybaření je dostupné hned od začátku za Jasona. Ovládání na PS5/Xbox, všechny nástrahy s cenami, jak získat Candy Cane Lure zdarma a chytit vzácnou Candy fish a jak se sleduje 35 ryb."
    },
    "tags": [
     "fishing",
     "controls",
     "lures",
     "jason",
-    "activity"
+    "activity",
+    "candy-fish",
+    "lake-leonida"
    ],
    "spoiler": false,
    "status": "confirmed",
@@ -3494,15 +3500,208 @@
      }
     },
     {
+     "type": "h",
+     "text": {
+      "en": "Every lure and what it catches",
+      "cs": "Všechny nástrahy a co na ně bere"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Lure",
+       "cs": "Nástraha"
+      },
+      {
+       "en": "How to get it",
+       "cs": "Jak ji získat"
+      },
+      {
+       "en": "Price",
+       "cs": "Cena"
+      },
+      {
+       "en": "Fish",
+       "cs": "Druhů ryb"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Small Freshwater Lure",
+        "cs": "Small Freshwater Lure"
+       },
+       {
+        "en": "Comes with the rod",
+        "cs": "Dostaneš ji s prutem"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "5",
+        "cs": "5"
+       }
+      ],
+      [
+       {
+        "en": "Small Saltwater Lure",
+        "cs": "Small Saltwater Lure"
+       },
+       {
+        "en": "Comes with the rod",
+        "cs": "Dostaneš ji s prutem"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "7",
+        "cs": "7"
+       }
+      ],
+      [
+       {
+        "en": "Medium Freshwater Lure",
+        "cs": "Medium Freshwater Lure"
+       },
+       {
+        "en": "Tackle shops, unlocks later in the story",
+        "cs": "V rybářských obchodech, odemkne se později v příběhu"
+       },
+       {
+        "en": "$45",
+        "cs": "45 $"
+       },
+       {
+        "en": "4",
+        "cs": "4"
+       }
+      ],
+      [
+       {
+        "en": "Medium Saltwater Lure",
+        "cs": "Medium Saltwater Lure"
+       },
+       {
+        "en": "Tackle shops, from the start",
+        "cs": "V rybářských obchodech, od začátku"
+       },
+       {
+        "en": "$56",
+        "cs": "56 $"
+       },
+       {
+        "en": "9",
+        "cs": "9"
+       }
+      ],
+      [
+       {
+        "en": "Large Saltwater Lure",
+        "cs": "Large Saltwater Lure"
+       },
+       {
+        "en": "Tackle shops, from Chapter 3",
+        "cs": "V rybářských obchodech, od 3. kapitoly"
+       },
+       {
+        "en": "$125",
+        "cs": "125 $"
+       },
+       {
+        "en": "9",
+        "cs": "9"
+       }
+      ],
+      [
+       {
+        "en": "Candy Cane Lure",
+        "cs": "Candy Cane Lure"
+       },
+       {
+        "en": "Free, in the Anti Sugar Residence garage (see below)",
+        "cs": "Zdarma v garáži u Anti Sugar Residence (viz níže)"
+       },
+       {
+        "en": "–",
+        "cs": "–"
+       },
+       {
+        "en": "1 (Candy fish)",
+        "cs": "1 (Candy fish)"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Tackle shops means Chuck's Tackle & Shot in Key Lento and the Ammu-Nation stores with a fish icon on their map card. Prices and fish per lure come from one detailed guide (GTA Boss); together the lures cover all 35 species.",
+      "cs": "Rybářskými obchody se myslí Chuck's Tackle & Shot v Key Lento a pobočky Ammu-Nation s ikonou ryby na kartě v mapě. Ceny a počty ryb u jednotlivých nástrah pocházejí z jednoho podrobného návodu (GTA Boss); dohromady nástrahy pokrývají všech 35 druhů."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Candy Cane Lure and the Candy fish",
+      "cs": "Candy Cane Lure a Candy fish"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "One of the rarest catches is the Candy fish, a mutated pink fish from Lake Leonida, and it only bites on the Candy Cane Lure. You can't buy that lure, but you can take it for free.",
+      "cs": "Jeden z nejvzácnějších úlovků je Candy fish, zmutovaná růžová ryba z Lake Leonida, a bere jen na Candy Cane Lure. Tu nástrahu nekoupíš, ale můžeš si ji zdarma vzít."
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Go to the Anti Sugar Residence in south-west Ambrosia and get into its small white detached garage – the side door by the bins is the way in.",
+       "cs": "Dojeď k Anti Sugar Residence na jihozápadě Ambrosie a dostaň se do její malé bílé samostatné garáže – dovnitř vedou boční dveře u popelnic."
+      },
+      {
+       "en": "Pick up the Candy Cane Lure from the table next to the classic car. The car is the Holdout Sungrazer Standout Vehicle, and the garage also holds a Collectible Card and a WAiNK curiosity, so clear everything in one visit.",
+       "cs": "Vedle klasického auta seber ze stolku Candy Cane Lure. Auto je Standout vozidlo Holdout Sungrazer a v garáži je i sběratelská karta a kuriozita pro WAiNK, takže vše vybereš najednou."
+      },
+      {
+       "en": "Drive north-east to Lake Leonida with your fishing rod and take a boat from one of the docks on the lake.",
+       "cs": "S rybářským prutem dojeď na severovýchod k Lake Leonida a vezmi si loď z některého mola na jezeře."
+      },
+      {
+       "en": "Head past the reeds to open water near the middle of the lake, lower the anchor from the vehicle menu, switch to the Candy Cane Lure and cast.",
+       "cs": "Vyjeď za rákosí na otevřenou vodu u středu jezera, z menu vozidla spusť kotvu, přepni na Candy Cane Lure a nahoď."
+      },
+      {
+       "en": "Fight it like any other fish (see the controls above). Like every catch it's released afterwards and logged under Progress → Animals → Fishing.",
+       "cs": "Zdolej ji jako každou jinou rybu (ovládání viz výše). Jako každý úlovek ji pak pustíš a zapíše se pod Progress → Animals → Fishing."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "The Candy fish is the only species that takes this lure, so you need it for a complete log of all 35 fish.",
+      "cs": "Candy fish je jediný druh, který na tuhle nástrahu bere, takže bez ní kompletní záznam všech 35 ryb nezaplníš."
+     }
+    },
+    {
      "type": "warn",
      "text": {
-      "en": "Species list and per-fish rewards are not published in the sources we found. Cal's challenge is covered separately.",
-      "cs": "Seznam druhů a odměny za jednotlivé ryby zdroje neuvádějí. Calova výzva je v samostatném návodu."
+      "en": "Fish can't be sold, so fishing pays off in Focus and completion rather than cash. Cal's challenge is covered separately.",
+      "cs": "Ryby nejde prodat, takže se rybaření vyplácí ve Focusu a v plnění hry, ne v penězích. Calovu výzvu popisujeme zvlášť."
      }
     }
    ],
    "related": [
-    "cal-catch-a-bigger-fish-gta-6"
+    "cal-catch-a-bigger-fish-gta-6",
+    "rare-and-unique-cars-in-gta-6",
+    "gta-6-collectible-cards-all-18-sets"
    ],
    "sources": [
     {
@@ -3516,9 +3715,21 @@
     {
      "title": "PowerPyx - Cal's Catch a Bigger Fish",
      "url": "https://www.powerpyx.com/?p=375539"
+    },
+    {
+     "title": "Insider Gaming – How to catch the Candy fish (Candy Cane Lure)",
+     "url": "https://insider-gaming.com/candy-fish-candy-cane-lure-gta-6/"
+    },
+    {
+     "title": "GTA Boss – GTA 6 fishing: all 35 fish, lures and Cal's dares",
+     "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-fishing"
+    },
+    {
+     "title": "PowerPyx – Retro Standout Vehicle locations (Holdout Sungrazer)",
+     "url": "https://www.powerpyx.com/gta-6-retro-standout-vehicle-locations/"
     }
    ],
-   "updated": "2026-11-28"
+   "updated": "2026-12-14"
   },
   {
    "id": "cal-catch-a-bigger-fish-gta-6",

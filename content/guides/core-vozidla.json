@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-14",
  "articles": [
   {
    "id": "fastest-cars-in-gta-6-top-10",
@@ -1508,42 +1508,418 @@
    "chapter": "vozidla",
    "kind": "guide",
    "title": {
-    "en": "Rare and unique cars in GTA 6: where to find them",
-    "cs": "Kde najít vzácná a unikátní auta"
+    "en": "GTA 6 Standout Vehicles: all 25 sets and where to find the rarest cars",
+    "cs": "Standout vozidla v GTA 6: všech 25 sad a kde najít nejvzácnější auta"
    },
    "summary": {
-    "en": "Exact locations and missions for the fastest Thrax, a cheap Emerus, the Coquette D10, the Mamba GT and the Ultimate Edition bonus cars.",
-    "cs": "Konkrétní místa a mise, kde získáš nejrychlejší Thrax, levný Emerus, Coquette D10, Mamba GT a bonusová auta z Ultimate Edition."
+    "en": "What Standout Vehicles are, how to log, register and recover them, how many cars each of the 25 sets has, and where to find the fastest Thrax, the cheap Emerus versions and other rare cars.",
+    "cs": "Co jsou Standout vozidla, jak je zapsat, zaregistrovat a získat zpět, kolik aut má každá z 25 sad a kde najít nejrychlejší Thrax, levné verze Emerusu a další vzácná auta."
    },
    "tags": [
     "auta",
     "vzacna-auta",
+    "standout",
+    "waink",
     "lokace",
     "ultimate-edition"
    ],
    "spoiler": false,
-   "status": "reported",
+   "status": "confirmed",
    "difficulty": null,
    "time": null,
    "body": [
     {
+     "type": "p",
+     "text": {
+      "en": "Standout Vehicles are one-off, named versions of ordinary models – the Purple Drank Emerus or Andrew Node's Thrax, for example – with their own paint job, parts and tuning, and usually better ratings than the base car. You never meet them in traffic: each one waits at a fixed spot, often in a locked garage, a shipping container or a mansion driveway. There are about 281 of them in 25 sets.",
+      "cs": "Standout vozidla jsou jedinečné pojmenované verze běžných modelů – třeba Purple Drank Emerus nebo Andrew Node's Thrax – s vlastním lakem, díly a úpravami a obvykle s lepšími parametry než základní auto. V provozu je nepotkáš: každé čeká na pevném místě, často v zamčené garáži, v přepravním kontejneru nebo před vilou. Je jich zhruba 281 ve 25 sadách."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "How to log and register them",
+      "cs": "Jak je zapsat a zaregistrovat"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Hold D-pad Up to open the WAiNK app, then hold R1 / RB to scan the car. The scan shows its lock, alarm, tracker and registration cost. Driving the vehicle logs it too.",
+       "cs": "Podržením šipky nahoru otevři aplikaci WAiNK a podržením R1 / RB auto naskenuj. Sken ukáže zámek, alarm, sledovač i cenu registrace. Zapíše se i tím, že s ním odjedeš."
+      },
+      {
+       "en": "Track your finds in the pause menu under Progress → Vehicles → Standout, where each set has its own list.",
+       "cs": "Své nálezy sleduj v menu pauzy pod Progress → Vehicles → Standout, kde má každá sada vlastní seznam."
+      },
+      {
+       "en": "To keep one, register it like any stolen car. The tracker decides where: Moses takes cars with no tracker from Chapter 2, and a Pay 'n' Spray handles the rest from Chapter 3 (Advanced trackers only after Randy's Mamba GT job). You also need a free garage slot and the fee.",
+       "cs": "Chceš-li si ho nechat, zaregistruj ho jako každé kradené auto. Kam s ním, rozhoduje sledovač: auta bez sledovače bere od 2. kapitoly Moses, ostatní od 3. kapitoly Pay 'n' Spray (auta s Advanced trackerem až po Randyho zakázce na Mamba GT). Potřebuješ i volné místo v garáži a peníze na poplatek."
+      },
+      {
+       "en": "Many of them are locked away. The Key Cloner (Chapter 3) starts keyless cars, the Cut-Off Tool (Chapter 3) opens SCOOP containers, and some garages need a keypad code – the 1010 Cheetah's opens with 1010.",
+       "cs": "Mnohá z nich jsou pod zámkem. Key Cloner (3. kapitola) nastartuje auta bez klíčku, Cut-Off Tool (3. kapitola) otevře kontejnery SCOOP a některé garáže chtějí kód – ta s 1010 Cheetah se otevře kódem 1010."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Standouts are optional for 100%: the checklist only asks you to scan 200 of the 277 base model vehicles. Hunt them for their looks, their better stats or a garage full of one-offs.",
+      "cs": "Na 100 % je nepotřebuješ: kontrolní seznam chce jen naskenovat 200 z 277 základních modelů. Sbírej je kvůli vzhledu, lepším parametrům nebo garáži plné unikátů."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "All 25 sets",
+      "cs": "Všech 25 sad"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Set",
+       "cs": "Sada"
+      },
+      {
+       "en": "Vehicles",
+       "cs": "Vozidel"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Leonida Man",
+        "cs": "Leonida Man"
+       },
+       {
+        "en": "30",
+        "cs": "30"
+       }
+      ],
+      [
+       {
+        "en": "Retro",
+        "cs": "Retro"
+       },
+       {
+        "en": "20",
+        "cs": "20"
+       }
+      ],
+      [
+       {
+        "en": "Ultra-Luxe",
+        "cs": "Ultra-Luxe"
+       },
+       {
+        "en": "19",
+        "cs": "19"
+       }
+      ],
+      [
+       {
+        "en": "Street Racer",
+        "cs": "Street Racer"
+       },
+       {
+        "en": "17",
+        "cs": "17"
+       }
+      ],
+      [
+       {
+        "en": "Fine Art",
+        "cs": "Fine Art"
+       },
+       {
+        "en": "17",
+        "cs": "17"
+       }
+      ],
+      [
+       {
+        "en": "All-Terrain",
+        "cs": "All-Terrain"
+       },
+       {
+        "en": "17",
+        "cs": "17"
+       }
+      ],
+      [
+       {
+        "en": "Girlypop",
+        "cs": "Girlypop"
+       },
+       {
+        "en": "16",
+        "cs": "16"
+       }
+      ],
+      [
+       {
+        "en": "Blinged Up",
+        "cs": "Blinged Up"
+       },
+       {
+        "en": "15",
+        "cs": "15"
+       }
+      ],
+      [
+       {
+        "en": "Ripped & Shredded",
+        "cs": "Ripped & Shredded"
+       },
+       {
+        "en": "13",
+        "cs": "13"
+       }
+      ],
+      [
+       {
+        "en": "Patriot",
+        "cs": "Patriot"
+       },
+       {
+        "en": "12",
+        "cs": "12"
+       }
+      ],
+      [
+       {
+        "en": "Race Bikes",
+        "cs": "Race Bikes"
+       },
+       {
+        "en": "11",
+        "cs": "11"
+       }
+      ],
+      [
+       {
+        "en": "Hot Rods",
+        "cs": "Hot Rods"
+       },
+       {
+        "en": "10",
+        "cs": "10"
+       }
+      ],
+      [
+       {
+        "en": "Swamp Style",
+        "cs": "Swamp Style"
+       },
+       {
+        "en": "10",
+        "cs": "10"
+       }
+      ],
+      [
+       {
+        "en": "Clout Chaser",
+        "cs": "Clout Chaser"
+       },
+       {
+        "en": "8",
+        "cs": "8"
+       }
+      ],
+      [
+       {
+        "en": "DriveShaft Famous",
+        "cs": "DriveShaft Famous"
+       },
+       {
+        "en": "8",
+        "cs": "8"
+       }
+      ],
+      [
+       {
+        "en": "Stock Car",
+        "cs": "Stock Car"
+       },
+       {
+        "en": "7",
+        "cs": "7"
+       }
+      ],
+      [
+       {
+        "en": "Chopper",
+        "cs": "Chopper"
+       },
+       {
+        "en": "7",
+        "cs": "7"
+       }
+      ],
+      [
+       {
+        "en": "Demolition Derby",
+        "cs": "Demolition Derby"
+       },
+       {
+        "en": "6",
+        "cs": "6"
+       }
+      ],
+      [
+       {
+        "en": "Mudder",
+        "cs": "Mudder"
+       },
+       {
+        "en": "6",
+        "cs": "6"
+       }
+      ],
+      [
+       {
+        "en": "Topper",
+        "cs": "Topper"
+       },
+       {
+        "en": "6",
+        "cs": "6"
+       }
+      ],
+      [
+       {
+        "en": "Pedal Power",
+        "cs": "Pedal Power"
+       },
+       {
+        "en": "6",
+        "cs": "6"
+       }
+      ],
+      [
+       {
+        "en": "Law & Order",
+        "cs": "Law & Order"
+       },
+       {
+        "en": "5",
+        "cs": "5"
+       }
+      ],
+      [
+       {
+        "en": "Donks",
+        "cs": "Donks"
+       },
+       {
+        "en": "5",
+        "cs": "5"
+       }
+      ],
+      [
+       {
+        "en": "Lowriders",
+        "cs": "Lowriders"
+       },
+       {
+        "en": "5",
+        "cs": "5"
+       }
+      ],
+      [
+       {
+        "en": "Throwback",
+        "cs": "Throwback"
+       },
+       {
+        "en": "5",
+        "cs": "5"
+       }
+      ],
+      [
+       {
+        "en": "Total",
+        "cs": "Celkem"
+       },
+       {
+        "en": "281",
+        "cs": "281"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "The counts for Retro, Ultra-Luxe, Street Racer, Blinged Up, Race Bikes, Swamp Style, Stock Car, Chopper, Demolition Derby and Mudder match in two independent guides. The rest come from one community tracker, which lists Street Racer with 16 cars – that's why totals between 280 and 282 go around online.",
+      "cs": "Počty u sad Retro, Ultra-Luxe, Street Racer, Blinged Up, Race Bikes, Swamp Style, Stock Car, Chopper, Demolition Derby a Mudder se shodují ve dvou nezávislých návodech. Ostatní pocházejí z jednoho komunitního trackeru, který u Street Racer uvádí 16 aut – proto se na internetu objevují součty od 280 do 282."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rare cars worth getting first",
+      "cs": "Vzácná auta, pro která se vyplatí jet nejdřív"
+     }
+    },
+    {
      "type": "list",
      "items": [
       {
-       "en": "Truffade Andrew Node's Thrax (Speed 9.2, fastest car) – the No Flusher side quest in Vice Beach leads you to it; the car sits in Andrew Node's garage on Starfish Island (Chapter 3). No alarm or tracker, so you don't need the Key Cloner. Registration: $70,000.",
-       "cs": "Truffade Andrew Node's Thrax (Speed 9.2, nejrychlejší auto) – vede k němu vedlejší úkol No Flusher ve Vice Beach; auto stojí v garáži Andrewa Node na Starfish Island (kapitola 3). Nemá alarm ani tracker, Key Cloner nepotřebuješ. Registrace $70 000."
+       "en": "Andrew Node's Thrax (Ultra-Luxe, Speed 9.2, the fastest car) – the No Flusher side quest in Vice Beach leads you to it, and it sits in Andrew Node's mansion garage on Starfish Island (Chapter 3). No alarm or tracker, so you don't need the Key Cloner. Registration: $70,000.",
+       "cs": "Andrew Node's Thrax (Ultra-Luxe, rychlost 9,2, nejrychlejší auto) – dovede tě k němu vedlejší úkol No Flusher ve Vice Beach a stojí v garáži Andrewovy vily na Starfish Island (3. kapitola). Nemá alarm ani sledovač, takže Key Cloner nepotřebuješ. Registrace 70 000 $."
       },
+      {
+       "en": "Purple Drank Emerus (Ultra-Luxe) – in a shipping container at Chatfield Storage on Waxman Island. No key, no tracker, $29,900 to register.",
+       "cs": "Purple Drank Emerus (Ultra-Luxe) – v přepravním kontejneru v Chatfield Storage na Waxman Island. Bez klíčku a sledovače, registrace 29 900 $."
+      },
+      {
+       "en": "Royal Ruby Emerus (Ultra-Luxe) – in the open garage at Vespucci Mansion on Vespucci Island. Also no tracker and $29,900.",
+       "cs": "Royal Ruby Emerus (Ultra-Luxe) – v otevřené garáži Vespucci Mansion na Vespucci Island. Také bez sledovače a za 29 900 $."
+      },
+      {
+       "en": "1010 Cheetah (Ultra-Luxe) – the reward for photographing all five 1010 murals. It waits in the Southside Storage garage in Salton, which opens with the code 1010.",
+       "cs": "1010 Cheetah (Ultra-Luxe) – odměna za vyfocení všech pěti murálů 1010. Čeká v garáži Southside Storage v Saltonu, kterou otevře kód 1010."
+      },
+      {
+       "en": "Holdout Sungrazer (Retro) – a classic car in the small white garage at the Anti Sugar Residence in Ambrosia, right next to the free Candy Cane Lure for fishing.",
+       "cs": "Holdout Sungrazer (Retro) – klasické auto v malé bílé garáži u Anti Sugar Residence v Ambrosii, hned vedle nástrahy Candy Cane Lure na ryby, kterou si vezmeš zdarma."
+      },
+      {
+       "en": "Kyle's Mallard (Retro) – the plane you fly in Check Out McKittrick Farm, the first mission of Kyle's questline.",
+       "cs": "Kyle's Mallard (Retro) – letadlo, se kterým letíš v Check Out McKittrick Farm, první misi Kylovy linky."
+      },
+      {
+       "en": "Emperor Sultan (Street Racer) – Moses' reward for completing all 7 of his orders.",
+       "cs": "Emperor Sultan (Street Racer) – odměna od Mosese za splnění všech 7 jeho objednávek."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Other rare cars",
+      "cs": "Další vzácná auta"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
       {
        "en": "Truffade Thrax (base) – the community farms it from a trailer near Boone Speedway in Hamlet.",
        "cs": "Truffade Thrax (základ) – komunita ho farmí z přívěsu u Boone Speedway v Hamletu."
       },
       {
-       "en": "Progen Emerus – rarely appears in traffic; its special variants spawn unlocked and without an alarm (registration $29,900, sells for around $33,000).",
-       "cs": "Progen Emerus – v provozu se objevuje vzácně; jeho speciální varianty spawnují odemčené a bez alarmu (registrace $29 900, prodej kolem $33 000)."
+       "en": "Progen Emerus (base) – rare in traffic, so the Purple Drank and Royal Ruby versions above are the easy way to own one (an Emerus sells for around $33,000).",
+       "cs": "Progen Emerus (základ) – v provozu se objevuje vzácně, takže nejsnazší cestou jsou verze Purple Drank a Royal Ruby výše (Emerus se prodá zhruba za 33 000 $)."
       },
       {
        "en": "Granforma Zorrusso – appears in the mission Clonin' Keys, Makin' Gs near Hathaway Apartments (Chapter 3).",
-       "cs": "Granforma Zorrusso – objeví se v misi Clonin' Keys, Makin' Gs u Hathaway Apartments (kapitola 3)."
+       "cs": "Granforma Zorrusso – objeví se v misi Clonin' Keys, Makin' Gs u Hathaway Apartments (3. kapitola)."
       },
       {
        "en": "Invetero Coquette D10 – a Randy's Wish List job: a red container on the west docks at the Chatfield construction yard on Waxman Island.",
@@ -1554,10 +1930,6 @@
        "cs": "'64 Declasse Mamba GT – úkol z Randyho Wish Listu v Leaf Links; po doručení odemkne prodej aut s Advanced trackerem."
       },
       {
-       "en": "Emperor Sultan – Moses' reward for completing all 7 of his orders.",
-       "cs": "Emperor Sultan – odměna od Mosese za splnění všech 7 jeho objednávek."
-      },
-      {
        "en": "Piccia Furia – often cruises around Peacock Estates and NINE1NINE.",
        "cs": "Piccia Furia – často jezdí kolem Peacock Estates a NINE1NINE."
       }
@@ -1566,15 +1938,57 @@
     {
      "type": "p",
      "text": {
-      "en": "Ultimate Edition owners also get: a Dinka Enduro and a kayak at Jason's safehouse (Chapter 1), the '67 Vapid Dominator Buggy at Paradise Garage (Chapter 2, via Wyman), the Classic Car Collection after you pick up the buggy, a Shitzu Squalo boat at the Washington Beach pier (Chapter 4) and a '95 Grotti Cheetah in the underground garage at Pegassi Residences in Tequesta Retreat (Chapter 5).",
-      "cs": "Majitelé Ultimate Edition mají navíc: Dinka Enduro a kajak u Jasonova safehousu (kapitola 1), '67 Vapid Dominator Buggy v Paradise Garage (kapitola 2, přes Wymana), Classic Car Collection po vyzvednutí bugyny, člun Shitzu Squalo na molu ve Washington Beach (kapitola 4) a '95 Grotti Cheetah v podzemních garážích Pegassi Residences v Tequesta Retreat (kapitola 5)."
+      "en": "Ultimate Edition owners also get: a Dinka Enduro and a kayak at Jason's safehouse (Chapter 1), the '67 Vapid Dominator Buggy at Paradise Garage (Chapter 2, via Wyman), the Classic Car Collection after you pick up the buggy, a Shitzu Squalo boat at the Washington Beach pier (Chapter 4) and a '95 Grotti Cheetah in the underground garage at Pegassi Residences in Tequesta Retreat (Chapter 5). Nine Ultimate Edition vehicles count as Standouts: in the lists the boat appears as the Typhoon Squalo and the Cheetah as the Preziosa Cheetah, both in the Ultra-Luxe set.",
+      "cs": "Majitelé Ultimate Edition mají navíc: Dinka Enduro a kajak u Jasonova úkrytu (1. kapitola), '67 Vapid Dominator Buggy v Paradise Garage (2. kapitola, přes Wymana), Classic Car Collection po vyzvednutí bugyny, člun Shitzu Squalo na molu ve Washington Beach (4. kapitola) a '95 Grotti Cheetah v podzemních garážích Pegassi Residences v Tequesta Retreat (5. kapitola). Devět vozidel z Ultimate Edition se počítá mezi Standouty: v seznamech je člun veden jako Typhoon Squalo a Cheetah jako Preziosa Cheetah, obojí v sadě Ultra-Luxe."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "If you lose one",
+      "cs": "Když o něj přijdeš"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Wreck or sell an unregistered Standout from an ordinary fixed spot and it returns after one to two in-game days. Leave the area and sleep at a safehouse to speed that up.",
+       "cs": "Když nezaregistrovaný Standout z běžného pevného místa zničíš nebo prodáš, za jeden až dva herní dny se vrátí. Urychlíš to, když odjedeš z oblasti a vyspíš se v úkrytu."
+      },
+      {
+       "en": "Standouts kept at illegal operations, such as the Purple Drank and Royal Ruby Emerus, work differently: sell one and it's gone for good, wreck one and it only comes back when the operation resets.",
+       "cs": "Standouty z nelegálních operací, třeba Purple Drank a Royal Ruby Emerus, fungují jinak: když jeden prodáš, je pryč nadobro, a když ho zničíš, vrátí se až po obnovení operace."
+      },
+      {
+       "en": "A registered Standout is your personal vehicle. If it's destroyed, sunk or impounded, get it back through the Scooter Bros app – it costs more than a normal delivery.",
+       "cs": "Zaregistrovaný Standout je tvoje osobní vozidlo. Když ho zničíš, potopíš nebo ti ho odtáhnou, vrátíš ho přes aplikaci Scooter Bros – zaplatíš ale víc než za běžné přistavení."
+      },
+      {
+       "en": "Cars you earn rather than find, such as the 1010 Cheetah or Moses' Sultan, don't respawn either. Register them before you take them anywhere risky.",
+       "cs": "Auta, která získáš jako odměnu, a ne nálezem – třeba 1010 Cheetah nebo Sultan od Mosese – se také znovu neobjeví. Zaregistruj je dřív, než s nimi vyrazíš někam, kde riskuješ."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Swapping body parts at a mod shop removes a Standout's unique parts for good, and one tracker warns that a full respray can wipe its custom livery too. If you care about the look, stick to performance upgrades: engine, brakes, transmission, turbo and tyres.",
+      "cs": "Výměna karosářských dílů v dílně Standoutu nenávratně vezme jeho jedinečné díly a podle jednoho trackeru může kompletní přelakování smazat i originální lak. Jestli ti jde o vzhled, upravuj jen výkon: motor, brzdy, převodovku, turbo a pneumatiky."
      }
     },
     {
      "type": "tip",
      "text": {
-      "en": "Before you go after a rare car, scan it with WAiNK – it shows the tracker and registration cost, so you'll know whether you've got enough in your account.",
-      "cs": "Než se za vzácným autem vydáš, naskenuj ho přes WAiNK – ukáže ti tracker i cenu registrace, takže víš, jestli máš na účtu dost peněz."
+      "en": "VGC lists three bulletproof cars: a Granforma Tsunami Zorrusso in a garage in Peacock Estates (Street Racer set; only its tyres are bulletproof, and you need the Key Cloner and over $80,000 to register it), a Buckingham Windsor from the Sound4Sound Studio illegal operation in Stockyard and a Bravado Gauntlet from the Hog Stars Garage operation in Ambrosia. Don't sell them to Randy or at a Pay 'n' Spray – they never respawn.",
+      "cs": "VGC uvádí tři neprůstřelná auta: Granforma Tsunami Zorrusso v garáži v Peacock Estates (sada Street Racer; neprůstřelné má jen pneumatiky a k registraci potřebuješ Key Cloner a přes 80 000 $), Buckingham Windsor z nelegální operace Sound4Sound Studio ve Stockyardu a Bravado Gauntlet z operace Hog Stars Garage v Ambrosii. Neprodávej je Randymu ani v Pay 'n' Spray – už se neobjeví."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "One Standout can be missed: PowerPyx says the Dragon Gate Furia (Ultra-Luxe) only turns up at random on Washington Beach in Chapter 4, when you step out of the Y Hotel after sleeping. If you see it, register it.",
+      "cs": "Jeden Standout jde propásnout: podle PowerPyx se Dragon Gate Furia (Ultra-Luxe) objevuje jen náhodně na Washington Beach ve 4. kapitole, když po spánku vyjdeš z Y Hotelu. Jestli ho uvidíš, zaregistruj ho."
      }
     }
    ],
@@ -1598,10 +2012,47 @@
     {
      "title": "Izoate – How to Sell Stolen Cars in GTA 6",
      "url": "https://www.izoate.com/blog/how-to-sell-stolen-cars-in-gta-6-match-all-3-trackers-to-the-right-buyers/"
+    },
+    {
+     "title": "KeenGamer – GTA 6 Standout Vehicles: how to find, register and respawn rare cars",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-standout-vehicles-how-to-find-register-and-respawn-rare-cars/"
+    },
+    {
+     "title": "GTA Dojo – All Standout vehicles and 25 sets",
+     "url": "https://gtadojo.com/guides/all-standout-vehicles"
+    },
+    {
+     "title": "gta6cars.pro – All Standout Vehicles tracker",
+     "url": "https://gta6cars.pro/all-standout-vehicles"
+    },
+    {
+     "title": "PowerPyx – Retro Standout Vehicle locations",
+     "url": "https://www.powerpyx.com/gta-6-retro-standout-vehicle-locations/"
+    },
+    {
+     "title": "PowerPyx – Ultra-Luxe Standout Vehicle locations",
+     "url": "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/"
+    },
+    {
+     "title": "PowerPyx – Street Racer Standout Vehicle locations",
+     "url": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/"
+    },
+    {
+     "title": "VGC – All Bulletproof Car locations",
+     "url": "https://www.videogameschronicle.com/guide/gta-6-bulletproof-car-locations/"
     }
    ],
-   "updated": "2026-11-28",
-   "legacyId": "vzacna-auta"
+   "updated": "2026-12-14",
+   "legacyId": "vzacna-auta",
+   "related": [
+    "how-to-steal-cars-in-gta-6-waink",
+    "gta-6-trackers-and-registration-how-to-keep",
+    "how-get-key-cloner-gta-6",
+    "how-recover-impounded-vehicle-gta-6",
+    "randys-wish-list-gta-6",
+    "gta-6-ultimate-edition-when-each-bonus-unlocks",
+    "fishing-in-gta-6-controls-lures-species"
+   ]
   }
  ]
 }

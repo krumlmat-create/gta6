@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-14",
  "sources": [
   {
    "title": "Take-Two press release",
@@ -361,14 +361,16 @@
     "cs": "Jaké má hra hodnocení?"
    },
    "a": {
-    "en": "Metacritic shows 99, level with Ocarina of Time as the highest on the site. OpenCritic's top critic average is also 99. IGN, Push Square, VGC and GamesRadar+ gave full marks.",
-    "cs": "Metacritic ukazuje 99, stejně jako Ocarina of Time nejvíc na webu. Průměr špičkových kritiků na OpenCritic je také 99. IGN, Push Square, VGC a GamesRadar+ dali plný počet."
+    "en": "On Metacritic the PS5 version launched at 99, level with Ocarina of Time as the highest on the site, and slipped to 98 in December after a 7/10 review. OpenCritic's top critic average is 99. IGN, Push Square, VGC and GamesRadar+ gave full marks.",
+    "cs": "Na Metacritic začala verze pro PS5 na 99, stejně jako Ocarina of Time nejvýš na webu, v prosinci ale po recenzi 7/10 klesla na 98. Průměr špičkových kritiků na OpenCritic je 99. IGN, Push Square, VGC a GamesRadar+ dali plný počet."
    },
    "topic": "game",
    "status": "confirmed",
    "sources": [
     "https://www.dexerto.com/gta/gta-6-is-the-joint-best-reviewed-game-of-the-all-time-3429300/",
-    "https://www.gamerfuzion.com/gta-6-reviews-metacritic-99-opencritic-roundup/"
+    "https://www.gamerfuzion.com/gta-6-reviews-metacritic-99-opencritic-roundup/",
+    "https://www.levelup.com/en/news/gta-6-is-no-longer-the-highest-rated-game-of-all-time-despite-winning-goty-and-beating-zelda-ocarina-of-time-at-the-game-awards-2026/",
+    "https://www.nacionale.com/en/articles/did-gta-6-lose-metacritic-record-score-98-jimquisition-review-ocarina-of-time"
    ]
   },
   {
@@ -1018,14 +1020,15 @@
     "cs": "Překonalo GTA VI rekordy?"
    },
    "a": {
-    "en": "Take-Two says it had the biggest entertainment launch ever, with about 3.79 billion dollars on day one. It also matched Ocarina of Time for the highest Metacritic score.",
-    "cs": "Take-Two uvádí největší start zábavního produktu v historii, asi 3,79 miliardy dolarů první den. Hra také vyrovnala Ocarinu of Time v nejvyšším skóre na Metacritic."
+    "en": "Take-Two says it had the biggest entertainment launch ever, with about 3.79 billion dollars on day one. At launch it also matched Ocarina of Time for the highest Metacritic score (99), though the PS5 score has since slipped to 98.",
+    "cs": "Take-Two uvádí největší start zábavního produktu v historii, asi 3,79 miliardy dolarů první den. Při vydání hra také vyrovnala Ocarinu of Time v nejvyšším skóre na Metacritic (99), skóre verze pro PS5 ale mezitím kleslo na 98."
    },
    "topic": "other",
    "status": "confirmed",
    "sources": [
     "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records",
-    "https://www.dexerto.com/gta/gta-6-is-the-joint-best-reviewed-game-of-the-all-time-3429300/"
+    "https://www.dexerto.com/gta/gta-6-is-the-joint-best-reviewed-game-of-the-all-time-3429300/",
+    "https://www.levelup.com/en/news/gta-6-is-no-longer-the-highest-rated-game-of-all-time-despite-winning-goty-and-beating-zelda-ocarina-of-time-at-the-game-awards-2026/"
    ]
   }
  ]

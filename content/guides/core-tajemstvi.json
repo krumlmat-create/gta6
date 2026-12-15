@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-14",
  "articles": [
   {
    "id": "gta-6-collectibles-and-100-completion-exactly",
@@ -2167,6 +2167,13 @@
        }
       ]
      ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Xbox players: KeenGamer reports that some players got communication restrictions after the hidden achievement for finishing Chapter 2 showed up in their activity feed, apparently because of its crude name. Deleting the post from your feed doesn't take the achievement away, and Xbox privacy settings let you limit who sees your activity. Microsoft and Rockstar haven't commented, and nothing similar is reported on PS5.",
+      "cs": "Hráči na Xboxu: podle KeenGameru dostali někteří hráči omezení komunikace poté, co se jim v aktivitách objevil skrytý achievement za dokončení 2. kapitoly, nejspíš kvůli jeho hrubému názvu. Když příspěvek z aktivit smažeš, o achievement nepřijdeš, a v nastavení soukromí na Xboxu můžeš omezit, kdo tvé aktivity vidí. Microsoft ani Rockstar se nevyjádřili a na PS5 se nic podobného nehlásí."
+     }
     }
    ],
    "sources": [
@@ -2181,9 +2188,13 @@
     {
      "title": "Insider Gaming – Complete GTA 6 trophy list",
      "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/"
+    },
+    {
+     "title": "KeenGamer – Xbox players are getting suspended over a GTA 6 achievement",
+     "url": "https://www.keengamer.com/articles/news/xbox-players-are-getting-suspended-over-a-gta-6-achievement/"
     }
    ],
-   "updated": "2026-11-28",
+   "updated": "2026-12-14",
    "legacyId": "trofeje-prehled"
   },
   {

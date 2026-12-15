@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "sources": [
   {
    "title": "GAMINGbible – GTA 6 reveal and delay timeline",
@@ -397,8 +397,8 @@
     "cs": "Recenze: Metacritic 99"
    },
    "desc": {
-    "en": "Critics scored the game at the top end of the scale: Metacritic 99, level with Ocarina of Time as the highest-rated game on the site. IGN, GameSpot, VGC and GamesRadar+ gave full marks.",
-    "cs": "Kritici hru ohodnotili na samém vrcholu stupnice: Metacritic 99, stejně jako Ocarina of Time nejvyšší hodnocení na webu. IGN, GameSpot, VGC i GamesRadar+ dali plný počet."
+    "en": "Critics scored the game at the top end of the scale: Metacritic 99, level with Ocarina of Time as the highest-rated game on the site. IGN, GameSpot, VGC and GamesRadar+ gave full marks. In December a 7/10 review pulled the PS5 Metascore down to 98, leaving Ocarina alone at the top.",
+    "cs": "Kritici hru ohodnotili na samém vrcholu stupnice: Metacritic 99, stejně jako Ocarina of Time nejvyšší hodnocení na webu. IGN, GameSpot, VGC i GamesRadar+ dali plný počet. V prosinci stáhla recenze 7/10 Metascore verze pro PS5 na 98 a Ocarina zůstala na vrcholu sama."
    },
    "kind": "other",
    "youtubeId": null,
@@ -406,7 +406,9 @@
    "sources": [
     "https://www.ggrecon.com/articles/gta-6-reviews-metacritic-99/",
     "https://www.dexerto.com/gta/gta-6-is-the-joint-best-reviewed-game-of-the-all-time-3429300/",
-    "https://www.gamerfuzion.com/gta-6-reviews-metacritic-99-opencritic-roundup/"
+    "https://www.gamerfuzion.com/gta-6-reviews-metacritic-99-opencritic-roundup/",
+    "https://www.levelup.com/en/news/gta-6-is-no-longer-the-highest-rated-game-of-all-time-despite-winning-goty-and-beating-zelda-ocarina-of-time-at-the-game-awards-2026/",
+    "https://www.nacionale.com/en/articles/did-gta-6-lose-metacritic-record-score-98-jimquisition-review-ocarina-of-time"
    ]
   },
   {
@@ -539,6 +541,26 @@
    "sources": [
     "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
     "https://insider-gaming.com/gta-6-patch-notes/"
+   ]
+  },
+  {
+   "id": "vice-city-dreamin",
+   "date": "2026-12-04",
+   "title": {
+    "en": "CircoLoco Records announces Vice City Dreamin'",
+    "cs": "CircoLoco Records ohlašuje Vice City Dreamin'"
+   },
+   "desc": {
+    "en": "Rockstar's Newswire announced an album with every track from the in-game station CircoLoco Records Radio, due in March 2027. Pre-saves opened alongside a first single, Addicted by Larry Latenight.",
+    "cs": "Rockstar na Newswire ohlásil album se všemi skladbami z herní stanice CircoLoco Records Radio, které vyjde v březnu 2027. Spolu s možností předuložení vyšel i první singl, Addicted od Larryho Latenighta."
+   },
+   "kind": "music",
+   "youtubeId": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.rockstargames.com/newswire/article/o3953831k8932o/circoloco-records-presents-vice-city-dreamin",
+    "https://staticmultimedia.com/circoloco-records-and-rockstar-games-announce-vice-city-dreamin-album-for-march-2027/",
+    "https://endgametools.com/en/gta-6/news/gta-6-vice-city-dreamin"
    ]
   },
   {
