@@ -6,8 +6,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { site, support, chat, social, verify, indexNow } from './config.mjs';
 import { LANGS, T, CH, CHAPTERS, SEG } from './i18n.mjs';
-import { heroScene, motif, leonidaMap, clubBoard, leonidaBase } from './art.mjs';
-import { loadMap } from './mapdata.mjs';
+import { heroScene, motif, leonidaMap, clubBoard, leonidaBase, leonida3d } from './art.mjs';
+import { loadMap, AREAS } from './mapdata.mjs';
 import * as CL from './clubs.mjs';
 import { PERSONA_IDS, PERSONA_Q } from './persona.mjs';
 import { esc, readJson, norm, slugify, writer, typoCs, typoPl, words, uniq } from './lib.mjs';
@@ -187,7 +187,7 @@ for (const lang of LANGS) {
   const layout = ({ pathName, title, desc, body, ld = null, alt = {}, bodyClass = '', noindex = false, scripts = '', head = '', progress = false, ogType = 'website' }) => {
     const full = title ? `${title} | ${site.name}` : `${t.homeTitle} | ${site.name}`;
     const langSwitch = `<nav class="langs" aria-label="${t.langLabel}">${LANGS.map((l) => (l === lang ? `<span aria-current="true">${l.toUpperCase()}</span>` : `<a href="${href(alt[l] || (l === LANGS[0] ? '/' : `/${l}/`))}" hreflang="${l}" lang="${l}">${l.toUpperCase()}</a>`)).join('')}</nav>`;
-    const SITE = { root: PREVIEW ? rel() : '/', lang, preview: PREVIEW, chat: VERCEL ? '/api/chat' : chat.endpoint, types: t.searchTypes, popular: t.searchTypes, guidesPath: P.guides.slice(1), statNames: t.stats, progressTpl: t.progress('{a}', '{b}'), resultsTpl: t.results('{n}'), offline: t.offline, quiz: { next: t.quiz.next, again: t.quiz.again, ranks: t.quiz.ranks, scoreTpl: t.quiz.score('{a}', '{b}') }, t: { types: t.searchUi.types, recent: t.searchUi.recent, popular: t.searchUi.popular, didYouMean: t.searchUi.didYouMean, noResults: t.noResults, copied: t.copied, searching: t.chat.searching, none: t.chat.none, chapters: t.chat.chapters, more: t.chat.more, sources: t.chat.sources, cmpAdd: t.compareAdd, cmpRemove: t.compareRemove, cmpEmpty: t.compareEmpty, resetConfirm: t.resetConfirm } };
+    const SITE = { root: PREVIEW ? rel() : '/', lang, preview: PREVIEW, chat: VERCEL ? '/api/chat' : chat.endpoint, types: t.searchTypes, popular: t.searchTypes, guidesPath: P.guides.slice(1), statNames: t.stats, progressTpl: t.progress('{a}', '{b}'), resultsTpl: t.results('{n}'), offline: t.offline, quiz: { next: t.quiz.next, again: t.quiz.again, ranks: t.quiz.ranks, scoreTpl: t.quiz.score('{a}', '{b}') }, t: { types: t.searchUi.types, recent: t.searchUi.recent, popular: t.searchUi.popular, didYouMean: t.searchUi.didYouMean, noResults: t.noResults, copied: t.copied, searching: t.chat.searching, none: t.chat.none, chapters: t.chat.chapters, more: t.chat.more, sources: t.chat.sources, cmpAdd: t.compareAdd, cmpRemove: t.compareRemove, cmpEmpty: t.compareEmpty, cmp3d: t.cmp3d, resetConfirm: t.resetConfirm } };
     const types = ['all', 'guide', 'mission', 'vehicle', 'weapon', 'trophy', 'character', 'place', 'faq'];
     const html = `<!doctype html>
 <html lang="${t.htmlLang}" data-theme="dark"><head>
@@ -270,6 +270,33 @@ ${scripts}
   const homeVids = VIDEOS.filter((v) => v.topic !== 'pribeh' && !v.spoiler).slice(0, 12);
   const segIcon = { zaciname: motif('zaciname'), penize: motif('penize'), missions: motif('pribeh'), trophies: motif('tajemstvi'), vehicles: motif('vozidla'), map: motif('mapa') };
   const segHref = { zaciname: P.chapter('zaciname'), penize: P.chapter('penize'), missions: P.missions, trophies: P.trophies, vehicles: P.vehicles, map: P.map };
+  // Leonida ve 3D: rychlá 2D mapa s odkazy na okresy; 3D model (three.js) se dočte líně v assets/leonida3d.js
+  const l3dSection = () => {
+    const L = t.l3d, reg = (id) => ITEMS('regions').find((r) => r.id === id);
+    const regions = [['lummox', 'lummox-county'], ['kelly', 'kelly-county'], ['leonard', 'leonard-county'], ['vicedale', 'vice-dale-county'], ['mariana', 'mariana-county'], ['keys', 'leonida-keys']].filter(([, id]) => reg(id)).map(([k, id]) => ({ k, id, name: esc(reg(id).name), href: href(P.region(id)) }));
+    const towns = Object.values(AREAS).filter((a) => a[4] === 2).map((a) => ({ name: a[0], x: a[2], y: a[3], k: a[1] }));
+    const { svg, data } = leonida3d(regions, towns, { alt: esc(L.alt) });
+    return `<section class="band l3d" data-l3d data-src="${asset('/assets/leonida3d.js')}?v=${site.updated}"><div class="wrap l3d__grid">
+<div class="l3d__txt reveal"><h2 class="h-sec">${esc(L.h)}</h2><p class="lead">${esc(L.lead)}</p>
+<p class="l3d__lbl">${esc(L.counties)}</p><ul class="l3d__list">${regions.map((r) => `<li><a class="l3d__chip" href="${r.href}" data-k="${r.k}"><i style="background:${data.regions.find((x) => x.k === r.k).c}"></i>${r.name}</a></li>`).join('')}</ul>
+<p><a class="btn btn--ghost btn--sm" href="${href(P.map)}">${esc(L.map)} →</a></p><p class="l3d__note">${esc(L.note)}</p></div>
+<div class="l3d__stage" data-loading="${esc(L.loading)}">${svg}<div class="l3d__gl" role="img" aria-label="${esc(L.alt)}" tabindex="-1"></div><p class="l3d__hint" aria-hidden="true">${esc(L.hint)}</p><span class="l3d__tip" aria-hidden="true"></span><span class="l3d__zoom"><button class="iconbtn" type="button" data-z="1" aria-label="${esc(L.zin)}">+</button><button class="iconbtn" type="button" data-z="-1" aria-label="${esc(L.zout)}">−</button></span></div>
+<script type="application/json" class="l3d__data">${json(data)}</script>
+</div></section>`;
+  };
+  // malý „Kde leží“ na stránkách regionů: stejná 2D/3D Leonida se zvýrazněným okresem a bodem místa
+  const L3K = { 'lummox-county': 'lummox', 'kelly-county': 'kelly', 'leonard-county': 'leonard', 'vice-dale-county': 'vicedale', 'mariana-county': 'mariana', 'leonida-keys': 'keys' };
+  const l3dMini = (r) => {
+    let root = r; while (root && !L3K[root.id] && root.parent) root = ITEMS('regions').find((x) => x.id === root.parent);
+    const k = root && L3K[root.id]; if (!k) return '';
+    const L = t.l3d, reg = (id) => ITEMS('regions').find((x) => x.id === id);
+    const regions = Object.entries(L3K).filter(([id]) => reg(id)).map(([id, kk]) => ({ k: kk, id, name: esc(reg(id).name), href: href(P.region(id)) }));
+    const towns = Object.values(AREAS).filter((a) => a[4] === 2).map((a) => ({ name: a[0], x: a[2], y: a[3], k: a[1] }));
+    const { svg, data } = leonida3d(regions, towns, { alt: esc(L.alt) });
+    const spot = r.id !== root.id && AREAS[r.id] ? [AREAS[r.id][2], AREAS[r.id][3]] : null;
+    const svg2 = svg.replace(new RegExp(`class="l3d__r"( href="[^"]*" data-k="${k}")`), 'class="l3d__r is-sel"$1').replace('</svg>', `${spot ? `<circle class="l3d__spot" cx="${spot[0]}" cy="${spot[1]}" r="16"/>` : ''}</svg>`);
+    return `<div class="l3d l3d--mini" data-l3d data-focus="${k}"${spot ? ` data-spot="${spot.join(',')}"` : ''} data-src="${asset('/assets/leonida3d.js')}?v=${site.updated}"><p class="l3d__lbl">${esc(L.where)}</p><div class="l3d__stage" data-loading="${esc(L.loading)}">${svg2}<div class="l3d__gl" role="img" aria-label="${esc(L.alt)}" tabindex="-1"></div><span class="l3d__tip" aria-hidden="true"></span><span class="l3d__zoom"><button class="iconbtn" type="button" data-z="1" aria-label="${esc(L.zin)}">+</button><button class="iconbtn" type="button" data-z="-1" aria-label="${esc(L.zout)}">−</button></span></div><script type="application/json" class="l3d__data">${json(data)}</script></div>`;
+  };
   page(P.home, {
     title: '', desc: t.homeDesc(GUIDES.length, DBCOUNT), alt: altOf((l) => OTHER(l).home), bodyClass: 'home',
     ld: [{ '@context': 'https://schema.org', '@type': 'Organization', name: site.name, url: abs(P.home), logo: abs('/assets/icon-512.png'), ...(IG ? { sameAs: [IG] } : {}) }, { '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: abs(P.home), inLanguage: lang, potentialAction: { '@type': 'SearchAction', target: abs(P.search) + '?q={q}', 'query-input': 'required name=q' } }, { '@context': 'https://schema.org', '@type': 'VideoGame', name: 'Grand Theft Auto VI', gamePlatform: ['PlayStation 5', 'Xbox Series X|S'], publisher: 'Rockstar Games', datePublished: site.releaseDate }],
@@ -287,6 +314,7 @@ ${scripts}
 </section>
 <section class="band band--tight"><div class="wrap"><div class="segs">${t.quickItems.map(([l, k]) => `<a class="seg" href="${href(segHref[k])}">${segIcon[k]}<b>${esc(l)}</b></a>`).join('')}</div></div></section>
 ${news.length ? `<div class="wrap"><div class="ticker"><span class="ticker__label">${esc(t.newsH)}</span><div class="ticker__track">${[...news, ...news].map((a) => `<a href="${href(P.guide(a))}">${esc(tx(a.title))}</a>`).join('')}</div></div></div>` : ''}
+${l3dSection()}
 <section class="band"><div class="wrap"><div class="sec-head reveal"><div><h2 class="h-sec">${t.chaptersH}</h2><p class="lead">${t.chaptersLead}</p></div><a class="more" href="${href(P.guides)}">${t.allGuides}</a></div>
 <div class="cards">${CHAPTERS.map((id) => { const n = GUIDES.filter((a) => a.chapter === id).length; return `<a class="pc pal-${CH_PAL[id]} reveal" href="${href(P.chapter(id))}">${motif(id)}<span class="pc__stamp">${n ? t.count(n) : '—'}</span><span><span class="pc__name" style="display:block">${esc(C[id][0])}</span><span class="pc__blurb">${esc(C[id][1])}</span></span></a>`; }).join('')}</div></div></section>
 <section class="band band--tint"><div class="wrap"><div class="sec-head reveal"><div><h2 class="h-sec">${t.toolsH}</h2><p class="lead">${t.toolsLead}</p></div></div>
@@ -502,7 +530,7 @@ ${given.length ? `<h2>${t.dbNames.missions}</h2><ul>${given.map((m) => `<li>${WA
 <section class="band band--tight"><div class="wrap ent"><div class="prose"><p>${esc(tx(r.desc))}</p>${(r.highlights || []).length ? `<h2>Highlights</h2><ul>${r.highlights.map((h) => `<li>${esc(tx(h))}</li>`).join('')}</ul>` : ''}
 ${pl.length ? `<h2>${esc(t.searchUi.types.place)}</h2><ul>${pl.map((p) => `<li><b>${esc(p.name)}</b> – ${esc(tx(p.desc))}</li>`).join('')}</ul>` : ''}
 ${chars.length ? `<h2>${t.dbNames.characters}</h2><ul>${chars.map((c) => `<li><a href="${href(P.character(c.id))}">${esc(c.name)}</a></li>`).join('')}</ul>` : ''}</div>
-<aside class="side"><div class="ent__card"><dl class="kv"><dt>${t.kv.type}</dt><dd>${esc(r.type)}</dd>${parent ? `<dt>${t.kv.region}</dt><dd><a href="${href(P.region(parent.id))}">${esc(parent.name)}</a></dd>` : ''}<dt>${t.kv.status}</dt><dd>${badge(r.status)}</dd></dl>${kids.length ? `<p style="margin:14px 0 0">${kids.map((k) => `<a class="chip" href="${href(P.region(k.id))}" style="margin:0 6px 6px 0">${esc(k.name)}</a>`).join('')}</p>` : ''}<p style="margin:14px 0 0"><a class="btn btn--ghost btn--sm" href="${href(P.map + (counties.includes(r) ? '#' + r.id : ''))}">${esc(t.dbNames.map)}</a></p></div>${srcList(r.sources)}</aside></div></section>`,
+<aside class="side">${l3dMini(r)}<div class="ent__card"><dl class="kv"><dt>${t.kv.type}</dt><dd>${esc(r.type)}</dd>${parent ? `<dt>${t.kv.region}</dt><dd><a href="${href(P.region(parent.id))}">${esc(parent.name)}</a></dd>` : ''}<dt>${t.kv.status}</dt><dd>${badge(r.status)}</dd></dl>${kids.length ? `<p style="margin:14px 0 0">${kids.map((k) => `<a class="chip" href="${href(P.region(k.id))}" style="margin:0 6px 6px 0">${esc(k.name)}</a>`).join('')}</p>` : ''}<p style="margin:14px 0 0"><a class="btn btn--ghost btn--sm" href="${href(P.map + (counties.includes(r) ? '#' + r.id : ''))}">${esc(t.dbNames.map)}</a></p></div>${srcList(r.sources)}</aside></div></section>`,
     });
     addS({ y: 'place', t: r.name, s: tx(r.desc).slice(0, 160), c: r.type, u: P.region(r.id), w: 1.05 });
   }
@@ -560,8 +588,14 @@ ${filterBar({ sp: true, extra: ['platinum', 'gold', 'silver', 'bronze'].map((g) 
   for (const r of ITEMS('radio')) addS({ y: 'radio', t: r.name, s: tx(r.genre) + ' – ' + tx(r.desc).slice(0, 120), c: t.dbNames.radio, k: (r.tracks || []).join(' '), u: P.radio + '#' + r.id });
 
   // ================= ČASOVÁ OSA, HRA, FAQ, SLOVNÍČEK =================
+  // 3D časová osa: „dálnice času“ v CSS 3D nad seznamem (seznam zůstává pro čtečky, vyhledávače a bez JS)
+  const TLCOL = { reveal: '#8B5CF6', trailer: '#FF3E9A', delay: '#FF8A3D', business: '#2EE6D6', other: '#D9CCE8', patch: '#FFD36E', release: '#FF3E9A', music: '#C084FC' };
+  const tl3d = () => { const L = t.tl3d; const ev = ITEMS('timeline').slice().sort((a, b) => a.date.localeCompare(b.date)); if (ev.length < 3) return '';
+    return `<section class="band band--tight tl3d" data-tl3d hidden><div class="wrap"><div class="tl3d__stage" aria-hidden="true"><div class="tl3d__world">${ev.map((e, i) => `<a class="tl3d__card" href="#${esc(e.id)}" tabindex="-1" style="--i:${i};--k:${TLCOL[e.kind] || '#FF3E9A'}" data-i="${i}"><span class="tl3d__kind">${esc(L.kinds[e.kind] || e.kind)}</span><time>${esc(fmtDate(e.date))}</time><b>${esc(tx(e.title))}</b></a>`).join('')}<div class="tl3d__road"></div></div></div>
+<div class="tl3d__ctl"><button class="iconbtn" type="button" data-tl-step="-1" aria-label="${esc(L.prev)}">‹</button><input type="range" min="0" max="${ev.length - 1}" step="1" value="${ev.length - 1}" aria-label="${esc(L.range)}" data-tl-range><button class="iconbtn" type="button" data-tl-step="1" aria-label="${esc(L.next)}">›</button></div>
+<p class="tl3d__now" aria-live="polite"></p><p class="tl3d__hint">${esc(L.hint)}</p></div></section>`; };
   page(P.timeline, { title: t.dbNames.timeline, desc: t.dbDesc.timeline, alt: altSeg('timeline'),
-    body: `${pageHead(t.dbNames.timeline, t.dbDesc.timeline, [[null, t.dbNames.timeline]])}<section class="band band--tight"><div class="wrap narrow"><ol class="tl">${ITEMS('timeline').slice().sort((a, b) => b.date.localeCompare(a.date)).map((e) => `<li id="${esc(e.id)}"><time datetime="${esc(e.date)}">${esc(fmtDate(e.date))}</time><h3>${esc(tx(e.title))}</h3><p>${esc(tx(e.desc))}</p>${e.youtubeId && /^[A-Za-z0-9_-]{11}$/.test(e.youtubeId) ? yt({ youtubeId: e.youtubeId, title: tx(e.title), creator: 'Rockstar Games' }) : ''}</li>`).join('')}</ol></div></section>` });
+    body: `${pageHead(t.dbNames.timeline, t.dbDesc.timeline, [[null, t.dbNames.timeline]])}${tl3d()}<section class="band band--tight"><div class="wrap narrow"><ol class="tl">${ITEMS('timeline').slice().sort((a, b) => b.date.localeCompare(a.date)).map((e) => `<li id="${esc(e.id)}"><time datetime="${esc(e.date)}">${esc(fmtDate(e.date))}</time><h3>${esc(tx(e.title))}</h3><p>${esc(tx(e.desc))}</p>${e.youtubeId && /^[A-Za-z0-9_-]{11}$/.test(e.youtubeId) ? yt({ youtubeId: e.youtubeId, title: tx(e.title), creator: 'Rockstar Games' }) : ''}</li>`).join('')}</ol></div></section>` });
   const G = D.game;
   page(P.game, { title: t.dbNames.game, desc: t.dbDesc.game, alt: altSeg('game'),
     body: `${pageHead(t.dbNames.game, t.dbDesc.game, [[null, t.dbNames.game]])}<section class="band band--tight"><div class="wrap"><h2 class="h-sec">${t.facts}</h2><div class="facts">${(G.facts || []).map((f) => `<div class="fact"><small>${esc(tx(f.label))}</small><b>${esc(tx(f.value))}</b></div>`).join('')}</div>
@@ -771,6 +805,7 @@ for (const f of fs.readdirSync(path.join(ROOT, 'src/assets'))) { const p = path.
 const nm = (p) => path.join(ROOT, 'node_modules', p);
 for (const [src, dst] of [['@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2', 'archivo-latin-wdth-normal.woff2'], ['@fontsource-variable/archivo/files/archivo-latin-ext-wdth-normal.woff2', 'archivo-latin-ext-wdth-normal.woff2'], ['@fontsource/mr-dafoe/files/mr-dafoe-latin-400-normal.woff2', 'mr-dafoe-latin-400-normal.woff2'], ['@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff2', 'jetbrains-mono-latin-500-normal.woff2']]) fs.copyFileSync(nm(src), path.join(OUT, 'assets/fonts', dst));
 fs.mkdirSync(path.join(OUT, 'assets/vendor'), { recursive: true });
+fs.cpSync(path.join(ROOT, 'src/assets/vendor'), path.join(OUT, 'assets/vendor'), { recursive: true }); // three.js (MIT) pro 3D scény, načítá se jen na vyžádání
 for (const [src, dst] of [['leaflet/dist/leaflet.js', 'leaflet.js'], ['leaflet/dist/leaflet.css', 'leaflet.css'], ['leaflet.markercluster/dist/leaflet.markercluster.js', 'leaflet.markercluster.js']]) fs.copyFileSync(nm(src), path.join(OUT, 'assets/vendor', dst));
 if (fs.existsSync(path.join(ROOT, 'static'))) fs.cpSync(path.join(ROOT, 'static'), OUT, { recursive: true }); // dlaždice oficiální mapy (static/tiles)
 
