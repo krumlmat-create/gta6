@@ -200,17 +200,22 @@
       $$('[data-cmp-rm]', cmpRoot).forEach((b) => b.addEventListener('click', () => { store.set('cmp', cmpGet().filter((k) => k !== b.dataset.cmpRm)); location.replace(location.pathname); }));
       $('[data-cmp-share]', cmpRoot)?.addEventListener('click', () => { const u = location.origin + location.pathname + '?c=' + keysSel.join(','); (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(() => toast(T.copied || 'Copied'), () => prompt('', u)); });
       // 3D: růst sloupců po zobrazení, otáčení myší a náklonem telefonu
-      const fig = $('.c3d', cmpRoot), stg = $('.c3d__stage', fig);
-      const grow = () => requestAnimationFrame(() => fig.classList.add('is-in'));
-      if ('IntersectionObserver' in window) { const io = new IntersectionObserver((es) => { if (es[0].isIntersecting) { grow(); io.disconnect(); } }); io.observe(fig); } else grow();
-      if (!RM) {
-        let raf = 0; const turn = (x, y) => { cancelAnimationFrame(raf); raf = requestAnimationFrame(() => { stg.style.setProperty('--ry', (-24 + x * 22).toFixed(1) + 'deg'); stg.style.setProperty('--rx', (-16 - y * 10).toFixed(1) + 'deg'); }); };
-        fig.addEventListener('pointermove', (e) => { if (e.pointerType === 'touch') return; const r = fig.getBoundingClientRect(); turn((e.clientX - r.left) / r.width * 2 - 1, (e.clientY - r.top) / r.height * 2 - 1); });
-        fig.addEventListener('pointerleave', () => turn(0, 0));
-        if (matchMedia('(pointer: coarse)').matches && 'DeviceOrientationEvent' in window && typeof DeviceOrientationEvent.requestPermission !== 'function') { let g0 = null; addEventListener('deviceorientation', (e) => { if (e.gamma == null) return; if (g0 == null) g0 = e.gamma; turn(Math.max(-1, Math.min(1, (e.gamma - g0) / 25)), 0); }, { passive: true }); }
-      }
+      c3dLive($('.c3d', cmpRoot));
     }
   }
+
+  // 3D sloupce (CSS): růst po zobrazení, otáčení myší a náklonem telefonu (Android); s reduced-motion jen statický stav
+  function c3dLive(fig) {
+    if (!fig) return; const stg = $('.c3d__stage', fig);
+    const grow = () => requestAnimationFrame(() => fig.classList.add('is-in'));
+    if (RM || !('IntersectionObserver' in window)) { fig.classList.add('is-in'); } else { const io = new IntersectionObserver((es) => { if (es[0].isIntersecting) { grow(); io.disconnect(); } }); io.observe(fig); }
+    if (RM) return;
+    let raf = 0; const turn = (x, y) => { cancelAnimationFrame(raf); raf = requestAnimationFrame(() => { stg.style.setProperty('--ry', (-24 + x * 22).toFixed(1) + 'deg'); stg.style.setProperty('--rx', (-16 - y * 10).toFixed(1) + 'deg'); }); };
+    fig.addEventListener('pointermove', (e) => { if (e.pointerType === 'touch') return; const r = fig.getBoundingClientRect(); turn((e.clientX - r.left) / r.width * 2 - 1, (e.clientY - r.top) / r.height * 2 - 1); });
+    fig.addEventListener('pointerleave', () => turn(0, 0));
+    if (matchMedia('(pointer: coarse)').matches && 'DeviceOrientationEvent' in window && typeof DeviceOrientationEvent.requestPermission !== 'function') { let g0 = null; addEventListener('deviceorientation', (e) => { if (e.gamma == null) return; if (g0 == null) g0 = e.gamma; turn(Math.max(-1, Math.min(1, (e.gamma - g0) / 25)), 0); }, { passive: true }); }
+  }
+  $$('.c3d[data-c3d]').forEach(c3dLive);
 
   // ---------- trackery ----------
   const trk = store.get('trk', {});
@@ -298,11 +303,15 @@
   $$('[data-tl3d]').forEach((sec) => {
     if (RM) return; sec.hidden = false;
     const cards = $$('.tl3d__card', sec), range = $('[data-tl-range]', sec), now = $('.tl3d__now', sec), stage = $('.tl3d__stage', sec);
-    const max = cards.length - 1; let cur = max, tgt = max, raf = 0, shown = -1;
+    const max = cards.length - 1; let cur = max, tgt = max, raf = 0, shown = -1, here = -1;
+    // cesta příběhem: hotové mise podle trackeru, start u první neodškrtnuté
+    const marks = () => { cards.forEach((c) => c.dataset.trkId && c.classList.toggle('is-done', !!trk[c.dataset.trkId])); if (sec.dataset.start === 'progress') { here = cards.findIndex((c) => !trk[c.dataset.trkId]); if (here < 0) here = max; cards.forEach((c, i) => c.classList.toggle('is-here', i === here)); } };
+    marks(); if (here >= 0) { cur = tgt = here; range.value = here; }
+    const label = (c) => (c.classList.contains('sp-hidden') && !c.classList.contains('sp-peek') && c.dataset.spPh ? c.dataset.spPh : $('b', c).textContent);
     const paint = () => {
       const m = innerWidth < 640, DZ = m ? 170 : 230, X = m ? 58 : 190;
-      cards.forEach((c, i) => { const d = cur - i; const side = i % 2 ? 1 : -1; const o = d < -0.55 ? 0 : Math.max(0, Math.min(1, 1 - d / 7)); c.style.transform = `translate3d(${side * X}px,0,${-d * DZ}px) rotateY(${-side * 14}deg)`; c.style.opacity = o.toFixed(3); c.style.zIndex = 100 - Math.round(Math.abs(d) * 4); c.style.pointerEvents = o < 0.15 ? 'none' : ''; });
-      const r = Math.round(cur); if (r !== shown) { shown = r; cards.forEach((c, i) => c.classList.toggle('is-cur', i === r)); const c = cards[r]; now.innerHTML = `<span style="color:${c.style.getPropertyValue('--k')}">${esc($('.tl3d__kind', c).textContent)}</span> · ${esc($('time', c).textContent)} – <a href="${c.getAttribute('href')}">${esc($('b', c).textContent)}</a>`; }
+      const dir = sec.dataset.start === 'progress' ? -1 : 1; cards.forEach((c, i) => { const d = (cur - i) * dir; const side = i % 2 ? 1 : -1; const o = d < -0.55 ? 0 : Math.max(0, Math.min(1, 1 - d / 7)); c.style.transform = `translate3d(${side * X}px,0,${-d * DZ}px) rotateY(${-side * 14}deg)`; c.style.opacity = o.toFixed(3); c.style.zIndex = 100 - Math.round(Math.abs(d) * 4); c.style.pointerEvents = o < 0.15 ? 'none' : ''; });
+      const r = Math.round(cur); if (r !== shown) { shown = r; cards.forEach((c, i) => c.classList.toggle('is-cur', i === r)); const c = cards[r]; const sub = $('time,.tl3d__sub', c)?.textContent || ''; const st = c.classList.contains('is-done') ? ` <span class="tl3d__st">✓ ${esc(now.dataset.done || '')}</span>` : r === here && now.dataset.here ? ` <span class="tl3d__st tl3d__st--here">${esc(now.dataset.here)}</span>` : ''; now.innerHTML = `<span style="color:${c.style.getPropertyValue('--k')}">${esc($('.tl3d__kind', c).textContent)}</span>${sub ? ' · ' + esc(sub) : ''} – <a href="${c.getAttribute('href')}">${esc(label(c))}</a>${st}`; }
     };
     const tick = () => { cur += (tgt - cur) * 0.14; if (Math.abs(tgt - cur) < 0.002) cur = tgt; paint(); if (cur !== tgt) raf = requestAnimationFrame(tick); };
     const go = (v) => { tgt = Math.max(0, Math.min(max, v)); range.value = Math.round(tgt); cancelAnimationFrame(raf); raf = requestAnimationFrame(tick); };
@@ -314,6 +323,8 @@
     addEventListener('pointerup', () => { if (dn != null && moved > 6) go(Math.round(tgt)); dn = null; });
     stage.addEventListener('pointermove', (e) => { if (dn == null) return; const dx = e.clientX - dn; dn = e.clientX; moved += Math.abs(dx); tgt = Math.max(0, Math.min(max, tgt + dx / 90)); range.value = Math.round(tgt); cancelAnimationFrame(raf); raf = requestAnimationFrame(tick); });
     stage.addEventListener('click', (e) => { if (moved > 6) { e.preventDefault(); e.stopPropagation(); } }, true);
+    $$('[data-tl-go]', sec).forEach((b) => b.addEventListener('click', () => go(+b.dataset.tlGo)));
+    if (sec.dataset.start === 'progress') document.addEventListener('change', (e) => { if (e.target.matches?.('[data-trk]')) { marks(); shown = -1; paint(); } });
     addEventListener('resize', paint, { passive: true });
     paint();
   });

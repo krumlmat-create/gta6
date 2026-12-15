@@ -266,6 +266,7 @@ td a{font-weight:700;text-decoration:none}
 .art__head>*{max-width:860px}
 .h-art{font-family:var(--display);font-stretch:75%;font-weight:900;font-size:clamp(34px,5vw,58px);line-height:.98;letter-spacing:-.01em;margin:10px 0 14px;text-wrap:balance}
 .art__lead{font-size:clamp(18px,1.8vw,21px);color:var(--ink-2);margin:0 0 16px;max-width:60ch}
+.art__recap{font-size:17px;color:var(--ink-2);padding:12px 16px;border-left:3px solid var(--flamingo);background:color-mix(in srgb,var(--bg-2) 70%,transparent);border-radius:0 var(--r-sm) var(--r-sm) 0}
 .art__meta{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;font-size:14px;color:var(--ink-3);margin:0 0 28px}
 .prose{max-width:70ch;font-size:17.5px;line-height:1.7}
 .prose>*:first-child{margin-top:0}
@@ -1175,3 +1176,26 @@ html.imap-lock,html.imap-lock body{overflow:hidden}
 .who--lucia{color:var(--flamingo);border-color:rgba(255,62,154,.45)}
 .who--both{color:var(--gulf);border-color:rgba(46,230,214,.45)}
 :root[data-theme=light] .who--jason{color:#2346B8}:root[data-theme=light] .who--lucia{color:#B0145F}:root[data-theme=light] .who--both{color:#0B7F75}
+/* 3D srovnání se třídou (stránka vozidla a zbraně) */
+.c3d--ent{margin:8px 0 14px}
+.c3d--ent .c3d__p b{font-size:12px}
+html:not(.js) .c3d .c3d__p{height:calc(var(--h) * var(--u))}
+.c3d__facts{margin:0 0 8px;padding-left:1.1em;color:var(--ink-2);font-size:15.5px}
+.c3d__facts li{margin:4px 0}
+.c3d__facts b{color:var(--ink)}
+@media (max-width:640px){.c3d--ent{--w:13px;--d:13px}.c3d--ent .c3d__stage{gap:16px}}
+.c3d--ent .c3d__view{padding-bottom:30px}
+/* 3D cesta příběhem (stránka misí) */
+.tl3d__lead{max-width:62ch;margin:0 0 14px;color:var(--ink-2)}
+.tl3d__jump{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.tl3d__jump .chip{border-color:color-mix(in srgb,var(--k) 55%,transparent)}
+.tl3d__jump .chip:hover,.tl3d__jump .chip:focus-visible{background:color-mix(in srgb,var(--k) 22%,transparent)}
+.tl3d__sub{display:block;font:600 12px var(--mono);color:#2EE6D6;margin:4px 0;min-height:1em}
+.tl3d__done{position:absolute;top:10px;right:12px;display:none;width:22px;height:22px;border-radius:50%;background:#2EE6D6;color:#140B2E;font:900 13px/22px var(--ui);text-align:center;font-style:normal}
+.tl3d__card.is-done .tl3d__done{display:block}
+.tl3d__card.is-done{background:rgba(20,11,46,.7)}
+.tl3d__card.is-here{box-shadow:0 0 0 2px #FFD36E,0 24px 50px -16px rgba(255,211,110,.55)}
+.tl3d__st{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;background:rgba(46,230,214,.16);color:var(--gulf);font-size:13px}
+.tl3d__st--here{background:rgba(255,211,110,.18);color:var(--sun)}
+:root[data-theme=light] .tl3d__st--here{color:#8a5a00}
+:root[data-theme=light] .tl3d__st{color:#0b6f67}

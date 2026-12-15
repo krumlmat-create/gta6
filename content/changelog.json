@@ -1,6 +1,16 @@
 [
   {
     "date": "2026-12-15",
+    "en": "New on the missions page: a 3D story road. Every mission sits on a neon highway in order, the road opens at the first mission you haven't ticked off, chapter buttons jump ahead, and missions from chapters you haven't reached stay blurred. Walkthroughs of Chapter 4 and 5 missions no longer give the plot away in their intro, search results or link previews – the story recap now sits behind the spoiler shield.",
+    "cs": "Nově na stránce misí: 3D cesta příběhem. Všechny mise stojí po sobě na neonové dálnici, cesta se otevře u první mise, kterou ještě nemáš odškrtnutou, tlačítka kapitol skočí dopředu a mise z kapitol, kam jsi ještě nedošel, zůstávají rozmazané. Návody na mise 4. a 5. kapitoly už neprozrazují děj v úvodu, ve výsledcích hledání ani v náhledu odkazu – shrnutí děje je nově za spoilerovým štítem."
+  },
+  {
+    "date": "2026-12-15",
+    "en": "Every vehicle and weapon page now has a 3D chart against its class: its own stats next to the class average and the best in class, plus its rank for each stat with a link to the class leader. Turn the chart with the mouse or by tilting your phone.",
+    "cs": "Každé vozidlo a zbraň má nově 3D graf ve srovnání se svou třídou: vlastní statistiky vedle průměru třídy a nejlepšího ve třídě, k tomu pořadí v každé statistice s odkazem na lídra třídy. Graf otočíš myší nebo náklonem telefonu."
+  },
+  {
+    "date": "2026-12-15",
     "en": "New: the Evergreen Cabin secret at Lake Tallaloko – both emails behind code 7304, the quiet way past the resort guards, and the Tallaloko Knife with over $60,000 in jewelry. The cabin and both clue spots are now on the map.",
     "cs": "Nově: tajemství Evergreen Cabin u Lake Tallaloko – oba e-maily, ze kterých vychází kód 7304, nenápadná cesta kolem stráží resortu a nůž Tallaloko Knife se šperky za víc než 60 000 $. Chata i obě místa se stopami jsou teď na mapě."
   },

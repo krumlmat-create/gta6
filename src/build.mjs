@@ -63,6 +63,8 @@ const missionOrder = ITEMS('missions').slice().sort((a, b) => (a.chapter - b.cha
 for (const a of GUIDES) if (a.kind === 'walkthrough') { const m = missionOrder.find((x) => WALK[x.id] === a); a._order = m ? m.chapter * 1000 + m.order : 99999; }
 // spoilerová kapitola: u průchodů podle mise, jinak nejvyšší zmíněná kapitola v textu (bez zmínky = až po dohrání)
 for (const a of GUIDES) if (a.spoiler) { if (a.kind === 'walkthrough' && a._order < 99999) a._spch = Math.floor(a._order / 1000); else { const m = [...JSON.stringify([a.title.en, a.summary?.en, a.body]).matchAll(/[Cc]hapter (\d)/g)].map((x) => +x[1]).filter((n) => n >= 1 && n <= 5); a._spch = a.spoilerChapter || (m.length ? Math.max(...m) : 6); } }
+// perex bez spoilerů: průchody misemi se spoilerem, jejichž perex popisuje děj, dostanou ve veřejných místech (perex, meta, karty, hledání) obecný popis; původní perex se ukáže až za spoilerovým štítem
+for (const a of GUIDES) if (a.spoiler && a.kind === 'walkthrough' && !/^Step-by-step walkthrough of /.test(a.summary?.en || '')) { const m = missionOrder.find((x) => WALK[x.id] === a); if (m) a._teaser = { name: m.name, ch: m.chapter }; }
 // pořadí: kapitoly podle menu, ve kapitole nejdřív bez spoilerů, jinak pořadí v souborech
 GUIDES.forEach((a, i) => (a._i = i));
 GUIDES.sort((a, b) => CHAPTERS.indexOf(a.chapter) - CHAPTERS.indexOf(b.chapter) || (a.spoiler ? 1 : 0) - (b.spoiler ? 1 : 0) || a._i - b._i);
@@ -143,7 +145,8 @@ for (const lang of LANGS) {
 
   // ---------- komponenty ----------
   const badge = (st) => st === 'confirmed' ? `<span class="badge b-ok" title="${esc(t.verifiedT)}">${t.verified}</span>` : `<span class="badge b-rep" title="${esc(t.reportedT)}">${t.reported}</span>`;
-  const gcard = (a) => `<a class="g" href="${href(P.guide(a))}" data-row data-chapter="${a.chapter}" data-kind="${a.kind || 'guide'}"${a.spoiler ? ` data-sp="${spCh(a)}"` : ''} data-text="${esc(norm(tx(a.title) + ' ' + tx(a.summary) + ' ' + (a.tags || []).join(' ')))}"><span class="g__meta"><span class="g__ch">${esc(C[a.chapter][0])}</span><span class="badge b-kind">${esc(t.kinds[a.kind] || t.kinds.guide)}</span>${a.spoiler ? `<span class="badge b-spoil">${t.spoiler}</span>` : ''}${badge(a.status)}</span><span class="g__t">${esc(tx(a.title))}</span><span class="g__s">${esc(tx(a.summary))}</span></a>`;
+  const pubSum = (a) => (a.teaser ? tx(a.teaser) : a._teaser ? t.walkTeaser(a._teaser.name, a._teaser.ch) : tx(a.summary));
+  const gcard = (a) => `<a class="g" href="${href(P.guide(a))}" data-row data-chapter="${a.chapter}" data-kind="${a.kind || 'guide'}"${a.spoiler ? ` data-sp="${spCh(a)}"` : ''} data-text="${esc(norm(tx(a.title) + ' ' + pubSum(a) + ' ' + (a.tags || []).join(' ')))}"><span class="g__meta"><span class="g__ch">${esc(C[a.chapter][0])}</span><span class="badge b-kind">${esc(t.kinds[a.kind] || t.kinds.guide)}</span>${a.spoiler ? `<span class="badge b-spoil">${t.spoiler}</span>` : ''}${badge(a.status)}</span><span class="g__t">${esc(tx(a.title))}</span><span class="g__s">${esc(pubSum(a))}</span></a>`;
   const yt = (v, cls = '') => {
     const inner = `<img src="https://i.ytimg.com/vi/${esc(v.youtubeId)}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360" onerror="this.remove()"><span class="vid__btn" aria-hidden="true"></span>`;
     const play = PREVIEW ? `<a class="vid__play" href="https://www.youtube.com/watch?v=${esc(v.youtubeId)}" target="_blank" rel="noopener" aria-label="YouTube: ${esc(v.title)}">${inner}</a>` : `<button class="vid__play" type="button" data-yt="${esc(v.youtubeId)}" aria-label="▶ ${esc(v.title)}">${inner}</button>`;
@@ -355,7 +358,7 @@ ${list.length ? `<div class="glist">${list.map(gcard).join('')}</div>` : `<p cla
     });
   }
   for (const a of GUIDES) {
-    if (a._hub) { addS({ y: 'guide', t: tx(a.title), s: tx(a.summary), c: C[a.chapter][0], k: (a.tags || []).join(' '), x: a.body.map((b) => tx(b.text) + ' ' + (b.items || []).map(tx).join(' ')).join(' ').slice(0, 5000), u: P.guide(a), sp: 0, w: 1.1 }); continue; }
+    if (a._hub) { addS({ y: 'guide', t: tx(a.title), s: pubSum(a), c: C[a.chapter][0], k: (a.tags || []).join(' '), x: a.body.map((b) => tx(b.text) + ' ' + (b.items || []).map(tx).join(' ')).join(' ').slice(0, 5000), u: P.guide(a), sp: 0, w: 1.1 }); continue; }
     const chList = GUIDES.filter((x) => x.chapter === a.chapter).sort((x, y) => (x._order || 0) - (y._order || 0));
     const idx = chList.indexOf(a); const prev = chList[idx - 1], next = chList[idx + 1];
     const relIds = (a.related || []).map((r) => GUIDES.find((x) => x.id === r)).filter(Boolean);
@@ -367,13 +370,13 @@ ${list.length ? `<div class="glist">${list.map(gcard).join('')}</div>` : `<p cla
     const mid = Object.keys(WALK).find((k) => WALK[k] === a); const mission = mid ? ITEMS('missions').find((m) => m.id === mid) : null;
     const shareU = encodeURIComponent(abs(P.guide(a))), shareT = encodeURIComponent(tx(a.title));
     page(P.guide(a), {
-      title: tx(a.title), desc: tx(a.summary), progress: true, ogType: 'article', alt: altOf((l) => OTHER(l).guide(a)), lastmod: a.updated,
-      ld: [{ '@context': 'https://schema.org', '@type': a.kind === 'howto' ? 'HowTo' : 'Article', ...(a.kind === 'howto' ? { name: tx(a.title), step: a.body.filter((b) => b.type === 'steps').flatMap((b) => b.items.map((i, k) => ({ '@type': 'HowToStep', position: k + 1, text: tx(i) }))) } : { headline: tx(a.title) }), description: tx(a.summary), inLanguage: lang, dateModified: a.updated || site.updated, author: { '@type': 'Organization', name: site.name }, publisher: { '@type': 'Organization', name: site.name }, mainEntityOfPage: abs(P.guide(a)), about: { '@type': 'VideoGame', name: 'Grand Theft Auto VI' } }, ldCrumbs([[P.chapter(a.chapter), C[a.chapter][0]], [P.guide(a), tx(a.title)]])],
+      title: tx(a.title), desc: pubSum(a), progress: true, ogType: 'article', alt: altOf((l) => OTHER(l).guide(a)), lastmod: a.updated,
+      ld: [{ '@context': 'https://schema.org', '@type': a.kind === 'howto' ? 'HowTo' : 'Article', ...(a.kind === 'howto' ? { name: tx(a.title), step: a.body.filter((b) => b.type === 'steps').flatMap((b) => b.items.map((i, k) => ({ '@type': 'HowToStep', position: k + 1, text: tx(i) }))) } : { headline: tx(a.title) }), description: pubSum(a), inLanguage: lang, dateModified: a.updated || site.updated, author: { '@type': 'Organization', name: site.name }, publisher: { '@type': 'Organization', name: site.name }, mainEntityOfPage: abs(P.guide(a)), about: { '@type': 'VideoGame', name: 'Grand Theft Auto VI' } }, ldCrumbs([[P.chapter(a.chapter), C[a.chapter][0]], [P.guide(a), tx(a.title)]])],
       body: `<article><section class="page-head"><div class="wrap art__head">${crumbs([[P.guides, t.guides], [P.chapter(a.chapter), C[a.chapter][0]]])}
-<h1 class="h-art">${esc(tx(a.title))}</h1><p class="art__lead">${esc(tx(a.summary))}</p>
+<h1 class="h-art">${esc(tx(a.title))}</h1><p class="art__lead">${esc(pubSum(a))}</p>
 <p class="art__meta">${badge(a.status)}<span class="badge b-kind">${esc(t.kinds[a.kind] || t.kinds.guide)}</span>${a.spoiler ? `<span class="badge b-spoil">${t.hasSpoilers}</span>` : ''}${a.difficulty ? `<span class="badge b-kind">${esc(t.difficulty[a.difficulty] || a.difficulty)}</span>` : ''}${mission ? `<span>${t.cols.chapter} ${mission.chapter}</span>${whoBadge(mission)}${mission.missable ? `<span class="badge b-spoil">${t.missable}</span>` : ''}` : ''}<span>${t.readTime(mins)}</span><span>${t.updated(fmtDate(a.updated || site.updated))}</span></p></div></section>
 <section class="band band--tight"><div class="wrap art"><div>
-<div class="prose${a.spoiler ? ' spoiler-wrap' : ''}"${a.spoiler ? ` data-sp-ch="${spCh(a)}"` : ''}>${a.spoiler ? spGate(spCh(a)) : ''}${a.body.map(block).join('\n')}</div>
+<div class="prose${a.spoiler ? ' spoiler-wrap' : ''}"${a.spoiler ? ` data-sp-ch="${spCh(a)}"` : ''}>${a.spoiler ? spGate(spCh(a)) : ''}${a.teaser || a._teaser ? `<p class="art__recap"><b>${esc(t.recapH)}:</b> ${esc(tx(a.summary))}</p>` : ''}${a.body.map(block).join('\n')}</div>
 ${mission ? `<p style="margin-top:28px"><label class="switch" style="font-size:16px"><input type="checkbox" class="check" data-trk="missions:${esc(mission.id)}"> ${t.done}</label></p>` : ''}
 ${prev || next ? `<nav class="prevnext">${prev ? `<a href="${href(P.guide(prev))}"><small>← ${t.prev}</small><b>${esc(tx(prev.title))}</b></a>` : '<span></span>'}${next ? `<a href="${href(P.guide(next))}"><small>${t.next} →</small><b>${esc(tx(next.title))}</b></a>` : ''}</nav>` : ''}
 </div><aside class="side">
@@ -385,14 +388,23 @@ ${related.length ? `<section class="box"><h2>${t.related}</h2><ul class="srcs">$
 <p style="font-size:13px;color:var(--ink-3);margin:0">${esc(t.sourcesNote)}</p>
 </aside></div></section></article>`,
     });
-    addS({ y: 'guide', t: tx(a.title), s: tx(a.summary), c: C[a.chapter][0], k: (a.tags || []).join(' '), x: bodyTxt.slice(0, 5000), u: P.guide(a), sp: spCh(a), w: a.kind === 'walkthrough' ? 0.9 : 1 });
+    addS({ y: 'guide', t: tx(a.title), s: pubSum(a), c: C[a.chapter][0], k: (a.tags || []).join(' '), x: bodyTxt.slice(0, 5000), u: P.guide(a), sp: spCh(a), w: a.kind === 'walkthrough' ? 0.9 : 1 });
   }
 
+  // 3D cesta příběhem: mise jako zastávky na „dálnici“ (CSS 3D jako časová osa); otevře se u první neodškrtnuté mise, spoilery rozmazané podle postupu
+  const CHCOL = ['#FF3E9A', '#FF8A3D', '#FFD36E', '#2EE6D6', '#8B5CF6'];
+  const road3d = () => { const L = t.road3d; const ms = missionOrder; if (ms.length < 3) return '';
+    const first = {}; ms.forEach((m, i) => { if (first[m.chapter] == null) first[m.chapter] = i; });
+    return `<section class="band band--tight tl3d tl3d--road" data-tl3d data-start="progress" hidden aria-labelledby="road3d-h"><div class="wrap"><h2 class="h-sec" id="road3d-h">${esc(L.h)}</h2><p class="tl3d__lead">${esc(L.lead)}</p>
+<div class="tl3d__jump" role="group" aria-label="${esc(L.jump)}">${Object.entries(first).map(([ch, i]) => `<button class="chip" type="button" data-tl-go="${i}" style="--k:${CHCOL[(ch - 1) % 5]}">${esc(L.ch(ch))}</button>`).join('')}</div>
+<div class="tl3d__stage" aria-hidden="true"><div class="tl3d__world">${ms.map((m, i) => { const w = WALK[m.id]; return `<a class="tl3d__card" href="${w ? href(P.guide(w)) : '#' + esc(m.id)}" tabindex="-1" style="--i:${i};--k:${CHCOL[(m.chapter - 1) % 5]}" data-i="${i}" data-trk-id="missions:${esc(m.id)}"${m.spoiler ? ` data-sp="${m.chapter || 6}" data-sp-ph="${esc(L.hidden(m.chapter))}"` : ''}><span class="tl3d__kind">${esc(L.ch(m.chapter))} · ${esc(t.mtypes[m.type] || m.type)}</span><span class="tl3d__sub">${esc(m.protagonist === 'Jason' ? t.whoJ : m.protagonist === 'Lucia' ? t.whoL : m.protagonist === 'Both' ? t.whoB : '')}${m.missable ? ` · ${esc(t.missable)}` : ''}</span><b class="name">${esc(m.name)}</b><i class="tl3d__done" aria-hidden="true">✓</i></a>`; }).join('')}<div class="tl3d__road"></div></div></div>
+<div class="tl3d__ctl"><button class="iconbtn" type="button" data-tl-step="-1" aria-label="${esc(L.prev)}">‹</button><input type="range" min="0" max="${ms.length - 1}" step="1" value="0" aria-label="${esc(L.range)}" data-tl-range><button class="iconbtn" type="button" data-tl-step="1" aria-label="${esc(L.next)}">›</button></div>
+<p class="tl3d__now" aria-live="polite" data-here="${esc(L.here)}" data-done="${esc(L.done)}"></p><p class="tl3d__hint">${esc(L.hint)}</p></div></section>`; };
   // ================= MISE =================
   const mByCh = {}; for (const m of missionOrder) (mByCh[m.chapter] ||= []).push(m);
   page(P.missions, {
     title: t.dbNames.missions, desc: t.dbDesc.missions, alt: altSeg('missions'), ld: ldCrumbs([[P.missions, t.dbNames.missions]]),
-    body: `${pageHead(t.dbNames.missions, t.dbDesc.missions, [[null, t.dbNames.missions]])}
+    body: `${pageHead(t.dbNames.missions, t.dbDesc.missions, [[null, t.dbNames.missions]])}${road3d()}
 <section class="band band--tight"><div class="wrap" data-filterable>
 <div class="trk" data-trk-group="missions"><div class="ring"><span>0%</span></div><div class="trk__txt"><b data-trk-txt></b><small>${t.trackerNote}</small></div><button class="btn btn--ghost btn--sm" type="button" data-trk-reset="missions">${t.resetP}</button></div>
 ${filterBar({ sp: true, extra: `<select class="finput" data-f="type" aria-label="${t.filter}"><option value="">${t.all}</option>${[...new Set(ITEMS('missions').map((m) => m.type))].map((k) => `<option value="${k}">${esc(t.mtypes[k] || k)}</option>`).join('')}</select><span class="chips" role="group" aria-label="${esc(t.whoH)}">${[['jason', t.whoJ], ['lucia', t.whoL], ['both', t.whoB]].map(([v, n]) => `<button class="chip" type="button" data-f-chip="who" data-v="${v}" aria-pressed="false">${esc(n)}</button>`).join('')}<button class="chip" type="button" data-f-chip="flag" data-v="missable" aria-pressed="false">${t.missable}</button></span>` })}
@@ -412,6 +424,19 @@ ${Object.entries(mByCh).map(([ch, ms]) => `<div class="chgroup"><h2>${t.cols.cha
 ${ITEMS('vehicles').slice().sort((a, b) => (b.speed ?? -1) - (a.speed ?? -1)).map((v) => `<tr data-row data-cls="${esc(v.class)}" data-text="${esc(norm(v.name + ' ' + (v.manufacturer || '') + ' ' + v.class))}"><td><a href="${href(P.vehicle(v.id))}">${esc(v.name)}</a>${v.edition === 'ultimate' ? ` <span class="badge b-spoil">UE</span>` : ''}${v.unique ? ` <span class="badge b-ok">${t.unique}</span>` : ''}</td><td>${esc(v.class)}</td><td>${esc(v.manufacturer || '–')}</td>${statbar(v.speed)}${statbar(v.acceleration)}${statbar(v.handling)}<td><button class="cmpbtn" type="button" data-cmp="vehicle:${esc(v.id)}">${t.compareAdd}</button></td></tr>`).join('')}
 </tbody></table></div><p style="color:var(--ink-3);font-size:14px;margin-top:12px">${esc(t.statsSource)}</p></div></section>`,
   });
+  // 3D srovnání se třídou na stránce vozidla/zbraně (CSS 3D, bez knihovny; bez JS se sloupce ukážou rovnou)
+  const decimal = (x) => (lang === 'en' ? String(x) : String(x).replace('.', ','));
+  const classFig = (it, peers, keys, grp, url) => {
+    const cc = t.classCmp; const ks = keys.filter((k) => it[k] != null);
+    const pool = peers.filter((x) => ks.filter((k) => x[k] != null).length >= 2);
+    if (pool.length < 3 || ks.length < 2) return '';
+    const st = ks.map((k) => { const has = pool.filter((x) => x[k] != null); const avg = Math.round(has.reduce((a, x) => a + x[k], 0) / has.length * 10) / 10; const best = has.slice().sort((a, b) => b[k] - a[k])[0]; return { k, me: it[k], avg, best, rank: 1 + has.filter((x) => x[k] > it[k]).length, n: has.length }; });
+    const COL = ['var(--flamingo)', 'var(--violet)', 'var(--gulf)'];
+    const pil = (v, i) => `<div class="c3d__p" style="--h:${v * 10};--c:${COL[i]}"><i class="f"><b>${decimal(v)}</b></i><i class="s"></i><i class="t"></i></div>`;
+    return `<h2>${esc(cc.h)}</h2><figure class="c3d c3d--ent" data-c3d role="img" aria-label="${esc(cc.chart(it.name, grp))}"><div class="c3d__view"><div class="c3d__stage">${st.map((x) => `<div class="c3d__grp">${pil(x.me, 0)}${pil(x.avg, 1)}${pil(x.best[x.k], 2)}<span class="c3d__lbl">${esc(t.stats[x.k])}</span></div>`).join('')}<div class="c3d__floor"></div></div></div>
+<figcaption class="c3d__leg"><span><i style="background:${COL[0]}"></i>${esc(it.name)}</span><span><i style="background:${COL[1]}"></i>${esc(cc.avg)}</span><span><i style="background:${COL[2]}"></i>${esc(cc.best)}</span><small>${esc(t.cmp3d.hint)}</small></figcaption></figure>
+<ul class="c3d__facts">${st.map((x) => `<li><b>${esc(t.stats[x.k])} ${decimal(x.me)}</b> – ${esc(cc.rank(x.rank, x.n, grp))} (${esc(cc.avgOf(decimal(x.avg)))}; ${esc(cc.bestOf)}: ${x.best === it ? esc(it.name) : `<a href="${href(url(x.best.id))}">${esc(x.best.name)}</a>`} ${decimal(x.best[x.k])})</li>`).join('')}</ul>`;
+  };
   for (const v of ITEMS('vehicles')) {
     CMPDATA['vehicle:' + v.id] = { key: 'vehicle:' + v.id, name: v.name, sub: `${v.class} · ${v.manufacturer || ''}`, u: fu(P.vehicle(v.id)), stats: { speed: v.speed, acceleration: v.acceleration, handling: v.handling, braking: v.braking } };
     const similar = ITEMS('vehicles').filter((x) => x !== v && x.class === v.class).sort((a, b) => Math.abs((a.speed ?? 0) - (v.speed ?? 0)) - Math.abs((b.speed ?? 0) - (v.speed ?? 0))).slice(0, 6);
@@ -421,6 +446,7 @@ ${ITEMS('vehicles').slice().sort((a, b) => (b.speed ?? -1) - (a.speed ?? -1)).ma
       body: `${pageHead(v.name, `${v.class}${v.manufacturer ? ' · ' + v.manufacturer : ''}`, [[P.vehicles, t.dbNames.vehicles], [null, v.name]])}
 <section class="band band--tight"><div class="wrap ent"><div class="prose">
 <h2>${t.howGet}</h2><p>${esc(tx(v.how))}</p>${v.note ? `<aside class="note"><strong>${t.tip}</strong><p>${esc(tx(v.note))}</p></aside>` : ''}
+${classFig(v, ITEMS('vehicles').filter((x) => x.class === v.class), ['speed', 'acceleration', 'handling', 'braking'], v.class, P.vehicle)}
 ${guides.length ? `<h2>${t.related}</h2><ul>${guides.map((g) => `<li><a href="${href(P.guide(g))}">${esc(tx(g.title))}</a></li>`).join('')}</ul>` : ''}
 ${similar.length ? `<h2>${t.similar}</h2><ul>${similar.map((s) => `<li><a href="${href(P.vehicle(s.id))}">${esc(s.name)}</a>${s.speed != null ? ` <span class="mono">${t.stats.speed} ${s.speed}</span>` : ''}</li>`).join('')}</ul>` : ''}
 </div><aside class="side"><div class="ent__card">${['speed', 'acceleration', 'handling', 'braking'].map((k) => `<div class="statrow"><span>${t.stats[k]}</span><i style="--v:${v[k] == null ? 0 : v[k] * 10}%"></i><b>${v[k] ?? '–'}</b></div>`).join('')}
@@ -447,6 +473,7 @@ ${ITEMS('weapons').map((w) => `<tr data-row data-cat="${esc(w.category)}" data-t
       title: `${w.name} – GTA 6`, desc: `${w.name} (${w.category}). ${tx(w.where).slice(0, 140)}`, alt: altSeg('weapon', w.id), ld: ldCrumbs([[P.weapons, t.dbNames.weapons], [P.weapon(w.id), w.name]]),
       body: `${pageHead(w.name, `${w.category}${w.slot ? ' · ' + tx(w.slot) : ''}`, [[P.weapons, t.dbNames.weapons], [null, w.name]])}
 <section class="band band--tight"><div class="wrap ent"><div class="prose"><h2>${t.where}</h2><p>${esc(tx(w.where))}</p>${w.note ? `<aside class="note"><strong>${t.tip}</strong><p>${esc(tx(w.note))}</p></aside>` : ''}
+${classFig(w, ITEMS('weapons').filter((x) => x.category === w.category), ['damage', 'accuracy', 'range', 'fireRate'], w.category, P.weapon)}
 ${similar.length ? `<h2>${t.similar}</h2><ul>${similar.map((s) => `<li><a href="${href(P.weapon(s.id))}">${esc(s.name)}</a></li>`).join('')}</ul>` : ''}</div>
 <aside class="side"><div class="ent__card">${['damage', 'accuracy', 'range', 'fireRate'].map((k) => `<div class="statrow"><span>${t.stats[k]}</span><i style="--v:${w[k] == null ? 0 : w[k] * 10}%"></i><b>${w[k] ?? '–'}</b></div>`).join('')}<dl class="kv" style="margin-top:16px"><dt>${t.cols.category}</dt><dd>${esc(w.category)}</dd>${w.magazine ? `<dt>${t.cols.magazine}</dt><dd>${w.magazine}</dd>` : ''}${w.price != null ? `<dt>${t.cols.price}</dt><dd>$${w.price.toLocaleString('en-US')}</dd>` : ''}<dt>${t.kv.status}</dt><dd>${badge(w.status)}</dd></dl><p style="margin:16px 0 0"><button class="cmpbtn" type="button" data-cmp="weapon:${esc(w.id)}">${t.compareAdd}</button></p></div>${srcList(w.sources)}</aside></div></section>`,
     });
@@ -824,7 +851,7 @@ e.respondWith(caches.match(r).then(m=>m||fetch(r).then(res=>{const c=res.clone()
   write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.map((x) => `<url><loc>${site.url}${x.pathName}</loc><lastmod>${x.lastmod || site.updated}</lastmod>${Object.entries(x.alt).map(([l, u]) => `<xhtml:link rel="alternate" hreflang="${l}" href="${site.url}${u}"/>`).join('')}</url>`).join('\n')}\n</urlset>\n`);
   if (indexNow.key) write(`${indexNow.key}.txt`, indexNow.key);
   write('robots.txt', `User-agent: *\nAllow: /\nDisallow: /api/\nSitemap: ${site.url}/sitemap.xml\n`);
-  write('llms.txt', `# ${site.name}\n\n> The complete unofficial GTA 6 companion (released ${site.releaseDate}, PS5 and Xbox Series X|S): ${GUIDES.length} verified guides, a full mission walkthrough and databases of vehicles, weapons, characters, regions, trophies, collectibles, cheats and radio stations. English at /, Czech at /cs/, Polish at /pl/. Updated ${site.updated}.\n\n## Guides\n${GUIDES.slice(0, 400).map((a) => `- [${a.title.en}](${site.url}/${a._hub ? SEG.en[a._hub] : 'guide/' + a._slug.en}/): ${a.summary?.en || ''}`).join('\n')}\n\n## Databases\n${['missions', 'vehicles', 'weapons', 'characters', 'map', 'trophies', 'collectibles', 'cheats', 'radio', 'timeline', 'game', 'faq', 'glossary', 'clubs'].map((k) => `- [${T.en.dbNames[k]}](${site.url}/${SEG.en[k]}/)`).join('\n')}\n`);
+  write('llms.txt', `# ${site.name}\n\n> The complete unofficial GTA 6 companion (released ${site.releaseDate}, PS5 and Xbox Series X|S): ${GUIDES.length} verified guides, a full mission walkthrough and databases of vehicles, weapons, characters, regions, trophies, collectibles, cheats and radio stations. English at /, Czech at /cs/, Polish at /pl/. Updated ${site.updated}.\n\n## Guides\n${GUIDES.slice(0, 400).map((a) => `- [${a.title.en}](${site.url}/${a._hub ? SEG.en[a._hub] : 'guide/' + a._slug.en}/): ${a._teaser ? T.en.walkTeaser(a._teaser.name, a._teaser.ch) : a.teaser?.en || a.summary?.en || ''}`).join('\n')}\n\n## Databases\n${['missions', 'vehicles', 'weapons', 'characters', 'map', 'trophies', 'collectibles', 'cheats', 'radio', 'timeline', 'game', 'faq', 'glossary', 'clubs'].map((k) => `- [${T.en.dbNames[k]}](${site.url}/${SEG.en[k]}/)`).join('\n')}\n`);
   if (!VERCEL) {
     write('.htaccess', `Options -Indexes\nErrorDocument 404 /404.html\nAddDefaultCharset UTF-8\nDirectoryIndex index.html\nAddType application/manifest+json .webmanifest\n<IfModule mod_rewrite.c>\nRewriteEngine On\nRewriteCond %{HTTPS} off\nRewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]\nRewriteCond %{HTTP_HOST} ^(www\\.)?gta6stripclub\\.com$ [NC]\nRewriteRule ^cs(/.*)?$ https://www.gta6fanpage.com/cs/${SEG.cs.clubs}/ [L,R=301]\nRewriteCond %{HTTP_HOST} ^(www\\.)?gta6stripclub\\.com$ [NC]\nRewriteRule ^ https://www.gta6fanpage.com/${SEG.en.clubs}/ [L,R=301]\nRewriteCond %{HTTP_HOST} ^gta6fanpage\\.com$ [NC]\nRewriteRule ^ https://www.gta6fanpage.com%{REQUEST_URI} [L,R=301]\n</IfModule>\n<IfModule mod_expires.c>\nExpiresActive On\nExpiresByType font/woff2 "access plus 1 year"\nExpiresByType text/css "access plus 1 week"\nExpiresByType application/javascript "access plus 1 week"\n</IfModule>\n`);
     fs.mkdirSync(path.join(OUT, 'api'), { recursive: true });

@@ -43,6 +43,8 @@ python3 tools/dedupe.py              # sloučí duplicitní návody (mapa duplic
   - `src/assets/vendor/three-r170.module.min.js` – **three.js r170 (MIT, © three.js authors, licence v `src/assets/vendor/three.LICENSE.txt`)**, vendorované, žádné CDN. Build kopíruje celou složku `src/assets/vendor` do `/assets/vendor/`.
   - `src/assets/map3d.js` (od 14. 12. 2026) – 3D pohled na interaktivní mapě (tlačítko „3D“). Oficiální dlaždice na nakloněné ploše, reliéf pobřeží spočítaný z barvy moře v dlaždicích, věže podle počtu viditelných míst v oblasti, značky, přelety na okresy; ovládání myší, dotykem i klávesnicí, Esc vrátí 2D mapu na stejný výřez. `map.js` ho načte až po kliknutí (dynamický `import`), tlačítko se ukáže jen s WebGL a bez `prefers-reduced-motion` a úspory dat. Na mobilu 30 FPS a nižší rozlišení textury, kreslí se jen při pohybu a mimo obraz se zastaví. Používá stejné vendorované three.js r170 (MIT).
   - Porovnání aut a zbraní kreslí 3D sloupce čistě v CSS (bez knihovny); odkaz `?c=vehicle:id,…` sdílí výběr.
+  - Stránka každého vozidla a zbraně (od 15. 12. 2026) má „Srovnání se třídou“: stejné CSS 3D sloupce (`.c3d[data-c3d]`, `classFig()` v `build.mjs`) s průměrem a nejlepším ve třídě a pořadím v každé statistice. Bez JS se sloupce ukážou rovnou.
+  - Stránka misí (od 15. 12. 2026) má „Cesta příběhem ve 3D“ (`road3d()` v `build.mjs`, stejný komponent `[data-tl3d]` jako časová osa s `data-start="progress"`): otevře se u první mise neodškrtnuté v trackeru, mise za postupem příběhem jsou rozmazané.
   - Přechody řízené scrollem jen v CSS (`animation-timeline`, kde ho prohlížeč umí): paralaxa vrstev úvodní scény a „náklon do hloubky“ 3D bloků při najetí do obrazu.
   - Časová osa má nad seznamem 3D „dálnici času“ (CSS 3D, `[data-tl3d]` v `site.js`); bez JS a s reduced-motion se nezobrazí a zůstává jen seznam.
   - Karty (`.pc`, `.tool`, `.dbc`, `.g`) se naklánějí za myší, na Androidu jemně podle náklonu telefonu.
@@ -68,6 +70,7 @@ python3 tools/dedupe.py              # sloučí duplicitní návody (mapa duplic
   - `titles_index.tsv` – seznam všech návodů pro kontrolu duplicit.
 
 ## Spoilery
+- Perex průchodu misí se spoilerem, který popisuje děj, se veřejně (perex, meta popis, karty, hledání, llms.txt) nahradí obecným popisem `walkTeaser` z `i18n.mjs`; původní perex se ukáže jako „Shrnutí děje“ až za spoilerovým štítem. Jiné návody mohou mít pole `"teaser": {en, cs}`.
 Položky se `"spoiler": true` se skryjí podle nastaveného postupu příběhem (0 = vše skryté, 1–5 = kapitola, 6 = dohráno).
 - U průchodů misemi se kapitola bere z mise.
 - U ostatních návodů se bere nejvyšší „Chapter N“ zmíněná v textu, jinak 6. Lze přepsat polem `"spoilerChapter": N`.

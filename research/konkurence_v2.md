@@ -82,3 +82,14 @@ Podrobný rozbor GTABase (mapa, cheaty, 100 %, databáze) a matice pokrytí je v
   - **Rozpor ve zdrojích:** Dexerto uvádí 28 misí, PowerPyx kolem 69. Položka 8 v backlogu proto dál čeká na shodu dvou zdrojů; nic nepublikujeme.
 - **GTABase** (https://www.gtabase.com/side-missions/gta-6/strangers/): stránka Strangers & Freaks podle výsledků hledání existuje (i v němčině), ale z našeho prostředí se nenačetla. Zkusit příště přes jinou adresu (https://www.gtabase.com/gta-6/strangers-missions/).
 - **3D:** ani jeden web nemá 3D pohled na mapu. Od dneška ho máme na interaktivní mapě (náklon, otáčení, přelety mezi okresy, „věže“ s počtem míst v oblasti) – **jen my**.
+
+## Aktualizace 15. 12. 2026: AlcastHQ a FinalBoss (Strangers & Freaks), GTABase znovu
+- **AlcastHQ** (https://alcasthq.com/gta-6-strangers-and-freaks/, publikováno 11. 12. 2026)
+  - **Lépe než my:** jedna dlouhá stránka se všemi vedlejšími úkoly Strangers & Freaks seřazenými podle zadavatele (uvádí 66 položek včetně dvou, které ke Strangers nepatří), u několika poznámka o kapitole a „jen Jason/Lucia“. Hledání v hlavičce webu.
+  - **Hůř než my:** u většiny misí chybí postava, místo i informace, zda jde promeškat; seznam se na stránce opakuje dvakrát (tabulka a odrážky); žádná mapa, filtry ani odškrtávání; jen angličtina. Stránka je velmi dlouhá (přes 140 tisíc znaků HTML), náš nástroj ji načetl jen zčásti.
+- **FinalBoss** (https://finalboss.io/gta-6-strangers-and-freaks, aktualizováno 1. 12. 2026)
+  - **Lépe:** stručný přehled „kde začít“ po kapitolách (13 zadavatelů) a upozornění, že k trofeji je potřeba dokončit 8 celých linek, ne jen první misi.
+  - **Hůř:** neuvádí celkový počet ani úplný seznam misí, žádná mapa (jen odkaz), žádné odškrtávání, affiliate odkazy, jen angličtina.
+- **GTABase** (obě adresy stránky Strangers & Freaks) se z našeho prostředí znovu nenačetla (chyba klienta). Zkusit jindy nebo přes vyhledávání v jiném jazyce.
+- **Rozpor ve zdrojích trvá:** Dexerto 28, PowerPyx ~69, AlcastHQ 66 položek. Nejbližší shodu mají AlcastHQ a PowerPyx; pro publikaci samostatných stránek potřebujeme u každé mise druhý nezávislý zdroj (položka 8 backlogu). Shodně uvádějí obě nové stránky jen Shirleyiny pochůzky v 1. kapitole a časově omezený závod s Yagem.
+- **Naše odlišení dnes:** 3D „cesta příběhem“ na stránce misí navázaná na odškrtávání (otevře se u první neodškrtnuté mise) a 3D srovnání každého auta a zbraně s jeho třídou. Nic podobného nemá žádný z dosud sledovaných webů. Spoilerový štít nově chrání i perex návodů (konkurence ukazuje děj už v názvech a perexech).
