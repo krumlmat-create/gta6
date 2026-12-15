@@ -1279,17 +1279,19 @@
    "chapter": "tajemstvi",
    "kind": "guide",
    "title": {
-    "en": "More GTA 6 easter eggs: Dexter's apartment, the conspiracy house, and the tower egg",
-    "cs": "Další easter eggy: Dexterův byt, dům konspirátora a vajíčko z věže"
+    "en": "More GTA 6 easter eggs: Dexter's apartment, the conspiracy house, the tower egg and a Liberty City ship",
+    "cs": "Další easter eggy: Dexterův byt, dům konspirátora, vajíčko z věže a loď z Liberty City"
    },
    "summary": {
-    "en": "Three verified hidden details players found in the first few days: a nod to the TV series Dexter, the garage of a man who knows he lives in a video game, and a literal \"Easter egg.\"",
-    "cs": "Tři ověřené skryté detaily, které hráči našli v prvních dnech: odkaz na seriál Dexter, garáž muže, který ví, že žije ve hře, a doslovné „velikonoční vajíčko“."
+    "en": "Verified hidden details players have found since launch: a nod to the TV series Dexter, the garage of a man who knows he lives in a video game, a literal \"Easter egg\" on a radio mast and a ship straight out of GTA IV.",
+    "cs": "Ověřené skryté detaily, které hráči našli od vydání: odkaz na seriál Dexter, garáž muže, který ví, že žije ve hře, doslovné „velikonoční vajíčko“ na stožáru a loď jako vystřiženou z GTA IV."
    },
    "tags": [
     "easter-egg",
     "secrets",
-    "vice-city"
+    "vice-city",
+    "liberty-city",
+    "hamlet"
    ],
    "spoiler": false,
    "status": "reported",
@@ -1313,8 +1315,15 @@
     {
      "type": "p",
      "text": {
-      "en": "The tower egg: a player climbed a radio/communications tower (taking about seven minutes), found a bird's nest with colorful eggs at the top, and threw one down. A short cutscene plays in which the egg lands on the windshield of a passing car. The exact tower hasn't been confirmed yet.",
-      "cs": "Vajíčko z věže: hráč vylezl (asi sedm minut) na rádiovou/komunikační věž, nahoře našel ptačí hnízdo s barevnými vajíčky a jedno hodil dolů. Spustí se krátká scéna, kde vajíčko dopadne na čelní sklo projíždějícího auta. Přesná věž zatím není potvrzená."
+      "en": "The tower egg: climb the tall red radio mast on the farmland just north of Hamlet, towards Bluegrass (southern Vice-Dale County). Climb over the fence at the base, then climb the caged ladders platform by platform – it takes about six or seven minutes, and a slip into a gap means starting again. In the bird's nest near the top, pick up a painted egg, choose to throw it rather than drop it, and throw it out over the railing towards the road: a short cutscene shows it smashing onto a passing car's windshield. There's no reward, but a parachute waits further up, so you can jump back down.",
+      "cs": "Vajíčko z věže: vylez na vysoký červený stožár na polích kousek severně od Hamletu, směrem k Bluegrass (jih Vice-Dale County). Přelez plot u paty stožáru a šplhej po krytých žebřících z plošiny na plošinu – výstup trvá asi šest až sedm minut a po pádu do mezery začínáš znovu. V ptačím hnízdě kousek pod vrcholem seber malované vajíčko, zvol hodit (ne pustit) a hoď ho přes zábradlí směrem k silnici: krátká animace ukáže, jak se rozplácne o čelní sklo projíždějícího auta. Odměna žádná není, ale o kus výš leží padák, takže můžeš dolů seskočit."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Liberty City on a cargo ship: the freighter Platypus IV, docked at the cargo port in Millport (Lummox County), has 'Liberty City' and the number 290428 painted on its stern. In GTA IV, a ship called the Platypus brought Niko Bellic to Liberty City. Fans read the number as April 29, 2028 – GTA IV's 20th anniversary – and are guessing at a remaster or a Liberty City expansion, but Rockstar hasn't commented, and nothing about the ship is playable.",
+      "cs": "Liberty City na nákladní lodi: na zádi lodi Platypus IV, která kotví v nákladním přístavu v Millportu (Lummox County), stojí nápis Liberty City a číslo 290428. V GTA IV přivezla loď Platypus do Liberty City Nika Bellice. Fanoušci číslo čtou jako 29. dubna 2028 – 20. výročí GTA IV – a spekulují o remasteru nebo rozšíření o Liberty City. Rockstar se ale nevyjádřil a s lodí se nepojí nic hratelného."
      }
     },
     {
@@ -1345,9 +1354,33 @@
     {
      "title": "KeenGamer – Trophy guide",
      "url": "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/"
+    },
+    {
+     "title": "GTA BOOM – GTA 6 tower egg easter egg near Hamlet",
+     "url": "https://www.gtaboom.com/gta-6-tower-egg-easter-egg-hamlet-27d4"
+    },
+    {
+     "title": "Insider Gaming – GTA 6 easter egg: throw the egg",
+     "url": "https://insider-gaming.com/gta-6-easter-egg-throw"
+    },
+    {
+     "title": "NoobFeed – How to find the throwing egg easter egg in GTA 6",
+     "url": "https://www.noobfeed.com/articles/gta-6-throwing-egg-easter-egg"
+    },
+    {
+     "title": "Dexerto – Mysterious GTA 6 Liberty City discovery sparks DLC and GTA 4 remake theories",
+     "url": "https://www.dexerto.com/gta/mysterious-gta-6-liberty-city-discovery-sparks-dlc-and-gta-4-remake-theories-3435428/"
+    },
+    {
+     "title": "Notebookcheck – GTA 6 ship hints at a GTA 4 remake, remaster or Liberty City DLC",
+     "url": "https://www.notebookcheck.net/GTA-6-ship-hints-at-Rockstar-GTA-4-remake-remaster-or-Liberty-City-map-DLC.1472028.0.html"
+    },
+    {
+     "title": "The Click – GTA 6 Platypus IV location",
+     "url": "https://www.theclick.gg/gta-6-platypus-iv-location/"
     }
    ],
-   "updated": "2026-11-28",
+   "updated": "2026-12-13",
    "legacyId": "dalsi-easter-eggy"
   },
   {
@@ -2433,6 +2466,147 @@
    ],
    "updated": "2026-11-28",
    "legacyId": "zaludne-trofeje"
+  },
+  {
+   "id": "how-to-get-the-dslr-camera-in-gta-6",
+   "slug": {
+    "en": "how-to-get-the-dslr-camera-in-gta-6",
+    "cs": "jak-ziskat-zrcadlovku-dslr-v-gta-6"
+   },
+   "chapter": "tajemstvi",
+   "kind": "howto",
+   "title": {
+    "en": "How to get the DSLR camera in GTA 6 (and what it does)",
+    "cs": "Jak v GTA 6 získat zrcadlovku (DSLR) a k čemu je"
+   },
+   "summary": {
+    "en": "Knock the camera out of a wildlife photographer's hands at the Grassrivers Visitor Center and it stays in your Equipment slot for good. It zooms and works with WAiNK, but it can't take photos.",
+    "cs": "Vyraž zrcadlovku z rukou fotografovi zvířat u Grassrivers Visitor Center a zůstane ti natrvalo ve výbavě. Umí přiblížit a funguje s WAiNK, fotit s ní ale nejde."
+   },
+   "tags": [
+    "fotoaparat",
+    "grassrivers",
+    "vybava",
+    "waink",
+    "tajemstvi"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "10 min",
+    "cs": "10 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "GTA 6 has a real DSLR camera you can keep, but no shop in story mode sells it – you have to take it from a photographer. Once you pick it up, it sits in the Equipment tab of the weapon wheel next to the binoculars, flashlight and fishing rod, and it stays there after you save and reload.",
+      "cs": "V GTA 6 existuje skutečná zrcadlovka, kterou si můžeš nechat, ale v příběhovém režimu ji žádný obchod neprodává – musíš ji vzít fotografovi. Jakmile ji sebereš, přibude v kolečku zbraní na kartě Equipment vedle dalekohledu, baterky a rybářského prutu a zůstane tam i po uložení a novém načtení hry."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where to find the photographer",
+      "cs": "Kde fotografa najdeš"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "The most reliable spot is the Grassrivers Visitor Center in Mariana County – the two-story pink and green building. During the day, a photographer in a maroon shirt and cap stands on the grassy shore in front of it, taking pictures of the wildlife. Photographers elsewhere in the Grassrivers sometimes drop their camera too, but many don't.",
+      "cs": "Nejspolehlivější místo je Grassrivers Visitor Center v Mariana County – dvoupatrová růžovozelená budova. Přes den před ní na travnatém břehu stojí fotograf ve vínovém tričku a kšiltovce a fotí zvířata. Fotoaparát někdy upustí i fotografové jinde v Grassrivers, mnozí ale ne."
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Go to the Grassrivers Visitor Center in daylight and find the photographer on the shore in front of the building.",
+       "cs": "Přijeď za světla ke Grassrivers Visitor Center a najdi fotografa na břehu před budovou."
+      },
+      {
+       "en": "Wait until he raises the camera, then sprint into him from the grass side so he stumbles towards the water. Barging into him works better than punching – some players say the camera vanished when they attacked.",
+       "cs": "Počkej, až zvedne fotoaparát, a pak do něj z travnaté strany vraz v běhu, aby zavrávoral k vodě. Vražení funguje lépe než úder – podle některých hráčů fotoaparát po útoku zmizel."
+      },
+      {
+       "en": "The camera drops at the water's edge. Walk over and pick it up as soon as the prompt appears.",
+       "cs": "Fotoaparát spadne na okraj vody. Dojdi k němu a seber ho, jakmile se objeví výzva."
+      },
+      {
+       "en": "Hold L1 / LB to open the weapon wheel, pick the Equipment tab with the right stick and select the camera.",
+       "cs": "Podrž L1 / LB pro kolečko zbraní, pravou páčkou vyber kartu Equipment a zvol fotoaparát."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "If the camera sinks or falls through the ground before you can grab it, reload your last save and try again. Some players find it easier to knock the camera loose while in Focus mode (L3 + R3).",
+      "cs": "Když fotoaparát zapadne do vody nebo propadne zemí dřív, než ho chytíš, nahraj poslední uložení a zkus to znovu. Někteří hráči si pomáhají tím, že fotoaparát vyrazí v režimu Focus (L3 + R3)."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What the camera does",
+      "cs": "K čemu fotoaparát je"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Zooms in through the viewfinder, much like the binoculars",
+       "cs": "přiblíží přes hledáček, podobně jako dalekohled"
+      },
+      {
+       "en": "Lets you spot and study wildlife from a distance",
+       "cs": "umožní pozorovat zvířata z dálky"
+      },
+      {
+       "en": "Works with the WAiNK app for scanning vehicles and other targets",
+       "cs": "funguje s aplikací WAiNK při skenování aut a dalších cílů"
+      },
+      {
+       "en": "It can't take photos – for pictures you still need the phone camera",
+       "cs": "fotit s ním nejde – na snímky dál potřebuješ fotoaparát v telefonu"
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Only the character who picked it up has the camera. If you switch between Jason and Lucia, look for it in that character's weapon wheel. It's entirely optional – you can finish the game without ever owning it.",
+      "cs": "Fotoaparát má jen ta postava, která ho sebrala. Když přepínáš mezi Jasonem a Lucií, hledej ho v kolečku zbraní té postavy. Je čistě volitelný – hru dohraješ i bez něj."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-waink-guide-scanning-locations-cars-animals",
+    "how-take-a-selfie-gta-6",
+    "gta-6-controls-phone-map-menus-camera"
+   ],
+   "sources": [
+    {
+     "title": "Dexerto – GTA 6 lets you steal a tourist’s camera and keep it for good",
+     "url": "https://www.dexerto.com/gta/gta-6-lets-you-steal-a-tourists-camera-and-keep-it-for-good-3436113/"
+    },
+    {
+     "title": "Insider Gaming – How to get a camera in GTA 6",
+     "url": "https://insider-gaming.com/gta-6-camera-location-where-to-find-camera-how/"
+    },
+    {
+     "title": "Into Indie Games – GTA 6: how to unlock a DSLR camera",
+     "url": "https://intoindiegames.com/walkthroughs/tips-tricks/grand-theft-auto-6-gta6-how-to-get-find-unlock-a-dslr-secret-camera/"
+    },
+    {
+     "title": "OpenCritic / Game Rant – GTA 6 players discover hidden piece of equipment",
+     "url": "https://opencritic.com/news/41339/gta-6-players-discover-hidden-piece-of-equipment-but-there-s-a-catch"
+    }
+   ],
+   "updated": "2026-12-13"
   }
  ]
 }
