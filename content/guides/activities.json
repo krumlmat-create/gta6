@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "articles": [
   {
    "id": "pilot-pete-missions-gta-6",
@@ -574,8 +574,8 @@
         "cs": "Po obou předchozích misích a pár dnech; start u zadních dveří El Rincon Notorio v Little Cuba"
        },
        {
-        "en": "Sell the bag to a fence; keep or sell Yago's Elegy",
-        "cs": "Tašku prodej překupníkovi; Yagovo Elegy si nech nebo prodej"
+        "en": "Marked bills worth about $9,000 at Yasmani's; keep Yago's Elegy ($4,250 to register at a Pay 'n' Spray) or sell it for up to $10,000 (KeenGamer)",
+        "cs": "Označené bankovky zhruba za $9,000 u Yasmaniho; Yagovo Elegy si nech (registrace v Pay 'n' Spray za $4,250), nebo ho prodej až za $10,000 (KeenGamer)"
        }
       ]
      ]
@@ -585,6 +585,13 @@
      "text": {
       "en": "Rent the most expensive car in Join a Street Race: it has the best stats and is the easiest way to place first.",
       "cs": "V Join a Street Race si pronajmi nejdražší auto: má nejlepší parametry a s ním nejsnáz skončíš první."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "In Bumper to Bumper the mod shop build is Pro Builds > Full Kits > Custom Street Racing Build, then Performance > Boost > Nitrous Boost. Yago pays for it (KeenGamer).",
+      "cs": "V Bumper to Bumper zvol v dílně Pro Builds > Full Kits > Custom Street Racing Build a pak Performance > Boost > Nitrous Boost. Platí to Yago (KeenGamer)."
      }
     },
     {
@@ -633,9 +640,13 @@
     {
      "title": "PowerPyx - Strangers & Freaks",
      "url": "https://www.powerpyx.com/?p=374431"
+    },
+    {
+     "title": "KeenGamer - All Yago missions walkthrough",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-all-yago-missions-walkthrough/"
     }
    ],
-   "updated": "2026-11-28"
+   "updated": "2026-12-15"
   },
   {
    "id": "billy-thrillbillies-strand-gta-6",
@@ -2992,8 +3003,8 @@
     "cs": "Bret's Target Decks v GTA 6: všech 15 honů, zvířata, zbraně a odměny"
    },
    "summary": {
-    "en": "Deck-by-deck table of the 15 hunting jobs with animals, the right rifle, payouts from $885 to $18,250 and the pristine-carcass rules.",
-    "cs": "Tabulka všech 15 honů zvíře po zvířeti, správná puška, odměny od $885 do $18,250 a pravidla pro dokonalou kořist."
+    "en": "Deck-by-deck table of the 15 hunting jobs with animals, the right rifle, payouts from $885 to $18,250 and the pristine-carcass rules, plus all nine unique Snapmatic animals Bret texts you about.",
+    "cs": "Tabulka všech 15 honů zvíře po zvířeti, správná puška, odměny od $885 do $18,250 a pravidla pro dokonalou kořist – a k tomu všech devět unikátních zvířat ze Snapmaticu, o kterých ti Bret píše."
    },
    "tags": [
     "hunting",
@@ -3001,7 +3012,9 @@
     "target-decks",
     "fair-game",
     "chapter-2",
-    "money"
+    "money",
+    "unique-animals",
+    "snapmatic-animals"
    ],
    "spoiler": false,
    "status": "confirmed",
@@ -3358,10 +3371,274 @@
      }
     },
     {
+     "type": "h",
+     "text": {
+      "en": "The nine unique Snapmatic animals",
+      "cs": "Devět unikátních zvířat ze Snapmaticu"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "On top of the decks, Bret texts Jason tips about nine unique animals (guides call them Snapmatic or legendary animals). Each one only spawns after its tip arrives, so you cannot find it early. The Panther, Coyote and White Fox are the last three decks and count toward 100%; the other six are optional, but with pristine kills all nine together pay $158,500.",
+      "cs": "Kromě balíčků posílá Bret Jasonovi tipy na devět unikátních zvířat (návody jim říkají Snapmatic nebo legendární zvířata). Každé se objeví až po jeho zprávě, takže ho dřív nenajdeš. Panther, Coyote a White Fox jsou poslední tři balíčky a počítají se do 100 %; zbylých šest je dobrovolných, ale za dokonalé úlovky dá všech devět dohromady $158,500."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Animal",
+       "cs": "Zvíře"
+      },
+      {
+       "en": "Where",
+       "cs": "Kde"
+      },
+      {
+       "en": "Weapon",
+       "cs": "Zbraň"
+      },
+      {
+       "en": "Reward (Good–Pristine)",
+       "cs": "Odměna (Good–Pristine)"
+      },
+      {
+       "en": "Hand-in",
+       "cs": "Odevzdání"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Buck",
+        "cs": "Buck"
+       },
+       {
+        "en": "Coast north-east of Grayson, west of Killtelligence Provisions (Southwest Lummox County)",
+        "cs": "Pobřeží severovýchodně od Graysonu, západně od Killtelligence Provisions (Southwest Lummox County)"
+       },
+       {
+        "en": "SM-69",
+        "cs": "SM-69"
+       },
+       {
+        "en": "$6,400–11,250",
+        "cs": "$6,400–11,250"
+       },
+       {
+        "en": "Photo, Bret collects it",
+        "cs": "Fotka, Bret si ho vyzvedne"
+       }
+      ],
+      [
+       {
+        "en": "Black Bear",
+        "cs": "Black Bear"
+       },
+       {
+        "en": "South of Hamlet, by the road below the Pay 'n' Spray",
+        "cs": "Jižně od Hamletu u silnice pod Pay 'n' Spray"
+       },
+       {
+        "en": "SM-69",
+        "cs": "SM-69"
+       },
+       {
+        "en": "$6,800–12,000",
+        "cs": "$6,800–12,000"
+       },
+       {
+        "en": "Photo",
+        "cs": "Fotka"
+       }
+      ],
+      [
+       {
+        "en": "Swamp Alligator",
+        "cs": "Swamp Alligator"
+       },
+       {
+        "en": "Mudbanks and small islands deep in Buckskin Swamp",
+        "cs": "Bahnité břehy a ostrůvky hluboko v Buckskin Swamp"
+       },
+       {
+        "en": "SM-69",
+        "cs": "SM-69"
+       },
+       {
+        "en": "$7,900–13,750",
+        "cs": "$7,900–13,750"
+       },
+       {
+        "en": "Photo",
+        "cs": "Fotka"
+       }
+      ],
+      [
+       {
+        "en": "Panther (deck 13)",
+        "cs": "Panther (balíček 13)"
+       },
+       {
+        "en": "Belpoint Island, west of Capri; it may attack first",
+        "cs": "Belpoint Island západně od Capri; může zaútočit první"
+       },
+       {
+        "en": "SM-69",
+        "cs": "SM-69"
+       },
+       {
+        "en": "$8,600–15,000",
+        "cs": "$8,600–15,000"
+       },
+       {
+        "en": "Photo",
+        "cs": "Fotka"
+       }
+      ],
+      [
+       {
+        "en": "Coyote (deck 14)",
+        "cs": "Coyote (balíček 14)"
+       },
+       {
+        "en": "Farmland north of Belville (Leonard County)",
+        "cs": "Pole severně od Belville (Leonard County)"
+       },
+       {
+        "en": "Hawk & Little Mediator",
+        "cs": "Hawk & Little Mediator"
+       },
+       {
+        "en": "$9,500–16,750",
+        "cs": "$9,500–16,750"
+       },
+       {
+        "en": "Deliver it yourself",
+        "cs": "Doruč ho sám"
+       }
+      ],
+      [
+       {
+        "en": "Wild Boar",
+        "cs": "Wild Boar"
+       },
+       {
+        "en": "Wild Hog Point west of Port Gellhorn, on the hill by the old radar station",
+        "cs": "Wild Hog Point západně od Port Gellhorn, na kopci u staré radarové stanice"
+       },
+       {
+        "en": "SM-69",
+        "cs": "SM-69"
+       },
+       {
+        "en": "$10,500–18,250",
+        "cs": "$10,500–18,250"
+       },
+       {
+        "en": "Photo",
+        "cs": "Fotka"
+       }
+      ],
+      [
+       {
+        "en": "White Fox (deck 15)",
+        "cs": "White Fox (balíček 15)"
+       },
+       {
+        "en": "North Emerald Springs near Howe Dairy, north of the Emerald River",
+        "cs": "Sever Emerald Springs u Howe Dairy, severně od Emerald River"
+       },
+       {
+        "en": "Hawk & Little Mediator",
+        "cs": "Hawk & Little Mediator"
+       },
+       {
+        "en": "$10,500–18,250 + Bret's Rebel truck",
+        "cs": "$10,500–18,250 + Bretův pick-up Rebel"
+       },
+       {
+        "en": "Deliver it yourself",
+        "cs": "Doruč ji sám"
+       }
+      ],
+      [
+       {
+        "en": "Golf Course Alligator",
+        "cs": "Golf Course Alligator"
+       },
+       {
+        "en": "Leaf Links golf course north-east of Vice City, near the 4th hole",
+        "cs": "Golfové hřiště Leaf Links severovýchodně od Vice City, u 4. jamky"
+       },
+       {
+        "en": "SM-69",
+        "cs": "SM-69"
+       },
+       {
+        "en": "$14,250–25,000",
+        "cs": "$14,250–25,000"
+       },
+       {
+        "en": "Photo",
+        "cs": "Fotka"
+       }
+      ],
+      [
+       {
+        "en": "Crocodile",
+        "cs": "Crocodile"
+       },
+       {
+        "en": "Mangrove island between Wetman Bay and Cottonmouth Lake",
+        "cs": "Mangrovový ostrůvek mezi Wetman Bay a Cottonmouth Lake"
+       },
+       {
+        "en": "SM-69",
+        "cs": "SM-69"
+       },
+       {
+        "en": "$14,250–28,250",
+        "cs": "$14,250–28,250"
+       },
+       {
+        "en": "Photo",
+        "cs": "Fotka"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Fair Game, a hidden bronze trophy, unlocks with the first unique animal you hunt for Bret. The buck tip comes early (Item Level Gaming says after the first two decks), so it is usually the first one.",
+       "cs": "Skrytá bronzová trofej Fair Game padne za první unikátní zvíře, které pro Breta ulovíš. Tip na jelena přijde brzy (podle Item Level Gaming po prvních dvou balíčcích), takže bývá první."
+      },
+      {
+       "en": "For the buck, climb the rocks on the little peninsula next to a small offshore island, scan the shore with binoculars and use Focus (L3 + R3) to show the neck and heart.",
+       "cs": "U jelena vylez na skály na malém poloostrově u ostrůvku, prohledej pobřeží dalekohledem a Focusem (L3 + R3) si zvýrazni krk a srdce."
+      },
+      {
+       "en": "Rain makes the unique animals disappear. Come back when it is dry, or sleep to change the weather.",
+       "cs": "Za deště unikátní zvířata zmizí. Vrať se, až bude sucho, nebo se vyspi a počasí se změní."
+      },
+      {
+       "en": "At Leaf Links go early in the morning: golf course security calls the police (ConquestCapped).",
+       "cs": "Na Leaf Links jeď brzy ráno, ochranka hřiště volá policii (ConquestCapped)."
+      },
+      {
+       "en": "Two more unique animals exist that Bret never asks for: the giant mutant Karkinos crab and the beaded Leonida Gang Panther.",
+       "cs": "Existují ještě dvě unikátní zvířata, o která Bret nikdy nežádá: obří zmutovaný krab Karkinos a korálky ozdobený Leonida Gang Panther."
+      }
+     ]
+    },
+    {
      "type": "warn",
      "text": {
-      "en": "Sources disagree on small details: Metaforge says early hunts pay about $450, PowerPyx lists the figures above, and Veteran Hunted itself pays $500. The deck 9 rifle is spelled Shrewsbury or Shrewsberry depending on the source. Fair Game is the strand trophy.",
-      "cs": "Zdroje se v detailech rozcházejí: Metaforge uvádí u prvních honů asi $450, PowerPyx výše uvedené částky a samotná Veteran Hunted platí $500. Puška z balíčku 9 se píše Shrewsbury nebo Shrewsberry podle zdroje. Trofej linky je Fair Game."
+      "en": "Sources disagree on small details: Metaforge says early hunts pay about $450, PowerPyx lists the figures above, and Veteran Hunted itself pays $500. The deck 9 rifle is spelled Shrewsbury or Shrewsberry depending on the source. For the unique crocodile, Insider Gaming starts the payout at $14,250 and ConquestCapped at $16,250; both give $28,250 for a pristine kill.",
+      "cs": "Zdroje se v detailech rozcházejí: Metaforge uvádí u prvních honů asi $450, PowerPyx výše uvedené částky a samotná Veteran Hunted platí $500. Puška z balíčku 9 se píše Shrewsbury nebo Shrewsberry podle zdroje. U unikátního krokodýla začíná odměna podle Insider Gaming na $14,250 a podle ConquestCapped na $16,250; za dokonalý úlovek oba uvádějí $28,250."
      }
     },
     {
@@ -3392,9 +3669,29 @@
     {
      "title": "YouTube - How to Hunt in GTA 6",
      "url": "https://www.youtube.com/watch?v=wkYndmYhSEA"
+    },
+    {
+     "title": "Insider Gaming - Every Snapmatic animal location",
+     "url": "https://insider-gaming.com/every-snapmatic-animal-location-gta-6-hunting-legendary-animals/"
+    },
+    {
+     "title": "Insider Gaming - How to find the Snapmatic Buck",
+     "url": "https://insider-gaming.com/how-to-find-the-snapmatic-buck-in-gta-6-location/"
+    },
+    {
+     "title": "VGC - All unique Snapmatic animal locations for Bret",
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/"
+    },
+    {
+     "title": "ConquestCapped - Snapmatic animals: all 9 locations and rewards",
+     "url": "https://conquestcapped.com/guides/gta-6/snapmatic-animals/"
+    },
+    {
+     "title": "Item Level Gaming - Snapmatic Buck location",
+     "url": "https://itemlevel.net/gta-6-snapmatic-buck-location-hunt-a-unique-animal-for-bret/"
     }
    ],
-   "updated": "2026-11-28"
+   "updated": "2026-12-15"
   },
   {
    "id": "fishing-in-gta-6-controls-lures-species",

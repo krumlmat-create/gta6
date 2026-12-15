@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-15",
  "sources": [
   {
    "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
@@ -985,9 +985,12 @@
     "cs": "Spouští Bretovy lovecké úkoly. Lovit může jen Jason."
    },
    "spoiler": true,
-   "status": "reported",
+   "status": "confirmed",
    "sources": [
-    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/strangers/veteran-hunted",
+    "https://conquestcapped.com/guides/gta-6/snapmatic-animals/",
+    "https://itemlevel.net/gta-6-snapmatic-buck-location-hunt-a-unique-animal-for-bret/"
    ]
   },
   {
@@ -1370,9 +1373,11 @@
    "type": "strangers",
    "missable": false,
    "spoiler": true,
-   "status": "reported",
+   "status": "confirmed",
    "sources": [
-    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.gtabase.com/gta-6/strangers/brother-to-brother",
+    "https://www.keengamer.com/articles/guides/gta-6-all-yago-missions-walkthrough/"
    ]
   },
   {
@@ -1536,8 +1541,8 @@
    "type": "optional",
    "missable": true,
    "tip": {
-    "en": "Missable optional pickup for Lucia. Do it before the chapter's finale.",
-    "cs": "Promeškatelné volitelné vyzvednutí pro Lucii. Splň ho před finále kapitoly."
+    "en": "Same prison pickup for Shayna as This Is a Free Call From… Most guides place it in Chapter 4 after Lawyer Up; GTABase lists it here.",
+    "cs": "Stejné vyzvednutí Shayny z vězení jako v This Is a Free Call From… Většina návodů ho řadí do 4. kapitoly po Lawyer Up, GTABase ho uvádí tady."
    },
    "spoiler": true,
    "status": "reported",
@@ -1638,26 +1643,29 @@
    "id": "this-is-a-free-call-from",
    "name": "This Is a Free Call From…",
    "chapter": 4,
-   "order": 96,
+   "order": 100,
    "protagonist": "Lucia",
    "giver": "Shayna",
    "type": "optional",
    "missable": true,
    "tip": {
-    "en": "Missable optional call-in mission for Lucia in this chapter.",
-    "cs": "Promeškatelná volitelná mise pro Lucii v této kapitole."
+    "en": "Missable Lucia mission: after Lawyer Up, drive near Hamlet and Shayna asks for a ride from the prison. Pays up to about $6,500.",
+    "cs": "Promeškatelná mise za Lucii: po Lawyer Up projeď kolem Hamletu a Shayna tě požádá o odvoz z vězení. Vynese až zhruba 6 500 $."
    },
    "spoiler": true,
-   "status": "reported",
+   "status": "confirmed",
    "sources": [
-    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.videogameschronicle.com/guide/gta-6-this-is-a-free-call-from-walkthrough-how-to-pick-up-shayna/",
+    "https://www.keengamer.com/articles/guides/gta-6-pick-up-shayna-walkthrough-this-is-a-free-call-from-choices-and-max-reward/",
+    "https://paradrew.com/en/gta-6/walkthrough/this-is-a-free-call-from/"
    ]
   },
   {
    "id": "pool-day",
    "name": "Pool Day",
    "chapter": 4,
-   "order": 97,
+   "order": 96,
    "protagonist": "Both",
    "giver": null,
    "type": "main",
@@ -1673,7 +1681,7 @@
    "id": "attend-eddie-acostas-party",
    "name": "Attend Eddie Acosta's Party",
    "chapter": 4,
-   "order": 98,
+   "order": 97,
    "protagonist": "Both",
    "giver": null,
    "type": "optional",
@@ -1688,7 +1696,7 @@
    "id": "company-cars",
    "name": "Company Cars",
    "chapter": 4,
-   "order": 99,
+   "order": 98,
    "protagonist": "Both",
    "giver": "Concierge",
    "type": "main",
@@ -1705,7 +1713,7 @@
    "id": "lawyer-up",
    "name": "Lawyer Up",
    "chapter": 4,
-   "order": 100,
+   "order": 99,
    "protagonist": "Both",
    "giver": "Abe Gonzalez",
    "type": "main",
