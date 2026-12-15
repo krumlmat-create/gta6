@@ -38,6 +38,16 @@ python3 tools/dedupe.py              # sloučí duplicitní návody (mapa duplic
   - Leaflet 1.9.4 (BSD-2) a Leaflet.markercluster 1.5.3 (MIT) se kopírují z `node_modules` do `/assets/vendor/`.
   - Id položky je `<vrstva>-<hash>` a nesmí se měnit (navázané nalezené, oblíbené a poznámky uživatelů). Build hlídá duplicity a neznámé oblasti.
 - **`src/art.mjs`** – vlastní SVG grafika: hero Vice City, motivy kapitol, schematická mapa, neonová tabule klubů. Žádné assety Rockstaru.
+- **3D a hloubka (od 13. 12. 2026)** – vše je nadstavba nad rychlou 2D verzí:
+  - `src/assets/leonida3d.js` – low-poly „Leonida ve 3D“ na titulní stránce a lokátor „Kde leží v Leonidě“ na stránkách regionů. Geometrie je z vlastní schematické mapy (`leonida3d()` v `src/art.mjs`) a oblastí v `src/mapdata.mjs`. `site.js` ho načte líně (IntersectionObserver), jen s WebGL a bez `prefers-reduced-motion` a úspory dat; na mobilu 30 FPS, mimo obraz se pozastaví. Bez 3D zůstává klikací 2D SVG.
+  - `src/assets/vendor/three-r170.module.min.js` – **three.js r170 (MIT, © three.js authors, licence v `src/assets/vendor/three.LICENSE.txt`)**, vendorované, žádné CDN. Build kopíruje celou složku `src/assets/vendor` do `/assets/vendor/`.
+  - `src/assets/map3d.js` (od 14. 12. 2026) – 3D pohled na interaktivní mapě (tlačítko „3D“). Oficiální dlaždice na nakloněné ploše, reliéf pobřeží spočítaný z barvy moře v dlaždicích, věže podle počtu viditelných míst v oblasti, značky, přelety na okresy; ovládání myší, dotykem i klávesnicí, Esc vrátí 2D mapu na stejný výřez. `map.js` ho načte až po kliknutí (dynamický `import`), tlačítko se ukáže jen s WebGL a bez `prefers-reduced-motion` a úspory dat. Na mobilu 30 FPS a nižší rozlišení textury, kreslí se jen při pohybu a mimo obraz se zastaví. Používá stejné vendorované three.js r170 (MIT).
+  - Porovnání aut a zbraní kreslí 3D sloupce čistě v CSS (bez knihovny); odkaz `?c=vehicle:id,…` sdílí výběr.
+  - Stránka každého vozidla a zbraně (od 15. 12. 2026) má „Srovnání se třídou“: stejné CSS 3D sloupce (`.c3d[data-c3d]`, `classFig()` v `build.mjs`) s průměrem a nejlepším ve třídě a pořadím v každé statistice. Bez JS se sloupce ukážou rovnou.
+  - Stránka misí (od 15. 12. 2026) má „Cesta příběhem ve 3D“ (`road3d()` v `build.mjs`, stejný komponent `[data-tl3d]` jako časová osa s `data-start="progress"`): otevře se u první mise neodškrtnuté v trackeru, mise za postupem příběhem jsou rozmazané.
+  - Přechody řízené scrollem jen v CSS (`animation-timeline`, kde ho prohlížeč umí): paralaxa vrstev úvodní scény a „náklon do hloubky“ 3D bloků při najetí do obrazu.
+  - Časová osa má nad seznamem 3D „dálnici času“ (CSS 3D, `[data-tl3d]` v `site.js`); bez JS a s reduced-motion se nezobrazí a zůstává jen seznam.
+  - Karty (`.pc`, `.tool`, `.dbc`, `.g`) se naklánějí za myší, na Androidu jemně podle náklonu telefonu.
 - **`src/assets/`**
   - `site.css` – design systém, tmavý a světlý motiv.
   - `site.js` – hledání, chat, spoilery podle postupu, trackery, porovnání, kvízy.
@@ -60,6 +70,7 @@ python3 tools/dedupe.py              # sloučí duplicitní návody (mapa duplic
   - `titles_index.tsv` – seznam všech návodů pro kontrolu duplicit.
 
 ## Spoilery
+- Perex průchodu misí se spoilerem, který popisuje děj, se veřejně (perex, meta popis, karty, hledání, llms.txt) nahradí obecným popisem `walkTeaser` z `i18n.mjs`; původní perex se ukáže jako „Shrnutí děje“ až za spoilerovým štítem. Jiné návody mohou mít pole `"teaser": {en, cs}`.
 Položky se `"spoiler": true` se skryjí podle nastaveného postupu příběhem (0 = vše skryté, 1–5 = kapitola, 6 = dohráno).
 - U průchodů misemi se kapitola bere z mise.
 - U ostatních návodů se bere nejvyšší „Chapter N“ zmíněná v textu, jinak 6. Lze přepsat polem `"spoilerChapter": N`.
@@ -78,7 +89,7 @@ Hesla a klíče nikdy nepatří do kódu. Klíče jdou do Environment Variables 
 - Web má v hlavičce canonical, hreflang (en, cs, pl), Open Graph a strukturovaná data (WebSite + vyhledávání, Organization, VideoGame, Article, BreadcrumbList). `sitemap.xml` a `robots.txt` se generují při buildu.
 - **Google Search Console:** služba typu *Doména* `gta6fanpage.com`, ověřená TXT záznamem `google-site-verification=…` ve Webglobe (TXT záznamy, jméno prázdné). Sitemapa: `sitemap.xml`.
 - **Seznam Webmaster** (webmaster.seznam.cz): web `https://www.gta6fanpage.com`, ověření meta značkou – kód patří do `verify.seznam` v `src/config.mjs`. Stejně tak `verify.bing` pro Bing Webmaster Tools.
-- **IndexNow** (Seznam, Bing a další): klíč je v `src/config.mjs` (`indexNow.key`) a web ho vystavuje v `/<klíč>.txt`. Po nasazení nahlásí nové a změněné stránky `node tools/indexnow.mjs URL …` (bez URL pošle celou sitemapu). Když prostředí nepustí POST na api.indexnow.org, `node tools/indexnow.mjs --print URL …` vypíše odkazy na Seznam, které stačí otevřít (GET).
+- **IndexNow** (Seznam, Bing a další): klíč je v `src/config.mjs` (`indexNow.key`) a web ho vystavuje v `/<klíč>.txt`. Hlášení je automatické: po každém produkčním buildu na Vercelu spustí `vercel.json` příkaz `node tools/indexnow.mjs --deploy`. Ten porovná novou sitemapu s živou a pošle jen nové, změněné a odstraněné stránky. První nasazení s touto funkcí (na webu ještě není `/indexnow-v1.txt`) pošle celou sitemapu. Výsledek je vidět v logu buildu na Vercelu a build kvůli IndexNow nikdy neselže. Ručně: `node tools/indexnow.mjs URL …`; `--print` jen vypíše odkazy na Seznam k otevření v prohlížeči.
 
 ## Stripe
 Stripe → Payment Links → vytvořit dva odkazy: jednorázový s volitelnou částkou a měsíční. Vložit je do `support` v `src/config.mjs`.

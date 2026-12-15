@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-14",
  "articles": [
   {
    "id": "gta-6-is-out-the-key-release-facts",
@@ -83,8 +83,8 @@
         "cs": "Hodnocení Metacritic (kritici)"
        },
        {
-        "en": "99",
-        "cs": "99"
+        "en": "98 on PS5 (99 at launch)",
+        "cs": "98 na PS5 (při vydání 99)"
        }
       ],
       [
@@ -137,9 +137,17 @@
     {
      "title": "SDxCentral – PlayStation Network struggles with GTA VI launch traffic",
      "url": "https://www.sdxcentral.com/news/playstation-network-struggles-with-gta-vi-launch-traffic/"
+    },
+    {
+     "title": "LevelUp – GTA 6 is no longer the highest-rated game on Metacritic",
+     "url": "https://www.levelup.com/en/news/gta-6-is-no-longer-the-highest-rated-game-of-all-time-despite-winning-goty-and-beating-zelda-ocarina-of-time-at-the-game-awards-2026/"
+    },
+    {
+     "title": "Nacionale – Did GTA 6 lose its Metacritic record?",
+     "url": "https://www.nacionale.com/en/articles/did-gta-6-lose-metacritic-record-score-98-jimquisition-review-ocarina-of-time"
     }
    ],
-   "updated": "2026-11-28",
+   "updated": "2026-12-14",
    "legacyId": "gta-vi-vyslo-zakladni-fakta"
   },
   {
@@ -330,6 +338,13 @@
      }
     },
     {
+     "type": "tip",
+     "text": {
+      "en": "Newer patches are out: 1.003.000 (November 30) and 1.003.001 (December 8) – each has its own article with the full list of fixes.",
+      "cs": "Vyšly novější patche: 1.003.000 (30. listopadu) a 1.003.001 (8. prosince) – každý má vlastní článek s úplným seznamem oprav."
+     }
+    },
+    {
      "type": "table",
      "head": [
       {
@@ -403,6 +418,42 @@
         "en": "First official fixes",
         "cs": "první oficiální opravy"
        }
+      ],
+      [
+       {
+        "en": "1.003.000",
+        "cs": "1.003.000"
+       },
+       {
+        "en": "November 30, 2026",
+        "cs": "30. 11. 2026"
+       },
+       {
+        "en": "About 1.18 GB / about 2.34 GB",
+        "cs": "cca 1,18 GB / cca 2,34 GB"
+       },
+       {
+        "en": "About 117 fixes, see separate article",
+        "cs": "cca 117 oprav, viz samostatný článek"
+       }
+      ],
+      [
+       {
+        "en": "1.003.001",
+        "cs": "1.003.001"
+       },
+       {
+        "en": "December 8, 2026",
+        "cs": "8. 12. 2026"
+       },
+       {
+        "en": "About 0.6 GB / about 1.8 GB",
+        "cs": "cca 0,6 GB / cca 1,8 GB"
+       },
+       {
+        "en": "13 fixes, see separate article",
+        "cs": "13 oprav, viz samostatný článek"
+       }
       ]
      ]
     },
@@ -466,10 +517,22 @@
     {
      "title": "Red Bull – GTA 6 updates patch notes",
      "url": "https://www.redbull.com/au-en/gta-6-updates-patch-notes"
+    },
+    {
+     "title": "Rockstar Support – GTAVI Title Update 930.087.001 Notes (PS5 / Xbox Series X|S)",
+     "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+    },
+    {
+     "title": "Timesaver – GTA 6 update 1.003.001 patch notes",
+     "url": "https://timesaver.gg/blog/gta-6-update-patch-notes"
     }
    ],
-   "updated": "2026-11-28",
-   "legacyId": "aktualizace-01-002-002"
+   "updated": "2026-12-13",
+   "legacyId": "aktualizace-01-002-002",
+   "related": [
+    "gta-6-update-1-003-000",
+    "gta-6-update-1-003-001"
+   ]
   },
   {
    "id": "how-not-to-lose-progress-in-gta-6",
@@ -500,8 +563,8 @@
     {
      "type": "p",
      "text": {
-      "en": "GTA 6 autosaves mainly after you finish story missions and bigger side quests. Collectibles, car mods and random world events aren't reliably saved. Some players lost six hours or more after switching off their console. Patch 01.002.002 fixed a bug where autosave sometimes didn't trigger at all or disappeared, but the basic rule – it only saves after missions – still stands.",
-      "cs": "Automatické ukládání se v GTA VI spouští hlavně po dokončení příběhových misí a větších vedlejších úkolů. Sbírání předmětů, úpravy aut nebo náhodné události ve světě se spolehlivě neukládají. Někteří hráči tak po vypnutí konzole přišli o šest i více hodin. Patch 01.002.002 opravil chybu, kdy se autosave občas vůbec nespustil nebo zmizel, ale samotné pravidlo „ukládá se jen po misích“ zůstává."
+      "en": "GTA 6 autosaves mainly after you finish story missions and bigger side quests. Collectibles, car mods and random world events aren't reliably saved. Some players lost six hours or more after switching off their console. Patch 01.002.002 fixed a bug where autosave sometimes didn't trigger at all or disappeared, but the basic rule – it only saves after missions – still stands. Update 1.003.001 (December 8) improved autosaves that didn't work as expected, but Rockstar calls it an improvement rather than a full fix – so keep saving manually.",
+      "cs": "Automatické ukládání se v GTA VI spouští hlavně po dokončení příběhových misí a větších vedlejších úkolů. Sbírání předmětů, úpravy aut nebo náhodné události ve světě se spolehlivě neukládají. Někteří hráči tak po vypnutí konzole přišli o šest i více hodin. Patch 01.002.002 opravil chybu, kdy se autosave občas vůbec nespustil nebo zmizel, ale samotné pravidlo „ukládá se jen po misích“ zůstává. Aktualizace 1.003.001 (8. prosince) automatické ukládání znovu vylepšila, Rockstar ale mluví o vylepšení, ne o úplné opravě – ukládej proto dál i ručně."
      }
     },
     {
@@ -558,10 +621,17 @@
     {
      "title": "Beebom – GTA 6 Patch Notes and Updates Tracker",
      "url": "https://beebom.com/gta-6-patch-notes-updates-tracker/"
+    },
+    {
+     "title": "Rockstar Support – GTAVI Title Update 930.087.001 Notes (PS5 / Xbox Series X|S)",
+     "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
     }
    ],
-   "updated": "2026-11-28",
-   "legacyId": "jak-neprijit-o-postup-ukladani"
+   "updated": "2026-12-13",
+   "legacyId": "jak-neprijit-o-postup-ukladani",
+   "related": [
+    "gta-6-update-1-003-001"
+   ]
   },
   {
    "id": "gta-6-known-bugs-and-workarounds",
@@ -592,8 +662,8 @@
     {
      "type": "p",
      "text": {
-      "en": "Most of the serious bugs from the first few days (crashes, broken phone calls, being unable to shake the cops) were fixed in the November 23 patch. Some players are still reporting smaller issues, though. Rockstar hasn't officially acknowledged them yet.",
-      "cs": "Většina vážných chyb z prvních dní (pády, nefunkční telefonáty, nemožnost setřást policii) byla opravena v patchi z 23. listopadu. Část hráčů ale dál hlásí drobnější problémy. Oficiální potvrzení od Rockstaru k nim zatím není."
+      "en": "Most of the serious bugs from the first weeks were fixed in three patches: 01.002.002 (November 23), 1.003.000 (November 30), which targeted blocked story progress, stuck weather, crashes and GPS, and 1.003.001 (December 8), which unblocked three more missions and improved autosaves. Some players are still reporting smaller issues that Rockstar hasn't acknowledged yet.",
+      "cs": "Většinu vážných chyb z prvních týdnů opravily tři patche: 01.002.002 (23. listopadu), 1.003.000 (30. listopadu), který řešil zablokovaný postup příběhem, zaseknuté počasí, pády hry a GPS, a 1.003.001 (8. prosince), který odblokoval další tři mise a vylepšil automatické ukládání. Část hráčů ale dál hlásí drobnější problémy, které Rockstar zatím nepotvrdil."
      }
     },
     {
@@ -611,12 +681,12 @@
      "rows": [
       [
        {
-        "en": "Weather gets 'stuck' again on PS5 (reported even after 01.002.002)",
-        "cs": "Počasí se na PS5 opět „zasekne“ (hlášeno i po 01.002.002)"
+        "en": "Weather gets 'stuck' (official fixes in 1.003.000)",
+        "cs": "Počasí se „zasekne“ (oficiálně opraveno v 1.003.000)"
        },
        {
-        "en": "Sleep at a safehouse or load a save – a time change usually gets the weather moving.",
-        "cs": "Přespi v úkrytu nebo nahraj uložení – změna času obvykle počasí rozhýbe."
+        "en": "Update to 1.003.000. If it still happens, sleep at a safehouse or load a save – a time change usually gets the weather moving.",
+        "cs": "Aktualizuj na 1.003.000. Pokud se to stále děje, přespi v úkrytu nebo nahraj uložení – změna času obvykle počasí rozhýbe."
        }
       ],
       [
@@ -658,6 +728,46 @@
         "en": "Install 01.002.002 and load your last save.",
         "cs": "Nainstaluj 01.002.002 a nahraj poslední uložení."
        }
+      ],
+      [
+       {
+        "en": "Fully Catered is listed twice, or the game crashes when it ends",
+        "cs": "Fully Catered je v seznamu misí dvakrát nebo hra na jejím konci spadne"
+       },
+       {
+        "en": "Fixed in 1.003.001 – update, restart the game and load your last save.",
+        "cs": "Opraveno v 1.003.001 – aktualizuj, restartuj hru a nahraj poslední uložení."
+       }
+      ],
+      [
+       {
+        "en": "Power Play: you can't photograph the items or flip the whiteboard",
+        "cs": "Power Play: nejde vyfotit předměty ani otočit tabuli"
+       },
+       {
+        "en": "Fixed in 1.003.001 – update the game.",
+        "cs": "Opraveno v 1.003.001 – aktualizuj hru."
+       }
+      ],
+      [
+       {
+        "en": "The Cartel Heist: the explosive bags are missing from the van after you die",
+        "cs": "The Cartel Heist: po smrti chybí v dodávce tašky s výbušninami"
+       },
+       {
+        "en": "Fixed in 1.003.001 – update before you replay the mission.",
+        "cs": "Opraveno v 1.003.001 – před dalším pokusem hru aktualizuj."
+       }
+      ],
+      [
+       {
+        "en": "Stuck inside Joey's Mod Shop, an invisible character, or falling through the map while on the phone",
+        "cs": "Zaseknutí v Joey's Mod Shop, neviditelná postava nebo propadnutí mapou při telefonování"
+       },
+       {
+        "en": "Fixed in 1.003.001. On an older version, load your last save.",
+        "cs": "Opraveno v 1.003.001. Na starší verzi nahraj poslední uložení."
+       }
       ]
      ]
     },
@@ -688,10 +798,18 @@
     {
      "title": "Beebom – GTA 6 Patch Notes and Updates Tracker",
      "url": "https://beebom.com/gta-6-patch-notes-updates-tracker/"
+    },
+    {
+     "title": "Rockstar Support – GTAVI Title Update 930.087.001 Notes (PS5 / Xbox Series X|S)",
+     "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
     }
    ],
-   "updated": "2026-11-28",
-   "legacyId": "zname-chyby-a-obchvaty"
+   "updated": "2026-12-13",
+   "legacyId": "zname-chyby-a-obchvaty",
+   "related": [
+    "gta-6-update-1-003-000",
+    "gta-6-update-1-003-001"
+   ]
   },
   {
    "id": "gta-6-online-and-multiplayer-where-things-stand",
@@ -721,8 +839,8 @@
     {
      "type": "p",
      "text": {
-      "en": "GTA 6 launched without online multiplayer. Rockstar describes the game as a single-player experience and hasn't officially announced a date or window for an online mode.",
-      "cs": "GTA VI vyšlo bez online multiplayeru. Rockstar hru popisuje jako zážitek pro jednoho hráče a datum ani okno pro online režim zatím oficiálně neoznámil."
+      "en": "GTA 6 launched without online multiplayer. Rockstar describes the game as a single-player experience and, as of December 13, 2026, still hasn't officially announced a date or window for an online mode – there was no news about it at The Game Awards on December 10 either.",
+      "cs": "GTA VI vyšlo bez online multiplayeru. Rockstar hru popisuje jako zážitek pro jednoho hráče a ke 13. prosinci 2026 stále oficiálně neoznámil datum ani období online režimu – žádná zpráva o něm nepřišla ani na The Game Awards 10. prosince."
      }
     },
     {
@@ -759,10 +877,17 @@
     {
      "title": "Rockstar Newswire",
      "url": "https://www.rockstargames.com/newswire"
+    },
+    {
+     "title": "KeenGamer – The Game Awards 2026 winners & nominees full list",
+     "url": "https://www.keengamer.com/articles/news/the-game-awards-2026-winners-nominees-full-list/"
     }
    ],
-   "updated": "2026-11-28",
-   "legacyId": "gta-online-stav"
+   "updated": "2026-12-13",
+   "legacyId": "gta-online-stav",
+   "related": [
+    "gta-6-game-awards-2026-game-of-the-year"
+   ]
   },
   {
    "id": "gta-6-on-pc-nothing-announced-yet",
@@ -777,8 +902,8 @@
     "cs": "GTA VI na PC: zatím nic oznámeno"
    },
    "summary": {
-    "en": "There's no PC version and no release date. Here's what Take-Two has said, and why you should steer clear of 'PC downloads'.",
-    "cs": "Verze pro počítače neexistuje ani nemá datum. Co k tomu řekl Take-Two a proč se vyhnout „PC stažením“."
+    "en": "There's no official PC version or release date. Here's what Take-Two has said, what its December takedown notices hint at, and why to avoid 'PC downloads'.",
+    "cs": "Oficiální PC verze ani datum zatím nejsou. Co k tomu řekl Take-Two, co naznačují jeho prosincové žádosti o stažení a proč se vyhnout „PC stažením“."
    },
    "tags": [
     "pc",
@@ -792,8 +917,8 @@
     {
      "type": "p",
      "text": {
-      "en": "Rockstar lists only PS5 and Xbox Series X|S as GTA 6 platforms. As of November 28, 2026, a PC version hasn't been announced and has no date.",
-      "cs": "Rockstar uvádí jako platformy GTA VI pouze PS5 a Xbox Series X|S. PC verze nebyla ke 28. listopadu 2026 oznámena a nemá žádné datum."
+      "en": "Rockstar lists only PS5 and Xbox Series X|S as GTA 6 platforms. As of December 13, 2026, a PC version hasn't been officially announced and has no date – Rockstar didn't mention one at The Game Awards on December 10 either.",
+      "cs": "Rockstar uvádí jako platformy GTA VI pouze PS5 a Xbox Series X|S. PC verze nebyla ke 13. prosinci 2026 oficiálně oznámena a nemá žádné datum – Rockstar se o ní nezmínil ani na The Game Awards 10. prosince."
      }
     },
     {
@@ -801,6 +926,13 @@
      "text": {
       "en": "Take-Two CEO Strauss Zelnick has said repeatedly that PC is increasingly important to the company and that most of its big games eventually come to all platforms. He hasn't announced anything specific about a GTA 6 PC version, though. Previous games (GTA V, Red Dead Redemption 2) got their PC versions roughly a year or more later – but that's just historical precedent, not a promise.",
       "cs": "Šéf Take-Two Strauss Zelnick opakovaně řekl, že PC je pro firmu stále důležitější a že většina jejich velkých her se časem dostane na všechny platformy. Konkrétně o PC verzi GTA VI ale nic neoznámil. U předchozích her (GTA V, Red Dead Redemption 2) vycházela PC verze s odstupem zhruba jednoho roku a víc – jde však jen o historické srovnání, ne o slib."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "On December 1, 2026, Take-Two filed copyright takedown notices on GitHub against projects that were trying to port leaked console builds to PC. The notices say the builds were spread 'prior to Take-Two's commercial release', which PC Gamer and Notebookcheck read as a hint that an official PC version is planned. It's an inference from legal wording, not an announcement – and Notebookcheck points out the phrase is common boilerplate.",
+      "cs": "Take-Two 1. prosince 2026 podal na GitHubu žádosti o stažení projektů, které se snažily převést uniklé konzolové verze na PC. V textu stojí, že se verze šířily „před komerčním vydáním Take-Two“, což PC Gamer a Notebookcheck vykládají jako náznak, že oficiální PC verze se chystá. Jde ale jen o výklad právní formulace, ne o oznámení – a Notebookcheck upozorňuje, že jde o běžnou šablonovou frázi."
      }
     },
     {
@@ -823,10 +955,25 @@
     {
      "title": "Rockstar Newswire – Grand Theft Auto VI Now Available",
      "url": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available"
+    },
+    {
+     "title": "PC Gamer – Take-Two takedowns mention its own 'commercial release' of GTA 6 on PC",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/"
+    },
+    {
+     "title": "Notebookcheck – Take-Two's own takedown notices all but confirm GTA VI is coming to PC",
+     "url": "https://www.notebookcheck.net/Take-Two-s-own-takedown-notices-all-but-confirm-GTA-VI-is-coming-to-PC.1467195.0.html"
+    },
+    {
+     "title": "GamesRadar+ – The Game Awards 2026 live coverage",
+     "url": "https://www.gamesradar.com/news/live/game-awards-2026-live-coverage-everything-announced/"
     }
    ],
-   "updated": "2026-11-28",
-   "legacyId": "pc-verze-stav"
+   "updated": "2026-12-13",
+   "legacyId": "pc-verze-stav",
+   "related": [
+    "gta-6-game-awards-2026-game-of-the-year"
+   ]
   },
   {
    "id": "what-s-next-for-gta-6-soundtrack-original",
@@ -841,8 +988,8 @@
     "cs": "Co nás čeká: soundtrack, Original Score a další obsah"
    },
    "summary": {
-    "en": "The announced GTA 6 music releases, plus a rundown of what Rockstar has (and hasn't) confirmed so far.",
-    "cs": "Oznámené hudební vydání k GTA VI a přehled toho, co Rockstar zatím (ne)potvrdil."
+    "en": "GTA 6's music releases – The Album, its Deluxe Edition, Justice's Original Score (out December 11) and CircoLoco Records' Vice City Dreamin' (March 2027) – plus what Rockstar has (and hasn't) confirmed so far.",
+    "cs": "Hudební vydání ke GTA 6 – The Album, jeho rozšířená edice, Original Score od Justice (vyšel 11. prosince) a Vice City Dreamin' od CircoLoco Records (březen 2027) – a co Rockstar zatím potvrdil a co ne."
    },
    "tags": [
     "hudba",
@@ -864,8 +1011,15 @@
     {
      "type": "p",
      "text": {
-      "en": "Grand Theft Auto VI: Original Score – the game's original music, composed by the duo Justice – is slated for December 11, 2026. It's coming digitally to streaming services and physically (2CD and two triple-vinyl variants). It features 30 tracks plus digital bonuses, around three hours of music in total.",
-      "cs": "Na 11. prosince 2026 je ohlášen Grand Theft Auto VI: Original Score – původní hudba ze hry, kterou složilo duo Justice. Vyjde digitálně na streamovacích službách i fyzicky (2CD a dvě varianty trojitého vinylu). Obsahuje 30 skladeb plus digitální bonusy, celkem kolem tří hodin hudby."
+      "en": "Grand Theft Auto VI: Original Score – the game's original music by the French duo Justice – came out on December 11, 2026. On streaming services it has 51 tracks: the 30 that are also on the 2CD and triple-vinyl editions plus 21 digital bonus tracks, more than three hours of music in total. Guests include Michael McDonald (Starting From Zero), The Weeknd (My Only Vice), Djo (The Night's Coming) and Tame Impala, SZA and King Gizzard & The Lizard Wizard (Flower in a Hurricane).",
+      "cs": "Grand Theft Auto VI: Original Score – původní hudba ze hry od francouzského dua Justice – vyšel 11. prosince 2026. Na streamovacích službách má 51 skladeb: 30, které jsou i na 2CD a trojitém vinylu, a k nim 21 digitálních bonusů, dohromady přes tři hodiny hudby. Hostují Michael McDonald (Starting From Zero), The Weeknd (My Only Vice), Djo (The Night’s Coming) a Tame Impala, SZA a King Gizzard & The Lizard Wizard (Flower in a Hurricane)."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Next up is Vice City Dreamin' from CircoLoco Records, due in March 2027: an album with every track from CircoLoco Records Radio, the game's house and techno station. Pre-saves are open and the first single, Addicted by Larry Latenight, is already streaming.",
+      "cs": "Na řadě je Vice City Dreamin' od CircoLoco Records, které vyjde v březnu 2027: album se všemi skladbami z CircoLoco Records Radio, herní stanice s house a technem. Předem si ho můžeš uložit už teď a první singl, Addicted od Larryho Latenighta, je venku na streamovacích službách."
      }
     },
     {
@@ -897,8 +1051,18 @@
         "cs": "GTA VI: Original Score (Justice)"
        },
        {
-        "en": "Announced for December 11, 2026",
-        "cs": "ohlášeno na 11. 12. 2026"
+        "en": "Released December 11, 2026 (51 tracks digitally)",
+        "cs": "vyšlo 11. 12. 2026 (digitálně 51 skladeb)"
+       }
+      ],
+      [
+       {
+        "en": "Vice City Dreamin' (CircoLoco Records)",
+        "cs": "Vice City Dreamin' (CircoLoco Records)"
+       },
+       {
+        "en": "Announced, out in March 2027",
+        "cs": "Ohlášeno, vyjde v březnu 2027"
        }
       ],
       [
@@ -953,10 +1117,34 @@
     {
      "title": "Complex – GTA VI updates announced",
      "url": "https://www.complex.com/pop-culture/a/tracewilliamcowen/gta-vi-updates-announced"
+    },
+    {
+     "title": "Rockstar Newswire – Grand Theft Auto VI: Original Score by Justice Out Now",
+     "url": "https://www.rockstargames.com/newswire/article/178oa87k22o9k5/grand-theft-auto-vi-original-score-by-justice-out-now"
+    },
+    {
+     "title": "SavePoint – Justice’s Grand Theft Auto VI: Original Score is out now",
+     "url": "https://savepointmag.com/2026/12/11/gta-6-original-score-justice-out-now-the-weeknd-djo-tame-impala/"
+    },
+    {
+     "title": "GTASIX – GTA 6 score album out now: 51 tracks by Justice",
+     "url": "https://gtasix.org/en/news/gta6-original-score-out-51-tracks/"
+    },
+    {
+     "title": "Rockstar Newswire – CircoLoco Records Presents Vice City Dreamin'",
+     "url": "https://www.rockstargames.com/newswire/article/o3953831k8932o/circoloco-records-presents-vice-city-dreamin"
+    },
+    {
+     "title": "Static Multimedia – Vice City Dreamin' album for March 2027",
+     "url": "https://staticmultimedia.com/circoloco-records-and-rockstar-games-announce-vice-city-dreamin-album-for-march-2027/"
     }
    ],
-   "updated": "2026-11-28",
-   "legacyId": "co-prijde-hudba-a-dalsi-obsah"
+   "updated": "2026-12-14",
+   "legacyId": "co-prijde-hudba-a-dalsi-obsah",
+   "related": [
+    "gta-6-game-awards-2026-game-of-the-year",
+    "gta-6-vice-city-dreamin-circoloco-album"
+   ]
   }
  ]
 }

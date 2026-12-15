@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-15",
  "articles": [
   {
    "id": "gta-6-collectibles-and-100-completion-exactly",
@@ -1279,17 +1279,19 @@
    "chapter": "tajemstvi",
    "kind": "guide",
    "title": {
-    "en": "More GTA 6 easter eggs: Dexter's apartment, the conspiracy house, and the tower egg",
-    "cs": "Další easter eggy: Dexterův byt, dům konspirátora a vajíčko z věže"
+    "en": "More GTA 6 easter eggs: Dexter's apartment, the conspiracy house, the tower egg and a Liberty City ship",
+    "cs": "Další easter eggy: Dexterův byt, dům konspirátora, vajíčko z věže a loď z Liberty City"
    },
    "summary": {
-    "en": "Three verified hidden details players found in the first few days: a nod to the TV series Dexter, the garage of a man who knows he lives in a video game, and a literal \"Easter egg.\"",
-    "cs": "Tři ověřené skryté detaily, které hráči našli v prvních dnech: odkaz na seriál Dexter, garáž muže, který ví, že žije ve hře, a doslovné „velikonoční vajíčko“."
+    "en": "Verified hidden details players have found since launch: a nod to the TV series Dexter, the garage of a man who knows he lives in a video game, a literal \"Easter egg\" on a radio mast and a ship straight out of GTA IV.",
+    "cs": "Ověřené skryté detaily, které hráči našli od vydání: odkaz na seriál Dexter, garáž muže, který ví, že žije ve hře, doslovné „velikonoční vajíčko“ na stožáru a loď jako vystřiženou z GTA IV."
    },
    "tags": [
     "easter-egg",
     "secrets",
-    "vice-city"
+    "vice-city",
+    "liberty-city",
+    "hamlet"
    ],
    "spoiler": false,
    "status": "reported",
@@ -1313,8 +1315,15 @@
     {
      "type": "p",
      "text": {
-      "en": "The tower egg: a player climbed a radio/communications tower (taking about seven minutes), found a bird's nest with colorful eggs at the top, and threw one down. A short cutscene plays in which the egg lands on the windshield of a passing car. The exact tower hasn't been confirmed yet.",
-      "cs": "Vajíčko z věže: hráč vylezl (asi sedm minut) na rádiovou/komunikační věž, nahoře našel ptačí hnízdo s barevnými vajíčky a jedno hodil dolů. Spustí se krátká scéna, kde vajíčko dopadne na čelní sklo projíždějícího auta. Přesná věž zatím není potvrzená."
+      "en": "The tower egg: climb the tall red radio mast on the farmland just north of Hamlet, towards Bluegrass (southern Vice-Dale County). Climb over the fence at the base, then climb the caged ladders platform by platform – it takes about six or seven minutes, and a slip into a gap means starting again. In the bird's nest near the top, pick up a painted egg, choose to throw it rather than drop it, and throw it out over the railing towards the road: a short cutscene shows it smashing onto a passing car's windshield. There's no reward, but a parachute waits further up, so you can jump back down.",
+      "cs": "Vajíčko z věže: vylez na vysoký červený stožár na polích kousek severně od Hamletu, směrem k Bluegrass (jih Vice-Dale County). Přelez plot u paty stožáru a šplhej po krytých žebřících z plošiny na plošinu – výstup trvá asi šest až sedm minut a po pádu do mezery začínáš znovu. V ptačím hnízdě kousek pod vrcholem seber malované vajíčko, zvol hodit (ne pustit) a hoď ho přes zábradlí směrem k silnici: krátká animace ukáže, jak se rozplácne o čelní sklo projíždějícího auta. Odměna žádná není, ale o kus výš leží padák, takže můžeš dolů seskočit."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Liberty City on a cargo ship: the freighter Platypus IV, docked at the cargo port in Millport (Lummox County), has 'Liberty City' and the number 290428 painted on its stern. In GTA IV, a ship called the Platypus brought Niko Bellic to Liberty City. Fans read the number as April 29, 2028 – GTA IV's 20th anniversary – and are guessing at a remaster or a Liberty City expansion, but Rockstar hasn't commented, and nothing about the ship is playable.",
+      "cs": "Liberty City na nákladní lodi: na zádi lodi Platypus IV, která kotví v nákladním přístavu v Millportu (Lummox County), stojí nápis Liberty City a číslo 290428. V GTA IV přivezla loď Platypus do Liberty City Nika Bellice. Fanoušci číslo čtou jako 29. dubna 2028 – 20. výročí GTA IV – a spekulují o remasteru nebo rozšíření o Liberty City. Rockstar se ale nevyjádřil a s lodí se nepojí nic hratelného."
      }
     },
     {
@@ -1345,9 +1354,33 @@
     {
      "title": "KeenGamer – Trophy guide",
      "url": "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/"
+    },
+    {
+     "title": "GTA BOOM – GTA 6 tower egg easter egg near Hamlet",
+     "url": "https://www.gtaboom.com/gta-6-tower-egg-easter-egg-hamlet-27d4"
+    },
+    {
+     "title": "Insider Gaming – GTA 6 easter egg: throw the egg",
+     "url": "https://insider-gaming.com/gta-6-easter-egg-throw"
+    },
+    {
+     "title": "NoobFeed – How to find the throwing egg easter egg in GTA 6",
+     "url": "https://www.noobfeed.com/articles/gta-6-throwing-egg-easter-egg"
+    },
+    {
+     "title": "Dexerto – Mysterious GTA 6 Liberty City discovery sparks DLC and GTA 4 remake theories",
+     "url": "https://www.dexerto.com/gta/mysterious-gta-6-liberty-city-discovery-sparks-dlc-and-gta-4-remake-theories-3435428/"
+    },
+    {
+     "title": "Notebookcheck – GTA 6 ship hints at a GTA 4 remake, remaster or Liberty City DLC",
+     "url": "https://www.notebookcheck.net/GTA-6-ship-hints-at-Rockstar-GTA-4-remake-remaster-or-Liberty-City-map-DLC.1472028.0.html"
+    },
+    {
+     "title": "The Click – GTA 6 Platypus IV location",
+     "url": "https://www.theclick.gg/gta-6-platypus-iv-location/"
     }
    ],
-   "updated": "2026-11-28",
+   "updated": "2026-12-13",
    "legacyId": "dalsi-easter-eggy"
   },
   {
@@ -2134,6 +2167,13 @@
        }
       ]
      ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Xbox players: KeenGamer reports that some players got communication restrictions after the hidden achievement for finishing Chapter 2 showed up in their activity feed, apparently because of its crude name. Deleting the post from your feed doesn't take the achievement away, and Xbox privacy settings let you limit who sees your activity. Microsoft and Rockstar haven't commented, and nothing similar is reported on PS5.",
+      "cs": "Hráči na Xboxu: podle KeenGameru dostali někteří hráči omezení komunikace poté, co se jim v aktivitách objevil skrytý achievement za dokončení 2. kapitoly, nejspíš kvůli jeho hrubému názvu. Když příspěvek z aktivit smažeš, o achievement nepřijdeš, a v nastavení soukromí na Xboxu můžeš omezit, kdo tvé aktivity vidí. Microsoft ani Rockstar se nevyjádřili a na PS5 se nic podobného nehlásí."
+     }
     }
    ],
    "sources": [
@@ -2148,9 +2188,13 @@
     {
      "title": "Insider Gaming – Complete GTA 6 trophy list",
      "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/"
+    },
+    {
+     "title": "KeenGamer – Xbox players are getting suspended over a GTA 6 achievement",
+     "url": "https://www.keengamer.com/articles/news/xbox-players-are-getting-suspended-over-a-gta-6-achievement/"
     }
    ],
-   "updated": "2026-11-28",
+   "updated": "2026-12-14",
    "legacyId": "trofeje-prehled"
   },
   {
@@ -2433,6 +2477,413 @@
    ],
    "updated": "2026-11-28",
    "legacyId": "zaludne-trofeje"
+  },
+  {
+   "id": "how-to-get-the-dslr-camera-in-gta-6",
+   "slug": {
+    "en": "how-to-get-the-dslr-camera-in-gta-6",
+    "cs": "jak-ziskat-zrcadlovku-dslr-v-gta-6"
+   },
+   "chapter": "tajemstvi",
+   "kind": "howto",
+   "title": {
+    "en": "How to get the DSLR camera in GTA 6 (and what it does)",
+    "cs": "Jak v GTA 6 získat zrcadlovku (DSLR) a k čemu je"
+   },
+   "summary": {
+    "en": "Knock the camera out of a wildlife photographer's hands at the Grassrivers Visitor Center and it stays in your Equipment slot for good. It zooms and works with WAiNK, but it can't take photos.",
+    "cs": "Vyraž zrcadlovku z rukou fotografovi zvířat u Grassrivers Visitor Center a zůstane ti natrvalo ve výbavě. Umí přiblížit a funguje s WAiNK, fotit s ní ale nejde."
+   },
+   "tags": [
+    "fotoaparat",
+    "grassrivers",
+    "vybava",
+    "waink",
+    "tajemstvi"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "10 min",
+    "cs": "10 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "GTA 6 has a real DSLR camera you can keep, but no shop in story mode sells it – you have to take it from a photographer. Once you pick it up, it sits in the Equipment tab of the weapon wheel next to the binoculars, flashlight and fishing rod, and it stays there after you save and reload.",
+      "cs": "V GTA 6 existuje skutečná zrcadlovka, kterou si můžeš nechat, ale v příběhovém režimu ji žádný obchod neprodává – musíš ji vzít fotografovi. Jakmile ji sebereš, přibude v kolečku zbraní na kartě Equipment vedle dalekohledu, baterky a rybářského prutu a zůstane tam i po uložení a novém načtení hry."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where to find the photographer",
+      "cs": "Kde fotografa najdeš"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "The most reliable spot is the Grassrivers Visitor Center in Mariana County – the two-story pink and green building. During the day, a photographer in a maroon shirt and cap stands on the grassy shore in front of it, taking pictures of the wildlife. Photographers elsewhere in the Grassrivers sometimes drop their camera too, but many don't.",
+      "cs": "Nejspolehlivější místo je Grassrivers Visitor Center v Mariana County – dvoupatrová růžovozelená budova. Přes den před ní na travnatém břehu stojí fotograf ve vínovém tričku a kšiltovce a fotí zvířata. Fotoaparát někdy upustí i fotografové jinde v Grassrivers, mnozí ale ne."
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Go to the Grassrivers Visitor Center in daylight and find the photographer on the shore in front of the building.",
+       "cs": "Přijeď za světla ke Grassrivers Visitor Center a najdi fotografa na břehu před budovou."
+      },
+      {
+       "en": "Wait until he raises the camera, then sprint into him from the grass side so he stumbles towards the water. Barging into him works better than punching – some players say the camera vanished when they attacked.",
+       "cs": "Počkej, až zvedne fotoaparát, a pak do něj z travnaté strany vraz v běhu, aby zavrávoral k vodě. Vražení funguje lépe než úder – podle některých hráčů fotoaparát po útoku zmizel."
+      },
+      {
+       "en": "The camera drops at the water's edge. Walk over and pick it up as soon as the prompt appears.",
+       "cs": "Fotoaparát spadne na okraj vody. Dojdi k němu a seber ho, jakmile se objeví výzva."
+      },
+      {
+       "en": "Hold L1 / LB to open the weapon wheel, pick the Equipment tab with the right stick and select the camera.",
+       "cs": "Podrž L1 / LB pro kolečko zbraní, pravou páčkou vyber kartu Equipment a zvol fotoaparát."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "If the camera sinks or falls through the ground before you can grab it, reload your last save and try again. Some players find it easier to knock the camera loose while in Focus mode (L3 + R3).",
+      "cs": "Když fotoaparát zapadne do vody nebo propadne zemí dřív, než ho chytíš, nahraj poslední uložení a zkus to znovu. Někteří hráči si pomáhají tím, že fotoaparát vyrazí v režimu Focus (L3 + R3)."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What the camera does",
+      "cs": "K čemu fotoaparát je"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Zooms in through the viewfinder, much like the binoculars",
+       "cs": "přiblíží přes hledáček, podobně jako dalekohled"
+      },
+      {
+       "en": "Lets you spot and study wildlife from a distance",
+       "cs": "umožní pozorovat zvířata z dálky"
+      },
+      {
+       "en": "Works with the WAiNK app for scanning vehicles and other targets",
+       "cs": "funguje s aplikací WAiNK při skenování aut a dalších cílů"
+      },
+      {
+       "en": "It can't take photos – for pictures you still need the phone camera",
+       "cs": "fotit s ním nejde – na snímky dál potřebuješ fotoaparát v telefonu"
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Only the character who picked it up has the camera. If you switch between Jason and Lucia, look for it in that character's weapon wheel. It's entirely optional – you can finish the game without ever owning it.",
+      "cs": "Fotoaparát má jen ta postava, která ho sebrala. Když přepínáš mezi Jasonem a Lucií, hledej ho v kolečku zbraní té postavy. Je čistě volitelný – hru dohraješ i bez něj."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-waink-guide-scanning-locations-cars-animals",
+    "how-take-a-selfie-gta-6",
+    "gta-6-controls-phone-map-menus-camera"
+   ],
+   "sources": [
+    {
+     "title": "Dexerto – GTA 6 lets you steal a tourist’s camera and keep it for good",
+     "url": "https://www.dexerto.com/gta/gta-6-lets-you-steal-a-tourists-camera-and-keep-it-for-good-3436113/"
+    },
+    {
+     "title": "Insider Gaming – How to get a camera in GTA 6",
+     "url": "https://insider-gaming.com/gta-6-camera-location-where-to-find-camera-how/"
+    },
+    {
+     "title": "Into Indie Games – GTA 6: how to unlock a DSLR camera",
+     "url": "https://intoindiegames.com/walkthroughs/tips-tricks/grand-theft-auto-6-gta6-how-to-get-find-unlock-a-dslr-secret-camera/"
+    },
+    {
+     "title": "OpenCritic / Game Rant – GTA 6 players discover hidden piece of equipment",
+     "url": "https://opencritic.com/news/41339/gta-6-players-discover-hidden-piece-of-equipment-but-there-s-a-catch"
+    }
+   ],
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "gta-6-evergreen-cabin-code-7304-tallaloko-knife",
+   "slug": {
+    "en": "gta-6-evergreen-cabin-code-7304-tallaloko-knife",
+    "cs": "evergreen-cabin-kod-7304-a-nuz-tallaloko-knife"
+   },
+   "chapter": "tajemstvi",
+   "kind": "howto",
+   "title": {
+    "en": "Evergreen Cabin in GTA 6: code 7304, the Tallaloko Knife and $60,000+ in jewelry",
+    "cs": "Evergreen Cabin v GTA 6: kód 7304, nůž Tallaloko Knife a šperky za víc než 60 000 $"
+   },
+   "summary": {
+    "en": "How to open the locked ritual room at Lake Tallaloko: the two emails you have to photograph, how code 7304 is built, the quiet way past the resort guards and what you take home.",
+    "cs": "Jak otevřít zamčenou rituální místnost u Lake Tallaloko: dva e-maily, které musíš vyfotit, jak vzniká kód 7304, nenápadná cesta kolem stráží resortu a co si odneseš."
+   },
+   "tags": [
+    "evergreen-cabin",
+    "tallaloko-knife",
+    "lake-tallaloko",
+    "secret",
+    "code",
+    "jewelry",
+    "unique-weapon"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "The Evergreen Cabin is a large wooden lodge with a stone chimney inside the gated Tallaloko Lakeside Resort, on the western shore of Lake Tallaloko in East Lummox County, close to the Tallaloko Amphitheater. Upstairs is a door with a keypad, and behind it a candle-lit ritual room with a unique knife and a box of jewelry. The code is 7304, but the door only opens once you have photographed two emails, so do the clue trail first.",
+      "cs": "Evergreen Cabin je velká dřevěná chata s kamenným komínem v uzavřeném resortu Tallaloko Lakeside Resort na západním břehu Lake Tallaloko (East Lummox County), kousek od Tallaloko Amphitheater. V patře jsou dveře s klávesnicí a za nimi rituální místnost plná svíček s unikátním nožem a schránkou se šperky. Kód je 7304, jenže dveře se otevřou až poté, co vyfotíš dva e-maily. Nejdřív proto projdi obě stopy."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What you need",
+      "cs": "Co budeš potřebovat"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Chapter 2 finished. The clue trail does not work before that.",
+       "cs": "Dokončenou 2. kapitolu. Dřív stopy nefungují."
+      },
+      {
+       "en": "Scuba gear for the underwater clue: use the Scuba Gear prompt on the stern of Kenton's boat at Island Dreams Boat Charters in Key Lento. The boat is also the easiest way out to the dive spot.",
+       "cs": "Potápěčskou výstroj na podvodní stopu: na zádi Kentonovy lodi u Island Dreams Boat Charters v Key Lento použij výzvu Scuba Gear. Lodí se také nejsnáz dostaneš na místo ponoru."
+      },
+      {
+       "en": "Photos taken with the in-game phone (the Take Photo prompt at each computer). Just reading an email, or a console screenshot, does not count.",
+       "cs": "Fotky z herního telefonu (výzva Take Photo u každého počítače). Samotné přečtení e-mailu ani snímek obrazovky z konzole se nepočítá."
+      },
+      {
+       "en": "A night-time visit for the break-in: resort security calls the police if it spots you.",
+       "cs": "Na vloupání noc: ochranka resortu volá policii, jakmile tě zahlédne."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Clue 1: Zanda Burg's email under the sea",
+      "cs": "Stopa 1: e-mail od Zanda Burg pod hladinou"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Sail to the yellow buoy west of Mile Zero Air Station (Mariana County).",
+       "cs": "Dopluj ke žluté bóji západně od Mile Zero Air Station (Mariana County)."
+      },
+      {
+       "en": "Dive straight down to the sunken BURG research station and swim in through the opening underneath.",
+       "cs": "Ponoř se rovnou dolů k potopené výzkumné stanici BURG a vplav dovnitř otvorem zespodu."
+      },
+      {
+       "en": "Use the computer next to the BURG sign, open the emails and photograph the message from Zanda Burg. If you swim off without the photo, you have to come back.",
+       "cs": "U počítače vedle nápisu BURG otevři e-maily a vyfoť zprávu od Zanda Burg. Když odplaveš bez fotky, musíš se vrátit."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Clue 2: Marcus Fielding's email in Watson Bay",
+      "cs": "Stopa 2: e-mail od Marcuse Fieldinga ve Watson Bay"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Drive to Poppers Convenience in southern Watson Bay.",
+       "cs": "Dojeď do Poppers Convenience na jihu Watson Bay."
+      },
+      {
+       "en": "Go through the Employees Only door into the back office.",
+       "cs": "Projdi dveřmi Employees Only do kanceláře vzadu."
+      },
+      {
+       "en": "Open the emails on the desk computer and photograph Marcus Fielding's message with the table of symbols.",
+       "cs": "Na počítači na stole otevři e-maily a vyfoť zprávu od Marcuse Fieldinga s tabulkou symbolů."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Together the two emails point to four monuments, and each one stands for a digit: Blanco Memorial is 7, the Big Entrance sculpture on Dalton Island is 3, the bell at the Tallaloko Amphitheater is 0 and the Monument of Leonidan Supremacy in Manifest Canyon is 4. You do not have to visit them: the code is 7304.",
+      "cs": "Oba e-maily dohromady ukazují na čtyři monumenty a každý z nich znamená jednu číslici: Blanco Memorial je 7, socha Big Entrance na Dalton Island 3, zvon v Tallaloko Amphitheater 0 a Monument of Leonidan Supremacy v Manifest Canyon 4. Objíždět je nemusíš, kód je 7304."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Getting into the cabin",
+      "cs": "Jak se dostat do chaty"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Come at night, when fewer guards patrol the resort, and skip the main gate.",
+       "cs": "Přijeď v noci, kdy resort hlídá méně strážných, a hlavní bránu vynech."
+      },
+      {
+       "en": "Park on the road south of the resort and walk right along the wall topped with barbed wire until it ends at the water.",
+       "cs": "Zaparkuj na silnici jižně od resortu a jdi vpravo podél zdi s ostnatým drátem, dokud neskončí u vody."
+      },
+      {
+       "en": "Swim around the end of the wall, climb the rocks up to the cabin and go in through the back balcony or the front door. If a door is locked, use the Snap Gun or force it open.",
+       "cs": "Obeplav konec zdi, vyšplhej po skalách k chatě a vejdi zadním balkonem nebo hlavními dveřmi. Když jsou dveře zamčené, použij Snap Gun nebo je vylom."
+      },
+      {
+       "en": "Go up the wooden stairs and enter 7304 on the keypad next to the locked door.",
+       "cs": "Vyjdi po dřevěných schodech nahoru a na klávesnici u zamčených dveří zadej 7304."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What's inside",
+      "cs": "Co najdeš uvnitř"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Item",
+       "cs": "Předmět"
+      },
+      {
+       "en": "Where",
+       "cs": "Kde"
+      },
+      {
+       "en": "Value",
+       "cs": "Hodnota"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Tallaloko Knife",
+        "cs": "Tallaloko Knife"
+       },
+       {
+        "en": "In the middle of the candle circle in the ritual room",
+        "cs": "Uprostřed kruhu ze svíček v rituální místnosti"
+       },
+       {
+        "en": "Unique knife with a gold handle and runes on the blade; shops do not sell it",
+        "cs": "Unikátní nůž se zlatou rukojetí a runami na čepeli, v obchodech ho nekoupíš"
+       }
+      ],
+      [
+       {
+        "en": "Jewelry",
+        "cs": "Šperky"
+       },
+       {
+        "en": "Lockbox on the small table to the right",
+        "cs": "Schránka na stolku vpravo"
+       },
+       {
+        "en": "Shown as $67,200 (VGC also says over $62,000); Insider Gaming got $76,800 from Yasmani at his best payout level",
+        "cs": "Ukazuje se jako 67 200 $ (VGC píše i přes 62 000 $); Insider Gaming dostal od Yasmaniho na jeho nejvyšší úrovni výkupu 76 800 $"
+       }
+      ],
+      [
+       {
+        "en": "Vice City Club De Fútbol card",
+        "cs": "Karta Vice City Club De Fútbol"
+       },
+       {
+        "en": "Downstairs, on the shelf next to the TV",
+        "cs": "Dole na polici vedle televize"
+       },
+       {
+        "en": "One of the collectible cards",
+        "cs": "Jedna ze sběratelských karet"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Sell the jewelry to Yasmani in Little Cuba. Insider Gaming advises waiting until his payout is at its highest level; until then the loot bag is safe in a garage.",
+      "cs": "Šperky prodej Yasmanimu v Little Cuba. Insider Gaming radí počkat, až bude mít nejvyšší úroveň výkupu; do té doby je taška s lupem v garáži v bezpečí."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Guides disagree on small details. Gfinity mentions only the underwater email and an alarm to switch off inside the door, while VGC, KeenGamer and Pro-Gamer say both photos are required. With both emails photographed you are covered either way.",
+      "cs": "Návody se v drobnostech rozcházejí. Gfinity zmiňuje jen podvodní e-mail a alarm, který je třeba hned za dveřmi vypnout, kdežto VGC, KeenGamer a Pro-Gamer tvrdí, že jsou potřeba obě fotky. S vyfocenými oběma e-maily máš jistotu v každém případě."
+     }
+    }
+   ],
+   "related": [
+    "kenton-diving-treasure-shipwrecks-gta-6",
+    "how-fence-stolen-loot-gta-6",
+    "gta-6-collectible-cards-all-18-sets",
+    "rare-vehicles-and-unique-weapons-in-gta-6",
+    "more-gta-6-easter-eggs-dexter-s-apartment"
+   ],
+   "sources": [
+    {
+     "title": "VGC - How to open the Evergreen Cabin and get the Tallaloko Knife",
+     "url": "https://www.videogameschronicle.com/guide/how-to-open-the-evergreen-cabin-and-get-the-tallaloko-knife-in-gta-6/"
+    },
+    {
+     "title": "KeenGamer - How to get the Tallaloko Knife",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-how-to-get-the-tallaloko-knife/"
+    },
+    {
+     "title": "Insider Gaming - Lake Tallaloko house: all key valuables",
+     "url": "https://insider-gaming.com/gta-6-lake-tallaloko-house-all-key-valuables/"
+    },
+    {
+     "title": "Gfinity - How to open the Evergreen Cabin and get the Tallaloko Knife",
+     "url": "https://www.gfinityesports.com/article/gta-6-how-to-open-the-evergreen-cabin-get-the-tallaloko-knife"
+    },
+    {
+     "title": "Beebom - Secret GTA 6 cabin with a legendary knife",
+     "url": "https://beebom.com/gta-6-secret-cabin-location-70k-loot-tallaloko-knife/"
+    },
+    {
+     "title": "Pro-Gamer - Evergreen Cabin guide: keypad code 7304",
+     "url": "https://pro-gamer.gg/gta-6-evergreen-cabin-guide-keypad-code-7304-tallaloko-knife/"
+    }
+   ],
+   "updated": "2026-12-15"
   }
  ]
 }

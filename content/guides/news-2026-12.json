@@ -1,0 +1,745 @@
+{
+ "updated": "2026-12-14",
+ "articles": [
+  {
+   "id": "gta-6-vice-city-dreamin-circoloco-album",
+   "slug": {
+    "en": "gta-6-vice-city-dreamin-circoloco-album",
+    "cs": "gta-6-album-vice-city-dreamin-circoloco"
+   },
+   "chapter": "novinky",
+   "kind": "news",
+   "title": {
+    "en": "Vice City Dreamin': CircoLoco Records' GTA 6 album arrives in March 2027",
+    "cs": "Vice City Dreamin': album CircoLoco Records z GTA 6 vyjde v březnu 2027"
+   },
+   "summary": {
+    "en": "Rockstar has announced an album with every track from CircoLoco Records Radio, the game's house and techno station. It's due in March 2027, and pre-saves and a first single are already out.",
+    "cs": "Rockstar ohlásil album se všemi skladbami z CircoLoco Records Radio, herní stanice s house a technem. Vyjde v březnu 2027 a už teď si ho můžeš předem uložit a poslechnout první singl."
+   },
+   "tags": [
+    "hudba",
+    "soundtrack",
+    "circoloco",
+    "radio",
+    "rockstar"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "At the start of December Rockstar used its Newswire to announce Vice City Dreamin', a new album from CircoLoco Records. It collects the complete set of tracks heard on CircoLoco Records Radio – the game's home of underground house and techno, hosted by Seth Troxler and Antonio Carbonaro – and arrives in March 2027. There's no exact day yet.",
+      "cs": "Rockstar začátkem prosince na Newswire ohlásil Vice City Dreamin', nové album od CircoLoco Records. Obsahuje kompletní výběr skladeb z CircoLoco Records Radio – herního domova undergroundového house a techna, které moderují Seth Troxler a Antonio Carbonaro – a vyjde v březnu 2027. Přesný den zatím známý není."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "What",
+       "cs": "Co"
+      },
+      {
+       "en": "Details",
+       "cs": "Podrobnosti"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Release",
+        "cs": "Vydání"
+       },
+       {
+        "en": "March 2027, exact day not announced",
+        "cs": "Březen 2027, přesný den zatím neoznámen"
+       }
+      ],
+      [
+       {
+        "en": "Contents",
+        "cs": "Obsah"
+       },
+       {
+        "en": "Every track from CircoLoco Records Radio, whose official in-game list has 27 songs",
+        "cs": "Všechny skladby z CircoLoco Records Radio, jejíž oficiální seznam ve hře má 27 skladeb"
+       }
+      ],
+      [
+       {
+        "en": "Artists named so far",
+        "cs": "Zatím jmenovaní interpreti"
+       },
+       {
+        "en": "Skream, Prospa, ANOTR, Jimi Jules, PAWSA, Jamback and more",
+        "cs": "Skream, Prospa, ANOTR, Jimi Jules, PAWSA, Jamback a další"
+       }
+      ],
+      [
+       {
+        "en": "First single",
+        "cs": "První singl"
+       },
+       {
+        "en": "Addicted by Larry Latenight, already on streaming services",
+        "cs": "Addicted od Larryho Latenighta, už na streamovacích službách"
+       }
+      ],
+      [
+       {
+        "en": "Pre-save",
+        "cs": "Předuložení"
+       },
+       {
+        "en": "Open now on streaming services",
+        "cs": "Už teď na streamovacích službách"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "It's the third album tied to the game, after GTA VI: The Album (with its Deluxe Edition from November 23) and Justice's Grand Theft Auto VI: Original Score, which came out on December 11.",
+      "cs": "Jde o třetí album ke hře po GTA VI: The Album (s rozšířenou edicí z 23. listopadu) a Grand Theft Auto VI: Original Score od Justice, který vyšel 11. prosince."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Want to hear the station now? Tune in to CircoLoco Records Radio in any car – on foot you need headphones first.",
+      "cs": "Chceš stanici slyšet hned? Nalaď CircoLoco Records Radio v libovolném autě – pěšky potřebuješ nejdřív sluchátka."
+     }
+    }
+   ],
+   "related": [
+    "what-s-next-for-gta-6-soundtrack-original",
+    "how-change-radio-station-gta-6",
+    "how-listen-to-music-on-foot-gta-6",
+    "gta-6-trailer-songs-and-which-radio-station-plays-them"
+   ],
+   "sources": [
+    {
+     "title": "Rockstar Newswire – CircoLoco Records Presents Vice City Dreamin'",
+     "url": "https://www.rockstargames.com/newswire/article/o3953831k8932o/circoloco-records-presents-vice-city-dreamin"
+    },
+    {
+     "title": "Static Multimedia – Vice City Dreamin' album for March 2027",
+     "url": "https://staticmultimedia.com/circoloco-records-and-rockstar-games-announce-vice-city-dreamin-album-for-march-2027/"
+    },
+    {
+     "title": "Endgame Tools – GTA 6 Vice City Dreamin': CircoLoco radio album in March 2027",
+     "url": "https://endgametools.com/en/gta-6/news/gta-6-vice-city-dreamin"
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "gta-6-update-1-003-001",
+   "slug": {
+    "en": "gta-6-update-1-003-001",
+    "cs": "aktualizace-1-003-001-co-opravuje"
+   },
+   "chapter": "novinky",
+   "kind": "news",
+   "title": {
+    "en": "GTA 6 update 1.003.001: what the December 8 patch fixes",
+    "cs": "Aktualizace GTA 6 1.003.001: co opravuje patch z 8. prosince"
+   },
+   "summary": {
+    "en": "A small follow-up patch with 13 fixes: three missions that could stop progressing (Fully Catered, Power Play, The Cartel Heist), autosaves, wanted levels, invisible characters and pop-in.",
+    "cs": "Malý navazující patch s 13 opravami: tři mise, ve kterých se mohl zastavit postup (Fully Catered, Power Play, The Cartel Heist), automatické ukládání, hledanost, neviditelné postavy a doskakování objektů."
+   },
+   "tags": [
+    "patch",
+    "aktualizace",
+    "opravy",
+    "1.003.001"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Rockstar released another GTA 6 update on December 8, 2026, for PS5 and Xbox Series X|S. Consoles list it as version 1.003.001 (1.0.3.1 on Xbox), and Rockstar added its notes to the same Rockstar Support article as the November 30 patch (title update 930.087.001). It adds no content: the notes list 13 fixes, led by three missions that could stop progressing.",
+      "cs": "Rockstar vydal 8. prosince 2026 další aktualizaci GTA 6 pro PS5 a Xbox Series X|S. Konzole ji ukazují jako verzi 1.003.001 (na Xboxu 1.0.3.1) a Rockstar její poznámky připsal do stejného článku na Rockstar Support jako u patche z 30. listopadu (title update 930.087.001). Obsah nepřidává: poznámky uvádějí 13 oprav a v čele jsou tři mise, ve kterých se mohl zastavit postup."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Version",
+       "cs": "Verze"
+      },
+      {
+       "en": "Date",
+       "cs": "Datum"
+      },
+      {
+       "en": "Size PS5 / Xbox",
+       "cs": "Velikost PS5 / Xbox"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "1.003.001",
+        "cs": "1.003.001"
+       },
+       {
+        "en": "December 8, 2026",
+        "cs": "8. 12. 2026"
+       },
+       {
+        "en": "About 0.6 GB / about 1.8 GB",
+        "cs": "cca 0,6 GB / cca 1,8 GB"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Missions that wouldn't progress",
+      "cs": "Mise, ve kterých se zasekl postup"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Fully Catered: the mission could show up twice in the mission list and crash the game when it ended",
+       "cs": "Fully Catered: mise se mohla v seznamu misí objevit dvakrát a na konci shodit hru"
+      },
+      {
+       "en": "Power Play: you couldn't photograph the items you need or flip the whiteboard",
+       "cs": "Power Play: nešlo vyfotit potřebné předměty ani otočit tabuli"
+      },
+      {
+       "en": "The Cartel Heist: after dying during the mission, the bags of explosives could be missing from the van",
+       "cs": "The Cartel Heist: po smrti během mise mohly v dodávce chybět tašky s výbušninami"
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Other fixes",
+      "cs": "Další opravy"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Autosaves that didn't work as expected – Rockstar says 'improved', not fully fixed",
+       "cs": "automatické ukládání, které nefungovalo, jak má – Rockstar píše „vylepšeno“, ne úplně opraveno"
+      },
+      {
+       "en": "Wanted levels that weren't applied correctly",
+       "cs": "hledanost (Wanted level), která se nenastavovala správně"
+      },
+      {
+       "en": "Your character turning invisible or merging with another character model",
+       "cs": "postava, která zneviditelněla nebo splynula s jiným modelem postavy"
+      },
+      {
+       "en": "Getting stuck inside Joey's Mod Shop",
+       "cs": "zaseknutí uvnitř Joey's Mod Shop"
+      },
+      {
+       "en": "Falling through the map while using the phone",
+       "cs": "propadnutí mapou při používání telefonu"
+      },
+      {
+       "en": "A heat haze graphics glitch and objects popping in at a distance (LOD pop-in)",
+       "cs": "grafická chyba tetelícího se vzduchu (heat haze) a doskakování objektů v dálce (LOD)"
+      },
+      {
+       "en": "Wrong links on Store page tiles and text errors in several languages",
+       "cs": "špatné odkazy na dlaždicích stránky Store a chyby v textech v několika jazycích"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Stuck in one of those three missions? Check that the game shows version 1.003.001 (Game Info in your console library), close it completely and load your last save. Fully Catered should then appear only once in the mission list.",
+      "cs": "Zasekl ses v jedné z těch tří misí? Ověř, že hra ukazuje verzi 1.003.001 (Informace o hře v knihovně konzole), úplně ji zavři a nahraj poslední uložení. Fully Catered by se pak v seznamu misí měla objevit jen jednou."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "The notes don't mention weather. If the weather still gets stuck, try the workaround in our known bugs article.",
+      "cs": "Poznámky se o počasí nezmiňují. Pokud se počasí dál zasekává, zkus obchvat z našeho článku o známých chybách."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-update-1-003-000",
+    "gta-6-update-01-002-002",
+    "gta-6-known-bugs-and-workarounds",
+    "mission-fully-catered",
+    "mission-power-play",
+    "mission-the-cartel-heist"
+   ],
+   "sources": [
+    {
+     "title": "Rockstar Support – GTAVI Title Update 930.087.001 Notes (PS5 / Xbox Series X|S)",
+     "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+    },
+    {
+     "title": "Game Rant – GTA 6 issues official patch notes for December 8 update",
+     "url": "https://gamerant.com/gta-6-update-patch-notes-december-8-2026/"
+    },
+    {
+     "title": "Insider Gaming – Grand Theft Auto 6 patch notes and full patch history",
+     "url": "https://insider-gaming.com/gta-6-patch-notes/"
+    },
+    {
+     "title": "Timesaver – GTA 6 update 1.003.001 patch notes",
+     "url": "https://timesaver.gg/blog/gta-6-update-patch-notes"
+    }
+   ],
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "gta-6-game-awards-2026-game-of-the-year",
+   "slug": {
+    "en": "gta-6-game-awards-2026-game-of-the-year",
+    "cs": "gta-6-hra-roku-game-awards-2026"
+   },
+   "chapter": "novinky",
+   "kind": "news",
+   "title": {
+    "en": "GTA 6 wins Game of the Year at The Game Awards 2026",
+    "cs": "GTA 6 je hrou roku na The Game Awards 2026"
+   },
+   "summary": {
+    "en": "Eight awards from nine nominations, including Game of the Year, Best Narrative and Best Performance for Lucia's actress Manni L. Perez. Rockstar didn't announce anything new at the show.",
+    "cs": "Osm cen z devíti nominací, mezi nimi hra roku, nejlepší příběh a nejlepší herecký výkon pro Manni L. Perez, představitelku Lucie. Nic nového Rockstar na ceremoniálu neoznámil."
+   },
+   "tags": [
+    "oceneni",
+    "game-awards",
+    "rockstar"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Three weeks after launch, GTA 6 was the big winner at The Game Awards 2026, held on December 10 at the Peacock Theater in Los Angeles. It won 8 of its 9 nominations (counting the fan-voted Players' Voice) and closed the night with Game of the Year. It's the first time a Rockstar game has taken the top prize at the show, which started in 2014 – Red Dead Redemption 2 lost Game of the Year in 2018.",
+      "cs": "Tři týdny po vydání se GTA 6 stalo hlavním vítězem The Game Awards 2026, které se konaly 10. prosince v Peacock Theater v Los Angeles. Proměnilo 8 z 9 nominací (včetně ceny fanoušků Players’ Voice) a večer uzavřelo cenou pro hru roku. Hlavní cenu tak poprvé získala hra od Rockstaru – ceremoniál běží od roku 2014 a Red Dead Redemption 2 v roce 2018 hru roku nevyhrál."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Category",
+       "cs": "Kategorie"
+      },
+      {
+       "en": "Result",
+       "cs": "Výsledek"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Game of the Year",
+        "cs": "Hra roku (Game of the Year)"
+       },
+       {
+        "en": "Won",
+        "cs": "vyhrálo"
+       }
+      ],
+      [
+       {
+        "en": "Best Game Direction",
+        "cs": "Nejlepší režie (Best Game Direction)"
+       },
+       {
+        "en": "Won",
+        "cs": "vyhrálo"
+       }
+      ],
+      [
+       {
+        "en": "Best Narrative",
+        "cs": "Nejlepší příběh (Best Narrative)"
+       },
+       {
+        "en": "Won",
+        "cs": "vyhrálo"
+       }
+      ],
+      [
+       {
+        "en": "Best Performance",
+        "cs": "Nejlepší herecký výkon (Best Performance)"
+       },
+       {
+        "en": "Won – Manni L. Perez as Lucia Caminos",
+        "cs": "vyhrálo – Manni L. Perez jako Lucia Caminos"
+       }
+      ],
+      [
+       {
+        "en": "Best Score and Music",
+        "cs": "Nejlepší hudba (Best Score and Music)"
+       },
+       {
+        "en": "Won",
+        "cs": "vyhrálo"
+       }
+      ],
+      [
+       {
+        "en": "Best Audio Design",
+        "cs": "Nejlepší zvuk (Best Audio Design)"
+       },
+       {
+        "en": "Won",
+        "cs": "vyhrálo"
+       }
+      ],
+      [
+       {
+        "en": "Best Action/Adventure Game",
+        "cs": "Nejlepší akční adventura (Best Action/Adventure Game)"
+       },
+       {
+        "en": "Won",
+        "cs": "vyhrálo"
+       }
+      ],
+      [
+       {
+        "en": "Players' Voice (fan vote)",
+        "cs": "Players' Voice (hlasování fanoušků)"
+       },
+       {
+        "en": "Won",
+        "cs": "vyhrálo"
+       }
+      ],
+      [
+       {
+        "en": "Best Art Direction",
+        "cs": "Nejlepší výtvarné zpracování (Best Art Direction)"
+       },
+       {
+        "en": "Lost to The Legend of Zelda: Ocarina of Time",
+        "cs": "prohrálo s The Legend of Zelda: Ocarina of Time"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Eight wins is one short of the single-night record of nine, set by Clair Obscur: Expedition 33 in 2025. Headlines about a record ten awards also count awards GTA 6 received in earlier years, not wins at this ceremony.",
+      "cs": "Osm cen je o jednu méně, než kolik za jediný večer získala rekordní Clair Obscur: Expedition 33 v roce 2025. Titulky o rekordních deseti cenách započítávají i ocenění GTA 6 z dřívějších ročníků, ne výhry na letošním ceremoniálu."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Rob Nelson, co-studio head of Rockstar North, accepted awards for the studio and thanked players for waiting 'mostly patiently' for the game. Manni L. Perez used her Best Performance speech to champion work made by real actors and artists rather than AI. The show also featured a live performance of Starting From Zero from the game's soundtrack, with Michael McDonald on vocals.",
+      "cs": "Ceny za studio přebíral Rob Nelson, spoluvedoucí Rockstar North, a poděkoval hráčům, že na hru čekali „většinou trpělivě“. Manni L. Perez ve své děkovné řeči za herecký výkon vyzdvihla práci skutečných herců a umělců místo umělé inteligence. Na ceremoniálu zazněla naživo i skladba Starting From Zero ze soundtracku hry, kterou zpíval Michael McDonald."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "No GTA 6 announcements came with the awards: no GTA 6 Online, no PC version, no story DLC and no new trailer. Rockstar still hasn't put a date on any of them.",
+      "cs": "Spolu s cenami nepřišlo žádné oznámení: žádné GTA 6 Online, PC verze, příběhové DLC ani nový trailer. Rockstar zatím ničemu z toho nedal datum."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-sales-and-records-3-79-billion",
+    "what-s-next-for-gta-6-soundtrack-original",
+    "gta-6-cast-and-voice-actors-who-plays-who",
+    "gta-6-online-and-multiplayer-where-things-stand"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer – The Game Awards 2026 winners & nominees full list",
+     "url": "https://www.keengamer.com/articles/news/the-game-awards-2026-winners-nominees-full-list/"
+    },
+    {
+     "title": "Nintendo Life – The Game Awards GOTY for 2026 is Grand Theft Auto 6",
+     "url": "https://www.nintendolife.com/news/2026/12/the-game-awards-goty-for-2026-is-grand-theft-auto-6"
+    },
+    {
+     "title": "GosuGamers – The Game Awards 2026: full list of winners",
+     "url": "https://www.gosugamers.net/entertainment/news/79600-the-game-awards-2026-full-list-of-winners-sees-grand-theft-auto-vi-bag"
+    },
+    {
+     "title": "GamesRadar+ – The Game Awards 2026 live coverage",
+     "url": "https://www.gamesradar.com/news/live/game-awards-2026-live-coverage-everything-announced/"
+    },
+    {
+     "title": "The American Bazaar – GTA 6 wins Game of the Year at The Game Awards",
+     "url": "https://americanbazaaronline.com/2026/12/11/gta-6-wins-game-of-the-year-breaks-record-with-10-trophies-494408/"
+    }
+   ],
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "gta-6-update-1-003-000",
+   "slug": {
+    "en": "gta-6-update-1-003-000",
+    "cs": "aktualizace-1-003-000-co-opravuje"
+   },
+   "chapter": "novinky",
+   "kind": "news",
+   "title": {
+    "en": "GTA 6 update 1.003.000: what the November 30 patch fixes",
+    "cs": "Aktualizace GTA 6 1.003.000: co opravuje patch z 30. listopadu"
+   },
+   "summary": {
+    "en": "The second post-launch patch adds no new content but fixes around 117 issues: stuck story progress, weather, crashes, GPS and the Xbox frame rate after resuming.",
+    "cs": "Druhý patch po vydání nepřidává obsah, ale opravuje zhruba 117 chyb: zaseknutý postup příběhem, počasí, pády hry, GPS a snímkovou frekvenci na Xboxu po obnovení hry."
+   },
+   "tags": [
+    "patch",
+    "aktualizace",
+    "opravy",
+    "1.003.000"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Rockstar released GTA 6 version 1.003.000 (listed on Rockstar Support as title update 930.087.001) on November 30, 2026 for PS5 and Xbox Series X|S. It doesn't add any content – it's a large bug-fix patch with roughly 117 changes, focused on things that blocked story progress.",
+      "cs": "Rockstar vydal 30. listopadu 2026 verzi GTA 6 1.003.000 (na Rockstar Support vedenou jako title update 930.087.001) pro PS5 a Xbox Series X|S. Nepřidává žádný obsah – je to velký opravný patch se zhruba 117 změnami a hlavně řeší chyby, které blokovaly postup příběhem."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "A follow-up patch is out: version 1.003.001 from December 8 fixes three more missions that could get stuck – see the separate article.",
+      "cs": "Vyšel navazující patch: verze 1.003.001 z 8. prosince opravuje další tři mise, ve kterých se mohl zaseknout postup – podrobnosti najdeš v samostatném článku."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Version",
+       "cs": "Verze"
+      },
+      {
+       "en": "Date",
+       "cs": "Datum"
+      },
+      {
+       "en": "Size PS5 / Xbox",
+       "cs": "Velikost PS5 / Xbox"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "1.003.000",
+        "cs": "1.003.000"
+       },
+       {
+        "en": "November 30, 2026",
+        "cs": "30. 11. 2026"
+       },
+       {
+        "en": "About 1.18 GB / about 2.34 GB",
+        "cs": "cca 1,18 GB / cca 2,34 GB"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Story and missions",
+      "cs": "Příběh a mise"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "A general fix for progress getting blocked in every chapter, including optional missions that got stuck and story missions that never became available",
+       "cs": "obecná oprava zablokovaného postupu ve všech kapitolách, včetně zaseknutých vedlejších misí a příběhových misí, které se vůbec nezpřístupnily"
+      },
+      {
+       "en": "Fully Catered could appear twice and block completion – Rockstar's workaround was to restart the game; the proper fix, including a crash when the mission ends, came in 1.003.001 on December 8",
+       "cs": "mise Fully Catered se mohla objevit dvakrát a nešla dokončit – Rockstar radil hru restartovat; skutečnou opravu včetně pádu na konci mise přinesla až verze 1.003.001 z 8. prosince"
+      },
+      {
+       "en": "Chapter 3: you couldn't switch characters after Missing Tourists",
+       "cs": "kapitola 3: po misi Missing Tourists nešlo přepnout postavu"
+      },
+      {
+       "en": "The It's a Date! map blip could disappear",
+       "cs": "ikona mise It's a Date! mohla zmizet z mapy"
+      },
+      {
+       "en": "Jason could lose Lucia's clothes bag",
+       "cs": "Jason mohl ztratit Luciinu tašku s oblečením"
+      },
+      {
+       "en": "Time of day not moving forward in Chapter 2",
+       "cs": "v kapitole 2 se neposouvala denní doba"
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Weather, stability and technical fixes",
+      "cs": "Počasí, stabilita a technické opravy"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Several fixes for weather that stopped changing or flipped too quickly",
+       "cs": "několik oprav počasí, které se přestalo měnit nebo se střídalo příliš rychle"
+      },
+      {
+       "en": "A significant number of crash fixes, plus black-screen stalls",
+       "cs": "velké množství oprav pádů hry a zaseknutí na černé obrazovce"
+      },
+      {
+       "en": "Wrong frame rate on Xbox Series X|S after resuming the game from suspend",
+       "cs": "špatná snímková frekvence na Xbox Series X|S po obnovení hry z uspání"
+      },
+      {
+       "en": "A false 'unable to autosave' warning",
+       "cs": "falešné upozornění, že se hru nepodařilo automaticky uložit"
+      },
+      {
+       "en": "Missing or out-of-sync audio",
+       "cs": "chybějící nebo nesynchronizovaný zvuk"
+      },
+      {
+       "en": "Getting stuck in first-person view after using the phone",
+       "cs": "zaseknutí v pohledu z první osoby po použití telefonu"
+      },
+      {
+       "en": "GPS announcing turns too early, picking the wrong destination or not drawing the mini-map route",
+       "cs": "GPS hlásila odbočky příliš brzy, vybírala špatný cíl nebo nekreslila trasu na minimapě"
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Gameplay and other fixes",
+      "cs": "Hratelnost a další opravy"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "BuckMe interest payments that weren't being paid out",
+       "cs": "nevyplácené úroky v BuckMe"
+      },
+      {
+       "en": "Some Ultimate Edition store content not showing up",
+       "cs": "část obsahu z Ultimate Edition se nezobrazovala v obchodě"
+      },
+      {
+       "en": "Unrealistic crash damage when the 'reduced vehicle damage' option was on",
+       "cs": "nerealistické poškození při nehodách se zapnutou volbou snížení poškození vozidel"
+      },
+      {
+       "en": "Long-range shots that did no damage, and Wanted level bugs",
+       "cs": "střely na velkou vzdálenost, které nezpůsobily zranění, a chyby s hledaností (Wanted level)"
+      },
+      {
+       "en": "Getting stuck in stores, garages or elevators, and being thrown out of the car inside Pay 'n' Spray",
+       "cs": "zaseknutí v obchodech, garážích nebo výtazích a vyhození z auta uvnitř Pay 'n' Spray"
+      },
+      {
+       "en": "Activity fixes for the shooting range, pool, mini golf, fishing, scuba oxygen and Stunt Jump rewards",
+       "cs": "opravy aktivit: střelnice, kulečník, minigolf, rybaření, kyslík při potápění a odměny za Stunt Jumpy"
+      },
+      {
+       "en": "A phone photo gallery that wrongly reported being full",
+       "cs": "galerie fotek v telefonu, která chybně hlásila, že je plná"
+      },
+      {
+       "en": "Graphics: shadows, pop-in of distant objects, grass, water, reflections and anti-aliasing",
+       "cs": "grafika: stíny, doskakování vzdálených objektů, tráva, voda, odrazy a vyhlazování hran"
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "If a mission or phone call was stuck before the update, install 1.003.000, fully close the game and load your latest save – most blocked progress should unstick on reload.",
+      "cs": "Pokud ti před aktualizací zamrzla mise nebo telefonát, nainstaluj 1.003.000, hru úplně zavři a nahraj poslední uložení – většina zablokovaného postupu se po načtení rozběhne."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Some outlets report small changes that aren't in the official notes (for example store robberies without a cooldown and a wider photo mode zoom). These haven't been confirmed by Rockstar.",
+      "cs": "Některé weby hlásí drobné změny, které v oficiálních poznámkách nejsou (např. přepadení obchodu bez prodlevy nebo širší zoom ve fotorežimu). Rockstar je nepotvrdil."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-update-1-003-001",
+    "gta-6-update-01-002-002",
+    "gta-6-known-bugs-and-workarounds",
+    "mission-fully-catered"
+   ],
+   "sources": [
+    {
+     "title": "Rockstar Support – GTAVI Title Update 930.087.001 Notes (PS5 / Xbox Series X|S)",
+     "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+    },
+    {
+     "title": "Push Square – GTA 6 Patch Notes: All Updates & Fixes",
+     "url": "https://www.pushsquare.com/guides/gta-6-patch-notes"
+    },
+    {
+     "title": "GameRant – GTA 6 update made changes not mentioned in the patch notes",
+     "url": "https://gamerant.com/gta-6-update-1-003-patch-notes/"
+    },
+    {
+     "title": "Forbes – GTA 6 update 1.003.000 patch notes: 117 fixes",
+     "url": "https://www.forbes.com/sites/brianmazique/2026/12/01/rockstars-new-gta-6-update-doesnt-add-anything-it-tries-to-unstick-the-story-the-weather-and-the-crashes/"
+    },
+    {
+     "title": "OpenCritic / Respec – Grand Theft Auto VI version 1.003.000 is now available",
+     "url": "https://opencritic.com/news/40570/grand-theft-auto-vi-version-1-003-000-is-now-available-with-story-fixes-xbox-frame-rate-on-resume-and-more"
+    }
+   ],
+   "updated": "2026-12-13"
+  }
+ ]
+}

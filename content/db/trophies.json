@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-15",
  "sources": [
   {
    "title": "GTABase - GTA 6 achievements and trophies list",
@@ -1174,8 +1174,8 @@
     "cs": "Ulov pro Breta unikátní zvíře."
    },
    "how": {
-    "en": "Hunting jobs start after the mission Veteran Hunted; only Jason hunts.",
-    "cs": "Lovecké úkoly začnou po misi Veteran Hunted; loví jen Jason."
+    "en": "Hunting jobs start after the mission Veteran Hunted; only Jason hunts. It unlocks with the first unique animal Bret texts you about, such as the buck on the coast north-east of Grayson.",
+    "cs": "Lovecké úkoly začnou po misi Veteran Hunted; loví jen Jason. Trofej padne za první unikátní zvíře, o kterém ti Bret napíše, třeba za jelena na pobřeží severovýchodně od Graysonu."
    },
    "grade": "bronze",
    "gamerscore": 15,
@@ -1187,7 +1187,9 @@
    "sources": [
     "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
     "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
-    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/"
+    "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/",
+    "https://insider-gaming.com/how-to-find-the-snapmatic-buck-in-gta-6-location/",
+    "https://itemlevel.net/gta-6-snapmatic-buck-location-hunt-a-unique-animal-for-bret/"
    ]
   },
   {

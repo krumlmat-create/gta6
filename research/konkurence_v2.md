@@ -64,3 +64,32 @@ Podrobný rozbor GTABase (mapa, cheaty, 100 %, databáze) a matice pokrytí je v
 - **SEO**:
   - Už máme canonical, hreflang en/cs/pl, strukturovaná data a sitemapu.
   - Nově máme ověřovací značky (Google, Seznam, Bing) a IndexNow (Seznam, Bing).
+
+## Aktualizace 13. 12. 2026: PowerPyx a VGC
+- **PowerPyx** (https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/, https://www.powerpyx.com/guide/gta-6-grand-theft-auto-vi/)
+  - **Lépe než my:** rozsah. Průchod má kolem 150 položek (prolog a kapitoly 1–5, značky „Optional“, „Missable“, „Jason/Lucia only“), zhruba 69 vedlejších úkolů Strangers & Freaks a desítky stránek sběratelských předmětů a „Standout“ vozidel. Silná značka (YouTube 1,25 mil. odběratelů).
+  - **Hůř než my:** dlouhé ploché seznamy bez vyhledávání a filtrů v rámci stránky, duplicitní položky, žádné interaktivní nástroje (mapa, porovnání, tracker), jen angličtina, žádné 3D ani vizualizace.
+  - **Co převzít jako nápad (vlastními slovy):** jednotné štítky misí „zmeškatelná / jen Jason / jen Lucia“ a varování „bez opakování misí, ukládej ručně“.
+- **Video Games Chronicle** (https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/, aktualizováno 10. 12. 2026)
+  - **Lépe:** jeden přehledný rozcestník se sekcí „co potřebuješ vědět“ a jasnými upozorněními na body bez návratu (konec kapitoly 1, Sunset v kapitole 4).
+  - **Hůř:** sběratelské předměty skoro chybí (3 položky), žádná mapa ani nástroje, komentáře za Patreonem, cenové tabulky hardwaru v návodu, jen angličtina.
+- **Závěr:** v interaktivitě, jazycích a vizuálu jsme napřed; nově máme 3D Leonidu, 3D porovnání a lokátor regionů, které žádný z nich nemá. V počtu stránek vedlejších úkolů (Strangers & Freaks) a sběratelských předmětů jsme za PowerPyx – přidáno do backlogu.
+
+## Aktualizace 14. 12. 2026: Dexerto a GTABase (Strangers & Freaks)
+- **Dexerto** (https://www.dexerto.com/wikis/gta-6/strangers-and-freaks-locations/, aktualizováno 4. 12. 2026)
+  - **Lépe než my:** samostatná stránka vedlejších úkolů s tvrzením o úplném pokrytí („28 nalezených“), u některých misí štítek „jen Jason“, odkazy na vlastní interaktivní mapu.
+  - **Hůř než my:** v HTML je jen 5 z 28 řádků (zbytek za tlačítkem „Load More“), sloupec s názvy misí je chybně nadepsaný „Location“, u většiny chybí zadavatel, region i postava, žádné filtry, hledání ani odškrtávání, jen angličtina, překlepy v navigaci.
+  - **Rozpor ve zdrojích:** Dexerto uvádí 28 misí, PowerPyx kolem 69. Položka 8 v backlogu proto dál čeká na shodu dvou zdrojů; nic nepublikujeme.
+- **GTABase** (https://www.gtabase.com/side-missions/gta-6/strangers/): stránka Strangers & Freaks podle výsledků hledání existuje (i v němčině), ale z našeho prostředí se nenačetla. Zkusit příště přes jinou adresu (https://www.gtabase.com/gta-6/strangers-missions/).
+- **3D:** ani jeden web nemá 3D pohled na mapu. Od dneška ho máme na interaktivní mapě (náklon, otáčení, přelety mezi okresy, „věže“ s počtem míst v oblasti) – **jen my**.
+
+## Aktualizace 15. 12. 2026: AlcastHQ a FinalBoss (Strangers & Freaks), GTABase znovu
+- **AlcastHQ** (https://alcasthq.com/gta-6-strangers-and-freaks/, publikováno 11. 12. 2026)
+  - **Lépe než my:** jedna dlouhá stránka se všemi vedlejšími úkoly Strangers & Freaks seřazenými podle zadavatele (uvádí 66 položek včetně dvou, které ke Strangers nepatří), u několika poznámka o kapitole a „jen Jason/Lucia“. Hledání v hlavičce webu.
+  - **Hůř než my:** u většiny misí chybí postava, místo i informace, zda jde promeškat; seznam se na stránce opakuje dvakrát (tabulka a odrážky); žádná mapa, filtry ani odškrtávání; jen angličtina. Stránka je velmi dlouhá (přes 140 tisíc znaků HTML), náš nástroj ji načetl jen zčásti.
+- **FinalBoss** (https://finalboss.io/gta-6-strangers-and-freaks, aktualizováno 1. 12. 2026)
+  - **Lépe:** stručný přehled „kde začít“ po kapitolách (13 zadavatelů) a upozornění, že k trofeji je potřeba dokončit 8 celých linek, ne jen první misi.
+  - **Hůř:** neuvádí celkový počet ani úplný seznam misí, žádná mapa (jen odkaz), žádné odškrtávání, affiliate odkazy, jen angličtina.
+- **GTABase** (obě adresy stránky Strangers & Freaks) se z našeho prostředí znovu nenačetla (chyba klienta). Zkusit jindy nebo přes vyhledávání v jiném jazyce.
+- **Rozpor ve zdrojích trvá:** Dexerto 28, PowerPyx ~69, AlcastHQ 66 položek. Nejbližší shodu mají AlcastHQ a PowerPyx; pro publikaci samostatných stránek potřebujeme u každé mise druhý nezávislý zdroj (položka 8 backlogu). Shodně uvádějí obě nové stránky jen Shirleyiny pochůzky v 1. kapitole a časově omezený závod s Yagem.
+- **Naše odlišení dnes:** 3D „cesta příběhem“ na stránce misí navázaná na odškrtávání (otevře se u první neodškrtnuté mise) a 3D srovnání každého auta a zbraně s jeho třídou. Nic podobného nemá žádný z dosud sledovaných webů. Spoilerový štít nově chrání i perex návodů (konkurence ukazuje děj už v názvech a perexech).

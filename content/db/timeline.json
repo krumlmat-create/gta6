@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-14",
  "sources": [
   {
    "title": "GAMINGbible – GTA 6 reveal and delay timeline",
@@ -16,6 +16,10 @@
   {
    "title": "Beebom – GTA 6 Patch Notes and Updates Tracker",
    "url": "https://beebom.com/gta-6-patch-notes-updates-tracker/"
+  },
+  {
+   "title": "Rockstar Support – GTAVI Title Update 930.087.001 Notes (PS5 / Xbox Series X|S)",
+   "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
   }
  ],
  "items": [
@@ -393,8 +397,8 @@
     "cs": "Recenze: Metacritic 99"
    },
    "desc": {
-    "en": "Critics scored the game at the top end of the scale: Metacritic 99, level with Ocarina of Time as the highest-rated game on the site. IGN, GameSpot, VGC and GamesRadar+ gave full marks.",
-    "cs": "Kritici hru ohodnotili na samém vrcholu stupnice: Metacritic 99, stejně jako Ocarina of Time nejvyšší hodnocení na webu. IGN, GameSpot, VGC i GamesRadar+ dali plný počet."
+    "en": "Critics scored the game at the top end of the scale: Metacritic 99, level with Ocarina of Time as the highest-rated game on the site. IGN, GameSpot, VGC and GamesRadar+ gave full marks. In December a 7/10 review pulled the PS5 Metascore down to 98, leaving Ocarina alone at the top.",
+    "cs": "Kritici hru ohodnotili na samém vrcholu stupnice: Metacritic 99, stejně jako Ocarina of Time nejvyšší hodnocení na webu. IGN, GameSpot, VGC i GamesRadar+ dali plný počet. V prosinci stáhla recenze 7/10 Metascore verze pro PS5 na 98 a Ocarina zůstala na vrcholu sama."
    },
    "kind": "other",
    "youtubeId": null,
@@ -402,7 +406,9 @@
    "sources": [
     "https://www.ggrecon.com/articles/gta-6-reviews-metacritic-99/",
     "https://www.dexerto.com/gta/gta-6-is-the-joint-best-reviewed-game-of-the-all-time-3429300/",
-    "https://www.gamerfuzion.com/gta-6-reviews-metacritic-99-opencritic-roundup/"
+    "https://www.gamerfuzion.com/gta-6-reviews-metacritic-99-opencritic-roundup/",
+    "https://www.levelup.com/en/news/gta-6-is-no-longer-the-highest-rated-game-of-all-time-despite-winning-goty-and-beating-zelda-ocarina-of-time-at-the-game-awards-2026/",
+    "https://www.nacionale.com/en/articles/did-gta-6-lose-metacritic-record-score-98-jimquisition-review-ocarina-of-time"
    ]
   },
   {
@@ -516,6 +522,104 @@
    "status": "reported",
    "sources": [
     "https://maketecheasier.com/alinea-analytics-gta-6-53-million-first-week/"
+   ]
+  },
+  {
+   "id": "patch-1-003-000",
+   "date": "2026-11-30",
+   "title": {
+    "en": "Update 1.003.000: about 117 fixes",
+    "cs": "Aktualizace 1.003.000: zhruba 117 oprav"
+   },
+   "desc": {
+    "en": "The second post-launch patch fixed blocked story progress in every chapter, weather that stopped changing, many crashes, GPS problems and the Xbox frame rate after resuming. It added no content.",
+    "cs": "Druhý patch po vydání opravil zablokovaný postup příběhem ve všech kapitolách, počasí, které se přestalo měnit, řadu pádů, potíže s GPS a snímkovou frekvenci na Xboxu po obnovení hry. Obsah nepřidal."
+   },
+   "kind": "patch",
+   "youtubeId": null,
+   "status": "confirmed",
+   "sources": [
+    "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+    "https://insider-gaming.com/gta-6-patch-notes/"
+   ]
+  },
+  {
+   "id": "vice-city-dreamin",
+   "date": "2026-12-04",
+   "title": {
+    "en": "CircoLoco Records announces Vice City Dreamin'",
+    "cs": "CircoLoco Records ohlašuje Vice City Dreamin'"
+   },
+   "desc": {
+    "en": "Rockstar's Newswire announced an album with every track from the in-game station CircoLoco Records Radio, due in March 2027. Pre-saves opened alongside a first single, Addicted by Larry Latenight.",
+    "cs": "Rockstar na Newswire ohlásil album se všemi skladbami z herní stanice CircoLoco Records Radio, které vyjde v březnu 2027. Spolu s možností předuložení vyšel i první singl, Addicted od Larryho Latenighta."
+   },
+   "kind": "music",
+   "youtubeId": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.rockstargames.com/newswire/article/o3953831k8932o/circoloco-records-presents-vice-city-dreamin",
+    "https://staticmultimedia.com/circoloco-records-and-rockstar-games-announce-vice-city-dreamin-album-for-march-2027/",
+    "https://endgametools.com/en/gta-6/news/gta-6-vice-city-dreamin"
+   ]
+  },
+  {
+   "id": "patch-1-003-001",
+   "date": "2026-12-08",
+   "title": {
+    "en": "Update 1.003.001: three stuck missions fixed",
+    "cs": "Aktualizace 1.003.001: opraveny tři zaseknuté mise"
+   },
+   "desc": {
+    "en": "A small follow-up patch with 13 fixes: Fully Catered, Power Play and The Cartel Heist could stop progressing, and autosaves, wanted levels, invisible characters and pop-in were also addressed.",
+    "cs": "Malý navazující patch s 13 opravami: postup se mohl zastavit v misích Fully Catered, Power Play a The Cartel Heist a opravy se týkají i automatického ukládání, hledanosti, neviditelných postav a doskakování objektů."
+   },
+   "kind": "patch",
+   "youtubeId": null,
+   "status": "confirmed",
+   "sources": [
+    "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+    "https://gamerant.com/gta-6-update-patch-notes-december-8-2026/"
+   ]
+  },
+  {
+   "id": "game-awards-2026",
+   "date": "2026-12-10",
+   "title": {
+    "en": "Game of the Year at The Game Awards",
+    "cs": "Hra roku na The Game Awards"
+   },
+   "desc": {
+    "en": "GTA VI won 8 of its 9 nominations at The Game Awards 2026 in Los Angeles, including Game of the Year, Best Narrative and Best Performance (Manni L. Perez as Lucia). Rockstar made no new announcements.",
+    "cs": "GTA VI proměnilo na The Game Awards 2026 v Los Angeles 8 z 9 nominací, včetně hry roku, nejlepšího příběhu a nejlepšího hereckého výkonu (Manni L. Perez jako Lucia). Rockstar nic nového neoznámil."
+   },
+   "kind": "other",
+   "youtubeId": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/news/the-game-awards-2026-winners-nominees-full-list/",
+    "https://www.nintendolife.com/news/2026/12/the-game-awards-goty-for-2026-is-grand-theft-auto-6",
+    "https://www.gosugamers.net/entertainment/news/79600-the-game-awards-2026-full-list-of-winners-sees-grand-theft-auto-vi-bag"
+   ]
+  },
+  {
+   "id": "original-score",
+   "date": "2026-12-11",
+   "title": {
+    "en": "Justice's Original Score is out",
+    "cs": "Vychází Original Score od Justice"
+   },
+   "desc": {
+    "en": "Grand Theft Auto VI: Original Score by Justice was released with 51 tracks on streaming services; 30 of them are also on 2CD and triple vinyl.",
+    "cs": "Vyšel Grand Theft Auto VI: Original Score od dua Justice: 51 skladeb na streamovacích službách, z toho 30 i na 2CD a trojitém vinylu."
+   },
+   "kind": "music",
+   "youtubeId": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.rockstargames.com/newswire/article/178oa87k22o9k5/grand-theft-auto-vi-original-score-by-justice-out-now",
+    "https://savepointmag.com/2026/12/11/gta-6-original-score-justice-out-now-the-weeknd-djo-tame-impala/",
+    "https://gtasix.org/en/news/gta6-original-score-out-51-tracks/"
    ]
   }
  ]

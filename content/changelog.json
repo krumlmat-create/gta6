@@ -1,8 +1,88 @@
 [
   {
+    "date": "2026-12-15",
+    "en": "New on the missions page: a 3D story road. Every mission sits on a neon highway in order, the road opens at the first mission you haven't ticked off, chapter buttons jump ahead, and missions from chapters you haven't reached stay blurred. Walkthroughs of Chapter 4 and 5 missions no longer give the plot away in their intro, search results or link previews – the story recap now sits behind the spoiler shield.",
+    "cs": "Nově na stránce misí: 3D cesta příběhem. Všechny mise stojí po sobě na neonové dálnici, cesta se otevře u první mise, kterou ještě nemáš odškrtnutou, tlačítka kapitol skočí dopředu a mise z kapitol, kam jsi ještě nedošel, zůstávají rozmazané. Návody na mise 4. a 5. kapitoly už neprozrazují děj v úvodu, ve výsledcích hledání ani v náhledu odkazu – shrnutí děje je nově za spoilerovým štítem."
+  },
+  {
+    "date": "2026-12-15",
+    "en": "Every vehicle and weapon page now has a 3D chart against its class: its own stats next to the class average and the best in class, plus its rank for each stat with a link to the class leader. Turn the chart with the mouse or by tilting your phone.",
+    "cs": "Každé vozidlo a zbraň má nově 3D graf ve srovnání se svou třídou: vlastní statistiky vedle průměru třídy a nejlepšího ve třídě, k tomu pořadí v každé statistice s odkazem na lídra třídy. Graf otočíš myší nebo náklonem telefonu."
+  },
+  {
+    "date": "2026-12-15",
+    "en": "New: the Evergreen Cabin secret at Lake Tallaloko – both emails behind code 7304, the quiet way past the resort guards, and the Tallaloko Knife with over $60,000 in jewelry. The cabin and both clue spots are now on the map.",
+    "cs": "Nově: tajemství Evergreen Cabin u Lake Tallaloko – oba e-maily, ze kterých vychází kód 7304, nenápadná cesta kolem stráží resortu a nůž Tallaloko Knife se šperky za víc než 60 000 $. Chata i obě místa se stopami jsou teď na mapě."
+  },
+  {
+    "date": "2026-12-15",
+    "en": "New walkthrough for Lucia's missable mission This Is a Free Call From… (picking up Shayna), with both choices and the best payout. Bret's hunting guide now covers all nine unique Snapmatic animals with locations, weapons and rewards, and Yago's missions now say what the Elegy and the marked bills are worth.",
+    "cs": "Nový návod na Luciinu promeškatelnou misi This Is a Free Call From… (vyzvednutí Shayny) s oběma volbami a nejvyšší odměnou. Návod k Bretovým honům teď pokrývá všech devět unikátních zvířat ze Snapmaticu s místy, zbraněmi a odměnami a u Yagových misí přibylo, kolik vynese Elegy a označené bankovky."
+  },
+  {
+    "date": "2026-12-14",
+    "en": "The interactive map has a new 3D view: tilt and rotate Leonida, fly between counties, and see towers showing how many locations each area holds. Click a tower to open that area, or a pin to jump to the place on the 2D map.",
+    "cs": "Interaktivní mapa má nový 3D pohled: Leonidu nakloníš a otočíš, přeletíš mezi okresy a věže ukážou, kolik míst která oblast má. Klik na věž otevře oblast, klik na značku přenese místo na 2D mapu."
+  },
+  {
+    "date": "2026-12-14",
+    "en": "Missions list: filter by playable character (Jason only, Lucia only, both) and by missable missions. Mission walkthroughs now show who you play and whether the mission can be missed.",
+    "cs": "Seznam misí: filtr podle hratelné postavy (jen Jason, jen Lucia, oba) a podle promeškatelných misí. Návody na mise nově ukazují, za koho hraješ a jestli jde misi promeškat."
+  },
+  {
+    "date": "2026-12-14",
+    "en": "Standout Vehicles: our rare and unique cars guide now covers all 25 sets with car counts, how to log, register and recover them, and which rare cars to grab first.",
+    "cs": "Standout vozidla: návod ke vzácným a unikátním autům teď pokrývá všech 25 sad s počty aut, jak je zapsat, zaregistrovat a získat zpět a pro která vzácná auta jet nejdřív."
+  },
+  {
+    "date": "2026-12-14",
+    "en": "Fishing: every lure with its price, plus how to get the free Candy Cane Lure and catch the rare Candy fish in Lake Leonida – both are now on the map too.",
+    "cs": "Rybaření: všechny nástrahy s cenami a jak získat Candy Cane Lure zdarma a chytit vzácnou Candy fish v Lake Leonida – obojí je teď i na mapě."
+  },
+  {
+    "date": "2026-12-14",
+    "en": "News: CircoLoco Records' album Vice City Dreamin' arrives in March 2027 (timeline updated). Fixes: the PS5 Metascore has slipped to 98, the VC Baby walkthrough is now confirmed and the trophy guide warns Xbox players about the Chapter 2 achievement.",
+    "cs": "Novinky: album Vice City Dreamin' od CircoLoco Records vyjde v březnu 2027 (doplněno i na časovou osu). Opravy: Metascore verze pro PS5 klesl na 98, průchod misí VC Baby je nově potvrzený a návod k trofejím varuje hráče na Xboxu kvůli achievementu z 2. kapitoly."
+  },
+  {
+    "date": "2026-12-13",
+    "en": "New: Leonida in 3D on the home page – a low-poly model of the state you can rotate; hover a county and click to open it. Region pages now show where the place lies in Leonida, and guide, tool and database cards gain depth when you move the mouse or tilt your phone. Everything is our own stylised artwork with a fast 2D version.",
+    "cs": "Nové: Leonida ve 3D na titulní stránce – low-poly model státu, který si otočíte; najeďte na okres a kliknutím ho otevřete. Stránky regionů ukazují, kde místo v Leonidě leží, a karty návodů, nástrojů a databází dostaly hloubku při pohybu myší nebo náklonu telefonu. Vše je vlastní stylizovaná grafika s rychlou 2D verzí."
+  },
+  {
+    "date": "2026-12-13",
+    "en": "Compare cars & guns now draws an animated 3D bar chart you can turn, shows the fastest fully rated cars as an example when nothing is selected, and gives you a link to share your comparison. The timeline opens with a 3D road through time – drag or use the slider to travel from the first reveal to the latest patch.",
+    "cs": "Porovnání aut a zbraní teď kreslí animovaný 3D graf, který jde natočit, bez vlastního výběru ukáže jako ukázku nejrychlejší auta s úplnými statistikami a nabídne odkaz ke sdílení porovnání. Časová osa začíná 3D „dálnicí času“ – tažením nebo jezdcem projedete od prvního odhalení po poslední patch."
+  },
+  {
+    "date": "2026-12-13",
+    "en": "New: GTA 6 update 1.003.001 (December 8) – what its 13 fixes change. Updated the patch overview, known bugs, saving tips and the Fully Catered, Power Play and The Cartel Heist walkthroughs.",
+    "cs": "Nové: aktualizace GTA 6 1.003.001 (8. prosince) – co mění jejích 13 oprav. Upraven přehled patchů, známé chyby, tipy k ukládání a návody k misím Fully Catered, Power Play a The Cartel Heist."
+  },
+  {
+    "date": "2026-12-13",
+    "en": "News: GTA 6 won Game of the Year and seven more awards at The Game Awards 2026, and Justice's Original Score is out with 51 tracks. Timeline updated.",
+    "cs": "Novinky: GTA 6 získalo na The Game Awards 2026 cenu pro hru roku a dalších sedm cen a vyšel Original Score od Justice s 51 skladbami. Doplněna časová osa."
+  },
+  {
+    "date": "2026-12-13",
+    "en": "New guide: how to get the DSLR camera. Easter eggs: the exact radio mast with the egg nest and the Liberty City ship Platypus IV, both now also on the map.",
+    "cs": "Nový návod: jak získat zrcadlovku (DSLR). Easter eggy: přesný stožár s hnízdem vajec a loď Platypus IV z Liberty City, obojí teď i na mapě."
+  },
+  {
     "date": "2026-12-12",
     "en": "The whole site is now also in Polish at /pl/: all guides, databases, the interactive map, cheats and tools. Tables that point to another guide now link straight to it, and a few mixed-up English and Czech lines in two activity guides were fixed.",
     "cs": "Celý web je teď i polsky na /pl/: všechny návody, databáze, interaktivní mapa, cheaty i nástroje. Tabulky, které odkazují na jiný návod, na něj teď vedou přímo, a ve dvou návodech k aktivitám jsme opravili prohozené anglické a české řádky."
+  },
+  {
+    "date": "2026-12-04",
+    "en": "New: GTA 6 update 1.003.000 (November 30) – what the ~117 fixes change. Patch overview, known bugs and the Fully Catered walkthrough updated.",
+    "cs": "Nové: aktualizace GTA 6 1.003.000 (30. listopadu) – co mění zhruba 117 oprav. Upraven přehled patchů, známé chyby a návod k misi Fully Catered."
+  },
+  {
+    "date": "2026-12-04",
+    "en": "GTA 6 on PC: added what Take-Two's December 1 takedown notices hint at (still no official announcement).",
+    "cs": "GTA VI na PC: doplněno, co naznačují žádosti Take-Two o stažení z 1. prosince (oficiální oznámení stále není)."
   },
   {
     "date": "2026-11-29",
