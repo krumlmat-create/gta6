@@ -74,3 +74,11 @@ Podrobný rozbor GTABase (mapa, cheaty, 100 %, databáze) a matice pokrytí je v
   - **Lépe:** jeden přehledný rozcestník se sekcí „co potřebuješ vědět“ a jasnými upozorněními na body bez návratu (konec kapitoly 1, Sunset v kapitole 4).
   - **Hůř:** sběratelské předměty skoro chybí (3 položky), žádná mapa ani nástroje, komentáře za Patreonem, cenové tabulky hardwaru v návodu, jen angličtina.
 - **Závěr:** v interaktivitě, jazycích a vizuálu jsme napřed; nově máme 3D Leonidu, 3D porovnání a lokátor regionů, které žádný z nich nemá. V počtu stránek vedlejších úkolů (Strangers & Freaks) a sběratelských předmětů jsme za PowerPyx – přidáno do backlogu.
+
+## Aktualizace 14. 12. 2026: Dexerto a GTABase (Strangers & Freaks)
+- **Dexerto** (https://www.dexerto.com/wikis/gta-6/strangers-and-freaks-locations/, aktualizováno 4. 12. 2026)
+  - **Lépe než my:** samostatná stránka vedlejších úkolů s tvrzením o úplném pokrytí („28 nalezených“), u některých misí štítek „jen Jason“, odkazy na vlastní interaktivní mapu.
+  - **Hůř než my:** v HTML je jen 5 z 28 řádků (zbytek za tlačítkem „Load More“), sloupec s názvy misí je chybně nadepsaný „Location“, u většiny chybí zadavatel, region i postava, žádné filtry, hledání ani odškrtávání, jen angličtina, překlepy v navigaci.
+  - **Rozpor ve zdrojích:** Dexerto uvádí 28 misí, PowerPyx kolem 69. Položka 8 v backlogu proto dál čeká na shodu dvou zdrojů; nic nepublikujeme.
+- **GTABase** (https://www.gtabase.com/side-missions/gta-6/strangers/): stránka Strangers & Freaks podle výsledků hledání existuje (i v němčině), ale z našeho prostředí se nenačetla. Zkusit příště přes jinou adresu (https://www.gtabase.com/gta-6/strangers-missions/).
+- **3D:** ani jeden web nemá 3D pohled na mapu. Od dneška ho máme na interaktivní mapě (náklon, otáčení, přelety mezi okresy, „věže“ s počtem míst v oblasti) – **jen my**.

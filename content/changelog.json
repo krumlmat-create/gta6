@@ -1,6 +1,16 @@
 [
   {
     "date": "2026-12-14",
+    "en": "The interactive map has a new 3D view: tilt and rotate Leonida, fly between counties, and see towers showing how many locations each area holds. Click a tower to open that area, or a pin to jump to the place on the 2D map.",
+    "cs": "Interaktivní mapa má nový 3D pohled: Leonidu nakloníš a otočíš, přeletíš mezi okresy a věže ukážou, kolik míst která oblast má. Klik na věž otevře oblast, klik na značku přenese místo na 2D mapu."
+  },
+  {
+    "date": "2026-12-14",
+    "en": "Missions list: filter by playable character (Jason only, Lucia only, both) and by missable missions. Mission walkthroughs now show who you play and whether the mission can be missed.",
+    "cs": "Seznam misí: filtr podle hratelné postavy (jen Jason, jen Lucia, oba) a podle promeškatelných misí. Návody na mise nově ukazují, za koho hraješ a jestli jde misi promeškat."
+  },
+  {
+    "date": "2026-12-14",
     "en": "Standout Vehicles: our rare and unique cars guide now covers all 25 sets with car counts, how to log, register and recover them, and which rare cars to grab first.",
     "cs": "Standout vozidla: návod ke vzácným a unikátním autům teď pokrývá všech 25 sad s počty aut, jak je zapsat, zaregistrovat a získat zpět a pro která vzácná auta jet nejdřív."
   },

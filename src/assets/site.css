@@ -1138,3 +1138,40 @@ html.imap-lock,html.imap-lock body{overflow:hidden}
   @keyframes depthIn{from{opacity:.35;transform:perspective(1200px) rotateX(22deg) translateY(40px) scale(.94)}to{opacity:1;transform:none}}
  }
 }
+
+/* ---------- 3D pohled na mapě (map3d.js): překryje 2D mapu, ta zůstává pod ním ---------- */
+.imap__ctl .imap__3d{font:900 14px/1 var(--display);font-stretch:70%;letter-spacing:.02em;background:var(--grad-v,linear-gradient(135deg,#FF3E9A,#8B5CF6));color:#fff;border-color:transparent}
+.imap__ctl .imap__3d.is-loading{opacity:.6;cursor:progress}
+.imap.is-3d .imap__ctl{display:none}
+.m3d{position:absolute;inset:0;z-index:700;background:radial-gradient(120% 90% at 50% 0%,#3a1d6e 0%,#1a0f3a 55%,#0d0820 100%);overflow:hidden;contain:strict}
+.m3d__gl{position:absolute;inset:0;touch-action:none;outline:none}
+.m3d__gl canvas{display:block;width:100%!important;height:100%!important}
+.m3d__gl:focus-visible{box-shadow:inset 0 0 0 3px var(--gulf)}
+.m3d.is-loading::after{content:"";position:absolute;left:50%;top:50%;width:46px;height:46px;margin:-23px;border-radius:50%;border:3px solid rgba(255,255,255,.15);border-top-color:var(--flamingo);animation:m3dspin .9s linear infinite}
+@keyframes m3dspin{to{transform:rotate(360deg)}}
+.m3d__lbls{position:absolute;inset:0;pointer-events:none}
+.m3d__lbls span{position:absolute;left:0;top:0;font:900 clamp(13px,1.6vw,19px)/1 var(--display);font-stretch:65%;text-transform:uppercase;letter-spacing:.06em;color:#FFF4EC;text-shadow:0 2px 0 #140b2e,0 0 14px rgba(255,62,154,.75);white-space:nowrap;transition:opacity .25s;opacity:0}
+.m3d__tip{position:absolute;left:0;top:0;z-index:3;padding:7px 11px;border-radius:10px;background:rgba(20,11,46,.92);border:1px solid var(--flamingo);color:#FFF4EC;font:600 12px/1.35 var(--ui);pointer-events:none;opacity:0;transition:opacity .12s;max-width:240px}
+.m3d__tip b{display:block;font-size:13px}
+.m3d__tip span{color:#cfc3ea}
+.m3d__tip.is-on{opacity:1}
+.m3d__fly{position:absolute;left:12px;right:70px;top:12px;display:flex;gap:6px;flex-wrap:wrap;z-index:2}
+.m3d__fly button,.m3d__ctl button{border:1px solid rgba(255,255,255,.22);background:rgba(20,11,46,.78);color:#FFF4EC;border-radius:999px;padding:8px 12px;font:700 13px/1 var(--ui);cursor:pointer;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.m3d__fly button:hover,.m3d__ctl button:hover{border-color:var(--flamingo)}
+.m3d__fly button:focus-visible,.m3d__ctl button:focus-visible{outline:3px solid var(--gulf);outline-offset:2px}
+.m3d__ctl{position:absolute;right:12px;top:12px;display:flex;flex-direction:column;gap:6px;z-index:2;align-items:flex-end}
+.m3d__ctl button{width:40px;height:40px;padding:0;border-radius:12px;font-size:18px}
+.m3d__ctl [data-mode],.m3d__ctl .m3d__x{width:auto;min-width:40px;padding:0 12px;font-size:13px}
+.m3d__ctl [data-mode][aria-pressed=true]{border-color:var(--gulf);color:var(--gulf)}
+.m3d__ctl .m3d__x{background:var(--flamingo);border-color:var(--flamingo);color:#fff}
+.m3d__hint{position:absolute;left:12px;right:12px;bottom:10px;margin:0;font:500 12px/1.4 var(--ui);color:#cfc3ea;text-shadow:0 1px 2px #000;pointer-events:none;max-width:62ch}
+@media (max-width:640px){.m3d__fly{right:62px;gap:4px}.m3d__fly button{padding:7px 9px;font-size:12px}.m3d__hint{display:none}.m3d__ctl button{width:36px;height:36px}}
+@media (prefers-reduced-motion:reduce){.m3d.is-loading::after{animation:none}}
+
+/* hratelná postava mise (seznam misí, návody misí) */
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.badge.who{border:1px solid;background:transparent}
+.who--jason{color:#5B8CFF;border-color:rgba(91,140,255,.45)}
+.who--lucia{color:var(--flamingo);border-color:rgba(255,62,154,.45)}
+.who--both{color:var(--gulf);border-color:rgba(46,230,214,.45)}
+:root[data-theme=light] .who--jason{color:#2346B8}:root[data-theme=light] .who--lucia{color:#B0145F}:root[data-theme=light] .who--both{color:#0B7F75}
