@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "articles": [
   {
    "id": "mission-ocean-beach",
@@ -470,6 +470,166 @@
     }
    ],
    "updated": "2026-11-28"
+  },
+  {
+   "id": "mission-this-is-a-free-call-from",
+   "missionId": "this-is-a-free-call-from",
+   "chapter": "pribeh",
+   "kind": "walkthrough",
+   "title": {
+    "en": "This Is a Free Call From… – GTA 6 mission walkthrough",
+    "cs": "This Is a Free Call From… – návod na misi v GTA 6"
+   },
+   "summary": {
+    "en": "Missable Lucia side mission in Chapter 4: pick Shayna up from prison, back her up at Raph's house in Southside and leave with up to about $6,500.",
+    "cs": "Promeškatelná vedlejší mise za Lucii ve 4. kapitole: vyzvedni Shaynu z vězení, stůj při ní v Raphově domě v Southside a odejdi až se zhruba 6 500 $."
+   },
+   "tags": [
+    "gta6",
+    "walkthrough",
+    "chapter-4",
+    "shayna",
+    "lucia",
+    "missable"
+   ],
+   "spoiler": true,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Giver: Shayna. Protagonist: Lucia. Unlock: after the story mission Lawyer Up, drive through or near Hamlet as Lucia and Shayna texts you asking for a ride from the prison. Missable: the offer runs out after a while in Chapter 4 and cannot be replayed, but you do not need it for the story or for 100%.",
+      "cs": "Zadavatel: Shayna. Postava: Lucia. Odemčení: po příběhové misi Lawyer Up projeď jako Lucia Hamletem nebo kolem něj a Shayna ti napíše, jestli ji nevyzvedneš z vězení. Promeškatelná: nabídka po čase ve 4. kapitole vyprší a zopakovat ji nejde, pro příběh ani pro 100 % ji ale nepotřebuješ."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Walkthrough",
+      "cs": "Postup"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Save manually as soon as Lawyer Up ends, so you can replay the choices.",
+       "cs": "Hned po Lawyer Up si ručně ulož hru, ať můžeš volby zkusit znovu."
+      },
+      {
+       "en": "Drive to the prison north of Hamlet and wait at the visitors' gate until Shayna gets in.",
+       "cs": "Dojeď k věznici severně od Hamletu a počkej u brány pro návštěvy, než Shayna nastoupí."
+      },
+      {
+       "en": "Take her to her boyfriend Raph's house in Southside, park outside and follow her in.",
+       "cs": "Odvez ji k domu jejího přítele Rapha v Southside, zaparkuj před ním a jdi za ní dovnitř."
+      },
+      {
+       "en": "While she argues with Raph, loot the house: cash and jewelry on the kitchen table and in the bedroom on the right add up to about $1,500.",
+       "cs": "Zatímco se s Raphem hádá, vybílej dům: hotovost a šperky na kuchyňském stole a v ložnici vpravo dají dohromady zhruba 1 500 $."
+      },
+      {
+       "en": "When Shayna pulls a gun, Talk her down keeps the scene going; Tell her to shoot ends it, because she kills Raph on the spot.",
+       "cs": "Když Shayna vytáhne zbraň, volbou Talk her down scéna pokračuje; Tell her to shoot ji ukončí, protože Rapha na místě zastřelí."
+      },
+      {
+       "en": "Three gang members then walk in. Talk them down and they leave; shoot all three and you split the stash with Shayna.",
+       "cs": "Pak dovnitř vejdou tři členové gangu. Když je ukecáš, odejdou; když všechny tři zastřelíš, rozdělíš se se Shaynou o zásobu."
+      },
+      {
+       "en": "Leave Southside before the police arrive and sell the drugs to a fence.",
+       "cs": "Zmiz ze Southside dřív, než dorazí policie, a drogy prodej překupníkovi."
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Choice with the gang",
+       "cs": "Volba u gangu"
+      },
+      {
+       "en": "What happens",
+       "cs": "Co se stane"
+      },
+      {
+       "en": "Your take",
+       "cs": "Tvůj zisk"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Talk them down",
+        "cs": "Talk them down (ukecat)"
+       },
+       {
+        "en": "They leave, and drugs worth about $1,200 stay with you",
+        "cs": "Odejdou a drogy zhruba za 1 200 $ zůstanou tobě"
+       },
+       {
+        "en": "About $2,700 with the house loot",
+        "cs": "Zhruba 2 700 $ i s lupem z domu"
+       }
+      ],
+      [
+       {
+        "en": "Shoot all three",
+        "cs": "Zastřelit všechny tři"
+       },
+       {
+        "en": "You split the stash; Lucia's half is worth about $5,000 to a fence",
+        "cs": "Zásobu si rozdělíte; Luciina polovina má u překupníka cenu zhruba 5 000 $"
+       },
+       {
+        "en": "About $6,500 with the house loot",
+        "cs": "Zhruba 6 500 $ i s lupem z domu"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "For the best result, loot the whole house first and then shoot the gang members. Drugs only turn into cash at a fence, and Tyrone in La Perle pays best for narcotics.",
+      "cs": "Nejvíc vyděláš, když nejdřív vybílíš celý dům a teprve pak gang postřílíš. Drogy se mění na peníze až u překupníka a za narkotika nejlépe platí Tyrone v La Perle."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Sources differ on details: MetaForge says the gang scene turns into a shootout whichever option you pick, and VGC says the gang shoots Raph even if you talked Shayna down. The $5,000 share and the roughly $6,500 total appear in all four guides we checked.",
+      "cs": "Zdroje se v detailech liší: podle MetaForge skončí scéna s gangem přestřelkou, ať zvolíš cokoli, a podle VGC gang Rapha zastřelí, i když Shaynu uklidníš. Podíl 5 000 $ a celkem zhruba 6 500 $ uvádějí všechny čtyři návody, které jsme prošli."
+     }
+    }
+   ],
+   "related": [
+    "mission-lawyer-up",
+    "strangers-and-freaks-trophy-which-8-strands-count",
+    "how-fence-stolen-loot-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer - Pick Up Shayna walkthrough: choices and max reward",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-pick-up-shayna-walkthrough-this-is-a-free-call-from-choices-and-max-reward/"
+    },
+    {
+     "title": "VGC - This Is a Free Call From… walkthrough",
+     "url": "https://www.videogameschronicle.com/guide/gta-6-this-is-a-free-call-from-walkthrough-how-to-pick-up-shayna/"
+    },
+    {
+     "title": "Paradrew - This is a Free Call From… (Pick up Shayna)",
+     "url": "https://paradrew.com/en/gta-6/walkthrough/this-is-a-free-call-from/"
+    },
+    {
+     "title": "MetaForge - Pick Up Shayna walkthrough",
+     "url": "https://metaforge.app/gta-6/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough"
+    }
+   ],
+   "updated": "2026-12-15"
   },
   {
    "id": "mission-party-hard",

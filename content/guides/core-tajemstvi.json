@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "articles": [
   {
    "id": "gta-6-collectibles-and-100-completion-exactly",
@@ -2618,6 +2618,272 @@
     }
    ],
    "updated": "2026-12-13"
+  },
+  {
+   "id": "gta-6-evergreen-cabin-code-7304-tallaloko-knife",
+   "slug": {
+    "en": "gta-6-evergreen-cabin-code-7304-tallaloko-knife",
+    "cs": "evergreen-cabin-kod-7304-a-nuz-tallaloko-knife"
+   },
+   "chapter": "tajemstvi",
+   "kind": "howto",
+   "title": {
+    "en": "Evergreen Cabin in GTA 6: code 7304, the Tallaloko Knife and $60,000+ in jewelry",
+    "cs": "Evergreen Cabin v GTA 6: kód 7304, nůž Tallaloko Knife a šperky za víc než 60 000 $"
+   },
+   "summary": {
+    "en": "How to open the locked ritual room at Lake Tallaloko: the two emails you have to photograph, how code 7304 is built, the quiet way past the resort guards and what you take home.",
+    "cs": "Jak otevřít zamčenou rituální místnost u Lake Tallaloko: dva e-maily, které musíš vyfotit, jak vzniká kód 7304, nenápadná cesta kolem stráží resortu a co si odneseš."
+   },
+   "tags": [
+    "evergreen-cabin",
+    "tallaloko-knife",
+    "lake-tallaloko",
+    "secret",
+    "code",
+    "jewelry",
+    "unique-weapon"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "The Evergreen Cabin is a large wooden lodge with a stone chimney inside the gated Tallaloko Lakeside Resort, on the western shore of Lake Tallaloko in East Lummox County, close to the Tallaloko Amphitheater. Upstairs is a door with a keypad, and behind it a candle-lit ritual room with a unique knife and a box of jewelry. The code is 7304, but the door only opens once you have photographed two emails, so do the clue trail first.",
+      "cs": "Evergreen Cabin je velká dřevěná chata s kamenným komínem v uzavřeném resortu Tallaloko Lakeside Resort na západním břehu Lake Tallaloko (East Lummox County), kousek od Tallaloko Amphitheater. V patře jsou dveře s klávesnicí a za nimi rituální místnost plná svíček s unikátním nožem a schránkou se šperky. Kód je 7304, jenže dveře se otevřou až poté, co vyfotíš dva e-maily. Nejdřív proto projdi obě stopy."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What you need",
+      "cs": "Co budeš potřebovat"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Chapter 2 finished. The clue trail does not work before that.",
+       "cs": "Dokončenou 2. kapitolu. Dřív stopy nefungují."
+      },
+      {
+       "en": "Scuba gear for the underwater clue: use the Scuba Gear prompt on the stern of Kenton's boat at Island Dreams Boat Charters in Key Lento. The boat is also the easiest way out to the dive spot.",
+       "cs": "Potápěčskou výstroj na podvodní stopu: na zádi Kentonovy lodi u Island Dreams Boat Charters v Key Lento použij výzvu Scuba Gear. Lodí se také nejsnáz dostaneš na místo ponoru."
+      },
+      {
+       "en": "Photos taken with the in-game phone (the Take Photo prompt at each computer). Just reading an email, or a console screenshot, does not count.",
+       "cs": "Fotky z herního telefonu (výzva Take Photo u každého počítače). Samotné přečtení e-mailu ani snímek obrazovky z konzole se nepočítá."
+      },
+      {
+       "en": "A night-time visit for the break-in: resort security calls the police if it spots you.",
+       "cs": "Na vloupání noc: ochranka resortu volá policii, jakmile tě zahlédne."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Clue 1: Zanda Burg's email under the sea",
+      "cs": "Stopa 1: e-mail od Zanda Burg pod hladinou"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Sail to the yellow buoy west of Mile Zero Air Station (Mariana County).",
+       "cs": "Dopluj ke žluté bóji západně od Mile Zero Air Station (Mariana County)."
+      },
+      {
+       "en": "Dive straight down to the sunken BURG research station and swim in through the opening underneath.",
+       "cs": "Ponoř se rovnou dolů k potopené výzkumné stanici BURG a vplav dovnitř otvorem zespodu."
+      },
+      {
+       "en": "Use the computer next to the BURG sign, open the emails and photograph the message from Zanda Burg. If you swim off without the photo, you have to come back.",
+       "cs": "U počítače vedle nápisu BURG otevři e-maily a vyfoť zprávu od Zanda Burg. Když odplaveš bez fotky, musíš se vrátit."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Clue 2: Marcus Fielding's email in Watson Bay",
+      "cs": "Stopa 2: e-mail od Marcuse Fieldinga ve Watson Bay"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Drive to Poppers Convenience in southern Watson Bay.",
+       "cs": "Dojeď do Poppers Convenience na jihu Watson Bay."
+      },
+      {
+       "en": "Go through the Employees Only door into the back office.",
+       "cs": "Projdi dveřmi Employees Only do kanceláře vzadu."
+      },
+      {
+       "en": "Open the emails on the desk computer and photograph Marcus Fielding's message with the table of symbols.",
+       "cs": "Na počítači na stole otevři e-maily a vyfoť zprávu od Marcuse Fieldinga s tabulkou symbolů."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Together the two emails point to four monuments, and each one stands for a digit: Blanco Memorial is 7, the Big Entrance sculpture on Dalton Island is 3, the bell at the Tallaloko Amphitheater is 0 and the Monument of Leonidan Supremacy in Manifest Canyon is 4. You do not have to visit them: the code is 7304.",
+      "cs": "Oba e-maily dohromady ukazují na čtyři monumenty a každý z nich znamená jednu číslici: Blanco Memorial je 7, socha Big Entrance na Dalton Island 3, zvon v Tallaloko Amphitheater 0 a Monument of Leonidan Supremacy v Manifest Canyon 4. Objíždět je nemusíš, kód je 7304."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Getting into the cabin",
+      "cs": "Jak se dostat do chaty"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Come at night, when fewer guards patrol the resort, and skip the main gate.",
+       "cs": "Přijeď v noci, kdy resort hlídá méně strážných, a hlavní bránu vynech."
+      },
+      {
+       "en": "Park on the road south of the resort and walk right along the wall topped with barbed wire until it ends at the water.",
+       "cs": "Zaparkuj na silnici jižně od resortu a jdi vpravo podél zdi s ostnatým drátem, dokud neskončí u vody."
+      },
+      {
+       "en": "Swim around the end of the wall, climb the rocks up to the cabin and go in through the back balcony or the front door. If a door is locked, use the Snap Gun or force it open.",
+       "cs": "Obeplav konec zdi, vyšplhej po skalách k chatě a vejdi zadním balkonem nebo hlavními dveřmi. Když jsou dveře zamčené, použij Snap Gun nebo je vylom."
+      },
+      {
+       "en": "Go up the wooden stairs and enter 7304 on the keypad next to the locked door.",
+       "cs": "Vyjdi po dřevěných schodech nahoru a na klávesnici u zamčených dveří zadej 7304."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What's inside",
+      "cs": "Co najdeš uvnitř"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Item",
+       "cs": "Předmět"
+      },
+      {
+       "en": "Where",
+       "cs": "Kde"
+      },
+      {
+       "en": "Value",
+       "cs": "Hodnota"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Tallaloko Knife",
+        "cs": "Tallaloko Knife"
+       },
+       {
+        "en": "In the middle of the candle circle in the ritual room",
+        "cs": "Uprostřed kruhu ze svíček v rituální místnosti"
+       },
+       {
+        "en": "Unique knife with a gold handle and runes on the blade; shops do not sell it",
+        "cs": "Unikátní nůž se zlatou rukojetí a runami na čepeli, v obchodech ho nekoupíš"
+       }
+      ],
+      [
+       {
+        "en": "Jewelry",
+        "cs": "Šperky"
+       },
+       {
+        "en": "Lockbox on the small table to the right",
+        "cs": "Schránka na stolku vpravo"
+       },
+       {
+        "en": "Shown as $67,200 (VGC also says over $62,000); Insider Gaming got $76,800 from Yasmani at his best payout level",
+        "cs": "Ukazuje se jako 67 200 $ (VGC píše i přes 62 000 $); Insider Gaming dostal od Yasmaniho na jeho nejvyšší úrovni výkupu 76 800 $"
+       }
+      ],
+      [
+       {
+        "en": "Vice City Club De Fútbol card",
+        "cs": "Karta Vice City Club De Fútbol"
+       },
+       {
+        "en": "Downstairs, on the shelf next to the TV",
+        "cs": "Dole na polici vedle televize"
+       },
+       {
+        "en": "One of the collectible cards",
+        "cs": "Jedna ze sběratelských karet"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Sell the jewelry to Yasmani in Little Cuba. Insider Gaming advises waiting until his payout is at its highest level; until then the loot bag is safe in a garage.",
+      "cs": "Šperky prodej Yasmanimu v Little Cuba. Insider Gaming radí počkat, až bude mít nejvyšší úroveň výkupu; do té doby je taška s lupem v garáži v bezpečí."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Guides disagree on small details. Gfinity mentions only the underwater email and an alarm to switch off inside the door, while VGC, KeenGamer and Pro-Gamer say both photos are required. With both emails photographed you are covered either way.",
+      "cs": "Návody se v drobnostech rozcházejí. Gfinity zmiňuje jen podvodní e-mail a alarm, který je třeba hned za dveřmi vypnout, kdežto VGC, KeenGamer a Pro-Gamer tvrdí, že jsou potřeba obě fotky. S vyfocenými oběma e-maily máš jistotu v každém případě."
+     }
+    }
+   ],
+   "related": [
+    "kenton-diving-treasure-shipwrecks-gta-6",
+    "how-fence-stolen-loot-gta-6",
+    "gta-6-collectible-cards-all-18-sets",
+    "rare-vehicles-and-unique-weapons-in-gta-6",
+    "more-gta-6-easter-eggs-dexter-s-apartment"
+   ],
+   "sources": [
+    {
+     "title": "VGC - How to open the Evergreen Cabin and get the Tallaloko Knife",
+     "url": "https://www.videogameschronicle.com/guide/how-to-open-the-evergreen-cabin-and-get-the-tallaloko-knife-in-gta-6/"
+    },
+    {
+     "title": "KeenGamer - How to get the Tallaloko Knife",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-how-to-get-the-tallaloko-knife/"
+    },
+    {
+     "title": "Insider Gaming - Lake Tallaloko house: all key valuables",
+     "url": "https://insider-gaming.com/gta-6-lake-tallaloko-house-all-key-valuables/"
+    },
+    {
+     "title": "Gfinity - How to open the Evergreen Cabin and get the Tallaloko Knife",
+     "url": "https://www.gfinityesports.com/article/gta-6-how-to-open-the-evergreen-cabin-get-the-tallaloko-knife"
+    },
+    {
+     "title": "Beebom - Secret GTA 6 cabin with a legendary knife",
+     "url": "https://beebom.com/gta-6-secret-cabin-location-70k-loot-tallaloko-knife/"
+    },
+    {
+     "title": "Pro-Gamer - Evergreen Cabin guide: keypad code 7304",
+     "url": "https://pro-gamer.gg/gta-6-evergreen-cabin-guide-keypad-code-7304-tallaloko-knife/"
+    }
+   ],
+   "updated": "2026-12-15"
   }
  ]
 }
