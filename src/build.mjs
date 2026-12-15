@@ -211,6 +211,7 @@ ${noindex ? '<meta name="robots" content="noindex">' : '<meta name="robots" cont
 ${head}<link rel="stylesheet" href="${asset('/assets/site.css')}?v=${site.updated}">
 <script>document.documentElement.classList.add('js');try{var th=localStorage.getItem('theme');if(th)document.documentElement.dataset.theme=JSON.parse(th)}catch(e){}</script>
 ${ld ? (Array.isArray(ld) ? ld : [ld]).map((x) => `<script type="application/ld+json">${JSON.stringify(x).replace(/</g, '\\u003c')}</script>`).join('') : ''}
+${VERCEL && !PREVIEW ? '<script defer src="/_vercel/insights/script.js"></script>' : ''}
 </head><body class="${bodyClass}">
 <a class="skip" href="#main">${t.skip}</a>
 ${progress ? '<div class="progress" aria-hidden="true"></div>' : ''}
