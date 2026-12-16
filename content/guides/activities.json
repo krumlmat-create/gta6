@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "articles": [
   {
    "id": "pilot-pete-missions-gta-6",
@@ -9500,6 +9500,242 @@
      "url": "https://egw.news/gaming/news/38578/strip-clubs-in-gta-6-how-many-where-to-find-and-wh-S-0259B9d"
     }
    ]
+  },
+  {
+   "id": "gta-6-sahara-driver-encounter-three-packages",
+   "slug": {
+    "en": "gta-6-sahara-driver-encounter-three-packages",
+    "cs": "sahara-driver-v-gta-6-tri-balicky"
+   },
+   "chapter": "aktivity",
+   "kind": "howto",
+   "title": {
+    "en": "Sahara Driver in GTA 6: how to deliver all three packages",
+    "cs": "Sahara Driver v GTA 6: jak doručit všechny tři balíčky"
+   },
+   "summary": {
+    "en": "A random roadside encounter from Chapter 3: help a stranded Sahara courier with three parcels – a porch thief, a farmer with a firecracker and a mansion owner with tigers – for cash, a permanent Focus boost and a free cap.",
+    "cs": "Náhodné setkání u silnice od 3. kapitoly: pomoz kurýrce Sahary se třemi zásilkami – zloděj na zápraží, farmář s petardou a majitel vily s tygry – a dostaneš peníze, trvale vyšší Focus a čepici zdarma."
+   },
+   "tags": [
+    "sahara",
+    "random-encounter",
+    "delivery",
+    "focus",
+    "chapter-3",
+    "vice-city"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Sahara is Leonida's big online delivery company, and one of its drivers is having a terrible day. Every now and then you'll find her standing next to her crashed Sahara van, panicking that her AI chatbot manager is about to fire her. Offer to help and she hands you three parcels for three addresses. It's a random encounter rather than a set mission, and it isn't part of the story.",
+      "cs": "Sahara je velká zásilková firma v Leonidě a jedna z jejích řidiček má hodně špatný den. Čas od času ji potkáš u havarované dodávky Sahary, jak panikaří, že ji AI chatbot, který jí dělá šéfa, vyhodí. Nabídni pomoc a dostaneš tři balíčky na tři adresy. Jde o náhodné setkání, ne o pevně danou misi, a s příběhem nesouvisí."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where to find the driver",
+      "cs": "Kde řidičku najít"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "She turns up from Chapter 3 onwards, and both Jason and Lucia can meet her.",
+       "cs": "Objevuje se od 3. kapitoly a potkat ji může Jason i Lucia."
+      },
+      {
+       "en": "Most players come across her on the highway through Vice City, near Yasmani's shop in Little Cuba. VGC found her at night as Lucia, driving south on the main highway between Little Cuba and Downtown. Some players met her around Hamlet instead.",
+       "cs": "Většina hráčů na ni narazí na dálnici přes Vice City poblíž Yasmaniho obchodu v Little Cuba. VGC ji našel v noci za Lucii při jízdě na jih po hlavní dálnici mezi Little Cuba a Downtownem. Někteří hráči ji ale potkali v okolí Hamletu."
+      },
+      {
+       "en": "Drive alone. The most reliable method VGC found was having just one protagonist in the car, with no partner riding along.",
+       "cs": "Jezdi sám. Podle VGC funguje nejspolehlivěji, když v autě sedí jen jedna postava a parťák nejede s tebou."
+      },
+      {
+       "en": "If she doesn't appear, finish a mission or let some time pass, then drive the highways again.",
+       "cs": "Když se neukáže, dokonči nějakou misi nebo nech uběhnout čas a projeď dálnice znovu."
+      },
+      {
+       "en": "Come in a car with a trunk – the parcels go in the back, and a motorbike can't carry them.",
+       "cs": "Přijeď autem s kufrem – balíčky jdou dozadu a na motorce je neodvezeš."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "The three deliveries",
+      "cs": "Tři doručení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "You can do them in any order. At each address, set the parcel down at the door and take a photo of it – the delivery only counts once the game registers the photo.",
+      "cs": "Pořadí je na tobě. Na každé adrese polož balíček ke dveřím a vyfoť ho – doručení se počítá, až když hra fotku zaregistruje."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Address",
+       "cs": "Adresa"
+      },
+      {
+       "en": "What happens",
+       "cs": "Co se stane"
+      },
+      {
+       "en": "What to do",
+       "cs": "Co udělat"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Southside Duplex (the yellow house)",
+        "cs": "Southside Duplex (žlutý dům)"
+       },
+       {
+        "en": "As soon as you put the box down, a thief grabs it and runs off.",
+        "cs": "Jakmile krabici položíš, popadne ji zloděj a uteče."
+       },
+       {
+        "en": "Chase him and tackle him – you don't need to kill him – then put the parcel back at the door and take the photo.",
+        "cs": "Doběhni ho a sraz ho k zemi – zabíjet ho nemusíš. Pak vrať balíček ke dveřím a vyfoť ho."
+       }
+      ],
+      [
+       {
+        "en": "Paterson Fruit Farm (the white farmhouse)",
+        "cs": "Paterson Fruit Farm (bílý farmářský dům)"
+       },
+       {
+        "en": "The farmer takes the parcel straight out of your hands and poses for the photo with a lit firecracker.",
+        "cs": "Farmář ti balíček rovnou vezme z rukou a k fotce zapózuje se zapálenou petardou."
+       },
+       {
+        "en": "Ask for the photo, take it and drive on.",
+        "cs": "Požádej o fotku, vyfoť ho a jeď dál."
+       }
+      ],
+      [
+       {
+        "en": "Mansion near Peacock Bay (behind a gate)",
+        "cs": "Vila u Peacock Bay (za bránou)"
+       },
+       {
+        "en": "The gate opens, but the owner treats you as a trespasser and tells you to leave.",
+        "cs": "Brána se otevře, majitel tě ale bere jako vetřelce a vykáže tě."
+       },
+       {
+        "en": "Put the parcel at the door, take the photo and walk straight back to your car. If you talk back or hang around, he lets his tigers loose.",
+        "cs": "Polož balíček ke dveřím, vyfoť ho a jdi rovnou zpátky k autu. Když mu budeš odmlouvat nebo se tam budeš motat, vypustí tygry."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Don't shoot the tigers. Killing them counts as a crime, the owner calls the police and you'll have a wanted level to shake off on top of the deliveries. Get in the car and drive away instead.",
+      "cs": "Na tygry nestřílej. Jejich zabití se počítá jako trestný čin, majitel zavolá policii a k doručování budeš mít navíc hledanost. Radši naskoč do auta a ujeď."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards",
+      "cs": "Odměny"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Cash from the driver via BuckMe once the third parcel is delivered. Most guides got $438; VGC and some other players received $700.",
+       "cs": "Peníze od řidičky přes BuckMe po třetím doručení. Většina návodů uvádí 438 $, VGC a někteří další hráči dostali 700 $."
+      },
+      {
+       "en": "A permanent boost to your Focus.",
+       "cs": "Trvale vyšší Focus."
+      },
+      {
+       "en": "A positive mark on your Criminal Profile.",
+       "cs": "Kladný záznam v Criminal Profile."
+      },
+      {
+       "en": "Later, after you've spent a while exploring on your own, your partner texts you that a Sahara parcel has arrived at home: the black and yellow Sahara Mirage Cap is now in both Jason's and Lucia's wardrobes, under Headwear.",
+       "cs": "Později, když se nějakou dobu potuluješ sám, ti parťák napíše, že doma čeká zásilka od Sahary: v šatníku Jasona i Lucie pak najdeš černožlutou čepici Sahara Mirage Cap v sekci Headwear."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Help her the first time you see her. Nobody has confirmed yet whether she comes back if you mock her or drive off.",
+      "cs": "Pomoz jí hned napoprvé. Zatím nikdo nepotvrdil, jestli se znovu objeví, když se jí vysměješ nebo odjedeš."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Don't mix this up with a different roadside event in which a Sahara van crashes into a car that catches fire – that one has nothing to do with the deliveries.",
+      "cs": "Nepleť si to s jinou příhodou u silnice, kdy dodávka Sahary nabourá auto, které začne hořet – ta s doručováním nesouvisí."
+     }
+    },
+    {
+     "type": "video",
+     "youtubeId": "v7W1nPZWOKE",
+     "title": "LUCIA THE DELIVERY DRIVER - SAHARA DRIVER RANDOM EVENT IN GTA VI",
+     "creator": "LukeyJK"
+    }
+   ],
+   "related": [
+    "gta-6-health-stamina-and-training-strength-cardio",
+    "vid-fitness-buffs-focus-gym-fridge-fishing",
+    "gta-6-criminal-profile-explained-from-professional-2"
+   ],
+   "sources": [
+    {
+     "title": "VGC – GTA 6: full Sahara Driver secret mission walkthrough",
+     "url": "https://www.videogameschronicle.com/guide/gta-6-sahara-driver-secret-mission-walkthrough/"
+    },
+    {
+     "title": "Gaming Ally – GTA 6: Sahara Driver mission and package locations",
+     "url": "https://gamingally.net/gta-6-sahara-driver-mission-and-package-locations/"
+    },
+    {
+     "title": "GTA6Bugs – Sahara Driver: deliver her 3 packages",
+     "url": "https://gta6bugs.com/easter-eggs/sahara-driver-package-delivery"
+    },
+    {
+     "title": "gta.guide – Sahara Packages: where to find the driver",
+     "url": "https://gta.guide/gta-6/guides/sahara-driver"
+    },
+    {
+     "title": "Leonida Players – How to complete Sahara Driver",
+     "url": "https://leonidaplayers.com/wiki/activities/sahara-driver"
+    },
+    {
+     "title": "GamingProMax – GTA 6 Sahara Driver encounter guide: all 3 deliveries",
+     "url": "https://gamingpromax.com/gta-6-sahara-driver-encounter-guide/"
+    },
+    {
+     "title": "YouTube – LukeyJK: Sahara Driver random event as Lucia",
+     "url": "https://www.youtube.com/watch?v=v7W1nPZWOKE"
+    }
+   ],
+   "updated": "2026-12-16"
   }
  ]
 }

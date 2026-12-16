@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "articles": [
   {
    "id": "gta-6-collectibles-and-100-completion-exactly",
@@ -2884,6 +2884,204 @@
     }
    ],
    "updated": "2026-12-15"
+  },
+  {
+   "id": "gta-6-atlantis-sunken-ruins-radio-message",
+   "slug": {
+    "en": "gta-6-atlantis-sunken-ruins-radio-message",
+    "cs": "atlantida-v-gta-6-potopene-ruiny-a-zprava-v-radiu"
+   },
+   "chapter": "tajemstvi",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 Atlantis: where to find the sunken ruins and what the radio message says",
+    "cs": "Atlantida v GTA 6: kde najít potopené ruiny a co říká zpráva v rádiu"
+   },
+   "summary": {
+    "en": "Stone ruins on the floor of Leonida Bay have players talking about Atlantis and about a voice hidden in a CircoLoco Records Radio song. Where to dive, what you'll find down there and which parts are still only theory.",
+    "cs": "Kamenné ruiny na dně Leonida Bay rozproudily debatu o Atlantidě a o hlasu schovaném v jedné písni na CircoLoco Records Radio. Kam se potopit, co tam dole najdeš a co je zatím jen teorie."
+   },
+   "tags": [
+    "atlantis",
+    "ruins",
+    "underwater",
+    "leonida-bay",
+    "radio",
+    "circoloco",
+    "mystery",
+    "easter-egg"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "In mid-December, players found a sunken ruin site on the seabed of Leonida Bay, the stretch of sea south of the Mariana County coast. YouTuber Strange Man got there first by following clues, and MrDalekJD and Middle East Gamer dived to the same spot soon after. Fans have nicknamed it Atlantis. The ruins really are in the game and you can swim through them, but so far nothing there unlocks a mission, a reward or a trophy.",
+      "cs": "V polovině prosince hráči objevili na dně Leonida Bay, tedy v moři jižně od pobřeží Mariana County, potopené ruiny. Jako první se k nim podle stop dostal youtuber Strange Man a krátce po něm se na stejné místo potopili MrDalekJD a redakce Middle East Gamer. Fanoušci místu přezdívají Atlantida. Ruiny ve hře opravdu jsou a dá se jimi proplavat, zatím ale nic z nich neodemyká misi, odměnu ani trofej."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "How to get there",
+      "cs": "Jak se tam dostat"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Get a boat and scuba gear. The easiest place is Kenton's shop, Island Dreams Boat Charters in Key Lento: use the Scuba Gear prompt on the stern of his boat. Kenton is away for a while after Chapter 1 – our diving guide says when he's back.",
+       "cs": "Opatři si loď a potápěčskou výstroj. Nejsnáz u Kentonova obchodu Island Dreams Boat Charters v Key Lento: na zádi jeho lodi použij výzvu Scuba Gear. Po 1. kapitole je Kenton nějakou dobu pryč – kdy se vrací, najdeš v našem návodu na potápění."
+      },
+      {
+       "en": "Sail out into Leonida Bay, south of the Mariana County coast. Middle East Gamer marks the spot in open water between Gambit Bay to the east and Mile Zero Air Station to the south-west. Nobody has published exact coordinates yet.",
+       "cs": "Vypluj do Leonida Bay jižně od pobřeží Mariana County. Middle East Gamer označuje místo na otevřeném moři mezi Gambit Bay na východě a Mile Zero Air Station na jihozápadě. Přesné souřadnice zatím nikdo nezveřejnil."
+      },
+      {
+       "en": "Stop above the spot and dive straight down (hold R1 / RB). Keep an eye on your oxygen and surface with X / A when it runs low.",
+       "cs": "Zastav nad místem a ponoř se rovnou dolů (podrž R1 / RB). Hlídej kyslík, a když začne docházet, vynoř se tlačítkem X / A."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What's down there",
+      "cs": "Co tam dole najdeš"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "A row of large stone slabs leading to a huge round stone ring on the seabed",
+       "cs": "Řadu velkých kamenných desek, které vedou k obřímu kamennému kruhu na dně"
+      },
+      {
+       "en": "Two overgrown walls with a passage between them that you can swim through",
+       "cs": "Dvě zarostlé zdi s průchodem, kterým se dá proplavat"
+      },
+      {
+       "en": "Standing pillars, a paved floor and stone steps beyond the walls",
+       "cs": "Za zdmi stojící sloupy, dlážděnou podlahu a kamenné schody"
+      },
+      {
+       "en": "An entrance that stays sealed – no one has found a way to open it yet",
+       "cs": "Vchod, který zůstává zavřený – zatím nikdo nepřišel na to, jak ho otevřít"
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "The hidden message on the radio",
+      "cs": "Skrytá zpráva v rádiu"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "The hunt started with a song. Tune in to CircoLoco Records Radio and wait for Rhythm of the Night by Michael Bibi: at about 1:48, a distorted voice speaks underneath the music. Vice & Cinema first shared the clip on X on December 7, and players have been arguing over the transcription ever since, because several words are hard to make out. Roughly, the voice describes:",
+      "cs": "Pátrání začalo písní. Nalaď CircoLoco Records Radio a počkej na Rhythm of the Night od Michaela Bibiho: zhruba v čase 1:48 pod hudbou promluví zkreslený hlas. Úryvek jako první sdílel 7. prosince na X účet Vice & Cinema a hráči se od té doby přou o přepis, protože několik slov je špatně srozumitelných. Hlas zhruba popisuje:"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Driving past the marshes and the broken signs, out to where the radio fades to nothing",
+       "cs": "Cestu za bažiny a rozbité cedule, až tam, kde rádio utichne"
+      },
+      {
+       "en": "A road that shouldn't exist and a town you aren't meant to see, hidden under palm trees by a midnight sea",
+       "cs": "Silnici, která by neměla existovat, a město, které nemáš vidět, schované pod palmami u půlnočního moře"
+      },
+      {
+       "en": "A lighthouse that burns far out at sea and then disappears",
+       "cs": "Maják, který svítí daleko na moři a pak zmizí"
+      },
+      {
+       "en": "A city under grass (some hear 'glass'), and a closing line saying that only those who trace the runes – or the ruins – get to stay",
+       "cs": "Město pod trávou (někdo slyší „pod sklem“) a závěrečný verš, podle kterého smí zůstat jen ten, kdo vystopuje runy – nebo ruiny"
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Atlantis: what's fact and what's theory",
+      "cs": "Atlantida: co je fakt a co teorie"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Many players read the ruins as the hidden city from the radio message. Another clue points the same way: photograph the creature carcass washed up on the beach at Abismo Key with the WAiNK app (it is one of the Curiosities), and its entry describes a scaly humanoid and ends by hinting that Atlantis might be real. The theory goes that the creature came from the ruins.",
+      "cs": "Mnoho hráčů má ruiny za skryté město ze zprávy v rádiu. Stejným směrem ukazuje ještě jedna stopa: když aplikací WAiNK vyfotíš zdechlinu vyplavenou na pláži na Abismo Key (patří mezi Curiosities), její popis mluví o šupinatém humanoidovi a končí narážkou, že Atlantida možná existuje. Podle teorie tvor připlul právě z ruin."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "The link between the voice, the ruins and the carcass is a player theory. Rockstar hasn't commented on any of it, and even the people who found the ruins admit that not every line of the message fits. Nobody has opened the sealed entrance, so don't go expecting loot – go for the view.",
+      "cs": "Spojení hlasu, ruin a zdechliny je teorie hráčů. Rockstar se k ničemu z toho nevyjádřil a ani ti, kdo ruiny našli, netvrdí, že na ně sedí každý verš zprávy. Zavřený vchod zatím nikdo neotevřel, takže tam nejeď pro kořist, ale pro zážitek."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "The Abismo Key carcass counts as a WAiNK Curiosity, so the detour also helps towards the 100 scans needed for 100% and the You WAiNKer! trophy.",
+      "cs": "Zdechlina na Abismo Key se počítá jako kuriozita WAiNK, takže zajížďka ti pomůže i ke 100 skenům potřebným pro 100 % a trofej You WAiNKer!."
+     }
+    },
+    {
+     "type": "video",
+     "youtubeId": "ly7d-sBh5zY",
+     "title": "Atlantis & Leonida Monster Mystery Solved (GTA 6)",
+     "creator": "Strange Man"
+    }
+   ],
+   "related": [
+    "kenton-diving-treasure-shipwrecks-gta-6",
+    "gta-6-waink-guide-scanning-locations-cars-animals",
+    "gta-6-evergreen-cabin-code-7304-tallaloko-knife",
+    "more-gta-6-easter-eggs-dexter-s-apartment"
+   ],
+   "sources": [
+    {
+     "title": "Middle East Gamer – GTA 6 Atlantis location: where to find the sunken city",
+     "url": "https://www.middleeastgamer.com/gta-6-atlantis-location/"
+    },
+    {
+     "title": "Rockstar Report – GTA 6 underwater ruins fuel new Atlantis theory",
+     "url": "https://rockstarreport.com/news/gta-6-underwater-ruins-atlantis-mystery"
+    },
+    {
+     "title": "RockstarINTEL – GTA VI players may have discovered the lost city of Atlantis",
+     "url": "https://rockstarintel.com/gta-vi-players-may-have-discovered-the-lost-city-of-atlantis/"
+    },
+    {
+     "title": "Dexerto – Hidden radio message in GTA 6: Rhythm of the Night easter egg explained",
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/hidden-radio-message-rhythm-of-the-night/"
+    },
+    {
+     "title": "GamesRadar+ – GTA 6's spookiest unsolved mystery is beaming through car radios",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-horror-game-now-that-its-spookiest-unsolved-mystery-is-beaming-through-car-radios/"
+    },
+    {
+     "title": "Rockstar Report – GTA 6 radio message sends players hunting for a hidden town",
+     "url": "https://rockstarreport.com/news/gta-6-radio-message-hidden-town"
+    },
+    {
+     "title": "YouTube – Strange Man: Atlantis & Leonida Monster Mystery Solved (GTA 6)",
+     "url": "https://www.youtube.com/watch?v=ly7d-sBh5zY"
+    }
+   ],
+   "updated": "2026-12-16"
   }
  ]
 }
