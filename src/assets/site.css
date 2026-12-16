@@ -851,6 +851,7 @@ tr.is-done td .name{text-decoration:line-through}
 .mpin:focus-visible{outline:none}.mpin:focus-visible path{stroke:var(--sun);stroke-width:4}
 .mi__acts{grid-column:2;display:flex;gap:2px;margin-top:4px}
 .mact{display:inline-grid;place-items:center;width:30px;height:30px;padding:0;border:0;border-radius:8px;background:none;color:var(--ink-3);cursor:pointer}
+.mact--3d{width:auto;padding:0 8px;font:800 12px/1 var(--ui);letter-spacing:.04em;color:var(--flamingo)}
 .mact svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.6}
 .mact[data-fav] svg,.mact[data-note] svg{fill:currentColor;stroke:none}
 .mact[data-fav] svg{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linejoin:round}
@@ -864,6 +865,16 @@ tr.is-done td .name{text-decoration:line-through}
 @media (prefers-reduced-motion:reduce){.mi.is-flash{animation:none;background:color-mix(in srgb,var(--c) 14%,transparent)}}
 .msec{margin:16px 0 2px;font:800 14px var(--ui);color:var(--ink-3)}
 .lstat{margin:4px 0 6px}
+.mroute-box{margin:10px 0 14px;padding:12px 14px;border:1px dashed var(--line-2);border-radius:14px;font-size:13.5px;color:var(--ink-2)}
+.mroute-box p{margin:8px 0 0}
+.mroute-box.is-on{border:1px solid var(--flamingo);background:color-mix(in srgb,var(--flamingo) 8%,transparent)}
+.mroute-box.is-on p:first-child{margin-top:0}
+.mroute-box__h b{color:var(--ink)}
+.mroute-box small{color:var(--ink-3)}
+.mroute-box .mbtns{display:flex;flex-wrap:wrap;gap:6px}
+.mroute{stroke:var(--flamingo);stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1 8;fill:none}
+.mroute__glow{stroke:#fff;stroke-opacity:.55;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.mroute__start{stroke:#fff;stroke-width:3;fill:var(--flamingo);fill-opacity:1}
 .lsrow{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:4px 10px;padding:8px 0;border-top:1px solid var(--line);font-size:14px}
 .lsrow:first-child{border-top:0}
 .lsrow__n{display:flex;align-items:center;gap:7px;font-weight:700;min-width:0}
@@ -1156,6 +1167,24 @@ html.imap-lock,html.imap-lock body{overflow:hidden}
 .m3d__tip b{display:block;font-size:13px}
 .m3d__tip span{color:#cfc3ea}
 .m3d__tip.is-on{opacity:1}
+.m3d__card{position:absolute;left:0;top:0;z-index:1;--c:var(--flamingo);display:grid;gap:3px;min-width:220px;max-width:min(320px,calc(100% - 24px));padding:10px 10px 9px 14px;border-radius:14px;background:rgba(20,11,46,.94);border:1px solid var(--c);box-shadow:0 10px 30px rgba(0,0,0,.45),0 0 0 4px color-mix(in srgb,var(--c) 22%,transparent);color:#FFF4EC;font:600 12px/1.35 var(--ui);transition:opacity .15s;margin-top:-14px}
+.m3d__card::before{content:"";position:absolute;left:0;top:10px;bottom:10px;width:4px;border-radius:0 4px 4px 0;background:var(--c)}
+.m3d__card::after{content:"";position:absolute;left:50%;bottom:-7px;width:12px;height:12px;margin-left:-6px;background:inherit;border:solid var(--c);border-width:0 1px 1px 0;transform:rotate(45deg)}
+.m3d__card[hidden]{display:none}
+.m3d__card.is-off{opacity:0;pointer-events:none}
+.m3d__card b{font:800 15px/1.2 var(--ui);padding-right:4px}
+.m3d__card [data-cs]{color:#cfc3ea}
+.m3d__cd{color:#e9def8;font-weight:500;max-width:36ch}
+.m3d__cd[hidden]{display:none}
+.m3d__cbtn{display:flex;align-items:center;gap:5px;margin-top:5px}
+.m3d__cbtn [data-cn]{min-width:54px;text-align:center;color:#cfc3ea;font:600 12px/1 var(--mono,monospace)}
+.m3d__cbtn button{border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06);color:#FFF4EC;border-radius:10px;min-width:34px;height:34px;padding:0 10px;font:700 13px/1 var(--ui);cursor:pointer}
+.m3d__cbtn button:hover{border-color:var(--c)}
+.m3d__cbtn button:disabled{opacity:.4;cursor:default}
+.m3d__cbtn button:focus-visible{outline:3px solid var(--gulf);outline-offset:2px}
+.m3d__cbtn [data-c2d]{margin-left:auto;background:var(--c);border-color:var(--c);color:#140b2e}
+.m3d__live{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (max-width:559px){.m3d__card{margin-top:0;min-width:0;width:calc(100% - 24px)}.m3d__card::after{display:none}}
 .m3d__fly{position:absolute;left:12px;right:70px;top:12px;display:flex;gap:6px;flex-wrap:wrap;z-index:2}
 .m3d__fly button,.m3d__ctl button{border:1px solid rgba(255,255,255,.22);background:rgba(20,11,46,.78);color:#FFF4EC;border-radius:999px;padding:8px 12px;font:700 13px/1 var(--ui);cursor:pointer;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 .m3d__fly button:hover,.m3d__ctl button:hover{border-color:var(--flamingo)}

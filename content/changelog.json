@@ -1,6 +1,16 @@
 [
   {
     "date": "2026-12-16",
+    "en": "New on the map: a collecting route planner and flights to single places in 3D. “Plan a route” orders every unfound place on your selected layers into the shortest path from where you are looking, draws it on the map (in 3D too) and takes you stop by stop; ticking a place off recalculates it. In the 3D view, “Show on the map”, a click on a pin or the new 3D button in a pin’s card flies to the spot, marks it with a light beacon and lets you step through places with ‹ › or the [ and ] keys.",
+    "cs": "Novinka na mapě: plánovač sběrné trasy a přelety ke konkrétním místům ve 3D. „Naplánovat trasu“ seřadí všechna nenalezená místa ve vybraných vrstvách do nejkratší cesty od místa, kam se díváš, nakreslí ji na mapu (i ve 3D) a provede tě zastávku po zastávce; odškrtnutí místa trasu přepočítá. Ve 3D pohledu přeletíš k místu přes „Ukázat na mapě“, kliknutím na značku nebo novým tlačítkem 3D v kartě místa. Místo označí světelný maják a tlačítky ‹ › nebo klávesami [ a ] projdeš další místa."
+  },
+  {
+    "date": "2026-12-16",
+    "en": "Fewer spoilers in previews: the guides to the hardest story missions and the snap gun now show a spoiler-free description in cards, search and search engines. The original summary waits behind the spoiler shield.",
+    "cs": "Méně spoilerů v náhledech: návody k nejtěžším příběhovým misím a k odemykací pistoli mají v kartách, hledání a ve vyhledávačích popis bez spoilerů. Původní shrnutí čeká za spoilerovým štítem."
+  },
+  {
+    "date": "2026-12-16",
     "en": "New secret: the sunken ruins in Leonida Bay that players call Atlantis – how to dive there, what's on the seabed and the hidden voice in a CircoLoco Records Radio song that sent everyone looking. The ruins are now on the map too.",
     "cs": "Nové tajemství: potopené ruiny v Leonida Bay, kterým hráči říkají Atlantida – jak se k nim potopit, co je na dně a skrytý hlas v písni na CircoLoco Records Radio, kvůli kterému je všichni hledají. Ruiny jsou nově i na mapě."
   },

@@ -66,7 +66,7 @@
   const PC = ['#FFD23F', '#FF3E9A', '#21C8BE', '#5B8CFF', '#FF7A1A', '#A374FF'];
   const F = Object.assign({ found: !!ls.get('map:hide', false), fav: false, ok: false, miss: false, approx: false }, ls.get('map:flt', {}) || {});
   let showNames = ls.get('map:names', true) !== false;
-  let v3 = null; // otevřený 3D pohled (map3d.js)
+  let v3 = null, has3d = false; // otevřený 3D pohled (map3d.js); has3d = prohlížeč 3D umí
   let D = null, sel = new Set(), area = null, q = '', mode = null, pinning = false, flash = null, openId = null;
   const noteOpen = new Set();
 
@@ -140,7 +140,38 @@
   const visible = () => D.items.filter(pass);
   const byArea = (list) => { const m = new Map(); for (const it of list) { const a = it[2] || '_'; if (!m.has(a)) m.set(a, []); m.get(a).push(it); } return m; };
   const color = (list) => { const c = {}; for (const it of list) c[it[1]] = (c[it[1]] || 0) + 1; const top = Object.entries(c).sort((a, b) => b[1] - a[1])[0]; return top ? D.layers[+top[0]].c : '#888'; };
-  function drawMarkers() { if (!D) return; cluster.clearLayers(); cluster.addLayers(visible().filter((it) => it[7] != null).map(markerFor)); drawPins(); relayout(); if (v3) v3.update(visible()); }
+  function drawMarkers() { if (!D) return; cluster.clearLayers(); cluster.addLayers(visible().filter((it) => it[7] != null).map(markerFor)); drawPins(); relayout(); if (routeOn) planRoute(); if (v3) v3.update(routeOn && route ? route.its : visible(), route); }
+
+  // ---------- trasa sběru: nejbližší soused + 2-opt (s časovým limitem) přes nenalezená viditelná místa ----------
+  // Začíná u středu výřezu (nebo u otevřeného místa). Místa s přibližnou polohou jsou v trase podle středu své oblasti.
+  let routeOn = false, route = null; const routeLayer = L.layerGroup();
+  const RMAX = 700;
+  const planRoute = () => {
+    const pts = visible().filter((it) => it[7] != null && !found[it[0]]).slice(0, RMAX);
+    if (!pts.length) { route = { its: [], km: 0 }; routeLayer.clearLayers(); return; }
+    const c = map.getCenter(); const st = openId && D.byId.get(openId); const sx = st ? st[7] : c.lng, sy = st ? st[8] : c.lat;
+    const n = pts.length; const X = Float64Array.from(pts, (it) => it[7]), Y = Float64Array.from(pts, (it) => it[8]);
+    const used = new Uint8Array(n); const ord = []; let cx = sx, cy = sy;
+    for (let k = 0; k < n; k++) { let bi = -1, bd = Infinity; for (let i = 0; i < n; i++) { if (used[i]) continue; const d = (X[i] - cx) ** 2 + (Y[i] - cy) ** 2; if (d < bd) { bd = d; bi = i; } } used[bi] = 1; ord.push(bi); cx = X[bi]; cy = Y[bi]; }
+    const dd = (a, b) => Math.hypot(X[a] - X[b], Y[a] - Y[b]); const t0 = performance.now(); let better = true;
+    while (better && performance.now() - t0 < 60) { better = false; for (let i = 0; i < n - 2; i++) for (let j = i + 2; j < n - 1; j++) { const a = ord[i], b = ord[i + 1], c2 = ord[j], d = ord[j + 1]; if (dd(a, c2) + dd(b, d) < dd(a, b) + dd(c2, d) - 0.5) { for (let l = i + 1, r = j; l < r; l++, r--) [ord[l], ord[r]] = [ord[r], ord[l]]; better = true; } } }
+    let m = Math.hypot(X[ord[0]] - sx, Y[ord[0]] - sy); for (let k = 1; k < n; k++) m += dd(ord[k - 1], ord[k]);
+    route = { its: ord.map((i) => pts[i]), km: m / 1000, cut: visible().filter((it) => it[7] != null && !found[it[0]]).length > RMAX };
+    routeLayer.clearLayers(); const lls = route.its.map((it) => ll(it[7], it[8]));
+    L.polyline(lls, { className: 'mroute__glow', weight: 9, interactive: false, smoothFactor: 1.5 }).addTo(routeLayer);
+    L.polyline(lls, { className: 'mroute', weight: 3, interactive: false, smoothFactor: 1.5 }).addTo(routeLayer);
+    L.circleMarker(lls[0], { className: 'mroute__start', radius: 8, interactive: false }).addTo(routeLayer);
+  };
+  const routeNext = () => { if (!route || !route.its.length) return; const it = route.its.find((x) => !found[x[0]]) || route.its[0]; if (v3) v3.focus(it); else { openItem(it, true); if (matchMedia('(max-width:900px)').matches) root.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); } };
+  const setRoute = (on) => { routeOn = on; if (on) { routeLayer.addTo(map); planRoute(); } else { route = null; routeLayer.clearLayers(); routeLayer.remove(); } if (v3) v3.update(routeOn && route ? route.its : visible(), route); renderList(); if (on && route && route.its.length) toast(tpl(T.routeToast, route.its.length)); };
+  const routeHTML = () => {
+    const open = visible().filter((it) => it[7] != null && !found[it[0]]).length;
+    if (!routeOn) return open > 1 ? `<div class="mroute-box"><button type="button" class="btn btn--light btn--sm" data-route="1">${esc(tpl(T.routePlan, open))}</button><p>${esc(T.routeHint)}</p></div>` : '';
+    if (!route || !route.its.length) return `<div class="mroute-box is-on"><p>${esc(T.routeDone)}</p><button type="button" class="btn btn--ghost btn--sm" data-route="0">${esc(T.routeOff)}</button></div>`;
+    const km = route.km < 10 ? route.km.toFixed(1) : Math.round(route.km); const nx = route.its[0];
+    return `<div class="mroute-box is-on"><p class="mroute-box__h"><b>${esc(tpl(T.routeStops, route.its.length))}</b> · ${esc(tpl(T.routeKm, km))}${route.cut ? ` · ${esc(tpl(T.routeCut, RMAX))}` : ''}</p><p>${esc(T.routeNextL)}: <b>${esc(nx[3] || L_(nx).n)}</b>${nx[2] && D.areas[nx[2]] ? ` <small>${esc(D.areas[nx[2]][0])}</small>` : ''}</p><p class="mbtns"><button type="button" class="btn btn--light btn--sm" data-route-next>${esc(T.routeGo)}</button><button type="button" class="btn btn--ghost btn--sm" data-route="1">${esc(T.routeRe)}</button><button type="button" class="btn btn--ghost btn--sm" data-route="0">${esc(T.routeOff)}</button></p></div>`;
+  };
+  document.addEventListener('map:found', () => { if (routeOn && D) { planRoute(); if (v3) v3.update(route.its, route); if (!area && !q && !mode) renderList(); } });
   const refreshAll = () => { drawMarkers(); renderList(); };
 
   // ---------- vlastní značky ----------
@@ -160,7 +191,7 @@
     const tags = [f & 1 ? `<span class="t-ok">${esc(T.verified)}</span>` : '', f & 2 ? `<span class="t-miss">${esc(T.missable)}</span>` : '', f & 4 ? `<span>${esc(T.approx)}</span>` : f & 8 ? `<span>${esc(T.approxPos)}</span>` : '', it[9] ? `<span class="t-near">${esc(tpl(T.nearTpl, it[9]))}</span>` : ''].join('');
     return `<div class="mi${done ? ' is-done' : ''}${inPop ? ' mi--pop' : ''}" ${inPop ? '' : `id="mi-${esc(id)}"`} style="--c:${l.c}"><input type="checkbox" data-mfound="${esc(id)}" aria-label="${esc(T.found)}: ${esc(title)}"${done ? ' checked' : ''}><span><b>${esc(title)}</b><span class="mi__sub"><i></i>${esc(l.n)}${it[4] ? ' · ' + esc(it[4]) : ''}${inPop && it[2] && D.areas[it[2]] ? ' · ' + esc(D.areas[it[2]][0]) : ''}</span></span>${it[5] ? `<p>${esc(it[5])}</p>` : ''}${tags ? `<span class="mi__tags">${tags}</span>` : ''}`
       + (noteOpen.has(id) ? `<textarea class="mi__ed" data-note-ed="${esc(id)}" rows="2" maxlength="2000" placeholder="${esc(T.notePh)}" aria-label="${esc(T.noteBtn)}: ${esc(title)}">${esc(nt)}</textarea>` : nt ? `<p class="mi__note">${esc(nt)}</p>` : '')
-      + `<span class="mi__acts">${!inPop && it[7] != null ? `<button type="button" class="mact" data-go="${esc(id)}" title="${esc(T.onMap)}" aria-label="${esc(T.onMap)}">${SV.go}</button>` : ''}<button type="button" class="mact${fav[id] ? ' is-on' : ''}" data-fav="${esc(id)}" aria-pressed="${!!fav[id]}" title="${esc(T.fav)}" aria-label="${esc(T.fav)}">${SV.star}</button><button type="button" class="mact${nt ? ' is-on' : ''}" data-note="${esc(id)}" aria-expanded="${noteOpen.has(id)}" title="${esc(T.noteBtn)}" aria-label="${esc(T.noteBtn)}">${SV.note}</button><button type="button" class="mact" data-link="${esc(id)}" title="${esc(T.link)}" aria-label="${esc(T.link)}">${SV.link}</button>${rep}</span></div>`;
+      + `<span class="mi__acts">${!inPop && it[7] != null ? `<button type="button" class="mact" data-go="${esc(id)}" title="${esc(T.onMap)}" aria-label="${esc(T.onMap)}">${SV.go}</button>` : ''}${inPop && has3d ? `<button type="button" class="mact mact--3d" data-in3d title="${esc(T.v3dOpen)}" aria-label="${esc(T.v3dOpen)}">3D</button>` : ''}<button type="button" class="mact${fav[id] ? ' is-on' : ''}" data-fav="${esc(id)}" aria-pressed="${!!fav[id]}" title="${esc(T.fav)}" aria-label="${esc(T.fav)}">${SV.star}</button><button type="button" class="mact${nt ? ' is-on' : ''}" data-note="${esc(id)}" aria-expanded="${noteOpen.has(id)}" title="${esc(T.noteBtn)}" aria-label="${esc(T.noteBtn)}">${SV.note}</button><button type="button" class="mact" data-link="${esc(id)}" title="${esc(T.link)}" aria-label="${esc(T.link)}">${SV.link}</button>${rep}</span></div>`;
   };
   const pop = L.popup({ className: 'mpop', maxWidth: 320, minWidth: 240, autoPanPadding: [30, 30], closeButton: true });
   const popContent = (it) => `<div class="mpop__in">${itemHTML(it, true)}</div>`;
@@ -199,7 +230,7 @@
       const m = byArea(vis); const rows = [...m].sort((x, y) => y[1].length - x[1].length);
       const lays = D.layers.filter((l) => sel.has(l.id));
       const stat = lays.map((l) => { const its = D.byLayer[l.i]; const n = its.filter((it) => found[it[0]]).length; return `<div class="lsrow" style="--c:${l.c}"><span class="lsrow__n"><i class="lsrow__ic">${ico(l.id)}</i>${esc(l.n)}</span><span class="lsrow__v"><b>${n}</b>/${its.length}${l.t && l.t !== its.length ? ` <small>${esc(tpl(T.inGame, l.t))}</small>` : ''}</span><span class="mprog__bar"><span style="width:${its.length ? (n / its.length) * 100 : 0}%"></span></span><button type="button" class="lsrow__solo" data-solo="${l.id}" title="${esc(T.solo)}">${esc(T.soloShort)}</button></div>`; }).join('');
-      elList.innerHTML = `<h2>${esc(T.statsH)}</h2>${lays.length ? progHTML(vis) + `<div class="lstat">${stat}</div>` : `<p>${esc(T.pickLayer)}</p>`}${sel.has('mine') && pins.length ? `<h3 class="msec">${esc(T.mine)}</h3>${pins.map(pinRow).join('')}` : ''}${rows.length ? `<h3 class="msec">${esc(T.overview)}</h3>` : ''}${rows.map(([a, list]) => `<button class="arow" type="button" data-area="${a}" style="--c:${color(list)}"><span>${esc(D.areas[a] ? D.areas[a][0] : T.unplaced)} <small>${D.areas[a] ? esc(D.counties[D.areas[a][1]].name) : ''}</small></span><span><i></i>${list.filter((it) => found[it[0]]).length}/${list.length}</span></button>`).join('')}`;
+      elList.innerHTML = `<h2>${esc(T.statsH)}</h2>${lays.length ? progHTML(vis) + `<div class="lstat">${stat}</div>` + routeHTML() : `<p>${esc(T.pickLayer)}</p>`}${sel.has('mine') && pins.length ? `<h3 class="msec">${esc(T.mine)}</h3>${pins.map(pinRow).join('')}` : ''}${rows.length ? `<h3 class="msec">${esc(T.overview)}</h3>` : ''}${rows.map(([a, list]) => `<button class="arow" type="button" data-area="${a}" style="--c:${color(list)}"><span>${esc(D.areas[a] ? D.areas[a][0] : T.unplaced)} <small>${D.areas[a] ? esc(D.counties[D.areas[a][1]].name) : ''}</small></span><span><i></i>${list.filter((it) => found[it[0]]).length}/${list.length}</span></button>`).join('')}`;
     }
     bindStatic(elList);
     if (flash) { const el = $(`#mi-${CSS.escape(flash)}`, elList); flash = null; if (el) { el.classList.add('is-flash'); el.scrollIntoView({ block: 'nearest', behavior: reduce ? 'auto' : 'smooth' }); } }
@@ -213,7 +244,7 @@
     return false;
   };
   const onNoteInput = (t) => { if (!t.matches('[data-note-ed]')) return false; const id = t.dataset.noteEd; const v = t.value.trim(); if (v) notes[id] = v.slice(0, 2000); else delete notes[id]; clearTimeout(nt); nt = setTimeout(() => ls.set('map:notes', notes), 250); $$(`[data-note="${CSS.escape(id)}"]`).forEach((b) => b.classList.toggle('is-on', !!v)); return true; };
-  elMap.addEventListener('click', (e) => { if (e.target.closest('.mpop')) onCardClick(e); });
+  elMap.addEventListener('click', (e) => { if (e.target.closest('[data-in3d]')) { toggle3d(); return; } if (e.target.closest('.mpop')) onCardClick(e); });
   elMap.addEventListener('input', (e) => { if (e.target.closest('.mpop')) onNoteInput(e.target); });
   elList.addEventListener('click', async (e) => {
     const t = e.target;
@@ -221,7 +252,9 @@
     const r = t.closest('[data-area]'); if (r) { selectArea(r.dataset.area, true); return; }
     const op = t.closest('[data-open-pin]'); if (op) { openPin(op.dataset.openPin, true); return; }
     const so = t.closest('[data-solo]'); if (so) { solo(so.dataset.solo); return; }
-    const go = t.closest('[data-go]'); if (go) { const it = D.byId.get(go.dataset.go); if (it) { openItem(it, true); if (matchMedia('(max-width:900px)').matches) root.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); } return; }
+    const rt = t.closest('[data-route]'); if (rt) { setRoute(rt.dataset.route === '1'); $('[data-route-next], [data-route]', elList)?.focus(); return; }
+    if (t.closest('[data-route-next]')) { routeNext(); return; }
+    const go = t.closest('[data-go]'); if (go) { const it = D.byId.get(go.dataset.go); if (it) { if (v3) v3.focus(it); else openItem(it, true); if (matchMedia('(max-width:900px)').matches) root.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); } return; }
     const pl = t.closest('[data-place]'); if (pl) { const [x, y] = pl.dataset.place.split(',').map(Number); map.flyTo(ll(x, y), 6, { duration: reduce ? 0 : 0.8 }); const p = PLACES && PLACES.find((r) => r[0] === pl.dataset.placeN && r[3] === x && r[4] === y); L.popup({ className: 'mpop mpop--place', maxWidth: 260 }).setLatLng(ll(x, y)).setContent(p ? placeHTML(p) : `<b>${esc(pl.dataset.placeN)}</b>`).openOn(map); return; }
     if (await onCardClick(e)) return;
     const pc = t.closest('[data-pin-c]'); if (pc) { const p = pins.find((x) => 'pin:' + x.id === mode); if (p) { p.c = pc.dataset.pinC; savePins(); $$('[data-pin-c]', elList).forEach((b) => b.setAttribute('aria-pressed', b === pc)); drawPins(); } return; }
@@ -298,15 +331,15 @@
     if (v3busy || !D) return; if (v3) { v3.close(); return; }
     v3busy = true; b3.classList.add('is-loading'); b3.setAttribute('aria-busy', 'true');
     try {
-      const m = await import(cfg.map3d); const c = map.getCenter(); map.closePopup(); stopPinning();
-      v3 = m.default({ stage: $('.imap__stage', root), T, D, found, tileUrl: cfg.tileUrl, hasTile, sea: MAN && MAN.sea, items: visible(), center: { x: c.lng, y: c.lat, z: map.getZoom() },
+      const m = await import(cfg.map3d); const c = map.getCenter(); const fit = openId && D.byId.get(openId); map.closePopup(); stopPinning();
+      v3 = m.default({ stage: $('.imap__stage', root), T, D, found, tileUrl: cfg.tileUrl, hasTile, sea: MAN && MAN.sea, items: routeOn && route ? route.its : visible(), route: routeOn ? route : null, center: { x: c.lng, y: c.lat, z: map.getZoom() }, focus: fit || null,
         onArea: (a) => { area = a; mode = null; sync(); renderList(); if (D.areas[a][4] > 1) showHull(a, true); else clearHull(true); },
         onPick: (it) => setTimeout(() => openItem(it, true), 30),
         onClose: (view) => { v3 = null; root.classList.remove('is-3d'); b3.setAttribute('aria-pressed', 'false'); if (view) map.setView(ll(view.x, view.y), view.z, { animate: false }); b3.focus({ preventScroll: true }); } });
       root.classList.add('is-3d'); b3.setAttribute('aria-pressed', 'true');
     } catch { v3 = null; toast(T.v3dErr); } finally { v3busy = false; b3.classList.remove('is-loading'); b3.removeAttribute('aria-busy'); }
   };
-  if (b3 && can3d()) { b3.hidden = false; b3.addEventListener('click', toggle3d); }
+  if (b3 && can3d()) { b3.hidden = false; has3d = true; b3.addEventListener('click', toggle3d); }
   $('.imap__ctl [data-addpin]', root)?.addEventListener('click', () => (pinning ? stopPinning() : startPinning()));
   document.addEventListener('keydown', (e) => {
     if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey || !D || v3) return;
@@ -368,7 +401,7 @@
     const l = L_(it); if (!sel.has(l.id)) { sel.add(l.id); ls.set('map:layers', [...sel]); }
     if (!pass(it)) { for (const k of Object.keys(F)) F[k] = false; ls.set('map:flt', F); paintFlt(); q = ''; elQ.value = ''; }
     renderLayers(); mode = null; flash = id; area = it[2] || null; sync(); drawMarkers(); renderList(); if (area) showHull(area, true);
-    if (it[7] != null) openItem(it, true); else { q = norm(it[3]); elQ.value = it[3]; refreshAll(); }
+    if (it[7] != null) { if (v3) v3.focus(it); else openItem(it, true); } else { q = norm(it[3]); elQ.value = it[3]; refreshAll(); }
     return true;
   };
   addEventListener('hashchange', () => { if (!D) return; const id = new URLSearchParams(location.hash.slice(1)).get('i'); if (id && goItem(id)) root.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); });

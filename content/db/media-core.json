@@ -513,6 +513,34 @@
    "what": {
     "en": "A Czech site with ongoing GTA 6 news in Czech.",
     "cs": "Český web s průběžnými zprávami o GTA 6 v češtině."
+   },
+   "lang": "cs"
+  },
+  {
+   "name": "GRYOnline.pl – GTA 6 poradnik",
+   "url": "https://www.gry-online.pl/poradniki/grand-theft-auto-vi/",
+   "lang": "pl",
+   "what": {
+    "en": "The biggest Polish games site's GTA 6 guide: story missions by chapter, side jobs, secrets, a long FAQ, trophies and its own interactive map.",
+    "cs": "Návod k GTA 6 od největšího polského herního webu: příběhové mise po kapitolách, vedlejší úkoly, tajemství, dlouhé FAQ, trofeje a vlastní interaktivní mapa."
+   }
+  },
+  {
+   "name": "PPE.pl – GTA 6 poradnik",
+   "url": "https://www.ppe.pl/poradniki/432031/gta-6-poradnik-misje-zadania-poboczne-jason-i-lucia-poscigi-karty-profile-samochody-porady-podstawy.html",
+   "lang": "pl",
+   "what": {
+    "en": "A Polish guide hub covering missions, side jobs, Jason and Lucia, police chases, collectible cards, cars and tips for the first hours.",
+    "cs": "Polský rozcestník návodů: mise, vedlejší úkoly, Jason a Lucia, honičky s policií, sběratelské karty, auta a tipy na první hodiny."
+   }
+  },
+  {
+   "name": "android.com.pl – GTA VI news",
+   "url": "https://android.com.pl/tag/gta-vi/",
+   "lang": "pl",
+   "what": {
+    "en": "Polish tech and games news on GTA VI: new videos, leaks, prices and launch coverage.",
+    "cs": "Polské technologické a herní zprávy o GTA VI: nová videa, úniky, ceny a zpravodajství o vydání."
    }
   }
  ]
