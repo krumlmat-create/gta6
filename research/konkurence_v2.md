@@ -93,3 +93,13 @@ Podrobný rozbor GTABase (mapa, cheaty, 100 %, databáze) a matice pokrytí je v
 - **GTABase** (obě adresy stránky Strangers & Freaks) se z našeho prostředí znovu nenačetla (chyba klienta). Zkusit jindy nebo přes vyhledávání v jiném jazyce.
 - **Rozpor ve zdrojích trvá:** Dexerto 28, PowerPyx ~69, AlcastHQ 66 položek. Nejbližší shodu mají AlcastHQ a PowerPyx; pro publikaci samostatných stránek potřebujeme u každé mise druhý nezávislý zdroj (položka 8 backlogu). Shodně uvádějí obě nové stránky jen Shirleyiny pochůzky v 1. kapitole a časově omezený závod s Yagem.
 - **Naše odlišení dnes:** 3D „cesta příběhem“ na stránce misí navázaná na odškrtávání (otevře se u první neodškrtnuté mise) a 3D srovnání každého auta a zbraně s jeho třídou. Nic podobného nemá žádný z dosud sledovaných webů. Spoilerový štít nově chrání i perex návodů (konkurence ukazuje děj už v názvech a perexech).
+
+## Aktualizace 16. 12. 2026: Gamer Guides a GRYOnline.pl
+- **Gamer Guides** (https://www.gamerguides.com/grand-theft-auto-vi/guide, poslední úprava 25. 11. 2026; mapa https://www.gamerguides.com/grand-theft-auto-vi/maps)
+  - **Lépe než my:** přehledný číslovaný obsah s postranním panelem, stažení návodu jako PDF a EPUB, historie verzí.
+  - **Hůř než my:** jen 13 stránek, průchod pokrývá pouze 1. kapitolu, interaktivní mapa ani databáze zatím nejsou spuštěné („In progress“), žádný spoilerový štít (titulky prozrazují děj), hodně reklam a výzev k prémiovému účtu, jen angličtina.
+- **GRYOnline.pl** (https://www.gry-online.pl/poradniki/grand-theft-auto-vi/, aktualizováno 15. 12. 2026)
+  - **Lépe než my:** hloubka polského návodu – asi 58 stránek průchodu (prolog, kapitoly 1–3, konce), 16 vedlejších misí, zhruba 29 stránek FAQ („Jak zapisywać grę?“ apod.), stránky sběratelských aut a trofeje; vlastní interaktivní mapa s propojenými značkami (počet značek se nám nepodařilo ověřit, stránka mapy se nenačetla).
+  - **Hůř než my:** průchod zatím jen do 3. kapitoly a některé části jsou „w przygotowaniu“, žádné filtry, odškrtávání ani sledování postupu, žádný spoilerový štít, jen polština, reklamy a předplatné PRO.
+- **Závěr:** Nikdo ze sledovaných nemá plánovač trasy sběru ani 3D mapu; od dneška máme obojé propojené (trasa ve 2D i 3D, přelet k místu ve 3D). Pozadu jsme za GRYOnline v počtu polských FAQ stránek – nápad do backlogu (krátké odpovědi „Jak…?“ s vlastními texty a zdroji).
+- Polské zdroje jsme přidali na stránku Tvůrci (sekce Komunita, polské odkazy jsou na /pl/ nahoře): GRYOnline.pl, PPE.pl a android.com.pl.

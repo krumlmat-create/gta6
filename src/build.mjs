@@ -211,6 +211,7 @@ ${noindex ? '<meta name="robots" content="noindex">' : '<meta name="robots" cont
 ${head}<link rel="stylesheet" href="${asset('/assets/site.css')}?v=${site.updated}">
 <script>document.documentElement.classList.add('js');try{var th=localStorage.getItem('theme');if(th)document.documentElement.dataset.theme=JSON.parse(th)}catch(e){}</script>
 ${ld ? (Array.isArray(ld) ? ld : [ld]).map((x) => `<script type="application/ld+json">${JSON.stringify(x).replace(/</g, '\\u003c')}</script>`).join('') : ''}
+${VERCEL && !PREVIEW ? '<script defer src="/_vercel/insights/script.js"></script>' : ''}
 </head><body class="${bodyClass}">
 <a class="skip" href="#main">${t.skip}</a>
 ${progress ? '<div class="progress" aria-hidden="true"></div>' : ''}
@@ -691,7 +692,7 @@ ${srcList(COMP.sources)}</div></section>` });
     body: `${pageHead(t.dbNames.videos, `${VIDEOS.length} · ${t.dbDesc.videos}`, [[null, t.dbNames.videos]])}<section class="band band--tight"><div class="wrap" data-filterable>${filterBar({ extra: vtopics.map((k) => `<button class="chip" type="button" data-f-chip="topic" data-v="${esc(k)}">${esc(C[k]?.[0] || (k === 'trailer' ? 'Trailer' : k))}</button>`).join('') })}<div class="vgrid">${VIDEOS.map((v) => yt(v)).join('')}</div><p style="margin-top:28px"><a class="btn btn--ghost" href="${href(P.creators)}">${esc(t.dbNames.creators)}</a></p></div></section>` });
   page(P.creators, { title: t.dbNames.creators, desc: t.dbDesc.creators, alt: altSeg('creators'),
     body: `${pageHead(t.dbNames.creators, t.dbDesc.creators, [[null, t.dbNames.creators]])}<section class="band band--tight"><div class="wrap" data-filterable>${filterBar({ extra: [...new Set((MEDIA.creators || []).map((c) => c.lang))].map((k) => `<button class="chip" type="button" data-f-chip="lng" data-v="${esc(k)}">${esc(String(k).toUpperCase())}</button>`).join('') })}<div class="ppl">${(MEDIA.creators || []).map((c) => `<a class="person" href="${esc(c.url)}" target="_blank" rel="noopener" data-row data-lng="${esc(c.lang)}" data-text="${esc(norm(c.name))}"><span class="avatar">${esc(initials(c.name))}</span><span><b>${esc(c.name)}</b><small>${esc(c.platform)} · ${esc(String(c.lang || '').toUpperCase())}</small><p>${esc(tx(c.focus))}</p></span></a>`).join('')}</div>
-${(MEDIA.communities || []).length ? `<h2 class="h-sec" style="margin-top:48px">Community</h2><div class="ppl">${MEDIA.communities.map((c) => `<a class="person" href="${esc(c.url)}" target="_blank" rel="noopener"><span><b>${esc(c.name)}</b><p>${esc(tx(c.what))}</p></span></a>`).join('')}</div>` : ''}</div></section>` });
+${(MEDIA.communities || []).length ? `<h2 class="h-sec" style="margin-top:48px">${esc(t.communityH)}</h2><div class="ppl">${MEDIA.communities.slice().sort((x, y) => (y.lang === lang) - (x.lang === lang)).map((c) => `<a class="person" href="${esc(c.url)}" target="_blank" rel="noopener"${c.lang ? ` hreflang="${esc(c.lang)}"` : ''}><span><b>${esc(c.name)}</b>${c.lang ? `<small>${esc(c.lang.toUpperCase())}</small>` : ''}<p>${esc(tx(c.what))}</p></span></a>`).join('')}</div>` : ''}</div></section>` });
 
   // ================= PENÍZE ZA HODINU =================
   if (MONEY.length) {
@@ -831,7 +832,14 @@ ${csrc(c.src)}
 
 // ================= ASSETY, PWA, SEO =================
 fs.mkdirSync(path.join(OUT, 'assets/fonts'), { recursive: true });
-for (const f of fs.readdirSync(path.join(ROOT, 'src/assets'))) { const p = path.join(ROOT, 'src/assets', f); if (fs.statSync(p).isFile()) fs.copyFileSync(p, path.join(OUT, 'assets', f)); }
+// vlastní JS a CSS se do dist minifikují (esbuild, MIT); bez esbuildu se jen zkopírují. Zdroj v src/assets zůstává čitelný.
+let ESB = null; try { ESB = await import('esbuild'); } catch { /* bez minifikace */ }
+for (const f of fs.readdirSync(path.join(ROOT, 'src/assets'))) {
+  const p = path.join(ROOT, 'src/assets', f); if (!fs.statSync(p).isFile()) continue; const dst = path.join(OUT, 'assets', f);
+  const ext = path.extname(f);
+  if (ESB && (ext === '.js' || ext === '.css')) { try { fs.writeFileSync(dst, ESB.transformSync(fs.readFileSync(p, 'utf8'), { loader: ext.slice(1), minify: true, legalComments: 'none', charset: 'utf8' }).code); continue; } catch (e) { console.warn('minify', f, e.message); } }
+  fs.copyFileSync(p, dst);
+}
 const nm = (p) => path.join(ROOT, 'node_modules', p);
 for (const [src, dst] of [['@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2', 'archivo-latin-wdth-normal.woff2'], ['@fontsource-variable/archivo/files/archivo-latin-ext-wdth-normal.woff2', 'archivo-latin-ext-wdth-normal.woff2'], ['@fontsource/mr-dafoe/files/mr-dafoe-latin-400-normal.woff2', 'mr-dafoe-latin-400-normal.woff2'], ['@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff2', 'jetbrains-mono-latin-500-normal.woff2']]) fs.copyFileSync(nm(src), path.join(OUT, 'assets/fonts', dst));
 fs.mkdirSync(path.join(OUT, 'assets/vendor'), { recursive: true });

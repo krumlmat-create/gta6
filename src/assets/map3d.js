@@ -25,11 +25,13 @@ export default function open3d(o) {
   wrap.innerHTML = `<div class="m3d__gl" role="img" tabindex="0" aria-label="${esc(t('v3dAlt', '3D map of Leonida'))}" aria-describedby="m3d-hint"></div>
 <div class="m3d__lbls" aria-hidden="true">${counties.map(([id, a]) => `<span data-lc="${esc(id)}">${esc(a[0])}</span>`).join('')}</div>
 <span class="m3d__tip" aria-hidden="true"></span>
+<div class="m3d__card" role="group" aria-label="${esc(t('v3dSel', 'Selected place'))}" hidden><b data-ct></b><span data-cs></span><span class="m3d__cd" data-cd hidden></span><span class="m3d__cbtn"><button type="button" data-cstep="-1" aria-label="${esc(t('v3dPrev', 'Previous place'))}" title="${esc(t('v3dPrev', 'Previous place'))} ([)">‹</button><span data-cn></span><button type="button" data-cstep="1" aria-label="${esc(t('v3dNext', 'Next place'))}" title="${esc(t('v3dNext', 'Next place'))} (])">›</button><button type="button" data-c2d>${esc(t('v3dIn2d', 'Details'))}</button><button type="button" data-cx aria-label="${esc(t('close', 'Close'))}" title="${esc(t('close', 'Close'))}">×</button></span></div>
+<p class="m3d__live" aria-live="polite" data-live></p>
 <div class="m3d__fly" role="group" aria-label="${esc(t('v3dFly', 'Fly to'))}"><button type="button" data-fly="">${esc(t('v3dAll', 'All Leonida'))}</button>${counties.map(([id, a]) => `<button type="button" data-fly="${esc(id)}">${esc(a[0].replace(/ County$/i, ''))}</button>`).join('')}</div>
 <div class="m3d__ctl"><button type="button" data-mode aria-pressed="false" title="${esc(t('v3dPins', 'Pins'))}">${esc(t('v3dPins', 'Pins'))}</button><button type="button" data-r="-1" aria-label="${esc(t('v3dRotL', 'Rotate left'))}" title="${esc(t('v3dRotL', 'Rotate left'))} (Q)">⟲</button><button type="button" data-r="1" aria-label="${esc(t('v3dRotR', 'Rotate right'))}" title="${esc(t('v3dRotR', 'Rotate right'))} (E)">⟳</button><button type="button" data-p="-1" aria-label="${esc(t('v3dTiltUp', 'Look from above'))}" title="${esc(t('v3dTiltUp', 'Look from above'))} (PgUp)">⤒</button><button type="button" data-p="1" aria-label="${esc(t('v3dTiltDn', 'Tilt'))}" title="${esc(t('v3dTiltDn', 'Tilt'))} (PgDn)">⤓</button><button type="button" data-d="-1" aria-label="${esc(t('zoomIn', 'Zoom in'))}" title="${esc(t('zoomIn', 'Zoom in'))} (+)">+</button><button type="button" data-d="1" aria-label="${esc(t('zoomOut', 'Zoom out'))}" title="${esc(t('zoomOut', 'Zoom out'))} (−)">−</button><button type="button" class="m3d__x" data-close>${esc(t('v3dOff', '2D map'))}</button></div>
 <p class="m3d__hint" id="m3d-hint">${esc(t('v3dHint', ''))}</p>`;
   stage.append(wrap);
-  const host = wrap.querySelector('.m3d__gl'), tip = wrap.querySelector('.m3d__tip');
+  const host = wrap.querySelector('.m3d__gl'), tip = wrap.querySelector('.m3d__tip'), card = wrap.querySelector('.m3d__card'), live = wrap.querySelector('[data-live]');
   const lbls = [...wrap.querySelectorAll('[data-lc]')].map((el) => { const a = D.areas[el.dataset.lc]; return { el, v: new THREE.Vector3(a[2] / K, 0.25, -a[3] / K) }; });
 
   let renderer;
@@ -93,6 +95,24 @@ export default function open3d(o) {
   const pinGeo = new THREE.ConeGeometry(0.055, 0.22, 8); pinGeo.rotateX(Math.PI); pinGeo.translate(0, 0.17, 0);
   const matT = new THREE.MeshStandardMaterial({ roughness: 0.4, metalness: 0.1, emissive: 0x2a0a30, transparent: true, opacity: 0.9 });
   const matP = new THREE.MeshStandardMaterial({ roughness: 0.35, metalness: 0.2, emissive: 0x1a0820 });
+  // maják vybraného místa: světelný sloup a pulzující kruh (pulzuje jen chvíli po příletu, pak stojí – žádné trvalé překreslování)
+  const beacon = new THREE.Group(); beacon.visible = false; scene.add(beacon);
+  const beamGeo = new THREE.CylinderGeometry(0.018, 0.05, 1.6, 10, 1, true); beamGeo.translate(0, 0.8, 0);
+  const matB = new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.55, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide });
+  const ringGeo = new THREE.RingGeometry(0.09, 0.13, 40); ringGeo.rotateX(-Math.PI / 2);
+  const matR = new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.9, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide });
+  const beam = new THREE.Mesh(beamGeo, matB), ring = new THREE.Mesh(ringGeo, matR), ring2 = new THREE.Mesh(ringGeo, matR.clone());
+  beacon.add(beam, ring, ring2);
+  let selIt = null, pulseEnd = 0; const cardV = new THREE.Vector3();
+  // trasa sběru (z map.js): zářící čára nad zemí v pořadí zastávek
+  let routeLine = null; let routeData = o.route || null;
+  const matL = new THREE.LineBasicMaterial({ color: 0xff3e9a, transparent: true, opacity: 0.95, depthTest: false });
+  const drawRoute = () => {
+    if (routeLine) { scene.remove(routeLine); routeLine.geometry.dispose(); routeLine = null; }
+    const its = routeData && routeData.its; if (!its || its.length < 2) return;
+    const g = new THREE.BufferGeometry().setFromPoints(its.map((it) => new THREE.Vector3(it[7] / K, 0.09, -it[8] / K)));
+    routeLine = new THREE.Line(g, matL); routeLine.renderOrder = 2; scene.add(routeLine);
+  };
   const build = () => {
     for (const m of [towers, pins]) if (m) { scene.remove(m); m.dispose(); }
     const by = new Map(); for (const it of items) { if (it[7] == null) continue; const a = it[2] && D.areas[it[2]] ? it[2] : null; if (!a || D.areas[a][2] == null) continue; if (!by.has(a)) by.set(a, []); by.get(a).push(it); }
@@ -104,6 +124,7 @@ export default function open3d(o) {
     pinItems.forEach((it, i) => pins.setColorAt(i, o.found[it[0]] ? new THREE.Color(0x6b6580) : hex(D.layers[it[1]].c))); pinScale = 0; scalePins();
     for (const m of [towers, pins]) { if (m.instanceColor) m.instanceColor.needsUpdate = true; m.computeBoundingSphere(); }
     scene.add(towers); scene.add(pins); setMode(showPins); dirty = true;
+    if (selIt && !pinItems.includes(selIt)) unselect(); else if (selIt) paintCard();
   };
   // velikost značek podle vzdálenosti kamery (po krocích, ať se 1 200 matic nepřepočítává každý snímek)
   let pinScale = 0;
@@ -125,18 +146,47 @@ export default function open3d(o) {
   };
   const size = () => { const r = host.getBoundingClientRect(); if (!r.width || !r.height) return; renderer.setSize(r.width, r.height, false); camera.aspect = r.width / r.height; camera.updateProjectionMatrix(); dirty = true; kick(); };
   const v = new THREE.Vector3();
-  const labels = () => { const r = host.getBoundingClientRect(); for (const l of lbls) { v.copy(l.v).project(camera); const vis = v.z < 1 && Math.abs(v.x) < 1.05 && Math.abs(v.y) < 1.05 && cur.d > 3; l.el.style.opacity = vis ? '1' : '0'; if (vis) l.el.style.transform = `translate(${((v.x + 1) / 2) * r.width}px,${((1 - v.y) / 2) * r.height}px) translate(-50%,-50%)`; } };
+  const labels = () => { const r = host.getBoundingClientRect(); for (const l of lbls) { v.copy(l.v).project(camera); const vis = v.z < 1 && Math.abs(v.x) < 1.05 && Math.abs(v.y) < 1.05 && cur.d > 3; l.el.style.opacity = vis ? '1' : '0'; if (vis) l.el.style.transform = `translate(${((v.x + 1) / 2) * r.width}px,${((1 - v.y) / 2) * r.height}px) translate(-50%,-50%)`; }
+    if (selIt && !card.hidden) { cardV.set(selIt[7] / K, 1.65 * beacon.scale.y, -selIt[8] / K).project(camera); const narrow = r.width < 560; const hw = card.offsetWidth / 2; const x = narrow ? r.width / 2 : clamp(((cardV.x + 1) / 2) * r.width, hw + 12, r.width - 66 - hw), y = narrow ? r.height - 30 : clamp(((1 - cardV.y) / 2) * r.height, card.offsetHeight + 64, r.height - 10); card.style.transform = `translate(${x}px,${y}px) translate(-50%,-100%)`; card.classList.toggle('is-off', !narrow && cardV.z > 1); } };
   const frame = (now) => {
     raf = 0; if (dead || !onScreen || document.hidden) return;
     if (now - last < 1000 / FPS - 2) { raf = requestAnimationFrame(frame); return; }
     const dt = Math.min(0.05, (now - (last || now)) / 1000) || 0.016; last = now;
     const k = 1 - Math.exp(-dt * 5.5); let moving = false;
     for (const key of ['x', 'z', 'd', 'az', 'p']) { const dv = tgt[key] - cur[key]; if (Math.abs(dv) > 1e-4) { cur[key] += dv * k; moving = true; } else cur[key] = tgt[key]; }
-    if (moving || dirty) { place(); if (showPins) scalePins(); renderer.render(scene, camera); labels(); dirty = false; }
-    if (moving) raf = requestAnimationFrame(frame);
+    const pulsing = beacon.visible && now < pulseEnd;
+    if (beacon.visible) { const s = clamp(cur.d / 6, 0.35, 2.2); beacon.scale.set(s, s, s); const ph = ((now / 1100) % 1); ring2.scale.setScalar(pulsing ? 1 + ph * 2.2 : 1.9); ring2.material.opacity = pulsing ? 0.85 * (1 - ph) : 0.25; }
+    if (moving || dirty || pulsing) { place(); if (showPins) scalePins(); renderer.render(scene, camera); labels(); dirty = false; }
+    if (moving || pulsing) raf = requestAnimationFrame(frame);
   };
   const kick = () => { if (!raf && !dead) raf = requestAnimationFrame(frame); };
   const go = (p) => { Object.assign(tgt, p); tgt.d = clamp(tgt.d, ...LIM.d); tgt.p = clamp(tgt.p, ...LIM.p); tgt.x = clamp(tgt.x, LAND.x0 / K, LAND.x1 / K); tgt.z = clamp(tgt.z, -LAND.y1 / K, -LAND.y0 / K); kick(); };
+  const paintCard = () => {
+    const it = selIt; const l = D.layers[it[1]]; const i = pinItems.indexOf(it);
+    card.querySelector('[data-ct]').textContent = it[3] || l.n;
+    card.querySelector('[data-cs]').textContent = [it[3] ? l.n : '', it[4] || '', it[2] && D.areas[it[2]] ? D.areas[it[2]][0] : '', o.found[it[0]] ? '✓ ' + t('found', 'Found') : ''].filter(Boolean).join(' · ');
+    const dsc = card.querySelector('[data-cd]'); const d = String(it[5] || ''); dsc.textContent = d.length > 120 ? d.slice(0, 117).replace(/\s+\S*$/, '') + '…' : d; dsc.hidden = !d;
+    card.querySelector('[data-cn]').textContent = `${i + 1} / ${pinItems.length}`;
+    card.style.setProperty('--c', l.c); card.querySelectorAll('[data-cstep]').forEach((b) => { b.disabled = pinItems.length < 2; });
+  };
+  // přelet k jednomu místu: značky, maják, karta s krokováním po výsledcích (pořadí jako v seznamu vlevo)
+  const select = (it, opt = {}) => {
+    if (!it || it[7] == null) return false; if (!pinItems.includes(it)) { items = items.concat([it]); build(); }
+    selIt = it; if (!showPins) setMode(true);
+    beacon.position.set(it[7] / K, 0.02, -it[8] / K); const col = hex(D.layers[it[1]].c); matB.color.copy(col); matR.color.copy(col); ring2.material.color.copy(col); beacon.visible = true;
+    card.hidden = false; paintCard();
+    go({ x: it[7] / K, z: -it[8] / K, d: clamp(opt.d || Math.min(tgt.d, 3.2), 1.2, 6), p: 0.95, az: tgt.az + (opt.turn === false ? 0 : 0.25) });
+    pulseEnd = performance.now() + 3200; dirty = true; kick();
+    live.textContent = `${it[3] || D.layers[it[1]].n}, ${D.layers[it[1]].n}`;
+    if (o.onSelect) o.onSelect(it);
+    return true;
+  };
+  const step = (dir) => { if (!pinItems.length) return; const i = selIt ? pinItems.indexOf(selIt) : -1; select(pinItems[(i + dir + pinItems.length) % pinItems.length], { turn: false }); };
+  function unselect() { selIt = null; beacon.visible = false; card.hidden = true; dirty = true; kick(); }
+  card.addEventListener('click', (e) => {
+    const b = e.target.closest('button'); if (!b) return;
+    if (b.dataset.cstep) step(+b.dataset.cstep); else if ('c2d' in b.dataset) { const it = selIt; close(); o.onPick && o.onPick(it); } else if ('cx' in b.dataset) { unselect(); host.focus({ preventScroll: true }); }
+  });
   const flyTo = (id) => {
     if (!id) { go({ x: CX, z: CZ, d: 22, p: 0.9 }); return; }
     const g = D.areas[id]; if (!g) return; const b = g[5]; const ext = b ? Math.max(b[2] - b[0], b[3] - b[1]) / K : 3;
@@ -167,9 +217,9 @@ export default function open3d(o) {
   host.addEventListener('wheel', (e) => { e.preventDefault(); go({ d: tgt.d * Math.exp(clamp(e.deltaY, -120, 120) * 0.0022) }); }, { passive: false });
   wrap.addEventListener('keydown', (e) => {
     if (e.ctrlKey || e.metaKey || e.altKey) return; const k = e.key; const st = 60;
-    if (k === 'Escape') { e.preventDefault(); close(); return; }
-    if (e.target !== host) return;
-    const m = { ArrowLeft: () => panBy(st, 0), ArrowRight: () => panBy(-st, 0), ArrowUp: () => panBy(0, st), ArrowDown: () => panBy(0, -st), q: () => go({ az: tgt.az + 0.3 }), e: () => go({ az: tgt.az - 0.3 }), PageUp: () => go({ p: tgt.p - 0.15 }), PageDown: () => go({ p: tgt.p + 0.15 }), '+': () => go({ d: tgt.d * 0.75 }), '=': () => go({ d: tgt.d * 0.75 }), '-': () => go({ d: tgt.d * 1.33 }), p: () => setMode(!showPins), 0: () => flyTo('') }[k.length === 1 ? k.toLowerCase() : k];
+    if (k === 'Escape') { e.preventDefault(); if (selIt) { unselect(); host.focus({ preventScroll: true }); } else close(); return; }
+    if (e.target !== host && !(card.contains(e.target) && /^[[\]]$/.test(k))) return;
+    const m = { ArrowLeft: () => panBy(st, 0), ArrowRight: () => panBy(-st, 0), ArrowUp: () => panBy(0, st), ArrowDown: () => panBy(0, -st), q: () => go({ az: tgt.az + 0.3 }), e: () => go({ az: tgt.az - 0.3 }), PageUp: () => go({ p: tgt.p - 0.15 }), PageDown: () => go({ p: tgt.p + 0.15 }), '+': () => go({ d: tgt.d * 0.75 }), '=': () => go({ d: tgt.d * 0.75 }), '-': () => go({ d: tgt.d * 1.33 }), p: () => setMode(!showPins), 0: () => flyTo(''), ']': () => step(1), '[': () => step(-1), n: () => step(1), Enter: () => selIt && card.querySelector('[data-c2d]').click() }[k.length === 1 ? k.toLowerCase() : k];
     if (m) { e.preventDefault(); e.stopPropagation(); m(); }
   });
 
@@ -190,7 +240,7 @@ export default function open3d(o) {
     if (!click) { hover(h); return; }
     if (!h) return;
     if (h.kind === 'tower') { const a = towerAreas[h.i].a; flyTo(a); o.onArea && o.onArea(a); }
-    else { const it = pinItems[h.i]; close(); o.onPick && o.onPick(it); }
+    else select(pinItems[h.i], { turn: false });
   };
 
   // ---------- životní cyklus ----------
@@ -204,5 +254,7 @@ export default function open3d(o) {
     renderer.dispose(); renderer.forceContextLoss?.(); wrap.remove(); o.onClose && o.onClose(view);
   }
   build(); size(); place(); host.focus({ preventScroll: true });
-  return { close, update(list) { items = list; build(); }, get open() { return !dead; } };
+  if (o.focus) setTimeout(() => select(o.focus), 350);
+  drawRoute();
+  return { close, update(list, r) { items = list; routeData = r || null; build(); drawRoute(); dirty = true; kick(); }, focus: (it) => select(it), get open() { return !dead; } };
 }
