@@ -28,7 +28,7 @@ const write = writer(OUT);
 
 // ================= DATA =================
 const dbf = (n) => readJson(path.join(ROOT, 'content/db', n + '.json')) || { items: [] };
-const D = {}; for (const n of ['vehicles', 'weapons', 'characters', 'factions', 'regions', 'places', 'animals', 'missions', 'trophies', 'collectibles', 'cheats', 'radio', 'timeline', 'faq', 'glossary', 'videos']) D[n] = dbf(n);
+const D = {}; for (const n of ['vehicles', 'weapons', 'characters', 'factions', 'regions', 'places', 'animals', 'missions', 'trophies', 'collectibles', 'cheats', 'radio', 'timeline', 'faq', 'glossary', 'videos', 'strangers']) D[n] = dbf(n);
 D.game = readJson(path.join(ROOT, 'content/db/game.json')) || { facts: [], editions: [], ratings: [] };
 const MEDIA = readJson(path.join(ROOT, 'content/db/media-core.json')) || { creators: [], videos: [], communities: [] };
 const ITEMS = (n) => D[n].items || [];
@@ -119,7 +119,7 @@ for (const lang of LANGS) {
   const base = lang === LANGS[0] ? '/' : `/${lang}/`;
   const P = {
     home: base, guides: `${base}${S.guides}/`, chapter: (id) => `${base}${S.chapter}/${C[id][2]}/`, guide: (a) => (a._hub ? P[a._hub] : `${base}${S.guide}/${a._slug[lang]}/`),
-    missions: `${base}${S.missions}/`, vehicles: `${base}${S.vehicles}/`, vehicle: (id) => `${base}${S.vehicle}/${id}/`, weapons: `${base}${S.weapons}/`, weapon: (id) => `${base}${S.weapon}/${id}/`,
+    strangers: `${base}${S.strangers}/`, missions: `${base}${S.missions}/`, vehicles: `${base}${S.vehicles}/`, vehicle: (id) => `${base}${S.vehicle}/${id}/`, weapons: `${base}${S.weapons}/`, weapon: (id) => `${base}${S.weapon}/${id}/`,
     characters: `${base}${S.characters}/`, character: (id) => `${base}${S.character}/${id}/`, factions: `${base}${S.factions}/`, map: `${base}${S.map}/`, region: (id) => `${base}${S.region}/${id}/`,
     wildlife: `${base}${S.wildlife}/`, trophies: `${base}${S.trophies}/`, collectibles: `${base}${S.collectibles}/`, cheats: `${base}${S.cheats}/`, radio: `${base}${S.radio}/`, timeline: `${base}${S.timeline}/`,
     game: `${base}${S.game}/`, faq: `${base}${S.faq}/`, glossary: `${base}${S.glossary}/`, compare: `${base}${S.compare}/`, quiz: `${base}${S.quiz}/`, tracker: `${base}${S.tracker}/`, search: `${base}${S.search}/`,
@@ -186,7 +186,7 @@ for (const lang of LANGS) {
 
   // ---------- layout ----------
   const navGuides = CHAPTERS.map((id) => `<a href="${href(P.chapter(id))}">${motif(id)}<span><b>${esc(C[id][0])}</b><small>${esc(C[id][1])}</small></span></a>`).join('');
-  const dbLinks = [['missions', P.missions], ['vehicles', P.vehicles], ['weapons', P.weapons], ['characters', P.characters], ['factions', P.factions], ['map', P.map], ['trophies', P.trophies], ['collectibles', P.collectibles], ['cheats', P.cheats], ['radio', P.radio], ['wildlife', P.wildlife], ['clubs', P.clubs]];
+  const dbLinks = [['missions', P.missions], ['strangers', P.strangers], ['vehicles', P.vehicles], ['weapons', P.weapons], ['characters', P.characters], ['factions', P.factions], ['map', P.map], ['trophies', P.trophies], ['collectibles', P.collectibles], ['cheats', P.cheats], ['radio', P.radio], ['wildlife', P.wildlife], ['clubs', P.clubs]];
   const toolLinks = [['tracker', P.tracker], ['hundred', P.hundred], ['compare', P.compare], ...(MONEY.length ? [['money', P.money]] : []), ['quiz', P.quiz], ['persona', P.persona], ['map', P.map], ['search', P.search]];
   const gameLinks = [['game', P.game], ['trailers', P.trailers], ['timeline', P.timeline], ['cast', P.cast], ['faq', P.faq], ['glossary', P.glossary], ['videos', P.videos], ['creators', P.creators], ['whatsnew', P.whatsnew]];
   const megaItem = ([k, u]) => `<a href="${href(u)}">${TOOL_ICO[k] || ICONS.book}<span><b>${esc(t.dbNames[k])}</b><small>${esc(t.dbDesc[k] || '')}</small></span></a>`;
@@ -405,7 +405,7 @@ ${related.length ? `<section class="box"><h2>${t.related}</h2><ul class="srcs">$
   const mByCh = {}; for (const m of missionOrder) (mByCh[m.chapter] ||= []).push(m);
   page(P.missions, {
     title: t.dbNames.missions, desc: t.dbDesc.missions, alt: altSeg('missions'), ld: ldCrumbs([[P.missions, t.dbNames.missions]]),
-    body: `${pageHead(t.dbNames.missions, t.dbDesc.missions, [[null, t.dbNames.missions]])}${road3d()}
+    body: `${pageHead(t.dbNames.missions, t.dbDesc.missions, [[null, t.dbNames.missions]], ITEMS('strangers').length ? `<p><a class="btn btn--ghost btn--sm" href="${href(P.strangers)}">${esc(t.dbNames.strangers)} →</a> <small style="color:var(--ink-3)">${esc(t.dbDesc.strangers)}</small></p>` : '')}${road3d()}
 <section class="band band--tight"><div class="wrap" data-filterable>
 <div class="trk" data-trk-group="missions"><div class="ring"><span>0%</span></div><div class="trk__txt"><b data-trk-txt></b><small>${t.trackerNote}</small></div><button class="btn btn--ghost btn--sm" type="button" data-trk-reset="missions">${t.resetP}</button></div>
 ${filterBar({ sp: true, extra: `<select class="finput" data-f="type" aria-label="${t.filter}"><option value="">${t.all}</option>${[...new Set(ITEMS('missions').map((m) => m.type))].map((k) => `<option value="${k}">${esc(t.mtypes[k] || k)}</option>`).join('')}</select><span class="chips" role="group" aria-label="${esc(t.whoH)}">${[['jason', t.whoJ], ['lucia', t.whoL], ['both', t.whoB]].map(([v, n]) => `<button class="chip" type="button" data-f-chip="who" data-v="${v}" aria-pressed="false">${esc(n)}</button>`).join('')}<button class="chip" type="button" data-f-chip="flag" data-v="missable" aria-pressed="false">${t.missable}</button></span>` })}
@@ -414,7 +414,70 @@ ${Object.entries(mByCh).map(([ch, ms]) => `<div class="chgroup"><h2>${t.cols.cha
   });
   for (const m of ITEMS('missions')) { const w = WALK[m.id]; addS({ y: 'mission', t: m.name, s: `${t.cols.chapter} ${m.chapter}${m.giver ? ' · ' + m.giver : ''}${m.protagonist ? ' · ' + m.protagonist : ''}`, c: t.dbNames.missions, k: m.type, u: w ? P.guide(w) : P.missions + '#' + m.id, sp: m.spoiler ? m.chapter || 6 : 0, w: 1.1 }); }
 
+  // ================= STRANGERS & FREAKS: všechny vedlejší linky s odškrtáváním (trk strangers:<linka>:<n>) =================
+  if (ITEMS('strangers').length) {
+    const sf = t.sf; const SFI = ITEMS('strangers'); const nMis = SFI.reduce((n, q) => n + q.missions.length, 0);
+    const mByName = new Map(ITEMS('missions').map((m) => [norm(m.name), m]));
+    const sfGuides = (q) => GUIDES.filter((a) => !a.spoiler && a.kind !== 'walkthrough' && [q.giver, q.alias].filter(Boolean).some((n) => new RegExp(`\\b${n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`).test(a.title.en))).slice(0, 3);
+    const whoOf = (q) => [...new Set([q.who, ...q.missions.map((m) => m.who)].filter(Boolean))];
+    const flagsOf = (q) => [q.trophy ? 'trophy' : '', q.missions.some((m) => m.missable) ? 'missable' : '', q.own ? 'own' : '', q.ue ? 'ue' : ''].filter(Boolean).join(' ');
+    const groups = [0, 1, 2, 3, 4].map((c) => [c, SFI.filter((q) => q.chapter === c)]).filter(([, l]) => l.length);
+    const card = (q) => { const who = whoOf(q); const gd = sfGuides(q);
+      return `<article class="sfc" id="${esc(q.id)}" data-row data-who="${who.join(' ')}" data-flag="${flagsOf(q)}" data-text="${esc(norm([q.giver, q.alias, ...q.missions.map((m) => m.name)].join(' ')))}" data-trk-group="strangers:${esc(q.id)}">
+<header class="sfc__h"><h3>${esc(q.giver)}${q.alias ? ` <small>${esc(q.alias)}</small>` : ''}</h3><span class="sfc__n" data-trk-txt>0/${q.missions.length}</span></header>
+<p class="sfc__b">${q.trophy ? `<span class="badge b-ok">${esc(sf.trophyY)}</span>` : q.trophy === null ? `<span class="badge b-rep">${esc(sf.trophyQ)}</span>` : ''}${q.own ? `<span class="badge b-kind">${esc(sf.own)}</span>` : ''}${q.who === 'jason' ? `<span class="badge who who--jason">${esc(t.whoJ)}</span>` : q.who === 'lucia' ? `<span class="badge who who--lucia">${esc(t.whoL)}</span>` : ''}${q.ue ? `<span class="badge b-spoil">${esc(sf.ue)}</span>` : ''}</p>
+<ol class="sfc__m">${q.missions.map((m, i) => { const db = mByName.get(norm(m.name)); const w = db && WALK[db.id]; return `<li><label><input type="checkbox" class="check" data-trk="strangers:${esc(q.id)}:${i + 1}" aria-label="${t.done}: ${esc(m.name)}"><span>${w ? `<a href="${href(P.guide(w))}">${esc(m.name)}</a>` : esc(m.name)}</span></label>${m.missable ? ` <span class="badge b-spoil">${t.missable}</span>` : ''}${m.who === 'jason' ? ` <span class="badge who who--jason">${esc(t.whoJ)}</span>` : m.who === 'lucia' ? ` <span class="badge who who--lucia">${esc(t.whoL)}</span>` : ''}${m.night ? ` <span class="badge b-kind">${esc(sf.night)}</span>` : ''}</li>`; }).join('')}</ol>
+${q.note ? `<p class="sfc__note">${esc(tx(q.note))}</p>` : ''}${gd.length ? `<p class="sfc__g">${esc(sf.guides)}: ${gd.map((a) => `<a href="${href(P.guide(a))}">${esc(tx(a.title))}</a>`).join(' · ')}</p>` : ''}</article>`; };
+    page(P.strangers, {
+      title: sf.title, desc: `${sf.lead}`.slice(0, 158), alt: altSeg('strangers'), lastmod: D.strangers.updated,
+      ld: [ldCrumbs([[P.missions, t.dbNames.missions], [P.strangers, t.dbNames.strangers]]), { '@context': 'https://schema.org', '@type': 'ItemList', name: sf.list, numberOfItems: SFI.length, itemListElement: SFI.map((q, i) => ({ '@type': 'ListItem', position: i + 1, name: q.giver + (q.alias ? ` (${q.alias})` : ''), url: abs(P.strangers + '#' + q.id) })) }],
+      body: `${pageHead(sf.h1, sf.lead, [[P.missions, t.dbNames.missions], [null, t.dbNames.strangers]])}
+<section class="band band--tight"><div class="wrap" data-filterable>
+<div class="trk" data-trk-group="strangers"><div class="ring"><span>0%</span></div><div class="trk__txt"><b data-trk-txt></b><small>${esc(sf.questlines(SFI.length))} · ${esc(sf.missionsN(nMis))} · ${t.trackerNote}</small></div><button class="btn btn--ghost btn--sm" type="button" data-trk-reset="strangers">${t.resetP}</button></div>
+<aside class="note sf-trophy"><strong>${esc(sf.trophyH)}</strong><p>${esc(sf.trophyP)}</p></aside>
+${filterBar({ extra: `<span class="chips" role="group" aria-label="${esc(t.filter)}">${[['who', 'jason', t.whoJ], ['who', 'lucia', t.whoL], ['flag', 'trophy', sf.fTrophy], ['flag', 'missable', t.missable], ['flag', 'own', sf.own]].map(([k, v, n]) => `<button class="chip" type="button" data-f-chip="${k}" data-v="${v}" aria-pressed="false">${esc(n)}</button>`).join('')}</span>` })}
+${groups.map(([c, l]) => `<div class="chgroup"><h2>${esc(c ? sf.ch(c) : sf.any)}</h2><span class="badge b-kind">${esc(sf.questlines(l.length))}</span></div><div class="sfgrid">${l.map(card).join('')}</div>`).join('')}
+<p class="sf-src">${esc(sf.src)}</p>${srcList(D.strangers.sources)}
+</div></section>`,
+    });
+    for (const q of SFI) addS({ y: 'mission', t: `${q.giver}${q.alias ? ' (' + q.alias + ')' : ''} – Strangers & Freaks`, s: q.missions.map((m) => m.name).join(', '), c: t.dbNames.strangers, k: 'strangers ' + (q.alias || ''), u: P.strangers + '#' + q.id, w: 1.1 });
+  }
+
   // ================= VOZIDLA =================
+  const decimal = (x) => (lang === 'en' ? String(x) : String(x).replace('.', ','));
+  // Prostor statistik: bodový graf všech aut/zbraní. 2D SVG hned (odkazy, bez JS), 3D (three.js, stats3d.js) až na kliknutí.
+  const S3COL = ['#FF3E9A', '#2EE6D6', '#FFD36E', '#8B5CF6', '#FF8A3D', '#7CF29A', '#5AA9FF', '#FF6A5B', '#C9A7FF', '#B8E04A', '#FFB0D6', '#4FD1FF', '#E0B07A', '#9EA7FF', '#F2F2F2', '#FF9F1C'];
+  const statSpace = (kind) => {
+    const L = t.s3d; const veh = kind === 'vehicle';
+    const keys = veh ? ['speed', 'handling', 'acceleration'] : ['damage', 'accuracy', 'range'];
+    const grpOf = (it) => (veh ? it.class : it.category); const url = veh ? P.vehicle : P.weapon;
+    const pts = ITEMS(veh ? 'vehicles' : 'weapons').filter((it) => keys.every((k) => typeof it[k] === 'number'));
+    if (pts.length < 8) return '';
+    const cnt = {}; for (const p of pts) cnt[grpOf(p)] = (cnt[grpOf(p)] || 0) + 1;
+    const groups = Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a] || a.localeCompare(b));
+    const col = (g) => S3COL[groups.indexOf(g) % S3COL.length];
+    const ax = keys.map((k) => { const v = pts.map((p) => p[k]); return { k, l: t.stats[k], min: Math.max(0, Math.floor(Math.min(...v)) - (Math.min(...v) % 1 === 0 ? 1 : 0)), max: Math.min(10, Math.ceil(Math.max(...v))) }; });
+    const sum = (p) => keys.reduce((a, k) => a + p[k], 0);
+    const order = pts.slice().sort((a, b) => sum(b) - sum(a) || a.name.localeCompare(b.name));
+    const top = order.slice(0, 3);
+    // 2D: x = 1. statistika, y = 2., velikost = 3.
+    const W = 640, H = 400, PL = 54, PR = 18, PT = 18, PB = 50;
+    const sx = (v) => PL + (v - ax[0].min) / (ax[0].max - ax[0].min) * (W - PL - PR);
+    const sy = (v) => H - PB - (v - ax[1].min) / (ax[1].max - ax[1].min) * (H - PT - PB);
+    const sr = (v) => 4 + (v - ax[2].min) / Math.max(0.1, ax[2].max - ax[2].min) * 7;
+    const ticks = (a) => { const out = []; for (let v = a.min; v <= a.max + 1e-9; v += a.max - a.min > 5 ? 2 : 1) out.push(v); return out; };
+    const tip = (p) => `${p.name} – ${keys.map((k) => `${t.stats[k]} ${decimal(p[k])}`).join(' · ')}`;
+    const svg = `<svg class="s3d__svg" viewBox="0 0 ${W} ${H}" aria-label="${esc(L.chart2d(ax[0].l, ax[1].l, ax[2].l))}"><g class="s3d__grid">${ticks(ax[0]).map((v) => `<line x1="${sx(v).toFixed(1)}" x2="${sx(v).toFixed(1)}" y1="${PT}" y2="${H - PB}"/><text x="${sx(v).toFixed(1)}" y="${H - PB + 18}" text-anchor="middle">${decimal(v)}</text>`).join('')}${ticks(ax[1]).map((v) => `<line x1="${PL}" x2="${W - PR}" y1="${sy(v).toFixed(1)}" y2="${sy(v).toFixed(1)}"/><text x="${PL - 8}" y="${(sy(v) + 4).toFixed(1)}" text-anchor="end">${decimal(v)}</text>`).join('')}</g><text class="s3d__axl" x="${W - PR}" y="${H - 8}" text-anchor="end">${esc(ax[0].l)} →</text><text class="s3d__axl" x="14" y="${PT}" transform="rotate(-90 14 ${PT})" text-anchor="end">${esc(ax[1].l)} →</text>
+${pts.slice().sort((a, b) => b[keys[2]] - a[keys[2]]).map((p) => `<a href="${href(url(p.id))}" data-g="${esc(grpOf(p))}"><circle cx="${sx(p[keys[0]]).toFixed(1)}" cy="${sy(p[keys[1]]).toFixed(1)}" r="${sr(p[keys[2]]).toFixed(1)}" fill="${col(grpOf(p))}"/><title>${esc(tip(p))}</title></a>`).join('')}
+${top.map((p, i) => `<text class="s3d__top" x="${(sx(p[keys[0]]) + (sx(p[keys[0]]) > W - 150 ? -10 : 10)).toFixed(1)}" y="${(sy(p[keys[1]]) - 8 + i * 15).toFixed(1)}" text-anchor="${sx(p[keys[0]]) > W - 150 ? 'end' : 'start'}">${i + 1}. ${esc(p.name)}</text>`).join('')}</svg>`;
+    const data = { ax, groups: groups.map((g) => ({ g, c: col(g) })), pts: pts.map((p) => ({ n: p.name, u: href(url(p.id)), g: grpOf(p), v: keys.map((k) => p[k]) })), top: top.map((p) => pts.indexOf(p)), L: { openIt: L.openIt, err: L.err } };
+    return `<section class="band band--tight s3d" data-s3d data-src="${asset('/assets/stats3d.js')}?v=${site.updated}"><div class="wrap">
+<div class="sec-head"><div><h2 class="h-sec">${esc(veh ? L.hV : L.hW)}</h2><p class="s3d__lead">${esc((veh ? L.leadV : L.leadW)(pts.length))}</p></div><button class="btn btn--light btn--sm" type="button" data-s3d-go hidden><span class="s3d__on">${esc(L.open3d)}</span><span class="s3d__off">${esc(L.open2d)}</span></button></div>
+<div class="s3d__chips chips" role="group" aria-label="${esc(L.groups)}"><button class="chip" type="button" data-s3d-all aria-pressed="true">${esc(L.all)}</button>${groups.map((g) => `<button class="chip s3d__chip" type="button" data-s3d-g="${esc(g)}" aria-pressed="false" style="--c:${col(g)}"><i></i>${esc(g)} <small>${cnt[g]}</small></button>`).join('')}</div>
+<figure class="s3d__fig"><div class="s3d__stage" data-loading="${esc(L.loading)}">${svg}<div class="s3d__gl" role="application" aria-label="${esc(L.alt(pts.length))}" tabindex="-1"></div><span class="s3d__tip" aria-hidden="true"></span><div class="s3d__ui"><span class="s3d__btns"><button class="iconbtn" type="button" data-s3d-step="-1" aria-label="${esc(L.prev)}">‹</button><button class="iconbtn" type="button" data-s3d-step="1" aria-label="${esc(L.next)}">›</button><button class="iconbtn" type="button" data-s3d-z="1" aria-label="${esc(L.zin)}">+</button><button class="iconbtn" type="button" data-s3d-z="-1" aria-label="${esc(L.zout)}">−</button></span><p class="s3d__card" aria-live="polite"></p></div></div>
+<figcaption><span class="s3d__size">${esc(L.size(ax[2].l))}</span><span class="s3d__hint"> · ${esc(L.hint)}</span><br><b>${esc(L.top)}:</b> ${top.map((p) => `<a href="${href(url(p.id))}">${esc(p.name)}</a>`).join(', ')}</figcaption></figure>
+<script type="application/json" class="s3d__data">${json(data)}</script></div></section>`;
+  };
   const CMPDATA = {};
   const vclasses = [...new Set(ITEMS('vehicles').map((v) => v.class))].sort();
   page(P.vehicles, {
@@ -423,10 +486,9 @@ ${Object.entries(mByCh).map(([ch, ms]) => `<div class="chgroup"><h2>${t.cols.cha
 <section class="band band--tight"><div class="wrap" data-filterable>${filterBar({ extra: `<select class="finput" data-f="cls" aria-label="${t.cols.class}"><option value="">${t.cols.class}: ${t.all}</option>${vclasses.map((c) => `<option value="${esc(c)}">${esc(c)}</option>`).join('')}</select>` })}
 <div class="tblwrap"><table data-sortable><thead><tr><th data-sort="txt">${t.cols.name}</th><th data-sort="txt">${t.cols.class}</th><th data-sort="txt">${t.cols.manufacturer}</th><th data-sort="num">${t.stats.speed}</th><th data-sort="num">${t.stats.acceleration}</th><th data-sort="num">${t.stats.handling}</th><th></th></tr></thead><tbody>
 ${ITEMS('vehicles').slice().sort((a, b) => (b.speed ?? -1) - (a.speed ?? -1)).map((v) => `<tr data-row data-cls="${esc(v.class)}" data-text="${esc(norm(v.name + ' ' + (v.manufacturer || '') + ' ' + v.class))}"><td><a href="${href(P.vehicle(v.id))}">${esc(v.name)}</a>${v.edition === 'ultimate' ? ` <span class="badge b-spoil">UE</span>` : ''}${v.unique ? ` <span class="badge b-ok">${t.unique}</span>` : ''}</td><td>${esc(v.class)}</td><td>${esc(v.manufacturer || '–')}</td>${statbar(v.speed)}${statbar(v.acceleration)}${statbar(v.handling)}<td><button class="cmpbtn" type="button" data-cmp="vehicle:${esc(v.id)}">${t.compareAdd}</button></td></tr>`).join('')}
-</tbody></table></div><p style="color:var(--ink-3);font-size:14px;margin-top:12px">${esc(t.statsSource)}</p></div></section>`,
+</tbody></table></div><p style="color:var(--ink-3);font-size:14px;margin-top:12px">${esc(t.statsSource)}</p></div></section>${statSpace('vehicle')}`,
   });
   // 3D srovnání se třídou na stránce vozidla/zbraně (CSS 3D, bez knihovny; bez JS se sloupce ukážou rovnou)
-  const decimal = (x) => (lang === 'en' ? String(x) : String(x).replace('.', ','));
   const classFig = (it, peers, keys, grp, url) => {
     const cc = t.classCmp; const ks = keys.filter((k) => it[k] != null);
     const pool = peers.filter((x) => ks.filter((k) => x[k] != null).length >= 2);
@@ -465,7 +527,7 @@ ${similar.length ? `<h2>${t.similar}</h2><ul>${similar.map((s) => `<li><a href="
 <section class="band band--tight"><div class="wrap" data-filterable>${filterBar({ extra: wcats.map((c) => `<button class="chip" type="button" data-f-chip="cat" data-v="${esc(c)}">${esc(c)}</button>`).join('') })}
 <div class="tblwrap"><table data-sortable><thead><tr><th data-sort="txt">${t.cols.name}</th><th data-sort="txt">${t.cols.category}</th><th data-sort="num">${t.stats.damage}</th><th data-sort="num">${t.stats.accuracy}</th><th data-sort="num">${t.stats.range}</th><th data-sort="num" class="num">${t.cols.magazine}</th><th data-sort="num" class="num">${t.cols.price}</th><th></th></tr></thead><tbody>
 ${ITEMS('weapons').map((w) => `<tr data-row data-cat="${esc(w.category)}" data-text="${esc(norm(w.name + ' ' + w.category))}"><td><a href="${href(P.weapon(w.id))}">${esc(w.name)}</a></td><td>${esc(w.category)}</td>${statbar(w.damage)}${statbar(w.accuracy)}${statbar(w.range)}<td class="num" data-v="${w.magazine ?? -1}">${w.magazine ?? '–'}</td><td class="num" data-v="${w.price ?? -1}">${w.price != null ? '$' + w.price.toLocaleString('en-US') : '–'}</td><td><button class="cmpbtn" type="button" data-cmp="weapon:${esc(w.id)}">${t.compareAdd}</button></td></tr>`).join('')}
-</tbody></table></div><p style="color:var(--ink-3);font-size:14px;margin-top:12px">${esc(t.statsSource)}</p></div></section>`,
+</tbody></table></div><p style="color:var(--ink-3);font-size:14px;margin-top:12px">${esc(t.statsSource)}</p></div></section>${statSpace('weapon')}`,
   });
   for (const w of ITEMS('weapons')) {
     CMPDATA['weapon:' + w.id] = { key: 'weapon:' + w.id, name: w.name, sub: w.category, u: fu(P.weapon(w.id)), stats: { damage: w.damage, accuracy: w.accuracy, range: w.range, fireRate: w.fireRate } };
@@ -659,7 +721,7 @@ ${COMP.sections.map((sc) => `<h2 class="h-sec hsec__h">${esc(tx(sc.name))} <smal
 ${srcList(COMP.sources)}</div></section>` });
   addS({ y: 'page', t: hp.title, s: hp.lead, c: t.dbNames.tracker, k: '100% checklist completion a long road', u: P.hundred, w: 1.2 });
   page(P.tracker, { title: t.dbNames.tracker, desc: t.dbDesc.tracker, alt: altSeg('tracker'), noindex: false, scripts: h100Cfg,
-    body: `${pageHead(t.dbNames.tracker, t.trackerNote, [[null, t.dbNames.tracker]])}<section class="band band--tight"><div class="wrap narrow"><a class="trk" href="${href(P.hundred)}" style="text-decoration:none;color:var(--ink)"><div class="ring" data-h100-ring><span>0%</span></div><div class="trk__txt"><b>${esc(t.dbNames.hundred)}</b><small>${esc(t.hundredP.est)}</small></div><span class="more">${t.seeAll}</span></a>${sumBox('missions', ITEMS('missions').length, P.missions)}${sumBox('trophies', ITEMS('trophies').length, P.trophies)}${sumBox('collectibles', ITEMS('collectibles').reduce((n, c) => n + (collN(c) || 1), 0), P.collectibles)}${sumBox('wildlife', ITEMS('animals').length, P.wildlife)}${sumBox('cheats', ITEMS('cheats').length, P.cheats)}
+    body: `${pageHead(t.dbNames.tracker, t.trackerNote, [[null, t.dbNames.tracker]])}<section class="band band--tight"><div class="wrap narrow"><a class="trk" href="${href(P.hundred)}" style="text-decoration:none;color:var(--ink)"><div class="ring" data-h100-ring><span>0%</span></div><div class="trk__txt"><b>${esc(t.dbNames.hundred)}</b><small>${esc(t.hundredP.est)}</small></div><span class="more">${t.seeAll}</span></a>${sumBox('missions', ITEMS('missions').length, P.missions)}${sumBox('strangers', ITEMS('strangers').reduce((n, q) => n + q.missions.length, 0), P.strangers)}${sumBox('trophies', ITEMS('trophies').length, P.trophies)}${sumBox('collectibles', ITEMS('collectibles').reduce((n, c) => n + (collN(c) || 1), 0), P.collectibles)}${sumBox('wildlife', ITEMS('animals').length, P.wildlife)}${sumBox('cheats', ITEMS('cheats').length, P.cheats)}
 <p style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px"><button class="btn btn--ghost btn--sm" type="button" data-trk-export>${t.exportP}</button><button class="btn btn--ghost btn--sm" type="button" data-trk-import>${t.importP}</button><button class="btn btn--ghost btn--sm" type="button" data-trk-reset="">${t.resetP}</button></p></div></section>` });
   // kvíz: otázky z ověřených dat
   const ed = (G.editions || []).find((e) => /ultimate/i.test(e.name) && !/upgrade/i.test(e.name));
