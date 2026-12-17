@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "articles": [
   {
    "id": "gta-6-collectibles-and-100-completion-exactly",
@@ -3082,6 +3082,210 @@
     }
    ],
    "updated": "2026-12-16"
+  },
+  {
+   "id": "gta-6-christmas-house-key-lento-rudolph-tao-festive-poodle",
+   "slug": {
+    "en": "gta-6-christmas-house-key-lento-rudolph-tao-festive-poodle",
+    "cs": "vanocni-dum-v-gta-6-key-lento-rudolph-tao-festive-poodle"
+   },
+   "chapter": "tajemstvi",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 Christmas house: location, the Rudolph Tao boat and the Festive Poodle",
+    "cs": "Vánoční dům v GTA 6: kde je, loď Rudolph Tao a pudl Festive Poodle"
+   },
+   "summary": {
+    "en": "A stilt house on Key Lento's waterfront is decked out for Christmas all year round and is worth three WAiNK scans: the house, the Rudolph Tao speedboat and the Festive Poodle. Here's where to find it – and why there's no snow in GTA 6.",
+    "cs": "Dům na kůlech na nábřeží Key Lento je celý rok vyzdobený na Vánoce a vydá na tři skeny ve WAiNK: samotný dům, motorový člun Rudolph Tao a pudla Festive Poodle. Kde ho najdeš – a proč v GTA 6 sníh neuvidíš."
+   },
+   "tags": [
+    "christmas",
+    "holiday",
+    "key-lento",
+    "waink",
+    "curiosity",
+    "standout-vehicle",
+    "animals",
+    "easter-egg"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Key Lento has its own little piece of Christmas. On the island's waterfront stands a red-and-white house on stilts with Santa, his sleigh and reindeer on the roof, candy canes, snowmen and gift boxes around the yard, and a festive speedboat on a trailer out front. It isn't a holiday update or a timed event: the decorations have been there since launch and stay up all year. The lights only come on after dark, so go at night for the best view.",
+      "cs": "Key Lento má svůj kousek Vánoc. Na nábřeží ostrova stojí červenobílý dům na kůlech se Santou, saněmi a soby na střeše, se zahradou plnou cukrových holí, sněhuláků a dárků a se svátečně vyzdobeným motorovým člunem na přívěsu před domem. Nejde o sváteční aktualizaci ani časovou akci: výzdoba tu je od vydání hry a drží se celý rok. Světýlka se rozsvítí až po setmění, takže pro nejhezčí pohled přijeď v noci."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where to find it",
+      "cs": "Kde dům najdeš"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Key Lento, Mariana County – on Sunset Drive along the island's northern waterfront.",
+       "cs": "Key Lento, Mariana County – na Sunset Drive podél severního nábřeží ostrova."
+      },
+      {
+       "en": "Landmarks: just southwest of the Badger R&D Tower and less than 100 m from the Key Lento Fleeca Bank. From Jason's first house it's about half a mile (800 m) to the southwest.",
+       "cs": "Orientační body: kousek jihozápadně od Badger R&D Tower a necelých 100 m od pobočky Fleeca Bank v Key Lento. Od Jasonova prvního domu je to asi 800 m na jihozápad."
+      },
+      {
+       "en": "You can go there as early as Chapter 1, while Jason still lives in Key Lento.",
+       "cs": "Zajet tam můžeš už v 1. kapitole, kdy Jason ještě bydlí v Key Lento."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What to scan with WAiNK",
+      "cs": "Co vyfotit přes WAiNK"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Scan",
+       "cs": "Sken"
+      },
+      {
+       "en": "Counts towards",
+       "cs": "Počítá se do"
+      },
+      {
+       "en": "Note",
+       "cs": "Poznámka"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "The house",
+        "cs": "Dům"
+       },
+       {
+        "en": "Curiosities",
+        "cs": "Curiosities"
+       },
+       {
+        "en": "Counts in daylight too, when the lights are off",
+        "cs": "Započítá se i ve dne, kdy světla nesvítí"
+       }
+      ],
+      [
+       {
+        "en": "Rudolph Tao – a Nagasaki speedboat with a red nose and a holiday greeting",
+        "cs": "Rudolph Tao – motorový člun Nagasaki s červeným nosem a svátečním přáním"
+       },
+       {
+        "en": "Standout Vehicles – Leonida Man set",
+        "cs": "Standout Vehicles – sada Leonida Man"
+       },
+       {
+        "en": "Locked and alarmed, but no tracker. It sits on a trailer, so to take it you need a vehicle with a tow hitch.",
+        "cs": "Je zamčený a má alarm, ale žádný tracker. Stojí na přívěsu, takže na odtažení potřebuješ vůz s tažným zařízením."
+       }
+      ],
+      [
+       {
+        "en": "Festive Poodle – a dog in a Santa outfit",
+        "cs": "Festive Poodle – pes ve vánočním převleku"
+       },
+       {
+        "en": "Animals (Other tab)",
+        "cs": "Animals (záložka Other)"
+       },
+       {
+        "en": "Scan it at the house",
+        "cs": "Vyfoť ho u domu"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Climb onto the roof for a photo next to Santa's sleigh. It doesn't unlock anything – there's no mission, cash or item at the house, the scans are the whole reward.",
+      "cs": "Vylez na střechu a vyfoť se vedle Santových saní. Nic to neodemkne – v domě není mise, peníze ani předmět, odměnou jsou jen skeny."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Is there snow or a Christmas event in GTA 6?",
+      "cs": "Je v GTA 6 sníh nebo vánoční událost?"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "No. As of December 17, 2026, Rockstar hasn't announced a holiday update, a Christmas mission or snow for GTA 6, and the patch notes up to the December 8 update don't mention any. Videos of a snowy Leonida come from modded copies of the game.",
+      "cs": "Ne. K 17. prosinci 2026 Rockstar pro GTA 6 neohlásil sváteční aktualizaci, vánoční misi ani sníh a nic takového nezmiňují ani poznámky k patchům až po aktualizaci z 8. prosince. Videa se zasněženou Leonidou pocházejí z upravených (modovaných) kopií hry."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "The festive period Rockstar announced for December 17 to January 6 is for GTA Online – the multiplayer side of GTA V. It brings snowball deathmatches, a free Maibatsu MonstroCiti and a rare snowfall later in the month, but none of it reaches GTA 6.",
+      "cs": "Sváteční období, které Rockstar ohlásil na 17. prosince až 6. ledna, patří do GTA Online – multiplayeru GTA V. Přináší deathmatche se sněhovými koulemi, Maibatsu MonstroCiti zdarma a později v prosinci i vzácné sněžení, do GTA 6 se ale nic z toho nedostane."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "The only seasonal touch spotted in GTA 6 so far is a Thanksgiving-themed radio ad for Uncle Jack's on WKTT at the end of November. If Rockstar adds anything for Christmas, it will announce it on the Newswire first.",
+      "cs": "Jediná sezónní drobnost, které si hráči v GTA 6 zatím všimli, je reklama na Uncle Jack's v duchu Díkůvzdání, kterou koncem listopadu vysílala stanice WKTT. Pokud Rockstar na Vánoce něco přidá, oznámí to nejdřív na Newswire."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-waink-guide-scanning-locations-cars-animals",
+    "rare-and-unique-cars-in-gta-6",
+    "gta-6-marinas-docks-and-where-to-find-boats",
+    "gta-6-atlantis-sunken-ruins-radio-message"
+   ],
+   "sources": [
+    {
+     "title": "OutputLag – GTA 6 Christmas house location, boat and poodle",
+     "url": "https://outputlag.com/guides/gta-6-christmas-house/"
+    },
+    {
+     "title": "GTA Culture – GTA 6 Christmas house location: Rudolph Tao and Festive Poodle",
+     "url": "https://gtaculture.com/guides/gta-6-christmas-house"
+    },
+    {
+     "title": "6Cheats – GTA 6 Christmas: is there snow, a holiday event or festive content?",
+     "url": "https://www.6cheats.com/en/guides/gta-6-christmas-snow-holiday-event"
+    },
+    {
+     "title": "GameBrief – Is there a GTA 6 Christmas event? Christmas house and snow",
+     "url": "https://www.gamebrief.net/gta-6/gta-6-christmas-event-update-is-there-one"
+    },
+    {
+     "title": "Rockstar Newswire – Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti",
+     "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti"
+    },
+    {
+     "title": "GameLeap – GTA Online: free Maibatsu MonstroCiti and December holiday bonuses",
+     "url": "https://www.gameleap.com/articles/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti"
+    },
+    {
+     "title": "Rockstar Support – GTAVI Title Update 930.087.001 Notes (PS5 / Xbox Series X|S)",
+     "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+    }
+   ],
+   "updated": "2026-12-17"
   }
  ]
 }

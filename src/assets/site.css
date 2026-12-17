@@ -1228,3 +1228,76 @@ html:not(.js) .c3d .c3d__p{height:calc(var(--h) * var(--u))}
 .tl3d__st--here{background:rgba(255,211,110,.18);color:var(--sun)}
 :root[data-theme=light] .tl3d__st--here{color:#8a5a00}
 :root[data-theme=light] .tl3d__st{color:#0b6f67}
+
+/* ---------- Prostor statistik (auta, zbraně): 2D SVG + 3D (three.js) na kliknutí ---------- */
+.s3d .sec-head{align-items:flex-end;gap:16px}
+.s3d__lead{margin:6px 0 0;color:var(--ink-2);max-width:62ch}
+.s3d__chips{margin:6px 0 14px}
+.s3d__chip i{width:10px;height:10px;border-radius:50%;background:var(--c);box-shadow:0 0 8px var(--c)}
+.s3d__chip small{font-family:var(--mono);font-size:11px;opacity:.7}
+.s3d__fig{margin:0}
+.s3d__stage{position:relative;aspect-ratio:16/10;max-height:620px;width:100%;border-radius:var(--r-lg);overflow:hidden;isolation:isolate;border:1px solid rgba(255,236,246,.12);
+  background:radial-gradient(90% 80% at 30% 0%,rgba(139,92,246,.30),transparent 65%),radial-gradient(70% 60% at 100% 100%,rgba(255,62,154,.16),transparent 70%),#140B2E;color:#FFF4EC}
+.s3d__svg{position:absolute;inset:3% 2%;width:96%;height:94%;transition:opacity .5s,transform .5s}
+.s3d__grid line{stroke:rgba(255,236,246,.12);stroke-width:1}
+.s3d__grid text,.s3d__axl{fill:#A797C2;font:600 12px var(--mono)}
+.s3d__axl{fill:#D9CCE8;font:700 13px var(--ui)}
+.s3d__svg a circle{stroke:#140B2E;stroke-width:1.5;fill-opacity:.9;transition:r .15s,fill-opacity .2s}
+.s3d__svg a:hover circle,.s3d__svg a:focus-visible circle{stroke:#FFF4EC;stroke-width:2.5;fill-opacity:1}
+.s3d__svg a:focus{outline:none}
+.s3d__svg a.is-off{opacity:.08;pointer-events:none}
+.s3d__top{fill:#FFF4EC;font:700 12px var(--ui);paint-order:stroke;stroke:#140B2E;stroke-width:4px;pointer-events:none}
+.s3d__gl{position:absolute;inset:0;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .7s;touch-action:pan-y;cursor:grab}
+.s3d__gl:active{cursor:grabbing}.s3d__gl.is-hover{cursor:pointer}
+.s3d__gl canvas{display:block;width:100%!important;height:100%!important}
+.s3d__gl:focus-visible{outline:3px solid var(--gulf);outline-offset:-3px}
+.s3d__lbl{position:absolute;left:0;top:0;z-index:2;pointer-events:none;font:600 11px var(--mono);color:#A797C2;white-space:nowrap;opacity:0;transition:opacity .2s;visibility:hidden}
+.s3d__lbl--ax{font:800 13px var(--ui);color:#FFF4EC;letter-spacing:.02em;text-transform:uppercase;font-stretch:75%}
+.s3d__lbl--top{font:700 12px var(--ui);color:#FFF4EC;padding:2px 8px;border-radius:var(--pill);background:rgba(20,11,46,.78);border:1px solid rgba(255,211,110,.6)}
+.s3d__tip{position:absolute;z-index:3;left:0;top:0;margin:-34px 0 0;padding:5px 10px;border-radius:8px;background:rgba(20,11,46,.92);border:1px solid var(--flamingo);color:#FFF4EC;font:700 13px var(--ui);pointer-events:none;opacity:0;white-space:nowrap;translate:-50% 0;transition:opacity .15s}
+.s3d__tip.is-on{opacity:1}
+.s3d__ui{position:absolute;z-index:4;left:12px;right:12px;bottom:12px;display:flex;flex-wrap:wrap-reverse;align-items:flex-end;justify-content:space-between;gap:10px;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .5s}
+.s3d__btns{display:flex;gap:6px;pointer-events:auto}
+.s3d__btns .iconbtn{background:rgba(20,11,46,.75);border-color:rgba(255,236,246,.22);color:#FFF4EC;font:700 18px var(--ui)}
+.s3d__btns .iconbtn:hover{background:rgba(255,62,154,.3)}
+.s3d__card{margin:0;max-width:min(440px,100%);padding:0;font-size:14px;line-height:1.45;pointer-events:auto;color:#D9CCE8}
+.s3d__card:not(:empty){padding:10px 14px;border-radius:var(--r);background:rgba(20,11,46,.86);border:1px solid rgba(255,236,246,.18);backdrop-filter:blur(6px)}
+.s3d__card a{color:var(--gulf);font-weight:700;white-space:nowrap}
+.s3d__card small{color:#A797C2}
+.s3d__stage.is-3d .s3d__svg{opacity:0;transform:scale(.97);visibility:hidden;transition:opacity .5s,transform .5s,visibility 0s .5s}
+.s3d__stage.is-3d .s3d__gl,.s3d__stage.is-3d .s3d__ui{opacity:1;visibility:visible}
+.s3d__stage.is-3d .s3d__gl{pointer-events:auto}
+.s3d__stage.is-3d .s3d__lbl{visibility:visible;opacity:1}
+.s3d__stage.is-err .s3d__ui{opacity:1;visibility:visible}
+.s3d__stage.is-loading::before{content:attr(data-loading);position:absolute;z-index:5;top:12px;right:16px;font:600 12px var(--ui);color:#D9CCE8}
+[data-s3d-go] .s3d__off,[data-s3d-go].is-3d .s3d__on{display:none}
+[data-s3d-go].is-3d .s3d__off{display:inline}
+.s3d figcaption{margin-top:12px;font-size:14px;color:var(--ink-3);line-height:1.6}
+.s3d figcaption b{color:var(--ink-2)}
+.s3d__stage:not(.is-3d)+figcaption .s3d__hint{display:none}
+@media (max-width:700px){.s3d .sec-head{flex-direction:column;align-items:flex-start}.s3d__stage{aspect-ratio:4/3}.s3d__stage.is-3d{aspect-ratio:4/5;max-height:560px}.s3d__svg{inset:2% 1%;width:98%;height:96%}.s3d__chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}.s3d__chips .chip{flex:none}.s3d__grid text{font-size:19px}.s3d__axl{font-size:21px}.s3d__top{font-size:19px;stroke-width:5px}}
+.mroute-box__sc{font-weight:700;color:var(--ink)}
+.linkbtn{padding:0;border:0;background:none;color:var(--link);font:inherit;font-weight:600;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.linkbtn:hover{color:var(--ink)}
+
+/* ---------- Strangers & Freaks: karty linek s odškrtáváním ---------- */
+.sfgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin:0 0 30px}
+.sfc{padding:16px 18px;border-radius:var(--r);border:1px solid var(--line);background:var(--card);display:flex;flex-direction:column;gap:8px}
+.sfc[hidden]{display:none}
+.sfc:has(.check:checked){border-color:var(--line-2)}
+.sfc__h{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.sfc__h h3{margin:0;font:800 20px/1.2 var(--display);font-stretch:75%;letter-spacing:.01em}
+.sfc__h small{font:600 13px var(--ui);font-stretch:100%;color:var(--ink-3)}
+.sfc__n{font:600 13px var(--mono);color:var(--ink-3);white-space:nowrap}
+.sfc__b{display:flex;flex-wrap:wrap;gap:6px;margin:0}.sfc__b:empty{display:none}
+.sfc__m{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.sfc__m li{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;padding:5px 0;border-top:1px solid var(--line);font-size:15px}
+.sfc__m li:first-child{border-top:0}
+.sfc__m label{display:flex;align-items:center;gap:10px;cursor:pointer;flex:1 1 60%}
+.sfc__m li:has(.check:checked) label span{color:var(--ink-3);text-decoration:line-through;text-decoration-color:var(--flamingo)}
+.sfc__note{margin:2px 0 0;font-size:14px;color:var(--ink-2)}
+.sfc__g{margin:0;font-size:13.5px;color:var(--ink-3)}
+.sf-trophy{margin:0 0 18px}
+.sf-src{font-size:14px;color:var(--ink-3)}
+@media (max-width:700px){.sfgrid{grid-template-columns:1fr}}
+.sfgrid:not(:has(.sfc:not([hidden]))),.chgroup:has(+ .sfgrid:not(:has(.sfc:not([hidden])))){display:none}

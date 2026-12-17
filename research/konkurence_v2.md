@@ -103,3 +103,15 @@ Podrobný rozbor GTABase (mapa, cheaty, 100 %, databáze) a matice pokrytí je v
   - **Hůř než my:** průchod zatím jen do 3. kapitoly a některé části jsou „w przygotowaniu“, žádné filtry, odškrtávání ani sledování postupu, žádný spoilerový štít, jen polština, reklamy a předplatné PRO.
 - **Závěr:** Nikdo ze sledovaných nemá plánovač trasy sběru ani 3D mapu; od dneška máme obojé propojené (trasa ve 2D i 3D, přelet k místu ve 3D). Pozadu jsme za GRYOnline v počtu polských FAQ stránek – nápad do backlogu (krátké odpovědi „Jak…?“ s vlastními texty a zdroji).
 - Polské zdroje jsme přidali na stránku Tvůrci (sekce Komunita, polské odkazy jsou na /pl/ nahoře): GRYOnline.pl, PPE.pl a android.com.pl.
+
+## Aktualizace 17. 12. 2026: GTABoom, Gamer Guides znovu a srovnání seznamů Strangers & Freaks
+- **GTABoom** (https://www.gtaboom.com/gta-6-map-9f3a?view=tracker)
+  - **Lépe než my:** mapa má záložky Mapa / Planner / Checklist / Mise a odkazuje na vlastní mobilní aplikace pro iOS a Android; „uložit místo na později“ a checklist vybraných cílů průzkumu. Dlaždice bere z gtadb.org a data z projektu Open GTA 6 Map (obojí CC BY 4.0) a řádně je uvádí.
+  - **Hůř než my:** mapa je čistě v JavaScriptu (bez JS prázdná stránka „The interactive map requires JavaScript“, vyhledávače nevidí žádná místa), počty značek ani filtry se z HTML nedají ověřit, jen angličtina, žádný 3D pohled. My máme stránky vrstev v HTML, PWA místo samostatné aplikace, 3D mapu a sdílený plánovač trasy.
+- **Gamer Guides** (https://www.gamerguides.com/grand-theft-auto-vi/guide) – stále 13 stránek, průchod jen 1. kapitolou, ze Strangers & Freaks jen 2 stránky. Poslední úprava 25. 11. 2026, web už 3 týdny stojí.
+- **Strangers & Freaks – srovnání zdrojů** (KeenGamer, PowerPyx, games.gg; GTABase a StrategyWiki se nenačetly):
+  - games.gg uvádí 24 linek, PowerPyx má stejných 24 (dohromady ~69 misí), KeenGamer navíc Jose Bermudez (jediný zdroj, nepřevzali jsme).
+  - Trofej za 8 linek: KeenGamer i games.gg jmenují stejných osm (Dr. Merle, Freddie, Kirk, Kyle, Alvan West, Yago, Papa Audacity, Pilot Pete); PowerPyx počítá navíc Dodos Rising (u nás „sporné“).
+  - Rozpory: kapitola mise Maritime Dispute (1 vs. 3), názvy posledních tří misí Pilota Peta (2 zdroje proti 1 – převzali jsme většinové).
+  - **Lépe než my (do dneška):** PowerPyx a games.gg měly úplný seznam všech linek. **Od dneška** máme vlastní stránku se všemi 24 linkami a 69 misemi ve 3 jazycích, s odškrtáváním, filtry (jen Jason / jen Lucia / do trofeje / zmeškatelné / vlastní trofej) a odkazy na naše návody – to nemá žádný ze tří zdrojů (všechny jsou statický text, jen anglicky).
+- **Naše odlišení dnes:** „Všechna auta / zbraně v jednom grafu“ – otočný 3D bodový graf (rychlost × ovladatelnost × zrychlení, poškození × přesnost × dostřel) s filtrem skupin a 2D zálohou. Žádný sledovaný web (GTABase, PowerPyx, Gamer Guides, GRYOnline, GTABoom) nemá vizuální srovnání celé databáze, jen tabulky.

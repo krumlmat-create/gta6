@@ -1,3 +1,4 @@
 # IndexNow – záznam odeslání
 
 - 13. 12. 2026: Celá sitemapa zatím **neodeslána**. Z prostředí naplánovaného úkolu nejde ověřit klíč na www.gta6fanpage.com (síťová politika host blokuje) ani poslat POST na api.indexnow.org. Odeslání celé sitemapy zajistí při prvním produkčním nasazení `node tools/indexnow.mjs --deploy` z PR #4 (je obsažen v PR „Vylepšení webu 2026-12-13“). Po sloučení zkontrolovat v logu buildu na Vercelu řádky „IndexNow:“.
+- 17. 12. 2026: Od minulého běhu přibyly v main PR #11–#13. Klíč na www.gta6fanpage.com se z prostředí úkolu znovu nepodařilo ověřit (host blokovaný, WebFetch bez povolení), POST ani WebFetch záloha neproběhly. Nahlášení změněných stránek i celé sitemapy zajišťuje `node tools/indexnow.mjs --deploy` při produkčním nasazení – zkontrolovat řádky „IndexNow:“ v logu buildu na Vercelu.

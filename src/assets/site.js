@@ -299,6 +299,28 @@
     io.observe(sec);
   });
 
+  // ---------- Prostor statistik (auta, zbraně): 2D SVG hned, 3D (three.js) až po kliknutí, jen s WebGL a bez reduced-motion / úspory dat ----------
+  $$('[data-s3d]').forEach((sec) => {
+    const stage = $('.s3d__stage', sec), go = $('[data-s3d-go]', sec), all = $('[data-s3d-all]', sec), chips = $$('[data-s3d-g]', sec);
+    let api = null, on = false;
+    const apply = () => { const act = chips.filter((c) => c.getAttribute('aria-pressed') === 'true').map((c) => c.dataset.s3dG); const set = act.length ? new Set(act) : null;
+      all.setAttribute('aria-pressed', String(!set)); $$('.s3d__svg a', sec).forEach((a) => a.classList.toggle('is-off', !!set && !set.has(a.dataset.g))); if (api) api.groups(set); };
+    all.addEventListener('click', () => { chips.forEach((c) => c.setAttribute('aria-pressed', 'false')); apply(); });
+    chips.forEach((c) => c.addEventListener('click', () => { c.setAttribute('aria-pressed', String(c.getAttribute('aria-pressed') !== 'true')); apply(); }));
+    if (RM || conn.saveData || /(^|-)2g$/.test(conn.effectiveType || '')) return;
+    let gl = null; try { const c = document.createElement('canvas'); gl = c.getContext('webgl2') || c.getContext('webgl'); } catch { gl = null; }
+    if (!gl) return;
+    go.hidden = false;
+    const set3d = (v) => { on = v; stage.classList.toggle('is-3d', v); go.classList.toggle('is-3d', v); go.setAttribute('aria-pressed', String(v)); if (api) api.run(v); if (v) $('.s3d__gl', sec).focus({ preventScroll: true }); };
+    go.addEventListener('click', () => {
+      if (api || on) { set3d(!on); return; }
+      stage.classList.add('is-loading'); go.disabled = true;
+      import(sec.dataset.src).then((m) => { api = m.default(sec); if (!api) throw 0; apply(); set3d(true); })
+        .catch(() => { go.hidden = true; const card = $('.s3d__card', sec); if (card) card.textContent = JSON.parse($('.s3d__data', sec).textContent).L.err; stage.classList.add('is-err'); })
+        .finally(() => { stage.classList.remove('is-loading'); go.disabled = false; });
+    });
+  });
+
   // ---------- 3D časová osa: dálnice času (CSS 3D, bez knihovny); bez JS a s reduced-motion jen seznam ----------
   $$('[data-tl3d]').forEach((sec) => {
     if (RM) return; sec.hidden = false;

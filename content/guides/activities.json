@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "articles": [
   {
    "id": "pilot-pete-missions-gta-6",
@@ -9736,6 +9736,193 @@
     }
    ],
    "updated": "2026-12-16"
+  },
+  {
+   "id": "gta-6-no-paws-clause-furry-mission-furry-dw-9",
+   "slug": {
+    "en": "gta-6-no-paws-clause-furry-mission-furry-dw-9",
+    "cs": "no-paws-clause-v-gta-6-mise-s-furrym-a-furry-dw-9"
+   },
+   "chapter": "aktivity",
+   "kind": "guide",
+   "title": {
+    "en": "No Paws Clause in GTA 6: where to find the furry, and cash or the Furry DW-9?",
+    "cs": "No Paws Clause v GTA 6: kde najít furryho a zda si vzít peníze, nebo Furry DW-9"
+   },
+   "summary": {
+    "en": "A hidden night-time encounter from Chapter 3: get Chase out of a police stop in Crosstown, drive the Furverts' van to their mansion on Starfish Island and choose between cash and the one-off Furry DW-9 SMG. Miss your chance and it's gone.",
+    "cs": "Skryté noční setkání od 3. kapitoly: vysekej Chase z policejního zásahu v Crosstownu, odvez dodávku party Furverts do jejich vily na Starfish Island a vyber si mezi penězi a jedinečným samopalem Furry DW-9. Když šanci propásneš, je pryč."
+   },
+   "tags": [
+    "no-paws-clause",
+    "furry",
+    "random-encounter",
+    "dw-9",
+    "weapon-variant",
+    "missable",
+    "chapter-3",
+    "vice-city"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "No Paws Clause is an optional mission with no map marker, phone call or icon. From Chapter 3, as Jason or Lucia, you can drive past a night-time police stop where officers and a helicopter have cornered a man in an orange fox costume. That's Chase. Help him and his friends, the Furverts, and you get to pick a reward – including a weapon you can't get anywhere else.",
+      "cs": "No Paws Clause je nepovinná mise bez značky na mapě, telefonátu i ikony. Od 3. kapitoly můžeš za Jasona i za Lucii v noci narazit na policejní zásah, při kterém policisté s vrtulníkem obklíčili muže v oranžovém liščím kostýmu. To je Chase. Když pomůžeš jemu a jeho kamarádům z party Furverts, vybereš si odměnu – včetně zbraně, kterou jinde nezískáš."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where and when to find him",
+      "cs": "Kde a kdy ho najdeš"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Time: between 9 PM and 4 AM in-game, from Chapter 3 on.",
+       "cs": "Čas: mezi 21:00 a 4:00 herního času, od 3. kapitoly."
+      },
+      {
+       "en": "Place: most often on Miramar Drive in Crosstown, roughly opposite the Chapter 3 apartment in Bayside and near the Roesen Southside Mission church. Players have also met him a little further east, just past the Jack of Hearts club, and on the street northeast of Vice Vinyl.",
+       "cs": "Místo: nejčastěji Miramar Drive v Crosstownu, zhruba naproti bytu z 3. kapitoly v Bayside a kousek od kostela Roesen Southside Mission. Hráči ho potkali i o kus dál na východ, hned za klubem Jack of Hearts, a na ulici severovýchodně od Vice Vinyl."
+      },
+      {
+       "en": "What to look for: a police helicopter shining its searchlight on the street and patrol cars around a man in a fox suit. Nothing shows up on the map.",
+       "cs": "Poznávací znamení: policejní vrtulník svítí reflektorem na ulici a kolem muže v liščím kostýmu stojí hlídkové vozy. Na mapě se nic neukáže."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "How to complete No Paws Clause",
+      "cs": "Jak No Paws Clause projít"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Stop next to him, hold Up on the d-pad and choose Offer Ride. Don't hang back: if the police kill him first, the mission is gone for good.",
+       "cs": "Zastav u něj, podrž šipku nahoru a vyber Offer Ride. Neotálej: když ho policie zastřelí dřív, mise je nenávratně pryč."
+      },
+      {
+       "en": "You pick up a three-star wanted level. Don't try to shake it yourself – follow Chase's directions to a parking garage. Driving inside clears the stars.",
+       "cs": "Dostaneš tři hvězdy hledanosti. Nesnaž se jich zbavit sám – jeď podle Chaseových pokynů do parkovacího domu. Jakmile vjedeš dovnitř, hvězdy zmizí."
+      },
+      {
+       "en": "In the back corner his friends are waiting by a white van. After a short standoff they let you in: take the driver's seat.",
+       "cs": "V zadním rohu čekají jeho kamarádi u bílé dodávky. Chvíli ti nedůvěřují, pak tě ale pustí k sobě: sedni si za volant."
+      },
+      {
+       "en": "Stay in the van while one of the Furverts drives off in your car to draw the police away. Getting out too early ends the mission; your car comes back undamaged at the end.",
+       "cs": "Zůstaň v dodávce, zatímco jeden z Furverts odjede tvým autem a odláká policii. Když vystoupíš předčasně, mise skončí; auto ti na konci vrátí nepoškozené."
+      },
+      {
+       "en": "Drive Chase and Apex to the Furverts' hideout, a mansion on the north side of Starfish Island. They ask you questions on the way – answer however you like.",
+       "cs": "Odvez Chase a Apexe do úkrytu Furverts, vily na severní straně Starfish Island. Cestou se tě vyptávají – odpovídej, jak chceš."
+      },
+      {
+       "en": "Follow Chase into the mansion's garage, which doubles as their armory, and pick your reward.",
+       "cs": "Jdi za Chasem do garáže vily, která jim slouží jako zbrojnice, a vyber si odměnu."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Cash or the Furry DW-9?",
+      "cs": "Peníze, nebo Furry DW-9?"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Reward",
+       "cs": "Odměna"
+      },
+      {
+       "en": "What you get",
+       "cs": "Co dostaneš"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Cash",
+        "cs": "Peníze"
+       },
+       {
+        "en": "$12,500 to $15,000 – guides report different sums, and PowerPyx says the amount depends on how far you are in the game",
+        "cs": "12 500 až 15 000 $ – návody uvádějí různé částky a podle PowerPyx záleží na tom, jak daleko ve hře jsi"
+       }
+      ],
+      [
+       {
+        "en": "Furry DW-9",
+        "cs": "Furry DW-9"
+       },
+       {
+        "en": "A DW-9 submachine gun with furry artwork on the frame and a 30-round magazine. It handles a little better than the regular DW-9 but is slightly less accurate. This mission is the only way to get it.",
+        "cs": "Samopal DW-9 s furry kresbou na těle zbraně a zásobníkem na 30 nábojů. Ovládá se o něco lépe než běžný DW-9, je ale o chlup méně přesný. Získat ho jde jen v této misi."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Take the gun. Money is easy to come by later, while the Furry DW-9 is one of the game's roughly 130 weapon variants and can't be found anywhere else. If you walk away without choosing, you get the gun anyway.",
+      "cs": "Vezmi si zbraň. Peněz budeš mít později dost, kdežto Furry DW-9 patří mezi zhruba 130 variant zbraní ve hře a jinde ho nenajdeš. Když odejdeš, aniž by sis vybral, dostaneš zbraň automaticky."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Whichever reward you choose, the Furverts' armory stays open: come back any time for weapons, ammo and body armor.",
+      "cs": "Ať si vybereš cokoli, zbrojnice Furverts zůstane otevřená: kdykoli se sem můžeš vrátit pro zbraně, náboje a neprůstřelnou vestu."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "No Paws Clause is missable, so save manually before you head to Miramar Drive. If Chase doesn't appear, check the clock and that you've reached Chapter 3, then sleep at a safehouse to skip to the next evening and drive past again. There's no trophy or achievement tied to it.",
+      "cs": "No Paws Clause jde promeškat, proto si před cestou na Miramar Drive ulož hru ručně. Když se Chase neukáže, zkontroluj čas a že už jsi ve 3. kapitole, pak se vyspi v úkrytu, přeskoč na další večer a projeď kolem znovu. Trofej ani achievement za ni nejsou."
+     }
+    }
+   ],
+   "related": [
+    "vid-hidden-weapon-variants-chapter-1-names",
+    "gta-6-sahara-driver-encounter-three-packages",
+    "all-24-ammu-nation-stores-gta-6-by-county"
+   ],
+   "sources": [
+    {
+     "title": "PowerPyx – GTA 6 No Paws Clause walkthrough (furry easter egg mission)",
+     "url": "https://www.powerpyx.com/gta-6-no-paws-clause-walkthrough-furry-easter-egg-mission"
+    },
+    {
+     "title": "GTABase – No Paws Clause",
+     "url": "https://www.gtabase.com/gta-6/strangers/no-paws-clause"
+    },
+    {
+     "title": "Beebom – GTA 6 furry mission: where to find furries and get the Furry DW-9",
+     "url": "https://beebom.com/gta-6-furry-mission-location-furry-dw-9-reward/"
+    },
+    {
+     "title": "KeenGamer – GTA 6: No Paws Clause furry mission walkthrough",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-no-paws-clause-furry-mission-walkthrough-location-and-furry-dw-9/"
+    }
+   ],
+   "updated": "2026-12-17"
   }
  ]
 }
