@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-17",
  "articles": [
   {
    "id": "gta-6-is-out-the-key-release-facts",
@@ -269,6 +269,48 @@
         "en": "Guinness / contemporary figures",
         "cs": "Guinness / dobové údaje"
        }
+      ],
+      [
+       {
+        "en": "Sold in the first 21 days",
+        "cs": "Prodáno za prvních 21 dní"
+       },
+       {
+        "en": "More than 60 million units (estimate)",
+        "cs": "Přes 60 mil. kusů (odhad)"
+       },
+       {
+        "en": "Alinea Analytics via Game Rant",
+        "cs": "Alinea Analytics podle Game Rant"
+       }
+      ],
+      [
+       {
+        "en": "Sold by December 14",
+        "cs": "Prodáno do 14. prosince"
+       },
+       {
+        "en": "About 61.4 million units: 46.8M on PS5, 14.6M on Xbox (estimate)",
+        "cs": "Asi 61,4 mil. kusů: 46,8 mil. na PS5, 14,6 mil. na Xboxu (odhad)"
+       },
+       {
+        "en": "Alinea Analytics via Vice",
+        "cs": "Alinea Analytics podle Vice"
+       }
+      ],
+      [
+       {
+        "en": "Gross revenue by December 14",
+        "cs": "Hrubé tržby do 14. prosince"
+       },
+       {
+        "en": "About $5.4 billion (estimate)",
+        "cs": "Asi 5,4 mld. USD (odhad)"
+       },
+       {
+        "en": "Alinea Analytics via Vice",
+        "cs": "Alinea Analytics podle Vice"
+       }
       ]
      ]
     },
@@ -277,6 +319,13 @@
      "text": {
       "en": "On November 27, analytics firm Alinea Analytics estimated first-week sales at roughly 53 million copies and $4.7 billion. Take-Two hasn't confirmed these figures, so treat them as an estimate. According to the same source, around 7 million players have already logged more than 50 hours.",
       "cs": "Analytická firma Alinea Analytics 27. listopadu odhadla prodeje za první týden na zhruba 53 milionů kopií a 4,7 miliardy dolarů. Take-Two tato čísla nepotvrdilo, proto je ber jako odhad. Podle stejného zdroje má už asi 7 milionů hráčů nahráno přes 50 hodin."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Alinea Analytics' December 15 update puts GTA 6 at roughly 61.4 million copies and $5.4 billion in gross revenue by December 14 – about 46.8 million on PS5 and 14.6 million on Xbox. For comparison, GTA V needed 869 days to reach 60 million. Take-Two hasn't published new official figures since November 20, so these are still estimates.",
+      "cs": "Podle aktualizace Alinea Analytics z 15. prosince se do 14. prosince prodalo zhruba 61,4 milionu kopií GTA VI s hrubými tržbami kolem 5,4 miliardy dolarů – přibližně 46,8 milionu na PS5 a 14,6 milionu na Xboxu. Pro srovnání: GTA V potřebovalo na 60 milionů 869 dní. Take-Two od 20. listopadu nová oficiální čísla nezveřejnilo, takže jde stále o odhady."
      }
     },
     {
@@ -299,9 +348,17 @@
     {
      "title": "FOX 5 NY – Sensor Tower odhady k vydání",
      "url": "https://www.fox5ny.com/news/gta-vi-pulls-estimated-1-84-billion-release-day-more-than-double-gta-vs-launch-record"
+    },
+    {
+     "title": "Vice – How much money has GTA 6 made so far? December 2026 sales update",
+     "url": "https://www.vice.com/en/article/gta-6-sales-so-far-december-2026/"
+    },
+    {
+     "title": "Game Rant – New report puts GTA 6 at 60 million copies sold in 21 days",
+     "url": "https://gamerant.com/gta-6-60-million-copies-sold-21-days/"
     }
    ],
-   "updated": "2026-11-28",
+   "updated": "2026-12-17",
    "legacyId": "prodeje-a-rekordy"
   },
   {
