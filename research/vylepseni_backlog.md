@@ -27,7 +27,7 @@ Konkurenty ke sledování mimo seznam v zadání úkolu viz `konkurence_v2.md`, 
 | 18 | Značky zadavatelů Strangers & Freaks na mapě | GTABase a mapy konkurence je mají | 1 běh | nové (potřeba 2 zdroje s polohou) |
 | 19 | Stránka Nejrychlejší auta + 3D závod na rovince | GTA Boss má jen statický „top 25“; závod libovolných aut nemá nikdo | 1 běh | hotové 18. 12. 2026 (žebříček 75 vozidel, nejrychlejší ve třídách, FAQ, závod 2D/3D, sdílení `?r=…&d=1600`, tlačítko Závod u aut); dál: okruh se zatáčkami (Handling), motorky po doplnění Acceleration |
 | 20 | 3D „Panorama peněz“ na stránce Peníze za hodinu | Pokračování položky 17; konkurence má jen tabulky | 0,5 běhu | hotové 18. 12. 2026 (2D SVG panorama + 3D město, filtr podle rizika, skok na řádek tabulky) |
-| 21 | Rozcestník „otázky → návody“ a datovaný seznam nejnovějších návodů | Nápad z GTA Boss (11 otázek, každá vede na všechny návody k tématu) | 1 běh | nové |
+| 21 | Rozcestník „otázky → návody“ a datovaný seznam nejnovějších návodů | Nápad z GTA Boss (11 otázek, každá vede na všechny návody k tématu) | 1 běh | částečně 18. 12. 2026: seznam 10 nejnovějších návodů s datem na stránce Všechny návody (bez spoilerových); rozcestník otázek zbývá |
 | 16 | Minifikace vlastního JS a CSS při buildu | Rychlost: −19 % gzip site.js, −10 % site.css, −20 % map.js | 0,5 běhu | hotové 16. 12. 2026 (esbuild) |
 
 ## Hotovo

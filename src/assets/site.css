@@ -1360,3 +1360,11 @@ html:not(.js) .c3d .c3d__p{height:calc(var(--h) * var(--u))}
 tr.is-flash{animation:rowflash 1.6s ease-out}
 @keyframes rowflash{0%,30%{background:rgba(255,62,154,.22)}100%{background:transparent}}
 @media (prefers-reduced-motion:reduce){tr.is-flash{animation:none;background:rgba(255,62,154,.15)}}
+/* Nejnovější návody */
+.newg{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;counter-reset:ng}
+.newg li{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;align-items:baseline;padding:12px 0;border-bottom:1px solid var(--line)}
+.newg time{grid-row:span 2;font:600 12px var(--mono);color:var(--sun);white-space:nowrap;min-width:92px}
+.newg a{font-weight:750;color:var(--ink);text-decoration:none;line-height:1.35}
+.newg a:hover{color:var(--flamingo)}
+.newg small{color:var(--ink-3);font-size:13px}
+@media (max-width:700px){.newg{grid-template-columns:1fr}.newg time{min-width:78px}}
