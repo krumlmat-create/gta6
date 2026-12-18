@@ -101,6 +101,7 @@ Object.assign(ICONS, {
 });
 const TOOL_ICO = { hundred: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M8 12.5l2.6 2.6L16.5 9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>', compare: '<svg viewBox="0 0 24 24"><path d="M4 18V9M10 18V5M16 18v-7M22 18H2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"/></svg>', tracker: ICONS.check, quiz: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"/></svg>', map: '<svg viewBox="0 0 24 24"><path d="M9 4l-5 2v14l5-2 6 2 5-2V4l-5 2z M9 4v14M15 6v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>', search: ICONS.search, chat: ICONS.chat };
 Object.assign(TOOL_ICO, {
+  best: '<svg viewBox="0 0 24 24"><path d="M2 21h20M4 21v-6h5v6M9 21V10h6v11M15 21v-8h5v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 3l1.2 2.4 2.6.4-1.9 1.8.5 2.6L12 9l-2.4 1.2.5-2.6-1.9-1.8 2.6-.4z" fill="currentColor"/></svg>',
   race: '<svg viewBox="0 0 24 24"><path d="M4 21V4M4 4h14l-2.5 4L18 12H4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M8 4v8M12 4v8" stroke="currentColor" stroke-width="1.4" opacity=".6"/></svg>',
   money: '<svg viewBox="0 0 24 24"><path d="M12 3v18M16.5 7.5c-.8-1.3-2.4-2-4.5-2-2.6 0-4.3 1.3-4.3 3.1 0 4.4 9 2.3 9 6.8 0 1.9-1.8 3.1-4.7 3.1-2.2 0-3.9-.8-4.8-2.3" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"/></svg>',
   persona: '<svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M4 21c1.2-4 4.3-6 8-6s6.8 2 8 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"/></svg>',
@@ -126,7 +127,7 @@ for (const lang of LANGS) {
     game: `${base}${S.game}/`, faq: `${base}${S.faq}/`, glossary: `${base}${S.glossary}/`, compare: `${base}${S.compare}/`, quiz: `${base}${S.quiz}/`, tracker: `${base}${S.tracker}/`, search: `${base}${S.search}/`,
     videos: `${base}${S.videos}/`, creators: `${base}${S.creators}/`, support: `${base}${S.support}/`, about: `${base}${S.about}/`, privacy: `${base}${S.privacy}/`,
     money: `${base}${S.money}/`, cast: `${base}${S.cast}/`, trailers: `${base}${S.trailers}/`, persona: `${base}${S.persona}/`, whatsnew: `${base}${S.whatsnew}/`,
-    fastest: `${base}${S.fastest}/`, clubs: `${base}${S.clubs}/`, club: (id) => `${base}${S.clubs}/${id}/`, hundred: `${base}${S.hundred}/`,
+    fastest: `${base}${S.fastest}/`, best: `${base}${S.best}/`, clubs: `${base}${S.clubs}/`, club: (id) => `${base}${S.clubs}/${id}/`, hundred: `${base}${S.hundred}/`,
   };
   const PL = Object.fromEntries(LANGS.map((l) => [l, l])); void PL;
   const altOf = (fn) => Object.fromEntries(LANGS.map((l) => { try { return [l, fn(l)]; } catch { return [l, null]; } }).filter(([, u]) => u));
@@ -188,7 +189,7 @@ for (const lang of LANGS) {
   // ---------- layout ----------
   const navGuides = CHAPTERS.map((id) => `<a href="${href(P.chapter(id))}">${motif(id)}<span><b>${esc(C[id][0])}</b><small>${esc(C[id][1])}</small></span></a>`).join('');
   const dbLinks = [['missions', P.missions], ['strangers', P.strangers], ['vehicles', P.vehicles], ['weapons', P.weapons], ['characters', P.characters], ['factions', P.factions], ['map', P.map], ['trophies', P.trophies], ['collectibles', P.collectibles], ['cheats', P.cheats], ['radio', P.radio], ['wildlife', P.wildlife], ['clubs', P.clubs]];
-  const toolLinks = [['tracker', P.tracker], ['hundred', P.hundred], ['compare', P.compare], ...(MONEY.length ? [['money', P.money]] : []), ['race', P.fastest], ['quiz', P.quiz], ['persona', P.persona], ['map', P.map], ['search', P.search]];
+  const toolLinks = [['tracker', P.tracker], ['hundred', P.hundred], ['compare', P.compare], ...(MONEY.length ? [['money', P.money]] : []), ['race', P.fastest], ['best', P.best], ['quiz', P.quiz], ['persona', P.persona], ['map', P.map], ['search', P.search]];
   const gameLinks = [['game', P.game], ['trailers', P.trailers], ['timeline', P.timeline], ['cast', P.cast], ['faq', P.faq], ['glossary', P.glossary], ['videos', P.videos], ['creators', P.creators], ['whatsnew', P.whatsnew]];
   const megaItem = ([k, u]) => `<a href="${href(u)}">${TOOL_ICO[k] || ICONS.book}<span><b>${esc(t.dbNames[k])}</b><small>${esc(t.dbDesc[k] || '')}</small></span></a>`;
   const layout = ({ pathName, title, desc, body, ld = null, alt = {}, bodyClass = '', noindex = false, scripts = '', head = '', progress = false, ogType = 'website' }) => {
@@ -538,6 +539,38 @@ ${ranked.map((v, i) => `<tr data-row data-cls="${esc(v.class)}" data-text="${esc
       addS({ y: 'page', t: R.h1, s: R.raceH, c: t.dbNames.vehicles, k: 'fastest car race drag ' + norm(R.title), u: P.fastest, w: 1.3 });
     }
   }
+  // ================= NEJLEPŠÍ ZBRANĚ: 3D stupně vítězů (CSS 3D, bez knihovny) po kategoriích + žebříček (od 18. 12. 2026) =================
+  {
+    const B = t.best; const KS = ['damage', 'accuracy', 'range'];
+    const full = ITEMS('weapons').filter((w) => KS.every((k) => typeof w[k] === 'number'));
+    const sc = (w, k) => (k && k !== 'bal' ? (2 * w[k] + KS.filter((x) => x !== k).reduce((a, x) => a + w[x], 0)) / 4 : KS.reduce((a, x) => a + w[x], 0) / 3);
+    const r1 = (x) => Math.round(x * 10) / 10;
+    const ord = (arr, k) => arr.slice().sort((a, b) => sc(b, k) - sc(a, k) || b.damage - a.damage || a.name.localeCompare(b.name));
+    if (full.length >= 10) {
+      const cats = [...new Set(full.map((w) => w.category))].sort((a, b) => full.filter((w) => w.category === b).length - full.filter((w) => w.category === a).length || a.localeCompare(b));
+      const all = ord(full);
+      const pod = (list) => { const o = ord(list); const top = [o[1], o[0], o[2]]; return `<div class="pod__stage">${top.map((w, j) => { if (!w) return '<span class="pod__step pod__step--none"></span>'; const pl = [2, 1, 3][j]; return `<a class="pod__step pod__step--${pl}" href="${href(P.weapon(w.id))}"><span class="pod__name">${esc(w.name)}</span><span class="pod__sc">${decimal(r1(sc(w)))}</span><i class="pod__blk"><b>${pl}</b></i></a>`; }).join('')}</div>${o.length > 3 ? `<p class="pod__rest">${o.slice(3).map((w) => `<a href="${href(P.weapon(w.id))}">${esc(w.name)}</a> <span class="mono">${decimal(r1(sc(w)))}</span>`).join(' · ')}</p>` : ''}`; };
+      const pdata = { cats: Object.fromEntries(cats.map((c) => [c, full.filter((w) => w.category === c).map((w) => ({ n: w.name, u: href(P.weapon(w.id)), d: w.damage, a: w.accuracy, r: w.range }))])) };
+      const pods = `<section class="band band--tight pods" data-pod><div class="wrap"><div class="sec-head"><div><h2 class="h-sec">${esc(B.podH)}</h2><p class="race__lead">${esc(B.podLead)}</p></div></div>
+<div class="chips pods__w" role="group" aria-label="${esc(B.by)}" hidden>${['bal', ...KS].map((k, i) => `<button class="chip" type="button" data-pod-w="${k}" aria-pressed="${i === 0}">${esc(B.w[k])}</button>`).join('')}</div>
+<div class="pods__grid">${cats.map((c) => `<article class="pod" data-pod-cat="${esc(c)}"><h3>${esc(c)} <small>${full.filter((w) => w.category === c).length}</small></h3>${pod(full.filter((w) => w.category === c))}</article>`).join('')}</div>
+<script type="application/json" class="pod__data">${json(pdata)}</script></div></section>`;
+      const rank = `<section class="band band--tight"><div class="wrap"><div class="sec-head"><div><h2 class="h-sec">${esc(B.rankH)}</h2><p class="race__lead">${esc(B.rankLead)}</p></div></div><div data-filterable>${filterBar({ extra: `<select class="finput" data-f="cls" aria-label="${t.cols.category || t.cols.class}"><option value="">${t.all}</option>${cats.map((c) => `<option value="${esc(c)}">${esc(c)}</option>`).join('')}</select>` })}
+<div class="tblwrap"><table data-sortable><thead><tr><th data-sort="num">${B.rank}</th><th data-sort="txt">${t.cols.name}</th><th data-sort="txt">${esc(t.cols.category || t.cols.class)}</th><th data-sort="num">${esc(B.score)}</th>${KS.map((k) => `<th data-sort="num">${t.stats[k]}</th>`).join('')}</tr></thead><tbody>
+${all.map((w, i) => `<tr data-row data-cls="${esc(w.category)}" data-text="${esc(norm(w.name + ' ' + w.category))}"><td data-v="${i + 1}"><span class="race__rk${i < 3 ? ' race__rk--' + (i + 1) : ''}">${i + 1}</span></td><td><a href="${href(P.weapon(w.id))}">${esc(w.name)}</a></td><td>${esc(w.category)}</td><td data-v="${r1(sc(w))}"><b class="mono">${decimal(r1(sc(w)))}</b></td>${KS.map((k) => statbar(w[k])).join('')}</tr>`).join('')}
+</tbody></table></div></div><p style="color:var(--ink-3);font-size:14px;margin-top:12px">${esc(tx(D.weapons.statsNote) || t.statsSource)}</p></div></section>`;
+      const pist = ord(full.filter((w) => w.category === 'pistol'))[0];
+      const faq = [[B.q1, B.a1(all[0].name, decimal(r1(sc(all[0]))))], ...(pist ? [[B.q2, B.a2(pist.name, decimal(r1(sc(pist))))]] : []), [B.q3, B.a3]];
+      page(P.best, {
+        title: B.title, desc: B.desc(all[0].name, full.length).slice(0, 158), alt: altSeg('best'), lastmod: D.weapons.updated,
+        ld: [ldCrumbs([[P.weapons, t.dbNames.weapons], [P.best, B.h1]]),
+          { '@context': 'https://schema.org', '@type': 'ItemList', name: B.rankH, numberOfItems: all.length, itemListOrder: 'https://schema.org/ItemListOrderDescending', itemListElement: all.slice(0, 25).map((w, i) => ({ '@type': 'ListItem', position: i + 1, name: w.name, url: abs(P.weapon(w.id)) })) },
+          { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }],
+        body: `${pageHead(B.h1, B.lead(full.length), [[P.weapons, t.dbNames.weapons], [null, B.h1]])}${pods}${rank}<section class="band band--tight"><div class="wrap narrow"><h2 class="h-sec">${esc(B.faqH)}</h2><div class="faq">${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>${srcList(D.weapons.sources)}</div></section>`,
+      });
+      addS({ y: 'page', t: B.h1, s: B.podH, c: t.dbNames.weapons, k: 'best weapon gun ranking ' + norm(B.title), u: P.best, w: 1.3 });
+    }
+  }
   // 3D srovnání se třídou na stránce vozidla/zbraně (CSS 3D, bez knihovny; bez JS se sloupce ukážou rovnou)
   const classFig = (it, peers, keys, grp, url) => {
     const cc = t.classCmp; const ks = keys.filter((k) => it[k] != null);
@@ -573,7 +606,7 @@ ${similar.length ? `<h2>${t.similar}</h2><ul>${similar.map((s) => `<li><a href="
   const wcats = [...new Set(ITEMS('weapons').map((w) => w.category))];
   page(P.weapons, {
     title: t.dbNames.weapons, desc: t.dbDesc.weapons, alt: altSeg('weapons'), ld: ldCrumbs([[P.weapons, t.dbNames.weapons]]),
-    body: `${pageHead(t.dbNames.weapons, `${t.items(ITEMS('weapons').length)} · ${t.dbDesc.weapons}`, [[null, t.dbNames.weapons]])}
+    body: `${pageHead(t.dbNames.weapons, `${t.items(ITEMS('weapons').length)} · ${t.dbDesc.weapons}`, [[null, t.dbNames.weapons]], `<p><a class="btn btn--ghost btn--sm" href="${href(P.best)}">${esc(t.best.link)} →</a></p>`)}
 <section class="band band--tight"><div class="wrap" data-filterable>${filterBar({ extra: wcats.map((c) => `<button class="chip" type="button" data-f-chip="cat" data-v="${esc(c)}">${esc(c)}</button>`).join('') })}
 <div class="tblwrap"><table data-sortable><thead><tr><th data-sort="txt">${t.cols.name}</th><th data-sort="txt">${t.cols.category}</th><th data-sort="num">${t.stats.damage}</th><th data-sort="num">${t.stats.accuracy}</th><th data-sort="num">${t.stats.range}</th><th data-sort="num" class="num">${t.cols.magazine}</th><th data-sort="num" class="num">${t.cols.price}</th><th></th></tr></thead><tbody>
 ${ITEMS('weapons').map((w) => `<tr data-row data-cat="${esc(w.category)}" data-text="${esc(norm(w.name + ' ' + w.category))}"><td><a href="${href(P.weapon(w.id))}">${esc(w.name)}</a></td><td>${esc(w.category)}</td>${statbar(w.damage)}${statbar(w.accuracy)}${statbar(w.range)}<td class="num" data-v="${w.magazine ?? -1}">${w.magazine ?? '–'}</td><td class="num" data-v="${w.price ?? -1}">${w.price != null ? '$' + w.price.toLocaleString('en-US') : '–'}</td><td><button class="cmpbtn" type="button" data-cmp="weapon:${esc(w.id)}">${t.compareAdd}</button></td></tr>`).join('')}

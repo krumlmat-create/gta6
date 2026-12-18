@@ -422,6 +422,22 @@
     io.observe(sec);
   });
 
+  // ---------- Nejlepší zbraně: přeřazení stupňů vítězů podle zvolené statistiky (CSS 3D, bez knihovny) ----------
+  $$('[data-pod]').forEach((sec) => {
+    const D = JSON.parse($('.pod__data', sec).textContent), bar = $('.pods__w', sec), btns = $$('[data-pod-w]', sec);
+    bar.hidden = false;
+    const f1 = (x) => { const v = (Math.round(x * 10) / 10).toString(); return S.lang === 'en' ? v : v.replace('.', ','); };
+    const sc = (w, k) => (k === 'damage' ? (2 * w.d + w.a + w.r) / 4 : k === 'accuracy' ? (w.d + 2 * w.a + w.r) / 4 : k === 'range' ? (w.d + w.a + 2 * w.r) / 4 : (w.d + w.a + w.r) / 3);
+    const paint = (k) => $$('[data-pod-cat]', sec).forEach((art) => {
+      const o = (D.cats[art.dataset.podCat] || []).slice().sort((a, b) => sc(b, k) - sc(a, k) || b.d - a.d || a.n.localeCompare(b.n));
+      const top = [o[1], o[0], o[2]];
+      const stage = `<div class="pod__stage is-swap">${top.map((w, j) => { if (!w) return '<span class="pod__step pod__step--none"></span>'; const pl = [2, 1, 3][j]; return `<a class="pod__step pod__step--${pl}" href="${w.u}"><span class="pod__name">${esc(w.n)}</span><span class="pod__sc">${f1(sc(w, k))}</span><i class="pod__blk"><b>${pl}</b></i></a>`; }).join('')}</div>`;
+      const rest = o.length > 3 ? `<p class="pod__rest">${o.slice(3).map((w) => `<a href="${w.u}">${esc(w.n)}</a> <span class="mono">${f1(sc(w, k))}</span>`).join(' · ')}</p>` : '';
+      art.innerHTML = art.querySelector('h3').outerHTML + stage + rest;
+    });
+    btns.forEach((b) => b.addEventListener('click', () => { btns.forEach((x) => x.setAttribute('aria-pressed', String(x === b))); paint(b.dataset.podW); }));
+  });
+
   // ---------- PWA ----------
   if ('serviceWorker' in navigator && !S.preview && location.protocol === 'https:') addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
   addEventListener('offline', () => toast(S.offline || 'Offline'));
