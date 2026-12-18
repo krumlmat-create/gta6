@@ -409,6 +409,9 @@
     sels.forEach((el) => el.addEventListener('change', () => { if (!busy) { go.textContent = L.start; stat(); } }));
     form.addEventListener('submit', (e) => { e.preventDefault(); run(); });
     $('[data-race-share]', sec).addEventListener('click', () => { const cars = pick(); const u = location.origin + url(cars); (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(() => toast(L.copied || 'Copied'), () => prompt('', u)); });
+    const garage = () => { const own = D.cars.filter((c) => trk['garage:' + c.id]).sort((a, b) => b.s - a.s || b.a - a.a).slice(0, 4); if (own.length < 2) { toast(L.garageNone); live.textContent = L.garageNone; return false; } sels.forEach((el, i) => { el.value = own[i] ? own[i].id : ''; }); go.textContent = L.start; stat(); return true; };
+    $('[data-race-garage]', sec).addEventListener('click', () => { if (!busy) garage(); });
+    if (qp.get('garage') === '1' && !rq.length) garage();
     if (rq.length || dist !== 400) stat();
     if (!('IntersectionObserver' in window)) return;
     let gl = null; if (!RM && !conn.saveData && !/(^|-)2g$/.test(conn.effectiveType || '')) { try { const c = document.createElement('canvas'); gl = c.getContext('webgl2') || c.getContext('webgl'); } catch { gl = null; } }

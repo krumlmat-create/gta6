@@ -1369,3 +1369,4 @@ tr.is-flash{animation:rowflash 1.6s ease-out}
 .newg small{color:var(--ink-3);font-size:13px}
 @media (max-width:700px){.newg{grid-template-columns:1fr}.newg time{min-width:78px}}
 .race [data-race-go]:disabled{opacity:.6;cursor:progress}
+tr.is-done:has([data-trk^="garage:"]) td{opacity:1}tr.is-done:has([data-trk^="garage:"]){background:rgba(46,230,214,.07)}

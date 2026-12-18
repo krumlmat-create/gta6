@@ -461,3 +461,8 @@ T.pl.msky = { h: 'Panorama pieniędzy', lead: (n) => `${n} powtarzalnych sposob�
 T.en.newG = { h: 'Recently added and updated', lead: 'The newest guides first. We date every change so you can see what is fresh.' };
 T.cs.newG = { h: 'Nově přidané a aktualizované', lead: 'Nejnovější návody nahoře. U každé změny uvádíme datum, ať víš, co je čerstvé.' };
 T.pl.newG = { h: 'Nowe i zaktualizowane', lead: 'Najnowsze poradniki na górze. Każdą zmianę datujemy, żebyś wiedział, co jest świeże.' };
+// Moje garáž: odškrtávání vlastněných aut (od 18. 12. 2026)
+Object.assign(T.en.dbNames, { garage: 'My garage' }); Object.assign(T.cs.dbNames, { garage: 'Moje garáž' }); Object.assign(T.pl.dbNames, { garage: 'Mój garaż' });
+T.en.garage = { col: 'Owned', note: 'Tick the vehicles you own. The race page can then line up your own garage.', race: 'Race my garage', none: 'Tick at least two cars you own on the Vehicles page first.' };
+T.cs.garage = { col: 'Mám', note: 'Odškrtni vozidla, která vlastníš. Na stránce závodu pak můžeš postavit na start vlastní garáž.', race: 'Závod mé garáže', none: 'Nejdřív na stránce Vozidla odškrtni aspoň dvě auta, která vlastníš.' };
+T.pl.garage = { col: 'Mam', note: 'Zaznacz pojazdy, które posiadasz. Na stronie wyścigu ustawisz potem na starcie własny garaż.', race: 'Wyścig mojego garażu', none: 'Najpierw na stronie Pojazdy zaznacz co najmniej dwa auta, które masz.' };
