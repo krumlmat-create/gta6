@@ -1393,3 +1393,4 @@ tr.is-done:has([data-trk^="garage:"]) td{opacity:1}tr.is-done:has([data-trk^="ga
 @keyframes podin{from{transform:translateY(24px) rotateX(-30deg);opacity:0}to{transform:none;opacity:1}}
 @media (max-width:700px){.pods__grid{grid-template-columns:1fr}.pods__w{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px}.pods__w .chip{flex:none}}
 @media (prefers-reduced-motion:reduce){.pod__stage.is-swap .pod__step{animation:none}.pod__step{transition:none}}
+@media (min-width:1100px){.tools>:last-child:nth-child(4n+1){grid-column:1/-1}}@media (min-width:561px) and (max-width:900px){.tools>:last-child:nth-child(odd){grid-column:1/-1}}
