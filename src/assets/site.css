@@ -1301,3 +1301,62 @@ html:not(.js) .c3d .c3d__p{height:calc(var(--h) * var(--u))}
 .sf-src{font-size:14px;color:var(--ink-3)}
 @media (max-width:700px){.sfgrid{grid-template-columns:1fr}}
 .sfgrid:not(:has(.sfc:not([hidden]))),.chgroup:has(+ .sfgrid:not(:has(.sfc:not([hidden])))){display:none}
+
+/* ---------- Nejrychlejší auta: závod na rovince (2D dráhy vždy, 3D plátno jen s WebGL) ---------- */
+.race__lead{margin:6px 0 0;color:var(--ink-2);max-width:64ch}
+.race__form{display:grid;gap:14px;margin:4px 0 18px}
+.race__picks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.race__pick{display:grid;gap:6px;font-size:13px;font-weight:700;color:var(--ink-2)}
+.race__pick span{display:flex;align-items:center;gap:7px;text-transform:uppercase;letter-spacing:.04em;font-stretch:80%}
+.race__pick span i{width:12px;height:12px;border-radius:3px;background:var(--c);box-shadow:0 0 10px var(--c)}
+.race__pick select{width:100%;border-left:4px solid var(--c)}
+.race__row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.race__acts{display:flex;flex-wrap:wrap;gap:8px}
+.race__fig{margin:0}
+.race__stage{display:none;position:relative;aspect-ratio:16/7;max-height:520px;width:100%;margin-bottom:14px;border-radius:var(--r-lg);overflow:hidden;isolation:isolate;border:1px solid rgba(255,236,246,.12);background:linear-gradient(180deg,#140B2E 0%,#4a1d6e 55%,#c0307a 100%);color:#FFF4EC}
+.race.can3d .race__stage{display:block}
+.race__stage.is-loading::before{content:attr(data-loading);position:absolute;z-index:2;bottom:14px;left:16px;font:600 12px var(--ui);color:#FFF4EC}
+.race__gl{position:absolute;inset:0;opacity:0;transition:opacity .6s}
+.race.is-3d .race__gl{opacity:1}
+.race__gl canvas{display:block;width:100%!important;height:100%!important}
+.race__count{position:absolute;inset:0;z-index:3;display:grid;place-items:center;pointer-events:none;font:900 clamp(64px,12vw,150px)/1 var(--display);font-stretch:62%;color:#FFD36E;text-shadow:0 0 30px rgba(255,62,154,.9),0 6px 0 #140B2E}
+.race__count:empty{display:none}
+.race__count.is-pop{animation:racepop .42s cubic-bezier(.2,1.4,.4,1)}
+@keyframes racepop{from{transform:scale(1.6);opacity:0}to{transform:scale(1);opacity:1}}
+.race__track{list-style:none;margin:0;padding:12px;display:grid;gap:8px;border-radius:var(--r);background:var(--card);border:1px solid var(--line)}
+.race__lane{display:grid;grid-template-columns:minmax(120px,210px) 1fr 108px;align-items:center;gap:12px}
+.race__lane[hidden]{display:none}
+.race__name{font-weight:750;font-size:15px;color:var(--ink);text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.race__name:hover{color:var(--c)}
+.race__road{position:relative;height:30px;border-radius:8px;background:repeating-linear-gradient(90deg,transparent 0 22px,var(--line-2) 22px 34px) center/100% 2px no-repeat,#1f1640;box-shadow:inset 0 0 0 1px var(--line)}
+:root[data-theme=light] .race__road{background:repeating-linear-gradient(90deg,transparent 0 22px,rgba(27,16,48,.25) 22px 34px) center/100% 2px no-repeat,#2b2244}
+.race__road::after{content:"";position:absolute;right:0;top:0;bottom:0;width:8px;border-radius:0 8px 8px 0;background:repeating-conic-gradient(#FFF4EC 0 25%,#140B2E 0 50%) 0 0/8px 8px}
+.race__car{position:absolute;top:3px;left:calc(var(--p,0) * (100% - 52px));width:44px;color:var(--c);filter:drop-shadow(0 0 6px var(--c))}
+.race__t{font:600 14px var(--mono);text-align:right;white-space:nowrap}
+.race__t b{display:block;font:800 11px var(--ui);text-transform:uppercase;letter-spacing:.06em;color:var(--sun)}
+.race__t small{display:block;font-size:12px;color:var(--ink-3)}
+.race__lane.is-win .race__name{color:var(--c);text-shadow:0 0 12px var(--c)}
+.race__sim{margin-top:10px;font-size:13px;color:var(--ink-3)}
+.race__cls{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin-top:14px}
+.race__cl{display:grid;gap:6px;padding:16px;border-radius:var(--r);background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;transition:transform .2s,border-color .2s}
+.race__cl:hover,.race__cl:focus-visible{transform:translateY(-3px);border-color:var(--flamingo);color:var(--ink)}
+.race__cl small{color:var(--ink-3);font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+.race__cl b{font-size:17px;line-height:1.25}
+.race__clv{display:flex;align-items:center;gap:8px}
+.race__clv i{height:8px;border-radius:4px;background:var(--grad);box-shadow:0 0 10px rgba(255,62,154,.5)}
+.race__clv em{font:600 13px var(--mono);font-style:normal}
+.race__rk{display:inline-grid;place-items:center;min-width:28px;height:28px;border-radius:50%;font:700 13px var(--mono);background:var(--card-hi)}
+.race__rk--1{background:var(--sun);color:#140B2E}.race__rk--2{background:#D9CCE8;color:#140B2E}.race__rk--3{background:var(--sunset);color:#140B2E}
+.pv-race{display:grid;gap:5px;width:100%}
+.pv-race i{display:block;height:7px;border-radius:4px;width:calc(var(--p) * 100%);background:var(--grad)}
+.pv-race i:nth-child(2){background:var(--gulf)}.pv-race i:nth-child(3){background:var(--violet)}
+@media (max-width:700px){.race__picks{grid-template-columns:repeat(2,minmax(0,1fr))}.race__cls{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.race__cl{padding:12px}.race__cl b{font-size:15px}.race__stage{aspect-ratio:4/3}.race__lane{grid-template-columns:1fr 84px;gap:4px 10px}.race__name{grid-column:1/-1}.race__road{grid-column:1}.race__track{padding:10px}}
+@media (prefers-reduced-motion:reduce){.race__count.is-pop{animation:none}.race__cl{transition:none}}
+/* Panorama peněz (2D SVG + 3D město, sdílí komponentu .s3d) */
+.msky__svg a rect:first-child{transition:filter .15s}
+.msky__svg a:hover rect:first-child,.msky__svg a:focus-visible rect:first-child{filter:brightness(1.3) drop-shadow(0 0 6px currentColor)}
+.msky__svg a:focus-visible{outline:2px solid #FFF4EC}
+.msky__svg .s3d__top{font-family:var(--mono)}
+tr.is-flash{animation:rowflash 1.6s ease-out}
+@keyframes rowflash{0%,30%{background:rgba(255,62,154,.22)}100%{background:transparent}}
+@media (prefers-reduced-motion:reduce){tr.is-flash{animation:none;background:rgba(255,62,154,.15)}}

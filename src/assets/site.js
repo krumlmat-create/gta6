@@ -365,6 +365,60 @@
     }
   }
 
+  // ---------- Závod na rovince: simulace z hodnocení Speed/Acceleration, 2D dráhy vždy, 3D (three.js, race3d.js) líně jen s WebGL a bez reduced-motion / úspory dat ----------
+  $$('[data-race]').forEach((sec) => {
+    const D = JSON.parse($('.race__data', sec).textContent), L = D.L;
+    const form = $('[data-race-form]', sec), sels = $$('[data-race-car]', sec), lanes = $$('.race__lane', sec), live = $('.race__live', sec), cnt = $('.race__count', sec), stage = $('.race__stage', sec), go = $('[data-race-go]', sec), dBtns = $$('[data-race-d]', sec);
+    const byId = new Map(D.cars.map((c) => [c.id, c])); let dist = 400, api = null, raf = 0, vis = true, busy = false;
+    form.hidden = false;
+    const qp = new URLSearchParams(location.search); const rq = (qp.get('r') || '').split(',').filter((id) => byId.has(id)).slice(0, 4);
+    if (rq.length) { const fill = rq.length === 1 ? [rq[0], ...D.cars.map((c) => c.id).filter((id) => id !== rq[0]).slice(0, 3)] : rq; sels.forEach((el, i) => { el.value = fill[i] || ''; }); }
+    if (qp.get('d') === '1600') dist = 1600;
+    const vmax = (c) => 30 + 6 * c.s, tau = (c) => 2 + 0.9 * (10 - c.a);
+    const xAt = (c, t) => vmax(c) * (t - tau(c) * (1 - Math.exp(-t / tau(c))));
+    const tTo = (c, d) => { let lo = 0, hi = 200; for (let i = 0; i < 50; i++) { const m = (lo + hi) / 2; if (xAt(c, m) < d) lo = m; else hi = m; } return hi; };
+    const f2 = (x) => (S.lang === 'en' ? x.toFixed(2) : x.toFixed(2).replace('.', ','));
+    const pick = () => sels.map((el, i) => ({ i, c: byId.get(el.value) })).filter((x) => x.c).map((x) => ({ ...x, T: tTo(x.c, dist) }));
+    const setP = (ln, p) => ln.style.setProperty('--p', p.toFixed(4));
+    const laneOf = (x) => lanes[x.i];
+    const result = (cars) => { const best = Math.min(...cars.map((x) => x.T)); cars.forEach((x) => { const ln = laneOf(x), w = x.T === best; ln.classList.toggle('is-win', w); $('.race__t', ln).innerHTML = `${f2(x.T)} s ${w ? `<b>${esc(L.winner)}</b>` : `<small>+${f2(x.T - best)} s</small>`}`; }); return cars.find((x) => x.T === best); };
+    const layout = (cars, p) => { lanes.forEach((ln, i) => { const x = cars.find((y) => y.i === i); ln.hidden = !x; if (!x) return; const a = $('.race__name', ln); a.textContent = x.c.n; a.setAttribute('href', x.c.u); setP(ln, p); $('.race__t', ln).textContent = ''; ln.classList.remove('is-win'); }); };
+    const cars3d = (cars) => cars.map((x) => ({ n: x.c.n, c: x.c.c, col: D.col[x.i], lane: x.i }));
+    const url = (cars) => location.pathname + '?r=' + cars.map((x) => x.c.id).join(',') + (dist === 1600 ? '&d=1600' : '') + '#race';
+    const stat = () => { const cars = pick(); if (cars.length < 2) return; layout(cars, 1); result(cars); if (api) { api.set(cars3d(cars)); api.frame(cars.map(() => 0)); } };
+    const run = () => {
+      if (busy) return; const cars = pick(); if (cars.length < 2) { live.textContent = L.need2; toast(L.need2); return; }
+      try { history.replaceState(null, '', url(cars)); } catch { /* náhled ze souboru */ }
+      layout(cars, 0); if (api) { api.set(cars3d(cars)); api.frame(cars.map(() => 0)); }
+      const end = Math.max(...cars.map((x) => x.T)), best = Math.min(...cars.map((x) => x.T));
+      const fin = () => { busy = false; go.disabled = false; cars.forEach((x) => setP(laneOf(x), 1)); if (api) api.frame(cars.map((x) => Math.min(1.14, xAt(x.c, end) / dist)), true); const w = result(cars); live.textContent = L.live.replace('{n}', w.c.n); go.textContent = L.again; cnt.textContent = ''; };
+      if (RM) { fin(); return; }
+      busy = true; go.disabled = true; const k = best / (dist === 400 ? 4.2 : 6.5); const coarse = matchMedia('(pointer: coarse)').matches; let t0 = 0, last = 0, n = 3;
+      const shown = new Set();
+      const tick = (now) => {
+        if (!t0) t0 = now; if (coarse && now - last < 32) { raf = requestAnimationFrame(tick); return; } last = now;
+        const T = (now - t0) / 1000 * k; const raw = cars.map((x) => xAt(x.c, T) / dist), ps = raw.map((r) => Math.min(1, r));
+        cars.forEach((x, j) => { setP(laneOf(x), ps[j]); if (T >= x.T && !shown.has(j)) { shown.add(j); $('.race__t', laneOf(x)).textContent = f2(x.T) + ' s'; } });
+        if (api && vis) api.frame(raw.map((r) => Math.min(1.14, r)));
+        if (T >= end) { fin(); return; } raf = requestAnimationFrame(tick);
+      };
+      const count = () => { cnt.textContent = n > 0 ? String(n) : 'GO'; cnt.classList.remove('is-pop'); void cnt.offsetWidth; cnt.classList.add('is-pop'); if (n-- > 0) setTimeout(count, 420); else { setTimeout(() => { cnt.textContent = ''; }, 500); cancelAnimationFrame(raf); raf = requestAnimationFrame(tick); } };
+      count();
+    };
+    dBtns.forEach((b) => { b.setAttribute('aria-pressed', String(+b.dataset.raceD === dist)); b.addEventListener('click', () => { if (busy) return; dist = +b.dataset.raceD; dBtns.forEach((x) => x.setAttribute('aria-pressed', String(x === b))); stat(); }); });
+    sels.forEach((el) => el.addEventListener('change', () => { if (!busy) { go.textContent = L.start; stat(); } }));
+    form.addEventListener('submit', (e) => { e.preventDefault(); run(); });
+    $('[data-race-share]', sec).addEventListener('click', () => { const cars = pick(); const u = location.origin + url(cars); (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(() => toast(L.copied || 'Copied'), () => prompt('', u)); });
+    if (rq.length || dist !== 400) stat();
+    if (!('IntersectionObserver' in window)) return;
+    let gl = null; if (!RM && !conn.saveData && !/(^|-)2g$/.test(conn.effectiveType || '')) { try { const c = document.createElement('canvas'); gl = c.getContext('webgl2') || c.getContext('webgl'); } catch { gl = null; } }
+    const io = new IntersectionObserver((es) => { vis = es.some((e) => e.isIntersecting); if (api) api.pause(!vis);
+      if (!vis || !gl || api || sec.dataset.l3) return; sec.dataset.l3 = '1'; sec.classList.add('can3d'); stage.classList.add('is-loading');
+      import(sec.dataset.src).then((m) => { api = m.default(sec); if (!api) throw 0; const cars = pick(); api.set(cars3d(cars)); api.frame(cars.map(() => 0)); sec.classList.add('is-3d'); })
+        .catch(() => { sec.classList.remove('can3d'); }).finally(() => stage.classList.remove('is-loading')); }, { rootMargin: '200px 0px' });
+    io.observe(sec);
+  });
+
   // ---------- PWA ----------
   if ('serviceWorker' in navigator && !S.preview && location.protocol === 'https:') addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
   addEventListener('offline', () => toast(S.offline || 'Offline'));

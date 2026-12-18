@@ -6,9 +6,9 @@ const plPl = (n, one, few, many) => (n === 1 ? one : n % 10 >= 2 && n % 10 <= 4 
 
 // URL segmenty podle jazyka
 export const SEG = {
-  en: { strangers: 'strangers-and-freaks', guides: 'guides', chapter: 'guides', guide: 'guide', missions: 'missions', vehicles: 'vehicles', vehicle: 'vehicle', weapons: 'weapons', weapon: 'weapon', characters: 'characters', character: 'character', factions: 'gangs-and-police', map: 'map', region: 'region', trophies: 'trophies', collectibles: 'collectibles', cheats: 'cheats', radio: 'radio', timeline: 'timeline', game: 'game', faq: 'faq', glossary: 'glossary', wildlife: 'wildlife', compare: 'compare', quiz: 'quiz', tracker: 'my-progress', search: 'search', videos: 'videos', creators: 'creators', support: 'support', about: 'about', privacy: 'privacy', money: 'money-per-hour', cast: 'cast-and-voice-actors', trailers: 'trailers', persona: 'which-character-are-you', whatsnew: 'whats-new', clubs: 'strip-clubs', hundred: '100-percent-checklist' },
-  cs: { strangers: 'strangers-and-freaks', guides: 'navody', chapter: 'navody', guide: 'navod', missions: 'mise', vehicles: 'vozidla', vehicle: 'vozidlo', weapons: 'zbrane', weapon: 'zbran', characters: 'postavy', character: 'postava', factions: 'gangy-a-policie', map: 'mapa', region: 'region', trophies: 'trofeje', collectibles: 'sberatelske-predmety', cheats: 'cheaty', radio: 'radia', timeline: 'casova-osa', game: 'hra', faq: 'caste-dotazy', glossary: 'slovnicek', wildlife: 'zvirata', compare: 'porovnani', quiz: 'kviz', tracker: 'muj-postup', search: 'hledat', videos: 'videa', creators: 'tvurci', support: 'podpora', about: 'o-webu', privacy: 'soukromi', money: 'penize-za-hodinu', cast: 'herci-a-hlasy-postav', trailers: 'trailery', persona: 'jaka-postava-jsi', whatsnew: 'co-je-noveho', clubs: 'striptyzove-kluby', hundred: 'checklist-na-100-procent' },
-  pl: { strangers: 'strangers-and-freaks', guides: 'poradniki', chapter: 'poradniki', guide: 'poradnik', missions: 'misje', vehicles: 'pojazdy', vehicle: 'pojazd', weapons: 'bronie', weapon: 'bron', characters: 'postacie', character: 'postac', factions: 'gangi-i-policja', map: 'mapa', region: 'region', trophies: 'trofea', collectibles: 'znajdzki', cheats: 'kody', radio: 'radio', timeline: 'os-czasu', game: 'gra', faq: 'czeste-pytania', glossary: 'slowniczek', wildlife: 'zwierzeta', compare: 'porownanie', quiz: 'quiz', tracker: 'moje-postepy', search: 'szukaj', videos: 'filmy', creators: 'tworcy', support: 'wsparcie', about: 'o-stronie', privacy: 'prywatnosc', money: 'pieniadze-na-godzine', cast: 'obsada-i-aktorzy-glosowi', trailers: 'zwiastuny', persona: 'ktora-postacia-jestes', whatsnew: 'co-nowego', clubs: 'kluby-ze-striptizem', hundred: 'checklista-na-100-procent' },
+  en: { strangers: 'strangers-and-freaks', guides: 'guides', chapter: 'guides', guide: 'guide', missions: 'missions', vehicles: 'vehicles', vehicle: 'vehicle', weapons: 'weapons', weapon: 'weapon', characters: 'characters', character: 'character', factions: 'gangs-and-police', map: 'map', region: 'region', trophies: 'trophies', collectibles: 'collectibles', cheats: 'cheats', radio: 'radio', timeline: 'timeline', game: 'game', faq: 'faq', glossary: 'glossary', wildlife: 'wildlife', compare: 'compare', quiz: 'quiz', tracker: 'my-progress', search: 'search', videos: 'videos', creators: 'creators', support: 'support', about: 'about', privacy: 'privacy', money: 'money-per-hour', cast: 'cast-and-voice-actors', trailers: 'trailers', persona: 'which-character-are-you', whatsnew: 'whats-new', clubs: 'strip-clubs', hundred: '100-percent-checklist', fastest: 'fastest-cars' },
+  cs: { strangers: 'strangers-and-freaks', guides: 'navody', chapter: 'navody', guide: 'navod', missions: 'mise', vehicles: 'vozidla', vehicle: 'vozidlo', weapons: 'zbrane', weapon: 'zbran', characters: 'postavy', character: 'postava', factions: 'gangy-a-policie', map: 'mapa', region: 'region', trophies: 'trofeje', collectibles: 'sberatelske-predmety', cheats: 'cheaty', radio: 'radia', timeline: 'casova-osa', game: 'hra', faq: 'caste-dotazy', glossary: 'slovnicek', wildlife: 'zvirata', compare: 'porovnani', quiz: 'kviz', tracker: 'muj-postup', search: 'hledat', videos: 'videa', creators: 'tvurci', support: 'podpora', about: 'o-webu', privacy: 'soukromi', money: 'penize-za-hodinu', cast: 'herci-a-hlasy-postav', trailers: 'trailery', persona: 'jaka-postava-jsi', whatsnew: 'co-je-noveho', clubs: 'striptyzove-kluby', hundred: 'checklist-na-100-procent', fastest: 'nejrychlejsi-auta' },
+  pl: { strangers: 'strangers-and-freaks', guides: 'poradniki', chapter: 'poradniki', guide: 'poradnik', missions: 'misje', vehicles: 'pojazdy', vehicle: 'pojazd', weapons: 'bronie', weapon: 'bron', characters: 'postacie', character: 'postac', factions: 'gangi-i-policja', map: 'mapa', region: 'region', trophies: 'trofea', collectibles: 'znajdzki', cheats: 'kody', radio: 'radio', timeline: 'os-czasu', game: 'gra', faq: 'czeste-pytania', glossary: 'slowniczek', wildlife: 'zwierzeta', compare: 'porownanie', quiz: 'quiz', tracker: 'moje-postepy', search: 'szukaj', videos: 'filmy', creators: 'tworcy', support: 'wsparcie', about: 'o-stronie', privacy: 'prywatnosc', money: 'pieniadze-na-godzine', cast: 'obsada-i-aktorzy-glosowi', trailers: 'zwiastuny', persona: 'ktora-postacia-jestes', whatsnew: 'co-nowego', clubs: 'kluby-ze-striptizem', hundred: 'checklista-na-100-procent', fastest: 'najszybsze-auta' },
 };
 
 // Kapitoly návodů: [název, krátký popis, slug v URL]
@@ -396,3 +396,64 @@ export const T = {
     editions: 'Edycje', facts: 'Najważniejsze fakty', ratings: 'Oceny', price: 'Cena',
   },
 };
+
+// Nejrychlejší auta a 3D závod na rovince (od 18. 12. 2026)
+Object.assign(T.en.dbNames, { race: 'Fastest cars & drag race' }); Object.assign(T.en.dbDesc, { race: 'Speed ranking and a 3D race of any four cars.' });
+Object.assign(T.cs.dbNames, { race: 'Nejrychlejší auta a závod' }); Object.assign(T.cs.dbDesc, { race: 'Žebříček rychlosti a 3D závod libovolných čtyř aut.' });
+Object.assign(T.pl.dbNames, { race: 'Najszybsze auta i wyścig' }); Object.assign(T.pl.dbDesc, { race: 'Ranking prędkości i wyścig 3D dowolnych czterech aut.' });
+T.en.race = {
+  title: 'Fastest cars in GTA 6: speed ranking and 3D drag race', h1: 'Fastest cars in GTA 6',
+  desc: (a, n) => `The fastest car in GTA 6 is the ${a} by its in-game Speed rating. Ranking of ${n} vehicles, the best in each class and a 3D drag race you can set up.`,
+  lead: (n) => `${n} cars and bikes ranked by the in-game Speed rating (0–10), the fastest in every class, and a drag race in 3D: pick up to four cars and see how speed and acceleration play out.`,
+  raceH: 'Drag race in 3D', raceLead: 'Pick up to four cars and a distance. The short sprint rewards acceleration, the long straight rewards top speed.',
+  lane: (i) => `Lane ${i}`, empty: '— empty lane —', dist: 'Distance', d400: 'Sprint 400 m', d1600: 'Long straight 1.6 km',
+  start: 'Start the race', again: 'Race again', share: 'Copy link to this race', loading: 'Loading the 3D track…',
+  alt: (names) => `3D view of a drag race: ${names}`, resH: 'Result', winner: 'Winner', behind: (s) => `+${s} s`, time: (s) => `${s} s`,
+  sim: 'Times are simulated from the in-game Speed and Acceleration ratings. They show how the cars compare with each other, not real measured times.',
+  need2: 'Pick at least two cars.', live: (n) => `${n} wins the race.`,
+  rankH: 'Speed ranking', rankLead: 'All land vehicles with a published Speed rating. Click a column to sort.', rank: '#', avg: 'Average',
+  classH: 'Fastest in each class', classTop: (n) => `fastest of ${n}`,
+  faqH: 'Questions', q1: 'What is the fastest car in GTA 6?', a1: (a, s, b) => `By the in-game Speed rating it is the ${a} (${s}/10), followed by the ${b}. Named variants of some supercars rate higher, but they are separate cars.`,
+  q2: 'What is the fastest motorcycle?', a2: (a, s) => `The ${a} has the highest Speed rating among bikes we track (${s}/10).`,
+  q3: 'How is the ranking made?', a3: 'We sort by the Speed rating from the in-game vehicle log (0–10). Ties are broken by Acceleration and Handling. Ratings come from the sources listed below and can change as databases are updated.',
+  raceIt: 'Race it', more: 'Fastest cars and 3D drag race',
+};
+T.cs.race = {
+  title: 'Nejrychlejší auta v GTA 6: žebříček rychlosti a 3D závod', h1: 'Nejrychlejší auta v GTA 6',
+  desc: (a, n) => `Nejrychlejší auto v GTA 6 je podle hodnocení rychlosti ve hře ${a}. Žebříček ${n} vozidel, nejrychlejší v každé třídě a 3D závod na rovince.`,
+  lead: (n) => `${n} aut a motorek seřazených podle hodnocení Speed ve hře (0–10), nejrychlejší v každé třídě a závod ve 3D: vyber až čtyři auta a uvidíš, jak se projeví rychlost a zrychlení.`,
+  raceH: 'Závod na rovince ve 3D', raceLead: 'Vyber až čtyři auta a délku trati. Krátký sprint vyhrává zrychlení, dlouhá rovinka nejvyšší rychlost.',
+  lane: (i) => `Dráha ${i}`, empty: '— prázdná dráha —', dist: 'Trať', d400: 'Sprint 400 m', d1600: 'Dlouhá rovinka 1,6 km',
+  start: 'Odstartovat', again: 'Znovu', share: 'Zkopírovat odkaz na tento závod', loading: 'Načítám 3D trať…',
+  alt: (names) => `3D pohled na závod: ${names}`, resH: 'Výsledek', winner: 'Vítěz', behind: (s) => `+${s} s`, time: (s) => `${s} s`,
+  sim: 'Časy jsou simulované z hodnocení Speed a Acceleration ve hře. Ukazují, jak si auta stojí proti sobě, nejde o skutečně naměřené časy.',
+  need2: 'Vyber aspoň dvě auta.', live: (n) => `Závod vyhrává ${n}.`,
+  rankH: 'Žebříček rychlosti', rankLead: 'Všechna pozemní vozidla se zveřejněným hodnocením Speed. Kliknutím na sloupec seřadíš.', rank: '#', avg: 'Průměr',
+  classH: 'Nejrychlejší v každé třídě', classTop: (n) => `nejrychlejší z ${n}`,
+  faqH: 'Časté dotazy', q1: 'Jaké je nejrychlejší auto v GTA 6?', a1: (a, s, b) => `Podle hodnocení Speed ve hře je to ${a} (${s}/10), za ním ${b}. Pojmenované varianty některých supersportů mají vyšší hodnoty, jsou to ale samostatná auta.`,
+  q2: 'Jaká je nejrychlejší motorka?', a2: (a, s) => `Nejvyšší hodnocení Speed ze sledovaných motorek má ${a} (${s}/10).`,
+  q3: 'Jak žebříček vzniká?', a3: 'Řadíme podle hodnocení Speed z vehicle logu ve hře (0–10). Při shodě rozhoduje Acceleration a Handling. Hodnoty pocházejí ze zdrojů uvedených níže a mohou se měnit, jak se databáze aktualizují.',
+  raceIt: 'Závod', more: 'Nejrychlejší auta a 3D závod',
+};
+T.pl.race = {
+  title: 'Najszybsze auta w GTA 6: ranking prędkości i wyścig 3D', h1: 'Najszybsze auta w GTA 6',
+  desc: (a, n) => `Najszybsze auto w GTA 6 według oceny prędkości w grze to ${a}. Ranking ${n} pojazdów, najszybsze w każdej klasie i wyścig 3D na prostej.`,
+  lead: (n) => `${n} aut i motocykli według oceny Speed w grze (0–10), najszybsze w każdej klasie i wyścig w 3D: wybierz do czterech aut i zobacz, jak działa prędkość i przyspieszenie.`,
+  raceH: 'Wyścig na prostej w 3D', raceLead: 'Wybierz do czterech aut i długość trasy. Krótki sprint wygrywa przyspieszenie, długą prostą prędkość maksymalna.',
+  lane: (i) => `Tor ${i}`, empty: '— pusty tor —', dist: 'Trasa', d400: 'Sprint 400 m', d1600: 'Długa prosta 1,6 km',
+  start: 'Start', again: 'Jeszcze raz', share: 'Skopiuj link do tego wyścigu', loading: 'Wczytuję trasę 3D…',
+  alt: (names) => `Widok 3D wyścigu: ${names}`, resH: 'Wynik', winner: 'Zwycięzca', behind: (s) => `+${s} s`, time: (s) => `${s} s`,
+  sim: 'Czasy są symulowane na podstawie ocen Speed i Acceleration z gry. Pokazują, jak auta wypadają na tle siebie, a nie rzeczywiste zmierzone czasy.',
+  need2: 'Wybierz co najmniej dwa auta.', live: (n) => `Wyścig wygrywa ${n}.`,
+  rankH: 'Ranking prędkości', rankLead: 'Wszystkie pojazdy lądowe z opublikowaną oceną Speed. Kliknij kolumnę, aby posortować.', rank: '#', avg: 'Średnia',
+  classH: 'Najszybsze w każdej klasie', classTop: (n) => `najszybszy z ${n}`,
+  faqH: 'Częste pytania', q1: 'Jakie jest najszybsze auto w GTA 6?', a1: (a, s, b) => `Według oceny Speed w grze to ${a} (${s}/10), a za nim ${b}. Nazwane warianty niektórych supersamochodów mają wyższe oceny, ale to osobne auta.`,
+  q2: 'Jaki jest najszybszy motocykl?', a2: (a, s) => `Najwyższą ocenę Speed wśród śledzonych motocykli ma ${a} (${s}/10).`,
+  q3: 'Jak powstaje ranking?', a3: 'Sortujemy według oceny Speed z dziennika pojazdów w grze (0–10). Przy remisie decyduje Acceleration i Handling. Oceny pochodzą ze źródeł podanych niżej i mogą się zmieniać wraz z aktualizacją baz danych.',
+  raceIt: 'Wyścig', more: 'Najszybsze auta i wyścig 3D',
+};
+
+// Panorama peněz ve 3D na stránce Peníze za hodinu (od 18. 12. 2026)
+T.en.msky = { h: 'Money skyline', lead: (n) => `${n} repeatable ways to earn, one tower each: the taller the tower, the more dollars per hour. Colour shows the risk. Turn the city in 3D to see where the big money is.`, chart2d: 'Skyline chart of dollars per hour; each building links to its row in the table.', alt: (n) => `Rotatable 3D city of ${n} money-making methods. Use [ and ] to step through the towers.`, hint: 'Drag to rotate, scroll to zoom. Keys: arrows rotate, + and − zoom, [ and ] step through the towers, Enter jumps to the table, Esc clears.', top: 'Tallest towers', risk: 'Risk', openIt: 'Show in table', prev: 'Previous tower', next: 'Next tower', scale: 'Height grows with the square root of $/h, so smaller jobs stay visible.' };
+T.cs.msky = { h: 'Panorama peněz', lead: (n) => `${n} opakovatelných způsobů výdělku, každý jako jeden mrakodrap: čím vyšší věž, tím víc dolarů za hodinu. Barva ukazuje riziko. Otoč město ve 3D a uvidíš, kde jsou velké peníze.`, chart2d: 'Graf v podobě panoramatu města: dolary za hodinu; každá budova vede na svůj řádek v tabulce.', alt: (n) => `Otočné 3D město z ${n} způsobů výdělku. Klávesami [ a ] procházíš věže.`, hint: 'Tažením otočíš, kolečkem přiblížíš. Klávesy: šipky otáčí, + a − přibližují, [ a ] procházejí věže, Enter skočí do tabulky, Esc zruší výběr.', top: 'Nejvyšší věže', risk: 'Riziko', openIt: 'Ukázat v tabulce', prev: 'Předchozí věž', next: 'Další věž', scale: 'Výška roste s odmocninou $/h, aby byly vidět i menší práce.' };
+T.pl.msky = { h: 'Panorama pieniędzy', lead: (n) => `${n} powtarzalnych sposobów zarabiania, każdy jako jeden wieżowiec: im wyższa wieża, tym więcej dolarów na godzinę. Kolor pokazuje ryzyko. Obróć miasto w 3D i zobacz, gdzie są duże pieniądze.`, chart2d: 'Wykres w formie panoramy miasta: dolary na godzinę; każdy budynek prowadzi do swojego wiersza w tabeli.', alt: (n) => `Obracane miasto 3D z ${n} sposobów zarabiania. Klawiszami [ i ] przechodzisz między wieżami.`, hint: 'Przeciągnij, aby obrócić, kółkiem przybliżysz. Klawisze: strzałki obracają, + i − przybliżają, [ i ] przechodzą między wieżami, Enter przenosi do tabeli, Esc czyści wybór.', top: 'Najwyższe wieże', risk: 'Ryzyko', openIt: 'Pokaż w tabeli', prev: 'Poprzednia wieża', next: 'Następna wieża', scale: 'Wysokość rośnie z pierwiastkiem $/h, żeby było widać też mniejsze zlecenia.' };
