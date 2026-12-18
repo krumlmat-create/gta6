@@ -373,31 +373,48 @@
     form.hidden = false;
     const qp = new URLSearchParams(location.search); const rq = (qp.get('r') || '').split(',').filter((id) => byId.has(id)).slice(0, 4);
     if (rq.length) { const fill = rq.length === 1 ? [rq[0], ...D.cars.map((c) => c.id).filter((id) => id !== rq[0]).slice(0, 3)] : rq; sels.forEach((el, i) => { el.value = fill[i] || ''; }); }
-    if (qp.get('d') === '1600') dist = 1600;
+    if (qp.get('d') === '1600' || qp.get('d') === '2000') dist = +qp.get('d');
     const vmax = (c) => 30 + 6 * c.s, tau = (c) => 2 + 0.9 * (10 - c.a);
     const xAt = (c, t) => vmax(c) * (t - tau(c) * (1 - Math.exp(-t / tau(c))));
     const tTo = (c, d) => { let lo = 0, hi = 200; for (let i = 0; i < 50; i++) { const m = (lo + hi) / 2; if (xAt(c, m) < d) lo = m; else hi = m; } return hi; };
     const f2 = (x) => (S.lang === 'en' ? x.toFixed(2) : x.toFixed(2).replace('.', ','));
-    const pick = () => sels.map((el, i) => ({ i, c: byId.get(el.value) })).filter((x) => x.c).map((x) => ({ ...x, T: tTo(x.c, dist) }));
+    // trať se zatáčkami (2 km): v zatáčce nejvýš 22 + 3,5·Handling m/s, brzdění 9 m/s², numericky po 20 ms
+    const CORN = [0.2, 0.45, 0.7, 0.9];
+    const simOf = (c) => {
+      if (dist !== 2000) return { x: (t) => xAt(c, t), T: tTo(c, dist) };
+      const vm = vmax(c), ta = tau(c), vc = 22 + 3.5 * (c.h ?? 6), Z = 60, B = 9, dt = 0.02, zs = CORN.map((p) => p * dist);
+      const xs = [0]; let x = 0, v = 0, t = 0;
+      while (x < dist * 1.15 && t < 400) {
+        const z = zs.find((q) => q + Z > x); const inZ = z != null && x >= z;
+        const brake = z != null && !inZ && v > vc && (v * v - vc * vc) / (2 * B) >= z - x;
+        if (inZ) v = Math.min(vc, v + (vm - v) / ta * dt); else if (brake) v = Math.max(vc, v - B * dt); else v += (vm - v) / ta * dt;
+        x += v * dt; t += dt; xs.push(x);
+      }
+      const xf = (tt) => { if (tt <= 0) return 0; const f = tt / dt, i = Math.min(xs.length - 2, Math.floor(f)); return xs[i] + (xs[i + 1] - xs[i]) * Math.min(1, f - i); };
+      const k = xs.findIndex((q) => q >= dist); const T = (k - 1 + (dist - xs[k - 1]) / (xs[k] - xs[k - 1])) * dt;
+      return { x: xf, T };
+    };
+    const pick = () => sels.map((el, i) => ({ i, c: byId.get(el.value) })).filter((x) => x.c).map((x) => { const m = simOf(x.c); return { ...x, T: m.T, x: m.x }; });
     const setP = (ln, p) => ln.style.setProperty('--p', p.toFixed(4));
     const laneOf = (x) => lanes[x.i];
     const result = (cars) => { const best = Math.min(...cars.map((x) => x.T)); cars.forEach((x) => { const ln = laneOf(x), w = x.T === best; ln.classList.toggle('is-win', w); $('.race__t', ln).innerHTML = `${f2(x.T)} s ${w ? `<b>${esc(L.winner)}</b>` : `<small>+${f2(x.T - best)} s</small>`}`; }); return cars.find((x) => x.T === best); };
-    const layout = (cars, p) => { lanes.forEach((ln, i) => { const x = cars.find((y) => y.i === i); ln.hidden = !x; if (!x) return; const a = $('.race__name', ln); a.textContent = x.c.n; a.setAttribute('href', x.c.u); setP(ln, p); $('.race__t', ln).textContent = ''; ln.classList.remove('is-win'); }); };
+    const layout = (cars, p) => { corners(); lanes.forEach((ln, i) => { const x = cars.find((y) => y.i === i); ln.hidden = !x; if (!x) return; const a = $('.race__name', ln); a.textContent = x.c.n; a.setAttribute('href', x.c.u); setP(ln, p); $('.race__t', ln).textContent = ''; ln.classList.remove('is-win'); }); };
     const cars3d = (cars) => cars.map((x) => ({ n: x.c.n, c: x.c.c, col: D.col[x.i], lane: x.i }));
-    const url = (cars) => location.pathname + '?r=' + cars.map((x) => x.c.id).join(',') + (dist === 1600 ? '&d=1600' : '') + '#race';
-    const stat = () => { const cars = pick(); if (cars.length < 2) return; layout(cars, 1); result(cars); if (api) { api.set(cars3d(cars)); api.frame(cars.map(() => 0)); } };
+    const corners = () => { $('.race__track', sec).classList.toggle('is-corners', dist === 2000); return dist === 2000 ? CORN : []; };
+    const url = (cars) => location.pathname + '?r=' + cars.map((x) => x.c.id).join(',') + (dist !== 400 ? '&d=' + dist : '') + '#race';
+    const stat = () => { const cars = pick(); if (cars.length < 2) return; layout(cars, 1); result(cars); if (api) { api.set(cars3d(cars), corners()); api.frame(cars.map(() => 0)); } };
     const run = () => {
       if (busy) return; const cars = pick(); if (cars.length < 2) { live.textContent = L.need2; toast(L.need2); return; }
       try { history.replaceState(null, '', url(cars)); } catch { /* náhled ze souboru */ }
-      layout(cars, 0); if (api) { api.set(cars3d(cars)); api.frame(cars.map(() => 0)); }
+      layout(cars, 0); if (api) { api.set(cars3d(cars), corners()); api.frame(cars.map(() => 0)); }
       const end = Math.max(...cars.map((x) => x.T)), best = Math.min(...cars.map((x) => x.T));
-      const fin = () => { busy = false; go.disabled = false; cars.forEach((x) => setP(laneOf(x), 1)); if (api) api.frame(cars.map((x) => Math.min(1.14, xAt(x.c, end) / dist)), true); const w = result(cars); live.textContent = L.live.replace('{n}', w.c.n); go.textContent = L.again; cnt.textContent = ''; };
+      const fin = () => { busy = false; go.disabled = false; cars.forEach((x) => setP(laneOf(x), 1)); if (api) api.frame(cars.map((x) => Math.min(1.14, x.x(end) / dist)), true); const w = result(cars); live.textContent = L.live.replace('{n}', w.c.n); go.textContent = L.again; cnt.textContent = ''; };
       if (RM) { fin(); return; }
-      busy = true; go.disabled = true; const k = best / (dist === 400 ? 4.2 : 6.5); const coarse = matchMedia('(pointer: coarse)').matches; let t0 = 0, last = 0, n = 3;
+      busy = true; go.disabled = true; const k = best / (dist === 400 ? 4.2 : 6.8); const coarse = matchMedia('(pointer: coarse)').matches; let t0 = 0, last = 0, n = 3;
       const shown = new Set();
       const tick = (now) => {
         if (!t0) t0 = now; if (coarse && now - last < 32) { raf = requestAnimationFrame(tick); return; } last = now;
-        const T = (now - t0) / 1000 * k; const raw = cars.map((x) => xAt(x.c, T) / dist), ps = raw.map((r) => Math.min(1, r));
+        const T = (now - t0) / 1000 * k; const raw = cars.map((x) => x.x(T) / dist), ps = raw.map((r) => Math.min(1, r));
         cars.forEach((x, j) => { setP(laneOf(x), ps[j]); if (T >= x.T && !shown.has(j)) { shown.add(j); $('.race__t', laneOf(x)).textContent = f2(x.T) + ' s'; } });
         if (api && vis) api.frame(raw.map((r) => Math.min(1.14, r)));
         if (T >= end) { fin(); return; } raf = requestAnimationFrame(tick);
@@ -417,7 +434,7 @@
     let gl = null; if (!RM && !conn.saveData && !/(^|-)2g$/.test(conn.effectiveType || '')) { try { const c = document.createElement('canvas'); gl = c.getContext('webgl2') || c.getContext('webgl'); } catch { gl = null; } }
     const io = new IntersectionObserver((es) => { vis = es.some((e) => e.isIntersecting); if (api) api.pause(!vis);
       if (!vis || !gl || api || sec.dataset.l3) return; sec.dataset.l3 = '1'; sec.classList.add('can3d'); stage.classList.add('is-loading');
-      import(sec.dataset.src).then((m) => { api = m.default(sec); if (!api) throw 0; const cars = pick(); api.set(cars3d(cars)); api.frame(cars.map(() => 0)); sec.classList.add('is-3d'); })
+      import(sec.dataset.src).then((m) => { api = m.default(sec); if (!api) throw 0; const cars = pick(); api.set(cars3d(cars), corners()); api.frame(cars.map(() => 0)); sec.classList.add('is-3d'); })
         .catch(() => { sec.classList.remove('can3d'); }).finally(() => stage.classList.remove('is-loading')); }, { rootMargin: '200px 0px' });
     io.observe(sec);
   });

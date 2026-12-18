@@ -103,6 +103,11 @@ export default function init(sec) {
     return g;
   };
 
+  // zatáčky na trati se zatáčkami: červenobílé šipkové tabule po obou stranách
+  const chev = canvasTex(128, 64, (g, w, h) => { g.fillStyle = '#FFF4EC'; g.fillRect(0, 0, w, h); g.fillStyle = '#FF2A4A'; for (let i = 0; i < 3; i++) { const x = 18 + i * 36; g.beginPath(); g.moveTo(x, 8); g.lineTo(x + 22, 32); g.lineTo(x, 56); g.lineTo(x + 12, 56); g.lineTo(x + 34, 32); g.lineTo(x + 12, 8); g.closePath(); g.fill(); } });
+  const chevM = new THREE.MeshBasicMaterial({ map: chev }), chevG = new THREE.BoxGeometry(2.4, 1.1, 0.12), poleG = new THREE.BoxGeometry(0.12, 1, 0.12);
+  let signs = [];
+  const setCorners = (list) => { for (const m of signs) scene.remove(m); signs = []; for (const p of list || []) for (const sd of [-1, 1]) { const b = new THREE.Mesh(chevG, chevM); b.position.set(sd * 7.6, 1.5, -p * ROAD); if (sd > 0) b.rotation.y = Math.PI; const pole = new THREE.Mesh(poleG, postM); pole.position.set(sd * 7.6, 0.5, -p * ROAD); scene.add(b, pole); signs.push(b, pole); } };
   let cars = []; // { g, lane, z }
   const clearCars = () => { for (const c of cars) { scene.remove(c.g); c.g.traverse((o) => { if (o.geometry && o.geometry !== wheelG) o.geometry.dispose(); if (o.material && o.material.map) o.material.map.dispose(); }); } cars = []; };
 
@@ -129,8 +134,8 @@ export default function init(sec) {
   resize();
 
   return {
-    set(list) {
-      clearCars();
+    set(list, corners) {
+      clearCars(); setCorners(corners);
       cars = list.map((c) => { const g = makeCar(c.col, c.c, c.n); g.position.set(LANE_X[c.lane] ?? 0, 0, 0); g.userData.lab.position.y += (c.lane % 2) * 0.6; scene.add(g); return { g, lane: c.lane, z: 0 }; });
       host.setAttribute('aria-label', (host.getAttribute('aria-label') || '').split(':')[0] + ': ' + list.map((c) => c.n).join(', '));
       tgtPos.set(0, 6, 13); tgtLook.set(0, 0.5, -16); dirty = true; kick();
