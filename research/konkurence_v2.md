@@ -124,3 +124,15 @@ Podrobný rozbor GTABase (mapa, cheaty, 100 %, databáze) a matice pokrytí je v
 - **Odpověď dnes:** GTA Boss má statický žebříček top 25 nejrychlejších aut – my od dneška máme stránku Nejrychlejší auta s úplným žebříčkem 75 pozemních vozidel, nejrychlejším v každé třídě, FAQ a **3D závodem na rovince** libovolných čtyř aut (sprint 400 m / rovinka 1,6 km, sdílení odkazem). Nikdo ze sledovaných nic podobného nemá. Na stránce peněz za hodinu přibyla 3D „Panorama peněz“.
 - **Kde jsme pozadu:** počet vozidel (89 proti 578) a míst na mapě (1 200 proti 6 500). Obojí je v backlogu jako položky 1 a 4; vozidla by šla doplnit z ověřených žebříčků GTABase a Playday (zdroje už v `vehicles.json`).
 
+
+## Aktualizace 19. 12. 2026: Push Square, allthings.how (mapa) a GTA Boss (mapa) znovu
+Mapgenie GTA 6 podle hledání zatím nemá (výsledky vedou na jiné mapy).
+- **Push Square** (https://www.pushsquare.com/guides/gta-6-guide, změněno 16. 12. 2026)
+  - **Lépe než my:** přehledný rozcestník ~115–120 návodů v sekcích (trofeje, 100% checklist, mise, sběratelské předměty po sadách, easter eggy, FAQ) s obsahem a kotvami; slibuje u každé stránky sledování postupu.
+  - **Hůř než my:** samotný hub jsou jen seznamy odkazů bez nástrojů – žádná mapa, hledání, filtry, databáze, srovnání ani 3D; FAQ jsou jen odkazy bez odpovědí; reklamy a sledovací skripty; v komentářích stížnosti na spoilery; jen angličtina.
+- **allthings.how – interaktivní mapa** (https://allthings.how/gta-6/map/)
+  - **Lépe než my:** ~66 vrstev a podle součtu jejich tabulky ~2 900 bodů (my po dnešku 1 342); vrstvy služeb, které jsme neměli (oblečení, holiči, bankomaty, benzínky, restaurace, autobusové zastávky, heliporty, zaparkovaná auta), tabulky pojmenovaných míst, sdílené výřezy v adrese.
+  - **Hůř než my:** duplicitní a nesouhlasné štítky (Gun Store 2×, Landmarks 2×, Under the Bridges 202 proti 200 jinde), žádné datum aktualizace, šablonový postranní panel s cizími hrami, jen angličtina, žádný postup/odškrtávání, plánovač trasy ani 3D.
+- **GTA Boss – mapa** (https://www.gtaboss.gg/gta-6/map): uvádí 5 573 míst v 10 skupinách a filtr okresů. Součty ve filtrech nesouhlasí s přehledem (Exploration 1 489 vs 1 287, Pickups 2 127 vs 1 177), kategorie bez vysvětlení, bez FAQ a data.
+- **Odpověď dnes:** (1) rozcestník „Co chceš udělat?“ – 16 nejčastějších otázek, ke každé návody a nástroje, s 3D rozložením, vlastní kotvou `#q-…`, ve vyhledávání a ve třech jazycích (GTA Boss má 11 otázek bez nástrojů, Push Square jen seznam odkazů). (2) Mapa +120 míst ve 4 nových vrstvách služeb (oblečení a obuv, holiči, Pay 'n' Spray, myčky), každá s vlastní SEO stránkou ve 3 jazycích.
+- **Kde jsme pozadu dál:** počet bodů na mapě (1 342 proti ~2 900 u allthings.how a 5 573 u GTA Boss), chybí bankomaty, benzínky (máme jen počty po okresech), restaurace a zaparkovaná auta.

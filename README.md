@@ -37,6 +37,7 @@ python3 tools/dedupe.py              # sloučí duplicitní návody (mapa duplic
   - zdroj dlaždic a poloh míst je repozitář gtadb.org (data CC BY 4.0). Uvedení autorů je v rohu mapy a nesmí zmizet.
   - Leaflet 1.9.4 (BSD-2) a Leaflet.markercluster 1.5.3 (MIT) se kopírují z `node_modules` do `/assets/vendor/`.
   - Vlastní JS a CSS se při buildu minifikují do `dist` přes **esbuild 0.24.2 (MIT, © Evan Wallace)**; bez esbuildu se jen zkopírují.
+  - Vrstvy obchodů a služeb `clothing`, `barbers`, `paynspray`, `carwash` (od 19. 12. 2026) jsou v `content/map/pois.tsv` z našich návodů. Pobočky řetězců (stejný název víckrát ve vrstvě) se nepřichytávají k jedinému pojmenovanému místu jinde; pojmenované místo v oblasti dostane jen jedna pobočka, ostatní jsou přibližné.
   - Id položky je `<vrstva>-<hash>` a nesmí se měnit (navázané nalezené, oblíbené a poznámky uživatelů). Build hlídá duplicity a neznámé oblasti.
 - **`src/art.mjs`** – vlastní SVG grafika: hero Vice City, motivy kapitol, schematická mapa, neonová tabule klubů. Žádné assety Rockstaru.
 - **3D a hloubka (od 13. 12. 2026)** – vše je nadstavba nad rychlou 2D verzí:
@@ -56,6 +57,7 @@ python3 tools/dedupe.py              # sloučí duplicitní návody (mapa duplic
   - Přechody řízené scrollem jen v CSS (`animation-timeline`, kde ho prohlížeč umí): paralaxa vrstev úvodní scény a „náklon do hloubky“ 3D bloků při najetí do obrazu.
   - Časová osa má nad seznamem 3D „dálnici času“ (CSS 3D, `[data-tl3d]` v `site.js`); bez JS a s reduced-motion se nezobrazí a zůstává jen seznam.
   - Karty (`.pc`, `.tool`, `.dbc`, `.g`) se naklánějí za myší, na Androidu jemně podle náklonu telefonu.
+  - Rozcestník „Co chceš udělat?“ (od 19. 12. 2026, `qhub()` v `build.mjs`, data `content/db/questions.json`, polský překryv `content/i18n/pl/db-questions.json`): otázky jsou `<details>` (fungují bez JS), otevřená se v CSS 3D rozloží (s reduced-motion bez animace), `site.js` otevře otázku z adresy `#q-<id>` a otevřenou do adresy zapíše. Odkazy `g:<id návodu>` (spoilerové se vynechají) a `p:<klíč stránky>`. Na titulní stránce je prvních 8 otázek jako čipy.
 - **`src/assets/`**
   - `site.css` – design systém, tmavý a světlý motiv.
   - `site.js` – hledání, chat, spoilery podle postupu, trackery, porovnání, kvízy.

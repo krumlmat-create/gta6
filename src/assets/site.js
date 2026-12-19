@@ -351,6 +351,14 @@
     paint();
   });
 
+  // ---------- Rozcestník otázek: #q-<id> otevře otázku, otevřená otázka se propíše do adresy ----------
+  $$('[data-qhub]').forEach((hub) => {
+    const qs = $$('details.qhub__q', hub);
+    const fromHash = () => { const d = location.hash.startsWith('#q-') && document.getElementById(location.hash.slice(1)); if (d && qs.includes(d)) { qs.forEach((x) => { if (x !== d) x.open = false; }); d.open = true; requestAnimationFrame(() => d.scrollIntoView({ block: 'start', behavior: RM ? 'auto' : 'smooth' })); } };
+    qs.forEach((d) => d.addEventListener('toggle', () => { if (d.open) { qs.forEach((x) => { if (x !== d && x.open) x.open = false; }); if (location.hash !== '#' + d.id) history.replaceState(null, '', '#' + d.id); } else if (location.hash === '#' + d.id) history.replaceState(null, '', location.pathname + location.search); }));
+    fromHash(); addEventListener('hashchange', fromHash);
+  });
+
   // ---------- Hloubka karet: náklon za myší (desktop) a jemně podle náklonu telefonu ----------
   if (!RM) {
     const cards = $$('.pc, .tool, .dbc, .g');
