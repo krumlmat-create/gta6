@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-19",
  "articles": [
   {
    "id": "gta-6-is-out-the-key-release-facts",
@@ -163,8 +163,8 @@
     "cs": "Prodeje a rekordy: 3,79 miliardy dolarů za první den"
    },
    "summary": {
-    "en": "Official numbers from Take-Two and analyst estimates – what's confirmed and what's just an estimate.",
-    "cs": "Oficiální čísla od Take-Two a odhady analytiků – co je potvrzené a co jen odhad."
+    "en": "Official numbers from Take-Two, Circana's US sales data and analyst estimates – what's confirmed and what's just an estimate.",
+    "cs": "Oficiální čísla od Take-Two, data Circany z amerického trhu a odhady analytiků – co je potvrzené a co jen odhad."
    },
    "tags": [
     "prodeje",
@@ -226,6 +226,62 @@
        {
         "en": "Take-Two (official)",
         "cs": "Take-Two (oficiálně)"
+       }
+      ],
+      [
+       {
+        "en": "US launch by dollar sales",
+        "cs": "Start v USA podle tržeb"
+       },
+       {
+        "en": "Biggest video game launch in US history",
+        "cs": "Největší start videohry v historii USA"
+       },
+       {
+        "en": "Circana (US market data)",
+        "cs": "Circana (data z trhu USA)"
+       }
+      ],
+      [
+       {
+        "en": "US ranking, life to date (through November 28)",
+        "cs": "Pořadí v USA za celou dobu (do 28. listopadu)"
+       },
+       {
+        "en": "Best-selling game ever on both PS5 and Xbox Series by dollar sales",
+        "cs": "Nejprodávanější hra všech dob na PS5 i Xbox Series podle tržeb"
+       },
+       {
+        "en": "Circana",
+        "cs": "Circana"
+       }
+      ],
+      [
+       {
+        "en": "US charts for November and 2026 so far",
+        "cs": "Žebříčky USA za listopad a za rok 2026"
+       },
+       {
+        "en": "No. 1 on both",
+        "cs": "1. místo v obou"
+       },
+       {
+        "en": "Circana",
+        "cs": "Circana"
+       }
+      ],
+      [
+       {
+        "en": "US spending on games in November 2026",
+        "cs": "Útrata za hry v USA v listopadu 2026"
+       },
+       {
+        "en": "$7.14 billion, a November record (up 31% year on year)",
+        "cs": "7,14 mld. USD, listopadový rekord (meziročně +31 %)"
+       },
+       {
+        "en": "Circana",
+        "cs": "Circana"
        }
       ],
       [
@@ -329,6 +385,13 @@
      }
     },
     {
+     "type": "p",
+     "text": {
+      "en": "Circana's US sales report for November, published on December 17, adds hard numbers from the American market. Its tracking month ended on November 28, so it covers GTA 6's first ten days on sale. According to Circana analyst Mat Piscatella, that was enough for the biggest video game launch in US history and for GTA 6 to become the best-selling game ever on both PS5 and Xbox Series consoles in the US – both measured in dollar sales. Americans spent a November record of $7.14 billion on games, 31% more than a year earlier; the previous November high was $6.97 billion in 2020. Circana doesn't publish copy counts for individual games, so there's still no official number of copies sold in the US.",
+      "cs": "Listopadová zpráva firmy Circana o prodejích v USA, zveřejněná 17. prosince, přidává tvrdá čísla z amerického trhu. Její sledovaný měsíc skončil 28. listopadu, takže zachycuje prvních deset dní GTA 6 v prodeji. Podle analytika Circany Mata Piscatelly to stačilo na největší start videohry v historii USA a GTA 6 se zároveň stalo nejprodávanější hrou všech dob na PS5 i na konzolích Xbox Series v USA – obojí měřeno tržbami. Američané v listopadu utratili za hry rekordních 7,14 mld. USD, o 31 % víc než před rokem; dosavadní listopadové maximum bylo 6,97 mld. USD z roku 2020. Počty prodaných kopií jednotlivých her Circana nezveřejňuje, takže oficiální počet kusů prodaných v USA pořád chybí."
+     }
+    },
+    {
      "type": "tip",
      "text": {
       "en": "The $3.79 billion figure is the publisher's own estimate of retail sales, not a player count. Expect more official numbers in Take-Two's quarterly report.",
@@ -356,9 +419,21 @@
     {
      "title": "Game Rant – New report puts GTA 6 at 60 million copies sold in 21 days",
      "url": "https://gamerant.com/gta-6-60-million-copies-sold-21-days/"
+    },
+    {
+     "title": "GamesBeat – Grand Theft Auto VI sets records for November (and every other month), Circana",
+     "url": "https://gamesbeat.com/grand-theft-auto-vi-sets-records-for-november-and-every-other-month-circana/"
+    },
+    {
+     "title": "Push Square – GTA 6 is already the PS5's best-selling game in USA",
+     "url": "https://www.pushsquare.com/news/2026/12/gta-6-is-already-the-ps5s-best-selling-game-in-usa"
+    },
+    {
+     "title": "RockstarINTEL – GTA VI breaks all-time sales records and surges console sales",
+     "url": "https://rockstarintel.com/gta-vi-breaks-all-time-sales-records-and-surges-console-sales/"
     }
    ],
-   "updated": "2026-12-17",
+   "updated": "2026-12-19",
    "legacyId": "prodeje-a-rekordy"
   },
   {

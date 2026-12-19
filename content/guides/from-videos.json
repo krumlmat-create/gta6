@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-19",
  "articles": [
   {
    "id": "vid-gta-6-money-methods-ranked",
@@ -705,9 +705,17 @@
       "en": "The Czech video is a clear example of a location tip rather than a code exploit; confirm it by following the map yourself.",
       "cs": "České video je spíš tip na místo než exploit; ověř si ho sám podle mapy."
      }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Unlike these videos, the ladder glitch that surfaced on December 17 comes with clear steps, and at least two sites say they have tested it. Our ladder glitch guide explains how it works.",
+      "cs": "Na rozdíl od těchto videí má glitch se žebříkem, který se objevil 17. prosince, jasný postup a nejméně dva weby píšou, že ho vyzkoušely. Jak funguje, vysvětluje náš návod ke glitchi se žebříkem."
+     }
     }
    ],
    "related": [
+    "gta-6-ladder-money-glitch-stash-bag",
     "gta-6-known-bugs-and-workarounds",
     "gta-6-money-methods-that-aren-t-worth"
    ],
@@ -733,7 +741,7 @@
      "url": "https://beebom.com/gta-6-patch-notes-updates-tracker/"
     }
    ],
-   "updated": "2026-11-28"
+   "updated": "2026-12-19"
   },
   {
    "id": "vid-first-person-touchpad-glitch-ps5",
