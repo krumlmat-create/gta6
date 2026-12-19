@@ -144,10 +144,11 @@
 
   // ---------- trasa sběru: nejbližší soused + 2-opt (s časovým limitem) přes nenalezená viditelná místa ----------
   // Začíná u středu výřezu (nebo u otevřeného místa). Místa s přibližnou polohou jsou v trase podle středu své oblasti.
-  let routeOn = false, route = null; const routeLayer = L.layerGroup();
+  let routeOn = false, route = null, rScope = null; const routeLayer = L.layerGroup();
+  const rPool = (sc) => visible().filter((it) => it[7] != null && !found[it[0]] && (!sc || it[2] === sc));
   const RMAX = 700;
   const planRoute = () => {
-    const pts = visible().filter((it) => it[7] != null && !found[it[0]]).slice(0, RMAX);
+    const pool = rPool(rScope); const pts = pool.slice(0, RMAX);
     if (!pts.length) { route = { its: [], km: 0 }; routeLayer.clearLayers(); return; }
     const c = map.getCenter(); const st = openId && D.byId.get(openId); const sx = st ? st[7] : c.lng, sy = st ? st[8] : c.lat;
     const n = pts.length; const X = Float64Array.from(pts, (it) => it[7]), Y = Float64Array.from(pts, (it) => it[8]);
@@ -156,20 +157,20 @@
     const dd = (a, b) => Math.hypot(X[a] - X[b], Y[a] - Y[b]); const t0 = performance.now(); let better = true;
     while (better && performance.now() - t0 < 60) { better = false; for (let i = 0; i < n - 2; i++) for (let j = i + 2; j < n - 1; j++) { const a = ord[i], b = ord[i + 1], c2 = ord[j], d = ord[j + 1]; if (dd(a, c2) + dd(b, d) < dd(a, b) + dd(c2, d) - 0.5) { for (let l = i + 1, r = j; l < r; l++, r--) [ord[l], ord[r]] = [ord[r], ord[l]]; better = true; } } }
     let m = Math.hypot(X[ord[0]] - sx, Y[ord[0]] - sy); for (let k = 1; k < n; k++) m += dd(ord[k - 1], ord[k]);
-    route = { its: ord.map((i) => pts[i]), km: m / 1000, cut: visible().filter((it) => it[7] != null && !found[it[0]]).length > RMAX };
+    route = { its: ord.map((i) => pts[i]), km: m / 1000, cut: pool.length > RMAX, start: [Math.round(sx), Math.round(sy)] };
     routeLayer.clearLayers(); const lls = route.its.map((it) => ll(it[7], it[8]));
     L.polyline(lls, { className: 'mroute__glow', weight: 9, interactive: false, smoothFactor: 1.5 }).addTo(routeLayer);
     L.polyline(lls, { className: 'mroute', weight: 3, interactive: false, smoothFactor: 1.5 }).addTo(routeLayer);
     L.circleMarker(lls[0], { className: 'mroute__start', radius: 8, interactive: false }).addTo(routeLayer);
   };
   const routeNext = () => { if (!route || !route.its.length) return; const it = route.its.find((x) => !found[x[0]]) || route.its[0]; if (v3) v3.focus(it); else { openItem(it, true); if (matchMedia('(max-width:900px)').matches) root.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); } };
-  const setRoute = (on) => { routeOn = on; if (on) { routeLayer.addTo(map); planRoute(); } else { route = null; routeLayer.clearLayers(); routeLayer.remove(); } if (v3) v3.update(routeOn && route ? route.its : visible(), route); renderList(); if (on && route && route.its.length) toast(tpl(T.routeToast, route.its.length)); };
-  const routeHTML = () => {
-    const open = visible().filter((it) => it[7] != null && !found[it[0]]).length;
-    if (!routeOn) return open > 1 ? `<div class="mroute-box"><button type="button" class="btn btn--light btn--sm" data-route="1">${esc(tpl(T.routePlan, open))}</button><p>${esc(T.routeHint)}</p></div>` : '';
+  const setRoute = (on) => { routeOn = on; if (!on) rScope = null; sync(); if (on) { routeLayer.addTo(map); planRoute(); } else { route = null; routeLayer.clearLayers(); routeLayer.remove(); } if (v3) v3.update(routeOn && route ? route.its : visible(), route); renderList(); if (on && route && route.its.length) toast(tpl(T.routeToast, route.its.length)); };
+  const routeHTML = (sc = null) => {
+    const open = rPool(sc).length;
+    if (!routeOn || (sc && rScope !== sc)) return open > 1 ? `<div class="mroute-box"><button type="button" class="btn btn--light btn--sm" data-route="1" data-rs="${sc || ''}">${esc(tpl(sc ? T.routeArea : T.routePlan, open))}</button>${sc ? '' : `<p>${esc(T.routeHint)}</p>`}</div>` : '';
     if (!route || !route.its.length) return `<div class="mroute-box is-on"><p>${esc(T.routeDone)}</p><button type="button" class="btn btn--ghost btn--sm" data-route="0">${esc(T.routeOff)}</button></div>`;
-    const km = route.km < 10 ? route.km.toFixed(1) : Math.round(route.km); const nx = route.its[0];
-    return `<div class="mroute-box is-on"><p class="mroute-box__h"><b>${esc(tpl(T.routeStops, route.its.length))}</b> · ${esc(tpl(T.routeKm, km))}${route.cut ? ` · ${esc(tpl(T.routeCut, RMAX))}` : ''}</p><p>${esc(T.routeNextL)}: <b>${esc(nx[3] || L_(nx).n)}</b>${nx[2] && D.areas[nx[2]] ? ` <small>${esc(D.areas[nx[2]][0])}</small>` : ''}</p><p class="mbtns"><button type="button" class="btn btn--light btn--sm" data-route-next>${esc(T.routeGo)}</button><button type="button" class="btn btn--ghost btn--sm" data-route="1">${esc(T.routeRe)}</button><button type="button" class="btn btn--ghost btn--sm" data-route="0">${esc(T.routeOff)}</button></p></div>`;
+    const km = String(route.km < 10 ? route.km.toFixed(1) : Math.round(route.km)).replace('.', document.documentElement.lang === 'en' ? '.' : ','); const nx = route.its[0];
+    return `<div class="mroute-box is-on">${rScope && D.areas[rScope] ? `<p class="mroute-box__sc">${esc(tpl(T.routeScope, D.areas[rScope][0]))} <button type="button" class="linkbtn" data-route="1" data-rs="">${esc(T.routeAll)}</button></p>` : ''}<p class="mroute-box__h"><b>${esc(tpl(T.routeStops, route.its.length))}</b> · ${esc(tpl(T.routeKm, km))}${route.cut ? ` · ${esc(tpl(T.routeCut, RMAX))}` : ''}</p><p>${esc(T.routeNextL)}: <b>${esc(nx[3] || L_(nx).n)}</b>${nx[2] && D.areas[nx[2]] ? ` <small>${esc(D.areas[nx[2]][0])}</small>` : ''}</p><p class="mbtns"><button type="button" class="btn btn--light btn--sm" data-route-next>${esc(T.routeGo)}</button><button type="button" class="btn btn--ghost btn--sm" data-route="1">${esc(T.routeRe)}</button><button type="button" class="btn btn--ghost btn--sm" data-route="0">${esc(T.routeOff)}</button><button type="button" class="btn btn--ghost btn--sm" data-route-share>${esc(T.routeShare)}</button></p></div>`;
   };
   document.addEventListener('map:found', () => { if (routeOn && D) { planRoute(); if (v3) v3.update(route.its, route); if (!area && !q && !mode) renderList(); } });
   const refreshAll = () => { drawMarkers(); renderList(); };
@@ -220,7 +221,7 @@
       if (a && a[4] === 1) { const list = vis.filter((it) => it[2] && D.areas[it[2]] && D.areas[it[2]][1] === a[1]); const rows = [...byArea(list)].sort((x, y) => y[1].length - x[1].length);
         elList.innerHTML = `${back}<h2>${esc(a[0])}</h2><p>${esc(T.countyHint)}</p>${progHTML(list)}${rows.map(([b, l2]) => `<button class="arow" type="button" data-area="${b}" style="--c:${color(l2)}"><span>${esc(D.areas[b][0])}</span><span><i></i>${l2.filter((it) => found[it[0]]).length}/${l2.length}</span></button>`).join('') || `<p>${esc(T.empty)}</p>`}`;
       } else { const list = vis.filter((it) => it[2] === area);
-        elList.innerHTML = `${back}<h2>${esc(a ? a[0] : T.unplaced)}</h2><p>${a ? esc(D.counties[a[1]].name) : ''}</p>${progHTML(list)}${list.map((it) => itemHTML(it, false)).join('') || `<p>${esc(T.empty)}</p>`}`; }
+        elList.innerHTML = `${back}<h2>${esc(a ? a[0] : T.unplaced)}</h2><p>${a ? esc(D.counties[a[1]].name) : ''}</p>${progHTML(list)}${a ? routeHTML(area) : ''}${list.map((it) => itemHTML(it, false)).join('') || `<p>${esc(T.empty)}</p>`}`; }
     } else if (q) {
       const m = byArea(vis); const rows = [...m].sort((x, y) => y[1].length - x[1].length);
       const pinHits = sel.has('mine') ? pins.filter((p) => norm(p.t + ' ' + p.n).includes(q)) : [];
@@ -252,7 +253,8 @@
     const r = t.closest('[data-area]'); if (r) { selectArea(r.dataset.area, true); return; }
     const op = t.closest('[data-open-pin]'); if (op) { openPin(op.dataset.openPin, true); return; }
     const so = t.closest('[data-solo]'); if (so) { solo(so.dataset.solo); return; }
-    const rt = t.closest('[data-route]'); if (rt) { setRoute(rt.dataset.route === '1'); $('[data-route-next], [data-route]', elList)?.focus(); return; }
+    if (t.closest('[data-route-share]') && route) { const p = new URLSearchParams(location.hash.slice(1)); p.delete('i'); p.set('c', route.start.join(',')); const u = location.origin + location.pathname + '#' + p.toString(); toast((await copy(u)) ? T.routeCopied : u); return; }
+    const rt = t.closest('[data-route]'); if (rt) { if (rt.hasAttribute('data-rs')) rScope = rt.dataset.rs || null; setRoute(rt.dataset.route === '1'); $('[data-route-next], [data-route]', elList)?.focus(); return; }
     if (t.closest('[data-route-next]')) { routeNext(); return; }
     const go = t.closest('[data-go]'); if (go) { const it = D.byId.get(go.dataset.go); if (it) { if (v3) v3.focus(it); else openItem(it, true); if (matchMedia('(max-width:900px)').matches) root.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); } return; }
     const pl = t.closest('[data-place]'); if (pl) { const [x, y] = pl.dataset.place.split(',').map(Number); map.flyTo(ll(x, y), 6, { duration: reduce ? 0 : 0.8 }); const p = PLACES && PLACES.find((r) => r[0] === pl.dataset.placeN && r[3] === x && r[4] === y); L.popup({ className: 'mpop mpop--place', maxWidth: 260 }).setLatLng(ll(x, y)).setContent(p ? placeHTML(p) : `<b>${esc(pl.dataset.placeN)}</b>`).openOn(map); return; }
@@ -394,8 +396,9 @@
   map.on('moveend resize', relayout); cluster.on('animationend', relayout);
 
   // ---------- adresa (#l=…&a=… a odkaz na položku #i=…) ----------
-  const sync = () => { const p = new URLSearchParams(); if (sel.size) p.set('l', [...sel].join(',')); if (area) p.set('a', area); history.replaceState(null, '', p.toString() ? '#' + p.toString() : location.pathname + location.search); };
-  const fromHash = () => { const p = new URLSearchParams(location.hash.slice(1)); const l = p.get('l'); if (l) sel = new Set(l.split(',').filter((id) => id === 'mine' || D.layers.some((x) => x.id === id))); const a = p.get('a'); area = a && D.areas[a] ? a : null; return p.get('i'); };
+  const sync = () => { const p = new URLSearchParams(); if (sel.size) p.set('l', [...sel].join(',')); if (area) p.set('a', area); if (routeOn) { p.set('r', '1'); if (rScope) p.set('ra', rScope); } history.replaceState(null, '', p.toString() ? '#' + p.toString() : location.pathname + location.search); };
+  const fromHash = () => { const p = new URLSearchParams(location.hash.slice(1)); const l = p.get('l'); if (l) sel = new Set(l.split(',').filter((id) => id === 'mine' || D.layers.some((x) => x.id === id))); const a = p.get('a'); area = a && D.areas[a] ? a : null; const ra = p.get('ra'); const c = (p.get('c') || '').split(',').map(Number); rInit = p.get('r') === '1' ? { sc: ra && D.areas[ra] ? ra : null, c: c.length === 2 && c.every(Number.isFinite) ? c : null } : null; return p.get('i'); };
+  let rInit = null;
   const goItem = (id) => {
     const it = D.byId.get(id); if (!it) return false;
     const l = L_(it); if (!sel.has(l.id)) { sel.add(l.id); ls.set('map:layers', [...sel]); }
@@ -417,6 +420,7 @@
     map.fitBounds(vpts.length ? L.latLngBounds(vpts).pad(0.12) : LAND, { animate: false, maxZoom: 5 });
     paintZoom(); drawMarkers();
     if (!(item && goItem(item))) { renderList(); if (area) selectArea(area, true); }
+    if (rInit) { const ri = rInit; rInit = null; rScope = ri.sc; if (ri.c) map.setView(ll(ri.c[0], ri.c[1]), Math.max(map.getZoom(), 3), { animate: false }); setRoute(true); }
     root.classList.add('is-ready');
     if (cfg.places) fetch(cfg.places).then((r) => r.json()).then((pl) => { PLACES = pl.items; NAMED = prepPlaces(PLACES); D.placesCount = PLACES.length; const b = $('[data-names] small', elLayers); if (b) b.textContent = PLACES.length; drawNames(); if (q) renderList(); }).catch(() => {});
   }).catch(() => { elList.innerHTML = `<p>${esc(T.error)}</p>`; });

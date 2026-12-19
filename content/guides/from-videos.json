@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-19",
  "articles": [
   {
    "id": "vid-gta-6-money-methods-ranked",
@@ -705,9 +705,17 @@
       "en": "The Czech video is a clear example of a location tip rather than a code exploit; confirm it by following the map yourself.",
       "cs": "České video je spíš tip na místo než exploit; ověř si ho sám podle mapy."
      }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Unlike these videos, the ladder glitch that surfaced on December 17 comes with clear steps, and at least two sites say they have tested it. Our ladder glitch guide explains how it works.",
+      "cs": "Na rozdíl od těchto videí má glitch se žebříkem, který se objevil 17. prosince, jasný postup a nejméně dva weby píšou, že ho vyzkoušely. Jak funguje, vysvětluje náš návod ke glitchi se žebříkem."
+     }
     }
    ],
    "related": [
+    "gta-6-ladder-money-glitch-stash-bag",
     "gta-6-known-bugs-and-workarounds",
     "gta-6-money-methods-that-aren-t-worth"
    ],
@@ -733,7 +741,7 @@
      "url": "https://beebom.com/gta-6-patch-notes-updates-tracker/"
     }
    ],
-   "updated": "2026-11-28"
+   "updated": "2026-12-19"
   },
   {
    "id": "vid-first-person-touchpad-glitch-ps5",
@@ -1109,30 +1117,801 @@
    "chapter": "zbrane",
    "kind": "list",
    "title": {
-    "en": "Hidden weapon variants in GTA 6: every named one from two location videos",
-    "cs": "Skryté varianty zbraní v GTA 6: všechny jmenované ze dvou videí s lokacemi"
+    "en": "GTA 6 weapon variants: free pickups, shop exclusives and the ones you can miss",
+    "cs": "Varianty zbraní v GTA 6: kusy zdarma, zbraně jen z obchodů a ty, které můžeš promeškat"
    },
    "summary": {
-    "en": "A checklist of named variants listed in the chapters of BennyCentral's and SiNKiLLeR's videos, with advice on what to do first.",
-    "cs": "Kontrolní seznam pojmenovaných variant z kapitol videí BennyCentral a SiNKiLLeR s radou, co udělat dřív."
+    "en": "GTA 6 has about 130 named weapon variants. They don't count towards 100%, but many are free upgrades lying around Leonida. Here are 20 free pickups and 21 shop exclusives that two trackers agree on, plus the variants you can miss for good.",
+    "cs": "GTA 6 má zhruba 130 pojmenovaných variant zbraní. Do 100 % se nepočítají, ale spousta z nich leží po Leonidě zdarma. Tady je 20 kusů k sebrání a 21 exkluzivit z obchodů, na kterých se shodují dva přehledy, a k tomu varianty, o které můžeš přijít natrvalo."
    },
    "tags": [
     "weapons",
     "unique",
     "variants",
     "locations",
-    "checklist"
+    "checklist",
+    "weapon-variants",
+    "unique-weapons",
+    "ammu-nation",
+    "missable"
    ],
    "spoiler": false,
-   "status": "reported",
+   "status": "confirmed",
    "difficulty": "medium",
    "time": null,
    "body": [
     {
      "type": "p",
      "text": {
-      "en": "Two videos list named weapon variants with timestamps for each location. BennyCentral covers 12 Chapter 1 variants; SiNKiLLeR lists 26 weapons and variants, including shop purchases and bunker finds.",
-      "cs": "Dvě videa uvádějí pojmenované varianty zbraní s časem u každé lokace. BennyCentral pokrývá 12 variant z 1. kapitoly; SiNKiLLeR uvádí 26 zbraní a variant včetně nákupů v obchodech a nálezů v bunkru."
+      "en": "Weapon variants are named, uniquely styled versions of standard guns – the Mahi Nipper .38 or the Furry DW-9, for example. PowerPyx counts 130 of them, including three Ultimate Edition extras; other trackers list 127 plus the Ultimate Edition guns. They are optional: the 100% checklist asks for 50 of the 66 standard weapons, not for variants. Picking one up does unlock the matching standard weapon in Collections > Weapons if you didn't have it yet, so variants still help with that requirement.",
+      "cs": "Varianty zbraní jsou pojmenované a jinak vyvedené verze běžných zbraní – třeba Mahi Nipper .38 nebo Furry DW-9. PowerPyx jich napočítal 130 včetně tří bonusů z Ultimate Edition, jiné přehledy uvádějí 127 a k tomu zbraně z Ultimate Edition. Jsou nepovinné: checklist na 100 % chce 50 ze 66 standardních zbraní, ne varianty. Sebraná varianta ti ale v Collections > Weapons odemkne odpovídající standardní zbraň, pokud ji ještě nemáš, takže s tímto požadavkem pomůže."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Bought and found variants can be swapped at the weapon locker in any Ammu-Nation, in your garages or from the trunk of your personal vehicle.",
+      "cs": "Koupené i nalezené varianty si vyměníš u skříňky se zbraněmi v každém Ammu-Nation, ve svých garážích nebo z kufru osobního vozidla."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where the 130 variants come from",
+      "cs": "Odkud 130 variant pochází"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Source",
+       "cs": "Zdroj"
+      },
+      {
+       "en": "Variants",
+       "cs": "Variant"
+      },
+      {
+       "en": "What to know",
+       "cs": "Co vědět"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Robbery targets",
+        "cs": "Cíle loupeží"
+       },
+       {
+        "en": "30",
+        "cs": "30"
+       },
+       {
+        "en": "Most illegal gang operations hold one – sweep the whole building before you leave.",
+        "cs": "Většina nelegálních gangových operací jednu skrývá – před odchodem prohledej celou budovu."
+       }
+      ],
+      [
+       {
+        "en": "Lying around the open world",
+        "cs": "Volně ve světě"
+       },
+       {
+        "en": "29",
+        "cs": "29"
+       },
+       {
+        "en": "Free; 20 of them are in the table below.",
+        "cs": "Zdarma; 20 z nich je v tabulce níže."
+       }
+      ],
+      [
+       {
+        "en": "Ammu-Nation and other shops",
+        "cs": "Ammu-Nation a další obchody"
+       },
+       {
+        "en": "27",
+        "cs": "27"
+       },
+       {
+        "en": "Usually one or two per store; 21 with prices below.",
+        "cs": "Obvykle jedna nebo dvě v každém obchodě; 21 s cenami níže."
+       }
+      ],
+      [
+       {
+        "en": "Story missions",
+        "cs": "Příběhové mise"
+       },
+       {
+        "en": "14",
+        "cs": "14"
+       },
+       {
+        "en": "Some are handed to you, six can be missed (see below).",
+        "cs": "Některé dostaneš automaticky, šest jich jde promeškat (viz níže)."
+       }
+      ],
+      [
+       {
+        "en": "Easter eggs and secrets",
+        "cs": "Easter eggy a tajemství"
+       },
+       {
+        "en": "9",
+        "cs": "9"
+       },
+       {
+        "en": "For example the Tallaloko Knife from Evergreen Cabin and the Cursed Knife from the Ghost Ship.",
+        "cs": "Třeba Tallaloko Knife z Evergreen Cabin nebo Cursed Knife z lodi duchů (Ghost Ship)."
+       }
+      ],
+      [
+       {
+        "en": "Side missions",
+        "cs": "Vedlejší mise"
+       },
+       {
+        "en": "5",
+        "cs": "5"
+       },
+       {
+        "en": "Including Kirk's Mister Mangrove Laird 350 and the Furry DW-9.",
+        "cs": "Mimo jiné Kirkova Mister Mangrove Laird 350 a Furry DW-9."
+       }
+      ],
+      [
+       {
+        "en": "Random encounters",
+        "cs": "Náhodná setkání"
+       },
+       {
+        "en": "4",
+        "cs": "4"
+       },
+       {
+        "en": "Two of them are missable.",
+        "cs": "Dvě z nich jdou promeškat."
+       }
+      ],
+      [
+       {
+        "en": "Ultimate Edition",
+        "cs": "Ultimate Edition"
+       },
+       {
+        "en": "3",
+        "cs": "3"
+       },
+       {
+        "en": "Duval Signature ES9, Caminos Signature K17 and Eris Fresh DSG.",
+        "cs": "Duval Signature ES9, Caminos Signature K17 a Eris Fresh DSG."
+       }
+      ],
+      [
+       {
+        "en": "No published location yet",
+        "cs": "Místo zatím nezveřejněné"
+       },
+       {
+        "en": "9",
+        "cs": "9"
+       },
+       {
+        "en": "PowerPyx lists them without a spot so far.",
+        "cs": "PowerPyx je zatím uvádí bez místa."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Counts by source are our tally of the PowerPyx list from December 15.",
+      "cs": "Počty podle zdroje jsme sečetli ze seznamu PowerPyx z 15. prosince."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "20 free variants you can just pick up",
+      "cs": "20 variant zdarma, které stačí sebrat"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Variant",
+       "cs": "Varianta"
+      },
+      {
+       "en": "Where",
+       "cs": "Kde"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Assassin Nipper .38",
+        "cs": "Assassin Nipper .38"
+       },
+       {
+        "en": "Permit Keys (Mariana County): a hatch on a wrecked boat at the island's southeastern tip, near Mile Zero Air Station.",
+        "cs": "Permit Keys (Mariana County): poklop na vraku lodi na jihovýchodním cípu ostrova, kousek od Mile Zero Air Station."
+       }
+      ],
+      [
+       {
+        "en": "Turnt Nipper .38",
+        "cs": "Turnt Nipper .38"
+       },
+       {
+        "en": "North end of the Bobcat Keys (Mariana County): a crashed ultralight is stuck in a tree – shoot it down and take the pistol.",
+        "cs": "Severní konec Bobcat Keys (Mariana County): v koruně stromu uvízlo havarované ultralehké letadlo – sestřel ho a vezmi si pistoli."
+       }
+      ],
+      [
+       {
+        "en": "Soldier's Combat Knife",
+        "cs": "Soldier's Combat Knife"
+       },
+       {
+        "en": "Bobcat Key (Mariana County): open the hatch of the wrecked, half-sunken tank by the shore.",
+        "cs": "Bobcat Key (Mariana County): otevři poklop vraku napůl potopeného tanku u břehu."
+       }
+      ],
+      [
+       {
+        "en": "Drug Mule KZ-59",
+        "cs": "Drug Mule KZ-59"
+       },
+       {
+        "en": "Riquezas Keys (Mariana County): dive to the sunken speedboat off the northeast shore – the rifle lies underneath it.",
+        "cs": "Riquezas Keys (Mariana County): potop se k potopenému motorovému člunu u severovýchodního břehu – puška leží pod ním."
+       }
+      ],
+      [
+       {
+        "en": "Unpacked Comshot 12",
+        "cs": "Unpacked Comshot 12"
+       },
+       {
+        "en": "Key Lento: a house on the northwest side of the island – upstairs bathroom, behind the door.",
+        "cs": "Key Lento: dům na severozápadě ostrova – koupelna v patře, za dveřmi."
+       }
+      ],
+      [
+       {
+        "en": "Cockroach Xtreme 556",
+        "cs": "Cockroach Xtreme 556"
+       },
+       {
+        "en": "Tequesta (Vice City): the garage behind the Sunrise Motel – push through the stack of toilet paper.",
+        "cs": "Tequesta (Vice City): garáž za Sunrise Motel – prodři se hromadou toaletního papíru."
+       }
+      ],
+      [
+       {
+        "en": "Conspiracist Type 9",
+        "cs": "Conspiracist Type 9"
+       },
+       {
+        "en": "Balsero (Vice City): a floor hatch in the trailer southwest of the Griffin Shooting Range leads down to a hidden armory.",
+        "cs": "Balsero (Vice City): poklop v podlaze přívěsu jihozápadně od Griffin Shooting Range vede do skryté zbrojnice."
+       }
+      ],
+      [
+       {
+        "en": "Black Eagle Import Kalinga .50 + Black Eagle Import M306 TMR",
+        "cs": "Black Eagle Import Kalinga .50 + Black Eagle Import M306 TMR"
+       },
+       {
+        "en": "Balsero (Vice City): the warehouse just west of the Black Eagle Ammu-Nation – the pistol is in the office safe (the code is on the office computer), the rifle deeper inside.",
+        "cs": "Balsero (Vice City): sklad kousek západně od Ammu-Nation Black Eagle – pistole je v sejfu v kanceláři (kód najdeš v kancelářském počítači), puška hlouběji ve skladu."
+       }
+      ],
+      [
+       {
+        "en": "Cargo H&L .38 + Mercenary LMG 6",
+        "cs": "Cargo H&L .38 + Mercenary LMG 6"
+       },
+       {
+        "en": "Port Vice City: two SCOOP containers in the cargo terminal – open them with the Cut-off Tool (Chapter 3). The one with the LMG is easiest to reach by boat.",
+        "cs": "Port Vice City: dva kontejnery SCOOP v nákladním terminálu – otevřeš je nástrojem Cut-off Tool (3. kapitola). K tomu s kulometem se nejsnáz dostaneš lodí."
+       }
+      ],
+      [
+       {
+        "en": "Stoner K17 MCD",
+        "cs": "Stoner K17 MCD"
+       },
+       {
+        "en": "Big Day Motel north of Ambrosia (Kelly County): room 115, on the side table.",
+        "cs": "Big Day Motel severně od Ambrosie (Kelly County): pokoj 115, na stolku."
+       }
+      ],
+      [
+       {
+        "en": "Couch Potato Mustang .357",
+        "cs": "Couch Potato Mustang .357"
+       },
+       {
+        "en": "Port Gellhorn (Kelly County): a couch hangs in a tree across from Dunk's trailer – shoot it down and sit on it.",
+        "cs": "Port Gellhorn (Kelly County): naproti Dunkovu přívěsu visí ve stromě gauč – sestřel ho a sedni si na něj."
+       }
+      ],
+      [
+       {
+        "en": "Explorer's Knife",
+        "cs": "Explorer's Knife"
+       },
+       {
+        "en": "Emerald Springs (Kelly County): go into the Selkie Hole and follow the underwater cave route – scuba gear is waiting there.",
+        "cs": "Emerald Springs (Kelly County): vejdi do Selkie Hole a proplav podvodní jeskyní – potápěčská výstroj tam na tebe čeká."
+       }
+      ],
+      [
+       {
+        "en": "Martha's 1922",
+        "cs": "Martha's 1922"
+       },
+       {
+        "en": "Moreau (Lummox County): in the fireplace of the ruined outlaw cabin northwest of the Buck Creek County Store.",
+        "cs": "Moreau (Lummox County): v krbu zchátralé chatrče psanců severozápadně od Buck Creek County Store."
+       }
+      ],
+      [
+       {
+        "en": "Redneck W-22",
+        "cs": "Redneck W-22"
+       },
+       {
+        "en": "Moreau (Lummox County): by the abandoned yellow train car on the riverbank.",
+        "cs": "Moreau (Lummox County): u opuštěného žlutého železničního vagonu na břehu řeky."
+       }
+      ],
+      [
+       {
+        "en": "The Patriarch DRX",
+        "cs": "The Patriarch DRX"
+       },
+       {
+        "en": "Mount Kalaga National Park (Lummox County): next to a sunken car in the southwest part of Kalaga Reservoir.",
+        "cs": "Mount Kalaga National Park (Lummox County): u potopeného auta v jihozápadní části Kalaga Reservoir."
+       }
+      ],
+      [
+       {
+        "en": "Twin's Laird 350",
+        "cs": "Twin's Laird 350"
+       },
+       {
+        "en": "Mount Kalaga National Park: at a hunting stand in the woods east of Kalaga Reservoir.",
+        "cs": "Mount Kalaga National Park: u posedu v lese východně od Kalaga Reservoir."
+       }
+      ],
+      [
+       {
+        "en": "Dirty Drifter",
+        "cs": "Dirty Drifter"
+       },
+       {
+        "en": "Bonanza (Lummox County): in the trunk of a blue car half-buried by a mudslide.",
+        "cs": "Bonanza (Lummox County): v kufru modrého auta napůl zasypaného sesuvem bahna."
+       }
+      ],
+      [
+       {
+        "en": "Buntosaurus Bat",
+        "cs": "Buntosaurus Bat"
+       },
+       {
+        "en": "Frogswater: the batting cages at the abandoned Dino Golf.",
+        "cs": "Frogswater: klece na odpalování u opuštěného Dino Golfu."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "21 variants you can only buy",
+      "cs": "21 variant, které si jen koupíš"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Variant",
+       "cs": "Varianta"
+      },
+      {
+       "en": "Shop (area)",
+       "cs": "Obchod (oblast)"
+      },
+      {
+       "en": "Price",
+       "cs": "Cena"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Mahi Nipper .38",
+        "cs": "Mahi Nipper .38"
+       },
+       {
+        "en": "Chuck's Tackle & Shot (Key Lento)",
+        "cs": "Chuck's Tackle & Shot (Key Lento)"
+       },
+       {
+        "en": "$1,160",
+        "cs": "1 160 $"
+       }
+      ],
+      [
+       {
+        "en": "Sand Storm ES9",
+        "cs": "Sand Storm ES9"
+       },
+       {
+        "en": "Big Shots (Hamlet)",
+        "cs": "Big Shots (Hamlet)"
+       },
+       {
+        "en": "$1,470",
+        "cs": "1 470 $"
+       }
+      ],
+      [
+       {
+        "en": "The Silver 1922",
+        "cs": "The Silver 1922"
+       },
+       {
+        "en": "Big Shots (Hamlet)",
+        "cs": "Big Shots (Hamlet)"
+       },
+       {
+        "en": "$2,210",
+        "cs": "2 210 $"
+       }
+      ],
+      [
+       {
+        "en": "NITE Raptor K17",
+        "cs": "NITE Raptor K17"
+       },
+       {
+        "en": "Black Eagle (Balsero)",
+        "cs": "Black Eagle (Balsero)"
+       },
+       {
+        "en": "$2,050",
+        "cs": "2 050 $"
+       }
+      ],
+      [
+       {
+        "en": "Nitepower AZ1200",
+        "cs": "Nitepower AZ1200"
+       },
+       {
+        "en": "Black Eagle (Balsero)",
+        "cs": "Black Eagle (Balsero)"
+       },
+       {
+        "en": "$4,830",
+        "cs": "4 830 $"
+       }
+      ],
+      [
+       {
+        "en": "Spangled Vatra",
+        "cs": "Spangled Vatra"
+       },
+       {
+        "en": "Jackson Firearms (Balsero)",
+        "cs": "Jackson Firearms (Balsero)"
+       },
+       {
+        "en": "$2,520",
+        "cs": "2 520 $"
+       }
+      ],
+      [
+       {
+        "en": "Rogue Alpha DRX",
+        "cs": "Rogue Alpha DRX"
+       },
+       {
+        "en": "Quickscope (Downtown Vice City)",
+        "cs": "Quickscope (Downtown Vice City)"
+       },
+       {
+        "en": "$4,410",
+        "cs": "4 410 $"
+       }
+      ],
+      [
+       {
+        "en": "Iron & Oak WCR1",
+        "cs": "Iron & Oak WCR1"
+       },
+       {
+        "en": "Iron & Oak (Stockyard)",
+        "cs": "Iron & Oak (Stockyard)"
+       },
+       {
+        "en": "$1,260",
+        "cs": "1 260 $"
+       }
+      ],
+      [
+       {
+        "en": "Dazzler DW-9",
+        "cs": "Dazzler DW-9"
+       },
+       {
+        "en": "Iron & Oak (Stockyard)",
+        "cs": "Iron & Oak (Stockyard)"
+       },
+       {
+        "en": "$3,680",
+        "cs": "3 680 $"
+       }
+      ],
+      [
+       {
+        "en": "Honky Tonk Mustang .357",
+        "cs": "Honky Tonk Mustang .357"
+       },
+       {
+        "en": "Phil's Ammu-Nation (Southside)",
+        "cs": "Phil's Ammu-Nation (Southside)"
+       },
+       {
+        "en": "$3,780",
+        "cs": "3 780 $"
+       }
+      ],
+      [
+       {
+        "en": "Star Spangled 556",
+        "cs": "Star Spangled 556"
+       },
+       {
+        "en": "Phil's Ammu-Nation (Southside)",
+        "cs": "Phil's Ammu-Nation (Southside)"
+       },
+       {
+        "en": "$3,050",
+        "cs": "3 050 $"
+       }
+      ],
+      [
+       {
+        "en": "Neon Sunset Type 9",
+        "cs": "Neon Sunset Type 9"
+       },
+       {
+        "en": "Vice City Firearms (Salton)",
+        "cs": "Vice City Firearms (Salton)"
+       },
+       {
+        "en": "$2,310",
+        "cs": "2 310 $"
+       }
+      ],
+      [
+       {
+        "en": "Little Cuba Hind",
+        "cs": "Little Cuba Hind"
+       },
+       {
+        "en": "Martez Empeños (Little Cuba)",
+        "cs": "Martez Empeños (Little Cuba)"
+       },
+       {
+        "en": "$3,570",
+        "cs": "3 570 $"
+       }
+      ],
+      [
+       {
+        "en": "Bruiser Super400",
+        "cs": "Bruiser Super400"
+       },
+       {
+        "en": "Vice City Gun & Pawn (Rockridge)",
+        "cs": "Vice City Gun & Pawn (Rockridge)"
+       },
+       {
+        "en": "$5,930",
+        "cs": "5 930 $"
+       }
+      ],
+      [
+       {
+        "en": "Vice City Heathen",
+        "cs": "Vice City Heathen"
+       },
+       {
+        "en": "Prestige Firearms (Ocean Beach)",
+        "cs": "Prestige Firearms (Ocean Beach)"
+       },
+       {
+        "en": "$5,150",
+        "cs": "5 150 $"
+       }
+      ],
+      [
+       {
+        "en": "Woodhatch Longshot",
+        "cs": "Woodhatch Longshot"
+       },
+       {
+        "en": "Woodhatch (Capri)",
+        "cs": "Woodhatch (Capri)"
+       },
+       {
+        "en": "$2,990",
+        "cs": "2 990 $"
+       }
+      ],
+      [
+       {
+        "en": "Fincredible Laird 350",
+        "cs": "Fincredible Laird 350"
+       },
+       {
+        "en": "Guns Aplenty! (Watson Bay)",
+        "cs": "Guns Aplenty! (Watson Bay)"
+       },
+       {
+        "en": "$2,000",
+        "cs": "2 000 $"
+       }
+      ],
+      [
+       {
+        "en": "Mossy Mediator",
+        "cs": "Mossy Mediator"
+       },
+       {
+        "en": "Barrage Gun Supply (Southwind)",
+        "cs": "Barrage Gun Supply (Southwind)"
+       },
+       {
+        "en": "$1,890",
+        "cs": "1 890 $"
+       }
+      ],
+      [
+       {
+        "en": "Watcher Pro Moreland 850",
+        "cs": "Watcher Pro Moreland 850"
+       },
+       {
+        "en": "Tactical Outlet Guns (Belville)",
+        "cs": "Tactical Outlet Guns (Belville)"
+       },
+       {
+        "en": "$1,470",
+        "cs": "1 470 $"
+       }
+      ],
+      [
+       {
+        "en": "Darknite Drifter",
+        "cs": "Darknite Drifter"
+       },
+       {
+        "en": "Gellhorn Outfitters (Port Gellhorn)",
+        "cs": "Gellhorn Outfitters (Port Gellhorn)"
+       },
+       {
+        "en": "$2,420",
+        "cs": "2 420 $"
+       }
+      ],
+      [
+       {
+        "en": "Firebreak SM-69",
+        "cs": "Firebreak SM-69"
+       },
+       {
+        "en": "Rusty Willis Jr. Hunting Supplies (Mount Kalaga National Park)",
+        "cs": "Rusty Willis Jr. Hunting Supplies (Mount Kalaga National Park)"
+       },
+       {
+        "en": "$3,890",
+        "cs": "3 890 $"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Both tables list only the variants on which PowerPyx and Detonated agree, place and price included.",
+      "cs": "Obě tabulky uvádějí jen varianty, u kterých se PowerPyx a Detonated shodují včetně místa a ceny."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Variants you can miss",
+      "cs": "Varianty, které můžeš promeškat"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "PowerPyx flags these as missable – grab them the first time round:",
+      "cs": "Tyto varianty PowerPyx označuje jako promeškatelné – seber je hned napoprvé:"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Donnie's H&L .38 – Don Gone (Chapter 1): check the trunk of Donnie's car before you destroy it.",
+       "cs": "Donnie's H&L .38 – Don Gone (1. kapitola): prohledej kufr Donnieho auta, než ho zničíš."
+      },
+      {
+       "en": "Gil's Kalinga .50 and Candy Suxxx Bat – Safe Word (Chapter 3): the pistol comes from the safe, the bat lies inside the mansion while you search for it.",
+       "cs": "Gil's Kalinga .50 a Candy Suxxx Bat – Safe Word (3. kapitola): pistole je ze sejfu, pálka leží ve vile, zatímco sejf hledáš."
+      },
+      {
+       "en": "Monty's 1922 – The Missing Link (Chapter 3): look around the room where you catch up with Monty.",
+       "cs": "Monty's 1922 – The Missing Link (3. kapitola): rozhlédni se v místnosti, kde Montyho dostihneš."
+      },
+      {
+       "en": "Furry DW-9 – the hidden No Paws Clause encounter from Chapter 3 (see our guide).",
+       "cs": "Furry DW-9 – skryté setkání No Paws Clause od 3. kapitoly (viz náš návod)."
+      },
+      {
+       "en": "Pete's KZ-59 – Pilot Pete's mission The Last Mile: Passing the Torch, at the back of the hangar.",
+       "cs": "Pete's KZ-59 – mise Pilota Peta The Last Mile: Passing the Torch, vzadu v hangáru."
+      },
+      {
+       "en": "CPD Moreland 850 – the random event in Capri where the Capri police kidnap you.",
+       "cs": "CPD Moreland 850 – náhodná událost v Capri, při které tě unese tamní policie."
+      },
+      {
+       "en": "Marabunta Grande Hobo – the random encounter with a kidnapped store owner at a warehouse in Hamlet.",
+       "cs": "Marabunta Grande Hobo – náhodné setkání s uneseným majitelem obchodu ve skladu v Hamletu."
+      },
+      {
+       "en": "Island Poacher FF-50 – the Hyde Island Kidnapping easter egg: take it from the hunter's body at the end.",
+       "cs": "Island Poacher FF-50 – easter egg Hyde Island Kidnapping: na konci ji seber z těla lovce."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Two more missable variants come from Chapter 4 story missions; we don't name them here to avoid spoilers.",
+      "cs": "Další dvě promeškatelné varianty jsou v příběhových misích 4. kapitoly; kvůli spoilerům je tu nejmenujeme."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Videos with routes",
+      "cs": "Videa s trasami"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "BennyCentral covers 12 Chapter 1 variants and SiNKiLLeR shows 26 weapons and variants with timestamps for each location, including shop purchases and bunker finds.",
+      "cs": "BennyCentral ukazuje 12 variant z 1. kapitoly a SiNKiLLeR 26 zbraní a variant s časovými značkami ke každému místu, včetně nákupů v obchodech a nálezů v bunkru."
      }
     },
     {
@@ -1148,183 +1927,10 @@
      "creator": "SiNKiLLeR"
     },
     {
-     "type": "table",
-     "head": [
-      {
-       "en": "Variant (as named in the videos)",
-       "cs": "Varianta (jak ji pojmenovala videa)"
-      },
-      {
-       "en": "Seen in",
-       "cs": "Uvedeno v"
-      }
-     ],
-     "rows": [
-      [
-       {
-        "en": "Crabshack VF5",
-        "cs": "Crabshack VF5"
-       },
-       {
-        "en": "Both videos",
-        "cs": "Obě videa"
-       }
-      ],
-      [
-       {
-        "en": "Conspiracist Type 9 (bunker)",
-        "cs": "Conspiracist Type 9 (bunkr)"
-       },
-       {
-        "en": "Both videos",
-        "cs": "Obě videa"
-       }
-      ],
-      [
-       {
-        "en": "Assassin Nipper .38",
-        "cs": "Assassin Nipper .38"
-       },
-       {
-        "en": "Both videos",
-        "cs": "Obě videa"
-       }
-      ],
-      [
-       {
-        "en": "Smuggler Gorse 425",
-        "cs": "Smuggler Gorse 425"
-       },
-       {
-        "en": "Both videos",
-        "cs": "Obě videa"
-       }
-      ],
-      [
-       {
-        "en": "Kingfishers Laird 350, Kingfishers W-22",
-        "cs": "Kingfishers Laird 350, Kingfishers W-22"
-       },
-       {
-        "en": "Both videos",
-        "cs": "Obě videa"
-       }
-      ],
-      [
-       {
-        "en": "Turnt Nipper .38",
-        "cs": "Turnt Nipper .38"
-       },
-       {
-        "en": "Both videos",
-        "cs": "Obě videa"
-       }
-      ],
-      [
-       {
-        "en": "Mahi Nipper .38",
-        "cs": "Mahi Nipper .38"
-       },
-       {
-        "en": "BennyCentral only",
-        "cs": "Jen BennyCentral"
-       }
-      ],
-      [
-       {
-        "en": "La Polilla Negra KZ-59",
-        "cs": "La Polilla Negra KZ-59"
-       },
-       {
-        "en": "Both videos",
-        "cs": "Obě videa"
-       }
-      ],
-      [
-       {
-        "en": "Marabunta Grande KZ-59",
-        "cs": "Marabunta Grande KZ-59"
-       },
-       {
-        "en": "Both videos",
-        "cs": "Obě videa"
-       }
-      ],
-      [
-       {
-        "en": "The Silver 1922",
-        "cs": "The Silver 1922"
-       },
-       {
-        "en": "Both videos",
-        "cs": "Obě videa"
-       }
-      ],
-      [
-       {
-        "en": "Gun Nut SMS-01",
-        "cs": "Gun Nut SMS-01"
-       },
-       {
-        "en": "Both videos",
-        "cs": "Obě videa"
-       }
-      ],
-      [
-       {
-        "en": "Unpacked Comshot 12, Drug Mule KZ-59, Swamp Bait Akulus, Cruel Huntsman, Hunter's Laird 350, Sand Storm ES9, Double Cross Vatra, Marabunta Grande Hobo, La Polilla Negra VF-G1",
-        "cs": "Unpacked Comshot 12, Drug Mule KZ-59, Swamp Bait Akulus, Cruel Huntsman, Hunter's Laird 350, Sand Storm ES9, Double Cross Vatra, Marabunta Grande Hobo, La Polilla Negra VF-G1"
-       },
-       {
-        "en": "SiNKiLLeR only",
-        "cs": "Jen SiNKiLLeR"
-       }
-      ],
-      [
-       {
-        "en": "Black Eagle M306 TMR, Kalinga .50, Soldier's Combat Knife",
-        "cs": "Black Eagle M306 TMR, Kalinga .50, Soldier's Combat Knife"
-       },
-       {
-        "en": "SiNKiLLeR only (some need to be bought or unlocked)",
-        "cs": "Jen SiNKiLLeR (některé je třeba koupit nebo odemknout)"
-       }
-      ]
-     ]
-    },
-    {
-     "type": "h",
-     "text": {
-      "en": "How to use the list",
-      "cs": "Jak seznam použít"
-     }
-    },
-    {
-     "type": "steps",
-     "items": [
-      {
-       "en": "Check on the map whether a weapon is a shop purchase or needs an unlock before planning a route.",
-       "cs": "Na mapě zkontroluj, zda je zbraň k nákupu nebo vyžaduje odemčení, než naplánuješ trasu."
-      },
-      {
-       "en": "Group pickups that are in the same area; SiNKiLLeR does this in shared walkthroughs.",
-       "cs": "Seskup zbraně ze stejné oblasti; SiNKiLLeR to dělá ve společných trasách."
-      },
-      {
-       "en": "Take the bunker's bonus H-AT launcher only after Chapter 2, as SiNKiLLeR advises.",
-       "cs": "Bonusový raketomet H-AT z bunkru vezmi až po 2. kapitole, jak radí SiNKiLLeR."
-      },
-      {
-       "en": "Store variants you want to keep in your weapon locker or trunk, because weapons picked up from enemies are lost on death or arrest.",
-       "cs": "Varianty, které chceš zachovat, ukládej do skříně na zbraně nebo kufru, protože zbraně sebrané nepřátelům ztratíš při smrti nebo zatčení."
-      }
-     ]
-    },
-    {
      "type": "p",
      "text": {
-      "en": "vAnother Level counts 22 unique variants overall and sorts them by source: robberies, story rewards, random encounters and secrets, store exclusives and Ultimate Edition guns.",
-      "cs": "vAnother Level napočítal celkem 22 unikátních variant a třídí je podle zdroje: loupeže, odměny z příběhu, náhodná setkání a tajemství, exkluzivity z obchodů a zbraně z Ultimate Edition."
+      "en": "vAnother Level ranks 22 of the variants and sorts them by source: robberies, story rewards, random encounters and secrets, store exclusives and Ultimate Edition guns.",
+      "cs": "vAnother Level seřadil 22 variant podle síly a roztřídil je podle zdroje: loupeže, odměny z příběhu, náhodná setkání a tajemství, exkluzivity obchodů a zbraně z Ultimate Edition."
      }
     },
     {
@@ -1332,13 +1938,52 @@
      "youtubeId": "VPo_ZVih0e0",
      "title": "Every GTA 6 Unique Weapon RANKED & Where to Find Them (All 22 So Far)",
      "creator": "vAnother Level"
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Tips",
+      "cs": "Tipy"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Rob first, then shop: about 30 variants sit inside robbery targets, so check every room before you leave.",
+       "cs": "Nejdřív loupeže, pak nákupy: asi 30 variant leží v cílech loupeží, takže před odchodem projdi každou místnost."
+      },
+      {
+       "en": "Store variants you want to keep in your weapon locker or trunk, because weapons picked up from enemies are lost on death or arrest.",
+       "cs": "Varianty, o které nechceš přijít, si ulož do skříňky se zbraněmi nebo do kufru, protože zbraně sebrané nepřátelům při smrti nebo zatčení ztratíš."
+      },
+      {
+       "en": "Take the bunker's bonus H-AT launcher only after Chapter 2, as SiNKiLLeR advises.",
+       "cs": "Bonusový raketomet H-AT z bunkru si podle rady SiNKiLLeRa vezmi až po 2. kapitole."
+      }
+     ]
     }
    ],
    "related": [
     "rare-vehicles-and-unique-weapons-in-gta-6",
-    "what-happens-to-your-weapons-in-gta-6"
+    "what-happens-to-your-weapons-in-gta-6",
+    "gta-6-no-paws-clause-furry-mission-furry-dw-9",
+    "all-24-ammu-nation-stores-gta-6-by-county",
+    "gta-6-evergreen-cabin-code-7304-tallaloko-knife"
    ],
    "sources": [
+    {
+     "title": "Sixthstar – GTA 6 unique weapon locations",
+     "url": "https://sixthstar.net/locations/gta-6-unique-weapon-locations/"
+    },
+    {
+     "title": "Detonated – All GTA 6 unique weapon variant locations",
+     "url": "https://detonated.com/gta-6-weapon-variant-locations"
+    },
+    {
+     "title": "PowerPyx – GTA 6 all weapon variants locations",
+     "url": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations"
+    },
     {
      "title": "YouTube – GTA 6 - 63 HUGE Tips You NEED to Know (BennyCentral)",
      "url": "https://www.youtube.com/watch?v=od4yuK67yhk"
@@ -1360,7 +2005,11 @@
      "url": "https://www.dtgre.com/2026/11/gta-6-missing-weapons-stash-bags-trunk-impound.html"
     }
    ],
-   "updated": "2026-11-28"
+   "updated": "2026-12-17",
+   "slug": {
+    "en": "hidden-weapon-variants-gta-6-every-named-one",
+    "cs": "skryte-varianty-zbrani-gta-6-vsechny-jmenovane-dvou"
+   }
   },
   {
    "id": "vid-free-weapons-and-gear-chapter-1",
