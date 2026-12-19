@@ -77,7 +77,7 @@
     stuntjumps: 'M2 13h12L3.5 7.5zM10 6.5l2.5-3M12.5 3.5h-2.2M12.5 3.5v2.2', bridges: 'M1.5 10.5h13M3.5 10.5V7.5M12.5 10.5V7.5M3.5 7.5c2.5 3.2 6.5 3.2 9 0M6 10.5V9.4M10 10.5V9.4', basejumps: 'M2 8a6 5.2 0 0 1 12 0M2 8l6 5.5L14 8M8 8v5.5M5 8l3 5.5M11 8l-3 5.5', knifeflights: 'M8 2v12M3 8.5l5-2.2 5 2.2M5.8 13l2.2-1 2.2 1',
     races: 'M4 14V2.5M4 3.2h8l-2 3 2 3H4', pool: 'M8 2.5a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11zM8 6a2 2 0 1 0 0 4 2 2 0 0 0 0-4z', golf: 'M6 14V2.5l6 2.8L6 8.1M3.5 14h5', ranges: 'M8 2a6 6 0 1 0 0 12A6 6 0 0 0 8 2zM8 5a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM8 7.6a.4.4 0 1 0 0 .8.4.4 0 0 0 0-.8z', gyms: 'M2 8h12M4 5v6M12 5v6M2.5 6.5v3M13.5 6.5v3', moses: 'M2 10.5l1.5-4h9l1.5 4v2.5H2zM4.8 13v1M11.2 13v1M4.5 10.5h.01M11.5 10.5h.01',
     gangops: 'M4 8a4 4 0 1 1 8 0v2.2l-1 1V13H5v-1.8l-1-1zM6.4 8.4h.01M9.6 8.4h.01M7.3 11h1.4', banks: 'M2 6.2L8 3l6 3.2zM3.5 7.5v4.5M6.5 7.5v4.5M9.5 7.5v4.5M12.5 7.5v4.5M2 13.2h12', pawn: 'M3 6l2-3h6l2 3-5 7zM3 6h10M6.5 3L8 6l1.5-3', payday: 'M10.6 5.4c0-1.1-1.2-2-2.6-2s-2.5.8-2.5 2c0 2.6 5.1 1.6 5.1 4.3 0 1.3-1.2 2.3-2.6 2.3s-2.7-.8-2.7-2.1M8 2v12', fences: 'M3 6h10l-1 8H4zM6 6V4.6a2 2 0 0 1 4 0V6',
-    ammunation: 'M2 5.5h11.5v3H8.6l-1 4.5H4.4l1-4.5H2z', modshops: 'M10.2 2.2a3 3 0 0 0-2.9 4L2.6 10.9a1.4 1.4 0 0 0 2 2l4.7-4.7a3 3 0 0 0 4.2-2.7l-1.9 1.9-1.9-1.1-1-1.9z', tattoo: 'M3 13l3-1 7-7-2-2-7 7zM9.6 4.4l2 2', garages: 'M2 7l6-4 6 4v7H2zM5 14V9h6v5M5 11h6', safehouses: 'M2 8l6-5 6 5M4 7v7h8V7M7 14v-3h2v3',
+    ammunation: 'M2 5.5h11.5v3H8.6l-1 4.5H4.4l1-4.5H2z', modshops: 'M10.2 2.2a3 3 0 0 0-2.9 4L2.6 10.9a1.4 1.4 0 0 0 2 2l4.7-4.7a3 3 0 0 0 4.2-2.7l-1.9 1.9-1.9-1.1-1-1.9z', tattoo: 'M3 13l3-1 7-7-2-2-7 7zM9.6 4.4l2 2', clothing: 'M5.5 2.5L2 4.5l1.3 2.8 1.7-.8V13.5h6V6.5l1.7.8L14 4.5l-3.5-2c-.4 1-1.4 1.6-2.5 1.6S5.9 3.5 5.5 2.5z', barbers: 'M5 4.5a1.8 1.8 0 1 0 0 .01M5 11.5a1.8 1.8 0 1 0 0 .01M6.4 5.6L13.5 12M6.4 10.4L13.5 4', paynspray: 'M5.5 6.5h5v7h-5zM6.5 6.5V4.5h3v2M9.5 3.5h2M12.5 2.5l1 .5M12.5 4.5l1-.5', carwash: 'M2.5 10.5l1.2-3.2c.2-.5.6-.8 1.1-.8h6.4c.5 0 .9.3 1.1.8l1.2 3.2v2.5h-11zM4.5 13v1M11.5 13v1M5 3.5c0 .8-.8 1.2-.8 2M8 2.5c0 .8-.8 1.2-.8 2M11 3.5c0 .8-.8 1.2-.8 2', garages: 'M2 7l6-4 6 4v7H2zM5 14V9h6v5M5 11h6', safehouses: 'M2 8l6-5 6 5M4 7v7h8V7M7 14v-3h2v3',
     trains: 'M5 2h6a1.5 1.5 0 0 1 1.5 1.5V10A1.5 1.5 0 0 1 11 11.5H5A1.5 1.5 0 0 1 3.5 10V3.5A1.5 1.5 0 0 1 5 2zM3.5 7.5h9M6 11.5L4.5 14M10 11.5l1.5 2.5', aircraft: 'M8 1.8c.7 0 1 .9 1 1.9V6l5 3v1.4l-5-1.5v3.2l1.5 1.1v.8L8 13.4 5.5 14v-.8L7 12.1V8.9l-5 1.5V9l5-3V3.7c0-1 .3-1.9 1-1.9z', marinas: 'M2 10h12l-2 3.2H4zM8 2v8M8 3l4.5 5H8',
     nightlife: 'M3 3h10L8 9zM8 9v4.5M5.5 14h5', landmarks: 'M8 2l1.8 3.8 4.2.5-3.1 2.9.8 4.1L8 11.3l-3.7 2 .8-4.1L2 6.3l4.2-.5z', secrets: 'M6 6.2a2 2 0 1 1 3 1.7c-.7.4-1 .8-1 1.6v.6M8 12.5v.3',
   };
@@ -144,10 +144,11 @@
 
   // ---------- trasa sběru: nejbližší soused + 2-opt (s časovým limitem) přes nenalezená viditelná místa ----------
   // Začíná u středu výřezu (nebo u otevřeného místa). Místa s přibližnou polohou jsou v trase podle středu své oblasti.
-  let routeOn = false, route = null; const routeLayer = L.layerGroup();
+  let routeOn = false, route = null, rScope = null; const routeLayer = L.layerGroup();
+  const rPool = (sc) => visible().filter((it) => it[7] != null && !found[it[0]] && (!sc || it[2] === sc));
   const RMAX = 700;
   const planRoute = () => {
-    const pts = visible().filter((it) => it[7] != null && !found[it[0]]).slice(0, RMAX);
+    const pool = rPool(rScope); const pts = pool.slice(0, RMAX);
     if (!pts.length) { route = { its: [], km: 0 }; routeLayer.clearLayers(); return; }
     const c = map.getCenter(); const st = openId && D.byId.get(openId); const sx = st ? st[7] : c.lng, sy = st ? st[8] : c.lat;
     const n = pts.length; const X = Float64Array.from(pts, (it) => it[7]), Y = Float64Array.from(pts, (it) => it[8]);
@@ -156,20 +157,20 @@
     const dd = (a, b) => Math.hypot(X[a] - X[b], Y[a] - Y[b]); const t0 = performance.now(); let better = true;
     while (better && performance.now() - t0 < 60) { better = false; for (let i = 0; i < n - 2; i++) for (let j = i + 2; j < n - 1; j++) { const a = ord[i], b = ord[i + 1], c2 = ord[j], d = ord[j + 1]; if (dd(a, c2) + dd(b, d) < dd(a, b) + dd(c2, d) - 0.5) { for (let l = i + 1, r = j; l < r; l++, r--) [ord[l], ord[r]] = [ord[r], ord[l]]; better = true; } } }
     let m = Math.hypot(X[ord[0]] - sx, Y[ord[0]] - sy); for (let k = 1; k < n; k++) m += dd(ord[k - 1], ord[k]);
-    route = { its: ord.map((i) => pts[i]), km: m / 1000, cut: visible().filter((it) => it[7] != null && !found[it[0]]).length > RMAX };
+    route = { its: ord.map((i) => pts[i]), km: m / 1000, cut: pool.length > RMAX, start: [Math.round(sx), Math.round(sy)] };
     routeLayer.clearLayers(); const lls = route.its.map((it) => ll(it[7], it[8]));
     L.polyline(lls, { className: 'mroute__glow', weight: 9, interactive: false, smoothFactor: 1.5 }).addTo(routeLayer);
     L.polyline(lls, { className: 'mroute', weight: 3, interactive: false, smoothFactor: 1.5 }).addTo(routeLayer);
     L.circleMarker(lls[0], { className: 'mroute__start', radius: 8, interactive: false }).addTo(routeLayer);
   };
   const routeNext = () => { if (!route || !route.its.length) return; const it = route.its.find((x) => !found[x[0]]) || route.its[0]; if (v3) v3.focus(it); else { openItem(it, true); if (matchMedia('(max-width:900px)').matches) root.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); } };
-  const setRoute = (on) => { routeOn = on; if (on) { routeLayer.addTo(map); planRoute(); } else { route = null; routeLayer.clearLayers(); routeLayer.remove(); } if (v3) v3.update(routeOn && route ? route.its : visible(), route); renderList(); if (on && route && route.its.length) toast(tpl(T.routeToast, route.its.length)); };
-  const routeHTML = () => {
-    const open = visible().filter((it) => it[7] != null && !found[it[0]]).length;
-    if (!routeOn) return open > 1 ? `<div class="mroute-box"><button type="button" class="btn btn--light btn--sm" data-route="1">${esc(tpl(T.routePlan, open))}</button><p>${esc(T.routeHint)}</p></div>` : '';
+  const setRoute = (on) => { routeOn = on; if (!on) rScope = null; sync(); if (on) { routeLayer.addTo(map); planRoute(); } else { route = null; routeLayer.clearLayers(); routeLayer.remove(); } if (v3) v3.update(routeOn && route ? route.its : visible(), route); renderList(); if (on && route && route.its.length) toast(tpl(T.routeToast, route.its.length)); };
+  const routeHTML = (sc = null) => {
+    const open = rPool(sc).length;
+    if (!routeOn || (sc && rScope !== sc)) return open > 1 ? `<div class="mroute-box"><button type="button" class="btn btn--light btn--sm" data-route="1" data-rs="${sc || ''}">${esc(tpl(sc ? T.routeArea : T.routePlan, open))}</button>${sc ? '' : `<p>${esc(T.routeHint)}</p>`}</div>` : '';
     if (!route || !route.its.length) return `<div class="mroute-box is-on"><p>${esc(T.routeDone)}</p><button type="button" class="btn btn--ghost btn--sm" data-route="0">${esc(T.routeOff)}</button></div>`;
-    const km = route.km < 10 ? route.km.toFixed(1) : Math.round(route.km); const nx = route.its[0];
-    return `<div class="mroute-box is-on"><p class="mroute-box__h"><b>${esc(tpl(T.routeStops, route.its.length))}</b> · ${esc(tpl(T.routeKm, km))}${route.cut ? ` · ${esc(tpl(T.routeCut, RMAX))}` : ''}</p><p>${esc(T.routeNextL)}: <b>${esc(nx[3] || L_(nx).n)}</b>${nx[2] && D.areas[nx[2]] ? ` <small>${esc(D.areas[nx[2]][0])}</small>` : ''}</p><p class="mbtns"><button type="button" class="btn btn--light btn--sm" data-route-next>${esc(T.routeGo)}</button><button type="button" class="btn btn--ghost btn--sm" data-route="1">${esc(T.routeRe)}</button><button type="button" class="btn btn--ghost btn--sm" data-route="0">${esc(T.routeOff)}</button></p></div>`;
+    const km = String(route.km < 10 ? route.km.toFixed(1) : Math.round(route.km)).replace('.', document.documentElement.lang === 'en' ? '.' : ','); const nx = route.its[0];
+    return `<div class="mroute-box is-on">${rScope && D.areas[rScope] ? `<p class="mroute-box__sc">${esc(tpl(T.routeScope, D.areas[rScope][0]))} <button type="button" class="linkbtn" data-route="1" data-rs="">${esc(T.routeAll)}</button></p>` : ''}<p class="mroute-box__h"><b>${esc(tpl(T.routeStops, route.its.length))}</b> · ${esc(tpl(T.routeKm, km))}${route.cut ? ` · ${esc(tpl(T.routeCut, RMAX))}` : ''}</p><p>${esc(T.routeNextL)}: <b>${esc(nx[3] || L_(nx).n)}</b>${nx[2] && D.areas[nx[2]] ? ` <small>${esc(D.areas[nx[2]][0])}</small>` : ''}</p><p class="mbtns"><button type="button" class="btn btn--light btn--sm" data-route-next>${esc(T.routeGo)}</button><button type="button" class="btn btn--ghost btn--sm" data-route="1">${esc(T.routeRe)}</button><button type="button" class="btn btn--ghost btn--sm" data-route="0">${esc(T.routeOff)}</button><button type="button" class="btn btn--ghost btn--sm" data-route-share>${esc(T.routeShare)}</button></p></div>`;
   };
   document.addEventListener('map:found', () => { if (routeOn && D) { planRoute(); if (v3) v3.update(route.its, route); if (!area && !q && !mode) renderList(); } });
   const refreshAll = () => { drawMarkers(); renderList(); };
@@ -220,7 +221,7 @@
       if (a && a[4] === 1) { const list = vis.filter((it) => it[2] && D.areas[it[2]] && D.areas[it[2]][1] === a[1]); const rows = [...byArea(list)].sort((x, y) => y[1].length - x[1].length);
         elList.innerHTML = `${back}<h2>${esc(a[0])}</h2><p>${esc(T.countyHint)}</p>${progHTML(list)}${rows.map(([b, l2]) => `<button class="arow" type="button" data-area="${b}" style="--c:${color(l2)}"><span>${esc(D.areas[b][0])}</span><span><i></i>${l2.filter((it) => found[it[0]]).length}/${l2.length}</span></button>`).join('') || `<p>${esc(T.empty)}</p>`}`;
       } else { const list = vis.filter((it) => it[2] === area);
-        elList.innerHTML = `${back}<h2>${esc(a ? a[0] : T.unplaced)}</h2><p>${a ? esc(D.counties[a[1]].name) : ''}</p>${progHTML(list)}${list.map((it) => itemHTML(it, false)).join('') || `<p>${esc(T.empty)}</p>`}`; }
+        elList.innerHTML = `${back}<h2>${esc(a ? a[0] : T.unplaced)}</h2><p>${a ? esc(D.counties[a[1]].name) : ''}</p>${progHTML(list)}${a ? routeHTML(area) : ''}${list.map((it) => itemHTML(it, false)).join('') || `<p>${esc(T.empty)}</p>`}`; }
     } else if (q) {
       const m = byArea(vis); const rows = [...m].sort((x, y) => y[1].length - x[1].length);
       const pinHits = sel.has('mine') ? pins.filter((p) => norm(p.t + ' ' + p.n).includes(q)) : [];
@@ -252,7 +253,8 @@
     const r = t.closest('[data-area]'); if (r) { selectArea(r.dataset.area, true); return; }
     const op = t.closest('[data-open-pin]'); if (op) { openPin(op.dataset.openPin, true); return; }
     const so = t.closest('[data-solo]'); if (so) { solo(so.dataset.solo); return; }
-    const rt = t.closest('[data-route]'); if (rt) { setRoute(rt.dataset.route === '1'); $('[data-route-next], [data-route]', elList)?.focus(); return; }
+    if (t.closest('[data-route-share]') && route) { const p = new URLSearchParams(location.hash.slice(1)); p.delete('i'); p.set('c', route.start.join(',')); const u = location.origin + location.pathname + '#' + p.toString(); toast((await copy(u)) ? T.routeCopied : u); return; }
+    const rt = t.closest('[data-route]'); if (rt) { if (rt.hasAttribute('data-rs')) rScope = rt.dataset.rs || null; setRoute(rt.dataset.route === '1'); $('[data-route-next], [data-route]', elList)?.focus(); return; }
     if (t.closest('[data-route-next]')) { routeNext(); return; }
     const go = t.closest('[data-go]'); if (go) { const it = D.byId.get(go.dataset.go); if (it) { if (v3) v3.focus(it); else openItem(it, true); if (matchMedia('(max-width:900px)').matches) root.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); } return; }
     const pl = t.closest('[data-place]'); if (pl) { const [x, y] = pl.dataset.place.split(',').map(Number); map.flyTo(ll(x, y), 6, { duration: reduce ? 0 : 0.8 }); const p = PLACES && PLACES.find((r) => r[0] === pl.dataset.placeN && r[3] === x && r[4] === y); L.popup({ className: 'mpop mpop--place', maxWidth: 260 }).setLatLng(ll(x, y)).setContent(p ? placeHTML(p) : `<b>${esc(pl.dataset.placeN)}</b>`).openOn(map); return; }
@@ -394,8 +396,9 @@
   map.on('moveend resize', relayout); cluster.on('animationend', relayout);
 
   // ---------- adresa (#l=…&a=… a odkaz na položku #i=…) ----------
-  const sync = () => { const p = new URLSearchParams(); if (sel.size) p.set('l', [...sel].join(',')); if (area) p.set('a', area); history.replaceState(null, '', p.toString() ? '#' + p.toString() : location.pathname + location.search); };
-  const fromHash = () => { const p = new URLSearchParams(location.hash.slice(1)); const l = p.get('l'); if (l) sel = new Set(l.split(',').filter((id) => id === 'mine' || D.layers.some((x) => x.id === id))); const a = p.get('a'); area = a && D.areas[a] ? a : null; return p.get('i'); };
+  const sync = () => { const p = new URLSearchParams(); if (sel.size) p.set('l', [...sel].join(',')); if (area) p.set('a', area); if (routeOn) { p.set('r', '1'); if (rScope) p.set('ra', rScope); } history.replaceState(null, '', p.toString() ? '#' + p.toString() : location.pathname + location.search); };
+  const fromHash = () => { const p = new URLSearchParams(location.hash.slice(1)); const l = p.get('l'); if (l) sel = new Set(l.split(',').filter((id) => id === 'mine' || D.layers.some((x) => x.id === id))); const a = p.get('a'); area = a && D.areas[a] ? a : null; const ra = p.get('ra'); const c = (p.get('c') || '').split(',').map(Number); rInit = p.get('r') === '1' ? { sc: ra && D.areas[ra] ? ra : null, c: c.length === 2 && c.every(Number.isFinite) ? c : null } : null; return p.get('i'); };
+  let rInit = null;
   const goItem = (id) => {
     const it = D.byId.get(id); if (!it) return false;
     const l = L_(it); if (!sel.has(l.id)) { sel.add(l.id); ls.set('map:layers', [...sel]); }
@@ -417,6 +420,7 @@
     map.fitBounds(vpts.length ? L.latLngBounds(vpts).pad(0.12) : LAND, { animate: false, maxZoom: 5 });
     paintZoom(); drawMarkers();
     if (!(item && goItem(item))) { renderList(); if (area) selectArea(area, true); }
+    if (rInit) { const ri = rInit; rInit = null; rScope = ri.sc; if (ri.c) map.setView(ll(ri.c[0], ri.c[1]), Math.max(map.getZoom(), 3), { animate: false }); setRoute(true); }
     root.classList.add('is-ready');
     if (cfg.places) fetch(cfg.places).then((r) => r.json()).then((pl) => { PLACES = pl.items; NAMED = prepPlaces(PLACES); D.placesCount = PLACES.length; const b = $('[data-names] small', elLayers); if (b) b.textContent = PLACES.length; drawNames(); if (q) renderList(); }).catch(() => {});
   }).catch(() => { elList.innerHTML = `<p>${esc(T.error)}</p>`; });

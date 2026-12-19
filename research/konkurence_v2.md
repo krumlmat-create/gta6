@@ -103,3 +103,36 @@ Podrobný rozbor GTABase (mapa, cheaty, 100 %, databáze) a matice pokrytí je v
   - **Hůř než my:** průchod zatím jen do 3. kapitoly a některé části jsou „w przygotowaniu“, žádné filtry, odškrtávání ani sledování postupu, žádný spoilerový štít, jen polština, reklamy a předplatné PRO.
 - **Závěr:** Nikdo ze sledovaných nemá plánovač trasy sběru ani 3D mapu; od dneška máme obojé propojené (trasa ve 2D i 3D, přelet k místu ve 3D). Pozadu jsme za GRYOnline v počtu polských FAQ stránek – nápad do backlogu (krátké odpovědi „Jak…?“ s vlastními texty a zdroji).
 - Polské zdroje jsme přidali na stránku Tvůrci (sekce Komunita, polské odkazy jsou na /pl/ nahoře): GRYOnline.pl, PPE.pl a android.com.pl.
+
+## Aktualizace 17. 12. 2026: GTABoom, Gamer Guides znovu a srovnání seznamů Strangers & Freaks
+- **GTABoom** (https://www.gtaboom.com/gta-6-map-9f3a?view=tracker)
+  - **Lépe než my:** mapa má záložky Mapa / Planner / Checklist / Mise a odkazuje na vlastní mobilní aplikace pro iOS a Android; „uložit místo na později“ a checklist vybraných cílů průzkumu. Dlaždice bere z gtadb.org a data z projektu Open GTA 6 Map (obojí CC BY 4.0) a řádně je uvádí.
+  - **Hůř než my:** mapa je čistě v JavaScriptu (bez JS prázdná stránka „The interactive map requires JavaScript“, vyhledávače nevidí žádná místa), počty značek ani filtry se z HTML nedají ověřit, jen angličtina, žádný 3D pohled. My máme stránky vrstev v HTML, PWA místo samostatné aplikace, 3D mapu a sdílený plánovač trasy.
+- **Gamer Guides** (https://www.gamerguides.com/grand-theft-auto-vi/guide) – stále 13 stránek, průchod jen 1. kapitolou, ze Strangers & Freaks jen 2 stránky. Poslední úprava 25. 11. 2026, web už 3 týdny stojí.
+- **Strangers & Freaks – srovnání zdrojů** (KeenGamer, PowerPyx, games.gg; GTABase a StrategyWiki se nenačetly):
+  - games.gg uvádí 24 linek, PowerPyx má stejných 24 (dohromady ~69 misí), KeenGamer navíc Jose Bermudez (jediný zdroj, nepřevzali jsme).
+  - Trofej za 8 linek: KeenGamer i games.gg jmenují stejných osm (Dr. Merle, Freddie, Kirk, Kyle, Alvan West, Yago, Papa Audacity, Pilot Pete); PowerPyx počítá navíc Dodos Rising (u nás „sporné“).
+  - Rozpory: kapitola mise Maritime Dispute (1 vs. 3), názvy posledních tří misí Pilota Peta (2 zdroje proti 1 – převzali jsme většinové).
+  - **Lépe než my (do dneška):** PowerPyx a games.gg měly úplný seznam všech linek. **Od dneška** máme vlastní stránku se všemi 24 linkami a 69 misemi ve 3 jazycích, s odškrtáváním, filtry (jen Jason / jen Lucia / do trofeje / zmeškatelné / vlastní trofej) a odkazy na naše návody – to nemá žádný ze tří zdrojů (všechny jsou statický text, jen anglicky).
+- **Naše odlišení dnes:** „Všechna auta / zbraně v jednom grafu“ – otočný 3D bodový graf (rychlost × ovladatelnost × zrychlení, poškození × přesnost × dostřel) s filtrem skupin a 2D zálohou. Žádný sledovaný web (GTABase, PowerPyx, Gamer Guides, GRYOnline, GTABoom) nemá vizuální srovnání celé databáze, jen tabulky.
+
+## Aktualizace 18. 12. 2026: GTA Boss a Game8
+- **GTA Boss** (https://www.gtaboss.gg/gta-6, „Updated Dec 14, 2026“; návody https://www.gtaboss.gg/gta-6/guides)
+  - **Lépe než my:** výrazně větší databáze – uvádí 578 vozidel (my 89) s počty po třídách, 6 523 míst na mapě (my ~1 200), sběratelské předměty po kategoriích s počty, žebříček „top 25 nejrychlejších aut“, zvířata v šesti záložkách. Rozcestník „jedenáct otázek, ke každé všechny návody“, datované seznamy návodů (stránkování po 3 stranách, od nejnovějšího), stránka patch notes, krátké FAQ na hubu.
+  - **Hůř než my:** 54 návodů (my 343), checklist jen „Saves on this device“ bez sdílení či zálohy, ve stažené verzi žádné hledání, filtry ani tracker na stránce návodů, žádný spoilerový štít, žádné 3D ani interaktivní srovnání, jen angličtina, reklamní bloky.
+- **Game8** (https://game8.co/articles/games/gta-6): z našeho prostředí se načetla jen předstartovní stránka („Release Date Fall 2025“, cena TBD) bez návodů, databází a mapy. Jako konkurent pro návody k vydané hře zatím nehraje roli; zkusit jindy přímo stránky návodů (game8.co/games/GTA-6).
+- **Odpověď dnes:** GTA Boss má statický žebříček top 25 nejrychlejších aut – my od dneška máme stránku Nejrychlejší auta s úplným žebříčkem 75 pozemních vozidel, nejrychlejším v každé třídě, FAQ a **3D závodem na rovince** libovolných čtyř aut (sprint 400 m / rovinka 1,6 km, sdílení odkazem). Nikdo ze sledovaných nic podobného nemá. Na stránce peněz za hodinu přibyla 3D „Panorama peněz“.
+- **Kde jsme pozadu:** počet vozidel (89 proti 578) a míst na mapě (1 200 proti 6 500). Obojí je v backlogu jako položky 1 a 4; vozidla by šla doplnit z ověřených žebříčků GTABase a Playday (zdroje už v `vehicles.json`).
+
+
+## Aktualizace 19. 12. 2026: Push Square, allthings.how (mapa) a GTA Boss (mapa) znovu
+Mapgenie GTA 6 podle hledání zatím nemá (výsledky vedou na jiné mapy).
+- **Push Square** (https://www.pushsquare.com/guides/gta-6-guide, změněno 16. 12. 2026)
+  - **Lépe než my:** přehledný rozcestník ~115–120 návodů v sekcích (trofeje, 100% checklist, mise, sběratelské předměty po sadách, easter eggy, FAQ) s obsahem a kotvami; slibuje u každé stránky sledování postupu.
+  - **Hůř než my:** samotný hub jsou jen seznamy odkazů bez nástrojů – žádná mapa, hledání, filtry, databáze, srovnání ani 3D; FAQ jsou jen odkazy bez odpovědí; reklamy a sledovací skripty; v komentářích stížnosti na spoilery; jen angličtina.
+- **allthings.how – interaktivní mapa** (https://allthings.how/gta-6/map/)
+  - **Lépe než my:** ~66 vrstev a podle součtu jejich tabulky ~2 900 bodů (my po dnešku 1 342); vrstvy služeb, které jsme neměli (oblečení, holiči, bankomaty, benzínky, restaurace, autobusové zastávky, heliporty, zaparkovaná auta), tabulky pojmenovaných míst, sdílené výřezy v adrese.
+  - **Hůř než my:** duplicitní a nesouhlasné štítky (Gun Store 2×, Landmarks 2×, Under the Bridges 202 proti 200 jinde), žádné datum aktualizace, šablonový postranní panel s cizími hrami, jen angličtina, žádný postup/odškrtávání, plánovač trasy ani 3D.
+- **GTA Boss – mapa** (https://www.gtaboss.gg/gta-6/map): uvádí 5 573 míst v 10 skupinách a filtr okresů. Součty ve filtrech nesouhlasí s přehledem (Exploration 1 489 vs 1 287, Pickups 2 127 vs 1 177), kategorie bez vysvětlení, bez FAQ a data.
+- **Odpověď dnes:** (1) rozcestník „Co chceš udělat?“ – 16 nejčastějších otázek, ke každé návody a nástroje, s 3D rozložením, vlastní kotvou `#q-…`, ve vyhledávání a ve třech jazycích (GTA Boss má 11 otázek bez nástrojů, Push Square jen seznam odkazů). (2) Mapa +120 míst ve 4 nových vrstvách služeb (oblečení a obuv, holiči, Pay 'n' Spray, myčky), každá s vlastní SEO stránkou ve 3 jazycích.
+- **Kde jsme pozadu dál:** počet bodů na mapě (1 342 proti ~2 900 u allthings.how a 5 573 u GTA Boss), chybí bankomaty, benzínky (máme jen počty po okresech), restaurace a zaparkovaná auta.

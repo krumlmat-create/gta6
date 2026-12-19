@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-18",
  "articles": [
   {
    "id": "gta-6-collectibles-and-100-completion-exactly",
@@ -512,7 +512,10 @@
     }
    ],
    "updated": "2026-11-28",
-   "legacyId": "collectible-cards"
+   "legacyId": "collectible-cards",
+   "related": [
+    "gta-6-stranger-things-cave-manifest-canyon"
+   ]
   },
   {
    "id": "gta-6-waink-guide-scanning-locations-cars-animals",
@@ -1294,7 +1297,7 @@
     "hamlet"
    ],
    "spoiler": false,
-   "status": "reported",
+   "status": "confirmed",
    "difficulty": null,
    "time": null,
    "body": [
@@ -1308,8 +1311,8 @@
     {
      "type": "p",
      "text": {
-      "en": "The conspiracy theorist's house: in Bellville (Leonard County) stands a house whose photo was already hanging on a bar wall in GTA San Andreas Definitive Edition back in 2021. In the garage is the hideout of a man who believes he lives in a video game – his notes mention identical NPCs, empty interiors, being unable to leave Leonida, and two people, \"J and L,\" to whom the rules of the world don't apply.",
-      "cs": "Dům konspirátora: v Bellville (Leonard County) stojí dům, jehož fotka visela už v roce 2021 na zdi baru v GTA San Andreas Definitive Edition. V garáži je úkryt muže, který věří, že žije ve videohře – jeho poznámky zmiňují identické NPC, prázdné interiéry, nemožnost opustit Leonidu i dva lidi „J a L“, na které pravidla světa neplatí."
+      "en": "The conspiracy theorist's house: in Belville (Leonard County) stands a house whose photo was already hanging on a bar wall in GTA San Andreas Definitive Edition back in 2021. In the garage is the hideout of a man who believes he lives in a video game – his notes mention identical NPCs, empty interiors, being unable to leave Leonida, and two people, \"J and L,\" to whom the rules of the world don't apply.",
+      "cs": "Dům konspirátora: v Belville (Leonard County) stojí dům, jehož fotka visela už v roce 2021 na zdi baru v GTA San Andreas Definitive Edition. V garáži je úkryt muže, který věří, že žije ve videohře – jeho poznámky zmiňují identické NPC, prázdné interiéry, nemožnost opustit Leonidu i dva lidi „J a L“, na které pravidla světa neplatí."
      }
     },
     {
@@ -1348,6 +1351,10 @@
      "url": "https://www.dexerto.com/gta/gta-6-screenshot-hidden-in-san-andreas-back-in-2021-was-real-and-the-house-has-a-dark-secret-3429837/"
     },
     {
+     "title": "GTA6BUGS – GTA 6 Belville house from San Andreas DE: garage secret",
+     "url": "https://gta6bugs.com/easter-eggs/san-andreas-ufo-house"
+    },
+    {
      "title": "IBTimes – Literal easter egg from a tower",
      "url": "https://www.ibtimes.co.uk/gta-6-player-discovers-literal-easter-egg-leonida-1833342"
     },
@@ -1380,7 +1387,7 @@
      "url": "https://www.theclick.gg/gta-6-platypus-iv-location/"
     }
    ],
-   "updated": "2026-12-13",
+   "updated": "2026-12-18",
    "legacyId": "dalsi-easter-eggy"
   },
   {
@@ -2855,7 +2862,8 @@
     "how-fence-stolen-loot-gta-6",
     "gta-6-collectible-cards-all-18-sets",
     "rare-vehicles-and-unique-weapons-in-gta-6",
-    "more-gta-6-easter-eggs-dexter-s-apartment"
+    "more-gta-6-easter-eggs-dexter-s-apartment",
+    "gta-6-stranger-things-cave-manifest-canyon"
    ],
    "sources": [
     {
@@ -3082,6 +3090,646 @@
     }
    ],
    "updated": "2026-12-16"
+  },
+  {
+   "id": "gta-6-christmas-house-key-lento-rudolph-tao-festive-poodle",
+   "slug": {
+    "en": "gta-6-christmas-house-key-lento-rudolph-tao-festive-poodle",
+    "cs": "vanocni-dum-v-gta-6-key-lento-rudolph-tao-festive-poodle"
+   },
+   "chapter": "tajemstvi",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 Christmas house: location, the Rudolph Tao boat and the Festive Poodle",
+    "cs": "Vánoční dům v GTA 6: kde je, loď Rudolph Tao a pudl Festive Poodle"
+   },
+   "summary": {
+    "en": "A stilt house on Key Lento's waterfront is decked out for Christmas all year round and is worth three WAiNK scans: the house, the Rudolph Tao speedboat and the Festive Poodle. Here's where to find it – and why there's no snow in GTA 6.",
+    "cs": "Dům na kůlech na nábřeží Key Lento je celý rok vyzdobený na Vánoce a vydá na tři skeny ve WAiNK: samotný dům, motorový člun Rudolph Tao a pudla Festive Poodle. Kde ho najdeš – a proč v GTA 6 sníh neuvidíš."
+   },
+   "tags": [
+    "christmas",
+    "holiday",
+    "key-lento",
+    "waink",
+    "curiosity",
+    "standout-vehicle",
+    "animals",
+    "easter-egg"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Key Lento has its own little piece of Christmas. On the island's waterfront stands a red-and-white house on stilts with Santa, his sleigh and reindeer on the roof, candy canes, snowmen and gift boxes around the yard, and a festive speedboat on a trailer out front. It isn't a holiday update or a timed event: the decorations have been there since launch and stay up all year. The lights only come on after dark, so go at night for the best view.",
+      "cs": "Key Lento má svůj kousek Vánoc. Na nábřeží ostrova stojí červenobílý dům na kůlech se Santou, saněmi a soby na střeše, se zahradou plnou cukrových holí, sněhuláků a dárků a se svátečně vyzdobeným motorovým člunem na přívěsu před domem. Nejde o sváteční aktualizaci ani časovou akci: výzdoba tu je od vydání hry a drží se celý rok. Světýlka se rozsvítí až po setmění, takže pro nejhezčí pohled přijeď v noci."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where to find it",
+      "cs": "Kde dům najdeš"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Key Lento, Mariana County – on Sunset Drive along the island's northern waterfront.",
+       "cs": "Key Lento, Mariana County – na Sunset Drive podél severního nábřeží ostrova."
+      },
+      {
+       "en": "Landmarks: just southwest of the Badger R&D Tower and less than 100 m from the Key Lento Fleeca Bank. From Jason's first house it's about half a mile (800 m) to the southwest.",
+       "cs": "Orientační body: kousek jihozápadně od Badger R&D Tower a necelých 100 m od pobočky Fleeca Bank v Key Lento. Od Jasonova prvního domu je to asi 800 m na jihozápad."
+      },
+      {
+       "en": "You can go there as early as Chapter 1, while Jason still lives in Key Lento.",
+       "cs": "Zajet tam můžeš už v 1. kapitole, kdy Jason ještě bydlí v Key Lento."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What to scan with WAiNK",
+      "cs": "Co vyfotit přes WAiNK"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Scan",
+       "cs": "Sken"
+      },
+      {
+       "en": "Counts towards",
+       "cs": "Počítá se do"
+      },
+      {
+       "en": "Note",
+       "cs": "Poznámka"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "The house",
+        "cs": "Dům"
+       },
+       {
+        "en": "Curiosities",
+        "cs": "Curiosities"
+       },
+       {
+        "en": "Counts in daylight too, when the lights are off",
+        "cs": "Započítá se i ve dne, kdy světla nesvítí"
+       }
+      ],
+      [
+       {
+        "en": "Rudolph Tao – a Nagasaki speedboat with a red nose and a holiday greeting",
+        "cs": "Rudolph Tao – motorový člun Nagasaki s červeným nosem a svátečním přáním"
+       },
+       {
+        "en": "Standout Vehicles – Leonida Man set",
+        "cs": "Standout Vehicles – sada Leonida Man"
+       },
+       {
+        "en": "Locked and alarmed, but no tracker. It sits on a trailer, so to take it you need a vehicle with a tow hitch.",
+        "cs": "Je zamčený a má alarm, ale žádný tracker. Stojí na přívěsu, takže na odtažení potřebuješ vůz s tažným zařízením."
+       }
+      ],
+      [
+       {
+        "en": "Festive Poodle – a dog in a Santa outfit",
+        "cs": "Festive Poodle – pes ve vánočním převleku"
+       },
+       {
+        "en": "Animals (Other tab)",
+        "cs": "Animals (záložka Other)"
+       },
+       {
+        "en": "Scan it at the house",
+        "cs": "Vyfoť ho u domu"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Climb onto the roof for a photo next to Santa's sleigh. It doesn't unlock anything – there's no mission, cash or item at the house, the scans are the whole reward.",
+      "cs": "Vylez na střechu a vyfoť se vedle Santových saní. Nic to neodemkne – v domě není mise, peníze ani předmět, odměnou jsou jen skeny."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Is there snow or a Christmas event in GTA 6?",
+      "cs": "Je v GTA 6 sníh nebo vánoční událost?"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "No. As of December 17, 2026, Rockstar hasn't announced a holiday update, a Christmas mission or snow for GTA 6, and the patch notes up to the December 8 update don't mention any. Videos of a snowy Leonida come from modded copies of the game.",
+      "cs": "Ne. K 17. prosinci 2026 Rockstar pro GTA 6 neohlásil sváteční aktualizaci, vánoční misi ani sníh a nic takového nezmiňují ani poznámky k patchům až po aktualizaci z 8. prosince. Videa se zasněženou Leonidou pocházejí z upravených (modovaných) kopií hry."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "The festive period Rockstar announced for December 17 to January 6 is for GTA Online – the multiplayer side of GTA V. It brings snowball deathmatches, a free Maibatsu MonstroCiti and a rare snowfall later in the month, but none of it reaches GTA 6.",
+      "cs": "Sváteční období, které Rockstar ohlásil na 17. prosince až 6. ledna, patří do GTA Online – multiplayeru GTA V. Přináší deathmatche se sněhovými koulemi, Maibatsu MonstroCiti zdarma a později v prosinci i vzácné sněžení, do GTA 6 se ale nic z toho nedostane."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "The only seasonal touch spotted in GTA 6 so far is a Thanksgiving-themed radio ad for Uncle Jack's on WKTT at the end of November. If Rockstar adds anything for Christmas, it will announce it on the Newswire first.",
+      "cs": "Jediná sezónní drobnost, které si hráči v GTA 6 zatím všimli, je reklama na Uncle Jack's v duchu Díkůvzdání, kterou koncem listopadu vysílala stanice WKTT. Pokud Rockstar na Vánoce něco přidá, oznámí to nejdřív na Newswire."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-waink-guide-scanning-locations-cars-animals",
+    "rare-and-unique-cars-in-gta-6",
+    "gta-6-marinas-docks-and-where-to-find-boats",
+    "gta-6-atlantis-sunken-ruins-radio-message"
+   ],
+   "sources": [
+    {
+     "title": "OutputLag – GTA 6 Christmas house location, boat and poodle",
+     "url": "https://outputlag.com/guides/gta-6-christmas-house/"
+    },
+    {
+     "title": "GTA Culture – GTA 6 Christmas house location: Rudolph Tao and Festive Poodle",
+     "url": "https://gtaculture.com/guides/gta-6-christmas-house"
+    },
+    {
+     "title": "6Cheats – GTA 6 Christmas: is there snow, a holiday event or festive content?",
+     "url": "https://www.6cheats.com/en/guides/gta-6-christmas-snow-holiday-event"
+    },
+    {
+     "title": "GameBrief – Is there a GTA 6 Christmas event? Christmas house and snow",
+     "url": "https://www.gamebrief.net/gta-6/gta-6-christmas-event-update-is-there-one"
+    },
+    {
+     "title": "Rockstar Newswire – Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti",
+     "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti"
+    },
+    {
+     "title": "GameLeap – GTA Online: free Maibatsu MonstroCiti and December holiday bonuses",
+     "url": "https://www.gameleap.com/articles/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti"
+    },
+    {
+     "title": "Rockstar Support – GTAVI Title Update 930.087.001 Notes (PS5 / Xbox Series X|S)",
+     "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+    }
+   ],
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "gta-6-stranger-things-cave-manifest-canyon",
+   "slug": {
+    "en": "gta-6-stranger-things-cave-manifest-canyon",
+    "cs": "jeskyne-ze-stranger-things-v-gta-6-manifest-canyon"
+   },
+   "chapter": "tajemstvi",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 Stranger Things cave: how to find the hidden camp in Manifest Canyon",
+    "cs": "Jeskyně ze Stranger Things v GTA 6: jak najít skrytý tábor v Manifest Canyonu"
+   },
+   "summary": {
+    "en": "A narrow gap in the rocks of Manifest Canyon leads to a hidden cave with a camp, a bike, tally marks on the wall and a glowing crack – plus the purple Chrissie card. How to get in, and why players link it to Stranger Things.",
+    "cs": "Úzká škvíra ve skalách Manifest Canyonu vede do skryté jeskyně s tábořištěm, kolem, čárkami na stěně a svítící puklinou – a k tomu s fialovou kartou Chrissie. Jak se dostat dovnitř a proč ji hráči spojují se Stranger Things."
+   },
+   "tags": [
+    "stranger-things",
+    "cave",
+    "manifest-canyon",
+    "kelly-county",
+    "collectible-cards",
+    "nine1nine-dancers",
+    "mystery",
+    "easter-egg"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Manifest Canyon in Kelly County hides a cave that's easy to drive straight past. Behind a narrow gap in the rocks by the railway, a low tunnel leads to a small camp: a bike, a coil of rope, a crate, tally marks scratched into the wall and a crack with light shining through it. The cave isn't new – collectible card guides have listed it as the spot for one of the cards since early December – but players only started sharing it as a Stranger Things easter egg in mid-December.",
+      "cs": "Manifest Canyon v Kelly County skrývá jeskyni, kolem které snadno projedeš bez povšimnutí. Za úzkou škvírou ve skalách u železnice vede nízký tunel k malému tábořišti: kolo, smotané lano, bedna, čárky vyryté do stěny a puklina, kterou prosvítá světlo. Jeskyně není nová – návody ke sběratelským kartám ji jako místo jedné z karet uvádějí už od začátku prosince –, jako easter egg ze Stranger Things ji ale hráči začali sdílet až v polovině prosince."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where the cave is",
+      "cs": "Kde jeskyně je"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Manifest Canyon, Kelly County – north-east of Port Gellhorn, where the railway crosses the highway on a bridge.",
+       "cs": "Manifest Canyon, Kelly County – severovýchodně od Port Gellhorn, kde železnice přechází po mostě přes dálnici."
+      },
+      {
+       "en": "The entrance is on the bare rock slope to the right of the tracks, next to the railway tunnel: a narrow vertical gap between two rocks that's easy to miss from the road.",
+       "cs": "Vchod je na holém skalním svahu napravo od kolejí, vedle železničního tunelu: úzká svislá škvíra mezi dvěma skalami, kterou ze silnice snadno přehlédneš."
+      },
+      {
+       "en": "No mission or time of day has been reported as a requirement, and both Jason and Lucia can get in.",
+       "cs": "Podle dosavadních zjištění není potřeba žádná mise ani denní doba a dovnitř se dostane Jason i Lucie."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "How to get in",
+      "cs": "Jak se dostat dovnitř"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Drive north-east from Port Gellhorn to the railway bridge over the highway in Manifest Canyon and turn onto the dirt track between the orange cliffs.",
+       "cs": "Z Port Gellhorn jeď na severovýchod k železničnímu mostu přes dálnici v Manifest Canyonu a odboč na polní cestu mezi oranžovými útesy."
+      },
+      {
+       "en": "Park at the foot of the pale rock slope facing the railway tunnel and climb the bare rock to the right of the tracks.",
+       "cs": "Zaparkuj pod světlým skalním svahem čelem k železničnímu tunelu a vyšplhej po holé skále napravo od kolejí."
+      },
+      {
+       "en": "Squeeze through the narrow gap into the first chamber, climb onto the ledge above the loose boards and turn right.",
+       "cs": "Protáhni se úzkou škvírou do první komory, vylez na římsu nad volně ležícími prkny a zahni doprava."
+      },
+      {
+       "en": "Crouch through the low, round tunnel glowing pink. The camp is at the far end.",
+       "cs": "V podřepu projdi nízkým kulatým tunelem, který svítí do růžova. Na jeho konci je tábořiště."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What's inside",
+      "cs": "Co je uvnitř"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "A makeshift camp with a bike, a coil of rope and a crate",
+       "cs": "Provizorní tábořiště s kolem, smotaným lanem a bednou"
+      },
+      {
+       "en": "Tally marks scratched into the wall by the round opening, as if someone had been counting days",
+       "cs": "Čárky vyryté do stěny u kulatého otvoru, jako by tu někdo počítal dny"
+      },
+      {
+       "en": "Further in, past a loose tire and a hanging chain, light shines through a crack in the wall. Nobody has found a way to open it or trigger anything there yet.",
+       "cs": "Dál, za pohozenou pneumatikou a visícím řetězem, prosvítá puklinou ve stěně světlo. Zatím nikdo nepřišel na to, jak ji otevřít nebo tam něco spustit."
+      },
+      {
+       "en": "The purple Chrissie card – see below",
+       "cs": "Fialová karta Chrissie – viz níže"
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "The Chrissie card",
+      "cs": "Karta Chrissie"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Between the rope and a gray crate, next to a bright pink magazine, lies Chrissie (Purple) – card no. 8 of the 36 in the Nine1Nine Dancers set. Pick it up and it goes straight into your Collections list. It's one of three Chrissie cards: the pink one is in Port Gellhorn and the red one at the MacAlister Gold Mine in Lummox County.",
+      "cs": "Mezi lanem a šedou bednou, vedle křiklavě růžového časopisu, leží Chrissie (Purple) – karta č. 8 z 36 v sadě Nine1Nine Dancers. Jakmile ji sebereš, přibude ti v seznamu Collections. Je to jedna ze tří karet Chrissie: růžová je v Port Gellhorn a červená u MacAlister Gold Mine v Lummox County."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "A sold card stays in your Collections list, so you can sell this one at a pawn shop without losing progress toward the set.",
+      "cs": "Prodaná karta ti v seznamu Collections zůstane, takže ji můžeš prodat v zastavárně a o postup v sadě nepřijdeš."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Why players call it the Stranger Things cave",
+      "cs": "Proč se jí říká jeskyně ze Stranger Things"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Rockstar hasn't said a word about the cave. Fans compare it to Max's hiding place in the fifth season of Stranger Things – a lonely camp in a cave with the days counted on the wall – and point out that the name on the card, Chrissie, echoes Chrissy Cunningham from season 4. Some call it Vecna's cave. It's a neat detail either way, but treat the link to the show as a fan theory.",
+      "cs": "Rockstar se k jeskyni nijak nevyjádřil. Fanoušci ji přirovnávají k úkrytu, ve kterém se v páté řadě Stranger Things schovává Max – osamělé tábořiště v jeskyni se dny počítanými na stěně –, a upozorňují, že jméno na kartě, Chrissie, připomíná Chrissy Cunningham ze 4. řady. Někteří jí říkají Vecnova jeskyně. Je to pěkný detail, spojení se seriálem ale ber jako teorii fanoušků."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "While you're in the canyon: the Red Rocks meditation spot is right by the same railway bridge, and the Monument of Leonidan Supremacy – one of the four monuments behind the Evergreen Cabin code – stands in Manifest Canyon too.",
+      "cs": "Když už jsi v kaňonu: hned u stejného železničního mostu je meditační místo Red Rocks a v Manifest Canyonu stojí i Monument of Leonidan Supremacy – jeden ze čtyř pomníků, ze kterých se skládá kód k Evergreen Cabin."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-collectible-cards-all-18-sets",
+    "gta-6-evergreen-cabin-code-7304-tallaloko-knife",
+    "gta-6-atlantis-sunken-ruins-radio-message",
+    "gta-6-bigfoot-mr-mangrove-swamp-encounter"
+   ],
+   "sources": [
+    {
+     "title": "Dexerto – GTA 6 Stranger Things Easter egg: Max's cave location",
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/stranger-things-easter-egg/"
+    },
+    {
+     "title": "EtalonGame – GTA 6 red cave location and purple Chrissie card guide",
+     "url": "https://etalongame.com/en/gta-6-manifest-canyon-red-cave/"
+    },
+    {
+     "title": "PowerPyx – GTA 6 Nine1Nine Dancers collectible card set locations",
+     "url": "https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/"
+    },
+    {
+     "title": "gta6.house – Manifest Canyon in GTA 6",
+     "url": "https://gta6.house/library/locations/manifest-canyon"
+    }
+   ],
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "gta-6-president-russo-bunkers-codes-free-tank",
+   "slug": {
+    "en": "gta-6-president-russo-bunkers-codes-free-tank",
+    "cs": "bunkry-prezidenta-russa-v-gta-6-kody-a-tank-zdarma"
+   },
+   "chapter": "tajemstvi",
+   "kind": "guide",
+   "title": {
+    "en": "President Russo's bunkers in GTA 6: all codes, Russo's 1922 and the free Hauners Ridgway",
+    "cs": "Bunkry prezidenta Russa v GTA 6: všechny kódy, Russo's 1922 a Hauners Ridgway zdarma"
+   },
+   "summary": {
+    "en": "A secret trail with no map marker: a veteran in Downtown Vice City, an apartment in Little Cuba and two bunkers, ending with the armored car players call the free tank. Every code (010317, 2975, 085355), every step and what the Ridgway can and can't do.",
+    "cs": "Tajná stopa bez značky na mapě: veterán v Downtown Vice City, byt v Little Cuba a dva bunkry, na jejichž konci čeká obrněný vůz, kterému hráči říkají tank zdarma. Všechny kódy (010317, 2975, 085355), všechny kroky a co Ridgway umí a neumí."
+   },
+   "tags": [
+    "bunker",
+    "president-russo",
+    "secret",
+    "codes",
+    "free-tank",
+    "hauners-ridgway",
+    "russos-1922",
+    "cold-war-556",
+    "sharktooth-island",
+    "iaa-black-site"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "President Russo's bunkers is one of the best-hidden secrets in GTA 6. Nothing marks it on the map: the trail leads from a veteran in Downtown Vice City to an apartment in Little Cuba and on to two bunkers. Your reward is a unique pistol, an assault rifle and the Hauners Ridgway, a WWII-era armored car with a turret that fires explosive shells. GTABase files it under Strangers & Freaks, and you can play it as Jason or Lucia.",
+      "cs": "Bunkry prezidenta Russa patří k nejlépe schovaným tajemstvím GTA 6. Na mapě je nic neoznačuje: stopa vede od veterána v Downtown Vice City do bytu v Little Cuba a odtud do dvou bunkrů. Odměnou je unikátní pistole, útočná puška a Hauners Ridgway – obrněný vůz z doby druhé světové války s věží, která střílí výbušné granáty. GTABase tuhle linku řadí mezi Strangers & Freaks a projít ji můžeš za Jasona i za Lucii."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Before you start",
+      "cs": "Než začneš"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "When: gta6.house and Waypoint VI list it from Chapter 3. Guided says it got the trail going as early as Chapter 1, once it could roam freely.",
+       "cs": "Kdy: gta6.house a Waypoint VI ho uvádějí od 3. kapitoly. Podle Guided jde stopu rozjet už v 1. kapitole, jakmile se můžeš volně pohybovat po mapě."
+      },
+      {
+       "en": "You'll need a boat for the first bunker (or a long swim), and the flashlight comes in handy in the second.",
+       "cs": "K prvnímu bunkru potřebuješ loď (nebo delší plavání) a ve druhém se ti bude hodit baterka."
+      },
+      {
+       "en": "Codes at a glance: bunker door 010317, safe 2975, hatch 085355.",
+       "cs": "Kódy v kostce: dveře bunkru 010317, trezor 2975, poklop 085355."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "1. The veteran and Jose Bermudez's apartment",
+      "cs": "1. Veterán a byt Jose Bermudeze"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Go to the IAA's Friends of Freedom memorial on Catalan Boulevard, on the east side of Downtown Vice City – it's also one of the WAiNK landmarks. A man is sitting by the wall.",
+       "cs": "Jeď k památníku IAA's Friends of Freedom na Catalan Boulevard na východní straně Downtown Vice City – je to zároveň jedna z památek pro WAiNK. U zdi tam sedí muž."
+      },
+      {
+       "en": "Talk to him and keep asking \"What really happened?\" until he sends you to Jose Bermudez.",
+       "cs": "Dej se s ním do řeči a ptej se „What really happened?“, dokud tě nepošle za Josem Bermudezem."
+      },
+      {
+       "en": "Head to Little Cuba and find the salmon-colored building with Cuban flags on NW 4th Avenue. Jose's apartment is upstairs.",
+       "cs": "Zamiř do Little Cuba k lososově růžovému domu s kubánskými vlajkami na NW 4th Avenue. Josův byt je v patře."
+      },
+      {
+       "en": "Take the fallout shelter blueprint, play the recording – it mentions a birth date, January 3, 1917 – and look at the photo of Sharktooth Island.",
+       "cs": "Vezmi plánek protiatomového krytu, pusť si nahrávku – zazní v ní datum narození 3. ledna 1917 – a prohlédni si fotku ostrova Sharktooth Island."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "2. The bunker on Sharktooth Island",
+      "cs": "2. Bunkr na Sharktooth Island"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Sharktooth Island lies off the coast north of Waning Sands in Leonard County. Go by boat or swim across.",
+       "cs": "Sharktooth Island leží u pobřeží severně od Waning Sands v Leonard County. Dopluj tam lodí, nebo přeplav."
+      },
+      {
+       "en": "Find the round bunker door and enter 010317 – the birth date from the recording, leading zero included.",
+       "cs": "Najdi kulaté dveře bunkru a zadej 010317 – datum narození z nahrávky i s nulou na začátku."
+      },
+      {
+       "en": "Inside, switch on the power at the power box, then go to the president's desk: open the drawer and pick up the red phone. A radio in another room comes on.",
+       "cs": "Uvnitř zapni proud v rozvodné skříni a jdi k prezidentovu stolu: otevři šuplík a zvedni červený telefon. V jiné místnosti se zapne rádio."
+      },
+      {
+       "en": "Play the radio recording. It reads out 5-2-9-7 and tells you to use Protocol #2; a document in the bunker lists Protocol #2 as 2341.",
+       "cs": "Pusť si nahrávku v rádiu. Zazní v ní čísla 5-2-9-7 a pokyn použít Protocol #2; dokument v bunkru uvádí, že Protocol #2 je 2341."
+      },
+      {
+       "en": "Reorder the numbers by the protocol – the 2nd, 3rd and 4th digit, then the 1st – and 5297 becomes 2975, the safe code.",
+       "cs": "Přeskládej čísla podle protokolu – 2., 3. a 4. číslice a nakonec 1. – a z 5297 vznikne 2975, kód k trezoru."
+      },
+      {
+       "en": "The safe holds Russo's 1922, a heavy pistol, and a photo: the front shows where the second bunker is, the back says OBSESS.",
+       "cs": "V trezoru je Russo's 1922, těžká pistole, a fotka: na přední straně je místo druhého bunkru, na zadní stojí OBSESS."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "OBSESS is the hatch code written in calculator letters: O = 0, B = 8, S = 5, E = 3, so it reads 085355.",
+      "cs": "OBSESS je kód k poklopu napsaný jako na kalkulačce: O = 0, B = 8, S = 5, E = 3, takže vyjde 085355."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "3. The IAA Black Site and the Hauners Ridgway",
+      "cs": "3. IAA Black Site a Hauners Ridgway"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Drive to the woods between Big Pine and Tola Bay in North Mariana County, south of the Ammu-Nation by the highway. The base's main door is a decoy: look for a hatch in the ground with a keypad on a nearby tree. It's easier to spot in daylight.",
+       "cs": "Jeď do lesů mezi Big Pine a Tola Bay v North Mariana County, jižně od Ammu-Nation u dálnice. Hlavní dveře objektu jsou jen návnada: hledej v zemi poklop s klávesnicí na stromě poblíž. Za světla ho najdeš snáz."
+      },
+      {
+       "en": "Enter 085355 and climb down into the IAA Black Site.",
+       "cs": "Zadej 085355 a slez dolů do IAA Black Site."
+      },
+      {
+       "en": "Switch on your flashlight, restore the power in the rooms on the left and play the recording in the office.",
+       "cs": "Rozsviť baterku, v místnostech vlevo obnov proud a v kanceláři si pusť nahrávku."
+      },
+      {
+       "en": "In the control room, press the button that opens the vehicle bay. Grab the Cold War 556 assault rifle and drive the Hauners Ridgway out of the hangar.",
+       "cs": "V řídicí místnosti stiskni tlačítko, které otevře garáž s vozidly. Seber útočnou pušku Cold War 556 a vyjeď z hangáru s Hauners Ridgway."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What the Ridgway can and can't do",
+      "cs": "Co Ridgway umí a neumí"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "It's a wheeled WWII-era armored car with a rotating turret that fires explosive shells. The tracked tank, the Rhino, is at Mile Zero Air Station.",
+       "cs": "Je to kolový obrněný vůz z doby druhé světové války s otočnou věží, která střílí výbušné granáty. Pásový tank Rhino stojí na Mile Zero Air Station."
+      },
+      {
+       "en": "You can't register it with Scooter Bros or keep it in a garage – the game doesn't let you register military vehicles. You won't lose it, though: if it's destroyed or left behind, it reappears in the hangar.",
+       "cs": "U Scooter Bros ho nezaregistruješ a do garáže ho neuložíš – vojenská vozidla hra registrovat nedovolí. Neztratíš ho ale: když ho zničíš nebo někde necháš, objeví se znovu v hangáru."
+      },
+      {
+       "en": "It gets you into Mile Zero Air Station without a fight: take the dirt road north of the Pay 'n' Spray in Southwind to the back of the base and roll slowly up to the blockade and then the gate – the soldiers let you through. Get out and steal anything inside, though, and you're wanted straight away.",
+       "cs": "Dostaneš se s ním na Mile Zero Air Station bez boje: po polní cestě severně od Pay 'n' Spray v Southwind dojeď k zadní části základny a pomalu se přibliž k zátarasu a pak k bráně – vojáci tě pustí. Jakmile ale vystoupíš a uvnitř něco ukradneš, hned dostaneš hledanost."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Glitch, not a feature: on December 16, Dexerto reported a player who got the Ridgway registered during Moses Watkins' vehicle registration mission by wedging his garage shutter open with tires and driving it inside – Moses even resprayed it. It has only been shown once, may not work for everyone and Rockstar may patch it, so save before you try.",
+      "cs": "Chyba, ne funkce: 16. prosince Dexerto informoval o hráči, kterému se Ridgway podařilo zaregistrovat při misi Mosese Watkinse na registraci vozidla – vrata jeho garáže zapříčil pneumatikami, vjel dovnitř a Moses mu vůz dokonce přelakoval. Zatím jde o jediný doložený případ, nemusí fungovat každému a Rockstar ho může opravit, takže si před pokusem ulož hru."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "The secret doesn't end with the armored car. Once you've collected the rewards, play the Black Site recording again: a new button in the control room starts a follow-up called Project Rumba. We're leaving its details out of this guide.",
+      "cs": "Obrněným vozem to nekončí. Až si vezmeš odměny, pusť si nahrávku v Black Site znovu: nové tlačítko v řídicí místnosti spustí navazující úkol Project Rumba. Jeho podrobnosti v tomhle návodu neprozrazujeme."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-mile-zero-air-station-fighter-jet",
+    "moses-steal-vehicles-strand-gta-6",
+    "gta-6-ufo-easter-egg-alien-abduction",
+    "more-gta-6-easter-eggs-dexter-s-apartment",
+    "gta-6-evergreen-cabin-code-7304-tallaloko-knife"
+   ],
+   "sources": [
+    {
+     "title": "Game Rant – How to open the mysterious bunker in GTA 6",
+     "url": "https://gamerant.com/gta-6-president-bunker-location-all-codes/"
+    },
+    {
+     "title": "GTABase – President Russo's Bunkers",
+     "url": "https://www.gtabase.com/gta-6/strangers/president-russos-bunkers"
+    },
+    {
+     "title": "GTA BOOM – How to open the Sharktooth Island bunker and get Russo's 1922",
+     "url": "https://www.gtaboom.com/gta-6-sharktooth-island-bunker-easter-egg-9dd5"
+    },
+    {
+     "title": "gta6.house – IAA Black Site: hatch code, rifle and tank",
+     "url": "https://gta6.house/library/locations/iaa-black-site"
+    },
+    {
+     "title": "gta6.house – Hauners Ridgway: free tank at the IAA Black Site",
+     "url": "https://gta6.house/library/vehicles/hauners-ridgway"
+    },
+    {
+     "title": "Waypoint VI – President's bunker: every code, the free tank and Russo's pistol",
+     "url": "https://waypointvi.com/guides/presidents-bunker/"
+    },
+    {
+     "title": "Guided – How to get the Hauners Ridgway in Chapter 1",
+     "url": "https://guided.news/en/guides/gta-6-hauners-ridgway-tank-chapter-1/"
+    },
+    {
+     "title": "Game Rant – GTA 6 military base location (and how to enter without a wanted level)",
+     "url": "https://gamerant.com/gta-6-military-base-location-no-wanted-level/"
+    },
+    {
+     "title": "Dexerto – GTA 6 glitch lets players register a tank and customize it",
+     "url": "https://www.dexerto.com/gta/gta-6-glitch-lets-players-register-a-tank-and-they-can-even-customize-it-3437273/"
+    }
+   ],
+   "updated": "2026-12-18"
   }
  ]
 }
