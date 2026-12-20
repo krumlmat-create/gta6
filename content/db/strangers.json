@@ -1,0 +1,489 @@
+{
+ "updated": "2026-12-17",
+ "sources": [
+  {
+   "title": "PowerPyx – All Strangers & Freaks side missions",
+   "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+  },
+  {
+   "title": "games.gg – GTA 6 side missions list: Strangers and Freaks questlines",
+   "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
+  },
+  {
+   "title": "KeenGamer – GTA 6 all Strangers and Freaks missions list",
+   "url": "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/"
+  }
+ ],
+ "items": [
+  {
+   "id": "dr-merle",
+   "giver": "Dr. Merle",
+   "alias": "No Flushers",
+   "chapter": 0,
+   "trophy": true,
+   "missions": [
+    {
+     "name": "The Final Flush"
+    }
+   ],
+   "note": {
+    "en": "Hidden: starts from a No Flushers poster, not from a map icon.",
+    "cs": "Skrytá linka: začíná u plakátu No Flushers, ne u ikony na mapě."
+   }
+  },
+  {
+   "id": "freddie",
+   "giver": "Freddie",
+   "chapter": 0,
+   "trophy": true,
+   "missions": [
+    {
+     "name": "Retest Freddie's Defenses"
+    }
+   ],
+   "note": {
+    "en": "Hidden compound with no map icon until you find it.",
+    "cs": "Skrytý areál, ikona na mapě se ukáže až po nalezení."
+   }
+  },
+  {
+   "id": "dodos-rising",
+   "giver": "Dodos Rising",
+   "alias": "Protesters",
+   "chapter": 0,
+   "trophy": null,
+   "missions": [
+    {
+     "name": "Bring Out the Chimp"
+    },
+    {
+     "name": "Sisters of the Sea"
+    },
+    {
+     "name": "Twin Flames"
+    },
+    {
+     "name": "Dodo, Rise!"
+    }
+   ],
+   "note": {
+    "en": "Talk to the protesters by the freeway south of the airport. Guides disagree on whether it counts toward the trophy, so do one of the eight safe strands as well.",
+    "cs": "Promluv s demonstranty u dálnice jižně od letiště. Návody se neshodnou, jestli se linka počítá do trofeje, proto si udělej i některou z osmi jistých."
+   }
+  },
+  {
+   "id": "scarlet",
+   "giver": "Scarlet",
+   "chapter": 0,
+   "trophy": false,
+   "missions": [
+    {
+     "name": "Scarlet Sun"
+    }
+   ]
+  },
+  {
+   "id": "shirley",
+   "giver": "Shirley",
+   "chapter": 1,
+   "trophy": false,
+   "missions": [
+    {
+     "name": "Get Shirley's Rum",
+     "missable": true
+    },
+    {
+     "name": "Steal the Scooter",
+     "missable": true
+    }
+   ],
+   "note": {
+    "en": "Chapter 1 only: both missions are gone once Tourist Trap starts.",
+    "cs": "Jen v kapitole 1: obě mise zmizí, jakmile začne Tourist Trap."
+   }
+  },
+  {
+   "id": "kenton",
+   "giver": "Kenton",
+   "chapter": 1,
+   "trophy": false,
+   "own": true,
+   "missions": [
+    {
+     "name": "Search the Dive Sites"
+    },
+    {
+     "name": "Check in with Kenton"
+    },
+    {
+     "name": "Maritime Dispute"
+    }
+   ],
+   "note": {
+    "en": "Treasure diving opens after Island Dreams. Guides list Maritime Dispute in different chapters.",
+    "cs": "Hledání pokladů pod vodou se otevře po Island Dreams. Mise Maritime Dispute je v návodech uváděná v různých kapitolách."
+   }
+  },
+  {
+   "id": "cal",
+   "giver": "Cal",
+   "chapter": 1,
+   "trophy": false,
+   "missions": [
+    {
+     "name": "Catch a Bigger Fish"
+    }
+   ]
+  },
+  {
+   "id": "kirk",
+   "giver": "Kirk",
+   "alias": "Skunk Ape",
+   "chapter": 1,
+   "trophy": true,
+   "missions": [
+    {
+     "name": "Search for the Skunk Ape",
+     "night": true
+    },
+    {
+     "name": "Search for Tree Effigies"
+    },
+    {
+     "name": "Help Kirk Find Mr. Mangrove",
+     "night": true
+    }
+   ]
+  },
+  {
+   "id": "kyle",
+   "giver": "Kyle",
+   "chapter": 2,
+   "trophy": true,
+   "missions": [
+    {
+     "name": "Check Out McKittrick Farm"
+    },
+    {
+     "name": "Collect Chemicals for Kyle"
+    },
+    {
+     "name": "Buddy?"
+    }
+   ]
+  },
+  {
+   "id": "alvan-west",
+   "giver": "Alvan West",
+   "alias": "Missing Persons",
+   "chapter": 2,
+   "trophy": true,
+   "missions": [
+    {
+     "name": "Gellhorn's Missing Tourists"
+    },
+    {
+     "name": "Missing Person"
+    }
+   ]
+  },
+  {
+   "id": "moses",
+   "giver": "Moses",
+   "chapter": 2,
+   "trophy": false,
+   "missions": [
+    {
+     "name": "Steal Vehicles for Moses"
+    },
+    {
+     "name": "Collect Moses' Gift"
+    }
+   ]
+  },
+  {
+   "id": "bret-vogel",
+   "giver": "Bret Vogel",
+   "chapter": 2,
+   "trophy": false,
+   "own": true,
+   "who": "jason",
+   "missions": [
+    {
+     "name": "Veteran Hunted"
+    },
+    {
+     "name": "Bret's Hunting Target Decks"
+    }
+   ],
+   "note": {
+    "en": "Jason only. The second part means finding all 15 target decks.",
+    "cs": "Jen za Jasona. Druhá část znamená najít všech 15 balíčků s cíli."
+   }
+  },
+  {
+   "id": "billy",
+   "giver": "Billy",
+   "alias": "Thrillbillies",
+   "chapter": 2,
+   "trophy": false,
+   "own": true,
+   "missions": [
+    {
+     "name": "Thrillbillies"
+    },
+    {
+     "name": "Twist Wrist, Smash, Grab"
+    },
+    {
+     "name": "Mall Rats"
+    },
+    {
+     "name": "The Impaler"
+    },
+    {
+     "name": "Hometown Heroes"
+    }
+   ]
+  },
+  {
+   "id": "wyman",
+   "giver": "Wyman",
+   "chapter": 2,
+   "trophy": false,
+   "ue": true,
+   "missions": [
+    {
+     "name": "Find Cars for Wyman"
+    }
+   ],
+   "note": {
+    "en": "Ultimate Edition only. Opens after Thrillbillies.",
+    "cs": "Jen v Ultimate Edition. Otevře se po misi Thrillbillies."
+   }
+  },
+  {
+   "id": "yago",
+   "giver": "Yago",
+   "chapter": 3,
+   "trophy": true,
+   "missions": [
+    {
+     "name": "Join a Street Race"
+    },
+    {
+     "name": "Bumper to Bumper",
+     "who": "jason"
+    },
+    {
+     "name": "Race Against Yago",
+     "missable": true
+    },
+    {
+     "name": "Brother to Brother",
+     "who": "jason"
+    }
+   ],
+   "note": {
+    "en": "Race Against Yago is timed. It is the only missable mission in a trophy strand.",
+    "cs": "Race Against Yago je časově omezená. Je to jediná zmeškatelná mise v lince, která se počítá do trofeje."
+   }
+  },
+  {
+   "id": "andy",
+   "giver": "Andy",
+   "alias": "Cellerica",
+   "chapter": 3,
+   "trophy": false,
+   "own": true,
+   "who": "lucia",
+   "missions": [
+    {
+     "name": "Climbing the Cellerichain"
+    },
+    {
+     "name": "Pay the Cellerica Fee"
+    },
+    {
+     "name": "Peach!"
+    },
+    {
+     "name": "Read the Label"
+    },
+    {
+     "name": "Puff Puff Pass"
+    }
+   ],
+   "note": {
+    "en": "Lucia only. The first mission has three parts.",
+    "cs": "Jen za Lucii. První mise má tři části."
+   }
+  },
+  {
+   "id": "yasmani",
+   "giver": "Yasmani",
+   "chapter": 3,
+   "trophy": false,
+   "missions": [
+    {
+     "name": "Yasmani's Jewelry Jobs"
+    },
+    {
+     "name": "Yasmani's ATM Jobs"
+    },
+    {
+     "name": "Yasmani's Payday Loan Jobs"
+    },
+    {
+     "name": "Steal the Gold Blammer"
+    },
+    {
+     "name": "Yasmani's Bank Jobs"
+    },
+    {
+     "name": "That's Where the Money Is..."
+    },
+    {
+     "name": "Tail the Security Van"
+    }
+   ]
+  },
+  {
+   "id": "randy",
+   "giver": "Randy",
+   "chapter": 3,
+   "trophy": false,
+   "own": true,
+   "missions": [
+    {
+     "name": "Randy's Wish List"
+    },
+    {
+     "name": "Steal the Coquette D10"
+    },
+    {
+     "name": "Dale Mamba"
+    },
+    {
+     "name": "Mansion Thrax"
+    },
+    {
+     "name": "Delivery Day"
+    },
+    {
+     "name": "Collect the Tempesta"
+    }
+   ]
+  },
+  {
+   "id": "tyrone",
+   "giver": "Tyrone",
+   "chapter": 3,
+   "trophy": false,
+   "own": true,
+   "who": "jason",
+   "missions": [
+    {
+     "name": "Take Out Kitty Litter"
+    },
+    {
+     "name": "Spin On This"
+    }
+   ]
+  },
+  {
+   "id": "dunk",
+   "giver": "Dunk",
+   "chapter": 3,
+   "trophy": false,
+   "missions": [
+    {
+     "name": "Dunk's Robbery Tips"
+    }
+   ]
+  },
+  {
+   "id": "papa-audacity",
+   "giver": "Papa Audacity",
+   "alias": "The Unknown Stuntman",
+   "chapter": 3,
+   "trophy": true,
+   "missions": [
+    {
+     "name": "The Unknown Stuntman"
+    },
+    {
+     "name": "Trial by Tire"
+    },
+    {
+     "name": "Quit Your Job, Sell Your House"
+    },
+    {
+     "name": "AudaCity Stunts"
+    },
+    {
+     "name": "Catching a Whale"
+    },
+    {
+     "name": "The Audacity"
+    }
+   ]
+  },
+  {
+   "id": "eddie-acosta",
+   "giver": "Eddie Acosta",
+   "chapter": 4,
+   "trophy": false,
+   "missions": [
+    {
+     "name": "Attend Eddie Acosta's Party"
+    }
+   ]
+  },
+  {
+   "id": "pilot-pete",
+   "giver": "Pilot Pete",
+   "chapter": 4,
+   "trophy": true,
+   "who": "jason",
+   "missions": [
+    {
+     "name": "The Last Mile: Passing the Torch"
+    },
+    {
+     "name": "The Last Mile: Backseat Pilot"
+    },
+    {
+     "name": "Pete's Deliveries: Southpoint Airfield"
+    },
+    {
+     "name": "Pete's Deliveries: Avery Allen & Co."
+    },
+    {
+     "name": "Deliver Packages"
+    }
+   ],
+   "note": {
+    "en": "Jason only. One guide uses different names for the last three missions.",
+    "cs": "Jen za Jasona. Jeden z návodů uvádí poslední tři mise pod jinými názvy."
+   }
+  },
+  {
+   "id": "shayna",
+   "giver": "Shayna",
+   "chapter": 4,
+   "trophy": false,
+   "who": "lucia",
+   "missions": [
+    {
+     "name": "This Is a Free Call From...",
+     "missable": true
+    }
+   ],
+   "note": {
+    "en": "Lucia only and timed: if you wait too long in Chapter 4, it is gone.",
+    "cs": "Jen za Lucii a časově omezená: když v kapitole 4 otálíš, zmizí."
+   }
+  }
+ ]
+}
