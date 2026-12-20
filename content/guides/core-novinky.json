@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "articles": [
   {
    "id": "gta-6-is-out-the-key-release-facts",
@@ -367,6 +367,20 @@
         "en": "Alinea Analytics via Vice",
         "cs": "Alinea Analytics podle Vice"
        }
+      ],
+      [
+       {
+        "en": "Sold in 2026 (new releases, through December 16)",
+        "cs": "Prodáno v roce 2026 (novinky, do 16. prosince)"
+       },
+       {
+        "en": "About 61.8 million units – the best-selling new game of the year (estimate)",
+        "cs": "Zhruba 61,8 milionu kusů – nejprodávanější novinka roku (odhad)"
+       },
+       {
+        "en": "Alinea Analytics year in review via TwistedVoxel",
+        "cs": "Ročenka Alinea Analytics podle TwistedVoxel"
+       }
       ]
      ]
     },
@@ -380,8 +394,8 @@
     {
      "type": "p",
      "text": {
-      "en": "Alinea Analytics' December 15 update puts GTA 6 at roughly 61.4 million copies and $5.4 billion in gross revenue by December 14 – about 46.8 million on PS5 and 14.6 million on Xbox. For comparison, GTA V needed 869 days to reach 60 million. Take-Two hasn't published new official figures since November 20, so these are still estimates.",
-      "cs": "Podle aktualizace Alinea Analytics z 15. prosince se do 14. prosince prodalo zhruba 61,4 milionu kopií GTA VI s hrubými tržbami kolem 5,4 miliardy dolarů – přibližně 46,8 milionu na PS5 a 14,6 milionu na Xboxu. Pro srovnání: GTA V potřebovalo na 60 milionů 869 dní. Take-Two od 20. listopadu nová oficiální čísla nezveřejnilo, takže jde stále o odhady."
+      "en": "Alinea Analytics' December 15 update puts GTA 6 at roughly 61.4 million copies and $5.4 billion in gross revenue by December 14 – about 46.8 million on PS5 and 14.6 million on Xbox. For comparison, GTA V needed 869 days to reach 60 million. Take-Two hasn't published new official figures since November 20, so these are still estimates. Alinea's 2026 year in review, which covers new releases through December 16, puts GTA 6 at about 61.8 million copies – the best-selling new game of the year.",
+      "cs": "Podle aktualizace Alinea Analytics z 15. prosince se do 14. prosince prodalo zhruba 61,4 milionu kopií GTA VI s hrubými tržbami kolem 5,4 miliardy dolarů – přibližně 46,8 milionu na PS5 a 14,6 milionu na Xboxu. Pro srovnání: GTA V potřebovalo na 60 milionů 869 dní. Take-Two od 20. listopadu nová oficiální čísla nezveřejnilo, takže jde stále o odhady. Ročenka Alinea Analytics za rok 2026, která zahrnuje nové hry do 16. prosince, uvádí u GTA 6 zhruba 61,8 milionu kopií – nejprodávanější novinku roku."
      }
     },
     {
@@ -431,9 +445,17 @@
     {
      "title": "RockstarINTEL – GTA VI breaks all-time sales records and surges console sales",
      "url": "https://rockstarintel.com/gta-vi-breaks-all-time-sales-records-and-surges-console-sales/"
+    },
+    {
+     "title": "TwistedVoxel – GTA VI sales estimated at 61.8 million, the best-selling new game of 2026",
+     "url": "https://twistedvoxel.com/gta-vi-sales-2026-alinea-analytics/"
+    },
+    {
+     "title": "Wolf's Gaming Blog – GTA 6 sales hit 61.8 million, generating $5.4 billion (analyst estimates)",
+     "url": "https://wolfsgamingblog.com/2026/12/18/gta-6-sales-61-million-5-billion-revenue/"
     }
    ],
-   "updated": "2026-12-19",
+   "updated": "2026-12-20",
    "legacyId": "prodeje-a-rekordy"
   },
   {

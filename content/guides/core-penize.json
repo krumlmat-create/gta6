@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "articles": [
   {
    "id": "how-money-works-in-gta-6-cash-stash",
@@ -1971,8 +1971,8 @@
     "cs": "Glitch se žebříkem v GTA 6: jak zdvojnásobit stash bag po patchi 1.003.001"
    },
    "summary": {
-    "en": "A solo duplication trick that surfaced on December 17: drop a full loot bag by a ladder, pick it up and start climbing before the animation ends, and the bag's value doubles. The steps, what the bag needs, where to sell it and the risks.",
-    "cs": "Sólo trik na zdvojení lupu, který se objevil 17. prosince: polož plnou tašku s kořistí u žebříku, zvedni ji a začni lézt dřív, než skončí animace – hodnota tašky se zdvojnásobí. Postup, co musí být v tašce, kde ji prodat a jaká jsou rizika."
+    "en": "A solo duplication trick that surfaced on December 17: drop a full loot bag by a ladder, pick it up and start climbing before the animation ends, and the bag's value doubles. The steps, what the bag needs, a two-character Hand Over Bag variant, where to sell it and the risks.",
+    "cs": "Sólo trik na zdvojení lupu, který se objevil 17. prosince: polož plnou tašku s kořistí u žebříku, zvedni ji a začni lézt dřív, než skončí animace – hodnota tašky se zdvojnásobí. Postup, co musí být v tašce, varianta Hand Over Bag pro dvě postavy, kde tašku prodat a jaká jsou rizika."
    },
    "tags": [
     "money",
@@ -1981,7 +1981,8 @@
     "ladder",
     "duplication",
     "fence",
-    "1.003.001"
+    "1.003.001",
+    "hand-over-bag"
    ],
    "spoiler": false,
    "status": "confirmed",
@@ -2065,6 +2066,52 @@
     {
      "type": "h",
      "text": {
+      "en": "Two-character variant: Hand Over Bag",
+      "cs": "Varianta pro dvě postavy: Hand Over Bag"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "If Jason and Lucia are together, there's a second method that doesn't need a ladder. Games.gg described it on December 9, the day after patch 1.003.001, and KeenGamer and Stealthy Gaming followed: you hand the bag to your partner, cancel the animation and hand it over again before the first handover finishes. It's fiddlier than the ladder – both handovers have to land within about a second.",
+      "cs": "Když jsou Jason a Lucie spolu, existuje i druhý způsob, ke kterému žebřík nepotřebuješ. Popsal ho web games.gg 9. prosince, den po patchi 1.003.001, a po něm KeenGamer a Stealthy Gaming: předáš tašku parťákovi, animaci přerušíš a tašku předáš znovu dřív, než první předání skončí. Je to piplavější než žebřík – obě předání musíš stihnout zhruba během vteřiny."
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Stand the character carrying the bag next to a car or a low wall, with the partner within arm's reach and nobody else around.",
+       "cs": "Stoupni si s taškou k autu nebo nízké zídce; parťák ať je na dosah ruky a v okolí nikdo další."
+      },
+      {
+       "en": "Hold Right on the D-pad to open the partner menu and choose Hand Over Bag (Circle / B).",
+       "cs": "Podržením šipky doprava na D-padu otevři nabídku pro parťáka a vyber Hand Over Bag (Circle / B)."
+      },
+      {
+       "en": "The moment the bag starts to slide off the shoulder, take cover with R1 / RB facing the car or wall. Some guides crouch instead of taking cover.",
+       "cs": "Ve chvíli, kdy taška začne sjíždět z ramene, se schovej do krytu (R1 / RB) čelem k autu nebo zídce. Některé návody místo krytu postavu přikrčí."
+      },
+      {
+       "en": "Straight away, open the partner menu again and choose Hand Over Bag a second time.",
+       "cs": "Hned znovu otevři nabídku pro parťáka a vyber Hand Over Bag podruhé."
+      },
+      {
+       "en": "Switch to the other character and check the bag. In games.gg's example, a $19,380 bag became $38,760 after one attempt.",
+       "cs": "Přepni na druhou postavu a zkontroluj tašku. V příkladu webu games.gg vzrostla taška z $19 380 na $38 760 po jediném pokusu."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Check the value after every attempt. Stealthy Gaming, citing GamesRadar+, warns that repeating it on one bag can stop the doubling or even lower the value – once the bag stops growing, sell it at a fence.",
+      "cs": "Hodnotu kontroluj po každém pokusu. Stealthy Gaming s odkazem na GamesRadar+ varuje, že opakováním na jedné tašce se může zdvojování zastavit nebo hodnota dokonce klesnout – jakmile taška přestane růst, prodej ji u překupníka."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
       "en": "Where to sell it",
       "cs": "Kde tašku prodat"
      }
@@ -2086,8 +2133,8 @@
     {
      "type": "p",
      "text": {
-      "en": "This guide reflects reports for version 1.003.001 on PS5 and Xbox Series X|S as of December 19, 2026. If Rockstar releases a new update, read its notes before you try.",
-      "cs": "Návod vychází ze zpráv k verzi 1.003.001 na PS5 a Xbox Series X|S ke 19. prosinci 2026. Pokud Rockstar vydá novou aktualizaci, před pokusem si přečti její poznámky."
+      "en": "This guide reflects reports for version 1.003.001 on PS5 and Xbox Series X|S as of December 20, 2026. If Rockstar releases a new update, read its notes before you try.",
+      "cs": "Návod vychází ze zpráv k verzi 1.003.001 na PS5 a Xbox Series X|S ke 20. prosinci 2026. Pokud Rockstar vydá novou aktualizaci, před pokusem si přečti její poznámky."
      }
     }
    ],
@@ -2122,9 +2169,21 @@
     {
      "title": "Insider Gaming – GTA 6 money glitch quietly patched by Rockstar Games, it seems",
      "url": "https://insider-gaming.com/gta-6-glitch-quietly-patched-rockstar-games-seems/"
+    },
+    {
+     "title": "games.gg – GTA 6 new money glitch after patch 1.003.001 (Hand Over Bag)",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-new-money-glitch-after-patch-1-003-001/"
+    },
+    {
+     "title": "KeenGamer – How to do the new GTA 6 money duplication glitch after the patch (crouch method)",
+     "url": "https://www.keengamer.com/articles/guides/how-to-do-the-new-gta-6-money-duplication-glitch-after-patch-crouch-method/"
+    },
+    {
+     "title": "Stealthy Gaming – GTA 6 money glitch after the patch: new methods",
+     "url": "https://stealthygaming.com/gta-6-money-glitch/"
     }
    ],
-   "updated": "2026-12-19"
+   "updated": "2026-12-20"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "articles": [
   {
    "id": "vid-gta-6-money-methods-ranked",
@@ -2960,8 +2960,8 @@
     {
      "type": "warn",
      "text": {
-      "en": "These four secrets are reported by one video only and are not confirmed by a written guide in my search. The Vice City portal entry involves Tommy Vercetti, so treat it as a light story-adjacent spoiler.",
-      "cs": "Tato čtyři tajemství hlásí jen jedno video a v mém hledání je nepotvrzuje žádný písemný průvodce. Položka o portálu do Vice City zahrnuje Tommyho Vercettiho, ber ji proto jako lehký spoiler."
+      "en": "The clown elevator, the Saw-style trap and the ritual are still reported by this one video only. The Vice City portal is now confirmed by several written walkthroughs – our separate Vice City portal guide has all 12 substations in order, the finale at Turtle Head and both rewards.",
+      "cs": "Výtah s klaunem, past ve stylu Saw a rituál zatím hlásí jen toto jedno video. Portál do Vice City už potvrzuje několik písemných návodů – všech 12 rozvoden po řadě, finále v Turtle Head a obě odměny najdeš v našem samostatném návodu k portálu do Vice City."
      }
     },
     {
@@ -3061,6 +3061,7 @@
     }
    ],
    "related": [
+    "gta-6-vice-city-portal-easter-egg-tommy-vercetti-shirt",
     "vid-125-easter-eggs-secrets-checklist"
    ],
    "sources": [
@@ -3071,9 +3072,13 @@
     {
      "title": "YouTube – 125 Of The Craziest Easter Eggs & Secrets In GTA 6! (FlubbyDubzz)",
      "url": "https://www.youtube.com/watch?v=5C40UgP0O_s"
+    },
+    {
+     "title": "VGC – GTA 6: full Vice City retro easter egg walkthrough, all rewards",
+     "url": "https://www.videogameschronicle.com/guide/gta-6-vice-city-retro-easter-egg-walkthrough-rewards/"
     }
    ],
-   "updated": "2026-11-28"
+   "updated": "2026-12-20"
   },
   {
    "id": "vid-boomstick-pro-tips-hidden-mechanics",
