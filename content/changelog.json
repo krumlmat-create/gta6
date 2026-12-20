@@ -1,6 +1,16 @@
 [
   {
     "date": "2026-12-20",
+    "en": "Map +143 places in three new layers: all 57 gas stations, 72 convenience stores and 14 liquor stores, each with its brand, area and nearby landmarks, stick-up takes where known, and their own pages in all three languages. The map now has 1,485 places in 40 layers, and the question hub gained “Where do I refuel, repair or respray my car?” plus direct links to the right map layers.",
+    "cs": "Mapa +143 míst ve třech nových vrstvách: všech 57 benzínek, 72 večerek a 14 obchodů s alkoholem, u každého značka, oblast a orientační body v okolí, u obchodů známý lup z přepadení, a každá vrstva má vlastní stránku ve všech třech jazycích. Mapa má teď 1 485 míst ve 40 vrstvách a rozcestník otázek dostal „Kde natankovat, opravit nebo přelakovat auto?“ a přímé odkazy na správné vrstvy mapy."
+  },
+  {
+    "date": "2026-12-20",
+    "en": "3D map table: guides about places (gas stations, banks, collectibles, stunt jumps and 20 more) and the map page now show a tilted map of Leonida with a column for every area – the taller, the more places. Drag or use the arrow keys to turn it, switch layers, or flatten it to 2D; every column links to that area on the layer page. Pages also change with a smooth depth transition, the title of the card you clicked flies into the new page, and cards fold up into place as you scroll (where the browser supports it).",
+    "cs": "3D mapový stůl: návody o místech (benzínky, banky, sběratelské předměty, kaskadérské skoky a dalších 20) a stránka mapy teď ukazují nakloněnou mapu Leonidy se sloupcem pro každou oblast – čím vyšší, tím víc míst. Tažením nebo šipkami ji otočíš, přepneš vrstvy nebo ji sklopíš do 2D; každý sloupec vede na danou oblast na stránce vrstvy. Stránky se navíc přepínají plynulým přechodem do hloubky, nadpis karty, na kterou klikneš, přeletí do nové stránky, a karty se při scrollu vyklopí na místo (kde to prohlížeč umí)."
+  },
+  {
+    "date": "2026-12-20",
     "en": "New guide: the fastest car in GTA 6 isn't a supercar. With Stockyard Speedshop's Hot Rod Build - Elite, the Fathom FR36 coupe jumps from about 5.3 to 9.9 Speed – where it spawns at Gellhorn Raceway, how to register it and the handling catch. The fastest cars guide and the vehicle database now include it, and the base Thrax now has its Acceleration and Handling ratings.",
     "cs": "Nový návod: nejrychlejší auto v GTA 6 není superauto. Se sadou Hot Rod Build - Elite ze Stockyard Speedshop vyskočí kupé Fathom FR36 ze Speed kolem 5.3 na 9.9 – kde se objevuje na Gellhorn Raceway, jak ho zaregistrovat a jaký háček má ovladatelnost. Doplnili jsme ho do návodu o nejrychlejších autech i do databáze vozidel a základní Thrax má nově i hodnoty Acceleration a Handling."
   },

@@ -1177,6 +1177,7 @@ html.imap-lock,html.imap-lock body{overflow:hidden}
 .mt3__pin.is-county .mt3__bar i{opacity:.5;background:repeating-linear-gradient(to top,var(--c) 0 6px,transparent 6px 9px)}
 .mt3:not(.is-in) .mt3__bar i,.mt3.is-flat .mt3__bar i{height:0}
 .mt3__pin:is(:hover,:focus-visible) .mt3__bar i{filter:brightness(1.35)}
+.mt3__pin.is-dim::before,.mt3__pin.is-dim .mt3__bar i{opacity:.16;box-shadow:none}.mt3__pin.is-dim .mt3__lbl{display:none}
 .mt3__lbl{position:absolute;left:0;top:0;transform:translateZ(calc(var(--h) + 4px)) rotateZ(calc(var(--rz) * -1)) rotateX(calc(var(--rx) * -1)) translate(-50%,-100%);white-space:nowrap;font:800 12px/1 var(--ui);background:rgba(20,11,46,.86);border:1px solid color-mix(in srgb,var(--c) 60%,transparent);padding:4px 8px;border-radius:999px;opacity:0;transition:opacity .2s;pointer-events:none}
 .mt3__lbl b{font-family:var(--mono);color:var(--c)}
 .mt3.is-in .mt3__pin.is-top .mt3__lbl,.mt3__pin:is(:hover,:focus-visible) .mt3__lbl{opacity:1}

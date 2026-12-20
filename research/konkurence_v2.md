@@ -136,3 +136,17 @@ Mapgenie GTA 6 podle hledání zatím nemá (výsledky vedou na jiné mapy).
 - **GTA Boss – mapa** (https://www.gtaboss.gg/gta-6/map): uvádí 5 573 míst v 10 skupinách a filtr okresů. Součty ve filtrech nesouhlasí s přehledem (Exploration 1 489 vs 1 287, Pickups 2 127 vs 1 177), kategorie bez vysvětlení, bez FAQ a data.
 - **Odpověď dnes:** (1) rozcestník „Co chceš udělat?“ – 16 nejčastějších otázek, ke každé návody a nástroje, s 3D rozložením, vlastní kotvou `#q-…`, ve vyhledávání a ve třech jazycích (GTA Boss má 11 otázek bez nástrojů, Push Square jen seznam odkazů). (2) Mapa +120 míst ve 4 nových vrstvách služeb (oblečení a obuv, holiči, Pay 'n' Spray, myčky), každá s vlastní SEO stránkou ve 3 jazycích.
 - **Kde jsme pozadu dál:** počet bodů na mapě (1 342 proti ~2 900 u allthings.how a 5 573 u GTA Boss), chybí bankomaty, benzínky (máme jen počty po okresech), restaurace a zaparkovaná auta.
+
+## Aktualizace 20. 12. 2026: Mobalytics, LibertyCity (mapa), mapmaster.io, meowdb a GamerGuides (mapa)
+IGN ani GameRant hledání na stránky s návody ke GTA 6 nevrátilo (vrací VGC, Push Square, GTABase…), proto jsme dnes vzali weby, které na dotazy o službách na mapě (benzínky, večerky, bankomaty) skutečně vycházejí.
+- **Mobalytics** (https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-gas-station-map, 24. 11. 2026)
+  - **Lépe než my (do dneška):** úplný seznam 57 benzínek po regionech s orientačním bodem u každé.
+  - **Hůř než my:** jen statický text bez mapy, bez souřadnic a bez filtrů, jeden řádek zdvojený, jen angličtina, banner na desktopovou aplikaci.
+- **LibertyCity – mapa** (https://libertycity.net/map/gta6/)
+  - **Lépe než my:** podle meta popisu 6 260 míst, vlastní značky a sdílené odkazy, kategorie s počty (Gas Stations 59), přidávání míst komunitou.
+  - **Hůř než my:** stránka kategorie benzínek se bez JS nenačte (žádná data v HTML), duplicitní body, reklamy Playwire a placené LC Pro, v textu stránky reklama na vlastní instalátor modů.
+- **mapmaster.io** (https://mapmaster.io/games/grand-theft-auto-6/guides/Convenience%20Store): 72 večerek s okresem u každé a odkazem na bod na mapě, „Found“ jen po přihlášení, „Load more“ místo celého seznamu.
+- **meowdb – Stick Ups** (https://meowdb.com/gta6/stick-ups): 45 obchodů k přepadení s filtrem druh/oblast a odškrtáváním „Robbed“; u většiny chybí oblast i lup, data k 27. 11. 2026.
+- **GamerGuides – mapa** (https://www.gamerguides.com/grand-theft-auto-vi/maps/state-of-leonida/convenience-store): 73 večerek a 83 položek „Stick Ups“ s filtrem oblastí a trackerem, ale zdarma jen 50 vlastních značek, reklamy, jen angličtina; počty si sama protiřečí (73 v nadpisu, 56 jmen v seznamu).
+- **Odpověď dnes:** (1) Tři nové vrstvy mapy – 57 benzínek, 72 večerek a 14 obchodů s alkoholem; u benzínek a večerek sedí počty po okresech s naším dřívějším návodem (Mariana 7/10, Vice-Dale 26/37, Leonard 6/5, Kelly 12/14, Lummox 6/6), takže je potvrzují dva nezávislé zdroje; každá vrstva má vlastní HTML stránku ve 3 jazycích (konkurenti mají data jen v JS nebo jen anglicky). (2) „3D mapový stůl“ na 24 návodech o místech a na stránce mapy – nikdo ze sledovaných nemá přehled hustoty míst po oblastech, natož ve 3D. (3) Plynulé přechody mezi stránkami (View Transitions) – žádný konkurent je nemá.
+- **Kde jsme pozadu dál:** počet bodů (teď 1 485 proti ~2 900 u allthings.how a 5 500–6 500 u GTA Boss a LibertyCity); chybí bankomaty (226–227, nikdo nezveřejnil seznam s oblastmi), pouliční jídlo (PowerPyx 118, u Vice-Dale bez oblastí) a restaurace.
