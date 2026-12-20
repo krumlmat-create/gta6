@@ -422,6 +422,7 @@
     if (!(item && goItem(item))) { renderList(); if (area) selectArea(area, true); }
     if (rInit) { const ri = rInit; rInit = null; rScope = ri.sc; if (ri.c) map.setView(ll(ri.c[0], ri.c[1]), Math.max(map.getZoom(), 3), { animate: false }); setRoute(true); }
     root.classList.add('is-ready');
+    if (new URLSearchParams(location.hash.slice(1)).get('v') === '3d' && can3d()) toggle3d();
     if (cfg.places) fetch(cfg.places).then((r) => r.json()).then((pl) => { PLACES = pl.items; NAMED = prepPlaces(PLACES); D.placesCount = PLACES.length; const b = $('[data-names] small', elLayers); if (b) b.textContent = PLACES.length; drawNames(); if (q) renderList(); }).catch(() => {});
   }).catch(() => { elList.innerHTML = `<p>${esc(T.error)}</p>`; });
 })();

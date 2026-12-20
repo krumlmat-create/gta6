@@ -1151,6 +1151,77 @@ html.imap-lock,html.imap-lock body{overflow:hidden}
  }
 }
 
+/* ===== Mapový stůl na stránkách návodů (CSS 3D, vlastní schematická Leonida, bez WebGL) ===== */
+.mt3{margin:36px 0 8px;padding:20px;border-radius:var(--r-lg);background:linear-gradient(160deg,var(--bg-2),var(--bg) 70%);border:1px solid var(--line)}
+.mt3__head{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;margin-bottom:14px}
+.mt3 h2{font-family:var(--display);font-stretch:70%;font-weight:900;font-size:30px;line-height:1;margin:0;text-transform:uppercase}
+.mt3__tabs{display:flex;flex-wrap:wrap;gap:6px}.mt3__tabs small{opacity:.7;font-family:var(--mono);font-size:12px}
+.mt3__tabs [aria-pressed=true]{background:var(--flamingo);border-color:var(--flamingo);color:#fff}
+.mt3__grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:20px;align-items:center}
+[data-mt3-set][hidden]{display:none!important}
+.mt3__stage{position:relative;height:460px;perspective:1300px;perspective-origin:50% 20%;overflow:hidden;border-radius:var(--r);background:radial-gradient(90% 70% at 50% 35%,color-mix(in srgb,var(--violet) 22%,transparent),transparent 70%);cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.mt3__stage:focus-visible{outline:2px solid var(--gulf);outline-offset:2px}
+.mt3__stage.is-drag{cursor:grabbing}
+.mt3__plane{--rx:var(--ux,54deg);--rz:var(--uz,-16deg);position:absolute;left:50%;top:54%;width:270px;height:405px;margin:-202px 0 0 -135px;transform-style:preserve-3d;transform:rotateX(var(--rx)) rotateZ(var(--rz));transition:transform .9s cubic-bezier(.2,.75,.2,1)}
+.mt3:not(.is-in) .mt3__plane,.mt3.is-flat .mt3__plane{--rx:0deg;--rz:0deg}
+.mt3__stage.is-drag .mt3__plane{transition:none}
+.mt3__plane .lb{position:absolute;inset:0;border-radius:14px;box-shadow:0 40px 70px -30px rgba(0,0,0,.7);pointer-events:none;cursor:inherit;touch-action:pan-y}
+.mt3__set{position:absolute;inset:0;transform-style:preserve-3d}
+.mt3__pin{--c:var(--flamingo);position:absolute;left:var(--x);top:var(--y);width:0;height:0;transform-style:preserve-3d;text-decoration:none;color:#fff}
+.mt3__pin--lummox{--c:#5FD38A}.mt3__pin--kelly{--c:#F2B24A}.mt3__pin--leonard{--c:#2EE6D6}.mt3__pin--vicedale{--c:#FF3E9A}.mt3__pin--mariana{--c:#A374FF}
+.mt3__pin::before{content:"";position:absolute;left:-7px;top:-7px;width:14px;height:14px;border-radius:50%;background:var(--c);opacity:.55;box-shadow:0 0 14px var(--c)}
+.mt3__pin:focus-visible{outline:none}.mt3__pin:focus-visible::before{outline:2px solid #fff;outline-offset:3px;opacity:1}
+.mt3__bar{position:absolute;left:0;top:0;transform-style:preserve-3d}
+.mt3__bar i{position:absolute;left:-5px;bottom:0;width:10px;height:var(--h);transform-origin:50% 100%;background:linear-gradient(to top,var(--c),color-mix(in srgb,var(--c) 45%,#fff));border-radius:3px 3px 0 0;transform:rotateX(-90deg);transition:height .5s cubic-bezier(.2,.75,.2,1),filter .15s}
+.mt3__bar i+i{transform:rotateX(-90deg) rotateY(90deg)}
+.mt3__pin.is-county .mt3__bar i{opacity:.5;background:repeating-linear-gradient(to top,var(--c) 0 6px,transparent 6px 9px)}
+.mt3:not(.is-in) .mt3__bar i,.mt3.is-flat .mt3__bar i{height:0}
+.mt3__pin:is(:hover,:focus-visible) .mt3__bar i{filter:brightness(1.35)}
+.mt3__lbl{position:absolute;left:0;top:0;transform:translateZ(calc(var(--h) + 4px)) rotateZ(calc(var(--rz) * -1)) rotateX(calc(var(--rx) * -1)) translate(-50%,-100%);white-space:nowrap;font:800 12px/1 var(--ui);background:rgba(20,11,46,.86);border:1px solid color-mix(in srgb,var(--c) 60%,transparent);padding:4px 8px;border-radius:999px;opacity:0;transition:opacity .2s;pointer-events:none}
+.mt3__lbl b{font-family:var(--mono);color:var(--c)}
+.mt3.is-in .mt3__pin.is-top .mt3__lbl,.mt3__pin:is(:hover,:focus-visible) .mt3__lbl{opacity:1}
+.mt3.is-flat .mt3__lbl{transform:translate(-50%,-50%);opacity:1;padding:3px 6px}.mt3.is-flat .mt3__lbl span{display:none}
+.mt3.is-flat .mt3__pin:is(:hover,:focus-visible) .mt3__lbl span{display:inline}
+.mt3__ctl{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);display:flex;gap:6px;align-items:center}
+.mt3__ctl [aria-pressed=true]{background:var(--gulf);border-color:var(--gulf);color:#140B2E}
+.mt3__side h3{font-size:15px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-3);margin:14px 0 8px}
+.mt3__sum{margin:0;color:var(--ink-2)}
+.mt3__top{list-style:none;margin:0 0 16px;padding:0;display:grid;gap:6px}
+.mt3__top li{display:flex;justify-content:space-between;gap:10px;padding:7px 12px;border-radius:10px;background:var(--card);border:1px solid var(--line)}
+.mt3__top b{font-family:var(--mono);color:var(--sun)}
+:root[data-theme=light] .mt3__top b{color:#B3126A}
+.mt3__acts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.mt3__hint{font-size:13px;color:var(--ink-3);margin:0}
+@media (max-width:760px){.mt3{padding:14px}.mt3__grid{grid-template-columns:1fr}.mt3__stage{height:400px}.mt3__plane{width:230px;height:345px;margin:-172px 0 0 -115px}}
+@media (prefers-reduced-motion:reduce){.mt3__plane,.mt3__bar i,.mt3__lbl{transition:none}}
+
+/* ===== Přechody mezi stránkami (View Transitions mezi dokumenty, bez knihovny) =====
+   Stará stránka odplave do hloubky, nová vystoupá zespodu; hlavička a spodní lišta zůstanou na místě
+   a nadpis karty, na kterou jsi klikl, se přesune do nadpisu nové stránky (site.js: pageswap). */
+@media (prefers-reduced-motion: no-preference) {
+ @view-transition { navigation: auto; }
+ .top{view-transition-name:vt-top}
+ .tabbar{view-transition-name:vt-tabbar}
+ .h-art,.h-page{view-transition-name:vt-title}
+ ::view-transition-old(root){animation:vtOut .26s cubic-bezier(.4,0,1,1) both}
+ ::view-transition-new(root){animation:vtIn .44s cubic-bezier(.2,.75,.2,1) both}
+ ::view-transition-group(vt-title){animation-duration:.44s;animation-timing-function:cubic-bezier(.2,.75,.2,1)}
+ ::view-transition-old(vt-title),::view-transition-new(vt-title){height:100%;object-fit:contain;object-position:left top}
+ ::view-transition-group(vt-top),::view-transition-group(vt-tabbar){animation-duration:.3s}
+ @keyframes vtOut{to{opacity:0;transform:perspective(1400px) translate3d(0,-10px,-140px) rotateX(5deg)}}
+ @keyframes vtIn{from{opacity:0;transform:perspective(1400px) translate3d(0,38px,0) rotateX(-7deg)}}
+}
+/* karty v mřížkách se při scrollu vyklopí do roviny (jen jednotlivé vlastnosti translate/rotate/scale,
+   takže se nepere s naklápěním .tiltable ani s :hover) */
+@supports (animation-timeline: view()) {
+ @media (prefers-reduced-motion: no-preference) {
+  .glist,.cards,.dbgrid,.tools,.qchips{perspective:1100px}
+  :is(.glist>.g,.cards>.pc,.dbgrid>.dbc,.tools>.tool,.qchips>.qchip):not(.reveal){animation:cardIn linear backwards;animation-timeline:view();animation-range:entry 0% entry 85%}
+  .glist>.g:nth-child(3n+2),.cards>.pc:nth-child(3n+2),.tools>.tool:nth-child(3n+2){animation-range:entry 8% entry 95%}
+  @keyframes cardIn{from{opacity:0;translate:0 36px;rotate:x 18deg;scale:.95}}
+ }
+}
+
 /* ---------- 3D pohled na mapě (map3d.js): překryje 2D mapu, ta zůstává pod ním ---------- */
 .imap__ctl .imap__3d{font:900 14px/1 var(--display);font-stretch:70%;letter-spacing:.02em;background:var(--grad-v,linear-gradient(135deg,#FF3E9A,#8B5CF6));color:#fff;border-color:transparent}
 .imap__ctl .imap__3d.is-loading{opacity:.6;cursor:progress}

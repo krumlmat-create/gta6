@@ -463,6 +463,34 @@
     btns.forEach((b) => b.addEventListener('click', () => { btns.forEach((x) => x.setAttribute('aria-pressed', String(x === b))); paint(b.dataset.podW); }));
   });
 
+  // ---------- mapový stůl (CSS 3D) na stránkách návodů ----------
+  $$('[data-mt3]').forEach((sec) => {
+    const st = $('[data-mt3-stage]', sec), pl = $('.mt3__plane', sec); let rx = 54, rz = -16, drag = null, moved = false;
+    const set = () => { pl.style.setProperty('--ux', rx + 'deg'); pl.style.setProperty('--uz', rz + 'deg'); };
+    const clamp = (v) => Math.max(18, Math.min(66, v));
+    if (RM || !('IntersectionObserver' in window)) sec.classList.add('is-in'); else { const io = new IntersectionObserver((es) => { if (es[0].isIntersecting) { sec.classList.add('is-in'); io.disconnect(); } }, { threshold: 0.3 }); io.observe(sec); }
+    $$('[data-mt3-tab]', sec).forEach((b) => b.addEventListener('click', () => { const i = b.dataset.mt3Tab; $$('[data-mt3-tab]', sec).forEach((x) => x.setAttribute('aria-pressed', String(x === b))); $$('[data-mt3-set]', sec).forEach((x) => { x.hidden = x.dataset.mt3Set !== i; }); }));
+    const fb = $('[data-mt3-flat]', sec); fb.addEventListener('click', () => { const f = sec.classList.toggle('is-flat'); fb.setAttribute('aria-pressed', String(f)); });
+    const unflat = () => { if (sec.classList.contains('is-flat')) { sec.classList.remove('is-flat'); fb.setAttribute('aria-pressed', 'false'); } };
+    $$('[data-mt3-rot]', sec).forEach((b) => b.addEventListener('click', () => { unflat(); rz += 30 * +b.dataset.mt3Rot; set(); }));
+    st.addEventListener('keydown', (e) => { if (e.target !== st) return; const k = { ArrowLeft: [0, -15], ArrowRight: [0, 15], ArrowUp: [-6, 0], ArrowDown: [6, 0] }[e.key]; if (!k) return; e.preventDefault(); unflat(); rx = clamp(rx + k[0]); rz += k[1]; set(); });
+    st.addEventListener('pointerdown', (e) => { if (e.button || e.target.closest('button')) return; drag = { x: e.clientX, y: e.clientY, rx, rz, on: false }; moved = false; });
+    st.addEventListener('pointermove', (e) => { if (!drag) return; const dx = e.clientX - drag.x, dy = e.clientY - drag.y; if (!drag.on) { if (Math.abs(dx) < 6 || (e.pointerType === 'touch' && Math.abs(dy) > Math.abs(dx))) return; drag.on = true; unflat(); st.classList.add('is-drag'); try { st.setPointerCapture(e.pointerId); } catch {} } rz = drag.rz + dx * 0.4; rx = clamp(drag.rx - dy * 0.25); set(); });
+    const end = () => { if (drag && drag.on) { moved = true; st.classList.remove('is-drag'); } drag = null; };
+    st.addEventListener('pointerup', end); st.addEventListener('pointercancel', end);
+    st.addEventListener('click', (e) => { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
+  });
+
+  // ---------- přechod karta → nadpis nové stránky (View Transitions mezi dokumenty) ----------
+  if ('onpageswap' in window) {
+    let last = null; document.addEventListener('click', (e) => { last = e.target.closest && e.target.closest('a[href]'); }, true);
+    addEventListener('pageswap', (e) => {
+      if (!e.viewTransition || !last) return; const url = e.activation && e.activation.entry && e.activation.entry.url;
+      const t = url === last.href && last.querySelector('.g__t,.pc__name,.dbc b,.tool b,.qchip,.sf__t'); if (!t) return;
+      $$('.h-art,.h-page').forEach((h) => { h.style.viewTransitionName = 'none'; }); t.style.viewTransitionName = 'vt-title';
+    });
+  }
+
   // ---------- PWA ----------
   if ('serviceWorker' in navigator && !S.preview && location.protocol === 'https:') addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
   addEventListener('offline', () => toast(S.offline || 'Offline'));
