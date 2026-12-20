@@ -516,3 +516,58 @@ liquor|Ambrosia Liquors|Ambrosia|Kelly|Stick-up take $1,000–3,000|Přepadení:
 liquor|Uncle Jack's Liquor – Port Gellhorn|Port Gellhorn|Kelly|Stick-up take $100–1,000; ATM|Přepadení: lup 100–1 000 $; bankomat
 liquor|Three Sheets Liquor|Key Lento|Mariana|Pirate-themed store by the highway on a narrow strip of island; stick-up take $100–1,000|Obchod v pirátském stylu u silnice na úzkém pruhu ostrova; přepadení: lup 100–1 000 $
 liquor|One Stop Liquor – Key Lento|Key Lento|Mariana|Stick-up take $100–1,000|Přepadení: lup 100–1 000 $
+# pouliční jídlo – jen stánky se známou oblastí (zdroje: allthings.how – tabulka Street Food s oblastmi, 16. 12. 2026; názvy a okresy potvrzuje PowerPyx a mapmaster.io)
+food|Crust Fund – Downtown|Downtown|Vice-Dale|Pizza stand|Stánek s pizzou
+food|Chihuahua Hotdogs – Downtown (1)|Downtown|Vice-Dale|Hot dog stand|Stánek s hot dogy
+food|Chihuahua Hotdogs – Downtown (2)|Downtown|Vice-Dale|Hot dog stand|Stánek s hot dogy
+food|Brodies Snack Bar – Downtown|Downtown|Vice-Dale|Snack bar|Občerstvení
+food|Bembe's Kitchen|Downtown|Vice-Dale|Downtown marina|Přístav v Downtownu
+food|Claws N' All|Downtown|Vice-Dale|Downtown marina|Přístav v Downtownu
+food|Aficiona Dough|Downtown|Vice-Dale|Downtown marina|Přístav v Downtownu
+food|Lizzy's Glizzies|Downtown|Vice-Dale|Downtown marina|Přístav v Downtownu
+food|Blazed Burgers|Downtown|Vice-Dale|Downtown marina|Přístav v Downtownu
+food|Crust Fund – Stockyard|Stockyard|Vice-Dale|Pizza stand|Stánek s pizzou
+food|The Toss Spot – Decor District|Decor District|Vice-Dale|Street food stand|Stánek s jídlem
+food|Volcano Coffee Co. – Salton|Salton|Vice-Dale|Coffee stand|Stánek s kávou
+food|Chihuahua Hotdogs – Salton|Salton|Vice-Dale|Hot dog stand|Stánek s hot dogy
+food|Chihuahua Hotdogs – Balsero|Balsero|Vice-Dale|Hot dog stand|Stánek s hot dogy
+food|Lucky Longhorn|Southside|Vice-Dale|Street food stand|Stánek s jídlem
+food|Chihuahua Hotdogs – Southside|Southside|Vice-Dale|Hot dog stand|Stánek s hot dogy
+food|Big City Coconuts – Waxman Island|Vice-Dale County||Waxman Island|Waxman Island
+food|Chihuahua Hotdogs – Waxman Island|Vice-Dale County||Waxman Island|Waxman Island
+food|Juice Hut – Ocean Beach (1)|Ocean Beach|Vice-Dale|One of three Juice Huts on Ocean Beach|Jeden ze tří stánků Juice Hut na Ocean Beach
+food|Juice Hut – Ocean Beach (2)|Ocean Beach|Vice-Dale|One of three Juice Huts on Ocean Beach|Jeden ze tří stánků Juice Hut na Ocean Beach
+food|Juice Hut – Ocean Beach (3)|Ocean Beach|Vice-Dale|One of three Juice Huts on Ocean Beach|Jeden ze tří stánků Juice Hut na Ocean Beach
+food|Basic Beach – Ocean Beach (1)|Ocean Beach|Vice-Dale|Beach stand|Plážový stánek
+food|Basic Beach – Ocean Beach (2)|Ocean Beach|Vice-Dale|Beach stand|Plážový stánek
+food|La Sombrilla – Ocean Beach|Ocean Beach|Vice-Dale|Beach stand|Plážový stánek
+food|Tamarro – Ocean Beach|Ocean Beach|Vice-Dale|Beach stand|Plážový stánek
+food|Tamarro – Washington Beach|Washington Beach|Vice-Dale|Beach stand|Plážový stánek
+food|Basic Beach – Washington Beach|Washington Beach|Vice-Dale|Beach stand|Plážový stánek
+food|La Sombrilla – Washington Beach|Washington Beach|Vice-Dale|Beach stand|Plážový stánek
+food|Juice Hut – Washington Beach|Washington Beach|Vice-Dale|Beach stand|Plážový stánek
+food|The Best Burgers|West Vice-Dale County|Vice-Dale|Burger stand|Stánek s burgery
+food|Watering Hole Coffee|West Vice-Dale County|Vice-Dale|Coffee stand|Stánek s kávou
+food|Chumbox Seafood|Hamlet|Vice-Dale|Seafood stand|Stánek s mořskými plody
+food|Tropical Juice Stand|Hamlet|Vice-Dale|Juice stand|Stánek s džusy
+food|Ladonna's Soul Food|Hamlet|Vice-Dale|Soul food stand|Stánek se soul food
+food|Big City Coconuts – Waning Sands|Waning Sands|Leonard|Coconut stand|Stánek s kokosy
+food|Brodies Snack Bar – Waning Sands|Waning Sands|Leonard|Snack bar|Občerstvení
+food|La Parrilla Cubana|Lake Leonida|Leonard|Cuban grill|Kubánský gril
+food|Cody's Famous Fresh Road Grill – Ambrosia|Ambrosia|Kelly|Road grill|Gril u silnice
+food|Skully's Pizza|Kelly County||At the Thrillbilly Mud Club|U Thrillbilly Mud Club
+food|Buck's Burgers|Kelly County||At the Thrillbilly Mud Club|U Thrillbilly Mud Club
+food|Thrillbilly Mud Club BBQ Tent|Kelly County||At the Thrillbilly Mud Club|U Thrillbilly Mud Club
+food|Dicken Buns|Port Gellhorn|Kelly|Street food stand|Stánek s jídlem
+food|Po' Co Po'Boys|Port Gellhorn|Kelly|Po'boy sandwiches|Sendviče po'boy
+food|Grill Seekers Bar & Grill|Port Gellhorn|Kelly|Bar and grill|Bar a gril
+food|Cody's Famous Fresh Road Grill – Gellhorn|Port Gellhorn|Kelly|Road grill|Gril u silnice
+food|Snappy's Meat Shack|Mariana County||At Marshland Animal Park|U Marshland Animal Park
+food|Marshland Burger Shack|Mariana County||At Marshland Animal Park|U Marshland Animal Park
+food|Chihuahua Hotdogs – Grassrivers|Grassrivers|Mariana|Hot dog stand|Stánek s hot dogy
+food|Déjà Brew Coffee|Grassrivers|Mariana|At the Grassrivers Visitor Center|U Grassrivers Visitor Center
+food|The Toss Spot – Capri|Capri|Mariana|Street food stand|Stánek s jídlem
+food|Better Bread|Tortoise Lake|Mariana|Bakery stand|Stánek s pečivem
+food|Cash's Crawfish|Watson Bay|Mariana|Crawfish stand|Stánek s raky
+food|Chihuahua Hotdogs – Key Lento|Key Lento|Mariana|Hot dog stand|Stánek s hot dogy
+food|A-Roamer Wild Coffee|Lummox County||By the Kalaga Reservoir|U Kalaga Reservoir
