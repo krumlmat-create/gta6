@@ -571,3 +571,40 @@ food|Better Bread|Tortoise Lake|Mariana|Bakery stand|Stánek s pečivem
 food|Cash's Crawfish|Watson Bay|Mariana|Crawfish stand|Stánek s raky
 food|Chihuahua Hotdogs – Key Lento|Key Lento|Mariana|Hot dog stand|Stánek s hot dogy
 food|A-Roamer Wild Coffee|Lummox County||By the Kalaga Reservoir|U Kalaga Reservoir
+# kavárny a jídlo s sebou – jen podniky se známou oblastí (zdroje: allthings.how – tabulka Cafes & Takeout s oblastmi, 16. 12. 2026; Roonby, 2. 12. 2026; celkový počet 87 podle PowerPyx/eGamers)
+cafe|Alderney Joe's – Bayside|Bayside|Vice-Dale|Coffee|Káva
+cafe|Torreri Bread – Downtown (1)|Downtown|Vice-Dale|Bakery|Pekárna
+cafe|Torreri Bread – Downtown (2)|Downtown|Vice-Dale|Bakery|Pekárna
+cafe|Alderney Joe's – Downtown|Downtown|Vice-Dale|Coffee|Káva
+cafe|Brewtiful Coffee Co. – Downtown|Downtown|Vice-Dale|Coffee|Káva
+cafe|Spin-Itch! – Downtown|Downtown|Vice-Dale|Takeout|Jídlo s sebou
+cafe|Chido! – Stockyard|Stockyard|Vice-Dale|Takeout|Jídlo s sebou
+cafe|Mamma Cita's Cafe – Downtown (1)|Downtown|Vice-Dale|Cafe|Kavárna
+cafe|Mamma Cita's Cafe – Downtown (2)|Downtown|Vice-Dale|Cafe|Kavárna
+cafe|Volcano Coffee Co. – Downtown|Downtown|Vice-Dale|Coffee|Káva
+cafe|Milk King – Downtown|Downtown|Vice-Dale|Ice cream and shakes|Zmrzlina a koktejly
+cafe|Mezzasega Espresso – Decor District|Decor District|Vice-Dale|Coffee|Káva
+cafe|Mamma Cita's Cafe – Tequesta|Tequesta|Vice-Dale|Cafe|Kavárna
+cafe|Tasty Temaki – Tequesta|Tequesta|Vice-Dale|Sushi|Sushi
+cafe|Mezzasega Espresso – Tequesta|Tequesta|Vice-Dale|Coffee|Káva
+cafe|Los Bollos – Tequesta|Tequesta|Vice-Dale|Bakery|Pekárna
+cafe|Spin-Itch! – Tequesta|Tequesta|Vice-Dale|Takeout|Jídlo s sebou
+cafe|Homeslice – Ocean Beach (1)|Ocean Beach|Vice-Dale|Pizza|Pizza
+cafe|Homeslice – Ocean Beach (2)|Ocean Beach|Vice-Dale|Pizza|Pizza
+cafe|Torreri Bread – Ocean Beach|Ocean Beach|Vice-Dale|Bakery|Pekárna
+cafe|Mezzasega Espresso – Ocean Beach|Ocean Beach|Vice-Dale|Coffee|Káva
+cafe|Chido! – Ocean Beach|Ocean Beach|Vice-Dale|Takeout|Jídlo s sebou
+cafe|Milk King – Ocean Beach (1)|Ocean Beach|Vice-Dale|Ice cream and shakes|Zmrzlina a koktejly
+cafe|Milk King – Ocean Beach (2)|Ocean Beach|Vice-Dale|Ice cream and shakes|Zmrzlina a koktejly
+cafe|Tasty Temaki – Ocean Beach|Ocean Beach|Vice-Dale|Sushi|Sushi
+cafe|Mamma Cita's Cafe – Ocean Beach|Ocean Beach|Vice-Dale|Cafe|Kavárna
+cafe|Milk King – Peacock Bay|Peacock Bay|Vice-Dale|Ice cream and shakes|Zmrzlina a koktejly
+cafe|Los Bollos – Peacock Bay|Peacock Bay|Vice-Dale|Bakery|Pekárna
+cafe|Mezzasega Espresso – Waning Sands|Waning Sands|Leonard|Coffee|Káva
+cafe|Tasty Temaki – Waning Sands|Waning Sands|Leonard|Sushi|Sushi
+cafe|Milk King – Waning Sands|Waning Sands|Leonard|Ice cream and shakes|Zmrzlina a koktejly
+cafe|Alderney Joe's – Waning Sands|Waning Sands|Leonard|Coffee|Káva
+cafe|Grassrivers Cafe & Deli|Grassrivers|Mariana|At the Grassrivers Visitor Center|U Grassrivers Visitor Center
+cafe|Mezzasega Espresso – Capri|Capri|Mariana|Coffee|Káva
+cafe|Brewtiful Coffee Co. – Capri|Capri|Mariana|Coffee|Káva
+cafe|Volcano Coffee Co. – Capri|Capri|Mariana|Coffee|Káva
