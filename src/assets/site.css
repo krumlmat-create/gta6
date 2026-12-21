@@ -1568,3 +1568,4 @@ tr.is-done:has([data-trk^="garage:"]) td{opacity:1}tr.is-done:has([data-trk^="ga
 .psync__note{font-size:14px;color:var(--ink-3)}
 @media (max-width:560px){.psync__out{grid-template-columns:1fr;justify-items:center}.psync__qr{width:200px;max-width:70vw}}
 .mfog{position:absolute;left:0;top:0;pointer-events:none}
+.msync a{color:var(--gulf);font-weight:700;text-decoration:none}.msync a:hover{text-decoration:underline}
