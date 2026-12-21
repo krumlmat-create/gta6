@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-21",
  "articles": [
   {
    "id": "gta-6-controls-on-foot-combat-ps5-xbox",
@@ -3045,9 +3045,17 @@
       "en": "The Series X VRR smoothing claim comes from Digital Foundry-based reporting and has not been confirmed by Rockstar.",
       "cs": "Tvrzení o vyhlazení pomocí VRR na Series X vychází z reportáží opřených o Digital Foundry a Rockstar ho nepotvrdil."
      }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "None of these settings switches off the dark screen edges (the vignette). Our vignette guide explains what makes it stronger and what softens it.",
+      "cs": "Tmavé okraje obrazu (vinětaci) žádné z těchto nastavení nevypne. Co ji zesiluje a co ji zmírní, vysvětluje náš návod o vinětaci."
+     }
     }
    ],
    "related": [
+    "gta-6-vignette-dark-screen-edges-turn-off",
     "gta-6-ps5-vs-ps5-pro-vs-xbox-series-x-vs-series-s",
     "gta-6-accessibility-options-overview"
    ],
@@ -3073,7 +3081,7 @@
      "url": "https://www.engadget.com/2321944/gta-6-how-to-adjust-turn-off-blur-motion/"
     }
    ],
-   "updated": "2026-11-28"
+   "updated": "2026-12-19"
   },
   {
    "id": "gta-6-camera-settings-explained",
@@ -5013,14 +5021,71 @@
         "en": "First official notes (below)",
         "cs": "První oficiální poznámky (níže)"
        }
+      ],
+      [
+       {
+        "en": "1.003.000",
+        "cs": "1.003.000"
+       },
+       {
+        "en": "Nov 30, 2026",
+        "cs": "30. 11. 2026"
+       },
+       {
+        "en": "~1.18 GB / ~2.34 GB",
+        "cs": "~1,18 GB / ~2,34 GB"
+       },
+       {
+        "en": "About 117 fixes (title update 930.087.001)",
+        "cs": "Asi 117 oprav (title update 930.087.001)"
+       }
+      ],
+      [
+       {
+        "en": "1.003.001",
+        "cs": "1.003.001"
+       },
+       {
+        "en": "Dec 8, 2026",
+        "cs": "8. 12. 2026"
+       },
+       {
+        "en": "~0.6 GB / ~1.8 GB",
+        "cs": "~0,6 GB / ~1,8 GB"
+       },
+       {
+        "en": "13 fixes; still the latest version on Dec 21",
+        "cs": "13 oprav; k 21. 12. stále nejnovější verze"
+       }
       ]
      ]
     },
     {
      "type": "p",
      "text": {
-      "en": "Official notes live on Rockstar Support: 'Grand Theft Auto VI Launch Updates (PS5 / Xbox Series X|S)', last updated Nov 23, 2026. The page lists no known issues.",
-      "cs": "Oficiální poznámky jsou na Rockstar Support: „Grand Theft Auto VI Launch Updates (PS5 / Xbox Series X|S)“, naposledy aktualizováno 23. 11. 2026. Stránka neuvádí žádné známé problémy."
+      "en": "Official notes live on two Rockstar Support pages: 'Grand Theft Auto VI Launch Updates (PS5 / Xbox Series X|S)' covers the November 23 update, and 'GTAVI Title Update 930.087.001 Notes' covers November 30 and December 8 (last updated December 8, 2026). Neither page lists known issues.",
+      "cs": "Oficiální poznámky jsou na dvou stránkách Rockstar Support: „Grand Theft Auto VI Launch Updates (PS5 / Xbox Series X|S)“ pokrývá aktualizaci z 23. 11. a „GTAVI Title Update 930.087.001 Notes“ aktualizace z 30. 11. a 8. 12. (naposledy upraveno 8. 12. 2026). Žádná z nich neuvádí známé problémy."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Is there a new update?",
+      "cs": "Vyšla nová aktualizace?"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Not yet. As of December 21, 2026, version 1.003.001 from December 8 is still the latest, and Rockstar hasn't announced a date or notes for the next one – '1.004' is only the number fan sites expect. According to GamePro, the earlier patches began rolling out around 11:00 CET on weekdays, so that's the time to check.",
+      "cs": "Zatím ne. K 21. prosinci 2026 je nejnovější verze 1.003.001 z 8. prosince a Rockstar k další neoznámil datum ani poznámky – „1.004“ je jen číslo, které čekají fanouškovské weby. Podle GamePro se dřívější patche začínaly šířit ve všední dny kolem 11:00 středoevropského času, takže tehdy má smysl kontrolovat."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "What the later patches fix is covered in detail in our articles on update 1.003.000 and update 1.003.001.",
+      "cs": "Co opravují pozdější patche, podrobně rozebírají naše články o aktualizaci 1.003.000 a 1.003.001."
      }
     },
     {
@@ -5086,13 +5151,17 @@
     {
      "type": "warn",
      "text": {
-      "en": "The update rolls out in waves, so it may not appear for everyone at once. A report dated Nov 25 mentions a further Rockstar update aimed at crashes, but we found no official notes or version number for it as of Nov 28.",
-      "cs": "Aktualizace se šíří postupně, takže se nemusí objevit všem najednou. Zpráva z 25. 11. zmiňuje další update zaměřený na pády, ale k 28. 11. jsme k němu nenašli oficiální poznámky ani číslo verze."
+      "en": "Updates roll out in waves, so a new version may not reach everyone at once. If yours hasn't downloaded, restart the console or check for updates manually.",
+      "cs": "Aktualizace se šíří po vlnách, takže se nová verze nemusí objevit všem najednou. Když se ti nestáhla, restartuj konzoli nebo vyhledej aktualizace ručně."
      }
     }
    ],
    "related": [
-    "gta-6-crashing-freezing-fixes-ps5-xbox"
+    "gta-6-crashing-freezing-fixes-ps5-xbox",
+    "gta-6-update-1-003-001",
+    "gta-6-update-1-003-000",
+    "gta-6-update-01-002-002",
+    "gta-6-known-bugs-and-workarounds"
    ],
    "sources": [
     {
@@ -5114,9 +5183,21 @@
     {
      "title": "Complex – Rockstar announces GTA VI updates",
      "url": "https://www.complex.com/pop-culture/a/tracewilliamcowen/gta-vi-updates-announced"
+    },
+    {
+     "title": "Rockstar Support – GTAVI Title Update 930.087.001 Notes (PS5 / Xbox Series X|S)",
+     "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+    },
+    {
+     "title": "GamePro – GTA 6 update 1.004 live ticker",
+     "url": "https://www.gamepro.de/artikel/gta-6-update-1004-patch-liveticker,3465287.html"
+    },
+    {
+     "title": "PlayStationInfo – GTA 6: the next update is taking its time (December 17, 2026)",
+     "url": "https://www.playstationinfo.de/2026/12/17/gta-6-naechstes-update-laesst-auf-sich-warten-und-rockstar-bricht-mit-einer-bisherigen-gewohnheit/"
     }
    ],
-   "updated": "2026-11-28"
+   "updated": "2026-12-21"
   },
   {
    "id": "gta-6-crashing-freezing-fixes-ps5-xbox",
@@ -6376,6 +6457,205 @@
     }
    ],
    "updated": "2026-11-28"
+  },
+  {
+   "id": "gta-6-vignette-dark-screen-edges-turn-off",
+   "slug": {
+    "en": "gta-6-vignette-dark-screen-edges-turn-off",
+    "cs": "vinetace-v-gta-6-tmave-okraje-obrazu-jde-vypnout"
+   },
+   "chapter": "technika",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 vignette: why the screen edges go dark and whether you can turn it off",
+    "cs": "Vinětace v GTA 6: proč tmavnou okraje obrazu a jestli jde vypnout"
+   },
+   "summary": {
+    "en": "There's no toggle – Rockstar calls the vignette an artistic choice. What makes it stronger or weaker, which theories don't hold up and the settings that soften the extra effects.",
+    "cs": "Vypnout nejde – Rockstar vinětaci označuje za umělecký záměr. Co ji zesiluje a co zeslabuje, které teorie neplatí a která nastavení zmírní efekty navíc."
+   },
+   "tags": [
+    "vignette",
+    "settings",
+    "display",
+    "visual-effects",
+    "brightness",
+    "hdr"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "GTA 6 darkens the edges of the screen, most noticeably outdoors on sunny days. It isn't a bug and it isn't a fatigue meter. Michael Kane, Rockstar's Vice President of Dynamic Art, told Wccftech that the vignette is an artistic choice and that there's currently no option to turn it off. He added that Rockstar had fixed an issue that made it stronger than intended in some situations, without saying which update did it.",
+      "cs": "GTA 6 ztmavuje okraje obrazu, nejvíc venku za slunečného dne. Nejde o chybu ani o ukazatel únavy. Michael Kane, viceprezident Rockstaru pro dynamické umění (Vice President of Dynamic Art), řekl webu Wccftech, že vinětace je umělecký záměr a vypnout ji zatím nejde. Dodal, že Rockstar opravil chybu, kvůli které byla v některých situacích silnější, než měla být – neřekl ale, kterou aktualizací."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What makes it stronger or weaker",
+      "cs": "Co ji zesiluje a co zeslabuje"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Situation",
+       "cs": "Situace"
+      },
+      {
+       "en": "Vignette",
+       "cs": "Vinětace"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Indoors (shops, hangars, garages)",
+        "cs": "Uvnitř budov (obchody, hangáry, garáže)"
+       },
+       {
+        "en": "Disappears – the biggest single factor in Kotaku's tests",
+        "cs": "Zmizí – v testech Kotaku nejsilnější vliv"
+       }
+      ],
+      [
+       {
+        "en": "Bright sun and clear skies",
+        "cs": "Ostré slunce a jasná obloha"
+       },
+       {
+        "en": "Stronger",
+        "cs": "Silnější"
+       }
+      ],
+      [
+       {
+        "en": "Dusk and night",
+        "cs": "Soumrak a noc"
+       },
+       {
+        "en": "Weaker; at night Kotaku saw it shift toward the bottom of the screen",
+        "cs": "Slabší; v noci ji Kotaku viděl spíš u spodního okraje"
+       }
+      ],
+      [
+       {
+        "en": "Speed: fast cars, planes and helicopters",
+        "cs": "Rychlost: rychlá auta, letadla a vrtulníky"
+       },
+       {
+        "en": "Stronger – most of all in aircraft",
+        "cs": "Silnější – nejvíc v letadlech a vrtulnících"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Theories that don't hold up",
+      "cs": "Teorie, které neplatí"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Tiredness: the popular idea that the vignette shows how tired Jason or Lucia is failed in testing. Kotaku, TheGamer and players who slept, drank coffee or showered still saw it.",
+       "cs": "Únava: oblíbená teorie, že vinětace ukazuje, jak unavený je Jason nebo Lucia, testy neobstála. Kotaku, TheGamer i hráči, kteří se vyspali, dali si kávu nebo se osprchovali, ji viděli dál."
+      },
+      {
+       "en": "Sunglasses and hygiene: taking your glasses off or cleaning up doesn't remove it.",
+       "cs": "Sluneční brýle a hygiena: sundání brýlí ani umytí ji neodstraní."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Settings that soften it",
+      "cs": "Nastavení, která ji zmírní"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Open the pause menu (Options on PS5, Menu on Xbox), go to Settings and switch to the Display tab with R1 / RB.",
+       "cs": "Otevři pauzovací menu (Options na PS5, Menu na Xboxu), jdi do Settings a tlačítkem R1 / RB přepni na záložku Display."
+      },
+      {
+       "en": "Under Visual Effects, turn Player Status Effects Intensity and Hit Effects Intensity down to the lowest value (both default to 5). They control the extra screen effects when your character is hurt or takes a hit.",
+       "cs": "V části Visual Effects stáhni Player Status Effects Intensity a Hit Effects Intensity na nejnižší hodnotu (obě mají výchozí hodnotu 5). Řídí efekty navíc, když je postava zraněná nebo ji něco zasáhne."
+      },
+      {
+       "en": "Leave Awareness Effects Intensity where it is – it helps you notice threats.",
+       "cs": "Awareness Effects Intensity nech, jak je – pomáhá ti všimnout si hrozeb."
+      },
+      {
+       "en": "In Brightness Calibration, raise the SDR brightness a little (from the default 15 to around 20) so the edges look less heavy. On an HDR TV, redo the HDR calibration in your console settings first.",
+       "cs": "V Brightness Calibration mírně zvyš jas SDR (z výchozích 15 zhruba na 20), aby okraje nepůsobily tak těžce. Na HDR televizi nejdřív znovu proveď kalibraci HDR v nastavení konzole."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "None of these sliders removes the base vignette – they only cut the effects layered on top of it. Mods and 'fixes' that promise to remove it exist only for modified copies of the game, and we don't recommend them.",
+      "cs": "Žádný z těchto posuvníků základní vinětaci neodstraní – ubírají jen efekty, které se přidávají navíc. Módy a „opravy“, které slibují její odstranění, existují jen pro upravené kopie hry a nedoporučujeme je."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "If it bothers you on long drives or flights, do some of them at dusk or at night, or slow down. Rockstar hasn't promised a toggle; if a patch adds one, we'll update this guide.",
+      "cs": "Pokud tě ruší při dlouhých jízdách nebo letech, dej si část z nich za soumraku nebo v noci, případně zpomal. Rockstar přepínač neslíbil; pokud ho některý patch přidá, návod upravíme."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-display-hdr-visual-effects-tv-setup",
+    "best-gta-6-settings-to-change-right-away",
+    "gta-6-camera-settings-explained",
+    "gta-6-accessibility-options-overview"
+   ],
+   "sources": [
+    {
+     "title": "Kotaku – Trying to get to the bottom of one of GTA 6's most debated features",
+     "url": "https://kotaku.com/trying-to-get-to-the-bottom-of-one-of-gta-6s-most-debated-features-2001009336"
+    },
+    {
+     "title": "Beebom – What is vignette in GTA 6 (and how to turn it off)",
+     "url": "https://beebom.com/how-to-turn-off-vignette-gta-6/"
+    },
+    {
+     "title": "Gamebrief – GTA 6 best settings: vignette, radio and aim",
+     "url": "https://www.gamebrief.net/gta-6/gta-6-best-settings-vignette-radio-aim"
+    },
+    {
+     "title": "The Leonida – GTA 6's vignette isn't a sleep meter",
+     "url": "https://theleonida.com/news/gta-6-vignette-dark-screen-edges-no-toggle"
+    },
+    {
+     "title": "TheGamer – What causes GTA 6's vignette effect and can it be turned off",
+     "url": "https://www.thegamer.com/what-causes-gta-6-vignette-effect-turn-off/"
+    },
+    {
+     "title": "TPose Gaming – GTA 6 vignette fix: can you turn it off?",
+     "url": "https://tposegaming.com/gta-6-vignette/"
+    },
+    {
+     "title": "Notebookcheck – GTA 6: controversial graphics effect sparks debate among players",
+     "url": "https://www.notebookcheck.net/GTA-6-Controversial-graphics-effect-sparks-debate-among-thousands-of-players.1465248.0.html"
+    }
+   ],
+   "updated": "2026-12-19"
   }
  ]
 }

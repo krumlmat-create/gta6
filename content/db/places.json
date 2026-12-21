@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-12-21",
   "sources": [
     {
       "title": "SVG – GTA 6 Map Guide",
@@ -398,10 +398,12 @@
         "en": "A Stockyard clothing store and tattoo parlor, both Ultimate Edition extras.",
         "cs": "Obchod s oblečením a tetovací salon ve Stockyardu, obojí bonusy z Ultimate Edition."
       },
-      "status": "reported",
+      "status": "confirmed",
       "sources": [
         "https://beebom.com/gta-6-locations/",
-        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+        "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/",
+        "https://gamerant.com/gta-6-ultimate-edition-unlockables-electric-fang/",
+        "https://duuro.net/blog/gta-6-electric-fang-arcade-secret"
       ]
     },
     {

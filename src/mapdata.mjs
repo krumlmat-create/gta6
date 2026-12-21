@@ -142,6 +142,14 @@ export const GROUPS = [
   ['places', { en: 'Places & secrets', cs: 'Místa a tajemství' }],
 ];
 const PPX = ['PowerPyx', 'https://www.powerpyx.com/'];
+const MOBA = ['Mobalytics', 'https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-gas-station-map'];
+const ATH = ['allthings.how', 'https://allthings.how/gta-6-convenience-store-locations/'];
+const MMIO = ['mapmaster.io', 'https://mapmaster.io/games/grand-theft-auto-6/guides/Convenience%20Store'];
+const ATHL = ['allthings.how', 'https://allthings.how/gta-6-liquor-store-locations/'];
+const ATHF = ['allthings.how', 'https://allthings.how/gta-6-cafe-street-food-locations/'];
+const PPXF = ['PowerPyx', 'https://www.powerpyx.com/gta-6-all-street-food-vendors-locations/'];
+const ATHC = ['allthings.how', 'https://allthings.how/gta-6-cafe-street-food-locations/'];
+const ROON = ['Roonby', 'https://roonby.com/2026/12/02/all-cafes-restaurants-and-street-food-locations-gta-6-and-what-they-sell/amp/'];
 const OURS = { en: 'our guides and the sources listed there', cs: 'naše návody a zdroje v nich uvedené' };
 // Vrstvy: id, skupina, celkem ve hře (null = neznámé/nedává smysl), slug, název, popis, odkaz na návod, zdroje.
 export const LAYERS = [
@@ -170,6 +178,15 @@ export const LAYERS = [
   { id: 'ammunation', g: 'serv', total: 24, slug: { en: 'ammu-nation', cs: 'ammu-nation' }, name: { en: 'Ammu-Nation stores', cs: 'Obchody Ammu-Nation' }, desc: { en: 'All 24 gun stores; expanded stores sell sniper rifles.', cs: 'Všech 24 obchodů se zbraněmi; rozšířené prodávají odstřelovací pušky.' }, guide: 'all-24-ammu-nation-stores-gta-6-by-county', src: [OURS] },
   { id: 'modshops', g: 'serv', total: 14, slug: { en: 'mod-shops', cs: 'autodilny' }, name: { en: 'Mod shops', cs: 'Autodílny' }, desc: { en: '14 shops, each with its own specialty.', cs: '14 dílen, každá má svou specialitu.' }, guide: 'gta-6-car-customization-and-repairs-all-14', src: [OURS] },
   { id: 'tattoo', g: 'serv', total: 11, slug: { en: 'tattoo-shops', cs: 'tetovani' }, name: { en: 'Tattoo shops', cs: 'Tetovací studia' }, desc: { en: '11 studios and their styles.', cs: '11 studií a jejich styly.' }, guide: 'how-tattoo-shops-gta-6', src: [OURS] },
+  { id: 'clothing', g: 'serv', total: 84, slug: { en: 'clothing-stores', cs: 'obchody-s-obleceni' }, name: { en: 'Clothing & footwear stores', cs: 'Obchody s oblečením a obuví' }, desc: { en: '67 clothing stores in five styles and 17 footwear shops; 77 of them are named in our sources. Stores of the same brand stock the same range.', cs: '67 obchodů s oblečením v pěti stylech a 17 obuvnictví; 77 z nich naše zdroje jmenují. Obchody stejné značky mají stejný sortiment.' }, guide: 'gta-6-clothing-and-footwear-stores-all-67-and-17', src: [OURS] },
+  { id: 'barbers', g: 'serv', total: 18, slug: { en: 'barbers-and-salons', cs: 'holicstvi-a-salony' }, name: { en: 'Barbers & hair salons', cs: 'Holičství a kadeřnictví' }, desc: { en: 'All 18 places to change hair, beard and make-up. The exact spot shows on the in-game map once the area is uncovered.', cs: 'Všech 18 míst, kde změníš účes, vousy a líčení. Přesné místo ukáže mapa ve hře, jakmile oblast odkryješ.' }, guide: 'how-barbers-and-salons-gta-6', src: [OURS] },
+  { id: 'paynspray', g: 'serv', total: 19, slug: { en: 'pay-n-spray', cs: 'pay-n-spray' }, name: { en: "Pay 'n' Spray", cs: "Pay 'n' Spray" }, desc: { en: 'Repair and respray so the police no longer recognise your car. 19 shops in all five counties.', cs: 'Oprava a přelakování, aby policie auto přestala poznávat. 19 dílen ve všech pěti okresech.' }, guide: 'gta-6-fuel-food-and-repair-stops-by-county', src: [OURS] },
+  { id: 'gas', g: 'serv', total: 57, slug: { en: 'gas-stations', cs: 'benzinky' }, name: { en: 'Gas stations', cs: 'Benzínky' }, desc: { en: 'All 57 places to refuel, by brand and area: 7 in Mariana, 26 in Vice-Dale, 6 in Leonard, 12 in Kelly and 6 in Lummox County. Every vehicle burns fuel, so plan stops on long trips.', cs: 'Všech 57 míst, kde natankuješ, podle značky a oblasti: 7 v Marianě, 26 ve Vice-Dale, 6 v Leonardu, 12 v Kelly a 6 v Lummox County. Každé vozidlo spotřebovává palivo, takže na dlouhých cestách plánuj zastávky.' }, guide: 'gta-6-fuel-food-and-repair-stops-by-county', src: [OURS, MOBA] },
+  { id: 'stores', g: 'serv', total: 72, slug: { en: 'convenience-stores', cs: 'vecerky' }, name: { en: 'Convenience stores', cs: 'Večerky' }, desc: { en: 'All 72 convenience stores, farm shops and supermarkets: 10 in Mariana, 37 in Vice-Dale, 5 in Leonard, 14 in Kelly and 6 in Lummox County. Food and drinks for health, and most of them can be held up for cash.', cs: 'Všech 72 večerek, farmářských obchodů a supermarketů: 10 v Marianě, 37 ve Vice-Dale, 5 v Leonardu, 14 v Kelly a 6 v Lummox County. Jídlo a pití na zdraví a většinu z nich můžeš přepadnout kvůli penězům.' }, guide: 'gta-6-fuel-food-and-repair-stops-by-county', src: [OURS, ATH, MMIO] },
+  { id: 'liquor', g: 'crime', total: 14, slug: { en: 'liquor-stores', cs: 'obchody-s-alkoholem' }, name: { en: 'Liquor stores', cs: 'Obchody s alkoholem' }, desc: { en: 'All 14 liquor stores, all with low security. The ones in Ocean Beach, Vice Beach and Ambrosia give the biggest stick-up take; most have an ATM inside.', cs: 'Všech 14 obchodů s alkoholem, všechny se slabou ochranou. Největší lup při přepadení dají ty v Ocean Beach, na Vice Beach a v Ambrosii; většina má uvnitř bankomat.' }, src: [ATHL] },
+  { id: 'food', g: 'serv', total: 118, slug: { en: 'street-food', cs: 'poulicni-jidlo' }, name: { en: 'Street food', cs: 'Pouliční jídlo' }, desc: { en: 'Food stands with a known area: hot dogs, beach bars, coffee and grills. The in-game tracker counts 118 stands (other lists give 105 to 174); only those with a published area are pinned here. Eating refills health.', cs: 'Stánky s jídlem se známou oblastí: hot dogy, plážové bary, káva a grily. Herní tracker počítá 118 stánků (jiné seznamy uvádějí 105 až 174); připínáme jen ty se zveřejněnou oblastí. Jídlo doplní zdraví.' }, src: [ATHF, PPXF] },
+  { id: 'cafes', g: 'serv', total: 87, slug: { en: 'cafes-and-takeout', cs: 'kavarny-a-jidlo-s-sebou' }, name: { en: 'Cafes & takeout', cs: 'Kavárny a jídlo s sebou' }, desc: { en: 'Cafes, bakeries, ice cream and takeout counters with a known area; chains such as Mezzasega Espresso, Milk King and Mamma Cita’s have several branches. The in-game tracker counts 87 places; only those with a published area are pinned here.', cs: 'Kavárny, pekárny, zmrzlina a okénka s jídlem s sebou se známou oblastí; řetězce jako Mezzasega Espresso, Milk King nebo Mamma Cita’s mají víc poboček. Herní tracker počítá 87 podniků; připínáme jen ty se zveřejněnou oblastí.' }, src: [ATHC, ROON] },
+  { id: 'carwash', g: 'serv', total: 6, slug: { en: 'car-washes', cs: 'mycky' }, name: { en: 'Car washes', cs: 'Myčky' }, desc: { en: 'Six car washes, all in Vice City.', cs: 'Šest myček, všechny ve Vice City.' }, guide: 'gta-6-fuel-food-and-repair-stops-by-county', src: [OURS] },
   { id: 'garages', g: 'serv', total: null, slug: { en: 'garages', cs: 'garaze' }, name: { en: 'Garages', cs: 'Garáže' }, desc: { en: 'Garages to buy and the free ones from the story and editions.', cs: 'Garáže na koupi a ty zdarma z příběhu a edic.' }, guide: 'gta-6-safehouses-and-garages-by-region-with-prices', src: [OURS] },
   { id: 'safehouses', g: 'serv', total: 5, slug: { en: 'safehouses', cs: 'ukryty' }, name: { en: 'Safehouses', cs: 'Úkryty' }, desc: { en: 'The five story safehouses.', cs: 'Pět úkrytů z příběhu.' }, guide: 'gta-6-safehouses-and-garages-by-region-with-prices', src: [OURS] },
   { id: 'trains', g: 'travel', total: 25, slug: { en: 'train-stations', cs: 'vlakove-stanice' }, name: { en: 'Train stations', cs: 'Vlakové stanice' }, desc: { en: 'Stations named in our sources (25 in total).', cs: 'Stanice jmenované v našich zdrojích (celkem jich je 25).' }, guide: 'gta-6-airports-helipads-and-airstrips-where-to-find-aircraft', src: [OURS] },
@@ -186,7 +203,7 @@ export const PRESETS = [
   { id: 'p100', n: { en: '100% route', cs: 'Na 100 %' }, layers: ['cards', 'flamingos', 'waink', 'magazines', 'underwater', 'meditation', 'stuntjumps', 'bridges', 'knifeflights', 'basejumps', 'gangops', 'banks', 'payday', 'pawn', 'fences', 'races', 'pool', 'golf', 'ranges'] },
   { id: 'coll', n: { en: 'Collectibles', cs: 'Sběratelské' }, layers: inGroup('coll') },
   { id: 'stunts', n: { en: 'Stunts', cs: 'Kaskadérské kousky' }, layers: ['stuntjumps', 'bridges', 'knifeflights', 'basejumps'] },
-  { id: 'money', n: { en: 'Money', cs: 'Peníze' }, layers: ['banks', 'pawn', 'payday', 'fences', 'gangops'] },
+  { id: 'money', n: { en: 'Money', cs: 'Peníze' }, layers: ['banks', 'pawn', 'payday', 'liquor', 'stores', 'fences', 'gangops'] },
   { id: 'serv', n: { en: 'Shops & services', cs: 'Obchody a služby' }, layers: inGroup('serv') },
 ];
 
@@ -271,19 +288,24 @@ export function loadMap() {
   for (const [, n, name, county, area] of read('bridges.tsv')) add('bridges', areaId(area, county), name, null, { sub: bi(`#${n}`, `č. ${n}`), approx: !area });
   for (const [n, title, area] of read('bookswaps.tsv')) add('magazines', areaId(area), title, null, { sub: bi(`Book swap #${n}`, `Výměna knih č. ${n}`) });
   for (const [n, name, county, area] of read('underwater.tsv')) add('underwater', areaId(area, county), name, null, { sub: bi(`#${n}`, `č. ${n}`), approx: !area });
-  const POILAYER = { safehouse: 'safehouses', garage: 'garages', ammunation: 'ammunation', bank: 'banks', pawn: 'pawn', payday: 'payday', modshop: 'modshops', tattoo: 'tattoo', pool: 'pool', golf: 'golf', range: 'ranges', race: 'races', gym: 'gyms', fence: 'fences', aircraft: 'aircraft', train: 'trains', marina: 'marinas', moses: 'moses', nightlife: 'nightlife', secret: 'secrets', landmark: 'landmarks' };
+  const POILAYER = { safehouse: 'safehouses', garage: 'garages', ammunation: 'ammunation', bank: 'banks', pawn: 'pawn', payday: 'payday', modshop: 'modshops', tattoo: 'tattoo', clothing: 'clothing', barbers: 'barbers', paynspray: 'paynspray', carwash: 'carwash', gas: 'gas', store: 'stores', liquor: 'liquor', food: 'food', cafe: 'cafes', pool: 'pool', golf: 'golf', range: 'ranges', race: 'races', gym: 'gyms', fence: 'fences', aircraft: 'aircraft', train: 'trains', marina: 'marinas', moses: 'moses', nightlife: 'nightlife', secret: 'secrets', landmark: 'landmarks' };
   for (const [kind, name, area, county, en, cs] of read('pois.tsv')) { const a = /County$/.test(area) && !AREAS[norm(area).replace(/ /g, '-')] ? areaId('', area.replace(' County', '')) : areaId(area, county); add(POILAYER[kind], a, name, bi(en, cs), { approx: /County$/.test(area) }); }
   // kontrola: unikátní id, známé vrstvy
   const ids = new Set(); for (const it of items) { if (ids.has(it.id)) throw new Error('Duplicitní id položky mapy ' + it.id); ids.add(it.id); if (!LAYERS.some((l) => l.id === it.layer)) throw new Error('Neznámá vrstva ' + it.layer); }
   for (const l of LAYERS) { l.known = items.filter((i) => i.layer === l.id).length; }
   // umístění na oficiální mapě: pojmenované místo z popisu, jinak spirála kolem středu oblasti (přibližné)
-  const spiral = {}; const SP = { 1: 70, 2: 26, 3: 14 };
+  // řetězce (stejný název víckrát ve vrstvě obchodů): nepřichytávat k jedinému pojmenovanému místu v jiné oblasti
+  const CHAINL = new Set(['clothing', 'barbers', 'paynspray', 'carwash', 'gas', 'stores', 'food', 'cafes']); const tcount = {};
+  for (const it of items) if (CHAINL.has(it.layer)) { const k = it.layer + '|' + (typeof it.title === 'string' ? it.title : it.title?.en); tcount[k] = (tcount[k] || 0) + 1; }
+  for (const it of items) if (CHAINL.has(it.layer) && tcount[it.layer + '|' + (typeof it.title === 'string' ? it.title : it.title?.en)] > 1) it.chain = true;
+  const spiral = {}; const SP = { 1: 70, 2: 26, 3: 14 }; const chainUsed = {};
   for (const it of items) {
     const g = it.area && GEO[it.area]; const c = g ? g.c : null; const lvl = it.area ? AREAS[it.area][4] : 1;
     const text = [typeof it.title === 'string' ? it.title : it.title?.en, it.desc?.en, it.sub?.en].filter(Boolean).join(' ');
-    const hit = near(text, c, lvl === 1 ? 9000 : lvl === 2 ? 3500 : 2200);
+    const hit = it.chain ? null : near(text, c, lvl === 1 ? 9000 : lvl === 2 ? 3500 : 2200);
     if (hit) { const k = (spiral['@' + hit.id] = (spiral['@' + hit.id] || 0) + 1) - 1; const a = k * 2.39996, r = k ? 9 * Math.sqrt(k) : 0; it.xy = [Math.round((hit.x + r * Math.cos(a)) * 10) / 10, Math.round((hit.y + r * Math.sin(a)) * 10) / 10]; it.near = hit.name; continue; }
-    const loc = it.area && it.layer !== 'ahol' ? nearLocal(text, AREAS[it.area][0], c, lvl) : null;
+    let loc = it.area && it.layer !== 'ahol' ? nearLocal(text, AREAS[it.area][0], c, lvl) : null;
+    if (loc && it.chain) { const ck = it.layer + '|' + (typeof it.title === 'string' ? it.title : it.title?.en) + '|' + loc[0][0]; if (chainUsed[ck]) loc = null; else chainUsed[ck] = it.area; }
     if (loc) { const [r, key] = loc; if (process.env.MAPDBG) console.log(['LOC', it.layer, AREAS[it.area][0], key, '→', r[1], r[2], r[3], '|', text.slice(0, 120)].join(' ')); const [ox, oy] = dirOffset(text, key); const k = (spiral['@' + r[0]] = (spiral['@' + r[0]] || 0) + 1) - 1; const a = k * 2.39996, rr = k ? 9 * Math.sqrt(k) : 0; it.xy = [Math.round((r[4] + ox + rr * Math.cos(a)) * 10) / 10, Math.round((r[5] + oy + rr * Math.sin(a)) * 10) / 10]; it.near = r[1]; continue; }
     if (!c) { it.xy = null; continue; }
     const k = (spiral[it.area] = (spiral[it.area] || 0) + 1) - 1; const a = k * 2.39996; const half = Math.min(g.b[2] - g.b[0], g.b[3] - g.b[1]) / 2;

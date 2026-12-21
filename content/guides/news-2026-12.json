@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-19",
  "articles": [
   {
    "id": "gta-6-vice-city-dreamin-circoloco-album",
@@ -325,8 +325,8 @@
     "cs": "GTA 6 je hrou roku na The Game Awards 2026"
    },
    "summary": {
-    "en": "Eight awards from nine nominations, including Game of the Year, Best Narrative and Best Performance for Lucia's actress Manni L. Perez. Rockstar didn't announce anything new at the show.",
-    "cs": "Osm cen z devíti nominací, mezi nimi hra roku, nejlepší příběh a nejlepší herecký výkon pro Manni L. Perez, představitelku Lucie. Nic nového Rockstar na ceremoniálu neoznámil."
+    "en": "Eight awards from nine nominations, including Game of the Year, Best Narrative and Best Performance for Lucia's actress Manni L. Perez, then nine Platinum awards in the PlayStation Blog readers' vote a week later. Rockstar didn't announce anything new at the show.",
+    "cs": "Osm cen z devíti nominací, mezi nimi hra roku, nejlepší příběh a nejlepší herecký výkon pro Manni L. Perez, představitelku Lucie, a o týden později devět platinových cen ve čtenářském hlasování PlayStation Blogu. Nic nového Rockstar na ceremoniálu neoznámil."
    },
    "tags": [
     "oceneni",
@@ -465,6 +465,61 @@
      }
     },
     {
+     "type": "h",
+     "text": {
+      "en": "Nine Platinum awards in the PlayStation Blog vote",
+      "cs": "Devět platinových cen v hlasování PlayStation Blogu"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "A week later, on December 18, Sony's PlayStation Blog announced the results of its reader-voted Game of the Year 2026 awards, with voting open from December 1. GTA 6 took Platinum, the top prize, in nine categories – including Best Art Direction, the one category it lost at The Game Awards. Rockstar Games also won Studio of the Year, and GTA Online won Best Ongoing Game.",
+      "cs": "O týden později, 18. prosince, zveřejnil PlayStation Blog výsledky čtenářské ankety Game of the Year 2026, ve které se hlasovalo od 1. prosince. GTA 6 v ní získalo Platinum, tedy nejvyšší ocenění, v devíti kategoriích – včetně nejlepšího výtvarného zpracování (Best Art Direction), jediné kategorie, kterou na The Game Awards prohrálo. Rockstar Games navíc zvítězil v kategorii studio roku (Studio of the Year) a GTA Online v kategorii nejlepší průběžně rozvíjená hra (Best Ongoing Game)."
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Best PS5 Game – ahead of Resident Evil Requiem (Gold)",
+       "cs": "Nejlepší hra pro PS5 (Best PS5 Game) – před Resident Evil Requiem (Gold)"
+      },
+      {
+       "en": "Best New Character – Lucia Caminos, narrowly ahead of Jason Duval (Gold)",
+       "cs": "Nejlepší nová postava (Best New Character) – Lucia Caminos, těsně před Jasonem Duvalem (Gold)"
+      },
+      {
+       "en": "Best Story",
+       "cs": "Nejlepší příběh (Best Story)"
+      },
+      {
+       "en": "Best Graphical Showcase",
+       "cs": "Nejlepší grafika (Best Graphical Showcase)"
+      },
+      {
+       "en": "Best Art Direction",
+       "cs": "Nejlepší výtvarné zpracování (Best Art Direction)"
+      },
+      {
+       "en": "Best Audio Design",
+       "cs": "Nejlepší zvuk (Best Audio Design)"
+      },
+      {
+       "en": "Best Soundtrack",
+       "cs": "Nejlepší soundtrack (Best Soundtrack)"
+      },
+      {
+       "en": "Best Accessibility Features",
+       "cs": "Nejlepší přístupnost (Best Accessibility Features)"
+      },
+      {
+       "en": "Best Use of DualSense",
+       "cs": "Nejlepší využití DualSense (Best Use of DualSense)"
+      }
+     ]
+    },
+    {
      "type": "warn",
      "text": {
       "en": "No GTA 6 announcements came with the awards: no GTA 6 Online, no PC version, no story DLC and no new trailer. Rockstar still hasn't put a date on any of them.",
@@ -498,9 +553,21 @@
     {
      "title": "The American Bazaar – GTA 6 wins Game of the Year at The Game Awards",
      "url": "https://americanbazaaronline.com/2026/12/11/gta-6-wins-game-of-the-year-breaks-record-with-10-trophies-494408/"
+    },
+    {
+     "title": "Inven Global – Grand Theft Auto VI sweeps PlayStation Blog Game of the Year 2026 awards with nine Platinum trophies",
+     "url": "https://www.invenglobal.com/articles/30225/grand-theft-auto-vi-sweeps-playstation-blog-game-of-the-year-2026-awards-with-nine-platinum-trophies"
+    },
+    {
+     "title": "Technobezz – Grand Theft Auto VI wins Best PS5 Game in PlayStation Blog's 2026 player awards",
+     "url": "https://www.technobezz.com/news/grand-theft-auto-vi-best-ps5-game-playstation-blog-awards"
+    },
+    {
+     "title": "VGTimes – Grand Theft Auto 6 wins nine Platinum trophies at PlayStation Blog awards",
+     "url": "https://vgtimes.com/gaming-news/178200-grand-theft-auto-vi-wins-nine-platinum-trophies-at-playstation-blog-awards.html"
     }
    ],
-   "updated": "2026-12-13"
+   "updated": "2026-12-19"
   },
   {
    "id": "gta-6-update-1-003-000",

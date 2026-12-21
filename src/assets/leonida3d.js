@@ -79,7 +79,7 @@ export default function init(sec) {
   let yaw = 0, pitch = 0.95, dist = 19, auto = true, t0 = performance.now(), idleAt = 0;
   const placeCam = () => { camera.position.set(target.x + dist * Math.cos(pitch) * Math.sin(yaw), target.y + dist * Math.sin(pitch), target.z + dist * Math.cos(pitch) * Math.cos(yaw)); camera.lookAt(target); };
 
-  const resize = () => { const w = host.clientWidth, h = host.clientHeight; if (!w || !h) return; renderer.setSize(w, h, false); camera.aspect = w / h; camera.fov = w / h < 0.9 ? 44 : 38; camera.updateProjectionMatrix(); if (first) { dist = (w / h < 0.9 ? 21 : w / h > 1.1 ? 17.5 : 19.5) * (mini ? 1.05 : 1); first = false; } dirty = true; };
+  const resize = () => { const w = host.clientWidth, h = host.clientHeight; if (!w || !h) return; renderer.setSize(w, h, false); camera.aspect = w / h; camera.fov = w / h < 0.9 ? 44 : 38; camera.updateProjectionMatrix(); if (first) { dist = (w / h < 0.9 ? 21 : w / h > 1.1 ? 17.5 : 19.5) * (mini ? 1.05 : 1); homeD = dist; first = false; } dirty = true; };
   let dirty = true, first = true; new ResizeObserver(resize).observe(host);
 
   // výběr myší / prstem
@@ -113,9 +113,13 @@ export default function init(sec) {
     else if (k === '+' || k === '=') zoom(1); else if (k === '-') zoom(-1); else used = false;
     if (used) { e.preventDefault(); auto = false; idleAt = performance.now(); dirty = true; }
   });
-  sec.querySelectorAll('.l3d__chip').forEach((c) => { const on = () => { setHot(c.dataset.k); focusOn(c.dataset.k); }; c.addEventListener('mouseenter', on); c.addEventListener('focus', on); c.addEventListener('mouseleave', () => setHot(null)); c.addEventListener('blur', () => setHot(null)); });
+  sec.querySelectorAll('.l3d__chip').forEach((c) => { const on = () => { touring = false; setHot(c.dataset.k); focusOn(c.dataset.k); }; c.addEventListener('mouseenter', on); c.addEventListener('focus', on); c.addEventListener('mouseleave', () => { setHot(null); unfocus(); }); c.addEventListener('blur', () => { setHot(null); unfocus(); }); });
   let aimYaw = null;
-  const focusOn = (k) => { const r = data.regions.find((x) => x.k === k); if (!r) return; const [X, Z] = W(r.l[0], r.l[1]); aimYaw = Math.atan2(X - target.x, Z - target.z) * 0.35; auto = false; idleAt = performance.now(); };
+  // přelety kamerou: najetí na štítek okresu (nebo samovolná prohlídka na titulní stránce) přiblíží kameru k okresu
+  const homeT = target.clone(); let homeD = dist, aimT = null, aimD = null, tourI = -1, tourAt = performance.now() + 2500, touring = false;
+  const focusOn = (k, tour) => { const r = data.regions.find((x) => x.k === k); if (!r) return; const [X, Z] = W(r.l[0], r.l[1]); aimYaw = Math.atan2(X - homeT.x, Z - homeT.z) * 0.35; if (!mini) { aimT = new THREE.Vector3(homeT.x + (X - homeT.x) * 0.55, 0, homeT.z + (Z - homeT.z) * 0.55); aimD = homeD * 0.7; } if (!tour) { auto = false; idleAt = performance.now(); } };
+  const unfocus = () => { if (mini) return; aimT = homeT.clone(); aimD = homeD; };
+  const stopTour = () => { if (!touring) return; touring = false; unfocus(); setHot(null); };
 
   // smyčka: omezené FPS, pauza mimo obraz a ve skryté kartě
   let visible = true, raf = 0, last = 0;
@@ -126,7 +130,10 @@ export default function init(sec) {
     const t = (now - t0) / 1000;
     if (!auto && !down && now - idleAt > 6000) auto = true;
     if (auto) { yaw += (Math.sin(t * 0.25) * 0.55 - yaw) * 0.02; dirty = true; }
+    if (!mini && auto && !down && !pointer && now > tourAt) { touring = true; tourI = (tourI + 1) % (data.regions.length + 1); tourAt = now + 4200; if (tourI === data.regions.length) { unfocus(); hot = null; setHot(null); } else { const k = data.regions[tourI].k; focusOn(k, true); setHot(k); host.classList.remove('is-hover'); } }
+    if (!auto || pointer) { stopTour(); tourAt = now + 4000; }
     if (aimYaw != null) { yaw += (aimYaw - yaw) * 0.08; if (Math.abs(aimYaw - yaw) < 0.002) aimYaw = null; dirty = true; }
+    if (aimT) { target.lerp(aimT, 0.05); dist += (aimD - dist) * 0.05; if (target.distanceToSquared(aimT) < 1e-5 && Math.abs(aimD - dist) < 0.005) aimT = null; dirty = true; }
     for (const g of Object.values(byK)) { const want = g.userData.r.k === hot ? 0.22 : 0; if (Math.abs(g.userData.lift - want) > 0.001) { g.userData.lift += (want - g.userData.lift) * 0.18; g.position.y = g.userData.lift; g.userData.top.emissiveIntensity = 0.08 + g.userData.lift * 2; dirty = true; } }
     pins.forEach((p) => { p.position.y = p.userData.base + Math.sin(t * 2 + p.userData.ph) * 0.03; p.rotation.y = t + p.userData.ph; }); dirty = true;
     if (!dirty) return; dirty = false;

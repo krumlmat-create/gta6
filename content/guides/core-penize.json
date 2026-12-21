@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-20",
  "articles": [
   {
    "id": "how-money-works-in-gta-6-cash-stash",
@@ -1957,6 +1957,233 @@
    ],
    "updated": "2026-11-28",
    "legacyId": "co-se-nevyplati"
+  },
+  {
+   "id": "gta-6-ladder-money-glitch-stash-bag",
+   "slug": {
+    "en": "gta-6-ladder-money-glitch-stash-bag",
+    "cs": "glitch-se-zebrikem-v-gta-6-zdvojeni-stash-bagu"
+   },
+   "chapter": "penize",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 ladder money glitch: how to double a stash bag after patch 1.003.001",
+    "cs": "Glitch se žebříkem v GTA 6: jak zdvojnásobit stash bag po patchi 1.003.001"
+   },
+   "summary": {
+    "en": "A solo duplication trick that surfaced on December 17: drop a full loot bag by a ladder, pick it up and start climbing before the animation ends, and the bag's value doubles. The steps, what the bag needs, a two-character Hand Over Bag variant, where to sell it and the risks.",
+    "cs": "Sólo trik na zdvojení lupu, který se objevil 17. prosince: polož plnou tašku s kořistí u žebříku, zvedni ji a začni lézt dřív, než skončí animace – hodnota tašky se zdvojnásobí. Postup, co musí být v tašce, varianta Hand Over Bag pro dvě postavy, kde tašku prodat a jaká jsou rizika."
+   },
+   "tags": [
+    "money",
+    "glitch",
+    "stash-bag",
+    "ladder",
+    "duplication",
+    "fence",
+    "1.003.001",
+    "hand-over-bag"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "After update 1.003.001 on December 8 appeared to stop the older drop-and-pick-up stash bag trick, players found a new way to duplicate loot. X user ItsOllMS posted it on December 17, and within a day GameRant, ComicBook, Beebom and others had written it up. Beebom tested it itself – its writer says he made over $150,000 with it – and VGTimes cites a hands-on test by TheGamer. It works solo: you don't need the other protagonist, a vehicle or a save reload.",
+      "cs": "Když aktualizace 1.003.001 z 8. prosince podle všeho zastavila starší trik s položením a zvednutím stash bagu, našli hráči nový způsob, jak kořist zdvojit. Uživatel ItsOllMS ho 17. prosince zveřejnil na síti X a do druhého dne o něm psaly GameRant, ComicBook, Beebom a další weby. Beebom ho sám vyzkoušel – jeho autor píše, že s ním vydělal přes 150 000 USD – a VGTimes cituje praktický test webu TheGamer. Funguje sólo: nepotřebuješ druhou postavu, auto ani načítání uložené hry."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What you need",
+      "cs": "Co budeš potřebovat"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "A stash bag with all three kinds of loot in it: narcotics, jewelry and marked bills. Four of the five write-ups insist on the mix – for example jewelry from a Smash 'N' Grab, narcotics from a gang hideout and marked bills from a bank job, all in the same bag.",
+       "cs": "Stash bag (tašku s kořistí) se všemi třemi druhy lupu: drogami, šperky a označenými bankovkami. Čtyři z pěti návodů na téhle kombinaci trvají – třeba šperky ze Smash 'N' Grab, drogy z úkrytu gangu a označené bankovky z bankovní akce, všechno v jedné tašce."
+      },
+      {
+       "en": "A ladder. GameRant says any ladder works. Beebom had the most luck with one in northeast Crosstown, just east of Crosstown Cutz, and TheGamer used a tower with a ladder between Crosstown and Bayside.",
+       "cs": "Žebřík. Podle GameRant funguje jakýkoli. Beebomu se nejvíc dařilo u žebříku v severovýchodním Crosstownu kousek na východ od Crosstown Cutz a TheGamer použil věž se žebříkem mezi Crosstownem a Bayside."
+      },
+      {
+       "en": "A manual save in a spare slot, made before your first attempt.",
+       "cs": "Ruční uložení do volného slotu, ještě než to poprvé zkusíš."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "How to do the ladder glitch",
+      "cs": "Jak glitch se žebříkem udělat"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Climb a rung or two of the ladder and step straight off again, so you stand right at its foot.",
+       "cs": "Vylez na žebřík o jednu dvě příčky a hned zase slez, ať stojíš přímo u jeho paty."
+      },
+      {
+       "en": "Stand side-on to the ladder – most guides say facing left – without grabbing it.",
+       "cs": "Postav se k žebříku bokem – většina návodů radí čelem doleva – ale nechytej se ho."
+      },
+      {
+       "en": "Drop the bag from your inventory: hold L1 / LB, switch tabs with R1 / RB and hold Circle / B on the stash bag.",
+       "cs": "Polož tašku z inventáře: podrž L1 / LB, tlačítkem R1 / RB přepni záložku a na stash bagu podrž Kolečko / B."
+      },
+      {
+       "en": "Turn to the bag, with your back to the ladder, and pick it up with Triangle / Y.",
+       "cs": "Otoč se k tašce, zády k žebříku, a zvedni ji Trojúhelníkem / Y."
+      },
+      {
+       "en": "The moment your character grabs the bag by the handle – before it swings onto their back – push the left stick toward the ladder and start climbing. If the timing is right, the bag's value doubles.",
+       "cs": "Ve chvíli, kdy postava tašku chytí za ucho – ještě než si ji přehodí na záda – zatlač levou páčku k žebříku a začni lézt. Když trefíš načasování, hodnota tašky se zdvojnásobí."
+      },
+      {
+       "en": "Climb down and repeat. Every successful climb doubles the bag again.",
+       "cs": "Slez a opakuj. Každé úspěšné vylezení tašku znovu zdvojnásobí."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Check the bag's value after each climb to see whether it worked. Beebom noticed one quirk: if you hand the bag to your partner, it shows the original amount, but once you take it back the doubled value returns.",
+      "cs": "Jestli to vyšlo, poznáš podle hodnoty tašky po každém vylezení. Beebom si všiml jedné zvláštnosti: když tašku předáš parťákovi, ukáže původní částku, ale jakmile si ji vezmeš zpátky, zdvojená hodnota se vrátí."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Two-character variant: Hand Over Bag",
+      "cs": "Varianta pro dvě postavy: Hand Over Bag"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "If Jason and Lucia are together, there's a second method that doesn't need a ladder. Games.gg described it on December 9, the day after patch 1.003.001, and KeenGamer and Stealthy Gaming followed: you hand the bag to your partner, cancel the animation and hand it over again before the first handover finishes. It's fiddlier than the ladder – both handovers have to land within about a second.",
+      "cs": "Když jsou Jason a Lucie spolu, existuje i druhý způsob, ke kterému žebřík nepotřebuješ. Popsal ho web games.gg 9. prosince, den po patchi 1.003.001, a po něm KeenGamer a Stealthy Gaming: předáš tašku parťákovi, animaci přerušíš a tašku předáš znovu dřív, než první předání skončí. Je to piplavější než žebřík – obě předání musíš stihnout zhruba během vteřiny."
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Stand the character carrying the bag next to a car or a low wall, with the partner within arm's reach and nobody else around.",
+       "cs": "Stoupni si s taškou k autu nebo nízké zídce; parťák ať je na dosah ruky a v okolí nikdo další."
+      },
+      {
+       "en": "Hold Right on the D-pad to open the partner menu and choose Hand Over Bag (Circle / B).",
+       "cs": "Podržením šipky doprava na D-padu otevři nabídku pro parťáka a vyber Hand Over Bag (Circle / B)."
+      },
+      {
+       "en": "The moment the bag starts to slide off the shoulder, take cover with R1 / RB facing the car or wall. Some guides crouch instead of taking cover.",
+       "cs": "Ve chvíli, kdy taška začne sjíždět z ramene, se schovej do krytu (R1 / RB) čelem k autu nebo zídce. Některé návody místo krytu postavu přikrčí."
+      },
+      {
+       "en": "Straight away, open the partner menu again and choose Hand Over Bag a second time.",
+       "cs": "Hned znovu otevři nabídku pro parťáka a vyber Hand Over Bag podruhé."
+      },
+      {
+       "en": "Switch to the other character and check the bag. In games.gg's example, a $19,380 bag became $38,760 after one attempt.",
+       "cs": "Přepni na druhou postavu a zkontroluj tašku. V příkladu webu games.gg vzrostla taška z $19 380 na $38 760 po jediném pokusu."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Check the value after every attempt. Stealthy Gaming, citing GamesRadar+, warns that repeating it on one bag can stop the doubling or even lower the value – once the bag stops growing, sell it at a fence.",
+      "cs": "Hodnotu kontroluj po každém pokusu. Stealthy Gaming s odkazem na GamesRadar+ varuje, že opakováním na jedné tašce se může zdvojování zastavit nebo hodnota dokonce klesnout – jakmile taška přestane růst, prodej ji u překupníka."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where to sell it",
+      "cs": "Kde tašku prodat"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Sell the bag at a fence as usual. From Chapter 3, Tyrone in La Perle pays best for narcotics and Yasmani in Little Cuba for jewelry and marked bills, and both pay on the spot. ComicBook suggests letting the bag grow past $1,000,000 before you sell it. Power Up Gaming reported a player who reached about a million, but nobody has published an exact limit.",
+      "cs": "Tašku prodej u překupníka jako obvykle. Od 3. kapitoly nejlíp platí za drogy Tyrone v La Perle a za šperky a označené bankovky Yasmani v Little Cuba – oba platí hned na místě. ComicBook radí nechat tašku narůst přes 1 000 000 USD a teprve potom ji prodat. Power Up Gaming zmínil hráče, který se dostal zhruba na milion, ale přesný strop zatím nikdo nezveřejnil."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "This is an exploit, not a feature. The older stash bag trick seems to have stopped working with the December 8 update, and every write-up expects this one to go the same way in a future patch. GTA 6 is single-player and no one reports bans, but save to a spare slot first in case the bag vanishes or a save breaks.",
+      "cs": "Jde o chybu hry, ne o funkci. Starší trik se stash bagem po aktualizaci z 8. prosince podle všeho přestal fungovat a všechny weby čekají, že tenhle skončí stejně s některým dalším patchem. GTA 6 je jen pro jednoho hráče a o banech nikdo nepíše, přesto si nejdřív ulož hru do volného slotu – pro případ, že taška zmizí nebo se poškodí uložená pozice."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "This guide reflects reports for version 1.003.001 on PS5 and Xbox Series X|S as of December 20, 2026. If Rockstar releases a new update, read its notes before you try.",
+      "cs": "Návod vychází ze zpráv k verzi 1.003.001 na PS5 a Xbox Series X|S ke 20. prosinci 2026. Pokud Rockstar vydá novou aktualizaci, před pokusem si přečti její poznámky."
+     }
+    }
+   ],
+   "related": [
+    "how-fence-stolen-loot-gta-6",
+    "gta-6-fence-locations-and-loot-bags",
+    "vid-gta-6-money-glitch-claims-what-to-expect",
+    "gta-6-update-1-003-001",
+    "best-ways-to-make-money-in-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "GameRant – GTA 6 players find new infinite money glitch that uses ladders",
+     "url": "https://gamerant.com/gta-6-infinite-money-glitch-ladders/"
+    },
+    {
+     "title": "ComicBook – GTA 6 has a new infinite money glitch that is the easiest yet",
+     "url": "https://comicbook.com/gaming/news/gta-6-grand-theft-auto-vi-money-glitch-ladder-explained/"
+    },
+    {
+     "title": "Beebom – We tested the new GTA 6 ladder money glitch that multiplies cash in seconds",
+     "url": "https://beebom.com/how-to-do-gta-6-ladder-money-glitch/"
+    },
+    {
+     "title": "VGTimes – New GTA 6 money glitch found involving a ladder",
+     "url": "https://vgtimes.com/gaming-news/178184-how-to-use-gta-6s-ladder-glitch-to-double-your-stash-bag.html"
+    },
+    {
+     "title": "LibertyCity – GTA 6 ladder money glitch: how to double your stash bag solo after the patch",
+     "url": "https://libertycity.net/guides/gta-6/10885-gta-6-ladder-money-glitch-how-to-double-your-stash-bag-solo-after-the-patch.html"
+    },
+    {
+     "title": "Insider Gaming – GTA 6 money glitch quietly patched by Rockstar Games, it seems",
+     "url": "https://insider-gaming.com/gta-6-glitch-quietly-patched-rockstar-games-seems/"
+    },
+    {
+     "title": "games.gg – GTA 6 new money glitch after patch 1.003.001 (Hand Over Bag)",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-new-money-glitch-after-patch-1-003-001/"
+    },
+    {
+     "title": "KeenGamer – How to do the new GTA 6 money duplication glitch after the patch (crouch method)",
+     "url": "https://www.keengamer.com/articles/guides/how-to-do-the-new-gta-6-money-duplication-glitch-after-patch-crouch-method/"
+    },
+    {
+     "title": "Stealthy Gaming – GTA 6 money glitch after the patch: new methods",
+     "url": "https://stealthygaming.com/gta-6-money-glitch/"
+    }
+   ],
+   "updated": "2026-12-20"
   }
  ]
 }
