@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "articles": [
   {
    "id": "gta-6-controls-on-foot-combat-ps5-xbox",
@@ -5021,14 +5021,71 @@
         "en": "First official notes (below)",
         "cs": "První oficiální poznámky (níže)"
        }
+      ],
+      [
+       {
+        "en": "1.003.000",
+        "cs": "1.003.000"
+       },
+       {
+        "en": "Nov 30, 2026",
+        "cs": "30. 11. 2026"
+       },
+       {
+        "en": "~1.18 GB / ~2.34 GB",
+        "cs": "~1,18 GB / ~2,34 GB"
+       },
+       {
+        "en": "About 117 fixes (title update 930.087.001)",
+        "cs": "Asi 117 oprav (title update 930.087.001)"
+       }
+      ],
+      [
+       {
+        "en": "1.003.001",
+        "cs": "1.003.001"
+       },
+       {
+        "en": "Dec 8, 2026",
+        "cs": "8. 12. 2026"
+       },
+       {
+        "en": "~0.6 GB / ~1.8 GB",
+        "cs": "~0,6 GB / ~1,8 GB"
+       },
+       {
+        "en": "13 fixes; still the latest version on Dec 21",
+        "cs": "13 oprav; k 21. 12. stále nejnovější verze"
+       }
       ]
      ]
     },
     {
      "type": "p",
      "text": {
-      "en": "Official notes live on Rockstar Support: 'Grand Theft Auto VI Launch Updates (PS5 / Xbox Series X|S)', last updated Nov 23, 2026. The page lists no known issues.",
-      "cs": "Oficiální poznámky jsou na Rockstar Support: „Grand Theft Auto VI Launch Updates (PS5 / Xbox Series X|S)“, naposledy aktualizováno 23. 11. 2026. Stránka neuvádí žádné známé problémy."
+      "en": "Official notes live on two Rockstar Support pages: 'Grand Theft Auto VI Launch Updates (PS5 / Xbox Series X|S)' covers the November 23 update, and 'GTAVI Title Update 930.087.001 Notes' covers November 30 and December 8 (last updated December 8, 2026). Neither page lists known issues.",
+      "cs": "Oficiální poznámky jsou na dvou stránkách Rockstar Support: „Grand Theft Auto VI Launch Updates (PS5 / Xbox Series X|S)“ pokrývá aktualizaci z 23. 11. a „GTAVI Title Update 930.087.001 Notes“ aktualizace z 30. 11. a 8. 12. (naposledy upraveno 8. 12. 2026). Žádná z nich neuvádí známé problémy."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Is there a new update?",
+      "cs": "Vyšla nová aktualizace?"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Not yet. As of December 21, 2026, version 1.003.001 from December 8 is still the latest, and Rockstar hasn't announced a date or notes for the next one – '1.004' is only the number fan sites expect. According to GamePro, the earlier patches began rolling out around 11:00 CET on weekdays, so that's the time to check.",
+      "cs": "Zatím ne. K 21. prosinci 2026 je nejnovější verze 1.003.001 z 8. prosince a Rockstar k další neoznámil datum ani poznámky – „1.004“ je jen číslo, které čekají fanouškovské weby. Podle GamePro se dřívější patche začínaly šířit ve všední dny kolem 11:00 středoevropského času, takže tehdy má smysl kontrolovat."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "What the later patches fix is covered in detail in our articles on update 1.003.000 and update 1.003.001.",
+      "cs": "Co opravují pozdější patche, podrobně rozebírají naše články o aktualizaci 1.003.000 a 1.003.001."
      }
     },
     {
@@ -5094,13 +5151,17 @@
     {
      "type": "warn",
      "text": {
-      "en": "The update rolls out in waves, so it may not appear for everyone at once. A report dated Nov 25 mentions a further Rockstar update aimed at crashes, but we found no official notes or version number for it as of Nov 28.",
-      "cs": "Aktualizace se šíří postupně, takže se nemusí objevit všem najednou. Zpráva z 25. 11. zmiňuje další update zaměřený na pády, ale k 28. 11. jsme k němu nenašli oficiální poznámky ani číslo verze."
+      "en": "Updates roll out in waves, so a new version may not reach everyone at once. If yours hasn't downloaded, restart the console or check for updates manually.",
+      "cs": "Aktualizace se šíří po vlnách, takže se nová verze nemusí objevit všem najednou. Když se ti nestáhla, restartuj konzoli nebo vyhledej aktualizace ručně."
      }
     }
    ],
    "related": [
-    "gta-6-crashing-freezing-fixes-ps5-xbox"
+    "gta-6-crashing-freezing-fixes-ps5-xbox",
+    "gta-6-update-1-003-001",
+    "gta-6-update-1-003-000",
+    "gta-6-update-01-002-002",
+    "gta-6-known-bugs-and-workarounds"
    ],
    "sources": [
     {
@@ -5122,9 +5183,21 @@
     {
      "title": "Complex – Rockstar announces GTA VI updates",
      "url": "https://www.complex.com/pop-culture/a/tracewilliamcowen/gta-vi-updates-announced"
+    },
+    {
+     "title": "Rockstar Support – GTAVI Title Update 930.087.001 Notes (PS5 / Xbox Series X|S)",
+     "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+    },
+    {
+     "title": "GamePro – GTA 6 update 1.004 live ticker",
+     "url": "https://www.gamepro.de/artikel/gta-6-update-1004-patch-liveticker,3465287.html"
+    },
+    {
+     "title": "PlayStationInfo – GTA 6: the next update is taking its time (December 17, 2026)",
+     "url": "https://www.playstationinfo.de/2026/12/17/gta-6-naechstes-update-laesst-auf-sich-warten-und-rockstar-bricht-mit-einer-bisherigen-gewohnheit/"
     }
    ],
-   "updated": "2026-11-28"
+   "updated": "2026-12-21"
   },
   {
    "id": "gta-6-crashing-freezing-fixes-ps5-xbox",

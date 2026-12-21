@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "articles": [
   {
    "id": "gta-6-collectibles-and-100-completion-exactly",
@@ -3238,8 +3238,8 @@
     {
      "type": "p",
      "text": {
-      "en": "No. As of December 17, 2026, Rockstar hasn't announced a holiday update, a Christmas mission or snow for GTA 6, and the patch notes up to the December 8 update don't mention any. Videos of a snowy Leonida come from modded copies of the game.",
-      "cs": "Ne. K 17. prosinci 2026 Rockstar pro GTA 6 neohlásil sváteční aktualizaci, vánoční misi ani sníh a nic takového nezmiňují ani poznámky k patchům až po aktualizaci z 8. prosince. Videa se zasněženou Leonidou pocházejí z upravených (modovaných) kopií hry."
+      "en": "No. As of December 21, 2026, Rockstar hasn't announced a holiday update, a Christmas mission or snow for GTA 6, and the patch notes up to the December 8 update don't mention any. Videos of a snowy Leonida come from modded copies of the game.",
+      "cs": "Ne. K 21. prosinci 2026 Rockstar pro GTA 6 neohlásil sváteční aktualizaci, vánoční misi ani sníh a nic takového nezmiňují ani poznámky k patchům až po aktualizaci z 8. prosince. Videa se zasněženou Leonidou pocházejí z upravených (modovaných) kopií hry."
      }
     },
     {
@@ -3247,6 +3247,13 @@
      "text": {
       "en": "The festive period Rockstar announced for December 17 to January 6 is for GTA Online – the multiplayer side of GTA V. It brings snowball deathmatches, a free Maibatsu MonstroCiti and a rare snowfall later in the month, but none of it reaches GTA 6.",
       "cs": "Sváteční období, které Rockstar ohlásil na 17. prosince až 6. ledna, patří do GTA Online – multiplayeru GTA V. Přináší deathmatche se sněhovými koulemi, Maibatsu MonstroCiti zdarma a později v prosinci i vzácné sněžení, do GTA 6 se ale nic z toho nedostane."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "You may have seen headlines telling players to visit this house on December 25. That's a fan theory, not an announcement: it rests on the Thanksgiving radio ad and on snow effects reportedly found in the game files, and the sites running it admit that Rockstar hasn't confirmed anything. The same goes for a December 18 report of a GTA 6 winter event starting December 22. Dropping by on Christmas Day costs nothing – just don't count on a surprise.",
+      "cs": "Možná jsi narazil na titulky, které hráčům radí zajet k tomuhle domu 25. prosince. Jde o teorii fanoušků, ne o oznámení: stojí na reklamě k Díkůvzdání v rádiu a na sněhových efektech, které se prý našly v souborech hry, a i weby, které ji šíří, přiznávají, že Rockstar nic nepotvrdil. Totéž platí pro zprávu z 18. prosince o zimní akci v GTA 6 od 22. prosince. Zastavit se tu na Boží hod nic nestojí – jen nepočítej s překvapením."
      }
     },
     {
@@ -3291,9 +3298,21 @@
     {
      "title": "Rockstar Support – GTAVI Title Update 930.087.001 Notes (PS5 / Xbox Series X|S)",
      "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+    },
+    {
+     "title": "GamingHQ – GTA 6 players should visit this mysterious location on Christmas Day (December 20, 2026)",
+     "url": "https://gaminghq.eu/2026/12/20/gta-6-christmas-house-festive-surprise/"
+    },
+    {
+     "title": "GTA6.house – GTA 6 Christmas event? Head to Key Lento on December 25 (rumour)",
+     "url": "https://gta6.house/news/gta-6-christmas-house-key-lento-december-25"
+    },
+    {
+     "title": "Joking Joystick – Does GTA VI have a Christmas event or snow in December 2026?",
+     "url": "https://jokingjoystick.com/news/gta-vi/does-gta-vi-have-a-christmas-event-or-snow-in-december-2026-what-rockstar-has-actually-confirmed/"
     }
    ],
-   "updated": "2026-12-17"
+   "updated": "2026-12-21"
   },
   {
    "id": "gta-6-stranger-things-cave-manifest-canyon",
@@ -4186,6 +4205,192 @@
     }
    ],
    "updated": "2026-12-20"
+  },
+  {
+   "id": "gta-6-electric-fang-arcade-secret-butterfly-lady-tattoo",
+   "slug": {
+    "en": "gta-6-electric-fang-arcade-secret-butterfly-lady-tattoo",
+    "cs": "tajemstvi-electric-fang-v-gta-6-arkadovy-automat-a-tetovani-butterfly-lady"
+   },
+   "chapter": "tajemstvi",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 Electric Fang secret: the arcade machine, the Butterfly Lady tattoo and a free FAILE shirt",
+    "cs": "Tajemství Electric Fang v GTA 6: arkádový automat, tetování Butterfly Lady a tričko FAILE zdarma"
+   },
+   "summary": {
+    "en": "The DELUXX arcade cabinet in the back room of Electric Fang Tattoo hides an easter egg: play it once to unlock the Butterfly Lady back tattoo, play it again for a lobster scene and a free FAILE T-shirt at Stock 305. Ultimate Edition only.",
+    "cs": "Arkádový automat DELUXX v zadní místnosti Electric Fang Tattoo skrývá easter egg: první hra odemkne tetování na záda Butterfly Lady, druhá spustí scénu s humrem a přinese tričko FAILE zdarma ve Stock 305. Jen s Ultimate Edition."
+   },
+   "tags": [
+    "easter-egg",
+    "tattoo",
+    "electric-fang",
+    "stock-305",
+    "faile",
+    "ultimate-edition",
+    "outfit",
+    "stockyard"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "15 min",
+    "cs": "15 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Electric Fang Tattoo, an Ultimate Edition tattoo parlor in Stockyard, has more going on than its catalog. Its walls are covered in black-and-white art by FAILE, the real-world artist duo, and the arcade cabinet in the back room is interactive. Play it twice and you unlock a tattoo that isn't on sale at first, plus a free T-shirt. Creator xGarbett posted the find on X on December 14, 2026, and several written guides have since walked through the same steps.",
+      "cs": "Electric Fang Tattoo, tetovací salon z Ultimate Edition ve Stockyardu, skrývá víc než jen katalog. Stěny pokrývá černobílé umění skutečné umělecké dvojice FAILE a arkádový automat v zadní místnosti jde použít. Když si na něm zahraješ dvakrát, odemkneš tetování, které zpočátku není v nabídce, a k tomu tričko zdarma. Tvůrce xGarbett nález zveřejnil na X 14. prosince 2026 a od té doby stejný postup popsalo několik písemných návodů."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where to find Electric Fang",
+      "cs": "Kde Electric Fang najdeš"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Stockyard, Vice City (Vice-Dale County) – in the same building as Hub Gallery, just south of Sound4Sound Studio.",
+       "cs": "Stockyard, Vice City (Vice-Dale County) – ve stejné budově jako Hub Gallery, kousek jižně od Sound4Sound Studio."
+      },
+      {
+       "en": "Use the side entrance by the red neon sign next to a pink outdoor staircase.",
+       "cs": "Vchod je z boku, u červeného neonu vedle růžového venkovního schodiště."
+      },
+      {
+       "en": "On the map, filter Style > Tattoos to show the parlor's icon. Stock 305, where you pick up the shirt, is in Stockyard too.",
+       "cs": "Na mapě zapni filtr Style > Tattoos a ukáže se ikona salonu. Stock 305, kde si vyzvedneš tričko, je také ve Stockyardu."
+      },
+      {
+       "en": "You need the Ultimate Edition or the Ultimate upgrade – without it, both shops stay locked.",
+       "cs": "Potřebuješ Ultimate Edition nebo upgrade na ni – bez ní zůstanou oba obchody zavřené."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Step by step",
+      "cs": "Postup krok za krokem"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Go at night. Several guides say the first step only triggers after dark, and waiting costs nothing.",
+       "cs": "Přijď v noci. Podle několika návodů se první krok spustí jen po setmění a počkat tě nic nestojí."
+      },
+      {
+       "en": "Walk through to the back room and interact with the DELUXX arcade cabinet (Triangle on PS5, Y on Xbox).",
+       "cs": "Projdi do zadní místnosti a použij arkádový automat DELUXX (trojúhelník na PS5, Y na Xboxu)."
+      },
+      {
+       "en": "The lights cut out and the black-and-white parlor glows neon for a few seconds, as if under a black light. Wait until it goes back to normal.",
+       "cs": "Světla zhasnou a černobílý salon na pár vteřin zazáří neonem jako pod UV lampou. Počkej, až se vrátí do normálu."
+      },
+      {
+       "en": "Talk to the tattoo artist in the white ski mask and open the Back section. At the very end of the list there's a new design, Butterfly Lady – a large back piece marked Exclusive. Buy it (one guide lists it at $6,620).",
+       "cs": "Promluv s tatérem v bílé kukle a otevři sekci Back (záda). Úplně na konci seznamu přibyl nový motiv Butterfly Lady – velké tetování přes záda s označením Exclusive. Kup si ho (jeden návod uvádí cenu $6,620)."
+      },
+      {
+       "en": "Leave the shop, then come back later that night or on another night and play the arcade again. Not every guide includes this step, but Game Rant's does, so stepping outside first is the safe route.",
+       "cs": "Odejdi ze salonu, vrať se později téže noci nebo jindy v noci a zahraj si znovu. Ne každý návod tenhle krok uvádí, Game Rant ale ano, takže vyjít nejdřív ven je jistota."
+      },
+      {
+       "en": "This time a short scene plays: a plane drops a package and a white lobster appears. A notification tells you a clothing gift is waiting at Store 305 – the clothing store marked Stock 305 on the map.",
+       "cs": "Tentokrát se přehraje krátká scéna: letadlo shodí balík a objeví se bílý humr. Upozornění ti oznámí, že ve Store 305 na tebe čeká dárek v podobě oblečení – jde o obchod, který mapa označuje jako Stock 305."
+      },
+      {
+       "en": "Drive to Stock 305 and open the T-shirt section. The Faile T-Shirt Storm Gray is yours for free – if the price says $310, you're looking at a different shirt.",
+       "cs": "Zajeď do Stock 305 a otevři sekci triček. Faile T-Shirt Storm Gray tam dostaneš zdarma – pokud vidíš cenu $310, díváš se na jiné tričko."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Good to know",
+      "cs": "Co je dobré vědět"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "The video walkthroughs show Jason. One guide says Lucia gets a white FAILE crop top instead of the T-shirt, but no other source has confirmed it yet.",
+       "cs": "Video návody ukazují Jasona. Jeden uvádí, že Lucia místo trička dostane bílý crop top FAILE, další zdroj to ale zatím nepotvrdil."
+      },
+      {
+       "en": "Videos show it working as early as Chapter 1. Game Rant calls Chapter 3, when the story takes you to Vice City anyway, the easiest time to do it.",
+       "cs": "Videa ukazují, že to jde už v 1. kapitole. Podle Game Rant je nejpohodlnější kapitola 3, kdy tě do Vice City zavede příběh."
+      },
+      {
+       "en": "Nobody has worked out what the lobster means. No further step has turned up, so the tattoo and the shirt are the whole reward for now.",
+       "cs": "Co znamená humr, zatím nikdo nevyluštil. Žádný další krok se neobjevil, takže tetování a tričko jsou zatím celá odměna."
+      },
+      {
+       "en": "The cabinet's name nods to Deluxx Fluxx, FAILE's real arcade art installation.",
+       "cs": "Název automatu odkazuje na Deluxx Fluxx, skutečnou arkádovou instalaci dvojice FAILE."
+      }
+     ]
+    },
+    {
+     "type": "video",
+     "youtubeId": "wmwYaDRw0tA",
+     "title": "Getting This SECRET Tattoo Triggers a Strange Easter Egg in GTA 6!",
+     "creator": "xGarbett"
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Electric Fang also sells its own exclusive designs on top of this secret one – our tattoo shop guide lists the style of all 11 studios.",
+      "cs": "Electric Fang má kromě tohoto tajného motivu i vlastní exkluzivní návrhy – styl všech 11 studií najdeš v našem návodu k tetovacím salonům."
+     }
+    }
+   ],
+   "related": [
+    "how-tattoo-shops-gta-6",
+    "gta-6-standard-vs-ultimate-edition",
+    "gta-6-ultimate-edition-when-each-bonus-unlocks",
+    "how-change-clothes-gta-6",
+    "gta-6-vice-city-portal-easter-egg-tommy-vercetti-shirt"
+   ],
+   "sources": [
+    {
+     "title": "Game Rant – GTA 6 Ultimate Edition shop has easy-to-miss unlockables",
+     "url": "https://gamerant.com/gta-6-ultimate-edition-unlockables-electric-fang/"
+    },
+    {
+     "title": "ComingSoon – GTA 6 players discover a bizarre tattoo shop and its unexpected surprise",
+     "url": "https://www.comingsoon.net/games/news/2246015-gta-6-bizarre-tattoo-shop-unexpected-surprise"
+    },
+    {
+     "title": "Duuro Plays – GTA 6 Electric Fang arcade secret and FAILE T-shirt",
+     "url": "https://duuro.net/blog/gta-6-electric-fang-arcade-secret"
+    },
+    {
+     "title": "Leonida Hub – GTA 6 secret tattoo: the Electric Fang arcade, where it is and what happens",
+     "url": "https://leonidahub.org/en/news/gta-6-s-secret-tattoo-that-triggers-an-easter-egg-the-electric-fang-arcade-where-it-is-and-what-happens"
+    },
+    {
+     "title": "xGarbett on X – the Electric Fang arcade machine (December 14, 2026)",
+     "url": "https://x.com/xGarbett/status/2132608492137758794"
+    },
+    {
+     "title": "xGarbett – Getting This SECRET Tattoo Triggers a Strange Easter Egg in GTA 6! (YouTube)",
+     "url": "https://www.youtube.com/watch?v=wmwYaDRw0tA"
+    }
+   ],
+   "updated": "2026-12-21"
   }
  ]
 }

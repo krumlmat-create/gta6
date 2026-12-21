@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "articles": [
   {
    "id": "gta-6-is-out-the-key-release-facts",
@@ -1071,8 +1071,8 @@
     {
      "type": "p",
      "text": {
-      "en": "Rockstar lists only PS5 and Xbox Series X|S as GTA 6 platforms. As of December 13, 2026, a PC version hasn't been officially announced and has no date – Rockstar didn't mention one at The Game Awards on December 10 either.",
-      "cs": "Rockstar uvádí jako platformy GTA VI pouze PS5 a Xbox Series X|S. PC verze nebyla ke 13. prosinci 2026 oficiálně oznámena a nemá žádné datum – Rockstar se o ní nezmínil ani na The Game Awards 10. prosince."
+      "en": "Rockstar lists only PS5 and Xbox Series X|S as GTA 6 platforms. As of December 21, 2026, a PC version hasn't been officially announced and has no date – Rockstar didn't mention one at The Game Awards on December 10 either.",
+      "cs": "Rockstar uvádí jako platformy GTA VI pouze PS5 a Xbox Series X|S. PC verze nebyla ke 21. prosinci 2026 oficiálně oznámena a nemá žádné datum – Rockstar se o ní nezmínil ani na The Game Awards 10. prosince."
      }
     },
     {
@@ -1087,6 +1087,13 @@
      "text": {
       "en": "On December 1, 2026, Take-Two filed copyright takedown notices on GitHub against projects that were trying to port leaked console builds to PC. The notices say the builds were spread 'prior to Take-Two's commercial release', which PC Gamer and Notebookcheck read as a hint that an official PC version is planned. It's an inference from legal wording, not an announcement – and Notebookcheck points out the phrase is common boilerplate.",
       "cs": "Take-Two 1. prosince 2026 podal na GitHubu žádosti o stažení projektů, které se snažily převést uniklé konzolové verze na PC. V textu stojí, že se verze šířily „před komerčním vydáním Take-Two“, což PC Gamer a Notebookcheck vykládají jako náznak, že oficiální PC verze se chystá. Jde ale jen o výklad právní formulace, ne o oznámení – a Notebookcheck upozorňuje, že jde o běžnou šablonovou frázi."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Take-Two has kept up the pressure since. According to IBTimes, another GitHub notice dated December 15 lists nine more port projects, and on December 19 several outlets reported that the publisher had moved on to cease-and-desist letters: two developers of one of the best-known unofficial ports reportedly received them and left the project. Neither Take-Two nor Rockstar has commented, the letters haven't been published, and none of this says anything about an official PC release date.",
+      "cs": "Take-Two od té doby tlak nepolevuje. Podle IBTimes uvádí další oznámení na GitHubu z 15. prosince devět dalších projektů portu a 19. prosince několik webů napsalo, že vydavatel přešel k výzvám k zastavení činnosti (cease-and-desist): dva vývojáři jednoho z nejznámějších neoficiálních portů je prý dostali a z projektu odešli. Take-Two ani Rockstar se nevyjádřili, dopisy nebyly zveřejněny a o datu oficiální PC verze z toho nic nevyplývá."
      }
     },
     {
@@ -1121,9 +1128,21 @@
     {
      "title": "GamesRadar+ – The Game Awards 2026 live coverage",
      "url": "https://www.gamesradar.com/news/live/game-awards-2026-live-coverage-everything-announced/"
+    },
+    {
+     "title": "TwistedVoxel – Take-Two reportedly sends cease-and-desist letters to GTA VI PC port developers (December 19, 2026)",
+     "url": "https://twistedvoxel.com/gta-vi-pc-port-take-two-legal-notices/"
+    },
+    {
+     "title": "Tech4Gamers – Take-Two reportedly sent cease and desist letter to GTA 6 PC port devs",
+     "url": "https://tech4gamers.com/take-two-cease-and-desist-letter-gta-6-pc-port-devs/"
+    },
+    {
+     "title": "IBTimes Australia – GTA 6 PC port crackdown escalates as Take-Two sends cease-and-desist letters",
+     "url": "https://www.ibtimes.com.au/take-two-legal-warnings-gta-vi-pc-ports-1881145"
     }
    ],
-   "updated": "2026-12-13",
+   "updated": "2026-12-21",
    "legacyId": "pc-verze-stav",
    "related": [
     "gta-6-game-awards-2026-game-of-the-year"
