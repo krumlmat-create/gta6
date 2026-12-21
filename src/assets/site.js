@@ -196,7 +196,7 @@
       const summary = c.map((x) => `${x.name}: ${keys.map((k) => `${sn(k)} ${x.stats[k] ?? '–'}`).join(', ')}`).join('; ');
       const chart = `<figure class="c3d" role="img" aria-label="${esc((C3.chart || '') + ' – ' + summary)}"><div class="c3d__view"><div class="c3d__stage">${keys.map((k) => `<div class="c3d__grp">${c.map((x, i) => { const v = x.stats[k]; return `<div class="c3d__p" style="--h:${v == null ? 0 : v * 10};--c:${COL[i]}"><i class="f"><b>${v == null ? '–' : v}</b></i><i class="s"></i><i class="t"></i></div>`; }).join('')}<span class="c3d__lbl">${esc(sn(k))}</span></div>`).join('')}<div class="c3d__floor"></div></div></div>
 <figcaption class="c3d__leg">${c.map((x, i) => `<span><i style="background:${COL[i]}"></i>${esc(x.name)}</span>`).join('')}<small>${esc(C3.hint || '')}</small></figcaption></figure>`;
-      cmpRoot.innerHTML = `${demo ? `<p class="c3d__demo">${esc(C3.demo || S.t.cmpEmpty || '')}</p>` : ''}${chart}<p class="c3d__share"><button class="btn btn--ghost btn--sm" type="button" data-cmp-share>🔗 ${esc(C3.share || 'Link')}</button></p><div class="cmpgrid">${c.map((x, i) => `<div class="ent__card" style="border-top:3px solid ${COL[i]}"><a href="${href(x.u)}"><b style="font-size:20px">${esc(x.name)}</b></a><p style="margin:2px 0 12px;color:var(--ink-3)">${esc(x.sub || '')}</p>${keys.map((k) => { const v = x.stats[k]; return `<div class="statrow"><span>${esc(sn(k))}</span><i style="--v:${v == null ? 0 : v * 10}%"></i><b${v != null && v === max[k] && c.length > 1 ? ' style="color:var(--gulf)"' : ''}>${v == null ? '–' : v}</b></div>`; }).join('')}${demo ? '' : `<button class="btn btn--ghost btn--sm" data-cmp-rm="${esc(x.key)}">${esc(S.t.cmpRemove || 'Remove')}</button>`}</div>`).join('')}</div>`;
+      cmpRoot.innerHTML = `${demo ? `<p class="c3d__demo">${esc(C3.demo || S.t.cmpEmpty || '')}</p>` : ''}${chart}<p class="c3d__share"><button class="btn btn--ghost btn--sm" type="button" data-cmp-share>🔗 ${esc(C3.share || 'Link')}</button>${(() => { const r = c.filter((x) => x.key.startsWith('vehicle:') && x.stats.speed != null && x.stats.acceleration != null); return r.length >= 2 && T.race ? ` <a class="btn btn--ghost btn--sm" href="${href(T.race.u)}?r=${r.slice(0, 4).map((x) => encodeURIComponent(x.key.slice(8))).join(',')}#race">🏁 ${esc(T.race.l)}</a>` : ''; })()}</p><div class="cmpgrid">${c.map((x, i) => `<div class="ent__card" style="border-top:3px solid ${COL[i]}"><a href="${href(x.u)}"><b style="font-size:20px">${esc(x.name)}</b></a><p style="margin:2px 0 12px;color:var(--ink-3)">${esc(x.sub || '')}</p>${keys.map((k) => { const v = x.stats[k]; return `<div class="statrow"><span>${esc(sn(k))}</span><i style="--v:${v == null ? 0 : v * 10}%"></i><b${v != null && v === max[k] && c.length > 1 ? ' style="color:var(--gulf)"' : ''}>${v == null ? '–' : v}</b></div>`; }).join('')}${demo ? '' : `<button class="btn btn--ghost btn--sm" data-cmp-rm="${esc(x.key)}">${esc(S.t.cmpRemove || 'Remove')}</button>`}</div>`).join('')}</div>`;
       $$('[data-cmp-rm]', cmpRoot).forEach((b) => b.addEventListener('click', () => { store.set('cmp', cmpGet().filter((k) => k !== b.dataset.cmpRm)); location.replace(location.pathname); }));
       $('[data-cmp-share]', cmpRoot)?.addEventListener('click', () => { const u = location.origin + location.pathname + '?c=' + keysSel.join(','); (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(() => toast(T.copied || 'Copied'), () => prompt('', u)); });
       // 3D: růst sloupců po zobrazení, otáčení myší a náklonem telefonu
@@ -227,8 +227,6 @@
   $$('[data-trk-n]').forEach((st) => { const k = st.dataset.trkN, max = +st.dataset.max, inp = $('input', st); const put = (v) => { v = Math.max(0, Math.min(max, Math.round(+v || 0))); if (v) trk[k] = v; else delete trk[k]; trkSave(); st._paint(); trkUpdate(); }; st._paint = () => { const v = Math.min(+trk[k] || 0, max); inp.value = v; st.classList.toggle('is-full', v >= max); st.closest('tr')?.classList.toggle('is-done', v >= max); }; st._paint(); st.addEventListener('click', (e) => { const b = e.target.closest('button[data-d]'); if (b) put((+trk[k] || 0) + +b.dataset.d); }); inp.addEventListener('change', () => put(inp.value)); inp.addEventListener('focus', () => inp.select()); });
   trkUpdate();
   $$('[data-trk-reset]').forEach((b) => { let armed = false; b.addEventListener('click', () => { if (!armed) { armed = true; const o = b.textContent; b.textContent = S.t.resetConfirm || 'Confirm'; setTimeout(() => { armed = false; b.textContent = o; }, 3000); return; } const k = b.dataset.trkReset; Object.keys(trk).forEach((x) => (!k || x.startsWith(k + ':')) && delete trk[x]); trkSave(); $$('[data-trk]').forEach((c) => { if (!k || c.dataset.trk.startsWith(k + ':')) { c.checked = false; c.closest('tr')?.classList.remove('is-done'); } }); $$('[data-trk-n]').forEach((st) => st._paint && st._paint()); trkUpdate(); }); });
-  $$('[data-trk-export]').forEach((b) => b.addEventListener('click', () => { navigator.clipboard?.writeText(JSON.stringify(trk)).then(() => toast(T.copied || 'Copied')); }));
-  $$('[data-trk-import]').forEach((b) => b.addEventListener('click', async () => { try { const txt = await navigator.clipboard.readText(); const d = JSON.parse(txt); Object.assign(trk, d); trkSave(); location.reload(); } catch { toast('✕'); } }));
   // přehled postupu
   $$('[data-trk-summary]').forEach((el) => { const k = el.dataset.trkSummary; const total = +el.dataset.total || 0; const done = Math.min(total, Object.entries(trk).filter(([x]) => x.startsWith(k + ':')).reduce((n, [, v]) => n + (+v || 1), 0)); const p = total ? Math.round(done / total * 100) : 0; const ring = $('.ring', el); if (ring) { ring.style.setProperty('--p', p); $('span', ring).textContent = p + '%'; } const t = $('[data-trk-txt]', el); if (t) t.textContent = (S.progressTpl || '{a}/{b}').replace('{a}', done).replace('{b}', total); });
 
@@ -299,6 +297,28 @@
     io.observe(sec);
   });
 
+  // ---------- Prostor statistik (auta, zbraně): 2D SVG hned, 3D (three.js) až po kliknutí, jen s WebGL a bez reduced-motion / úspory dat ----------
+  $$('[data-s3d]').forEach((sec) => {
+    const stage = $('.s3d__stage', sec), go = $('[data-s3d-go]', sec), all = $('[data-s3d-all]', sec), chips = $$('[data-s3d-g]', sec);
+    let api = null, on = false;
+    const apply = () => { const act = chips.filter((c) => c.getAttribute('aria-pressed') === 'true').map((c) => c.dataset.s3dG); const set = act.length ? new Set(act) : null;
+      all.setAttribute('aria-pressed', String(!set)); $$('.s3d__svg a', sec).forEach((a) => a.classList.toggle('is-off', !!set && !set.has(a.dataset.g))); if (api) api.groups(set); };
+    all.addEventListener('click', () => { chips.forEach((c) => c.setAttribute('aria-pressed', 'false')); apply(); });
+    chips.forEach((c) => c.addEventListener('click', () => { c.setAttribute('aria-pressed', String(c.getAttribute('aria-pressed') !== 'true')); apply(); }));
+    if (RM || conn.saveData || /(^|-)2g$/.test(conn.effectiveType || '')) return;
+    let gl = null; try { const c = document.createElement('canvas'); gl = c.getContext('webgl2') || c.getContext('webgl'); } catch { gl = null; }
+    if (!gl) return;
+    go.hidden = false;
+    const set3d = (v) => { on = v; stage.classList.toggle('is-3d', v); go.classList.toggle('is-3d', v); go.setAttribute('aria-pressed', String(v)); if (api) api.run(v); if (v) $('.s3d__gl', sec).focus({ preventScroll: true }); };
+    go.addEventListener('click', () => {
+      if (api || on) { set3d(!on); return; }
+      stage.classList.add('is-loading'); go.disabled = true;
+      import(sec.dataset.src).then((m) => { api = m.default(sec); if (!api) throw 0; apply(); set3d(true); })
+        .catch(() => { go.hidden = true; const card = $('.s3d__card', sec); if (card) card.textContent = JSON.parse($('.s3d__data', sec).textContent).L.err; stage.classList.add('is-err'); })
+        .finally(() => { stage.classList.remove('is-loading'); go.disabled = false; });
+    });
+  });
+
   // ---------- 3D časová osa: dálnice času (CSS 3D, bez knihovny); bez JS a s reduced-motion jen seznam ----------
   $$('[data-tl3d]').forEach((sec) => {
     if (RM) return; sec.hidden = false;
@@ -329,6 +349,14 @@
     paint();
   });
 
+  // ---------- Rozcestník otázek: #q-<id> otevře otázku, otevřená otázka se propíše do adresy ----------
+  $$('[data-qhub]').forEach((hub) => {
+    const qs = $$('details.qhub__q', hub);
+    const fromHash = () => { const d = location.hash.startsWith('#q-') && document.getElementById(location.hash.slice(1)); if (d && qs.includes(d)) { qs.forEach((x) => { if (x !== d) x.open = false; }); d.open = true; requestAnimationFrame(() => d.scrollIntoView({ block: 'start', behavior: RM ? 'auto' : 'smooth' })); } };
+    qs.forEach((d) => d.addEventListener('toggle', () => { if (d.open) { qs.forEach((x) => { if (x !== d && x.open) x.open = false; }); if (location.hash !== '#' + d.id) history.replaceState(null, '', '#' + d.id); } else if (location.hash === '#' + d.id) history.replaceState(null, '', location.pathname + location.search); }));
+    fromHash(); addEventListener('hashchange', fromHash);
+  });
+
   // ---------- Hloubka karet: náklon za myší (desktop) a jemně podle náklonu telefonu ----------
   if (!RM) {
     const cards = $$('.pc, .tool, .dbc, .g');
@@ -341,6 +369,124 @@
       cards.forEach((el) => el.classList.add('tiltable')); let raf = 0, b0 = null, g0 = null; const root = document.documentElement;
       addEventListener('deviceorientation', (e) => { if (e.beta == null) return; if (b0 == null) { b0 = e.beta; g0 = e.gamma; } cancelAnimationFrame(raf); raf = requestAnimationFrame(() => { const cl = (v) => Math.max(-1, Math.min(1, v)); root.style.setProperty('--gx', cl((e.gamma - g0) / 30).toFixed(3)); root.style.setProperty('--gy', cl((e.beta - b0) / 30).toFixed(3)); }); }, { passive: true });
     }
+  }
+
+  // ---------- Závod na rovince: simulace z hodnocení Speed/Acceleration, 2D dráhy vždy, 3D (three.js, race3d.js) líně jen s WebGL a bez reduced-motion / úspory dat ----------
+  $$('[data-race]').forEach((sec) => {
+    const D = JSON.parse($('.race__data', sec).textContent), L = D.L;
+    const form = $('[data-race-form]', sec), sels = $$('[data-race-car]', sec), lanes = $$('.race__lane', sec), live = $('.race__live', sec), cnt = $('.race__count', sec), stage = $('.race__stage', sec), go = $('[data-race-go]', sec), dBtns = $$('[data-race-d]', sec);
+    const byId = new Map(D.cars.map((c) => [c.id, c])); let dist = 400, api = null, raf = 0, vis = true, busy = false;
+    form.hidden = false;
+    const qp = new URLSearchParams(location.search); const rq = (qp.get('r') || '').split(',').filter((id) => byId.has(id)).slice(0, 4);
+    if (rq.length) { const fill = rq.length === 1 ? [rq[0], ...D.cars.map((c) => c.id).filter((id) => id !== rq[0]).slice(0, 3)] : rq; sels.forEach((el, i) => { el.value = fill[i] || ''; }); }
+    if (qp.get('d') === '1600' || qp.get('d') === '2000') dist = +qp.get('d');
+    const vmax = (c) => 30 + 6 * c.s, tau = (c) => 2 + 0.9 * (10 - c.a);
+    const xAt = (c, t) => vmax(c) * (t - tau(c) * (1 - Math.exp(-t / tau(c))));
+    const tTo = (c, d) => { let lo = 0, hi = 200; for (let i = 0; i < 50; i++) { const m = (lo + hi) / 2; if (xAt(c, m) < d) lo = m; else hi = m; } return hi; };
+    const f2 = (x) => (S.lang === 'en' ? x.toFixed(2) : x.toFixed(2).replace('.', ','));
+    // trať se zatáčkami (2 km): v zatáčce nejvýš 22 + 3,5·Handling m/s, brzdění 9 m/s², numericky po 20 ms
+    const CORN = [0.2, 0.45, 0.7, 0.9];
+    const simOf = (c) => {
+      if (dist !== 2000) return { x: (t) => xAt(c, t), T: tTo(c, dist) };
+      const vm = vmax(c), ta = tau(c), vc = 22 + 3.5 * (c.h ?? 6), Z = 60, B = 9, dt = 0.02, zs = CORN.map((p) => p * dist);
+      const xs = [0]; let x = 0, v = 0, t = 0;
+      while (x < dist * 1.15 && t < 400) {
+        const z = zs.find((q) => q + Z > x); const inZ = z != null && x >= z;
+        const brake = z != null && !inZ && v > vc && (v * v - vc * vc) / (2 * B) >= z - x;
+        if (inZ) v = Math.min(vc, v + (vm - v) / ta * dt); else if (brake) v = Math.max(vc, v - B * dt); else v += (vm - v) / ta * dt;
+        x += v * dt; t += dt; xs.push(x);
+      }
+      const xf = (tt) => { if (tt <= 0) return 0; const f = tt / dt, i = Math.min(xs.length - 2, Math.floor(f)); return xs[i] + (xs[i + 1] - xs[i]) * Math.min(1, f - i); };
+      const k = xs.findIndex((q) => q >= dist); const T = (k - 1 + (dist - xs[k - 1]) / (xs[k] - xs[k - 1])) * dt;
+      return { x: xf, T };
+    };
+    const pick = () => sels.map((el, i) => ({ i, c: byId.get(el.value) })).filter((x) => x.c).map((x) => { const m = simOf(x.c); return { ...x, T: m.T, x: m.x }; });
+    const setP = (ln, p) => ln.style.setProperty('--p', p.toFixed(4));
+    const laneOf = (x) => lanes[x.i];
+    const result = (cars) => { const best = Math.min(...cars.map((x) => x.T)); cars.forEach((x) => { const ln = laneOf(x), w = x.T === best; ln.classList.toggle('is-win', w); $('.race__t', ln).innerHTML = `${f2(x.T)} s ${w ? `<b>${esc(L.winner)}</b>` : `<small>+${f2(x.T - best)} s</small>`}`; }); return cars.find((x) => x.T === best); };
+    const layout = (cars, p) => { corners(); lanes.forEach((ln, i) => { const x = cars.find((y) => y.i === i); ln.hidden = !x; if (!x) return; const a = $('.race__name', ln); a.textContent = x.c.n; a.setAttribute('href', x.c.u); setP(ln, p); $('.race__t', ln).textContent = ''; ln.classList.remove('is-win'); }); };
+    const cars3d = (cars) => cars.map((x) => ({ n: x.c.n, c: x.c.c, col: D.col[x.i], lane: x.i }));
+    const corners = () => { $('.race__track', sec).classList.toggle('is-corners', dist === 2000); return dist === 2000 ? CORN : []; };
+    const url = (cars) => location.pathname + '?r=' + cars.map((x) => x.c.id).join(',') + (dist !== 400 ? '&d=' + dist : '') + '#race';
+    const stat = () => { const cars = pick(); if (cars.length < 2) return; layout(cars, 1); result(cars); if (api) { api.set(cars3d(cars), corners()); api.frame(cars.map(() => 0)); } };
+    const run = () => {
+      if (busy) return; const cars = pick(); if (cars.length < 2) { live.textContent = L.need2; toast(L.need2); return; }
+      try { history.replaceState(null, '', url(cars)); } catch { /* náhled ze souboru */ }
+      layout(cars, 0); if (api) { api.set(cars3d(cars), corners()); api.frame(cars.map(() => 0)); }
+      const end = Math.max(...cars.map((x) => x.T)), best = Math.min(...cars.map((x) => x.T));
+      const fin = () => { busy = false; go.disabled = false; cars.forEach((x) => setP(laneOf(x), 1)); if (api) api.frame(cars.map((x) => Math.min(1.14, x.x(end) / dist)), true); const w = result(cars); live.textContent = L.live.replace('{n}', w.c.n); go.textContent = L.again; cnt.textContent = ''; };
+      if (RM) { fin(); return; }
+      busy = true; go.disabled = true; const k = best / (dist === 400 ? 4.2 : 6.8); const coarse = matchMedia('(pointer: coarse)').matches; let t0 = 0, last = 0, n = 3;
+      const shown = new Set();
+      const tick = (now) => {
+        if (!t0) t0 = now; if (coarse && now - last < 32) { raf = requestAnimationFrame(tick); return; } last = now;
+        const T = (now - t0) / 1000 * k; const raw = cars.map((x) => x.x(T) / dist), ps = raw.map((r) => Math.min(1, r));
+        cars.forEach((x, j) => { setP(laneOf(x), ps[j]); if (T >= x.T && !shown.has(j)) { shown.add(j); $('.race__t', laneOf(x)).textContent = f2(x.T) + ' s'; } });
+        if (api && vis) api.frame(raw.map((r) => Math.min(1.14, r)));
+        if (T >= end) { fin(); return; } raf = requestAnimationFrame(tick);
+      };
+      const count = () => { cnt.textContent = n > 0 ? String(n) : 'GO'; cnt.classList.remove('is-pop'); void cnt.offsetWidth; cnt.classList.add('is-pop'); if (n-- > 0) setTimeout(count, 420); else { setTimeout(() => { cnt.textContent = ''; }, 500); cancelAnimationFrame(raf); raf = requestAnimationFrame(tick); } };
+      count();
+    };
+    dBtns.forEach((b) => { b.setAttribute('aria-pressed', String(+b.dataset.raceD === dist)); b.addEventListener('click', () => { if (busy) return; dist = +b.dataset.raceD; dBtns.forEach((x) => x.setAttribute('aria-pressed', String(x === b))); stat(); }); });
+    sels.forEach((el) => el.addEventListener('change', () => { if (!busy) { go.textContent = L.start; stat(); } }));
+    form.addEventListener('submit', (e) => { e.preventDefault(); run(); });
+    $('[data-race-share]', sec).addEventListener('click', () => { const cars = pick(); const u = location.origin + url(cars); (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(() => toast(L.copied || 'Copied'), () => prompt('', u)); });
+    const garage = () => { const own = D.cars.filter((c) => trk['garage:' + c.id]).sort((a, b) => b.s - a.s || b.a - a.a).slice(0, 4); if (own.length < 2) { toast(L.garageNone); live.textContent = L.garageNone; return false; } sels.forEach((el, i) => { el.value = own[i] ? own[i].id : ''; }); go.textContent = L.start; stat(); return true; };
+    $('[data-race-garage]', sec).addEventListener('click', () => { if (!busy) garage(); });
+    if (qp.get('garage') === '1' && !rq.length) garage();
+    if (rq.length || dist !== 400) stat();
+    if (!('IntersectionObserver' in window)) return;
+    let gl = null; if (!RM && !conn.saveData && !/(^|-)2g$/.test(conn.effectiveType || '')) { try { const c = document.createElement('canvas'); gl = c.getContext('webgl2') || c.getContext('webgl'); } catch { gl = null; } }
+    const io = new IntersectionObserver((es) => { vis = es.some((e) => e.isIntersecting); if (api) api.pause(!vis);
+      if (!vis || !gl || api || sec.dataset.l3) return; sec.dataset.l3 = '1'; sec.classList.add('can3d'); stage.classList.add('is-loading');
+      import(sec.dataset.src).then((m) => { api = m.default(sec); if (!api) throw 0; const cars = pick(); api.set(cars3d(cars), corners()); api.frame(cars.map(() => 0)); sec.classList.add('is-3d'); })
+        .catch(() => { sec.classList.remove('can3d'); }).finally(() => stage.classList.remove('is-loading')); }, { rootMargin: '200px 0px' });
+    io.observe(sec);
+  });
+
+  // ---------- Nejlepší zbraně: přeřazení stupňů vítězů podle zvolené statistiky (CSS 3D, bez knihovny) ----------
+  $$('[data-pod]').forEach((sec) => {
+    const D = JSON.parse($('.pod__data', sec).textContent), bar = $('.pods__w', sec), btns = $$('[data-pod-w]', sec);
+    bar.hidden = false;
+    const f1 = (x) => { const v = (Math.round(x * 10) / 10).toString(); return S.lang === 'en' ? v : v.replace('.', ','); };
+    const sc = (w, k) => (k === 'damage' ? (2 * w.d + w.a + w.r) / 4 : k === 'accuracy' ? (w.d + 2 * w.a + w.r) / 4 : k === 'range' ? (w.d + w.a + 2 * w.r) / 4 : (w.d + w.a + w.r) / 3);
+    const paint = (k) => $$('[data-pod-cat]', sec).forEach((art) => {
+      const o = (D.cats[art.dataset.podCat] || []).slice().sort((a, b) => sc(b, k) - sc(a, k) || b.d - a.d || a.n.localeCompare(b.n));
+      const top = [o[1], o[0], o[2]];
+      const stage = `<div class="pod__stage is-swap">${top.map((w, j) => { if (!w) return '<span class="pod__step pod__step--none"></span>'; const pl = [2, 1, 3][j]; return `<a class="pod__step pod__step--${pl}" href="${w.u}"><span class="pod__name">${esc(w.n)}</span><span class="pod__sc">${f1(sc(w, k))}</span><i class="pod__blk"><b>${pl}</b></i></a>`; }).join('')}</div>`;
+      const rest = o.length > 3 ? `<p class="pod__rest">${o.slice(3).map((w) => `<a href="${w.u}">${esc(w.n)}</a> <span class="mono">${f1(sc(w, k))}</span>`).join(' · ')}</p>` : '';
+      art.innerHTML = art.querySelector('h3').outerHTML + stage + rest;
+    });
+    btns.forEach((b) => b.addEventListener('click', () => { btns.forEach((x) => x.setAttribute('aria-pressed', String(x === b))); paint(b.dataset.podW); }));
+  });
+
+  // ---------- mapový stůl (CSS 3D) na stránkách návodů ----------
+  $$('[data-mt3]').forEach((sec) => {
+    const st = $('[data-mt3-stage]', sec), pl = $('.mt3__plane', sec); let rx = 54, rz = -16, drag = null, moved = false;
+    const set = () => { pl.style.setProperty('--ux', rx + 'deg'); pl.style.setProperty('--uz', rz + 'deg'); };
+    const clamp = (v) => Math.max(18, Math.min(66, v));
+    if (RM || !('IntersectionObserver' in window)) sec.classList.add('is-in'); else { const io = new IntersectionObserver((es) => { if (es[0].isIntersecting) { sec.classList.add('is-in'); io.disconnect(); } }, { threshold: 0.3 }); io.observe(sec); }
+    $$('[data-mt3-tab]', sec).forEach((b) => b.addEventListener('click', () => { const i = b.dataset.mt3Tab; $$('[data-mt3-tab]', sec).forEach((x) => x.setAttribute('aria-pressed', String(x === b))); $$('[data-mt3-set]', sec).forEach((x) => { x.hidden = x.dataset.mt3Set !== i; }); }));
+    const fb = $('[data-mt3-flat]', sec); fb.addEventListener('click', () => { const f = sec.classList.toggle('is-flat'); fb.setAttribute('aria-pressed', String(f)); });
+    const unflat = () => { if (sec.classList.contains('is-flat')) { sec.classList.remove('is-flat'); fb.setAttribute('aria-pressed', 'false'); } };
+    $$('[data-mt3-rot]', sec).forEach((b) => b.addEventListener('click', () => { unflat(); rz += 30 * +b.dataset.mt3Rot; set(); }));
+    st.addEventListener('keydown', (e) => { if (e.target !== st) return; const k = { ArrowLeft: [0, -15], ArrowRight: [0, 15], ArrowUp: [-6, 0], ArrowDown: [6, 0] }[e.key]; if (!k) return; e.preventDefault(); unflat(); rx = clamp(rx + k[0]); rz += k[1]; set(); });
+    st.addEventListener('pointerdown', (e) => { if (e.button || e.target.closest('button')) return; drag = { x: e.clientX, y: e.clientY, rx, rz, on: false }; moved = false; });
+    st.addEventListener('pointermove', (e) => { if (!drag) return; const dx = e.clientX - drag.x, dy = e.clientY - drag.y; if (!drag.on) { if (Math.abs(dx) < 6 || (e.pointerType === 'touch' && Math.abs(dy) > Math.abs(dx))) return; drag.on = true; unflat(); st.classList.add('is-drag'); try { st.setPointerCapture(e.pointerId); } catch {} } rz = drag.rz + dx * 0.4; rx = clamp(drag.rx - dy * 0.25); set(); });
+    const end = () => { if (drag && drag.on) { moved = true; st.classList.remove('is-drag'); } drag = null; };
+    st.addEventListener('pointerup', end); st.addEventListener('pointercancel', end);
+    st.addEventListener('click', (e) => { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
+  });
+
+  // ---------- přechod karta → nadpis nové stránky (View Transitions mezi dokumenty) ----------
+  if ('onpageswap' in window) {
+    let last = null; document.addEventListener('click', (e) => { last = e.target.closest && e.target.closest('a[href]'); }, true);
+    addEventListener('pageswap', (e) => {
+      if (!e.viewTransition || !last) return; const url = e.activation && e.activation.entry && e.activation.entry.url;
+      const t = url === last.href && last.querySelector('.g__t,.pc__name,.dbc b,.tool b,.qchip,.sf__t'); if (!t) return;
+      $$('.h-art,.h-page').forEach((h) => { h.style.viewTransitionName = 'none'; }); t.style.viewTransitionName = 'vt-title';
+    });
   }
 
   // ---------- PWA ----------

@@ -7,7 +7,7 @@ const srv = http.createServer((q, r) => { let p = decodeURIComponent(q.url.split
 const pages = process.argv.slice(2).length ? process.argv.slice(2) : ['/index.html'];
 fs.mkdirSync('screens', { recursive: true });
 const b = await pw.chromium.launch(); const probs = [];
-for (const vw of [{ w: 1280, h: 900, t: 'd' }, { w: 390, h: 844, t: 'm' }]) {
+for (const vw of [{ w: 1366, h: 900, t: "d" }, { w: 390, h: 844, t: 'm' }]) {
   const pg = await (await b.newContext({ viewport: { width: vw.w, height: vw.h } })).newPage();
   const errs = []; pg.on('pageerror', (e) => errs.push(e.message)); pg.on('console', (m) => m.type() === 'error' && !/Failed to load resource|ytimg/.test(m.text()) && errs.push(m.text()));
   for (const p of pages) {
