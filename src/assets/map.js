@@ -406,7 +406,7 @@
     return fogCells.size ? Math.round((clr.size / fogCells.size) * 100) : 0;
   };
   const fogDraw = () => {
-    fogRaf = 0; const b = $('[data-fog]', elLayers); if (b) { b.setAttribute('aria-pressed', fogOn); const sm = $('small', b); if (sm) sm.textContent = D ? (T.fogPct || '{n} %').replace('{n}', fogPct()) : ''; }
+    fogRaf = 0; const b = $('[data-fog]', elLayers); if (b) { b.setAttribute('aria-pressed', fogOn); const sm = $('small', b); if (sm && D) { const v = fogPct(); sm.textContent = (T.fogPct || '{n} %').replace('{n}', v); ls.set('map:explored', v); } }
     if (!fogOn || !D) { if (fogCv) fogCv.hidden = true; return; }
     if (!fogCv) { fogCv = document.createElement('canvas'); fogCv.className = 'mfog'; fogCv.setAttribute('aria-hidden', 'true'); fogPane.append(fogCv); }
     const sz = map.getSize(); const dpr = Math.min(devicePixelRatio || 1, 2); const pad = 120; const w = sz.x + pad * 2, h = sz.y + pad * 2;

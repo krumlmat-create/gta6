@@ -6,7 +6,7 @@
   const S = C.s; const $ = (s, r = document) => r.querySelector(s); const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const get = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch { return d; } };
   const tpl = (s, o) => s.replace(/\{(\w)\}/g, (_, k) => (o[k] ?? ''));
-  const OK = /^(trk|prog|spoilers|cmp|cheat:plat|map:(profiles|profile|fav|notes|pins2|found(:[\w-]{1,24})?))$/;
+  const OK = /^(trk|prog|spoilers|cmp|cheat:plat|map:(profiles|profile|fav|notes|pins2|explored|found(:[\w-]{1,24})?))$/;
   const isObj = (o) => o && typeof o === 'object' && !Array.isArray(o);
 
   // ---------- hodnoty věží ----------
@@ -17,6 +17,7 @@
   const h100 = () => { const r = $('[data-h100-ring]'); const v = r ? parseFloat(getComputedStyle(r).getPropertyValue('--p') || r.style.getPropertyValue('--p')) : NaN; return Number.isFinite(v) ? v : 0; };
   const val = (x) => {
     if (x.kind === 'h100') return [h100(), 100];
+    if (x.kind === 'explored') return [Math.max(0, Math.min(100, +get('map:explored', 0) || 0)), 100];
     if (x.kind === 'map') { const d = x.ls.reduce((n, l) => n + (foundBy[l] || 0), 0); return [Math.min(d, x.n), x.n]; }
     const d = Object.entries(trk).filter(([k]) => k.startsWith(x.k + ':')).reduce((n, [, v]) => n + (+v || 1), 0); return [Math.min(d, x.n), x.n];
   };
@@ -35,7 +36,7 @@
     const stage = $('[data-ps3-stage]', sec); const scene = $('.ps3__scene', sec);
     const paint = () => {
       let sum = 0;
-      for (const x of C.towers) { const el = $(`[data-ps3-k="${x.k}"]`, sec); if (!el) continue; const [d, n] = val(x); const p = x.kind === 'h100' ? Math.round(d) : pct(d, n); sum += p; el.style.setProperty('--p', p / 100); $('.ps3__lbl b', el).textContent = p + ' %'; const lv = $(`[data-ps3-lv="${x.k}"]`, sec); if (lv) lv.textContent = p + ' %'; el.setAttribute('aria-label', `${x.t}: ${p} %${x.kind === 'h100' ? '' : ` (${d} / ${n})`}`); el.classList.toggle('is-full', p >= 100); }
+      for (const x of C.towers) { const el = $(`[data-ps3-k="${x.k}"]`, sec); if (!el) continue; const [d, n] = val(x); const p = x.kind === 'h100' || x.kind === 'explored' ? Math.round(d) : pct(d, n); sum += p; el.style.setProperty('--p', p / 100); $('.ps3__lbl b', el).textContent = p + ' %'; const lv = $(`[data-ps3-lv="${x.k}"]`, sec); if (lv) lv.textContent = p + ' %'; el.setAttribute('aria-label', `${x.t}: ${p} %${x.kind === 'h100' || x.kind === 'explored' ? '' : ` (${d} / ${n})`}`); el.classList.toggle('is-full', p >= 100); }
       $('[data-ps3-all]', sec).textContent = Math.round(sum / C.towers.length) + ' %';
     };
     // hundred.js dopočítá odhad na 100 % až po načtení dat mapy, proto ještě jednou po chvíli
@@ -109,7 +110,7 @@
   const dlg = $('[data-psync-dlg]');
   const merge = (k, cur, inc) => {
     if (cur == null) return inc;
-    if (k === 'prog') return Math.max(+cur || 0, +inc || 0);
+    if (k === 'prog' || k === 'map:explored') return Math.max(+cur || 0, +inc || 0);
     if (Array.isArray(cur) && Array.isArray(inc)) { const key = (x) => (isObj(x) && x.id != null ? 'id:' + x.id : JSON.stringify(x)); const seen = new Set(cur.map(key)); return cur.concat(inc.filter((x) => !seen.has(key(x)))); }
     if (isObj(cur) && isObj(inc)) { const o = { ...cur }; for (const [a, b] of Object.entries(inc)) { if (!(a in o)) o[a] = b; else if (typeof o[a] === 'number' && typeof b === 'number') o[a] = Math.max(o[a], b); } return o; }
     return cur;
