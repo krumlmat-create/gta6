@@ -281,7 +281,7 @@
   function renderLayers() {
     const pre = (D.presets || []).map((p) => `<button type="button" class="pchip" data-preset="${p.id}">${esc(p.n)}</button>`).join('');
     elLayers.innerHTML = `<div class="imap__pre"><span>${esc(T.presets)}</span>${pre}</div>` + D.groups.map(([g, name]) => { const ls2 = D.layers.filter((l) => l.g === g); return `<div class="imap__grp"><h3>${esc(name)}<span><button type="button" data-g-all="${g}">${esc(T.all)}</button><button type="button" data-g-none="${g}">${esc(T.none)}</button></span></h3>${ls2.map((l) => `<span class="lc"><button type="button" class="lchip" style="--c:${l.c}" data-layer="${l.id}" aria-pressed="${sel.has(l.id)}"><i class="lchip__ic">${ico(l.id)}</i>${esc(l.n)} <small>${l.k}${l.t && l.t !== l.k ? '/' + l.t : ''}</small></button><button type="button" class="lsolo" data-solo="${l.id}" title="${esc(T.solo)}" aria-label="${esc(T.solo)}: ${esc(l.n)}">${soloIco}</button></span>`).join('')}</div>`; }).join('')
-      + `<div class="imap__grp"><h3>${esc(T.mineH)}<span><button type="button" data-addpin>${esc(T.addPin)}</button></span></h3><span class="lc"><button type="button" class="lchip" style="--c:#FFD23F" data-layer="mine" aria-pressed="${sel.has('mine')}"><i></i>${esc(T.mine)} <small>${pins.length}</small></button></span><span class="lc"><button type="button" class="lchip" style="--c:#9AA7B8" data-names aria-pressed="${showNames}"><i></i>${esc(T.placeNames)} <small>${D.placesCount || ''}</small></button></span></div>`;
+      + `<div class="imap__grp"><h3>${esc(T.mineH)}<span><button type="button" data-addpin>${esc(T.addPin)}</button></span></h3><span class="lc"><button type="button" class="lchip" style="--c:#FFD23F" data-layer="mine" aria-pressed="${sel.has('mine')}"><i></i>${esc(T.mine)} <small>${pins.length}</small></button></span><span class="lc"><button type="button" class="lchip" style="--c:#9AA7B8" data-names aria-pressed="${showNames}"><i></i>${esc(T.placeNames)} <small>${D.placesCount || ''}</small></button></span><span class="lc"><button type="button" class="lchip" style="--c:#7B5CFF" data-fog aria-pressed="${fogOn}" title="${esc(T.fogTip || '')}"><i></i>${esc(T.fog || 'Fog')} <small></small></button></span></div>`; fogLater();
   }
   const layersChanged = () => { ls.set('map:layers', [...sel]); mode = null; sync(); refreshAll(); };
   const fitVisible = () => { const pts = visible().filter((it) => it[7] != null).map((it) => ll(it[7], it[8])); if (pts.length) map.flyToBounds(L.latLngBounds(pts), { padding: [40, 40], maxZoom: 5.5, duration: reduce ? 0 : 0.8 }); };
@@ -290,6 +290,7 @@
     const t = e.target;
     const b = t.closest('[data-layer]'); const all = t.closest('[data-g-all]'); const none = t.closest('[data-g-none]'); const so = t.closest('[data-solo]'); const pr = t.closest('[data-preset]');
     if (t.closest('[data-addpin]')) { startPinning(); return; }
+    if (t.closest('[data-fog]')) { fogOn = !fogOn; ls.set('map:fog', fogOn); fogDraw(); return; }
     if (t.closest('[data-names]')) { showNames = !showNames; ls.set('map:names', showNames); t.closest('[data-names]').setAttribute('aria-pressed', showNames); drawNames(); return; }
     if (so) { solo(so.dataset.solo); return; }
     if (pr) { const p = D.presets.find((x) => x.id === pr.dataset.preset); sel = new Set([...p.layers, ...(sel.has('mine') ? ['mine'] : [])]); renderLayers(); layersChanged(); return; }
@@ -392,6 +393,36 @@
   };
   let lt = 0; function relayout() { clearTimeout(lt); lt = setTimeout(() => { declutter(); drawNames(); }, 60); }
   const paintZoom = () => { const z = map.getZoom(); elMap.dataset.z = z < 1.75 ? '1' : z < 3.5 ? '2' : z < 5 ? '3' : '4'; labelLayer.eachLayer((m) => { const el = m.getElement(); if (!el) return; const [a, b] = LV[m.options.lvl]; el.style.display = z >= a && z < b ? 'block' : 'none'; }); };
+  // Mlha průzkumu (od 21. 12. 2026): mapa je zahalená, každé odškrtnuté místo rozežene mlhu v okruhu FOG_R metrů.
+  // Canvas v pane „fog“ (mezi plochami a značkami), kreslí se jen po posunu / zoomu, bez animace. „Prozkoumáno“ = podíl
+  // buněk mřížky 300 m, ve kterých leží nějaké místo mapy, a které jsou do FOG_R od nalezeného místa.
+  const FOG_R = 300, FOG_C = 300; let fogOn = ls.get('map:fog', false) === true, fogCv = null, fogRaf = 0, fogCells = null;
+  map.createPane('fog'); const fogPane = map.getPane('fog'); fogPane.style.zIndex = 450; fogPane.style.pointerEvents = 'none';
+  const fogPct = () => {
+    if (!D) return 0; const ck = (x, y) => Math.floor(x / FOG_C) + ',' + Math.floor(y / FOG_C);
+    if (!fogCells) { fogCells = new Set(); for (const it of D.items) if (it[7] != null) fogCells.add(ck(it[7], it[8])); }
+    const clr = new Set(); const k = Math.ceil(FOG_R / FOG_C);
+    for (const id of Object.keys(found)) { const it = D.byId.get(id); if (!it || it[7] == null) continue; const cx = Math.floor(it[7] / FOG_C), cy = Math.floor(it[8] / FOG_C); for (let i = -k; i <= k; i++) for (let j = -k; j <= k; j++) { const key = (cx + i) + ',' + (cy + j); if (fogCells.has(key) && Math.hypot(((cx + i + 0.5) * FOG_C) - it[7], ((cy + j + 0.5) * FOG_C) - it[8]) <= FOG_R) clr.add(key); } }
+    return fogCells.size ? Math.round((clr.size / fogCells.size) * 100) : 0;
+  };
+  const fogDraw = () => {
+    fogRaf = 0; const b = $('[data-fog]', elLayers); if (b) { b.setAttribute('aria-pressed', fogOn); const sm = $('small', b); if (sm) sm.textContent = D ? (T.fogPct || '{n} %').replace('{n}', fogPct()) : ''; }
+    if (!fogOn || !D) { if (fogCv) fogCv.hidden = true; return; }
+    if (!fogCv) { fogCv = document.createElement('canvas'); fogCv.className = 'mfog'; fogCv.setAttribute('aria-hidden', 'true'); fogPane.append(fogCv); }
+    const sz = map.getSize(); const dpr = Math.min(devicePixelRatio || 1, 2); const pad = 120; const w = sz.x + pad * 2, h = sz.y + pad * 2;
+    fogCv.hidden = false; fogCv.width = Math.round(w * dpr); fogCv.height = Math.round(h * dpr); fogCv.style.width = w + 'px'; fogCv.style.height = h + 'px';
+    L.DomUtil.setPosition(fogCv, map.containerPointToLayerPoint([-pad, -pad]));
+    const c = fogCv.getContext('2d'); c.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const g = c.createLinearGradient(0, 0, w, h); g.addColorStop(0, 'rgba(28,14,64,.86)'); g.addColorStop(1, 'rgba(20,11,46,.9)'); c.fillStyle = g; c.fillRect(0, 0, w, h);
+    const r = FOG_R * Math.pow(2, map.getZoom()) / 32; if (r < 1) return;
+    c.globalCompositeOperation = 'destination-out';
+    for (const id of Object.keys(found)) { const it = D.byId.get(id); if (!it || it[7] == null) continue; const p = map.latLngToContainerPoint(ll(it[7], it[8])); const x = p.x + pad, y = p.y + pad; if (x < -r || y < -r || x > w + r || y > h + r) continue; const rg = c.createRadialGradient(x, y, r * 0.35, x, y, r); rg.addColorStop(0, 'rgba(0,0,0,1)'); rg.addColorStop(1, 'rgba(0,0,0,0)'); c.fillStyle = rg; c.beginPath(); c.arc(x, y, r, 0, 6.2832); c.fill(); }
+    c.globalCompositeOperation = 'source-over';
+  };
+  const fogLater = () => { if (!fogRaf) fogRaf = requestAnimationFrame(fogDraw); };
+  map.on('zoomstart', () => { if (fogCv) fogCv.hidden = true; });
+  map.on('zoomend moveend resize', fogLater);
+  document.addEventListener('map:found', fogLater);
   map.on('zoomend', () => { paintZoom(); relayout(); });
   map.on('moveend resize', relayout); cluster.on('animationend', relayout);
 
