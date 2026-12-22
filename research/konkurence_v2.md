@@ -162,3 +162,16 @@ IGN ani GameRant hledání na stránky s návody ke GTA 6 nevrátilo (vrací VGC
 - GTABase (`/gta-6/map/?feature=atm`) se dnes načíst nepodařilo (chyba na straně webu), počet bankomatů tam zůstává neověřený.
 - **Odpověď dnes:** (1) Můj postup – 3D síň postupu (věž za každý checklist a skupinu vrstev mapy) a přenos *veškerého* postupu (checklisty, garáž, nálezy na mapě, poznámky, vlastní značky) odkazem, QR kódem nebo souborem; RankedBoost a Leonida Guide přenášejí jen odškrtnutí mapy / trackeru. (2) Mlha průzkumu na mapě s podílem „prozkoumáno“. (3) Vrstva fast food: 21 podniků potvrzených oběma zdroji, zbylých 11 jen z jednoho zdroje zatím ne.
 - **Kde jsme pozadu dál:** počet bodů (teď 1 596), bankomaty, novinky s hodnocením důvěryhodnosti (Leonida Guide), další jazyky (IT, DE, ES).
+
+## Aktualizace 22. 12. 2026: Shacknews (rozcestník návodů), GTA Boss (novinky) a Xboxygen (mapa FullSweep)
+- **Shacknews – GTA 6 Strategy Guide** (https://www.shacknews.com/article/151258/gta6-strategy-guide, 18. 11. 2026, „živý“ rozcestník)
+  - **Lépe než my:** jedna přehledná tabulka 33 návodů v 7 skupinách s jednovětým popisem; samostatná mapa na Shackmaps; redakce výslovně píše bez generativní AI.
+  - **Hůř než my:** žádné nástroje přímo v rozcestníku (checklist, filtr, odškrtávání), jen angličtina, 33 návodů proti našim 351, bez data poslední aktualizace, reklamy a obchod v postranním panelu.
+- **GTA Boss – News** (https://www.gtaboss.gg/gta-6/news)
+  - **Lépe než my:** novinky na jedné stránce s náhledem a datem (oznámení, patche, trailery).
+  - **Hůř než my:** jen 7 položek, poslední z 21. 11. 2026 (měsíc bez aktualizace), žádné štítky „potvrzeno / únik / fáma“, žádné filtry ani zdroje.
+- **Xboxygen – interaktivní mapa** (https://www.xboxygen.com/en/news-en/377154-gta-6-interactive-map, 7. 12. 2026) – vkládá komunitní mapu **FullSweep** s více než 3 000 značkami.
+  - **Lépe než my:** víc bodů (3 000+ proti našim 1 619); u záhad odděluje „potvrzené objevy“ od „hlášených“ – 11 záhad, 11 tvorů a setkání a 14 skrytých míst.
+  - **Hůř než my:** v mapě není odškrtávání, trasy, 3D ani mlha průzkumu; seznamy záhad jsou jen v článku bez stavu „vyřešeno / nevyřešeno“, bez odměn a bez propojení na návody.
+- **Odpověď dnes:** (1) **Nástěnka záhad** (`/mysteries/`, `/cs/zahady/`, `/pl/zagadki/`): 16 případů se stavem vyřešeno / napůl / nevyřešeno, 3D nástěnka se špendlíky a provázky stop napříč Leonidou, „otevřené stopy“ se štítky nevyřešeno / teorie fanoušků / fáma / jeden zdroj (tím částečně plníme i nápad Leonida Guide se štítky důvěryhodnosti), odměny, podmínky, odškrtávání, filtry a odkaz na přesnou oblast vrstvy mapy. Nic podobného nikdo ze sledovaných nemá. (2) +22 míst ve vrstvě Tajemství (všech 12 rozvoden portálu do Vice City, věž a elektrárna, Nancyin vysílač a garáž, pět maleb 1010 a garáž s Cheetah, automat v Electric Fang).
+- **Kde jsme pozadu dál:** počet bodů na mapě (FullSweep 3 000+, vice-city.app 6 800+), samostatná stránka novinek a fám se štítky (Leonida Guide), další jazyky.

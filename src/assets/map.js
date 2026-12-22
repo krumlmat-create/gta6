@@ -335,7 +335,7 @@
     v3busy = true; b3.classList.add('is-loading'); b3.setAttribute('aria-busy', 'true');
     try {
       const m = await import(cfg.map3d); const c = map.getCenter(); const fit = openId && D.byId.get(openId); map.closePopup(); stopPinning();
-      v3 = m.default({ stage: $('.imap__stage', root), T, D, found, tileUrl: cfg.tileUrl, hasTile, sea: MAN && MAN.sea, items: routeOn && route ? route.its : visible(), route: routeOn ? route : null, center: { x: c.lng, y: c.lat, z: map.getZoom() }, focus: fit || null,
+      v3 = m.default({ stage: $('.imap__stage', root), T, D, found, tileUrl: cfg.tileUrl, hasTile, sea: MAN && MAN.sea, items: routeOn && route ? route.its : visible(), route: routeOn ? route : null, fogPts: () => (fogOn ? Object.keys(found).map((id) => D.byId.get(id)).filter((it) => it && it[7] != null).map((it) => [it[7], it[8]]) : null), center: { x: c.lng, y: c.lat, z: map.getZoom() }, focus: fit || null,
         onArea: (a) => { area = a; mode = null; sync(); renderList(); if (D.areas[a][4] > 1) showHull(a, true); else clearHull(true); },
         onPick: (it) => setTimeout(() => openItem(it, true), 30),
         onClose: (view) => { v3 = null; root.classList.remove('is-3d'); b3.setAttribute('aria-pressed', 'false'); if (view) map.setView(ll(view.x, view.y), view.z, { animate: false }); b3.focus({ preventScroll: true }); } });
@@ -406,7 +406,7 @@
     return fogCells.size ? Math.round((clr.size / fogCells.size) * 100) : 0;
   };
   const fogDraw = () => {
-    fogRaf = 0; const b = $('[data-fog]', elLayers); if (b) { b.setAttribute('aria-pressed', fogOn); const sm = $('small', b); if (sm && D) { const v = fogPct(); sm.textContent = (T.fogPct || '{n} %').replace('{n}', v); ls.set('map:explored', v); } }
+    fogRaf = 0; if (v3 && v3.fog) v3.fog(); const b = $('[data-fog]', elLayers); if (b) { b.setAttribute('aria-pressed', fogOn); const sm = $('small', b); if (sm && D) { const v = fogPct(); sm.textContent = (T.fogPct || '{n} %').replace('{n}', v); ls.set('map:explored', v); } }
     if (!fogOn || !D) { if (fogCv) fogCv.hidden = true; return; }
     if (!fogCv) { fogCv = document.createElement('canvas'); fogCv.className = 'mfog'; fogCv.setAttribute('aria-hidden', 'true'); fogPane.append(fogCv); }
     const sz = map.getSize(); const dpr = Math.min(devicePixelRatio || 1, 2); const pad = 120; const w = sz.x + pad * 2, h = sz.y + pad * 2;

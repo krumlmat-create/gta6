@@ -5,3 +5,4 @@
 - 18. 12. 2026: Od minulého běhu v main nic nového nepřibylo (poslední sloučení PR #11–#13 dne 16. 12. 2026, už zapsané). Ruční odeslání proto neproběhlo; při dalším produkčním nasazení nahlásí změny `node tools/indexnow.mjs --deploy`.
 - 19. 12. 2026: Od minulého běhu v main nic nového nepřibylo (poslední sloučení 16. 12. 2026). Ruční odeslání proto neproběhlo; při dalším produkčním nasazení nahlásí změny `node tools/indexnow.mjs --deploy`.
 - 20. 12. 2026: Od minulého běhu v main nic nového nepřibylo (poslední sloučení 16. 12. 2026). Ruční odeslání proto neproběhlo; při dalším produkčním nasazení nahlásí změny `node tools/indexnow.mjs --deploy`.
+- 22. 12. 2026: Od minulého běhu v main nic nového nepřibylo (poslední sloučení 16. 12. 2026). Ruční odeslání proto neproběhlo; při dalším produkčním nasazení nahlásí změny `node tools/indexnow.mjs --deploy`.
