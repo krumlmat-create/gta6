@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-22",
  "articles": [
   {
    "id": "fastest-cars-in-gta-6-top-10",
@@ -1912,6 +1912,10 @@
        "cs": "1010 Cheetah (Ultra-Luxe) – odměna za vyfocení všech pěti murálů 1010. Čeká v garáži Southside Storage v Saltonu, kterou otevře kód 1010."
       },
       {
+       "en": "Nancy's Crawler (All-Terrain) – a white 1982 Canis Crawler, the reward at the end of the Nancy mystery: a phone call at the Manifest Canyon cell tower, a few in-game days of waiting and the code 6156 for her garage near Moreau in Lummox County. No tracker, about $2,350 to register.",
+       "cs": "Nancy's Crawler (All-Terrain) – bílý Canis Crawler z roku 1982, odměna na konci záhady Nancy: hovor u vysílače v Manifest Canyon, pár herních dní čekání a kód 6156 k její garáži u Moreau v Lummox County. Bez sledovače, registrace asi 2 350 $."
+      },
+      {
        "en": "Holdout Sungrazer (Retro) – a classic car in the small white garage at the Anti Sugar Residence in Ambrosia, right next to the free Candy Cane Lure for fishing.",
        "cs": "Holdout Sungrazer (Retro) – klasické auto v malé bílé garáži u Anti Sugar Residence v Ambrosii, hned vedle nástrahy Candy Cane Lure na ryby, kterou si vezmeš zdarma."
       },
@@ -2066,9 +2070,17 @@
     {
      "title": "VGC – All Bulletproof Car locations",
      "url": "https://www.videogameschronicle.com/guide/gta-6-bulletproof-car-locations/"
+    },
+    {
+     "title": "Pro-Gamer – GTA 6 Manifest Canyon mystery: code 6156 and a free Crawler",
+     "url": "https://pro-gamer.gg/gta-6-manifest-canyon-jason-mystery/"
+    },
+    {
+     "title": "Duuro Plays – GTA 6 Nancy's Crawler: garage code and location",
+     "url": "https://duuro.net/blog/gta-6-nancys-crawler"
     }
    ],
-   "updated": "2026-12-14",
+   "updated": "2026-12-22",
    "legacyId": "vzacna-auta",
    "related": [
     "how-to-steal-cars-in-gta-6-waink",
@@ -2077,7 +2089,9 @@
     "how-recover-impounded-vehicle-gta-6",
     "randys-wish-list-gta-6",
     "gta-6-ultimate-edition-when-each-bonus-unlocks",
-    "fishing-in-gta-6-controls-lures-species"
+    "fishing-in-gta-6-controls-lures-species",
+    "gta-6-nancy-mystery-cell-tower-code-6156-crawler",
+    "gta-6-1010-murals-all-5-locations-1010-cheetah"
    ]
   },
   {

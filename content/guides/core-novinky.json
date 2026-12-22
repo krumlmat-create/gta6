@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "articles": [
   {
    "id": "gta-6-is-out-the-key-release-facts",
@@ -993,8 +993,15 @@
     {
      "type": "p",
      "text": {
-      "en": "GTA 6 launched without online multiplayer. Rockstar describes the game as a single-player experience and, as of December 13, 2026, still hasn't officially announced a date or window for an online mode – there was no news about it at The Game Awards on December 10 either.",
-      "cs": "GTA VI vyšlo bez online multiplayeru. Rockstar hru popisuje jako zážitek pro jednoho hráče a ke 13. prosinci 2026 stále oficiálně neoznámil datum ani období online režimu – žádná zpráva o něm nepřišla ani na The Game Awards 10. prosince."
+      "en": "GTA 6 launched without online multiplayer. Rockstar describes the game as a single-player experience and, as of December 22, 2026, still hasn't officially announced a date or window for an online mode – there was no news about it at The Game Awards on December 10 either.",
+      "cs": "GTA VI vyšlo bez online multiplayeru. Rockstar hru popisuje jako zážitek pro jednoho hráče a k 22. prosinci 2026 stále oficiálně neoznámil datum ani období online režimu – žádná zpráva o něm nepřišla ani na The Game Awards 10. prosince."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "That hasn't stopped the rumors. On December 20, a post claiming to be a datamine of the Xbox version listed PS5–Xbox cross-play, a premium currency called Gold Bars, returning Shark Cards and co-op and PvP modes. A day later the well-known dataminer Tex2 called it fake: the cross-network terms it cites are standard Xbox system components and the 32-player references are leftovers from Red Dead Redemption 2. Rockstar hasn't commented, so treat it as a rumor until the Newswire says otherwise.",
+      "cs": "To ale nezastavilo spekulace. 20. prosince se objevil příspěvek, který se vydával za datamine verze pro Xbox a sliboval crossplay mezi PS5 a Xboxem, prémiovou měnu Gold Bars, návrat Shark Cards a kooperativní i PvP režimy. O den později ho známý dataminer Tex2 označil za podvrh: pojmy o propojení sítí jsou běžné součásti systému Xboxu a zmínky o 32 hráčích jsou pozůstatky z Red Dead Redemption 2. Rockstar se k tomu nevyjádřil, takže to ber jako fámu, dokud Newswire neřekne něco jiného."
      }
     },
     {
@@ -1035,9 +1042,21 @@
     {
      "title": "KeenGamer – The Game Awards 2026 winners & nominees full list",
      "url": "https://www.keengamer.com/articles/news/the-game-awards-2026-winners-nominees-full-list/"
+    },
+    {
+     "title": "Dexerto – GTA 6 Online leak debunked as insider reveals Rockstar has \"hidden\" everything (December 21, 2026)",
+     "url": "https://www.dexerto.com/gta/gta-6-online-leak-debunked-as-insider-reveals-rockstar-has-hidden-everything-3438377/"
+    },
+    {
+     "title": "ComicBook – Rockstar Games insider comments on new GTA 6 Online leak (December 21, 2026)",
+     "url": "https://comicbook.com/gaming/news/rockstar-games-insider-comments-on-new-gta-6-online-leak/"
+    },
+    {
+     "title": "Nacionale – Ist der GTA 6 Online-Leak echt? (December 21, 2026)",
+     "url": "https://nacionale.com/de/articles/ist-gta-6-online-leak-echt-crossplay-goldbarren-shark-cards-tex2"
     }
    ],
-   "updated": "2026-12-13",
+   "updated": "2026-12-22",
    "legacyId": "gta-online-stav",
    "related": [
     "gta-6-game-awards-2026-game-of-the-year"

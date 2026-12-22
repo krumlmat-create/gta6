@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "articles": [
   {
    "id": "gta-6-collectibles-and-100-completion-exactly",
@@ -580,8 +580,8 @@
        "cs": "Zvířata se „studují“ dalekohledem (Binoculars) – 100 z 255 pro 100 %."
       },
       {
-       "en": "AHOL Street Art (112 pieces) and 1010 Murals (5) are scanned the same way, but they have their own section and don't count toward the 100 WAiNK locations.",
-       "cs": "AHOL Street Art (112 kusů) a 1010 Murals (5) se skenují stejně, ale mají vlastní sekci a do 100 WAiNK lokací se nepočítají."
+       "en": "AHOL Street Art (112 pieces) is scanned the same way, but it has its own section and doesn't count toward the 100 WAiNK locations. The five 1010 Murals don't count either – you photograph those with the regular Camera app, not WAiNK.",
+       "cs": "AHOL Street Art (112 kusů) se skenuje stejně, ale má vlastní sekci a do 100 WAiNK lokací se nepočítá. Nepočítá se ani pět maleb 1010 – ty se fotí obyčejnou aplikací Camera, ne přes WAiNK."
       },
       {
        "en": "Scanning a car also tells you whether it has a tracker or keyless ignition.",
@@ -609,10 +609,21 @@
     {
      "title": "WePlayVI – All collectibles and rewards",
      "url": "https://weplayvi.com/gta-6/guides/all-collectibles-and-rewards"
+    },
+    {
+     "title": "PowerPyx – GTA 6 All 1010 Mural Locations",
+     "url": "https://www.powerpyx.com/gta-6-all-1010-mural-locations/"
+    },
+    {
+     "title": "KeenGamer – GTA 6: all 5 1010 mural locations and the Cheetah garage code",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-all-5-1010-mural-locations-and-cheetah-garage-code/"
     }
    ],
-   "updated": "2026-11-28",
-   "legacyId": "waink-skenovani"
+   "updated": "2026-12-22",
+   "legacyId": "waink-skenovani",
+   "related": [
+    "gta-6-1010-murals-all-5-locations-1010-cheetah"
+   ]
   },
   {
    "id": "gta-6-cocaine-flamingos-how-to-spot-them",
@@ -2863,7 +2874,8 @@
     "gta-6-collectible-cards-all-18-sets",
     "rare-vehicles-and-unique-weapons-in-gta-6",
     "more-gta-6-easter-eggs-dexter-s-apartment",
-    "gta-6-stranger-things-cave-manifest-canyon"
+    "gta-6-stranger-things-cave-manifest-canyon",
+    "gta-6-nancy-mystery-cell-tower-code-6156-crawler"
    ],
    "sources": [
     {
@@ -3238,8 +3250,8 @@
     {
      "type": "p",
      "text": {
-      "en": "No. As of December 21, 2026, Rockstar hasn't announced a holiday update, a Christmas mission or snow for GTA 6, and the patch notes up to the December 8 update don't mention any. Videos of a snowy Leonida come from modded copies of the game.",
-      "cs": "Ne. K 21. prosinci 2026 Rockstar pro GTA 6 neohlásil sváteční aktualizaci, vánoční misi ani sníh a nic takového nezmiňují ani poznámky k patchům až po aktualizaci z 8. prosince. Videa se zasněženou Leonidou pocházejí z upravených (modovaných) kopií hry."
+      "en": "No. As of the morning of December 22, 2026, Rockstar hasn't announced a holiday update, a Christmas mission or snow for GTA 6, and the patch notes up to the December 8 update don't mention any. Videos of a snowy Leonida come from modded copies of the game: a modder used a mod menu to switch on unused snow effects.",
+      "cs": "Ne. K ránu 22. prosince 2026 Rockstar pro GTA 6 neohlásil sváteční aktualizaci, vánoční misi ani sníh a nic takového nezmiňují ani poznámky k patchům až po aktualizaci z 8. prosince. Videa se zasněženou Leonidou pocházejí z upravených (modovaných) kopií hry: jeden modder v nich přes mod menu zapnul nepoužité sněhové efekty."
      }
     },
     {
@@ -3252,8 +3264,8 @@
     {
      "type": "p",
      "text": {
-      "en": "You may have seen headlines telling players to visit this house on December 25. That's a fan theory, not an announcement: it rests on the Thanksgiving radio ad and on snow effects reportedly found in the game files, and the sites running it admit that Rockstar hasn't confirmed anything. The same goes for a December 18 report of a GTA 6 winter event starting December 22. Dropping by on Christmas Day costs nothing – just don't count on a surprise.",
-      "cs": "Možná jsi narazil na titulky, které hráčům radí zajet k tomuhle domu 25. prosince. Jde o teorii fanoušků, ne o oznámení: stojí na reklamě k Díkůvzdání v rádiu a na sněhových efektech, které se prý našly v souborech hry, a i weby, které ji šíří, přiznávají, že Rockstar nic nepotvrdil. Totéž platí pro zprávu z 18. prosince o zimní akci v GTA 6 od 22. prosince. Zastavit se tu na Boží hod nic nestojí – jen nepočítej s překvapením."
+      "en": "You may have seen headlines telling players to visit this house on December 25. That's a fan theory, not an announcement: it rests on the Thanksgiving radio ad and on snow effects reportedly found in the game files, and the sites running it admit that Rockstar hasn't confirmed anything. The same goes for the 'winter event from December 22' with early access for GTA+ members – it started with a single social media post on December 16, and Rockstar hadn't announced any such event by the morning of December 22. Dropping by on Christmas Day costs nothing – just don't count on a surprise.",
+      "cs": "Možná jsi narazil na titulky, které hráčům radí zajet k tomuhle domu 25. prosince. Jde o teorii fanoušků, ne o oznámení: stojí na reklamě k Díkůvzdání v rádiu a na sněhových efektech, které se prý našly v souborech hry, a i weby, které ji šíří, přiznávají, že Rockstar nic nepotvrdil. Totéž platí pro „zimní akci od 22. prosince“ s dřívějším přístupem pro členy GTA+ – začala jediným příspěvkem na sociálních sítích 16. prosince a k ránu 22. prosince Rockstar žádnou takovou akci neohlásil. Zastavit se tu na Boží hod nic nestojí – jen nepočítej s překvapením."
      }
     },
     {
@@ -3310,9 +3322,13 @@
     {
      "title": "Joking Joystick – Does GTA VI have a Christmas event or snow in December 2026?",
      "url": "https://jokingjoystick.com/news/gta-vi/does-gta-vi-have-a-christmas-event-or-snow-in-december-2026-what-rockstar-has-actually-confirmed/"
+    },
+    {
+     "title": "IBTimes Singapore – GTA 6 Christmas update: is snow coming to Vice City? (December 18, 2026)",
+     "url": "https://www.ibtimes.sg/gta-6-christmas-update-snow-coming-vice-city-what-rockstar-has-actually-confirmed-97661"
     }
    ],
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
    "id": "gta-6-stranger-things-cave-manifest-canyon",
@@ -3479,7 +3495,8 @@
     "gta-6-collectible-cards-all-18-sets",
     "gta-6-evergreen-cabin-code-7304-tallaloko-knife",
     "gta-6-atlantis-sunken-ruins-radio-message",
-    "gta-6-bigfoot-mr-mangrove-swamp-encounter"
+    "gta-6-bigfoot-mr-mangrove-swamp-encounter",
+    "gta-6-nancy-mystery-cell-tower-code-6156-crawler"
    ],
    "sources": [
     {
@@ -4391,6 +4408,565 @@
     }
    ],
    "updated": "2026-12-21"
+  },
+  {
+   "id": "gta-6-nancy-mystery-cell-tower-code-6156-crawler",
+   "slug": {
+    "en": "gta-6-nancy-mystery-cell-tower-code-6156-crawler",
+    "cs": "zahada-nancy-v-gta-6-vysilac-kod-6156-a-nancys-crawler"
+   },
+   "chapter": "tajemstvi",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 Nancy mystery: the Manifest Canyon cell tower, code 6156 and Nancy's Crawler",
+    "cs": "Záhada Nancy v GTA 6: vysílač v Manifest Canyon, kód 6156 a Nancy's Crawler"
+   },
+   "summary": {
+    "en": "A locked hut under a cell tower in Manifest Canyon starts one of GTA 6's creepiest side mysteries: a call from a stranger who knows your past, a computer with the garage code 6156 and a free white 1982 Canis Crawler on the Lummox County coast. Here's the whole chain, how long to wait and what's still unsolved.",
+    "cs": "Zamčená bouda pod vysílačem v Manifest Canyon spouští jednu z nejstrašidelnějších vedlejších záhad GTA 6: hovor od neznámé ženy, která zná tvou minulost, počítač s kódem 6156 ke garáži a bílý Canis Crawler z roku 1982 zdarma na pobřeží Lummox County. Celý postup, jak dlouho čekat a co zůstává nevyřešené."
+   },
+   "tags": [
+    "mystery",
+    "easter-egg",
+    "manifest-canyon",
+    "kelly-county",
+    "lummox-county",
+    "moreau",
+    "codes",
+    "standout-vehicle",
+    "canis-crawler"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "30 min + 4 in-game days",
+    "cs": "30 min + 4 herní dny"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Manifest Canyon in Kelly County hides a side mystery with a real payoff. On a hilltop stands a red-and-white cell tower with a fenced hut at its foot. A speaker tells you to keep away – push on the door anyway and your phone rings, and the woman on the line knows exactly who you are. Come back a few in-game days later and the hut is open: its computer leads you to a garage on the Lummox County coast with a free 1982 Canis Crawler inside. Guides have covered the chain since early December, and a clip that creator xGarbett posted on X on December 21 put it back in the spotlight.",
+      "cs": "Manifest Canyon v Kelly County skrývá vedlejší záhadu, která se vyplatí. Na kopci stojí červenobílý vysílač a pod ním oplocená bouda. Reproduktor tě varuje, ať se držíš dál – když přesto zatlačíš na dveře, zazvoní ti telefon a žena na druhé straně přesně ví, kdo jsi. Za pár herních dní je bouda otevřená a počítač uvnitř tě dovede ke garáži na pobřeží Lummox County, kde čeká Canis Crawler z roku 1982 zdarma. Návody se záhadě věnují od začátku prosince a 21. prosince ji znovu zviditelnil klip, který tvůrce xGarbett zveřejnil na X."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where the tower is",
+      "cs": "Kde vysílač najdeš"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Manifest Canyon, Kelly County – on a hilltop north-east of Port Gellhorn. Look for a red-and-white communications tower with a fenced utility hut at its base.",
+       "cs": "Manifest Canyon, Kelly County – na kopci severovýchodně od Port Gellhornu. Hledej červenobílý komunikační stožár s oplocenou technickou boudou u paty."
+      },
+      {
+       "en": "Drive up the dirt track to the top. The chain-link fence doesn't stop you – walk straight in.",
+       "cs": "Vyjeď nahoru po prašné cestě. Pletivový plot tě nezastaví – můžeš rovnou dovnitř."
+      },
+      {
+       "en": "No chapter, mission or time of day has been reported as a requirement, and both Jason and Lucia can start it.",
+       "cs": "Žádná kapitola, mise ani denní doba se podle dostupných návodů nevyžaduje a spustit to může Jason i Lucia."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Step by step",
+      "cs": "Postup krok za krokem"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Walk up to the hut. A speaker announces that the site is for authorized personnel only. Ignore it and keep pushing against the locked door.",
+       "cs": "Dojdi k boudě. Reproduktor oznámí, že vstup je jen pro oprávněné osoby. Nevšímej si ho a dál se opírej do zamčených dveří."
+      },
+      {
+       "en": "An unknown number calls you. The caller knows things about your past – Jason's time in the army, or Lucia's past if you're playing as her – and tells you to stay away. Keep pushing on the door during the call for a few extra lines.",
+       "cs": "Zavolá ti neznámé číslo. Volající zná podrobnosti z tvé minulosti – Jasonovu službu v armádě, nebo Luciinu minulost, pokud hraješ za ni – a varuje tě, ať se tu neukazuješ. Když budeš během hovoru dál tlačit na dveře, uslyšíš pár replik navíc."
+      },
+      {
+       "en": "Leave and let several in-game days pass. Guides disagree on exactly how many: Game Rant and GTA6.house say four, GameSpot four to five, others two to three. Sleeping at a safehouse is the quickest way – sleep four or five times to be safe.",
+       "cs": "Odjeď a nech uplynout několik herních dní. Návody se v počtu rozcházejí: Game Rant a GTA6.house uvádějí čtyři, GameSpot čtyři až pět, jiné dva až tři. Nejrychleji to jde spánkem v safehousu – pro jistotu se vyspi čtyřikrát až pětkrát."
+      },
+      {
+       "en": "Return to the tower. The hut is open now. Read everything on the computer – it explains who Nancy is, and the 'Garage Lock Up' note gives you the code 6156. Snap the screens with your phone camera so you don't have to write anything down. One guide also reports a shotgun in the hut.",
+       "cs": "Vrať se k vysílači. Bouda je teď otevřená. Přečti si všechno na počítači – dozvíš se, kdo je Nancy, a v poznámce „Garage Lock Up“ najdeš kód 6156. Obrazovky si vyfoť telefonem, ať si nemusíš nic zapisovat. Jeden návod hlásí v boudě i brokovnici."
+      },
+      {
+       "en": "Drive to Nancy's place on the Lummox County coast near Moreau: a waterside homestead by a cliff with a separate green garage.",
+       "cs": "Zamiř k Nancyinu domu na pobřeží Lummox County u Moreau: je to usedlost u vody pod útesem se samostatnou zelenou garáží."
+      },
+      {
+       "en": "Type 6156 into the keypad by the garage door, flip the switch inside to raise the main door and drive the Crawler out.",
+       "cs": "Na klávesnici u dveří garáže zadej 6156, uvnitř přepni vypínač, aby se zvedla hlavní vrata, a vyjeď s Crawlerem ven."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Read the computer before you use the code. Duuro, EZG (citing a test by Rare Thief) and Pro-Gamer all say the garage stays empty if you punch in 6156 without having opened the 'Garage Lock Up' note first.",
+      "cs": "Než kód použiješ, přečti si počítač. Duuro, EZG (s odkazem na test Rare Thief) i Pro-Gamer shodně uvádějí, že když zadáš 6156 bez otevření poznámky „Garage Lock Up“, zůstane garáž prázdná."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Nancy's Crawler",
+      "cs": "Nancy's Crawler"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Property",
+       "cs": "Vlastnost"
+      },
+      {
+       "en": "Details",
+       "cs": "Podrobnosti"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Car",
+        "cs": "Auto"
+       },
+       {
+        "en": "Nancy's Crawler – a custom white 1982 Canis Crawler, a two-seat off-roader",
+        "cs": "Nancy's Crawler – upravený bílý Canis Crawler z roku 1982, dvoumístný terénní vůz"
+       }
+      ],
+      [
+       {
+        "en": "Standout Vehicle",
+        "cs": "Standout vozidlo"
+       },
+       {
+        "en": "Yes – GTABase and Pro-Gamer list it as a Standout, and Pro-Gamer files it under All-Terrain",
+        "cs": "Ano – GTABase i Pro-Gamer ho vedou jako Standout, Pro-Gamer v sadě All-Terrain"
+       }
+      ],
+      [
+       {
+        "en": "Tracker",
+        "cs": "Tracker"
+       },
+       {
+        "en": "None; it starts with a normal key, no Key Cloner needed",
+        "cs": "Žádný; startuje běžným klíčkem, Key Cloner není potřeba"
+       }
+      ],
+      [
+       {
+        "en": "Registration",
+        "cs": "Registrace"
+       },
+       {
+        "en": "About $2,350; with no tracker, Moses can register it from Chapter 2. You need a free garage slot.",
+        "cs": "Asi $2,350; bez trackeru ho od 2. kapitoly zaregistruje Moses. Potřebuješ volné místo v garáži."
+       }
+      ],
+      [
+       {
+        "en": "Sell value",
+        "cs": "Prodejní cena"
+       },
+       {
+        "en": "About $2,150–$2,365",
+        "cs": "Asi $2,150–$2,365"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Fans call it the Jurassic Park Jeep. GameSpot also points to a second car in the same style: a Vapid Montagne XL with the plate RAW-WRR in Millport, eastern Lummox County – registering it swaps the plate.",
+      "cs": "Fanoušci mu říkají džíp z Jurského parku. GameSpot upozorňuje i na druhé auto ve stejném stylu: Vapid Montagne XL se značkou RAW-WRR v Millportu na východě Lummox County – registrací se ale značka změní."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What the mystery is about",
+      "cs": "O čem záhada je"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Spoiler for the mystery itself: the computer reveals that Nancy had been watching Jason and Lucia and selling what she found to a data buyer called Golden Data Collection. In the house next to the garage you find her body and a phone with a recorded message – the buyers got rid of her once they no longer needed her, and the recording says the tower is tapped. There's a cash pickup at the property too: GameSpot reports $10,000, other guides about $6,000.",
+      "cs": "Spoiler k samotné záhadě: z počítače se dozvíš, že Nancy sledovala Jasona a Lucii a to, co zjistila, prodávala kupci dat jménem Golden Data Collection. V domě vedle garáže najdeš její tělo a telefon s nahraným vzkazem – kupci se jí zbavili, jakmile ji už nepotřebovali, a podle nahrávky je vysílač odposlouchávaný. Na pozemku najdeš i hotovost: GameSpot uvádí $10,000, jiné návody asi $6,000."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Code 7522: still unsolved",
+      "cs": "Kód 7522: zatím bez řešení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "On a filing cabinet next to Nancy there's a note with another four-digit number, 7522. As of December 22 nobody has found a keypad it opens, so don't waste time trying it on random doors. And don't mix it up with 7304, the Evergreen Cabin code from the monument puzzle.",
+      "cs": "Na kartotéce vedle Nancy leží lístek s dalším čtyřmístným číslem 7522. K 22. prosinci nikdo nenašel klávesnici, kterou by otevřelo, takže ho nezkoušej naslepo na všech dveřích. A nepleť si ho s kódem 7304 od Evergreen Cabin z hádanky s pomníky."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "While you're in the canyon: GameSpot says a collectible card waits at the top of the tower, and the Stranger Things cave with the purple Chrissie card is in Manifest Canyon too.",
+      "cs": "Když už jsi v kaňonu: podle GameSpotu čeká na vrcholu vysílače sběratelská karta a v Manifest Canyon je i jeskyně ve stylu Stranger Things s fialovou kartou Chrissie."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-stranger-things-cave-manifest-canyon",
+    "rare-and-unique-cars-in-gta-6",
+    "gta-6-evergreen-cabin-code-7304-tallaloko-knife",
+    "gta-6-trackers-and-registration-how-to-keep",
+    "how-to-sell-stolen-cars-in-gta-6",
+    "gta-6-collectible-cards-all-18-sets"
+   ],
+   "sources": [
+    {
+     "title": "Game Rant – How to solve the Nancy code mystery in GTA 6 (December 7, 2026)",
+     "url": "https://gamerant.com/gta-6-nancy-chinese-spy-mystery-code/"
+    },
+    {
+     "title": "GameSpot – the GTA 6 Jurassic Park cars and Nancy (December 9, 2026)",
+     "url": "https://www.gamespot.com/articles/gta-6-jurassic-park-vehicles/"
+    },
+    {
+     "title": "GTA6.house – Nancy code mystery: cell tower",
+     "url": "https://gta6.house/guides/gta-6-nancy-code-mystery-cell-tower"
+    },
+    {
+     "title": "Duuro Plays – GTA 6 Nancy's Crawler: garage code and location",
+     "url": "https://duuro.net/blog/gta-6-nancys-crawler"
+    },
+    {
+     "title": "EZG – GTA 6 Nancy mystery: code 6156, free Crawler and 7522",
+     "url": "https://www.ezg.com/blog/gta-6-nancy-mystery-code-6156-7522"
+    },
+    {
+     "title": "Magic Game World – GTA 6 Nancy's Crawler: tower code and Moreau garage",
+     "url": "https://www.magicgameworld.com/gta-6-nancys-crawler-tower-code-moreau-garage-guide/"
+    },
+    {
+     "title": "Pro-Gamer – GTA 6 Manifest Canyon mystery: code 6156 and a free Crawler (December 21, 2026)",
+     "url": "https://pro-gamer.gg/gta-6-manifest-canyon-jason-mystery/"
+    },
+    {
+     "title": "ComingSoon / PlayStation LifeStyle – GTA 6's Manifest Canyon hides a creepy mystery involving Jason (December 21, 2026)",
+     "url": "https://www.comingsoon.net/games/news/2249916-gta-6-manifest-canyon-jason-duval-mystery"
+    },
+    {
+     "title": "xGarbett on X – the Manifest Canyon tower call (December 21, 2026)",
+     "url": "https://x.com/xGarbett/status/2135061913759600871"
+    },
+    {
+     "title": "GTABase – Nancy's Crawler",
+     "url": "https://www.gtabase.com/gta-6/vehicles/nancys-crawler"
+    }
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "gta-6-1010-murals-all-5-locations-1010-cheetah",
+   "slug": {
+    "en": "gta-6-1010-murals-all-5-locations-1010-cheetah",
+    "cs": "malby-1010-v-gta-6-vsech-5-mist-a-1010-cheetah"
+   },
+   "chapter": "tajemstvi",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 1010 Murals: all 5 locations and how to get the 1010 Cheetah",
+    "cs": "Malby 1010 v GTA 6: všech 5 míst a jak získat 1010 Cheetah"
+   },
+   "summary": {
+    "en": "After a Snapmatic post by the artist 1010 in Chapter 3, photograph five murals around Vice City and you get the code to a Salton garage with a one-off pink-and-purple '95 Grotti Cheetah. All five spots, how the photo works and how not to miss the post.",
+    "cs": "Po příspěvku umělce 1010 na Snapmaticu ve 3. kapitole vyfoť pět maleb po Vice City a dostaneš kód ke garáži v Saltonu s jedinečnou růžovofialovou '95 Grotti Cheetah. Všech pět míst, jak funguje focení a jak příspěvek nepropásnout."
+   },
+   "tags": [
+    "collectibles",
+    "1010-murals",
+    "snapmatic",
+    "vice-city",
+    "grotti-cheetah",
+    "standout-vehicle",
+    "missable",
+    "salton"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "45 min",
+    "cs": "45 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "The 1010 Murals are a small, missable side quest in Chapter 3. The artist 1010 announces a collab with Grotti on Snapmatic, and once you've seen the post you can photograph five pieces of their work around Vice City – most of them painted on rooftops you can only see from above. Finish the set and 1010 sends you to a garage with a one-off Grotti Cheetah. The murals don't count toward 100% or toward the 100 WAiNK scans, so this one is purely about the car.",
+      "cs": "Malby 1010 jsou malý vedlejší úkol ve 3. kapitole, který se dá propásnout. Umělec 1010 na Snapmaticu oznámí spolupráci s Grotti a jakmile příspěvek uvidíš, můžeš po Vice City vyfotit pět jeho děl, většinou namalovaných na střechách, které jsou vidět jen shora. Za celou sadu tě 1010 pošle do garáže s jedinečnou Grotti Cheetah. Do 100 % ani do 100 skenů WAiNK se malby nepočítají, takže tady jde čistě o auto."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "How the quest starts",
+      "cs": "Jak úkol začne"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "In Chapter 3, after the story mission Dealer's Choice, open Snapmatic on your phone and check the discovery feed (the middle tab with the eye icon). Look for the post 'New 1010 X Grotti Collab' from @1010 showing the back of a pink-and-purple Cheetah.",
+       "cs": "Ve 3. kapitole po příběhové misi Dealer's Choice otevři v telefonu Snapmatic a podívej se do objevovacího kanálu (prostřední karta s ikonou oka). Hledej příspěvek „New 1010 X Grotti Collab“ od @1010, na kterém je zadní část růžovofialové Cheetah."
+      },
+      {
+       "en": "Open the post and read the comments. That starts the 'Find 1010's Murals' tracker under Exploration (0/5); progress also shows under Progress > Collections > 1010 Murals.",
+       "cs": "Otevři příspěvek a přečti si komentáře. Tím se spustí sledování „Find 1010's Murals“ v sekci Exploration (0/5); postup uvidíš i v Progress > Collections > 1010 Murals."
+      },
+      {
+       "en": "Murals you photograph before you've seen the post don't count. If it isn't there yet, check Snapmatic again after an in-game day or switch characters.",
+       "cs": "Malby vyfocené dřív, než příspěvek uvidíš, se nepočítají. Pokud tam ještě není, zkontroluj Snapmatic znovu za herní den nebo přepni postavu."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "The post is missable. It gets pushed out as the story moves on – reported cut-offs range from about 45% to 55% story completion, although some players still found it in Chapter 4. Make a manual save early in Chapter 3; reloading an older Chapter 3 save is the only fix anyone has reported.",
+      "cs": "Příspěvek se dá propásnout. S postupem příběhu zmizí – hlášená hranice se pohybuje zhruba mezi 45 a 55 % dokončení příběhu, i když někteří hráči ho našli ještě ve 4. kapitole. Na začátku 3. kapitoly si udělej ruční uložení; jediná hlášená oprava je nahrát starší uloženou pozici ze 3. kapitoly."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "How to photograph a mural",
+      "cs": "Jak malbu vyfotit"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "At each spot, find the round black-and-white 1010 mark on the ground and stand on it.",
+       "cs": "Na každém místě najdi na zemi kulatou černobílou značku 1010 a postav se na ni."
+      },
+      {
+       "en": "Tap D-pad Up and pick the regular Camera app – not WAiNK, which opens when you hold Up.",
+       "cs": "Krátce stiskni šipku nahoru a vyber obyčejnou aplikaci Camera – ne WAiNK, který se otevře podržením šipky."
+      },
+      {
+       "en": "Aim at the mural until the controller vibrates, then take the photo (R2 / RT). A good shot goes straight to 1010 in a chat and the counter goes up. If the game says something's missing, the mural isn't fully in frame yet.",
+       "cs": "Miř na malbu, dokud ovladač nezavibruje, a vyfoť (R2 / RT). Povedená fotka odejde rovnou do chatu s 1010 a počítadlo se posune. Když hra hlásí, že něco chybí, malba ještě není celá v záběru."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "All five murals",
+      "cs": "Všech pět maleb"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Mural",
+       "cs": "Malba"
+      },
+      {
+       "en": "Where",
+       "cs": "Kde"
+      },
+      {
+       "en": "How to get the shot",
+       "cs": "Jak na snímek"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Loophole Architecture",
+        "cs": "Loophole Architecture"
+       },
+       {
+        "en": "Parlor Apartments, Rockridge (Northbrook Drive and Santiago Avenue)",
+        "cs": "Parlor Apartments, Rockridge (Northbrook Drive a Santiago Avenue)"
+       },
+       {
+        "en": "Lobby elevator to the top, then out through the red roof door. From the mark by the ledge, aim west at the coloured rings on the round roof across the street.",
+        "cs": "Výtahem z haly nahoru a červenými dveřmi na střechu. Ze značky u římsy miř na západ na barevné kruhy na kulaté střeše přes ulici."
+       }
+      ],
+      [
+       {
+        "en": "Compliance Theater",
+        "cs": "Compliance Theater"
+       },
+       {
+        "en": "Piker Financial Center, Downtown (SE 2nd Avenue)",
+        "cs": "Piker Financial Center, Downtown (SE 2nd Avenue)"
+       },
+       {
+        "en": "Get in through the white double doors (Snap Gun, or force them and set off the alarm), take the elevator to the roof – or land a helicopter there – and climb the southern antenna. Aim down at the painted roof below.",
+        "cs": "Dovnitř se dostaneš bílými dvoukřídlými dveřmi (Snap Gun, nebo je vyraz a spustíš alarm), výtahem vyjeď na střechu – nebo tam přistaň vrtulníkem – a vylez na jižní anténu. Miř dolů na pomalovanou střechu pod sebou."
+       }
+      ],
+      [
+       {
+        "en": "Extraction Service",
+        "cs": "Extraction Service"
+       },
+       {
+        "en": "New Quay Plaza, Downtown (SE 1st Avenue)",
+        "cs": "New Quay Plaza, Downtown (SE 1st Avenue)"
+       },
+       {
+        "en": "Lobby elevator to the top floor, stairs to the roof, then the north-west corner by the helipad. Aim west at the teal-and-green artwork on the lower roof next door.",
+        "cs": "Výtahem z haly do nejvyššího patra, po schodech na střechu a do severozápadního rohu u heliportu. Miř na západ na tyrkysovozelenou malbu na nižší střeše vedle."
+       }
+      ],
+      [
+       {
+        "en": "Privatized Pains Socialized Gains",
+        "cs": "Privatized Pains Socialized Gains"
+       },
+       {
+        "en": "Ocean Beach, by the Effluvia bar",
+        "cs": "Ocean Beach, u baru Effluvia"
+       },
+       {
+        "en": "From the mark on the Barlow Street sidewalk just north-west of Effluvia, aim south-east and up at the painted underside of the parking garage.",
+        "cs": "Ze značky na chodníku v Barlow Street kousek severozápadně od Effluvie miř na jihovýchod a nahoru na pomalovaný spodek parkovacího domu."
+       }
+      ],
+      [
+       {
+        "en": "You Signed the Terms & Conditions",
+        "cs": "You Signed the Terms & Conditions"
+       },
+       {
+        "en": "Crosstown, Mule City Line station",
+        "cs": "Crosstown, stanice Mule City Line"
+       },
+       {
+        "en": "Stand on the mark on the sidewalk just south of the elevated station and wait for the pink-and-purple train. Photograph its painted side while it's stopped.",
+        "cs": "Postav se na značku na chodníku kousek jižně od nadzemní stanice a počkej na růžovofialový vlak. Jeho pomalovaný bok vyfoť, když stojí."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "These are the spots most guides agree on (PowerPyx, KeenGamer, VGC, VICE and The Tab). Some describe the targets from the other side – Shacknews names the roofs of Mamma Cita's Cafe and Flavor's Bar, the buildings you look down at from Piker Financial Center and New Quay Plaza – so trust the mark on the ground and the controller vibration more than street names.",
+      "cs": "Na těchto místech se shoduje většina návodů (PowerPyx, KeenGamer, VGC, VICE a The Tab). Některé popisují cíle z druhé strany – Shacknews jmenuje střechy Mamma Cita's Cafe a Flavor's Bar, tedy budovy, na které se z Piker Financial Center a New Quay Plaza díváš shora – takže víc než názvům ulic věř značce na zemi a vibraci ovladače."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "The reward: the 1010 Cheetah",
+      "cs": "Odměna: 1010 Cheetah"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "After the fifth photo, 1010 thanks you and sends a picture of a garage: Southside Storage at the southern tip of Salton on SW 6th Street, just north of the Slator Towing yard.",
+       "cs": "Po páté fotce ti 1010 poděkuje a pošle obrázek garáže: Southside Storage na jižním cípu Saltonu v SW 6th Street, kousek severně od odtahovky Slator Towing."
+      },
+      {
+       "en": "Enter the code 1010 on the keypad by the roller door. Inside is a one-off '95 Grotti Cheetah in a pink-and-purple 1010 livery (Ultra-Luxe Standout set). It's a different car from the Ultimate Edition Cheetah and rated faster: Speed 7.7 against 6.6.",
+       "cs": "Na klávesnici u rolovacích vrat zadej kód 1010. Uvnitř stojí jedinečná '95 Grotti Cheetah v růžovofialovém polepu 1010 (Standout sada Ultra-Luxe). Je to jiné auto než Cheetah z Ultimate Edition a má lepší hodnocení: Speed 7.7 proti 6.6."
+      },
+      {
+       "en": "The garage is yours afterwards and adds one parking space. Shacknews adds that you also unlock an 'Artist 1010' livery for your other vehicles.",
+       "cs": "Garáž ti pak zůstane a přidá jedno parkovací místo. Podle Shacknews navíc odemkneš polep „Artist 1010“ pro další vozidla."
+      },
+      {
+       "en": "Registration is disputed: PowerPyx, KeenGamer, VICE and gtaculture say you pay the fee as for any stolen car (gtaculture reports about $30,000), while GamesRadar says the car registered itself when driven out. Scan it with WAiNK before you leave to see what your game asks for.",
+       "cs": "S registrací je to sporné: PowerPyx, KeenGamer, VICE a gtaculture píšou, že zaplatíš poplatek jako za každé kradené auto (gtaculture uvádí asi $30,000), GamesRadar naopak tvrdí, že se auto při výjezdu z garáže zaregistrovalo samo. Před odjezdem ho naskenuj přes WAiNK a uvidíš, co chce tvoje hra."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Earned cars like this one don't respawn. Register it before you take it anywhere risky, and don't sell it unless you're sure.",
+      "cs": "Auta získaná jako odměna, včetně tohohle, se znovu neobjeví. Než s ním vyrazíš někam riskovat, zaregistruj ho, a neprodávej ho, pokud si nejsi jistý."
+     }
+    }
+   ],
+   "related": [
+    "rare-and-unique-cars-in-gta-6",
+    "gta-6-waink-guide-scanning-locations-cars-animals",
+    "gta-6-safehouses-and-garages-by-region-with-prices",
+    "gta-6-collectibles-and-100-completion-exactly",
+    "how-get-and-use-the-snap-gun-gta-6",
+    "gta-6-trackers-and-registration-how-to-keep"
+   ],
+   "sources": [
+    {
+     "title": "PowerPyx – GTA 6 All 1010 Mural Locations",
+     "url": "https://www.powerpyx.com/gta-6-all-1010-mural-locations/"
+    },
+    {
+     "title": "KeenGamer – GTA 6: all 5 1010 mural locations and the Cheetah garage code",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-all-5-1010-mural-locations-and-cheetah-garage-code/"
+    },
+    {
+     "title": "VGC – GTA 6: all 1010 Mural locations, secret mission walkthrough (December 18, 2026)",
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-1010-mural-locations-secret-mission-walkthrough/"
+    },
+    {
+     "title": "VICE – All 1010 Murals GTA 6 locations and how to get the secret Grotti Cheetah",
+     "url": "https://www.vice.com/en/article/gta-6-1010-murals-locations/"
+    },
+    {
+     "title": "The Tab – Where to find all five 1010 Murals in GTA 6 and unlock the secret '95 Grotti Cheetah",
+     "url": "https://thetab.com/2026/12/15/where-to-find-all-five-1010-murals-in-gta-6-and-unlock-the-secret-95-grotti-cheetah"
+    },
+    {
+     "title": "gtaculture – GTA 6 1010 Murals: all 5 locations and the 1010 Cheetah garage",
+     "url": "https://gtaculture.com/guides/gta-6-1010-murals"
+    },
+    {
+     "title": "GamesRadar+ – Where to find the 1010 Murals in GTA 6",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-1010-murals/"
+    },
+    {
+     "title": "GameSpot – All 1010 Murals in GTA 6: locations and rewards",
+     "url": "https://www.gamespot.com/articles/gta-6-1010-murals-grotti-cheetah/"
+    },
+    {
+     "title": "Shacknews – 1010 mural locations for the Grotti Snapmatic post in GTA 6",
+     "url": "https://www.shacknews.com/article/151516/1010-murals-locations-grotti-snapmatic-gta6"
+    }
+   ],
+   "updated": "2026-12-22"
   }
  ]
 }
