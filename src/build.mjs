@@ -28,7 +28,7 @@ const write = writer(OUT);
 
 // ================= DATA =================
 const dbf = (n) => readJson(path.join(ROOT, 'content/db', n + '.json')) || { items: [] };
-const D = {}; for (const n of ['vehicles', 'weapons', 'characters', 'factions', 'regions', 'places', 'animals', 'missions', 'trophies', 'collectibles', 'cheats', 'radio', 'timeline', 'faq', 'glossary', 'videos', 'strangers']) D[n] = dbf(n);
+const D = {}; for (const n of ['vehicles', 'weapons', 'characters', 'factions', 'regions', 'places', 'animals', 'missions', 'trophies', 'collectibles', 'cheats', 'radio', 'timeline', 'faq', 'glossary', 'videos', 'strangers', 'mysteries']) D[n] = dbf(n);
 D.game = readJson(path.join(ROOT, 'content/db/game.json')) || { facts: [], editions: [], ratings: [] };
 const MEDIA = readJson(path.join(ROOT, 'content/db/media-core.json')) || { creators: [], videos: [], communities: [] };
 const ITEMS = (n) => D[n].items || [];
@@ -70,6 +70,7 @@ GUIDES.forEach((a, i) => (a._i = i));
 GUIDES.sort((a, b) => CHAPTERS.indexOf(a.chapter) - CHAPTERS.indexOf(b.chapter) || (a.spoiler ? 1 : 0) - (b.spoiler ? 1 : 0) || a._i - b._i);
 
 const MAPD = loadMap();
+const MYS_GUIDE = new Map(); for (const m of ITEMS('mysteries')) if (!MYS_GUIDE.has(m.guide)) MYS_GUIDE.set(m.guide, m.id); // návod → první případ na nástěnce záhad
 const TILEV = '1'; // verze dlaždic oficiální mapy (static/tiles); změnit při nové sadě dlaždic
 const QHUB = (dbf('questions').items || []).filter((q) => q && q.id && q.q && Array.isArray(q.links)); overlay(QHUB, 'db-questions'); // rozcestník „Co chceš udělat?“ (content/db/questions.json)
 const COMP = dbf('completion'); overlay(MAPD.layers, 'map'); overlay([MAPD.presets, MAPD.groups], 'map'); overlay(COMP, 'db-completion'); overlay(Object.fromEntries(Object.entries(CL)), 'clubs'); overlay(PERSONA_Q, 'persona'); overlay(MAPD, 'map-items'); // checklist na 100 %: požadavky, váhy (content/db/completion.json) // interaktivní mapa: oblasti, vrstvy, položky (content/map)
@@ -122,7 +123,7 @@ for (const lang of LANGS) {
   const base = lang === LANGS[0] ? '/' : `/${lang}/`;
   const P = {
     home: base, guides: `${base}${S.guides}/`, chapter: (id) => `${base}${S.chapter}/${C[id][2]}/`, guide: (a) => (a._hub ? P[a._hub] : `${base}${S.guide}/${a._slug[lang]}/`),
-    strangers: `${base}${S.strangers}/`, missions: `${base}${S.missions}/`, vehicles: `${base}${S.vehicles}/`, vehicle: (id) => `${base}${S.vehicle}/${id}/`, weapons: `${base}${S.weapons}/`, weapon: (id) => `${base}${S.weapon}/${id}/`,
+    strangers: `${base}${S.strangers}/`, mysteries: `${base}${S.mysteries}/`, missions: `${base}${S.missions}/`, vehicles: `${base}${S.vehicles}/`, vehicle: (id) => `${base}${S.vehicle}/${id}/`, weapons: `${base}${S.weapons}/`, weapon: (id) => `${base}${S.weapon}/${id}/`,
     characters: `${base}${S.characters}/`, character: (id) => `${base}${S.character}/${id}/`, factions: `${base}${S.factions}/`, map: `${base}${S.map}/`, region: (id) => `${base}${S.region}/${id}/`,
     wildlife: `${base}${S.wildlife}/`, trophies: `${base}${S.trophies}/`, collectibles: `${base}${S.collectibles}/`, cheats: `${base}${S.cheats}/`, radio: `${base}${S.radio}/`, timeline: `${base}${S.timeline}/`,
     game: `${base}${S.game}/`, faq: `${base}${S.faq}/`, glossary: `${base}${S.glossary}/`, compare: `${base}${S.compare}/`, quiz: `${base}${S.quiz}/`, tracker: `${base}${S.tracker}/`, search: `${base}${S.search}/`,
@@ -208,7 +209,7 @@ for (const lang of LANGS) {
 
   // ---------- layout ----------
   const navGuides = CHAPTERS.map((id) => `<a href="${href(P.chapter(id))}">${motif(id)}<span><b>${esc(C[id][0])}</b><small>${esc(C[id][1])}</small></span></a>`).join('');
-  const dbLinks = [['missions', P.missions], ['strangers', P.strangers], ['vehicles', P.vehicles], ['weapons', P.weapons], ['characters', P.characters], ['factions', P.factions], ['map', P.map], ['trophies', P.trophies], ['collectibles', P.collectibles], ['cheats', P.cheats], ['radio', P.radio], ['wildlife', P.wildlife], ['clubs', P.clubs]];
+  const dbLinks = [['missions', P.missions], ['strangers', P.strangers], ...(ITEMS('mysteries').length ? [['mysteries', P.mysteries]] : []), ['vehicles', P.vehicles], ['weapons', P.weapons], ['characters', P.characters], ['factions', P.factions], ['map', P.map], ['trophies', P.trophies], ['collectibles', P.collectibles], ['cheats', P.cheats], ['radio', P.radio], ['wildlife', P.wildlife], ['clubs', P.clubs]];
   const toolLinks = [['tracker', P.tracker], ['hundred', P.hundred], ['compare', P.compare], ...(MONEY.length ? [['money', P.money]] : []), ['race', P.fastest], ['best', P.best], ['quiz', P.quiz], ['persona', P.persona], ['map', P.map], ['search', P.search]];
   const gameLinks = [['game', P.game], ['trailers', P.trailers], ['timeline', P.timeline], ['cast', P.cast], ['faq', P.faq], ['glossary', P.glossary], ['videos', P.videos], ['creators', P.creators], ['whatsnew', P.whatsnew]];
   const megaItem = ([k, u]) => `<a href="${href(u)}">${TOOL_ICO[k] || ICONS.book}<span><b>${esc(t.dbNames[k])}</b><small>${esc(t.dbDesc[k] || '')}</small></span></a>`;
@@ -379,7 +380,7 @@ ${(() => { const nw = GUIDES.filter((a) => a.updated && !a.spoiler && !a._hub).s
       title: `${C[id][0]} – GTA 6`, desc: `${C[id][1]} ${t.count(list.length)}.`, alt: altOf((l) => OTHER(l).chapter(id)), ld: ldCrumbs([[P.guides, t.guides], [P.chapter(id), C[id][0]]]),
       body: `${pageHead(C[id][0], C[id][1], [[P.guides, t.guides], [null, C[id][0]]])}
 <section class="band band--tight"><div class="wrap" data-filterable>${filterBar({ sp: list.some((a) => a.spoiler), extra: [...new Set(list.map((a) => a.kind || 'guide'))].length > 1 ? [...new Set(list.map((a) => a.kind || 'guide'))].map((k) => `<button class="chip" type="button" data-f-chip="kind" data-v="${k}">${esc(t.kinds[k] || k)}</button>`).join('') : '' })}
-${id === 'pribeh' ? `<p><a class="btn btn--ghost btn--sm" href="${href(P.missions)}">${esc(t.dbNames.missions)} – ${esc(t.dbDesc.missions)}</a></p>` : ''}
+${id === 'pribeh' ? `<p><a class="btn btn--ghost btn--sm" href="${href(P.missions)}">${esc(t.dbNames.missions)} – ${esc(t.dbDesc.missions)}</a></p>` : ''}${id === 'tajemstvi' && MYS_GUIDE.size ? `<p><a class="btn btn--hot btn--sm btn--wrap" href="${href(P.mysteries)}">${esc(t.dbNames.mysteries)} – ${esc(t.dbDesc.mysteries)}</a></p>` : ''}
 ${list.length ? `<div class="glist">${list.map(gcard).join('')}</div>` : `<p class="empty">${t.noResults}</p>`}</div></section>`,
     });
   }
@@ -404,6 +405,7 @@ ${list.length ? `<div class="glist">${list.map(gcard).join('')}</div>` : `<p cla
 <section class="band band--tight"><div class="wrap art"><div>
 <div class="prose${a.spoiler ? ' spoiler-wrap' : ''}"${a.spoiler ? ` data-sp-ch="${spCh(a)}"` : ''}>${a.spoiler ? spGate(spCh(a)) : ''}${a.teaser || a._teaser ? `<p class="art__recap"><b>${esc(t.recapH)}:</b> ${esc(tx(a.summary))}</p>` : ''}${a.body.map(block).join('\n')}</div>
 ${(() => { const k = { 'fastest-cars-in-gta-6-top-10': ['fastest', t.race.more], 'fastest-bikes-in-gta-6': ['fastest', t.race.more], 'best-weapons-in-gta-6-by-game-stage': ['best', t.best.link] }[a.id]; return k ? `<p class="art__tool"><a class="btn btn--hot btn--sm" href="${href(P[k[0]])}">${esc(k[1])} →</a></p>` : ''; })()}
+${MYS_GUIDE.has(a.id) && P.mysteries ? `<p class="art__tool"><a class="btn btn--ghost btn--sm btn--wrap" href="${href(P.mysteries + '#c-' + MYS_GUIDE.get(a.id))}">${esc(t.mb.cta)} →</a></p>` : ''}
 ${GUIDE_LAYERS[a.id] ? mapTable(GUIDE_LAYERS[a.id], a.title && a.title.en) : ''}
 ${mission ? `<p style="margin-top:28px"><label class="switch" style="font-size:16px"><input type="checkbox" class="check" data-trk="missions:${esc(mission.id)}"> ${t.done}</label></p>` : ''}
 ${prev || next ? `<nav class="prevnext">${prev ? `<a href="${href(P.guide(prev))}"><small>← ${t.prev}</small><b>${esc(tx(prev.title))}</b></a>` : '<span></span>'}${next ? `<a href="${href(P.guide(next))}"><small>${t.next} →</small><b>${esc(tx(next.title))}</b></a>` : ''}</nav>` : ''}
@@ -468,6 +470,51 @@ ${groups.map(([c, l]) => `<div class="chgroup"><h2>${esc(c ? sf.ch(c) : sf.any)}
 </div></section>`,
     });
     for (const q of SFI) addS({ y: 'mission', t: `${q.giver}${q.alias ? ' (' + q.alias + ')' : ''} – Strangers & Freaks`, s: q.missions.map((m) => m.name).join(', '), c: t.dbNames.strangers, k: 'strangers ' + (q.alias || ''), u: P.strangers + '#' + q.id, w: 1.1 });
+  }
+
+
+  // ================= NÁSTĚNKA ZÁHAD: tajemství a easter eggy se stavem (trk mysteries:<id>) =================
+  // 2D karty případů vždy; nástěnka = schematická Leonida v CSS 3D (stejný mechanismus jako mapový stůl, data-mt3) se špendlíky a provázky stop.
+  const MYS = ITEMS('mysteries').map((m) => ({ ...m, g: GUIDES.find((a) => a.id === m.guide) })).filter((m) => m.g && MAPD.areas[m.area]);
+  if (MYS.length) {
+    const MB = t.mb; const MBC = { solved: '#5FD38A', partial: '#FFB347', open: '#FF3E9A' };
+    const thr = MYS.flatMap((m, i) => (m.threads || []).map((x) => ({ m, i, x })));
+    const nOpen = thr.filter((x) => x.x.kind === 'unsolved').length + MYS.filter((m) => m.state === 'open').length;
+    const pt = (id) => MAPD.areas[id]; const regIds = new Set(ITEMS('regions').map((r) => r.id));
+    const areaLink = (id) => (regIds.has(id) ? `<a href="${href(P.region(id))}">${esc(pt(id)[0])}</a>` : esc(pt(id)[0]));
+    const stamp = (s) => `<span class="mcase__stamp mcase__stamp--${s}" title="${esc(MB.stT[s])}">${esc(MB.st[s])}</span>`;
+    const thBadge = (k) => `<span class="mth mth--${k}" title="${esc(MB.thT[k])}">${esc(MB.th[k])}</span>`;
+    const pin = (m, i) => { const a = pt(m.area); return `<a class="mt3__pin mb3__pin" data-mb="${esc(m.id)}" href="#c-${esc(m.id)}" style="--x:${((a[2] + (m.dx || 0)) / 10).toFixed(1)}%;--y:${((a[3] + (m.dy || 0)) / 15).toFixed(2)}%;--h:${m.state === 'solved' ? 18 : 30}px;--c:${MBC[m.state]}" aria-label="${esc(`${MB.case} ${i + 1}: ${tx(m.name)} – ${MB.st[m.state]}`)}"><span class="mt3__bar" aria-hidden="true"><i></i><i></i></span><span class="mt3__lbl" aria-hidden="true"><b>${i + 1}</b><span> ${esc(tx(m.name))}</span></span></a>`; };
+    const strings = MYS.filter((m) => (m.trail || []).length > 1).map((m) => { const ps = m.trail.map(pt).filter(Boolean); return `<g data-mb="${esc(m.id)}" style="--c:${MBC[m.state]}"><polyline points="${ps.map((a) => `${a[2]},${a[3]}`).join(' ')}"/>${ps.slice(0, -1).map((a) => `<circle cx="${a[2]}" cy="${a[3]}" r="9"/>`).join('')}</g>`; }).join('');
+    const card = (m, i) => `<article class="mcase" id="c-${esc(m.id)}" data-row data-mb="${esc(m.id)}" data-state="${m.state}" data-flag="${[m.missable ? 'missable' : '', m.ue ? 'ue' : ''].filter(Boolean).join(' ')}" data-text="${esc(norm([tx(m.name), tx(m.hook), tx(m.reward), pt(m.area)[0]].join(' ')))}" style="--c:${MBC[m.state]}">
+<header class="mcase__h"><span class="mcase__n">${esc(MB.case)} ${String(i + 1).padStart(2, '0')}</span>${stamp(m.state)}</header>
+<h3><a href="${href(P.guide(m.g))}">${esc(tx(m.name))}</a></h3><p class="mcase__hook">${esc(tx(m.hook))}</p>
+<dl class="mcase__kv"><dt>${esc(MB.where)}</dt><dd>${areaLink(m.area)}${(m.trail || []).length > 1 ? ` <small>· ${esc(MB.trail(m.trail.length))}</small>` : ''}</dd><dt>${esc(MB.req)}</dt><dd>${esc(tx(m.req))}</dd><dt>${esc(MB.reward)}</dt><dd>${esc(tx(m.reward))}</dd></dl>
+${(m.threads || []).length ? `<ul class="mcase__th">${m.threads.map((x) => `<li>${thBadge(x.kind)} ${esc(tx(x.text))}</li>`).join('')}</ul>` : ''}
+<p class="mcase__b">${badge(m.g.status)}${m.missable ? `<span class="badge b-spoil">${esc(t.missable)}</span>` : ''}${m.ue ? `<span class="badge b-kind">${esc(MB.ue)}</span>` : ''}</p>
+<footer class="mcase__f"><label><input type="checkbox" class="check" data-trk="mysteries:${esc(m.id)}" aria-label="${esc(MB.done)}: ${esc(tx(m.name))}"><span>${esc(MB.done)}</span></label><a class="btn btn--ghost btn--sm" href="${href(P.guide(m.g))}">${esc(MB.guide)} →</a></footer></article>`;
+    const cnt = (s) => MYS.filter((m) => m.state === s).length;
+    const board = `<section class="mt3 mb3" data-mt3 data-mb3 aria-labelledby="mb3-h"><div class="mt3__head"><div><h2 id="mb3-h">${esc(MB.boardH)}</h2><p class="mb3__lead">${esc(MB.boardLead)}</p></div><ul class="mb3__key">${['solved', 'partial', 'open'].map((s) => `<li style="--c:${MBC[s]}">${esc(MB.st[s])} <b>${cnt(s)}</b></li>`).join('')}</ul></div>
+<div class="mt3__grid"><div class="mt3__stage" data-mt3-stage tabindex="0" role="group" aria-label="${esc(MB.stage)}"><div class="mt3__plane">${LB_SVG()}<svg class="mb3__str" viewBox="0 0 1000 1500" aria-hidden="true" focusable="false">${strings}</svg><div class="mt3__set">${MYS.map(pin).join('')}</div></div>
+<div class="mt3__ctl"><button type="button" class="iconbtn" data-mt3-rot="-1" aria-label="${esc(MB.left)}">↺</button><button type="button" class="chip" data-mt3-flat aria-pressed="false">${esc(MB.flat)}</button><button type="button" class="iconbtn" data-mt3-rot="1" aria-label="${esc(MB.right)}">↻</button></div></div>
+<div class="mt3__side"><h3>${esc(MB.threadsH)}</h3><p class="mt3__sum">${esc(MB.threadsLead)}</p><ol class="mb3__thr">${thr.map(({ m, i, x }) => `<li><a href="#c-${esc(m.id)}" data-mb="${esc(m.id)}"><b>${i + 1}</b> ${esc(tx(m.name))}</a> ${thBadge(x.kind)}<span>${esc(tx(x.text))}</span></li>`).join('')}</ol></div></div></section>`;
+    const openTxt = thr.filter((x) => x.x.kind === 'unsolved').map((x) => tx(x.x.text).replace(/[.–].*$/, '').trim()).concat(MYS.filter((m) => m.state === 'open').map((m) => tx(m.name))).join('; ');
+    const srcs = uniq(MYS.flatMap((m) => (m.g.sources || []).slice(0, 1)), (s) => (typeof s === 'string' ? s : s.url));
+    const faq = [[MB.q1, MB.a1(openTxt)], [MB.q2, MB.a2]];
+    page(P.mysteries, {
+      title: MB.title(MYS.length, nOpen), desc: MB.desc(MYS.length, nOpen).slice(0, 158), alt: altSeg('mysteries'), lastmod: D.mysteries.updated,
+      ld: [ldCrumbs([[P.chapter('tajemstvi'), C.tajemstvi[0]], [P.mysteries, t.dbNames.mysteries]]), { '@context': 'https://schema.org', '@type': 'ItemList', name: MB.h1, numberOfItems: MYS.length, itemListElement: MYS.map((m, i) => ({ '@type': 'ListItem', position: i + 1, name: tx(m.name), url: abs(P.guide(m.g)) })) }, { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }],
+      body: `${pageHead(MB.h1, MB.lead(MYS.length, nOpen), [[P.chapter('tajemstvi'), C.tajemstvi[0]], [null, t.dbNames.mysteries]])}
+<section class="band band--tight"><div class="wrap">${board}</div></section>
+<section class="band band--tight"><div class="wrap" data-filterable>
+<div class="trk" data-trk-group="mysteries"><div class="ring"><span>0%</span></div><div class="trk__txt"><b data-trk-txt></b><small>${esc(MB.progress(MYS.length))} · ${t.trackerNote}</small></div><button class="btn btn--ghost btn--sm" type="button" data-trk-reset="mysteries">${t.resetP}</button></div>
+${filterBar({ extra: `<span class="chips" role="group" aria-label="${esc(MB.fState)}">${['solved', 'partial', 'open'].map((s) => `<button class="chip" type="button" data-f-chip="state" data-v="${s}" aria-pressed="false">${esc(MB.st[s])}</button>`).join('')}${[['missable', MB.fMiss], ['ue', MB.fUe]].map(([v, n]) => `<button class="chip" type="button" data-f-chip="flag" data-v="${v}" aria-pressed="false">${esc(n)}</button>`).join('')}</span>` })}
+<div class="mgrid">${MYS.map(card).join('')}</div>
+<section class="box"><h2>${esc(MB.faqH)}</h2>${faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join('')}</section>
+<p class="sf-src">${esc(MB.srcNote)}</p>${srcList(srcs)}
+</div></section>`,
+    });
+    addS({ y: 'page', t: MB.h1, s: MB.desc(MYS.length, nOpen), c: t.dbNames.mysteries, k: 'mysteries easter eggs secrets unsolved zahady tajemstvi zagadki', u: P.mysteries, w: 1.2 });
   }
 
   // ================= VOZIDLA =================
@@ -842,7 +889,7 @@ ${srcList(COMP.sources)}</div></section>` });
   addS({ y: 'page', t: hp.title, s: hp.lead, c: t.dbNames.tracker, k: '100% checklist completion a long road', u: P.hundred, w: 1.2 });
   // Můj postup: 2D přehled kroužků (vždy), 3D „síň postupu“ (CSS 3D, progress.js, jen s pohybem a bez úspory dat) a přenos postupu odkazem / QR / souborem
   const PS = t.ps3; const PSC = ['#FF3E9A', '#FFB347', '#2EE6D6', '#A374FF', '#5FD38A', '#F2B24A', '#FF6B5A', '#6FA8FF'];
-  const psTrk = [['missions', ITEMS('missions').length, P.missions], ['strangers', ITEMS('strangers').reduce((n, q) => n + q.missions.length, 0), P.strangers], ['trophies', ITEMS('trophies').length, P.trophies], ['garage', ITEMS('vehicles').length, P.vehicles], ['collectibles', ITEMS('collectibles').reduce((n, c) => n + (collN(c) || 1), 0), P.collectibles], ['wildlife', ITEMS('animals').length, P.wildlife], ['cheats', ITEMS('cheats').length, P.cheats]];
+  const psTrk = [['missions', ITEMS('missions').length, P.missions], ['strangers', ITEMS('strangers').reduce((n, q) => n + q.missions.length, 0), P.strangers], ...(ITEMS('mysteries').length ? [['mysteries', ITEMS('mysteries').length, P.mysteries]] : []), ['trophies', ITEMS('trophies').length, P.trophies], ['garage', ITEMS('vehicles').length, P.vehicles], ['collectibles', ITEMS('collectibles').reduce((n, c) => n + (collN(c) || 1), 0), P.collectibles], ['wildlife', ITEMS('animals').length, P.wildlife], ['cheats', ITEMS('cheats').length, P.cheats]];
   const psMap = MAP_GROUPS.map(([g, nm]) => { const ls = MAPD.layers.filter((l) => l.g === g).map((l) => l.id); const n = MAPD.items.filter((it) => ls.includes(it.layer)).length; return { k: 'map-' + g, kind: 'map', t: PS.mapG + ': ' + tx(nm), u: P.map + '#l=' + ls.join(','), n, ls }; }).filter((x) => x.n);
   const psTowers = [{ k: 'h100', kind: 'h100', t: t.dbNames.hundred, u: P.hundred, n: 100 }, ...psTrk.map(([k, n, u]) => ({ k, kind: 'trk', t: t.dbNames[k], u, n })), ...psMap, { k: 'explored', kind: 'explored', t: PS.explored, u: P.map, n: 100 }].map((x, i) => ({ ...x, u: href(x.u), c: PSC[i % PSC.length] }));
   const psMapN = psMap.reduce((n, x) => n + x.n, 0);

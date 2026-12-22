@@ -524,3 +524,49 @@ T.pl.ps3 = {
 Object.assign(T.en.map, { syncAll: 'Move all your progress, checklists included, with a link or QR code', fog: 'Exploration fog', fogTip: 'Leonida stays in fog until you tick places as found. Each find clears the fog around it.', fogPct: '{n} % explored' });
 Object.assign(T.cs.map, { syncAll: 'Přenést celý postup včetně checklistů odkazem nebo QR kódem', fog: 'Mlha průzkumu', fogTip: 'Leonida zůstává v mlze, dokud neodškrtneš nalezená místa. Každý nález rozežene mlhu kolem sebe.', fogPct: 'prozkoumáno {n} %' });
 Object.assign(T.pl.map, { syncAll: 'Przenieś cały postęp razem z checklistami linkiem lub kodem QR', fog: 'Mgła eksploracji', fogTip: 'Leonida pozostaje we mgle, dopóki nie zaznaczysz znalezionych miejsc. Każde znalezisko rozwiewa mgłę wokół siebie.', fogPct: 'zbadano {n} %' });
+// Nástěnka záhad: tajemství a easter eggy se stavem vyřešeno / částečně / nevyřešeno (od 22. 12. 2026)
+SEG.en.mysteries = 'mysteries'; SEG.cs.mysteries = 'zahady'; SEG.pl.mysteries = 'zagadki';
+Object.assign(T.en.dbNames, { mysteries: 'Mystery board' }); Object.assign(T.cs.dbNames, { mysteries: 'Nástěnka záhad' }); Object.assign(T.pl.dbNames, { mysteries: 'Tablica zagadek' });
+Object.assign(T.en.dbDesc, { mysteries: 'Every secret and easter egg: solved, half-solved or still open.' }); Object.assign(T.cs.dbDesc, { mysteries: 'Všechna tajemství a easter eggy: vyřešené, napůl vyřešené i otevřené.' }); Object.assign(T.pl.dbDesc, { mysteries: 'Wszystkie sekrety i easter eggi: rozwiązane, w połowie i wciąż otwarte.' });
+T.en.mb = {
+  title: (n, o) => `GTA 6 mysteries and easter eggs: ${n} cases, ${o} still unsolved`, h1: 'GTA 6 mystery board',
+  desc: (n, o) => `All ${n} GTA 6 secrets and easter eggs on one board: what is solved, what is half-solved and the ${o} open threads nobody has cracked yet. Rewards, requirements and a checklist.`,
+  lead: (n, o) => `${n} secrets and easter eggs from Leonida, pinned where they happen. We mark what players have fully solved, what is only half-solved and which ${o} threads are still open, theories and rumors included, each labeled for what it is.`,
+  case: 'Case', st: { solved: 'Solved', partial: 'Half-solved', open: 'Unsolved' }, stT: { solved: 'The full chain is known and the reward confirmed.', partial: 'You can finish it and get the reward, but part of the mystery is still open.', open: 'Found, but nobody knows what it means or leads to.' },
+  th: { unsolved: 'Unsolved', theory: 'Fan theory', rumor: 'Rumor', unconfirmed: 'One source' }, thT: { unsolved: 'Nobody has cracked this yet.', theory: 'An interpretation by players, not confirmed by Rockstar.', rumor: 'Spread online, but nothing official or verified behind it.', unconfirmed: 'Reported by a single source so far.' },
+  req: 'You need', reward: 'Reward', guide: 'Full guide', done: 'I have done this', where: 'Where', trail: (n) => `Trail across ${n} places`,
+  boardH: 'The board', boardLead: 'Each pin is one case, colored by its state. Red strings follow the trails that take you across Leonida. Hover or focus a case to light up its pin.', stage: 'Mystery board in 3D: Leonida with one pin per case. Arrow keys turn the board, Tab moves between pins.', left: 'Turn left', right: 'Turn right', flat: '2D',
+  threadsH: 'Open threads', threadsLead: 'What players are still trying to crack, and what is only a theory or a rumor. When one is solved, the case moves on the board.',
+  progress: (n) => `${n} cases`, fState: 'State', fMiss: 'Missable', fUe: 'Ultimate Edition', ue: 'Ultimate Edition',
+  srcNote: 'Every case is based on our full guide, which cites its sources. Below are the main ones.',
+  faqH: 'Questions', q1: 'What is the biggest unsolved mystery in GTA 6?', a1: (s) => `As of the last update the open threads are: ${s}.`, q2: 'Which GTA 6 secrets give the best rewards?', a2: 'The richest payouts come from President Russo\'s bunkers (two unique guns and the Hauners Ridgway armored car), the Evergreen Cabin (the Tallaloko Knife and jewelry worth over $60,000) and the 1010 murals (a one-off Grotti Cheetah).',
+  cta: 'Mystery board: solved and unsolved secrets', onBoard: 'This secret is on our mystery board', onBoardBtn: 'Open the mystery board',
+};
+T.cs.mb = {
+  title: (n, o) => `Záhady a easter eggy v GTA 6: ${n} případů, ${o} nevyřešených`, h1: 'Nástěnka záhad GTA 6',
+  desc: (n, o) => `Všech ${n} tajemství a easter eggů z GTA 6 na jedné nástěnce: co je vyřešené, co jen napůl a ${o} otevřených stop, které zatím nikdo nerozluštil. Odměny, podmínky a checklist.`,
+  lead: (n, o) => `${n} tajemství a easter eggů z Leonidy, připíchnutých tam, kde se odehrávají. Označujeme, co hráči vyřešili celé, co jen napůl a kterých ${o} stop zůstává otevřených – i s teoriemi a fámami, každou poctivě označenou.`,
+  case: 'Případ', st: { solved: 'Vyřešeno', partial: 'Napůl', open: 'Nevyřešeno' }, stT: { solved: 'Celý postup je známý a odměna potvrzená.', partial: 'Dá se dokončit a získat odměnu, ale část záhady zůstává otevřená.', open: 'Nalezeno, ale nikdo neví, co znamená nebo kam vede.' },
+  th: { unsolved: 'Nevyřešeno', theory: 'Teorie fanoušků', rumor: 'Fáma', unconfirmed: 'Jeden zdroj' }, thT: { unsolved: 'Zatím to nikdo nerozluštil.', theory: 'Výklad hráčů, Rockstar ho nepotvrdil.', rumor: 'Šíří se na internetu, ale nestojí za tím nic oficiálního ani ověřeného.', unconfirmed: 'Zatím to hlásí jen jeden zdroj.' },
+  req: 'Potřebuješ', reward: 'Odměna', guide: 'Celý návod', done: 'Mám hotovo', where: 'Kde', trail: (n) => `Stopa přes ${n} ${n < 5 ? 'místa' : 'míst'}`,
+  boardH: 'Nástěnka', boardLead: 'Každý špendlík je jeden případ, barva ukazuje stav. Červené provázky vedou po stopách, které tě provedou napříč Leonidou. Najeď na případ nebo na něj přejdi klávesnicí a jeho špendlík se rozsvítí.', stage: 'Nástěnka záhad ve 3D: Leonida se špendlíkem za každý případ. Šipkami nástěnku otočíš, tabulátorem přecházíš mezi špendlíky.', left: 'Otočit doleva', right: 'Otočit doprava', flat: '2D',
+  threadsH: 'Otevřené stopy', threadsLead: 'Co hráči pořád luští a co je zatím jen teorie nebo fáma. Až se něco vyřeší, případ se na nástěnce posune.',
+  progress: (n) => `${n} případů`, fState: 'Stav', fMiss: 'Promeškatelné', fUe: 'Ultimate Edition', ue: 'Ultimate Edition',
+  srcNote: 'Každý případ vychází z našeho celého návodu, který uvádí zdroje. Níže jsou ty hlavní.',
+  faqH: 'Časté dotazy', q1: 'Jaká je největší nevyřešená záhada GTA 6?', a1: (s) => `K poslední aktualizaci zůstávají otevřené tyto stopy: ${s}.`, q2: 'Která tajemství v GTA 6 dávají nejlepší odměny?', a2: 'Nejvíc vynesou bunkry prezidenta Russa (dvě unikátní zbraně a obrněný vůz Hauners Ridgway), Evergreen Cabin (nůž Tallaloko Knife a šperky za víc než 60 000 $) a malby 1010 (jedinečná Grotti Cheetah).',
+  cta: 'Nástěnka záhad: vyřešená i nevyřešená tajemství', onBoard: 'Toto tajemství je na naší nástěnce záhad', onBoardBtn: 'Otevřít nástěnku záhad',
+};
+T.pl.mb = {
+  title: (n, o) => `Zagadki i easter eggi w GTA 6: ${n} spraw, ${o} nierozwiązanych`, h1: 'Tablica zagadek GTA 6',
+  desc: (n, o) => `Wszystkie ${n} sekrety i easter eggi z GTA 6 na jednej tablicy: co jest rozwiązane, co tylko w połowie i ${o} otwartych tropów, których nikt jeszcze nie rozgryzł. Nagrody, wymagania i checklista.`,
+  lead: (n, o) => `${n} sekretów i easter eggów z Leonidy, przypiętych tam, gdzie się dzieją. Zaznaczamy, co gracze rozwiązali w całości, co tylko w połowie i które ${o} tropy są wciąż otwarte – razem z teoriami i plotkami, każda uczciwie oznaczona.`,
+  case: 'Sprawa', st: { solved: 'Rozwiązane', partial: 'W połowie', open: 'Nierozwiązane' }, stT: { solved: 'Cała ścieżka jest znana, a nagroda potwierdzona.', partial: 'Da się ją ukończyć i zdobyć nagrodę, ale część zagadki pozostaje otwarta.', open: 'Znalezione, ale nikt nie wie, co oznacza ani dokąd prowadzi.' },
+  th: { unsolved: 'Nierozwiązane', theory: 'Teoria fanów', rumor: 'Plotka', unconfirmed: 'Jedno źródło' }, thT: { unsolved: 'Nikt jeszcze tego nie rozgryzł.', theory: 'Interpretacja graczy, niepotwierdzona przez Rockstar.', rumor: 'Krąży w sieci, ale nie stoi za tym nic oficjalnego ani sprawdzonego.', unconfirmed: 'Na razie podaje to tylko jedno źródło.' },
+  req: 'Potrzebujesz', reward: 'Nagroda', guide: 'Pełny poradnik', done: 'Zrobione', where: 'Gdzie', trail: (n) => `Trop przez ${n} ${plPl(n, 'miejsce', 'miejsca', 'miejsc')}`,
+  boardH: 'Tablica', boardLead: 'Każda pinezka to jedna sprawa, kolor pokazuje stan. Czerwone nitki prowadzą po tropach przez całą Leonidę. Najedź na sprawę lub przejdź do niej klawiaturą, a jej pinezka się podświetli.', stage: 'Tablica zagadek 3D: Leonida z pinezką dla każdej sprawy. Strzałkami obrócisz tablicę, klawiszem Tab przechodzisz między pinezkami.', left: 'Obróć w lewo', right: 'Obróć w prawo', flat: '2D',
+  threadsH: 'Otwarte tropy', threadsLead: 'Co gracze wciąż próbują rozgryźć i co jest na razie tylko teorią albo plotką. Gdy coś się wyjaśni, sprawa przesunie się na tablicy.',
+  progress: (n) => `${n} ${plPl(n, 'sprawa', 'sprawy', 'spraw')}`, fState: 'Stan', fMiss: 'Do przegapienia', fUe: 'Ultimate Edition', ue: 'Ultimate Edition',
+  srcNote: 'Każda sprawa opiera się na naszym pełnym poradniku, który podaje źródła. Poniżej najważniejsze.',
+  faqH: 'Częste pytania', q1: 'Jaka jest największa nierozwiązana zagadka GTA 6?', a1: (s) => `Według ostatniej aktualizacji otwarte pozostają te tropy: ${s}.`, q2: 'Które sekrety w GTA 6 dają najlepsze nagrody?', a2: 'Najwięcej dają bunkry prezydenta Russo (dwie unikalne bronie i wóz pancerny Hauners Ridgway), Evergreen Cabin (nóż Tallaloko Knife i biżuteria warta ponad 60 000 $) oraz murale 1010 (jedyna w swoim rodzaju Grotti Cheetah).',
+  cta: 'Tablica zagadek: rozwiązane i nierozwiązane sekrety', onBoard: 'Ten sekret jest na naszej tablicy zagadek', onBoardBtn: 'Otwórz tablicę zagadek',
+};

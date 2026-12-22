@@ -479,6 +479,14 @@
     st.addEventListener('click', (e) => { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
   });
 
+  // ---------- nástěnka záhad: případ ↔ špendlík ↔ provázek ----------
+  $$('[data-mb3]').forEach((sec) => {
+    const root = sec.closest('main') || document; const hot = (id, on) => $$(`[data-mb="${id}"]`, root).forEach((x) => x.classList.toggle('is-hot', on));
+    $$('.mcase[data-mb],.mb3__thr a[data-mb],.mb3__pin[data-mb]', root).forEach((el) => { const id = el.dataset.mb; ['pointerenter', 'focusin'].forEach((e) => el.addEventListener(e, () => hot(id, true))); ['pointerleave', 'focusout'].forEach((e) => el.addEventListener(e, () => hot(id, false))); });
+    const dim = () => $$('.mcase[data-mb]', root).forEach((c) => $$(`.mb3__pin[data-mb="${c.dataset.mb}"]`, sec).forEach((p) => p.classList.toggle('is-dim', c.hidden)));
+    const f = $('[data-filterable]', root); if (f) ['input', 'click'].forEach((e) => f.addEventListener(e, () => setTimeout(dim, 0)));
+  });
+
   // ---------- přechod karta → nadpis nové stránky (View Transitions mezi dokumenty) ----------
   if ('onpageswap' in window) {
     let last = null; document.addEventListener('click', (e) => { last = e.target.closest && e.target.closest('a[href]'); }, true);
