@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-21",
  "articles": [
   {
    "id": "how-change-clothes-gta-6",
@@ -649,6 +649,13 @@
      ]
     },
     {
+     "type": "tip",
+     "text": {
+      "en": "Electric Fang hides a secret: play the DELUXX arcade cabinet in its back room to unlock the Butterfly Lady back tattoo and a free FAILE T-shirt at Stock 305. Our Electric Fang guide has the steps.",
+      "cs": "Electric Fang skrývá tajemství: zahraj si na arkádovém automatu DELUXX v zadní místnosti a odemkneš tetování na záda Butterfly Lady a tričko FAILE zdarma ve Stock 305. Postup najdeš v našem návodu k Electric Fang."
+     }
+    },
+    {
      "type": "warn",
      "text": {
       "en": "Check the on-screen price before you confirm, and do not assume a tattoo can be undone.",
@@ -657,7 +664,8 @@
     }
    ],
    "related": [
-    "how-barbers-and-salons-gta-6"
+    "how-barbers-and-salons-gta-6",
+    "gta-6-electric-fang-arcade-secret-butterfly-lady-tattoo"
    ],
    "sources": [
     {
@@ -667,9 +675,13 @@
     {
      "title": "Gfinity: GTA 6 character customization guide",
      "url": "https://www.gfinityesports.com/article/gta-6-character-customization-guide-clothes-hair-tattoos-and-more"
+    },
+    {
+     "title": "Game Rant – GTA 6 Ultimate Edition shop has easy-to-miss unlockables",
+     "url": "https://gamerant.com/gta-6-ultimate-edition-unlockables-electric-fang/"
     }
    ],
-   "updated": "2026-11-28"
+   "updated": "2026-12-21"
   },
   {
    "id": "how-switch-between-jason-and-lucia-gta-6",
@@ -3439,8 +3451,8 @@
     "cs": "Jak v GTA 6 vyloupit obchod krok za krokem"
    },
    "summary": {
-    "en": "No mission needed: walk in, mask up, control the clerk, grab the loot, clear your stars and fence it.",
-    "cs": "Žádná mise není potřeba: vejděte, nasaďte masku, zvládněte prodavače, vezměte kořist, zbavte se hvězd a prodejte ji."
+    "en": "No mission needed: walk in, mask up, control the clerk, grab the loot, clear your stars and fence it – plus the manure trick that empties a store without a wanted level.",
+    "cs": "Žádná mise není potřeba: vejděte, nasaďte masku, zvládněte prodavače, vezměte kořist, zbavte se hvězd a prodejte ji – a k tomu trik s hnojem, který obchod vyklidí bez hledanosti."
    },
    "tags": [
     "robbery",
@@ -3448,7 +3460,10 @@
     "stick-up",
     "mask",
     "fence",
-    "atm"
+    "atm",
+    "manure",
+    "tractor",
+    "jewelry-store"
    ],
    "spoiler": false,
    "status": "reported",
@@ -3516,6 +3531,62 @@
      ]
     },
     {
+     "type": "h",
+     "text": {
+      "en": "The manure trick: empty the store without anyone calling the cops",
+      "cs": "Trik s hnojem: vyklidit obchod, aniž by někdo zavolal policii"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "In mid-December, clips of players robbing jewelry stores with a tractor went viral on X, and the trick works: spray manure through a store's entrance and the customers, staff and even armed guards run outside. The game doesn't treat the manure as a crime, so nobody calls the police and you don't get a wanted level.",
+      "cs": "V polovině prosince se na X rozšířila videa, na kterých hráči vykrádají klenotnictví s pomocí traktoru, a trik opravdu funguje: postříkejte vchod obchodu hnojem a zákazníci, personál i ozbrojená ostraha utečou ven. Hra hnůj nebere jako trestný čin, takže nikdo nezavolá policii a nedostanete hledanost."
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Go to the farm north of Belville and steal a tractor.",
+       "cs": "Jeďte na farmu severně od Belville a ukradněte traktor."
+      },
+      {
+       "en": "Back it up to a manure spreader and hitch it on.",
+       "cs": "Zacouvejte s ním k rozmetadlu hnoje a připojte ho."
+      },
+      {
+       "en": "Tow it to the store. The tractor is slow, and the entrance has to be reachable from the street.",
+       "cs": "Dotáhněte ho k obchodu. Traktor je pomalý a vchod musí být přístupný z ulice."
+      },
+      {
+       "en": "While driving, open the weapon wheel, pick Manure Spray and spray the entrance with R1 (PS5) / RB (Xbox).",
+       "cs": "Za jízdy otevřete kolečko zbraní, vyberte Manure Spray a vchod postříkejte tlačítkem R1 (PS5) / RB (Xbox)."
+      },
+      {
+       "en": "Once everyone has run out, go in: switch off the alarm, deal with the cameras and empty the display cases, the register and the safe.",
+       "cs": "Až všichni utečou, jděte dovnitř: vypněte alarm, vyřešte kamery a vyprázdněte vitríny, kasu i trezor."
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "It works on jewelry stores and pawn shops. At banks it backfires: some people flee, but the guards stay inside and report you as soon as you walk in.",
+       "cs": "Funguje na klenotnictví a zastavárny. V bankách se vám vymstí: část lidí uteče, ale ochranka zůstane uvnitř a nahlásí vás, jakmile vejdete."
+      },
+      {
+       "en": "Guards in back rooms that the spray didn't reach can still react.",
+       "cs": "Strážci v zadních místnostech, kam postřik nedosáhl, mohou pořád zasáhnout."
+      },
+      {
+       "en": "Rockstar could change this in a future update.",
+       "cs": "Rockstar to může v některé z příštích aktualizací změnit."
+      }
+     ]
+    },
+    {
      "type": "video",
      "youtubeId": "5v8Uot1xQGY",
      "title": "How to Rob Stores in GTA 6: Safe Codes, Alarms & Clean Getaways (8 Steps)",
@@ -3531,14 +3602,16 @@
      "type": "warn",
      "text": {
       "en": "Use the interact prompt in the store. Some background details come from pre-release footage.",
-      "cs": "Přesné ovládání přepadu se v nalezených příručkách neuvádí. Použijte nápovědu v obchodě. Část podrobností pochází z předpremiérových záběrů."
+      "cs": "Použijte nápovědu k interakci v obchodě. Část podrobností pochází z předpremiérových záběrů."
      }
     }
    ],
    "related": [
     "how-fence-stolen-loot-gta-6",
     "how-crack-a-safe-gta-6",
-    "how-save-outfits-in-car-trunk-gta-6"
+    "how-save-outfits-in-car-trunk-gta-6",
+    "pawn-shops-jewelry-stores-and-payday-loans-gta-6-payouts",
+    "gta-6-robberies-every-type-from-stores"
    ],
    "sources": [
     {
@@ -3560,9 +3633,17 @@
     {
      "title": "YouTube: Streamelves, rob stores and deposit at the ATM",
      "url": "https://www.youtube.com/watch?v=D1o1oKRQCAA"
+    },
+    {
+     "title": "Dexerto – GTA 6 players are using manure to pull off heists without cops showing up",
+     "url": "https://www.dexerto.com/gta/gta-6-players-are-using-overpowered-poop-to-pull-off-perfect-heists-without-cops-showing-up-3437083/"
+    },
+    {
+     "title": "Game Rant – New GTA 6 trick lets you rob any store without alerting cops",
+     "url": "https://gamerant.com/gta-6-robbery-trick-manure-explained"
     }
    ],
-   "updated": "2026-11-28"
+   "updated": "2026-12-18"
   },
   {
    "id": "how-rob-an-atm-gta-6",
