@@ -197,7 +197,7 @@ export const LAYERS = [
   { id: 'marinas', g: 'travel', total: null, slug: { en: 'boats', cs: 'lode' }, name: { en: 'Boats & docks', cs: 'Lodě a mola' }, desc: { en: 'Docks with a free boat or airboat.', cs: 'Mola s lodí nebo vznášedlem zdarma.' }, guide: 'gta-6-marinas-docks-and-where-to-find-boats', src: [OURS] },
   { id: 'nightlife', g: 'places', total: null, slug: { en: 'nightlife', cs: 'nocni-zivot' }, name: { en: 'Clubs & bars', cs: 'Kluby a bary' }, desc: { en: 'Strip clubs, nightclubs and notable bars.', cs: 'Striptýzové kluby, noční kluby a známé bary.' }, guide: 'gta-6-bars-and-nightlife-venues-where-to-drink-and-play', src: [OURS] },
   { id: 'landmarks', g: 'places', total: null, slug: { en: 'landmarks', cs: 'mista' }, name: { en: 'Landmarks', cs: 'Významná místa' }, desc: { en: 'Big places worth knowing.', cs: 'Velká místa, která stojí za to znát.' }, src: [OURS] },
-  { id: 'secrets', g: 'places', total: null, slug: { en: 'secrets', cs: 'tajemstvi' }, name: { en: 'Secrets & easter eggs', cs: 'Tajemství a easter eggy' }, desc: { en: 'UFOs, Bigfoot and other easter eggs.', cs: 'UFO, Bigfoot a další easter eggy.' }, src: [OURS] },
+  { id: 'secrets', g: 'places', total: null, slug: { en: 'secrets', cs: 'tajemstvi' }, name: { en: 'Secrets & easter eggs', cs: 'Tajemství a easter eggy' }, desc: { en: 'UFOs, Bigfoot, the portal to old Vice City with all 12 substations, Russo\'s bunkers, Nancy\'s tower, the 1010 murals and other easter eggs.', cs: 'UFO, Bigfoot, portál do starého Vice City se všemi 12 rozvodnami, bunkry prezidenta Russa, Nancyin vysílač, malby 1010 a další easter eggy.' }, src: [OURS] },
 ].map((l) => ({ ...l, color: G[l.g] }));
 
 // Rychlé sady vrstev v panelu mapy.

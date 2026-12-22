@@ -480,7 +480,7 @@ ${groups.map(([c, l]) => `<div class="chgroup"><h2>${esc(c ? sf.ch(c) : sf.any)}
     const MB = t.mb; const MBC = { solved: '#5FD38A', partial: '#FFB347', open: '#FF3E9A' };
     const thr = MYS.flatMap((m, i) => (m.threads || []).map((x) => ({ m, i, x })));
     const nOpen = thr.filter((x) => x.x.kind === 'unsolved').length + MYS.filter((m) => m.state === 'open').length;
-    const pt = (id) => MAPD.areas[id]; const regIds = new Set(ITEMS('regions').map((r) => r.id));
+    const pt = (id) => MAPD.areas[id]; const regIds = new Set(ITEMS('regions').map((r) => r.id)); const secL = MAPD.layers.find((l) => l.id === 'secrets');
     const areaLink = (id) => (regIds.has(id) ? `<a href="${href(P.region(id))}">${esc(pt(id)[0])}</a>` : esc(pt(id)[0]));
     const stamp = (s) => `<span class="mcase__stamp mcase__stamp--${s}" title="${esc(MB.stT[s])}">${esc(MB.st[s])}</span>`;
     const thBadge = (k) => `<span class="mth mth--${k}" title="${esc(MB.thT[k])}">${esc(MB.th[k])}</span>`;
@@ -489,7 +489,7 @@ ${groups.map(([c, l]) => `<div class="chgroup"><h2>${esc(c ? sf.ch(c) : sf.any)}
     const card = (m, i) => `<article class="mcase" id="c-${esc(m.id)}" data-row data-mb="${esc(m.id)}" data-state="${m.state}" data-flag="${[m.missable ? 'missable' : '', m.ue ? 'ue' : ''].filter(Boolean).join(' ')}" data-text="${esc(norm([tx(m.name), tx(m.hook), tx(m.reward), pt(m.area)[0]].join(' ')))}" style="--c:${MBC[m.state]}">
 <header class="mcase__h"><span class="mcase__n">${esc(MB.case)} ${String(i + 1).padStart(2, '0')}</span>${stamp(m.state)}</header>
 <h3><a href="${href(P.guide(m.g))}">${esc(tx(m.name))}</a></h3><p class="mcase__hook">${esc(tx(m.hook))}</p>
-<dl class="mcase__kv"><dt>${esc(MB.where)}</dt><dd>${areaLink(m.area)}${(m.trail || []).length > 1 ? ` <small>· ${esc(MB.trail(m.trail.length))}</small>` : ''}</dd><dt>${esc(MB.req)}</dt><dd>${esc(tx(m.req))}</dd><dt>${esc(MB.reward)}</dt><dd>${esc(tx(m.reward))}</dd></dl>
+<dl class="mcase__kv"><dt>${esc(MB.where)}</dt><dd>${areaLink(m.area)}${secL && MAPD.items.some((it) => it.layer === 'secrets' && it.area === m.area) ? ` · <a href="${href(lyrU(secL) + '#a-' + m.area)}">${esc(MB.onMap)}</a>` : ''}${(m.trail || []).length > 1 ? ` <small>· ${esc(MB.trail(m.trail.length))}</small>` : ''}</dd><dt>${esc(MB.req)}</dt><dd>${esc(tx(m.req))}</dd><dt>${esc(MB.reward)}</dt><dd>${esc(tx(m.reward))}</dd></dl>
 ${(m.threads || []).length ? `<ul class="mcase__th">${m.threads.map((x) => `<li>${thBadge(x.kind)} ${esc(tx(x.text))}</li>`).join('')}</ul>` : ''}
 <p class="mcase__b">${badge(m.g.status)}${m.missable ? `<span class="badge b-spoil">${esc(t.missable)}</span>` : ''}${m.ue ? `<span class="badge b-kind">${esc(MB.ue)}</span>` : ''}</p>
 <footer class="mcase__f"><label><input type="checkbox" class="check" data-trk="mysteries:${esc(m.id)}" aria-label="${esc(MB.done)}: ${esc(tx(m.name))}"><span>${esc(MB.done)}</span></label><a class="btn btn--ghost btn--sm" href="${href(P.guide(m.g))}">${esc(MB.guide)} →</a></footer></article>`;
