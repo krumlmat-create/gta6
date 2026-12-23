@@ -103,3 +103,83 @@ Podrobný rozbor GTABase (mapa, cheaty, 100 %, databáze) a matice pokrytí je v
   - **Hůř než my:** průchod zatím jen do 3. kapitoly a některé části jsou „w przygotowaniu“, žádné filtry, odškrtávání ani sledování postupu, žádný spoilerový štít, jen polština, reklamy a předplatné PRO.
 - **Závěr:** Nikdo ze sledovaných nemá plánovač trasy sběru ani 3D mapu; od dneška máme obojé propojené (trasa ve 2D i 3D, přelet k místu ve 3D). Pozadu jsme za GRYOnline v počtu polských FAQ stránek – nápad do backlogu (krátké odpovědi „Jak…?“ s vlastními texty a zdroji).
 - Polské zdroje jsme přidali na stránku Tvůrci (sekce Komunita, polské odkazy jsou na /pl/ nahoře): GRYOnline.pl, PPE.pl a android.com.pl.
+
+## Aktualizace 17. 12. 2026: GTABoom, Gamer Guides znovu a srovnání seznamů Strangers & Freaks
+- **GTABoom** (https://www.gtaboom.com/gta-6-map-9f3a?view=tracker)
+  - **Lépe než my:** mapa má záložky Mapa / Planner / Checklist / Mise a odkazuje na vlastní mobilní aplikace pro iOS a Android; „uložit místo na později“ a checklist vybraných cílů průzkumu. Dlaždice bere z gtadb.org a data z projektu Open GTA 6 Map (obojí CC BY 4.0) a řádně je uvádí.
+  - **Hůř než my:** mapa je čistě v JavaScriptu (bez JS prázdná stránka „The interactive map requires JavaScript“, vyhledávače nevidí žádná místa), počty značek ani filtry se z HTML nedají ověřit, jen angličtina, žádný 3D pohled. My máme stránky vrstev v HTML, PWA místo samostatné aplikace, 3D mapu a sdílený plánovač trasy.
+- **Gamer Guides** (https://www.gamerguides.com/grand-theft-auto-vi/guide) – stále 13 stránek, průchod jen 1. kapitolou, ze Strangers & Freaks jen 2 stránky. Poslední úprava 25. 11. 2026, web už 3 týdny stojí.
+- **Strangers & Freaks – srovnání zdrojů** (KeenGamer, PowerPyx, games.gg; GTABase a StrategyWiki se nenačetly):
+  - games.gg uvádí 24 linek, PowerPyx má stejných 24 (dohromady ~69 misí), KeenGamer navíc Jose Bermudez (jediný zdroj, nepřevzali jsme).
+  - Trofej za 8 linek: KeenGamer i games.gg jmenují stejných osm (Dr. Merle, Freddie, Kirk, Kyle, Alvan West, Yago, Papa Audacity, Pilot Pete); PowerPyx počítá navíc Dodos Rising (u nás „sporné“).
+  - Rozpory: kapitola mise Maritime Dispute (1 vs. 3), názvy posledních tří misí Pilota Peta (2 zdroje proti 1 – převzali jsme většinové).
+  - **Lépe než my (do dneška):** PowerPyx a games.gg měly úplný seznam všech linek. **Od dneška** máme vlastní stránku se všemi 24 linkami a 69 misemi ve 3 jazycích, s odškrtáváním, filtry (jen Jason / jen Lucia / do trofeje / zmeškatelné / vlastní trofej) a odkazy na naše návody – to nemá žádný ze tří zdrojů (všechny jsou statický text, jen anglicky).
+- **Naše odlišení dnes:** „Všechna auta / zbraně v jednom grafu“ – otočný 3D bodový graf (rychlost × ovladatelnost × zrychlení, poškození × přesnost × dostřel) s filtrem skupin a 2D zálohou. Žádný sledovaný web (GTABase, PowerPyx, Gamer Guides, GRYOnline, GTABoom) nemá vizuální srovnání celé databáze, jen tabulky.
+
+## Aktualizace 18. 12. 2026: GTA Boss a Game8
+- **GTA Boss** (https://www.gtaboss.gg/gta-6, „Updated Dec 14, 2026“; návody https://www.gtaboss.gg/gta-6/guides)
+  - **Lépe než my:** výrazně větší databáze – uvádí 578 vozidel (my 89) s počty po třídách, 6 523 míst na mapě (my ~1 200), sběratelské předměty po kategoriích s počty, žebříček „top 25 nejrychlejších aut“, zvířata v šesti záložkách. Rozcestník „jedenáct otázek, ke každé všechny návody“, datované seznamy návodů (stránkování po 3 stranách, od nejnovějšího), stránka patch notes, krátké FAQ na hubu.
+  - **Hůř než my:** 54 návodů (my 343), checklist jen „Saves on this device“ bez sdílení či zálohy, ve stažené verzi žádné hledání, filtry ani tracker na stránce návodů, žádný spoilerový štít, žádné 3D ani interaktivní srovnání, jen angličtina, reklamní bloky.
+- **Game8** (https://game8.co/articles/games/gta-6): z našeho prostředí se načetla jen předstartovní stránka („Release Date Fall 2025“, cena TBD) bez návodů, databází a mapy. Jako konkurent pro návody k vydané hře zatím nehraje roli; zkusit jindy přímo stránky návodů (game8.co/games/GTA-6).
+- **Odpověď dnes:** GTA Boss má statický žebříček top 25 nejrychlejších aut – my od dneška máme stránku Nejrychlejší auta s úplným žebříčkem 75 pozemních vozidel, nejrychlejším v každé třídě, FAQ a **3D závodem na rovince** libovolných čtyř aut (sprint 400 m / rovinka 1,6 km, sdílení odkazem). Nikdo ze sledovaných nic podobného nemá. Na stránce peněz za hodinu přibyla 3D „Panorama peněz“.
+- **Kde jsme pozadu:** počet vozidel (89 proti 578) a míst na mapě (1 200 proti 6 500). Obojí je v backlogu jako položky 1 a 4; vozidla by šla doplnit z ověřených žebříčků GTABase a Playday (zdroje už v `vehicles.json`).
+
+
+## Aktualizace 19. 12. 2026: Push Square, allthings.how (mapa) a GTA Boss (mapa) znovu
+Mapgenie GTA 6 podle hledání zatím nemá (výsledky vedou na jiné mapy).
+- **Push Square** (https://www.pushsquare.com/guides/gta-6-guide, změněno 16. 12. 2026)
+  - **Lépe než my:** přehledný rozcestník ~115–120 návodů v sekcích (trofeje, 100% checklist, mise, sběratelské předměty po sadách, easter eggy, FAQ) s obsahem a kotvami; slibuje u každé stránky sledování postupu.
+  - **Hůř než my:** samotný hub jsou jen seznamy odkazů bez nástrojů – žádná mapa, hledání, filtry, databáze, srovnání ani 3D; FAQ jsou jen odkazy bez odpovědí; reklamy a sledovací skripty; v komentářích stížnosti na spoilery; jen angličtina.
+- **allthings.how – interaktivní mapa** (https://allthings.how/gta-6/map/)
+  - **Lépe než my:** ~66 vrstev a podle součtu jejich tabulky ~2 900 bodů (my po dnešku 1 342); vrstvy služeb, které jsme neměli (oblečení, holiči, bankomaty, benzínky, restaurace, autobusové zastávky, heliporty, zaparkovaná auta), tabulky pojmenovaných míst, sdílené výřezy v adrese.
+  - **Hůř než my:** duplicitní a nesouhlasné štítky (Gun Store 2×, Landmarks 2×, Under the Bridges 202 proti 200 jinde), žádné datum aktualizace, šablonový postranní panel s cizími hrami, jen angličtina, žádný postup/odškrtávání, plánovač trasy ani 3D.
+- **GTA Boss – mapa** (https://www.gtaboss.gg/gta-6/map): uvádí 5 573 míst v 10 skupinách a filtr okresů. Součty ve filtrech nesouhlasí s přehledem (Exploration 1 489 vs 1 287, Pickups 2 127 vs 1 177), kategorie bez vysvětlení, bez FAQ a data.
+- **Odpověď dnes:** (1) rozcestník „Co chceš udělat?“ – 16 nejčastějších otázek, ke každé návody a nástroje, s 3D rozložením, vlastní kotvou `#q-…`, ve vyhledávání a ve třech jazycích (GTA Boss má 11 otázek bez nástrojů, Push Square jen seznam odkazů). (2) Mapa +120 míst ve 4 nových vrstvách služeb (oblečení a obuv, holiči, Pay 'n' Spray, myčky), každá s vlastní SEO stránkou ve 3 jazycích.
+- **Kde jsme pozadu dál:** počet bodů na mapě (1 342 proti ~2 900 u allthings.how a 5 573 u GTA Boss), chybí bankomaty, benzínky (máme jen počty po okresech), restaurace a zaparkovaná auta.
+
+## Aktualizace 20. 12. 2026: Mobalytics, LibertyCity (mapa), mapmaster.io, meowdb a GamerGuides (mapa)
+IGN ani GameRant hledání na stránky s návody ke GTA 6 nevrátilo (vrací VGC, Push Square, GTABase…), proto jsme dnes vzali weby, které na dotazy o službách na mapě (benzínky, večerky, bankomaty) skutečně vycházejí.
+- **Mobalytics** (https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-gas-station-map, 24. 11. 2026)
+  - **Lépe než my (do dneška):** úplný seznam 57 benzínek po regionech s orientačním bodem u každé.
+  - **Hůř než my:** jen statický text bez mapy, bez souřadnic a bez filtrů, jeden řádek zdvojený, jen angličtina, banner na desktopovou aplikaci.
+- **LibertyCity – mapa** (https://libertycity.net/map/gta6/)
+  - **Lépe než my:** podle meta popisu 6 260 míst, vlastní značky a sdílené odkazy, kategorie s počty (Gas Stations 59), přidávání míst komunitou.
+  - **Hůř než my:** stránka kategorie benzínek se bez JS nenačte (žádná data v HTML), duplicitní body, reklamy Playwire a placené LC Pro, v textu stránky reklama na vlastní instalátor modů.
+- **mapmaster.io** (https://mapmaster.io/games/grand-theft-auto-6/guides/Convenience%20Store): 72 večerek s okresem u každé a odkazem na bod na mapě, „Found“ jen po přihlášení, „Load more“ místo celého seznamu.
+- **meowdb – Stick Ups** (https://meowdb.com/gta6/stick-ups): 45 obchodů k přepadení s filtrem druh/oblast a odškrtáváním „Robbed“; u většiny chybí oblast i lup, data k 27. 11. 2026.
+- **GamerGuides – mapa** (https://www.gamerguides.com/grand-theft-auto-vi/maps/state-of-leonida/convenience-store): 73 večerek a 83 položek „Stick Ups“ s filtrem oblastí a trackerem, ale zdarma jen 50 vlastních značek, reklamy, jen angličtina; počty si sama protiřečí (73 v nadpisu, 56 jmen v seznamu).
+- **Odpověď dnes:** (1) Tři nové vrstvy mapy – 57 benzínek, 72 večerek a 14 obchodů s alkoholem; u benzínek a večerek sedí počty po okresech s naším dřívějším návodem (Mariana 7/10, Vice-Dale 26/37, Leonard 6/5, Kelly 12/14, Lummox 6/6), takže je potvrzují dva nezávislé zdroje; každá vrstva má vlastní HTML stránku ve 3 jazycích (konkurenti mají data jen v JS nebo jen anglicky). Navíc 36 kaváren a okének s jídlem s sebou (allthings.how + Roonby) a 54 stánků s pouličním jídlem se známou oblastí (allthings.how; názvy potvrzuje PowerPyx a mapmaster.io – celkové počty se mezi zdroji liší 105–174, proto jen ty s oblastí). (2) „3D mapový stůl“ na 24 návodech o místech a na stránce mapy – nikdo ze sledovaných nemá přehled hustoty míst po oblastech, natož ve 3D. (3) Plynulé přechody mezi stránkami (View Transitions) – žádný konkurent je nemá.
+- **Kde jsme pozadu dál:** počet bodů (teď 1 575 proti ~2 900 u allthings.how a 5 500–6 500 u GTA Boss a LibertyCity); chybí bankomaty (226–227, nikdo nezveřejnil seznam s oblastmi), zbytek pouličního jídla a kaváren bez zveřejněné oblasti (dnes přidáno 54 stánků a 36 kaváren se známou oblastí).
+
+## Aktualizace 21. 12. 2026: RankedBoost (mapa), Leonida Guide (podle Notebookcheck), PowerPyx a mapmaster.io (fast food)
+- **RankedBoost – mapa** (https://rankedboost.com/gta/map/, aktualizováno 19. 12. 2026)
+  - **Lépe než my:** přenos odškrtnutých míst mezi zařízeními kódem bez účtu („Back up or move your ticks“), jasně popsaná metodika („místo na mapě jen se dvěma nezávislými zdroji“), log změn metodiky; mapa podle hry „začíná v mlze a čistí se průzkumem“ – nápad, který hráči znají ze hry.
+  - **Hůř než my:** v době čtení na mapě jen 2 připnutá místa a 5 bez polohy, žádné vrstvy se sběratelskými předměty, žádné 3D, trasy ani jiné jazyky, reklamní slot u mapy, web je rozcestník 94 her.
+- **Leonida Guide** (leonidaguide.gg; podle článku https://www.notebookcheck.net/Italian-made-GTA-6-companion-app-offers-interactive-map-and-source-backed-tracker.1453274.0.html, 18. a 25. 11. 2026)
+  - **Lépe než my:** přenos postupu QR kódem nebo synchronizačním kódem, tracker trofejí, novinky s rozlišením „potvrzeno / únik / fáma“ se zdroji, italština.
+  - **Hůř než my:** mapa k 25. 11. jen 117 ověřených míst v 9 kategoriích (my 1 596 ve 43 vrstvách), jen EN a IT, bez 3D a plánovače trasy.
+- **PowerPyx a mapmaster.io – fast food** (https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/, https://mapmaster.io/games/grand-theft-auto-6/guides/Fast%20Food%20Store): PowerPyx 21 podniků po okresech, mapmaster.io 32 (všech 21 z PowerPyx + 11 dalších, mezi nimi restaurace a pobočky v Downtownu). U 5 podniků mapmaster uvádí lup a zabezpečení.
+- GTABase (`/gta-6/map/?feature=atm`) se dnes načíst nepodařilo (chyba na straně webu), počet bankomatů tam zůstává neověřený.
+- **Odpověď dnes:** (1) Můj postup – 3D síň postupu (věž za každý checklist a skupinu vrstev mapy) a přenos *veškerého* postupu (checklisty, garáž, nálezy na mapě, poznámky, vlastní značky) odkazem, QR kódem nebo souborem; RankedBoost a Leonida Guide přenášejí jen odškrtnutí mapy / trackeru. (2) Mlha průzkumu na mapě s podílem „prozkoumáno“. (3) Vrstva fast food: 21 podniků potvrzených oběma zdroji, zbylých 11 jen z jednoho zdroje zatím ne.
+- **Kde jsme pozadu dál:** počet bodů (teď 1 596), bankomaty, novinky s hodnocením důvěryhodnosti (Leonida Guide), další jazyky (IT, DE, ES).
+
+## Aktualizace 22. 12. 2026: Shacknews (rozcestník návodů), GTA Boss (novinky) a Xboxygen (mapa FullSweep)
+- **Shacknews – GTA 6 Strategy Guide** (https://www.shacknews.com/article/151258/gta6-strategy-guide, 18. 11. 2026, „živý“ rozcestník)
+  - **Lépe než my:** jedna přehledná tabulka 33 návodů v 7 skupinách s jednovětým popisem; samostatná mapa na Shackmaps; redakce výslovně píše bez generativní AI.
+  - **Hůř než my:** žádné nástroje přímo v rozcestníku (checklist, filtr, odškrtávání), jen angličtina, 33 návodů proti našim 351, bez data poslední aktualizace, reklamy a obchod v postranním panelu.
+- **GTA Boss – News** (https://www.gtaboss.gg/gta-6/news)
+  - **Lépe než my:** novinky na jedné stránce s náhledem a datem (oznámení, patche, trailery).
+  - **Hůř než my:** jen 7 položek, poslední z 21. 11. 2026 (měsíc bez aktualizace), žádné štítky „potvrzeno / únik / fáma“, žádné filtry ani zdroje.
+- **Xboxygen – interaktivní mapa** (https://www.xboxygen.com/en/news-en/377154-gta-6-interactive-map, 7. 12. 2026) – vkládá komunitní mapu **FullSweep** s více než 3 000 značkami.
+  - **Lépe než my:** víc bodů (3 000+ proti našim 1 619); u záhad odděluje „potvrzené objevy“ od „hlášených“ – 11 záhad, 11 tvorů a setkání a 14 skrytých míst.
+  - **Hůř než my:** v mapě není odškrtávání, trasy, 3D ani mlha průzkumu; seznamy záhad jsou jen v článku bez stavu „vyřešeno / nevyřešeno“, bez odměn a bez propojení na návody.
+- **Odpověď dnes:** (1) **Nástěnka záhad** (`/mysteries/`, `/cs/zahady/`, `/pl/zagadki/`): 16 případů se stavem vyřešeno / napůl / nevyřešeno, 3D nástěnka se špendlíky a provázky stop napříč Leonidou, „otevřené stopy“ se štítky nevyřešeno / teorie fanoušků / fáma / jeden zdroj (tím částečně plníme i nápad Leonida Guide se štítky důvěryhodnosti), odměny, podmínky, odškrtávání, filtry a odkaz na přesnou oblast vrstvy mapy. Nic podobného nikdo ze sledovaných nemá. (2) +22 míst ve vrstvě Tajemství (všech 12 rozvoden portálu do Vice City, věž a elektrárna, Nancyin vysílač a garáž, pět maleb 1010 a garáž s Cheetah, automat v Electric Fang).
+- **Kde jsme pozadu dál:** počet bodů na mapě (FullSweep 3 000+, vice-city.app 6 800+), samostatná stránka novinek a fám se štítky (Leonida Guide), další jazyky.
+
+## Aktualizace 23. 12. 2026: VGTimes (mapa a průchod), Svět Androida a ATK (české weby)
+IGN ani GameRant hledání znovu nevrátilo (místo IGN wiki vychází VGC, PowerPyx, VGTimes), proto jsme vzali VGTimes a české weby.
+- **VGTimes – „interaktivní mapa“** ([návod](https://vgtimes.com/guides/175210-gta-6-interactive-map-collectibles-shops-and-robberies.html), upraveno 30. 11. 2026): vlastní mapu nemají, jen odkazují na komunitní mapu LibertyCity (3 600+ míst) a vypisují počty v kategoriích (např. 215 bankomatů, 275 zastávek autobusu, 245 vzácných aut, 202 průletů pod mosty, 135 skoků). **Lépe:** přehled počtů po kategoriích na jednom místě. **Hůř:** žádná vlastní mapa, odškrtávání ani filtry; reklamy (Playwire, bannery). Pro nás: počty kategorií potvrzují, kde je největší mezera v bodech mapy (bankomaty, zastávky, vzácná auta – backlog 1).
+- **VGTimes – průchod** ([návod](https://vgtimes.com/guides/175777-gta-6-full-walkthrough-all-story-missions-side-missions-and-endings.html), upraveno 9. 12. 2026): 3 stránky po kapitolách, v 1. kapitole 43 položek, legenda ikon (hlavní, krátký úkol, volitelná, vedlejší, **propásnutelná, bod bez návratu**), přepínač spoilerů. **Lépe:** u každé položky ikonka „bod bez návratu“. **Hůř:** žádné odškrtávání ani filtry, dvě sekce jsou zatím prázdné („doplníme“), jen anglicky. **Reakce dnes:** brány „Body bez návratu“ na stránce misí se seznamem propásnutelných misí před každou bránou propojeným s naším postupem – to VGTimes ani PowerPyx nemají.
+- **Svět Androida** ([štítek GTA 6](https://www.svetandroida.cz/tag/gta-6/), uložená kopie z 15. 11. 2026): česky jen zprávy a úniky (24 článků), žádné návody, mapa, databáze ani nástroje. Silné jsou v rychlých zprávách a „co je únik a co ne“ (článek z 19. 8.). **Reakce dnes:** stránka Fámy a fakta – česky, průběžně, se štítky důvěryhodnosti u každého tvrzení.
+- **ATK store blog** ([tipy pro začátečníky](https://www.atk.store/cs/blogs/news/gta-6-beginner-tips)): český titulek, ale text anglicky, 5 tipů a reklama na sluchátka. Kvalitou za námi; ukazuje, že české dotazy „tipy GTA 6“ obsazují i e-shopy.
+- **Novinky o PC / Online / sněhu** (Vice, Dexerto, Outsider Gaming, IBTimes, GTA Boom, CTC News, 1.–22. 12. 2026): mnoho webů píše titulky typu „Take-Two potvrdilo PC“, i když zdroj to neříká (Hypebeast). Prostor pro nás: poctivé štítky – hotové dnes jako stránka Fámy a fakta (15 tvrzení).

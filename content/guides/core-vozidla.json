@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-22",
  "articles": [
   {
    "id": "fastest-cars-in-gta-6-top-10",
@@ -31,8 +31,8 @@
     {
      "type": "p",
      "text": {
-      "en": "GTA 6 doesn't show real top speeds in mph or km/h. Every ranking is based on the Speed rating (0–10) in the in-game vehicle log, which also lists Acceleration and Handling. Nobody has reliably published measured speeds yet, so be wary of sites quoting exact figures.",
-      "cs": "GTA VI neukazuje skutečnou maximální rychlost v km/h. Všechny žebříčky vycházejí z hodnocení Speed (0–10) ve vehicle logu ve hře, kde najdeš i Acceleration a Handling. Měřené rychlosti zatím nikdo spolehlivě nezveřejnil, takže pozor na weby, které uvádějí přesné km/h."
+      "en": "GTA 6 doesn't show real top speeds in mph or km/h. Every ranking is based on the Speed rating (0–10) in the in-game vehicle log, which also lists Acceleration and Handling. Measured speeds are rare: Rare Thief read the highest speeds from the Progress menu after runs on the US-82 highway – 168.43 mph (about 271 km/h) for a stock Truffade Thrax. Be wary of sites quoting exact figures without saying how they got them.",
+      "cs": "GTA VI neukazuje skutečnou maximální rychlost v km/h. Všechny žebříčky vycházejí z hodnocení Speed (0–10) ve vehicle logu ve hře, kde najdeš i Acceleration a Handling. Měřené rychlosti jsou vzácné: Rare Thief odečetl nejvyšší rychlosti z menu Progress po jízdách po dálnici US-82 – sériový Truffade Thrax jel 168,43 mph (asi 271 km/h). Pozor na weby, které uvádějí přesné hodnoty a neřeknou, jak k nim přišly."
      }
     },
     {
@@ -77,8 +77,8 @@
         "cs": "9.2"
        },
        {
-        "en": "Fastest car in the game; unique variant, see our rare cars guide",
-        "cs": "Nejrychlejší auto ve hře; unikátní varianta, viz článek o vzácných autech"
+        "en": "Highest stock Speed rating; unique variant, see our rare cars guide",
+        "cs": "Nejvyšší sériová hodnota Speed; unikátní varianta, viz článek o vzácných autech"
        }
       ],
       [
@@ -263,6 +263,20 @@
      ]
     },
     {
+     "type": "h",
+     "text": {
+      "en": "Upgrades change the order",
+      "cs": "Úpravy pořadí mění"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "The table compares cars as they come. Fit Stockyard Speedshop's Hot Rod Build - Elite to the humble Fathom FR36 coupe and it jumps from about 5.3 to 9.9 Speed and 8.1 Acceleration; Rare Thief clocked it at 187.48 mph (about 302 km/h) on the US-82, well ahead of the stock Thrax. Guides say the Futo and the Sultan also reach 9.9 with full kits. The price is handling, which collapses – our Fathom FR36 guide has the spawn spot, the kit and the costs.",
+      "cs": "Tabulka porovnává auta v sériové podobě. Když ale nenápadnému kupé Fathom FR36 namontuješ ve Stockyard Speedshop sadu Hot Rod Build - Elite, vyskočí ze Speed kolem 5.3 na 9.9 a Acceleration 8.1; Rare Thief mu na dálnici US-82 naměřil 187,48 mph (asi 302 km/h), tedy výrazně víc než sériovému Thraxu. Speed 9.9 podle návodů dosáhnou s plnou sadou i Futo a Sultan. Daní je ovladatelnost, která jde prudce dolů – kde FR36 najdeš, jakou sadu koupit a kolik to stojí, popisuje náš návod k Fathom FR36."
+     }
+    },
+    {
      "type": "tip",
      "text": {
       "en": "For everyday driving around Vice City, the Emerus often beats the Thrax: it's only a touch slower but far more planted in corners.",
@@ -276,6 +290,10 @@
       "cs": "Databáze se stále doplňují (u desítek aut chybí hodnocení), takže pořadí se může mírně měnit. Statistika Speed navíc není totéž co reálná maximálka."
      }
     }
+   ],
+   "related": [
+    "gta-6-fathom-fr36-fastest-car-hot-rod-build",
+    "rare-and-unique-cars-in-gta-6"
    ],
    "sources": [
     {
@@ -293,9 +311,17 @@
     {
      "title": "Power Up Gaming – GTA 6 Car Tier List",
      "url": "https://powerupgaming.co.uk/2026/11/25/gta-6-car-tier-list-fastest-vehicles-ranked-wpdts-month-name-wpdts-year/"
+    },
+    {
+     "title": "VGC – GTA 6 new fastest car: Fathom FR36 vehicle location",
+     "url": "https://www.videogameschronicle.com/guide/gta-6-fastest-car-fathom-fr36-vehicle-location/"
+    },
+    {
+     "title": "Rare Thief – GTA VI fastest car location: Fathom FR36, tested at 187 mph",
+     "url": "https://rarethief.com/gta-vi-what-is-the-fastest-car/"
     }
    ],
-   "updated": "2026-11-28",
+   "updated": "2026-12-20",
    "legacyId": "nejrychlejsi-auta"
   },
   {
@@ -1886,6 +1912,10 @@
        "cs": "1010 Cheetah (Ultra-Luxe) – odměna za vyfocení všech pěti murálů 1010. Čeká v garáži Southside Storage v Saltonu, kterou otevře kód 1010."
       },
       {
+       "en": "Nancy's Crawler (All-Terrain) – a white 1982 Canis Crawler, the reward at the end of the Nancy mystery: a phone call at the Manifest Canyon cell tower, a few in-game days of waiting and the code 6156 for her garage near Moreau in Lummox County. No tracker, about $2,350 to register.",
+       "cs": "Nancy's Crawler (All-Terrain) – bílý Canis Crawler z roku 1982, odměna na konci záhady Nancy: hovor u vysílače v Manifest Canyon, pár herních dní čekání a kód 6156 k její garáži u Moreau v Lummox County. Bez sledovače, registrace asi 2 350 $."
+      },
+      {
        "en": "Holdout Sungrazer (Retro) – a classic car in the small white garage at the Anti Sugar Residence in Ambrosia, right next to the free Candy Cane Lure for fishing.",
        "cs": "Holdout Sungrazer (Retro) – klasické auto v malé bílé garáži u Anti Sugar Residence v Ambrosii, hned vedle nástrahy Candy Cane Lure na ryby, kterou si vezmeš zdarma."
       },
@@ -2040,9 +2070,17 @@
     {
      "title": "VGC – All Bulletproof Car locations",
      "url": "https://www.videogameschronicle.com/guide/gta-6-bulletproof-car-locations/"
+    },
+    {
+     "title": "Pro-Gamer – GTA 6 Manifest Canyon mystery: code 6156 and a free Crawler",
+     "url": "https://pro-gamer.gg/gta-6-manifest-canyon-jason-mystery/"
+    },
+    {
+     "title": "Duuro Plays – GTA 6 Nancy's Crawler: garage code and location",
+     "url": "https://duuro.net/blog/gta-6-nancys-crawler"
     }
    ],
-   "updated": "2026-12-14",
+   "updated": "2026-12-22",
    "legacyId": "vzacna-auta",
    "related": [
     "how-to-steal-cars-in-gta-6-waink",
@@ -2051,8 +2089,262 @@
     "how-recover-impounded-vehicle-gta-6",
     "randys-wish-list-gta-6",
     "gta-6-ultimate-edition-when-each-bonus-unlocks",
-    "fishing-in-gta-6-controls-lures-species"
+    "fishing-in-gta-6-controls-lures-species",
+    "gta-6-nancy-mystery-cell-tower-code-6156-crawler",
+    "gta-6-1010-murals-all-5-locations-1010-cheetah"
    ]
+  },
+  {
+   "id": "gta-6-fathom-fr36-fastest-car-hot-rod-build",
+   "slug": {
+    "en": "gta-6-fathom-fr36-fastest-car-hot-rod-build",
+    "cs": "fathom-fr36-nejrychlejsi-auto-v-gta-6"
+   },
+   "chapter": "vozidla",
+   "kind": "howto",
+   "title": {
+    "en": "Fastest car in GTA 6: how to get the Fathom FR36 and its 9.9 Hot Rod build",
+    "cs": "Nejrychlejší auto v GTA 6: jak získat Fathom FR36 a úpravu Hot Rod na Speed 9.9"
+   },
+   "summary": {
+    "en": "A plain early-2000s coupe turns into the fastest straight-line car found so far: Stockyard Speedshop's Hot Rod Build - Elite lifts the Fathom FR36 from about 5.3 to 9.9 Speed. Where it spawns, what it costs, how to fit the kit and the catch.",
+    "cs": "Obyčejné kupé ze začátku tisíciletí se změní v nejrychlejší auto na rovince, jaké se zatím našlo: sada Hot Rod Build - Elite ze Stockyard Speedshop zvedne Fathom FR36 ze Speed kolem 5.3 na 9.9. Kde se objevuje, kolik stojí, jak namontovat úpravu a jaký to má háček."
+   },
+   "tags": [
+    "fastest-car",
+    "fathom-fr36",
+    "tuning",
+    "hot-rod",
+    "stockyard-speedshop",
+    "port-gellhorn",
+    "auta",
+    "rychlost"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "In mid-December several guides landed on an unlikely winner. The Fathom FR36 is an early-2000s coupe that rates only about 5.3 for Speed as it comes, but with the Hot Rod Build - Elite kit from Stockyard Speedshop it reaches 9.9 Speed and 8.1 Acceleration. Rare Thief tested it on the US-82 highway: 187.48 mph (about 302 km/h) without nitrous, against 168.43 mph (about 271 km/h) for a stock Truffade Thrax. VGC, Gfinity, Khel Now, GTAside and MobstersDaily describe the same spawn spot and the same kit.",
+      "cs": "V polovině prosince se několik návodů shodlo na nečekaném vítězi. Fathom FR36 je kupé ve stylu začátku tisíciletí, které má v sériové podobě Speed jen kolem 5.3. Se sadou Hot Rod Build - Elite ze Stockyard Speedshop ale dosáhne Speed 9.9 a Acceleration 8.1. Rare Thief ho vyzkoušel na dálnici US-82: bez nitra jelo 187,48 mph (asi 302 km/h), zatímco sériový Truffade Thrax 168,43 mph (asi 271 km/h). Stejné místo i stejnou sadu popisují VGC, Gfinity, Khel Now, GTAside a MobstersDaily."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Stat",
+       "cs": "Hodnota"
+      },
+      {
+       "en": "As it comes",
+       "cs": "Sériově"
+      },
+      {
+       "en": "With Hot Rod Build - Elite",
+       "cs": "S Hot Rod Build - Elite"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Speed",
+        "cs": "Speed"
+       },
+       {
+        "en": "About 5.3 (some guides read 5.4)",
+        "cs": "Kolem 5.3 (některé návody uvádějí 5.4)"
+       },
+       {
+        "en": "9.9",
+        "cs": "9.9"
+       }
+      ],
+      [
+       {
+        "en": "Acceleration",
+        "cs": "Acceleration"
+       },
+       {
+        "en": "5.8",
+        "cs": "5.8"
+       },
+       {
+        "en": "8.1",
+        "cs": "8.1"
+       }
+      ],
+      [
+       {
+        "en": "Handling, asphalt / off-road",
+        "cs": "Handling, asfalt / terén"
+       },
+       {
+        "en": "4.4 / 3.5 (Rare Thief's car)",
+        "cs": "4.4 / 3.5 (auto Rare Thief)"
+       },
+       {
+        "en": "2.5 / 2.5",
+        "cs": "2.5 / 2.5"
+       }
+      ],
+      [
+       {
+        "en": "Top speed on the US-82 (Rare Thief)",
+        "cs": "Maximálka na US-82 (Rare Thief)"
+       },
+       {
+        "en": "117.27 mph (about 189 km/h)",
+        "cs": "117,27 mph (asi 189 km/h)"
+       },
+       {
+        "en": "187.48 mph (about 302 km/h)",
+        "cs": "187,48 mph (asi 302 km/h)"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where to find it",
+      "cs": "Kde ho najdeš"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "The most reliable spot is the paddock beside the Gellhorn Dragway at Gellhorn Raceway, south of Port Gellhorn – next to the Dragway Trial event organizer, near the JiffiRent office and the Vehicle Auctions building.",
+       "cs": "Nejspolehlivější je depo u dragstripu Gellhorn Dragway na okruhu Gellhorn Raceway jižně od Port Gellhorn – u pořadatele závodu Dragway Trial, nedaleko kanceláře JiffiRent a budovy Vehicle Auctions."
+      },
+      {
+       "en": "The paddock holds one type of car at a time. VGC saw muscle cars in the morning, supercars in the evening and mid-range cars – the FR36 among them – from around noon. Check the strip and the cars parked behind the stands.",
+       "cs": "V depu stojí vždy jen jeden typ aut. VGC tam ráno viděl muscle cars, večer superauta a zhruba od poledne auta střední třídy – mezi nimi i FR36. Projdi dráhu i auta zaparkovaná za tribunami."
+      },
+      {
+       "en": "No FR36? Sleep until the next day and come back around noon. Some guides say a save and reload reshuffles the cars, but Rare Thief found the lineup only changed after sleeping – it took two nights.",
+       "cs": "FR36 tam není? Vyspi se do dalšího dne a vrať se kolem poledne. Podle některých návodů auta promíchá i uložení a nahrání hry, Rare Thief ale zjistil, že se nabídka změnila až po spánku – a potřeboval na to dvě noci."
+      },
+      {
+       "en": "It also turns up in ordinary traffic, for example around Balsero, but that's down to luck.",
+       "cs": "Občas ho potkáš i v běžném provozu, třeba v okolí Balsero, to už je ale věc štěstí."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Steal it and register it",
+      "cs": "Ukradni ho a zaregistruj"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Scan it with WAiNK first. The FR36 is locked and alarmed but has no tracker, and its sell value is only $1,000 – it's a car to keep, not to sell.",
+       "cs": "Nejdřív ho naskenuj přes WAiNK. FR36 je zamčené a má alarm, ale žádný tracker, a prodejní cena je jen $1 000 – tohle auto si nech, neprodávej ho."
+      },
+      {
+       "en": "Get in with the Slim Jim – Rare Thief opened one without setting off the alarm. You don't need the Key Cloner.",
+       "cs": "Dostaň se dovnitř přes Slim Jim – Rare Thief tak jedno otevřel, aniž by spustil alarm. Key Cloner nepotřebuješ."
+      },
+      {
+       "en": "Register it for $3,650 at a Pay 'n' Spray (from Chapter 3), or earlier with Moses at Watkins Auto Parts in Port Gellhorn (from Chapter 2). You need a free garage slot.",
+       "cs": "Zaregistruj ho za $3 650 v Pay 'n' Spray (od 3. kapitoly), nebo dřív u Mosese ve Watkins Auto Parts v Port Gellhorn (od 2. kapitoly). Potřebuješ volné místo v garáži."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Fit the Hot Rod Build - Elite",
+      "cs": "Namontuj Hot Rod Build - Elite"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Drive to Stockyard Speedshop in the Stockyard district of Vice City. Vice Auto Customs is the tuner specialist, but this kit is sold only at Stockyard Speedshop.",
+       "cs": "Zajeď do Stockyard Speedshop ve čtvrti Stockyard ve Vice City. Na tuning se sice specializuje Vice Auto Customs, tuhle sadu ale prodává jen Stockyard Speedshop."
+      },
+      {
+       "en": "Open Pro Builds, then Full Kits, and pick Hot Rod Build - Elite. Budget roughly $20,000–21,000: VGC paid $20,275, Rare Thief $20,225 on one car and $20,900 on another.",
+       "cs": "Otevři Pro Builds, pak Full Kits a vyber Hot Rod Build - Elite. Počítej zhruba s $20 000–21 000: VGC zaplatil $20 275, Rare Thief u jednoho auta $20 225 a u druhého $20 900."
+      },
+      {
+       "en": "Optional: Nitrous Boost costs another $5,000 and adds just 0.1 Acceleration (to 8.2).",
+       "cs": "Volitelně: Nitrous Boost stojí dalších $5 000 a přidá jen 0.1 k Acceleration (na 8.2)."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Register the car before you tune it. Rare Thief says the shop fitted the kit to an unregistered FR36, but other guides say mod shops send unregistered cars away – registering first takes the guesswork out.",
+      "cs": "Auto zaregistruj dřív, než ho pojedeš upravit. Rare Thief sice píše, že mu sadu namontovali i na neregistrované FR36, podle jiných návodů ale dílny neregistrovaná auta odmítají – s registrací předem nic neriskuješ."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "The kit trades corners for speed: on Rare Thief's car, asphalt and off-road handling both fell to 2.5. The FR36 is a missile on the highway and twitchy in town, so for everyday driving a stock Thrax or an Emerus is still the easier car.",
+      "cs": "Sada vyměňuje zatáčky za rychlost: autu Rare Thief klesla ovladatelnost na asfaltu i v terénu na 2.5. FR36 je na dálnici střela, ve městě ale neklidné, takže na běžné ježdění zůstává příjemnější sériový Thrax nebo Emerus."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "The FR36 isn't alone at the top of the scale: guides say the Futo and the Sultan also reach 9.9 Speed with full kits, but only the FR36 pairs it with 8.1 Acceleration. Our fastest cars ranking still sorts cars by their stock Speed rating, where Andrew Node's Thrax (9.2) leads and the FR36 sits far down the list.",
+      "cs": "FR36 není na vrcholu stupnice samo: podle návodů dosáhnou Speed 9.9 s plnou sadou úprav i Futo a Sultan, jenže jen FR36 k tomu má Acceleration 8.1. Náš žebříček nejrychlejších aut dál řadí auta podle sériové hodnoty Speed, kde vede Andrew Node's Thrax (9.2) a FR36 je hluboko dole."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Based on reports for version 1.003.001 on PS5 and Xbox Series X|S as of December 20, 2026. A future patch could rebalance the kit.",
+      "cs": "Podle hlášení k verzi 1.003.001 na PS5 a Xbox Series X|S ke 20. prosinci 2026. Budoucí patch může sadu přenastavit."
+     }
+    }
+   ],
+   "related": [
+    "fastest-cars-in-gta-6-top-10",
+    "gta-6-car-customization-and-repairs-all-14",
+    "rare-and-unique-cars-in-gta-6",
+    "how-to-sell-stolen-cars-in-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "VGC – GTA 6 new fastest car: Fathom FR36 vehicle location",
+     "url": "https://www.videogameschronicle.com/guide/gta-6-fastest-car-fathom-fr36-vehicle-location/"
+    },
+    {
+     "title": "Rare Thief – GTA VI fastest car location: Fathom FR36, tested at 187 mph",
+     "url": "https://rarethief.com/gta-vi-what-is-the-fastest-car/"
+    },
+    {
+     "title": "Gfinity Esports – GTA 6: how to get the fastest car in the game",
+     "url": "https://www.gfinityesports.com/article/gta-6-how-to-get-the-fastest-car-in-the-game"
+    },
+    {
+     "title": "Khel Now – How to get the Fathom FR36 (fastest car) in GTA 6",
+     "url": "https://khelnow.com/gaming/gta-6-fathom-fr36-location-fastest-car-202612"
+    },
+    {
+     "title": "GTAside – Fathom FR36 in GTA 6: location, stats, 9.9 build",
+     "url": "https://gtaside.com/games/gta6/vehicles/fathom-fr36/"
+    },
+    {
+     "title": "MobstersDaily – Where is the Fathom FR36 in GTA 6?",
+     "url": "https://mobstersdaily.com/blogs/articles/where-is-the-fathom-fr36-in-gta-6"
+    }
+   ],
+   "updated": "2026-12-20"
   }
  ]
 }
