@@ -52,6 +52,18 @@
   {
    "title": "AlcastHQ – fastest motorcycles",
    "url": "https://alcasthq.com/gta-6-fastest-motorcycles/"
+  },
+  {
+   "title": "allthings.how – best cars by class with Speed, Acceleration and Handling",
+   "url": "https://allthings.how/games/gta-6/best-cars/"
+  },
+  {
+   "title": "meowdb – best cars (153 vehicles with stats)",
+   "url": "https://meowdb.com/gta6/best-cars"
+  },
+  {
+   "title": "RankedBoost – fastest cars",
+   "url": "https://rankedboost.com/gta/fastest-cars/"
   }
  ],
  "statsNote": {
@@ -1098,7 +1110,7 @@
    "speed": 5.3,
    "acceleration": 5.8,
    "braking": null,
-   "handling": null,
+   "handling": 4.2,
    "seats": null,
    "price": null,
    "how": {
@@ -1117,7 +1129,9 @@
     "https://rarethief.com/gta-vi-what-is-the-fastest-car/",
     "https://www.gfinityesports.com/article/gta-6-how-to-get-the-fastest-car-in-the-game",
     "https://khelnow.com/gaming/gta-6-fathom-fr36-location-fastest-car-202612",
-    "https://gtaside.com/games/gta6/vehicles/fathom-fr36/"
+    "https://gtaside.com/games/gta6/vehicles/fathom-fr36/",
+    "https://allthings.how/games/gta-6/best-cars/",
+    "https://meowdb.com/gta6/best-cars"
    ]
   },
   {
@@ -2733,6 +2747,168 @@
    "status": "reported",
    "sources": [
     "https://www.dexerto.com/wikis/gta-6/vehicles/"
+   ]
+  },
+  {
+   "id": "declasse-vigero-zx-convertible",
+   "name": "Declasse Vigero ZX Convertible",
+   "manufacturer": "Declasse",
+   "class": "muscle",
+   "speed": 6.6,
+   "acceleration": 6.8,
+   "braking": null,
+   "handling": 5.4,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://allthings.how/games/gta-6/best-cars/",
+    "https://meowdb.com/gta6/best-cars",
+    "https://rankedboost.com/gta/fastest-cars/"
+   ]
+  },
+  {
+   "id": "vapid-dominator-asp",
+   "name": "Vapid Dominator ASP",
+   "manufacturer": "Vapid",
+   "class": "muscle",
+   "speed": 5.7,
+   "acceleration": 6.2,
+   "braking": null,
+   "handling": 4.6,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://allthings.how/games/gta-6/best-cars/",
+    "https://meowdb.com/gta6/best-cars"
+   ]
+  },
+  {
+   "id": "benefactor-schutzen",
+   "name": "Benefactor Schutzen",
+   "manufacturer": "Benefactor",
+   "class": "coupe",
+   "speed": 6.7,
+   "acceleration": 7.1,
+   "braking": null,
+   "handling": 5.9,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://allthings.how/games/gta-6/best-cars/",
+    "https://rankedboost.com/gta/fastest-cars/"
+   ]
+  },
+  {
+   "id": "buckingham-windsor-drop",
+   "name": "Buckingham Windsor Drop",
+   "manufacturer": "Buckingham",
+   "class": "coupe",
+   "speed": 6.0,
+   "acceleration": 6.9,
+   "braking": null,
+   "handling": 4.7,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://allthings.how/games/gta-6/best-cars/",
+    "https://meowdb.com/gta6/best-cars"
+   ]
+  },
+  {
+   "id": "19-bravado-buffalo",
+   "name": "'19 Bravado Buffalo",
+   "manufacturer": "Bravado",
+   "class": "sedan",
+   "speed": 5.5,
+   "acceleration": 6.4,
+   "braking": null,
+   "handling": 4.7,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://allthings.how/games/gta-6/best-cars/",
+    "https://meowdb.com/gta6/best-cars"
+   ]
+  },
+  {
+   "id": "buckingham-jubilee",
+   "name": "Buckingham Jubilee",
+   "manufacturer": "Buckingham",
+   "class": "suv",
+   "speed": 5.4,
+   "acceleration": 6.1,
+   "braking": null,
+   "handling": 4.4,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://allthings.how/games/gta-6/best-cars/",
+    "https://meowdb.com/gta6/best-cars"
+   ]
+  },
+  {
+   "id": "ubermacht-rebla-gts",
+   "name": "Übermacht Rebla GTS",
+   "manufacturer": "Übermacht",
+   "class": "suv",
+   "speed": 4.7,
+   "acceleration": 5.8,
+   "braking": null,
+   "handling": 4.5,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://allthings.how/games/gta-6/best-cars/",
+    "https://meowdb.com/gta6/best-cars"
    ]
   }
  ]
