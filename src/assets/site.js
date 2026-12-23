@@ -223,7 +223,7 @@
   // jednotky postupu: zaškrtávátko = 0/1, počítadlo (sběratelské) = n/max
   const units = (el) => (el.matches('[data-trk-n]') ? [Math.min(+trk[el.dataset.trkN] || 0, +el.dataset.max), +el.dataset.max] : [el.checked ? 1 : 0, 1]);
   const trkUpdate = () => { $$('[data-trk-group]').forEach((g) => { const k = g.dataset.trkGroup; let done = 0, tot = 0; $$(`[data-trk^="${k}:"],[data-trk-n^="${k}:"]`).forEach((el) => { const [d, n] = units(el); done += d; tot += n; }); const ring = $('.ring', g); const p = tot ? Math.round((done / tot) * 100) : 0; if (ring) { ring.style.setProperty('--p', p); $('span', ring).textContent = p + '%'; } const txt = $('[data-trk-txt]', g); if (txt) txt.textContent = (S.progressTpl || '{a}/{b}').replace('{a}', done).replace('{b}', tot); }); };
-  $$('[data-trk]').forEach((c) => { c.checked = !!trk[c.dataset.trk]; c.closest('tr')?.classList.toggle('is-done', c.checked); c.addEventListener('change', () => { if (c.checked) trk[c.dataset.trk] = 1; else delete trk[c.dataset.trk]; trkSave(); c.closest('tr')?.classList.toggle('is-done', c.checked); trkUpdate(); }); });
+  $$('[data-trk]').forEach((c) => { c.checked = !!trk[c.dataset.trk]; c.closest('tr')?.classList.toggle('is-done', c.checked); c.addEventListener('change', () => { if (c.checked) trk[c.dataset.trk] = 1; else delete trk[c.dataset.trk]; trkSave(); $$('[data-trk]').forEach((o) => { if (o.dataset.trk === c.dataset.trk) { o.checked = c.checked; o.closest('tr')?.classList.toggle('is-done', c.checked); } }); trkUpdate(); }); });
   $$('[data-trk-n]').forEach((st) => { const k = st.dataset.trkN, max = +st.dataset.max, inp = $('input', st); const put = (v) => { v = Math.max(0, Math.min(max, Math.round(+v || 0))); if (v) trk[k] = v; else delete trk[k]; trkSave(); st._paint(); trkUpdate(); }; st._paint = () => { const v = Math.min(+trk[k] || 0, max); inp.value = v; st.classList.toggle('is-full', v >= max); st.closest('tr')?.classList.toggle('is-done', v >= max); }; st._paint(); st.addEventListener('click', (e) => { const b = e.target.closest('button[data-d]'); if (b) put((+trk[k] || 0) + +b.dataset.d); }); inp.addEventListener('change', () => put(inp.value)); inp.addEventListener('focus', () => inp.select()); });
   trkUpdate();
   $$('[data-trk-reset]').forEach((b) => { let armed = false; b.addEventListener('click', () => { if (!armed) { armed = true; const o = b.textContent; b.textContent = S.t.resetConfirm || 'Confirm'; setTimeout(() => { armed = false; b.textContent = o; }, 3000); return; } const k = b.dataset.trkReset; Object.keys(trk).forEach((x) => (!k || x.startsWith(k + ':')) && delete trk[x]); trkSave(); $$('[data-trk]').forEach((c) => { if (!k || c.dataset.trk.startsWith(k + ':')) { c.checked = false; c.closest('tr')?.classList.remove('is-done'); } }); $$('[data-trk-n]').forEach((st) => st._paint && st._paint()); trkUpdate(); }); });
@@ -317,6 +317,21 @@
         .catch(() => { go.hidden = true; const card = $('.s3d__card', sec); if (card) card.textContent = JSON.parse($('.s3d__data', sec).textContent).L.err; stage.classList.add('is-err'); })
         .finally(() => { stage.classList.remove('is-loading'); go.disabled = false; });
     });
+  });
+
+  // ---------- Body bez návratu: brány se stavem podle odškrtaných misí (missions:<id>) ----------
+  $$('[data-pnr]').forEach((sec) => {
+    const gates = $$('[data-pnr-gate]', sec), nx = $('[data-pnr-next]', sec), D = sec.dataset;
+    const paint = () => { let next = null;
+      gates.forEach((g) => { const miss = (g.dataset.pnrMiss || '').split(' ').filter(Boolean); const open = miss.filter((k) => !trk[k]).length; const passed = !!trk[g.dataset.pnrGate];
+        g.classList.toggle('is-passed', passed); g.classList.toggle('is-open', !passed && open > 0); g.classList.toggle('is-ready', !passed && !open);
+        $('[data-pnr-st]', g).textContent = passed ? D.passed : open ? D.left.replace('{n}', open) : D.ready;
+        if (!passed && !next) next = [g, open]; });
+      gates.forEach((g) => g.classList.toggle('is-next', !!next && next[0] === g));
+      nx.textContent = !next ? D.all : (next[1] ? D.next.replace('{n}', next[1]) : D.nextOk).replace('{ch}', next[0].dataset.pnrCh); };
+    gates.forEach((g) => { const b = $('.pnr__arch', g), l = $('.pnr__list', g); b.addEventListener('click', () => { const o = b.getAttribute('aria-expanded') !== 'true'; gates.forEach((x) => { $('.pnr__arch', x).setAttribute('aria-expanded', 'false'); $('.pnr__list', x).hidden = true; x.classList.remove('is-sel'); }); b.setAttribute('aria-expanded', o); l.hidden = !o; g.classList.toggle('is-sel', o); }); });
+    document.addEventListener('change', (e) => { if (e.target.matches?.('[data-trk]')) paint(); });
+    paint();
   });
 
   // ---------- 3D časová osa: dálnice času (CSS 3D, bez knihovny); bez JS a s reduced-motion jen seznam ----------
