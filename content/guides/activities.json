@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-21",
  "articles": [
   {
    "id": "pilot-pete-missions-gta-6",
@@ -2646,11 +2646,129 @@
       "en": "Register the Sanchez at Moses's shop after Twist Wrist, Smash, Grab to keep it for off-road stunt jumps.",
       "cs": "Sanchez zaregistruj u Mose po misi Twist Wrist, Smash, Grab, ať ti zůstane na offroadové skoky."
      }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Gold medals and the Coal Roll reward",
+      "cs": "Zlaté medaile a odměna Coal Roll"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Trial",
+       "cs": "Časovka"
+      },
+      {
+       "en": "Gold",
+       "cs": "Zlato"
+      },
+      {
+       "en": "What to use",
+       "cs": "Čím jet"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Air Time Stunt Run",
+        "cs": "Air Time Stunt Run"
+       },
+       {
+        "en": "1,600+ points",
+        "cs": "1 600+ bodů"
+       },
+       {
+        "en": "Dirt bike – launch off the big hill on the west side",
+        "cs": "Crossová motorka – odraz z velkého kopce na západní straně"
+       }
+      ],
+      [
+       {
+        "en": "Drag Trial",
+        "cs": "Drag Trial"
+       },
+       {
+        "en": "under 0:08",
+        "cs": "pod 0:08"
+       },
+       {
+        "en": "Dirt bike, or a pickup with nitrous",
+        "cs": "Crossová motorka, nebo pick-up s nitrem"
+       }
+      ],
+      [
+       {
+        "en": "Hill Climb Trial",
+        "cs": "Hill Climb Trial"
+       },
+       {
+        "en": "under 0:20",
+        "cs": "pod 0:20"
+       },
+       {
+        "en": "A strong off-road pickup (GTABase, Critical Hits); games.gg used a tuned Sanchez",
+        "cs": "Silný terénní pick-up (GTABase, Critical Hits); games.gg jel na vyladěném Sanchezu"
+       }
+      ],
+      [
+       {
+        "en": "Dirt Track Trial",
+        "cs": "Dirt Track Trial"
+       },
+       {
+        "en": "under 2:45",
+        "cs": "pod 2:45"
+       },
+       {
+        "en": "Dirt bike – the easiest choice",
+        "cs": "Crossová motorka – nejjednodušší volba"
+       }
+      ],
+      [
+       {
+        "en": "Oval Trial",
+        "cs": "Oval Trial"
+       },
+       {
+        "en": "under 0:20",
+        "cs": "pod 0:20"
+       },
+       {
+        "en": "Dirt bike",
+        "cs": "Crossová motorka"
+       }
+      ],
+      [
+       {
+        "en": "Swamp Run Trial",
+        "cs": "Swamp Run Trial"
+       },
+       {
+        "en": "1st place (games.gg: under 0:32)",
+        "cs": "1. místo (games.gg: pod 0:32)"
+       },
+       {
+        "en": "On foot – weave between the deep and the shallower mud",
+        "cs": "Pěšky – kličkuj mezi hlubokým a mělčím bahnem"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Gold in all six trials unlocks Coal Roll, a cosmetic exhaust effect that makes a truck blow clouds of black smoke – silver or bronze doesn't count. According to GTA Dojo, you then fit it at One-Eyed Willie's Auto Shop under Body Work > Exhaust > Emission Effects on a truck that supports it, and set it off by holding the throttle and tapping the brake.",
+      "cs": "Zlato ve všech šesti časovkách odemkne Coal Roll, kosmetický efekt výfuku, se kterým pick-up chrlí oblaka černého kouře – stříbro ani bronz se nepočítají. Podle GTA Dojo ho pak namontuješ v One-Eyed Willie's Auto Shop v nabídce Body Work > Exhaust > Emission Effects na pick-up, který ho podporuje, a spustíš ho tak, že držíš plyn a ťukneš do brzdy."
+     }
     }
    ],
    "related": [
     "billy-thrillbillies-strand-gta-6",
-    "gta-6-unique-races-all-40-venues"
+    "gta-6-unique-races-all-40-venues",
+    "race-challenge-trials-13-gold-medals-gta-6"
    ],
    "sources": [
     {
@@ -2668,9 +2786,25 @@
     {
      "title": "GTABase - Twist Wrist, Smash, Grab",
      "url": "https://www.gtabase.com/gta-6/strangers/twist-wrist-smash-grab"
+    },
+    {
+     "title": "GTABase – How to win the Thrillbilly Mud Club races and gold medals in GTA 6",
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-win-the-thrillbilly-mud-club-races-in-gta-6"
+    },
+    {
+     "title": "Critical Hits – GTA 6: how to win the races and gold medals at the Thrillbilly Mud Club (December 17, 2026)",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-vencer-as-corridas-e-ganhar-medalhas-de-ouro-no-thrillbilly-mud-club/"
+    },
+    {
+     "title": "GTA Dojo – GTA 6: how to unlock rolling coal (Coal Roll exhaust effect)",
+     "url": "https://gtadojo.com/guides/how-to-unlock-rolling-coal"
+    },
+    {
+     "title": "games.gg – All race challenge locations in GTA 6 (medal times)",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/all-race-challenge-locations-in-gta-6/"
     }
    ],
-   "updated": "2026-11-28"
+   "updated": "2026-12-21"
   },
   {
    "id": "race-challenge-trials-13-gold-medals-gta-6",
@@ -2720,6 +2854,10 @@
       {
        "en": "Area",
        "cs": "Oblast"
+      },
+      {
+       "en": "Gold",
+       "cs": "Zlato"
       }
      ],
      "rows": [
@@ -2735,6 +2873,10 @@
        {
         "en": "Ambrosia",
         "cs": "Ambrosie"
+       },
+       {
+        "en": "under 0:15",
+        "cs": "pod 0:15"
        }
       ],
       [
@@ -2749,6 +2891,10 @@
        {
         "en": "Hamlet",
         "cs": "Hamlet"
+       },
+       {
+        "en": "3,000+ points",
+        "cs": "3 000+ bodů"
        }
       ],
       [
@@ -2763,6 +2909,10 @@
        {
         "en": "Hamlet area",
         "cs": "Okolí Hamletu"
+       },
+       {
+        "en": "under 0:21",
+        "cs": "pod 0:21"
        }
       ],
       [
@@ -2777,6 +2927,10 @@
        {
         "en": "Port Gellhorn",
         "cs": "Port Gellhorn"
+       },
+       {
+        "en": "under 3:15",
+        "cs": "pod 3:15"
        }
       ],
       [
@@ -2791,6 +2945,10 @@
        {
         "en": "Port Gellhorn",
         "cs": "Port Gellhorn"
+       },
+       {
+        "en": "under 0:11",
+        "cs": "pod 0:11"
        }
       ],
       [
@@ -2805,20 +2963,118 @@
        {
         "en": "Mount Kalaga",
         "cs": "Mount Kalaga"
+       },
+       {
+        "en": "under 1:05",
+        "cs": "pod 1:05"
        }
       ],
       [
        {
-        "en": "7-12",
-        "cs": "7-12"
+        "en": "7",
+        "cs": "7"
        },
        {
-        "en": "Mud Club: Air Time Stunt Run, Drag, Hill Climb, Dirt Track, Oval, Swamp Run",
-        "cs": "Mud Club: Air Time Stunt Run, Drag, Hill Climb, Dirt Track, Oval, Swamp Run"
+        "en": "Mud Club Air Time Stunt Run",
+        "cs": "Mud Club Air Time Stunt Run"
        },
        {
         "en": "Thrillbilly Mud Club",
         "cs": "Thrillbilly Mud Club"
+       },
+       {
+        "en": "1,600+ points",
+        "cs": "1 600+ bodů"
+       }
+      ],
+      [
+       {
+        "en": "8",
+        "cs": "8"
+       },
+       {
+        "en": "Mud Club Drag Trial",
+        "cs": "Mud Club Drag Trial"
+       },
+       {
+        "en": "Thrillbilly Mud Club",
+        "cs": "Thrillbilly Mud Club"
+       },
+       {
+        "en": "under 0:08",
+        "cs": "pod 0:08"
+       }
+      ],
+      [
+       {
+        "en": "9",
+        "cs": "9"
+       },
+       {
+        "en": "Mud Club Hill Climb Trial",
+        "cs": "Mud Club Hill Climb Trial"
+       },
+       {
+        "en": "Thrillbilly Mud Club",
+        "cs": "Thrillbilly Mud Club"
+       },
+       {
+        "en": "under 0:20",
+        "cs": "pod 0:20"
+       }
+      ],
+      [
+       {
+        "en": "10",
+        "cs": "10"
+       },
+       {
+        "en": "Mud Club Dirt Track Trial",
+        "cs": "Mud Club Dirt Track Trial"
+       },
+       {
+        "en": "Thrillbilly Mud Club",
+        "cs": "Thrillbilly Mud Club"
+       },
+       {
+        "en": "under 2:45",
+        "cs": "pod 2:45"
+       }
+      ],
+      [
+       {
+        "en": "11",
+        "cs": "11"
+       },
+       {
+        "en": "Mud Club Oval Trial",
+        "cs": "Mud Club Oval Trial"
+       },
+       {
+        "en": "Thrillbilly Mud Club",
+        "cs": "Thrillbilly Mud Club"
+       },
+       {
+        "en": "under 0:20",
+        "cs": "pod 0:20"
+       }
+      ],
+      [
+       {
+        "en": "12",
+        "cs": "12"
+       },
+       {
+        "en": "Mud Club Swamp Run Trial",
+        "cs": "Mud Club Swamp Run Trial"
+       },
+       {
+        "en": "Thrillbilly Mud Club",
+        "cs": "Thrillbilly Mud Club"
+       },
+       {
+        "en": "1st place on foot (games.gg: under 0:32)",
+        "cs": "1. místo, pěšky (games.gg: pod 0:32)"
        }
       ],
       [
@@ -2833,6 +3089,10 @@
        {
         "en": "Waning Sands",
         "cs": "Waning Sands"
+       },
+       {
+        "en": "3,000+ points",
+        "cs": "3 000+ bodů"
        }
       ]
      ]
@@ -2840,15 +3100,22 @@
     {
      "type": "tip",
      "text": {
-      "en": "The six Mud Club trials sit at one venue, so you can collect six golds in one session with a single rented Sanchez.",
-      "cs": "Šest časovek v Mud Clubu je na jednom místě, takže šest zlatých získáš v jedné návštěvě s jedinou pronajatou Sanchez."
+      "en": "The six Mud Club trials sit at one venue, so you can collect six golds in one session. A rented Sanchez covers most of them; the Swamp Run is on foot.",
+      "cs": "Šest časovek Mud Clubu je v jednom areálu, takže šest zlatých stihneš za jednu návštěvu. Na většinu stačí půjčený Sanchez, Swamp Run se běží pěšky."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Gold in all six Mud Club trials also unlocks the Coal Roll exhaust effect for trucks – see the Thrillbilly Mud Club guide.",
+      "cs": "Zlato ve všech šesti časovkách Mud Clubu navíc odemkne efekt výfuku Coal Roll pro pick-upy – viz návod k Thrillbilly Mud Club."
      }
     },
     {
      "type": "warn",
      "text": {
-      "en": "Medal thresholds are not published in the sources we found. The area column is inferred from each challenge name and the venue map data.",
-      "cs": "Hranice medailí zdroje neuvádějí. Sloupec oblasti je odvozen z názvu výzvy a mapových dat o místech."
+      "en": "Gold targets for the six Mud Club trials match across GTABase, Critical Hits and games.gg. The other seven come from a single guide (games.gg) so far, and the Swamp Run is disputed: two guides say first place is enough, games.gg gives 0:32. The area column is inferred from each challenge name and the venue map data.",
+      "cs": "Zlaté limity šesti časovek v Mud Clubu se shodují u GTABase, Critical Hits i games.gg. Ostatních sedm zatím uvádí jen jeden návod (games.gg) a u Swamp Run se zdroje rozcházejí: dva návody píšou, že stačí první místo, games.gg uvádí 0:32. Sloupec s oblastí vychází z názvu každé zkoušky a z mapových dat areálů."
      }
     }
    ],
@@ -2864,9 +3131,21 @@
     {
      "title": "PowerPyx - Unique race locations",
      "url": "https://www.powerpyx.com/?p=372656"
+    },
+    {
+     "title": "games.gg – All race challenge locations in GTA 6 (medal times)",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/all-race-challenge-locations-in-gta-6/"
+    },
+    {
+     "title": "GTABase – How to win the Thrillbilly Mud Club races and gold medals in GTA 6",
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-win-the-thrillbilly-mud-club-races-in-gta-6"
+    },
+    {
+     "title": "Critical Hits – GTA 6: how to win the races and gold medals at the Thrillbilly Mud Club (December 17, 2026)",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-vencer-as-corridas-e-ganhar-medalhas-de-ouro-no-thrillbilly-mud-club/"
     }
    ],
-   "updated": "2026-11-28"
+   "updated": "2026-12-21"
   },
   {
    "id": "demolition-derby-and-elimination-races-gta-6",
@@ -9736,6 +10015,193 @@
     }
    ],
    "updated": "2026-12-16"
+  },
+  {
+   "id": "gta-6-no-paws-clause-furry-mission-furry-dw-9",
+   "slug": {
+    "en": "gta-6-no-paws-clause-furry-mission-furry-dw-9",
+    "cs": "no-paws-clause-v-gta-6-mise-s-furrym-a-furry-dw-9"
+   },
+   "chapter": "aktivity",
+   "kind": "guide",
+   "title": {
+    "en": "No Paws Clause in GTA 6: where to find the furry, and cash or the Furry DW-9?",
+    "cs": "No Paws Clause v GTA 6: kde najít furryho a zda si vzít peníze, nebo Furry DW-9"
+   },
+   "summary": {
+    "en": "A hidden night-time encounter from Chapter 3: get Chase out of a police stop in Crosstown, drive the Furverts' van to their mansion on Starfish Island and choose between cash and the one-off Furry DW-9 SMG. Miss your chance and it's gone.",
+    "cs": "Skryté noční setkání od 3. kapitoly: vysekej Chase z policejního zásahu v Crosstownu, odvez dodávku party Furverts do jejich vily na Starfish Island a vyber si mezi penězi a jedinečným samopalem Furry DW-9. Když šanci propásneš, je pryč."
+   },
+   "tags": [
+    "no-paws-clause",
+    "furry",
+    "random-encounter",
+    "dw-9",
+    "weapon-variant",
+    "missable",
+    "chapter-3",
+    "vice-city"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "No Paws Clause is an optional mission with no map marker, phone call or icon. From Chapter 3, as Jason or Lucia, you can drive past a night-time police stop where officers and a helicopter have cornered a man in an orange fox costume. That's Chase. Help him and his friends, the Furverts, and you get to pick a reward – including a weapon you can't get anywhere else.",
+      "cs": "No Paws Clause je nepovinná mise bez značky na mapě, telefonátu i ikony. Od 3. kapitoly můžeš za Jasona i za Lucii v noci narazit na policejní zásah, při kterém policisté s vrtulníkem obklíčili muže v oranžovém liščím kostýmu. To je Chase. Když pomůžeš jemu a jeho kamarádům z party Furverts, vybereš si odměnu – včetně zbraně, kterou jinde nezískáš."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where and when to find him",
+      "cs": "Kde a kdy ho najdeš"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Time: between 9 PM and 4 AM in-game, from Chapter 3 on.",
+       "cs": "Čas: mezi 21:00 a 4:00 herního času, od 3. kapitoly."
+      },
+      {
+       "en": "Place: most often on Miramar Drive in Crosstown, roughly opposite the Chapter 3 apartment in Bayside and near the Roesen Southside Mission church. Players have also met him a little further east, just past the Jack of Hearts club, and on the street northeast of Vice Vinyl.",
+       "cs": "Místo: nejčastěji Miramar Drive v Crosstownu, zhruba naproti bytu z 3. kapitoly v Bayside a kousek od kostela Roesen Southside Mission. Hráči ho potkali i o kus dál na východ, hned za klubem Jack of Hearts, a na ulici severovýchodně od Vice Vinyl."
+      },
+      {
+       "en": "What to look for: a police helicopter shining its searchlight on the street and patrol cars around a man in a fox suit. Nothing shows up on the map.",
+       "cs": "Poznávací znamení: policejní vrtulník svítí reflektorem na ulici a kolem muže v liščím kostýmu stojí hlídkové vozy. Na mapě se nic neukáže."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "How to complete No Paws Clause",
+      "cs": "Jak No Paws Clause projít"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Stop next to him, hold Up on the d-pad and choose Offer Ride. Don't hang back: if the police kill him first, the mission is gone for good.",
+       "cs": "Zastav u něj, podrž šipku nahoru a vyber Offer Ride. Neotálej: když ho policie zastřelí dřív, mise je nenávratně pryč."
+      },
+      {
+       "en": "You pick up a three-star wanted level. Don't try to shake it yourself – follow Chase's directions to a parking garage. Driving inside clears the stars.",
+       "cs": "Dostaneš tři hvězdy hledanosti. Nesnaž se jich zbavit sám – jeď podle Chaseových pokynů do parkovacího domu. Jakmile vjedeš dovnitř, hvězdy zmizí."
+      },
+      {
+       "en": "In the back corner his friends are waiting by a white van. After a short standoff they let you in: take the driver's seat.",
+       "cs": "V zadním rohu čekají jeho kamarádi u bílé dodávky. Chvíli ti nedůvěřují, pak tě ale pustí k sobě: sedni si za volant."
+      },
+      {
+       "en": "Stay in the van while one of the Furverts drives off in your car to draw the police away. Getting out too early ends the mission; your car comes back undamaged at the end.",
+       "cs": "Zůstaň v dodávce, zatímco jeden z Furverts odjede tvým autem a odláká policii. Když vystoupíš předčasně, mise skončí; auto ti na konci vrátí nepoškozené."
+      },
+      {
+       "en": "Drive Chase and Apex to the Furverts' hideout, a mansion on the north side of Starfish Island. They ask you questions on the way – answer however you like.",
+       "cs": "Odvez Chase a Apexe do úkrytu Furverts, vily na severní straně Starfish Island. Cestou se tě vyptávají – odpovídej, jak chceš."
+      },
+      {
+       "en": "Follow Chase into the mansion's garage, which doubles as their armory, and pick your reward.",
+       "cs": "Jdi za Chasem do garáže vily, která jim slouží jako zbrojnice, a vyber si odměnu."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Cash or the Furry DW-9?",
+      "cs": "Peníze, nebo Furry DW-9?"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Reward",
+       "cs": "Odměna"
+      },
+      {
+       "en": "What you get",
+       "cs": "Co dostaneš"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Cash",
+        "cs": "Peníze"
+       },
+       {
+        "en": "$12,500 to $15,000 – guides report different sums, and PowerPyx says the amount depends on how far you are in the game",
+        "cs": "12 500 až 15 000 $ – návody uvádějí různé částky a podle PowerPyx záleží na tom, jak daleko ve hře jsi"
+       }
+      ],
+      [
+       {
+        "en": "Furry DW-9",
+        "cs": "Furry DW-9"
+       },
+       {
+        "en": "A DW-9 submachine gun with furry artwork on the frame and a 30-round magazine. It handles a little better than the regular DW-9 but is slightly less accurate. This mission is the only way to get it.",
+        "cs": "Samopal DW-9 s furry kresbou na těle zbraně a zásobníkem na 30 nábojů. Ovládá se o něco lépe než běžný DW-9, je ale o chlup méně přesný. Získat ho jde jen v této misi."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Take the gun. Money is easy to come by later, while the Furry DW-9 is one of the game's roughly 130 weapon variants and can't be found anywhere else. If you walk away without choosing, you get the gun anyway.",
+      "cs": "Vezmi si zbraň. Peněz budeš mít později dost, kdežto Furry DW-9 patří mezi zhruba 130 variant zbraní ve hře a jinde ho nenajdeš. Když odejdeš, aniž by sis vybral, dostaneš zbraň automaticky."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Whichever reward you choose, the Furverts' armory stays open: come back any time for weapons, ammo and body armor.",
+      "cs": "Ať si vybereš cokoli, zbrojnice Furverts zůstane otevřená: kdykoli se sem můžeš vrátit pro zbraně, náboje a neprůstřelnou vestu."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "No Paws Clause is missable, so save manually before you head to Miramar Drive. If Chase doesn't appear, check the clock and that you've reached Chapter 3, then sleep at a safehouse to skip to the next evening and drive past again. There's no trophy or achievement tied to it.",
+      "cs": "No Paws Clause jde promeškat, proto si před cestou na Miramar Drive ulož hru ručně. Když se Chase neukáže, zkontroluj čas a že už jsi ve 3. kapitole, pak se vyspi v úkrytu, přeskoč na další večer a projeď kolem znovu. Trofej ani achievement za ni nejsou."
+     }
+    }
+   ],
+   "related": [
+    "vid-hidden-weapon-variants-chapter-1-names",
+    "gta-6-sahara-driver-encounter-three-packages",
+    "all-24-ammu-nation-stores-gta-6-by-county"
+   ],
+   "sources": [
+    {
+     "title": "PowerPyx – GTA 6 No Paws Clause walkthrough (furry easter egg mission)",
+     "url": "https://www.powerpyx.com/gta-6-no-paws-clause-walkthrough-furry-easter-egg-mission"
+    },
+    {
+     "title": "GTABase – No Paws Clause",
+     "url": "https://www.gtabase.com/gta-6/strangers/no-paws-clause"
+    },
+    {
+     "title": "Beebom – GTA 6 furry mission: where to find furries and get the Furry DW-9",
+     "url": "https://beebom.com/gta-6-furry-mission-location-furry-dw-9-reward/"
+    },
+    {
+     "title": "KeenGamer – GTA 6: No Paws Clause furry mission walkthrough",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-no-paws-clause-furry-mission-walkthrough-location-and-furry-dw-9/"
+    }
+   ],
+   "updated": "2026-12-17"
   }
  ]
 }

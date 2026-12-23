@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-23",
  "articles": [
   {
    "id": "jason-duval-and-lucia-caminos-who-are-gta",
@@ -581,8 +581,8 @@
     "cs": "Vztah Jasona a Lucie: jak ho zlepšit"
    },
    "summary": {
-    "en": "The four relationship levels, what raises and lowers it, and why it matters.",
-    "cs": "Čtyři úrovně vztahu, co ho zvyšuje a snižuje a proč na něm záleží."
+    "en": "The four relationship levels, what raises and lowers it, a quick exploit that maxes it out, and why it matters.",
+    "cs": "Čtyři úrovně vztahu, co ho zvyšuje a snižuje, rychlý trik, jak ho vytáhnout na maximum, a proč na něm záleží."
    },
    "tags": [
     "pribeh",
@@ -675,6 +675,55 @@
      ]
     },
     {
+     "type": "h",
+     "text": {
+      "en": "The quick way to Hot Together: the Quick Buck getaway loop",
+      "cs": "Rychlá cesta k Hot Together: smyčka s útěkem z Quick Buck"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Several outlets describe an exploit that takes the relationship from the bottom level to Hot Together in about five minutes. It uses the fact that every clean getaway after a crime with no kills gives you a heart. It was shared by Schlayerr on X and in a video by iDealPlay.",
+      "cs": "Několik webů popisuje trik, kterým se vztah dostane z nejnižší úrovně až na Hot Together zhruba za pět minut. Využívá toho, že každý čistý útěk po zločinu bez obětí přidá srdíčko. Rozšířil ho Schlayerr na X a iDealPlay ve svém videu."
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Outside a mission, with Jason and Lucia together, go to the Quick Buck loan store in La Perle in the north of Vice City.",
+       "cs": "Mimo misi a s Jasonem i Lucií pohromadě zajeď do půjčovny Quick Buck v La Perle na severu Vice City."
+      },
+      {
+       "en": "Rob it quietly: go in through the back door, knock out the employee without killing anyone, destroy the camera in the corner, switch off the alarm at the wall panel and empty the safe.",
+       "cs": "Vykraď ji potichu: vejdi zadními dveřmi, zaměstnance omrač a nikoho nezabíjej, rozbij kameru v rohu, na panelu na zdi vypni alarm a vybraj trezor."
+      },
+      {
+       "en": "Leave the way you came and keep moving until the clean getaway message pops up. The relationship gets a +♥.",
+       "cs": "Odejdi stejnou cestou a pokračuj, dokud nevyskočí hláška o čistém útěku. Vztah dostane +♥."
+      },
+      {
+       "en": "Walk back into the store and straight out again – no need to touch the safe – and wait for the next clean getaway and the next heart. Repeat until you reach Hot Together.",
+       "cs": "Vejdi zpátky do obchodu a hned zase ven – na trezor už nesahej – a počkej na další čistý útěk a další srdíčko. Opakuj, dokud nedosáhneš Hot Together."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Versions differ slightly: The Tab's has you switch characters before each walk back in, and Cut.pro warns not to slam the door, because a noisy exit can alert the store.",
+      "cs": "Postupy se trochu liší: podle The Tab se před každým návratem přepíná postava a Cut.pro upozorňuje, ať nebouchneš dveřmi, protože hlučný odchod může obchod zalarmovat."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "This is an exploit, not a feature. It was reported working on patch 1.003.001, but Rockstar can fix it in any update – and the relationship still drops if you ignore your partner for days afterwards.",
+      "cs": "Jde o zneužití chyby, ne o funkci hry. Podle zpráv fungoval na patchi 1.003.001, ale Rockstar ho může opravit v kterékoli aktualizaci – a když pak partnera celé dny ignoruješ, vztah zase klesne."
+     }
+    },
+    {
      "type": "warn",
      "text": {
       "en": "Your relationship level is one of the main factors that decide the ending. A poor relationship leads to worse endings.",
@@ -694,9 +743,25 @@
     {
      "title": "GTABase – Bricked Up mission",
      "url": "https://www.gtabase.com/gta-6/missions/bricked-up"
+    },
+    {
+     "title": "Game Rant – GTA 6 exploit gets max Jason and Lucia relationship in minutes (December 21, 2026)",
+     "url": "https://gamerant.com/gta-6-max-relationship-exploit/"
+    },
+    {
+     "title": "The Tab – This glitch in GTA 6 means you can max out Lucia and Jason's relationship in minutes",
+     "url": "https://thetab.com/2026/12/10/this-glitch-in-gta-6-means-you-can-max-out-lucia-and-jasons-relationship-in-minutes"
+    },
+    {
+     "title": "VGTimes – GTA 6 relationship exploit: how to max out Jason and Lucia's bond in minutes (December 21, 2026)",
+     "url": "https://vgtimes.com/gaming-news/178431-gta-6-exploit-can-max-jason-and-lucias-relationship-in-minutes.html"
+    },
+    {
+     "title": "Cut.pro – GTA 6: max out your relationship with the Quick Buck trick (December 21, 2026)",
+     "url": "https://cut.pro/en/blog/gta-6-max-relationship-quick-buck-trick-2026"
     }
    ],
-   "updated": "2026-11-28",
+   "updated": "2026-12-23",
    "legacyId": "vztah-jason-lucia"
   },
   {
