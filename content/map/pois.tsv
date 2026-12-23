@@ -652,3 +652,17 @@ secret|1010 mural: Extraction Service|Downtown|Vice-Dale|New Quay Plaza (SE 1st 
 secret|1010 mural: Privatized Pains Socialized Gains|Ocean Beach|Vice-Dale|Mark on the Barlow Street sidewalk just north-west of the Effluvia bar: aim south-east and up at the underside of the parking garage|Značka na chodníku v Barlow Street kousek severozápadně od baru Effluvia: miř na jihovýchod a nahoru na spodek parkovacího domu
 secret|1010 mural: You Signed the Terms & Conditions|Crosstown|Vice-Dale|Mark just south of the Mule City Line station: photograph the pink-and-purple train while it's stopped|Značka kousek jižně od stanice Mule City Line: vyfoť růžovofialový vlak, když stojí
 secret|Southside Storage garage (1010 Cheetah, code 1010)|Salton|Vice-Dale|Southern tip of Salton on SW 6th Street, north of the Slator Towing yard: one-off '95 Grotti Cheetah after all five 1010 murals|Jižní cíp Saltonu na SW 6th Street, severně od odtahovky Slator Towing: jedinečná '95 Grotti Cheetah po všech pěti malbách 1010
+# vzácná vozidla – pojmenované varianty motorek s pevným místem (zdroje: KeenGamer, AlcastHQ, Discover Leonida, 2+ zdroje u každé; viz content/db/vehicles.json)
+rare|Principe Burnished Alvino|Starfish Island|Vice-Dale|Parked in a mansion garage on the south-east side of Starfish Island. Registration costs about $9,150.|Stojí v garáži jedné z vil na jihovýchodě Starfish Island. Registrace stojí asi 9 150 $.
+rare|Principe Emilio's Lectro|Rockridge|Vice-Dale|Behind the double doors next to the main shop of Emilio's Auto Center in Rockridge.|Za dvoukřídlými dveřmi vedle hlavní dílny Emilio's Auto Center v Rockridge.
+rare|Nagasaki KD's SFB 1000|La Perle|Vice-Dale|Reward from the Chapter 4 job Dre'Quan's Gift, waiting in the alley behind the Pay 'n' Spray in La Perle.|Odměna z úkolu Dre'Quan's Gift ve 4. kapitole, čeká v uličce za Pay 'n' Spray v La Perle.
+rare|Nagasaki Smokescreen Carbon RS|Port Gellhorn|Kelly|In a SCOOP container on the Port Gellhorn construction site; you need the Cut-Off Tool from Chapter 3.|V kontejneru SCOOP na staveništi v Port Gellhorn; potřebuješ Cut-Off Tool ze 3. kapitoly.
+rare|Dinka Crushed Velvet Double-T|Stockyard|Vice-Dale|Parked near the Sound4Sound studio in Stockyard.|Stojí u studia Sound4Sound ve Stockyardu.
+rare|Nagasaki Hung Carbon RS|Belville|Leonard|Hanging from a tree near the biker bar north of Belville.|Visí na stromě u motorkářského baru severně od Belville.
+rare|Principe Thicc Esskey|Southside|Vice-Dale|Parked at a convenience store in Southside.|Stojí u večerky v Southside.
+rare|Western Searing Zombie Bobber|Belville|Leonard|On the ground floor of the Farm Fix meth lab north of Belville.|V přízemí pervitinové laboratoře Farm Fix severně od Belville.
+rare|Western Emerald Zombie Bobber|Grayson|Lummox|Behind a wooden house in Grayson.|Za dřevěným domem v Graysonu.
+rare|Western Sandblasted Cliffhanger|Breakwater Quarry|Mariana|In a shipping container at Breakwater Quarry.|V kontejneru v lomu Breakwater Quarry.
+rare|Western Magma Cliffhanger|Watson Bay|Mariana|Outside a waterfront shack in Watson Bay.|U chatrče na nábřeží ve Watson Bay.
+rare|Western Obsidian Sovereign|Draper Island|Kelly|In a SCOOP container on Draper Island; you need the Cut-Off Tool.|V kontejneru SCOOP na Draper Island; potřebuješ Cut-Off Tool.
+rare|Maibatsu Sunset Sanchez|Grayson|Lummox|At a waterfront house on the Grayson coast, near the outside staircase.|U domu na pobřeží v Graysonu, poblíž venkovního schodiště.

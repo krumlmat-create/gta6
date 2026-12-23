@@ -705,7 +705,7 @@ ${all.map((w, i) => `<tr data-row data-cls="${esc(w.category)}" data-text="${esc
       title: `${v.name} – GTA 6`, desc: `${v.name} (${v.class}) ${tx(v.how).slice(0, 140)}`, alt: altSeg('vehicle', v.id), ld: ldCrumbs([[P.vehicles, t.dbNames.vehicles], [P.vehicle(v.id), v.name]]),
       body: `${pageHead(v.name, `${v.class}${v.manufacturer ? ' · ' + v.manufacturer : ''}`, [[P.vehicles, t.dbNames.vehicles], [null, v.name]])}
 <section class="band band--tight"><div class="wrap ent"><div class="prose">
-<h2>${t.howGet}</h2><p>${esc(tx(v.how))}</p>${v.note ? `<aside class="note"><strong>${t.tip}</strong><p>${esc(tx(v.note))}</p></aside>` : ''}
+<h2>${t.howGet}</h2><p>${esc(tx(v.how))}</p>${(() => { const mi = MAPD.items.find((i) => i.layer === 'rarevehicles' && i.title === v.name); return mi ? `<p><a class="btn btn--ghost btn--sm" href="${href(P.map)}#i=${mi.id}">${esc(t.map.onMap)} →</a></p>` : ''; })()}${v.note ? `<aside class="note"><strong>${t.tip}</strong><p>${esc(tx(v.note))}</p></aside>` : ''}
 ${classFig(v, ITEMS('vehicles').filter((x) => x.class === v.class), ['speed', 'acceleration', 'handling', 'braking'], v.class, P.vehicle)}
 ${guides.length ? `<h2>${t.related}</h2><ul>${guides.map((g) => `<li><a href="${href(P.guide(g))}">${esc(tx(g.title))}</a></li>`).join('')}</ul>` : ''}
 ${similar.length ? `<h2>${t.similar}</h2><ul>${similar.map((s) => `<li><a href="${href(P.vehicle(s.id))}">${esc(s.name)}</a>${s.speed != null ? ` <span class="mono">${t.stats.speed} ${s.speed}</span>` : ''}</li>`).join('')}</ul>` : ''}
