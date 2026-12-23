@@ -88,7 +88,7 @@ export default function init(sec) {
   const scr = (p) => { v3.copy(p).project(camera); return [(v3.x + 1) / 2 * stage.clientWidth, (1 - v3.y) / 2 * stage.clientHeight, v3.z]; };
 
   let sel = null, hov = null;
-  const info = (p) => `<b style="color:${D.groups.find((g) => g.g === p.g).c}">${esc(p.n)}</b> <small>${esc(p.g)}</small><br>${D.ax.map((a, k) => `${esc(a.l)} <b>${dec(p.raw[k])}</b>`).join(' · ')} <a href="${esc(p.u)}">${esc(D.L.openIt)} →</a>`;
+  const info = (p) => `<b style="color:${D.groups.find((g) => g.g === p.g).c}">${esc(p.n)}</b> <small>${esc((D.gl && D.gl[p.g]) || p.g)}</small><br>${D.ax.map((a, k) => `${esc(a.l)} <b>${dec(p.raw[k])}</b>`).join(' · ')} <a href="${esc(p.u)}">${esc(D.L.openIt)} →</a>`;
   const select = (p) => { sel = p; card.innerHTML = p ? info(p) : ''; stage.classList.toggle('has-sel', !!p); dirty = true; kick(); };
   const order = () => P.filter((p) => p.on).sort((a, b) => b.sum - a.sum || a.n.localeCompare(b.n));
   const step = (d) => { const o = order(); if (!o.length) return; const i = sel ? o.indexOf(sel) : -1; select(o[(i + d + o.length) % o.length]); auto = false; };
