@@ -2158,6 +2158,278 @@
    ]
   },
   {
+   "id": "dinka-crushed-velvet-double-t",
+   "name": "Dinka Crushed Velvet Double-T",
+   "manufacturer": "Dinka",
+   "class": "motorcycle",
+   "speed": 6.3,
+   "acceleration": 7.9,
+   "braking": null,
+   "handling": 7.4,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Parked near the Sound4Sound studio in Stockyard.",
+    "cs": "Stojí u studia Sound4Sound ve Stockyardu."
+   },
+   "note": {
+    "en": "Named variant of the Double-T.",
+    "cs": "Pojmenovaná varianta modelu Double-T."
+   },
+   "unique": true,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://alcasthq.com/gta-6-fastest-motorcycles/",
+    "https://discoverleonida.app/guides/best-motorcycles/"
+   ]
+  },
+  {
+   "id": "nagasaki-hung-carbon-rs",
+   "name": "Nagasaki Hung Carbon RS",
+   "manufacturer": "Nagasaki",
+   "class": "motorcycle",
+   "speed": 6.7,
+   "acceleration": 7.7,
+   "braking": null,
+   "handling": 7.6,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Hanging from a tree near the biker bar north of Belville.",
+    "cs": "Visí na stromě u motorkářského baru severně od Belville."
+   },
+   "note": {
+    "en": "Named variant of the Carbon RS.",
+    "cs": "Pojmenovaná varianta modelu Carbon RS."
+   },
+   "unique": true,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-best-motorcycles-and-where-to-find-them/",
+    "https://alcasthq.com/gta-6-fastest-motorcycles/",
+    "https://discoverleonida.app/guides/best-motorcycles/"
+   ]
+  },
+  {
+   "id": "principe-thicc-esskey",
+   "name": "Principe Thicc Esskey",
+   "manufacturer": "Principe",
+   "class": "motorcycle",
+   "speed": 5.6,
+   "acceleration": 6.8,
+   "braking": null,
+   "handling": 5.7,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Parked at a convenience store in Southside.",
+    "cs": "Stojí u večerky v Southside."
+   },
+   "note": {
+    "en": "Named variant of the Esskey.",
+    "cs": "Pojmenovaná varianta modelu Esskey."
+   },
+   "unique": true,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://alcasthq.com/gta-6-fastest-motorcycles/",
+    "https://discoverleonida.app/guides/best-motorcycles/"
+   ]
+  },
+  {
+   "id": "western-searing-zombie-bobber",
+   "name": "Western Searing Zombie Bobber",
+   "manufacturer": "Western",
+   "class": "motorcycle",
+   "speed": 5.6,
+   "acceleration": 6.3,
+   "braking": null,
+   "handling": 5.5,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "On the ground floor of the Farm Fix meth lab north of Belville.",
+    "cs": "V přízemí pervitinové laboratoře Farm Fix severně od Belville."
+   },
+   "note": {
+    "en": "Named variant of the Zombie Bobber.",
+    "cs": "Pojmenovaná varianta modelu Zombie Bobber."
+   },
+   "unique": true,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-best-motorcycles-and-where-to-find-them/",
+    "https://alcasthq.com/gta-6-fastest-motorcycles/",
+    "https://discoverleonida.app/guides/best-motorcycles/"
+   ]
+  },
+  {
+   "id": "western-emerald-zombie-bobber",
+   "name": "Western Emerald Zombie Bobber",
+   "manufacturer": "Western",
+   "class": "motorcycle",
+   "speed": 5.5,
+   "acceleration": 6.6,
+   "braking": null,
+   "handling": 5.5,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Behind a wooden house in Grayson.",
+    "cs": "Za dřevěným domem v Graysonu."
+   },
+   "note": {
+    "en": "Named variant of the Zombie Bobber.",
+    "cs": "Pojmenovaná varianta modelu Zombie Bobber."
+   },
+   "unique": true,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://alcasthq.com/gta-6-fastest-motorcycles/",
+    "https://discoverleonida.app/guides/best-motorcycles/"
+   ]
+  },
+  {
+   "id": "western-sandblasted-cliffhanger",
+   "name": "Western Sandblasted Cliffhanger",
+   "manufacturer": "Western",
+   "class": "motorcycle",
+   "speed": 5.3,
+   "acceleration": 6.2,
+   "braking": null,
+   "handling": 5.4,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "In a shipping container at Breakwater Quarry.",
+    "cs": "V kontejneru v lomu Breakwater Quarry."
+   },
+   "note": {
+    "en": "Named variant of the '72 Cliffhanger.",
+    "cs": "Pojmenovaná varianta modelu '72 Cliffhanger."
+   },
+   "unique": true,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-best-motorcycles-and-where-to-find-them/",
+    "https://discoverleonida.app/guides/best-motorcycles/"
+   ]
+  },
+  {
+   "id": "western-magma-cliffhanger",
+   "name": "Western Magma Cliffhanger",
+   "manufacturer": "Western",
+   "class": "motorcycle",
+   "speed": 4.9,
+   "acceleration": 5.9,
+   "braking": null,
+   "handling": 5.4,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Outside a waterfront shack in Watson Bay.",
+    "cs": "U chatrče na nábřeží ve Watson Bay."
+   },
+   "note": {
+    "en": "Named variant of the '72 Cliffhanger.",
+    "cs": "Pojmenovaná varianta modelu '72 Cliffhanger."
+   },
+   "unique": true,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://alcasthq.com/gta-6-fastest-motorcycles/",
+    "https://discoverleonida.app/guides/best-motorcycles/"
+   ]
+  },
+  {
+   "id": "western-obsidian-sovereign",
+   "name": "Western Obsidian Sovereign",
+   "manufacturer": "Western",
+   "class": "motorcycle",
+   "speed": 4.9,
+   "acceleration": 5.8,
+   "braking": null,
+   "handling": 5.8,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "In a SCOOP container on Draper Island; you need the Cut-Off Tool.",
+    "cs": "V kontejneru SCOOP na Draper Island; potřebuješ Cut-Off Tool."
+   },
+   "note": {
+    "en": "Named variant of the Sovereign 107.",
+    "cs": "Pojmenovaná varianta modelu Sovereign 107."
+   },
+   "unique": true,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://alcasthq.com/gta-6-fastest-motorcycles/",
+    "https://discoverleonida.app/guides/best-motorcycles/"
+   ]
+  },
+  {
+   "id": "lcc-monarch-avarus",
+   "name": "LCC Monarch Avarus",
+   "manufacturer": "LCC",
+   "class": "motorcycle",
+   "speed": 4.9,
+   "acceleration": 5.4,
+   "braking": null,
+   "handling": 4.8,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "In the shed behind The Thirsty Wolf; it becomes reachable late in the story.",
+    "cs": "V kůlně za The Thirsty Wolf; dostaneš se k ní až v pozdější části příběhu."
+   },
+   "note": {
+    "en": "Named variant of the Avarus.",
+    "cs": "Pojmenovaná varianta modelu Avarus."
+   },
+   "unique": true,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://alcasthq.com/gta-6-fastest-motorcycles/",
+    "https://discoverleonida.app/guides/best-motorcycles/"
+   ]
+  },
+  {
+   "id": "maibatsu-sunset-sanchez",
+   "name": "Maibatsu Sunset Sanchez",
+   "manufacturer": "Maibatsu",
+   "class": "motorcycle",
+   "speed": 3.9,
+   "acceleration": 5.9,
+   "braking": null,
+   "handling": 5.2,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "At a waterfront house on the Grayson coast, near the outside staircase.",
+    "cs": "U domu na pobřeží v Graysonu, poblíž venkovního schodiště."
+   },
+   "note": {
+    "en": "Named variant of the Sanchez.",
+    "cs": "Pojmenovaná varianta modelu Sanchez."
+   },
+   "unique": true,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-best-motorcycles-and-where-to-find-them/",
+    "https://discoverleonida.app/guides/best-motorcycles/"
+   ]
+  },
+  {
    "id": "mammoth-dodo",
    "name": "Mammoth Dodo",
    "manufacturer": "Mammoth",
