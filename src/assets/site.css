@@ -1679,3 +1679,4 @@ tr.is-done:has([data-trk^="garage:"]) td{opacity:1}tr.is-done:has([data-trk^="ga
 @media (prefers-reduced-motion:reduce){.rum3d__stack,.rum3d:hover .rum3d__stack{transform:none;transition:none}.rum3d__floor{transform:none}}
 @media (max-width:640px){.rum3d__stack{transform:rotateX(8deg);margin-right:8px}.rum3d__floor{grid-template-columns:1fr;margin-left:calc(var(--f) * 6px);gap:8px}.rum3d__lbl{display:flex;align-items:baseline;gap:10px}.rum3d__lbl span{font-size:22px}.rgrid{grid-template-columns:1fr}}
 .home-rum{margin:18px 0 0}
+.pnr .tl3d__hint{margin-top:26px}
