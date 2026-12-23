@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "articles": [
   {
    "id": "gta-6-is-out-the-key-release-facts",
@@ -1090,8 +1090,8 @@
     {
      "type": "p",
      "text": {
-      "en": "Rockstar lists only PS5 and Xbox Series X|S as GTA 6 platforms. As of December 21, 2026, a PC version hasn't been officially announced and has no date – Rockstar didn't mention one at The Game Awards on December 10 either.",
-      "cs": "Rockstar uvádí jako platformy GTA VI pouze PS5 a Xbox Series X|S. PC verze nebyla ke 21. prosinci 2026 oficiálně oznámena a nemá žádné datum – Rockstar se o ní nezmínil ani na The Game Awards 10. prosince."
+      "en": "Rockstar lists only PS5 and Xbox Series X|S as GTA 6 platforms. As of December 23, 2026, a PC version hasn't been officially announced and has no date – Rockstar didn't mention one at The Game Awards on December 10 either.",
+      "cs": "Rockstar uvádí jako platformy GTA VI pouze PS5 a Xbox Series X|S. PC verze nebyla ke 23. prosinci 2026 oficiálně oznámena a nemá žádné datum – Rockstar se o ní nezmínil ani na The Game Awards 10. prosince."
      }
     },
     {
@@ -1111,15 +1111,15 @@
     {
      "type": "p",
      "text": {
-      "en": "Take-Two has kept up the pressure since. According to IBTimes, another GitHub notice dated December 15 lists nine more port projects, and on December 19 several outlets reported that the publisher had moved on to cease-and-desist letters: two developers of one of the best-known unofficial ports reportedly received them and left the project. Neither Take-Two nor Rockstar has commented, the letters haven't been published, and none of this says anything about an official PC release date.",
-      "cs": "Take-Two od té doby tlak nepolevuje. Podle IBTimes uvádí další oznámení na GitHubu z 15. prosince devět dalších projektů portu a 19. prosince několik webů napsalo, že vydavatel přešel k výzvám k zastavení činnosti (cease-and-desist): dva vývojáři jednoho z nejznámějších neoficiálních portů je prý dostali a z projektu odešli. Take-Two ani Rockstar se nevyjádřili, dopisy nebyly zveřejněny a o datu oficiální PC verze z toho nic nevyplývá."
+      "en": "Take-Two has kept up the pressure since. According to IBTimes, another GitHub notice dated December 15 lists nine more port projects, and on December 19 several outlets reported that the publisher had moved on to cease-and-desist letters: two developers of one of the best-known unofficial ports reportedly received them and left the project. On December 22, GitHub processed another notice that took down the most popular unofficial port together with its whole network of 2,441 repositories, according to Notebookcheck, TalkEsport and VGTimes; like the earlier ones, it says the ports are built from PS5 and Xbox builds that leaked around November 20. Neither Take-Two nor Rockstar has commented, the letters haven't been published, and none of this says anything about an official PC release date.",
+      "cs": "Take-Two od té doby tlak nepolevuje. Podle IBTimes uvádí další oznámení na GitHubu z 15. prosince devět dalších projektů portu a 19. prosince několik webů napsalo, že vydavatel přešel k výzvám k zastavení činnosti (cease-and-desist): dva vývojáři jednoho z nejznámějších neoficiálních portů je prý dostali a z projektu odešli. 22. prosince GitHub vyřídil další oznámení, které podle Notebookchecku, TalkEsportu a VGTimes stáhlo nejoblíbenější neoficiální port i s celou sítí 2 441 repozitářů; stejně jako dřívější tvrdí, že porty vznikají z verzí pro PS5 a Xbox, které unikly kolem 20. listopadu. Take-Two ani Rockstar se nevyjádřili, dopisy nebyly zveřejněny a o datu oficiální PC verze z toho nic nevyplývá."
      }
     },
     {
      "type": "warn",
      "text": {
-      "en": "Any 'GTA 6 PC download', 'crack' or 'PC beta' is a scam and often contains malware. There is no official PC version.",
-      "cs": "Jakékoli „GTA 6 PC download“, „crack“ nebo „PC beta“ jsou podvod a často obsahují malware. Oficiální PC verze neexistuje."
+      "en": "Any 'GTA 6 PC download', 'crack' or 'PC beta' is a scam and often contains malware. There is no official PC version. In December, fake websites imitating one of the unofficial port projects were caught spreading malware too.",
+      "cs": "Jakékoli „GTA 6 PC download“, „crack“ nebo „PC beta“ jsou podvod a často obsahují malware. Oficiální PC verze neexistuje. V prosinci se navíc objevily falešné weby napodobující jeden z neoficiálních portů, které šířily malware."
      }
     }
    ],
@@ -1159,9 +1159,21 @@
     {
      "title": "IBTimes Australia – GTA 6 PC port crackdown escalates as Take-Two sends cease-and-desist letters",
      "url": "https://www.ibtimes.com.au/take-two-legal-warnings-gta-vi-pc-ports-1881145"
+    },
+    {
+     "title": "Notebookcheck – Take-Two DMCAs popular GTA 6 PC port and 2,441 GitHub repos in new takedown (December 23, 2026)",
+     "url": "https://www.notebookcheck.net/Take-Two-DMCAs-popular-Vodka-GTA-6-PC-port-and-2-441-GitHub-repos-in-new-takedown.1486542.0.html"
+    },
+    {
+     "title": "TalkEsport – GTA 6 PC port taken down as Take-Two hits 2,441 GitHub repos (December 22, 2026)",
+     "url": "https://www.talkesport.com/gta-6/vodka-gta-6-pc-port-take-two-github-takedown/"
+    },
+    {
+     "title": "VGTimes – GTA 6 fan port and 2,440 related repositories removed from GitHub (December 22, 2026)",
+     "url": "https://vgtimes.com/gaming-news/178507-gta-6-fan-port-vodka-and-2440-related-repositories-removed-from-github.html"
     }
    ],
-   "updated": "2026-12-21",
+   "updated": "2026-12-23",
    "legacyId": "pc-verze-stav",
    "related": [
     "gta-6-game-awards-2026-game-of-the-year"

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "articles": [
   {
    "id": "gta-6-controls-on-foot-combat-ps5-xbox",
@@ -5054,8 +5054,8 @@
         "cs": "~0,6 GB / ~1,8 GB"
        },
        {
-        "en": "13 fixes; still the latest version on Dec 22",
-        "cs": "13 oprav; k 22. 12. stále nejnovější verze"
+        "en": "13 fixes; still the latest version on Dec 23",
+        "cs": "13 oprav; k 23. 12. stále nejnovější verze"
        }
       ]
      ]
@@ -5077,8 +5077,8 @@
     {
      "type": "p",
      "text": {
-      "en": "Not yet. As of December 22, 2026, version 1.003.001 from December 8 is still the latest, and Rockstar hasn't announced a date or notes for the next one – '1.004' is only the number fan sites expect. According to GamePro, the earlier patches began rolling out around 11:00 CET on weekdays, so that's the time to check.",
-      "cs": "Zatím ne. K 22. prosinci 2026 je nejnovější verze 1.003.001 z 8. prosince a Rockstar k další neoznámil datum ani poznámky – „1.004“ je jen číslo, které čekají fanouškovské weby. Podle GamePro se dřívější patche začínaly šířit ve všední dny kolem 11:00 středoevropského času, takže tehdy má smysl kontrolovat."
+      "en": "Not yet. As of December 23, 2026, version 1.003.001 from December 8 is still the latest, and Rockstar hasn't announced a date or notes for the next one – '1.004' is only the number fan sites expect. According to GamePro, the earlier patches began rolling out around 11:00 CET on weekdays, so that's the time to check.",
+      "cs": "Zatím ne. K 23. prosinci 2026 je nejnovější verze 1.003.001 z 8. prosince a Rockstar k další neoznámil datum ani poznámky – „1.004“ je jen číslo, které čekají fanouškovské weby. Podle GamePro se dřívější patche začínaly šířit ve všední dny kolem 11:00 středoevropského času, takže tehdy má smysl kontrolovat."
      }
     },
     {
@@ -5199,9 +5199,13 @@
     {
      "title": "PlayFront – GTA 6: last chance for a patch before Christmas (December 21, 2026)",
      "url": "https://playfront.de/gta-6-letzte-chance-auf-einen-patch-vor-weihnachten-spieler-warten-auf-wichtige-fixes/"
+    },
+    {
+     "title": "tbreak – GTA 6 update 1.003.001 patch notes, and every patch (updated December 22, 2026)",
+     "url": "https://tbreak.com/gta-6-update/"
     }
    ],
-   "updated": "2026-12-22"
+   "updated": "2026-12-23"
   },
   {
    "id": "gta-6-crashing-freezing-fixes-ps5-xbox",
@@ -6074,6 +6078,20 @@
      ]
     },
     {
+     "type": "p",
+     "text": {
+      "en": "On December 22, 2026, Xbox network sign-in was down for about six and a half hours (roughly 10:30–17:00 UTC). Many players couldn't start digital games, GTA 6 included, on consoles that weren't set as their Home Xbox. Xbox blamed a syncing error in its servers – its CTO Scott Van Vliet said some cloud servers had fallen out of sync – and everything was back the same day.",
+      "cs": "22. prosince 2026 se zhruba šest a půl hodiny nešlo přihlásit k síti Xbox (asi 11:30–18:00 našeho času). Mnoho hráčů nemohlo na konzolích, které nemají nastavené jako Home Xbox, spustit digitální hry včetně GTA 6. Xbox to přičetl chybě synchronizace serverů – technický ředitel Scott Van Vliet vysvětlil, že se část cloudových serverů rozešla – a ještě týž den vše znovu běželo."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Set the console you play on as your Home Xbox: Settings → General → Personalization → My home Xbox → Make this my home Xbox. Your digital games, GTA 6 included, then start even when Xbox network sign-in is down or the console is offline. Do it before the next outage – changing it needs a working connection.",
+      "cs": "Konzoli, na které hraješ, nastav jako Home Xbox: Settings → General → Personalization → My home Xbox → Make this my home Xbox. Digitální hry včetně GTA 6 se pak spustí, i když přihlášení k síti Xbox nefunguje nebo je konzole offline. Udělej to před dalším výpadkem – změna potřebuje funkční připojení."
+     }
+    },
+    {
      "type": "h",
      "text": {
       "en": "Rockstar Games Account and GTA+",
@@ -6129,9 +6147,25 @@
     {
      "title": "Rockstar Support – Grand Theft Auto VI Platforms, Editions, and Versions",
      "url": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+    },
+    {
+     "title": "GodisaGeek – Xbox Live outage fixed after server syncing error (December 22, 2026)",
+     "url": "https://godisageek.com/2026/12/xbox-live-outage-fixed-server-syncing/"
+    },
+    {
+     "title": "Pure Xbox – Xbox Live servers beginning to recover as support team issues official statement (December 22, 2026)",
+     "url": "https://www.purexbox.com/news/2026/12/xbox-live-servers-beginning-to-recover-as-support-team-issues-official-statement"
+    },
+    {
+     "title": "TechRadar – Xbox Live recovering after major outage (December 22, 2026)",
+     "url": "https://www.techradar.com/news/live/xbox-live-down"
+    },
+    {
+     "title": "The Optimist – Xbox outage resolved: cause and offline GTA 6",
+     "url": "https://theoptimist.news/xbox-outage/"
     }
    ],
-   "updated": "2026-11-28"
+   "updated": "2026-12-23"
   },
   {
    "id": "gta-6-ultimate-edition-content-missing-fix",

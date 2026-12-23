@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-23",
  "articles": [
   {
    "id": "how-change-clothes-gta-6",
@@ -3354,8 +3354,8 @@
     "cs": "Jak v GTA 6 otevřít trezor: najít kód, vypáčit ho, nebo vyhodit do vzduchu"
    },
    "summary": {
-    "en": "Codes are random per heist, so skip online lists. Look for notes, screens and downed guards; lockpick small safes; explosives are the loud fallback.",
-    "cs": "Kódy jsou při každé loupeži náhodné, seznamy z internetu proto zapomeňte. Hledejte lístky, obrazovky a omráčené stráže; malé trezory vypáčíte, výbušniny jsou hlasitá záloha."
+    "en": "Store and bank codes change with every heist, so look for notes, screens and downed guards there; gang hideouts and story safes use fixed codes. Lockpick small safes; explosives are the loud fallback.",
+    "cs": "Kódy v obchodech a bankách se mění při každé loupeži, proto tam hledejte lístky, obrazovky a omráčené stráže; úkryty gangů a příběhové trezory mají kódy pevné. Malé trezory vypáčíte, výbušniny jsou hlasitá záloha."
    },
    "tags": [
     "safe",
@@ -3382,8 +3382,8 @@
        "cs": "Najděte kód: prohledejte omráčené stráže, lístky u trezoru a obrazovky v kancelářích. Focus (L3 + R3) zvýrazní interaktivní předměty poblíž."
       },
       {
-       "en": "Open the safe with the code. The code changes every heist, even at the same location.",
-       "cs": "Otevřete trezor kódem. Kód se mění při každé loupeži, i na stejném místě."
+       "en": "Open the safe with the code. In stores and banks the code changes every heist, even at the same location; gang hideouts and story safes keep the same code, so check our safe codes list first.",
+       "cs": "Otevřete trezor kódem. V obchodech a bankách se kód mění při každé loupeži, i na stejném místě; úkryty gangů a příběhové trezory mají kód stále stejný, takže se nejdřív podívejte do našeho seznamu kódů."
       }
      ]
     },
@@ -3427,6 +3427,8 @@
     }
    ],
    "related": [
+    "gta-6-safe-codes-reported-list-and-why-most-are-random",
+    "gta-6-kolt-associates-hideouts-safe-codes-la-cascara-motel",
     "how-get-and-use-the-snap-gun-gta-6",
     "how-launder-marked-bills-gta-6"
    ],
@@ -3438,9 +3440,17 @@
     {
      "title": "Metaforge: GTA 6 robberies & heists guide",
      "url": "https://metaforge.app/gta-6/gta-6-robberies-heists-guide"
+    },
+    {
+     "title": "GTA Playbook – All GTA 6 safe codes (updated December 23, 2026)",
+     "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+    },
+    {
+     "title": "ConquestCapped – GTA 6 safe codes: every safe, door and garage code",
+     "url": "https://conquestcapped.com/guides/gta-6/safe-codes/"
     }
    ],
-   "updated": "2026-11-28"
+   "updated": "2026-12-23"
   },
   {
    "id": "how-rob-a-store-step-by-step-gta-6",
