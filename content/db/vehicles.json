@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-23",
  "sources": [
   {
    "title": "GTABase – fastest cars ranked (Speed rating)",
@@ -36,6 +36,22 @@
   {
    "title": "RankedBoost – boats",
    "url": "https://rankedboost.com/gta/boats/"
+  },
+  {
+   "title": "allthings.how – every motorcycle ranked by Speed rating",
+   "url": "https://allthings.how/gta-6-fastest-bikes/"
+  },
+  {
+   "title": "Discover Leonida – best motorcycles, stats of 61 models",
+   "url": "https://discoverleonida.app/guides/best-motorcycles/"
+  },
+  {
+   "title": "KeenGamer – best motorcycles and where to find them",
+   "url": "https://www.keengamer.com/articles/guides/gta-6-best-motorcycles-and-where-to-find-them/"
+  },
+  {
+   "title": "AlcastHQ – fastest motorcycles",
+   "url": "https://alcasthq.com/gta-6-fastest-motorcycles/"
   }
  ],
  "statsNote": {
@@ -1626,14 +1642,14 @@
    "manufacturer": "Principe",
    "class": "motorcycle",
    "speed": 7.6,
-   "acceleration": null,
+   "acceleration": 8.3,
    "braking": null,
-   "handling": null,
+   "handling": 7.9,
    "seats": null,
    "price": null,
    "how": {
-    "en": "Steal one off the street and register it. Exact spawn spots are not documented yet.",
-    "cs": "Ukradni ho na ulici a zaregistruj. Přesná místa výskytu zatím nejsou zdokumentovaná."
+    "en": "Parked in a mansion garage on the south-east side of Starfish Island. Registration costs about $9,150.",
+    "cs": "Stojí v garáži jedné z vil na jihovýchodě Starfish Island. Registrace stojí asi 9 150 $."
    },
    "note": {
     "en": "Fastest bike by Speed rating.",
@@ -1641,9 +1657,12 @@
    },
    "unique": true,
    "edition": null,
-   "status": "reported",
+   "status": "confirmed",
    "sources": [
-    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-motorcycles-ranked-list-by-top-speed"
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-motorcycles-ranked-list-by-top-speed",
+    "https://www.keengamer.com/articles/guides/gta-6-best-motorcycles-and-where-to-find-them/",
+    "https://discoverleonida.app/guides/best-motorcycles/",
+    "https://alcasthq.com/gta-6-fastest-motorcycles/"
    ]
   },
   {
@@ -1652,20 +1671,23 @@
    "manufacturer": "Nagasaki",
    "class": "motorcycle",
    "speed": 7.1,
-   "acceleration": null,
+   "acceleration": 8.1,
    "braking": null,
-   "handling": null,
+   "handling": 8.1,
    "seats": null,
    "price": null,
    "how": {
-    "en": "Steal one off the street and register it. Exact spawn spots are not documented yet.",
-    "cs": "Ukradni ho na ulici a zaregistruj. Přesná místa výskytu zatím nejsou zdokumentovaná."
+    "en": "Steal one off the street and register it. It often turns up in the mansion garages around Capri.",
+    "cs": "Ukradni ji na ulici a zaregistruj. Často stojí v garážích vil kolem Capri."
    },
    "unique": false,
    "edition": null,
-   "status": "reported",
+   "status": "confirmed",
    "sources": [
-    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-motorcycles-ranked-list-by-top-speed"
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-motorcycles-ranked-list-by-top-speed",
+    "https://allthings.how/gta-6-fastest-bikes/",
+    "https://discoverleonida.app/guides/best-motorcycles/",
+    "https://www.keengamer.com/articles/guides/gta-6-best-motorcycles-and-where-to-find-them/"
    ]
   },
   {
@@ -1674,9 +1696,9 @@
    "manufacturer": "Principe",
    "class": "motorcycle",
    "speed": 6.9,
-   "acceleration": null,
+   "acceleration": 7.9,
    "braking": null,
-   "handling": null,
+   "handling": 7.9,
    "seats": null,
    "price": null,
    "how": {
@@ -1689,7 +1711,9 @@
    "sources": [
     "https://www.gtabase.com/articles/gta-6/gta-6-fastest-motorcycles-ranked-list-by-top-speed",
     "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/",
-    "https://op.gg/gta6/vehicles"
+    "https://op.gg/gta6/vehicles",
+    "https://allthings.how/gta-6-fastest-bikes/",
+    "https://discoverleonida.app/guides/best-motorcycles/"
    ]
   },
   {
@@ -1698,9 +1722,9 @@
    "manufacturer": "Nagasaki",
    "class": "motorcycle",
    "speed": 6.7,
-   "acceleration": null,
+   "acceleration": 7.7,
    "braking": null,
-   "handling": null,
+   "handling": 7.6,
    "seats": null,
    "price": null,
    "how": {
@@ -1713,7 +1737,9 @@
    "sources": [
     "https://www.gtabase.com/articles/gta-6/gta-6-fastest-motorcycles-ranked-list-by-top-speed",
     "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/",
-    "https://op.gg/gta6/vehicles"
+    "https://op.gg/gta6/vehicles",
+    "https://allthings.how/gta-6-fastest-bikes/",
+    "https://discoverleonida.app/guides/best-motorcycles/"
    ]
   },
   {
@@ -1722,9 +1748,9 @@
    "manufacturer": "Principe",
    "class": "motorcycle",
    "speed": 6.4,
-   "acceleration": null,
+   "acceleration": 7.4,
    "braking": null,
-   "handling": null,
+   "handling": 7.5,
    "seats": null,
    "price": null,
    "how": {
@@ -1736,7 +1762,9 @@
    "status": "confirmed",
    "sources": [
     "https://www.gtabase.com/articles/gta-6/gta-6-fastest-motorcycles-ranked-list-by-top-speed",
-    "https://op.gg/gta6/vehicles"
+    "https://op.gg/gta6/vehicles",
+    "https://allthings.how/gta-6-fastest-bikes/",
+    "https://discoverleonida.app/guides/best-motorcycles/"
    ]
   },
   {
@@ -1745,9 +1773,9 @@
    "manufacturer": "Dinka",
    "class": "motorcycle",
    "speed": 6.3,
-   "acceleration": null,
+   "acceleration": 7.9,
    "braking": null,
-   "handling": null,
+   "handling": 7.4,
    "seats": null,
    "price": null,
    "how": {
@@ -1760,7 +1788,9 @@
    "sources": [
     "https://www.gtabase.com/articles/gta-6/gta-6-fastest-motorcycles-ranked-list-by-top-speed",
     "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/",
-    "https://op.gg/gta6/vehicles"
+    "https://op.gg/gta6/vehicles",
+    "https://allthings.how/gta-6-fastest-bikes/",
+    "https://discoverleonida.app/guides/best-motorcycles/"
    ]
   },
   {
@@ -1769,31 +1799,9 @@
    "manufacturer": "Übermacht",
    "class": "motorcycle",
    "speed": 5.9,
-   "acceleration": null,
+   "acceleration": 7.4,
    "braking": null,
-   "handling": null,
-   "seats": null,
-   "price": null,
-   "how": {
-    "en": "Steal one off the street and register it. Exact spawn spots are not documented yet.",
-    "cs": "Ukradni ho na ulici a zaregistruj. Přesná místa výskytu zatím nejsou zdokumentovaná."
-   },
-   "unique": false,
-   "edition": null,
-   "status": "reported",
-   "sources": [
-    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-motorcycles-ranked-list-by-top-speed"
-   ]
-  },
-  {
-   "id": "principe-esskey",
-   "name": "Principe Esskey",
-   "manufacturer": "Principe",
-   "class": "motorcycle",
-   "speed": 5.7,
-   "acceleration": null,
-   "braking": null,
-   "handling": null,
+   "handling": 6.4,
    "seats": null,
    "price": null,
    "how": {
@@ -1805,7 +1813,33 @@
    "status": "confirmed",
    "sources": [
     "https://www.gtabase.com/articles/gta-6/gta-6-fastest-motorcycles-ranked-list-by-top-speed",
-    "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/"
+    "https://allthings.how/gta-6-fastest-bikes/",
+    "https://discoverleonida.app/guides/best-motorcycles/"
+   ]
+  },
+  {
+   "id": "principe-esskey",
+   "name": "Principe Esskey",
+   "manufacturer": "Principe",
+   "class": "motorcycle",
+   "speed": 5.7,
+   "acceleration": 6.8,
+   "braking": null,
+   "handling": 6.5,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the street and register it. Exact spawn spots are not documented yet.",
+    "cs": "Ukradni ho na ulici a zaregistruj. Přesná místa výskytu zatím nejsou zdokumentovaná."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-motorcycles-ranked-list-by-top-speed",
+    "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/",
+    "https://allthings.how/gta-6-fastest-bikes/",
+    "https://discoverleonida.app/guides/best-motorcycles/"
    ]
   },
   {
@@ -1814,9 +1848,9 @@
    "manufacturer": "Western",
    "class": "motorcycle",
    "speed": 4.9,
-   "acceleration": null,
+   "acceleration": 5.8,
    "braking": null,
-   "handling": null,
+   "handling": 5.8,
    "seats": null,
    "price": null,
    "how": {
@@ -1829,7 +1863,9 @@
    "sources": [
     "https://www.gtabase.com/articles/gta-6/gta-6-fastest-motorcycles-ranked-list-by-top-speed",
     "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/",
-    "https://op.gg/gta6/vehicles"
+    "https://op.gg/gta6/vehicles",
+    "https://allthings.how/gta-6-fastest-bikes/",
+    "https://discoverleonida.app/guides/best-motorcycles/"
    ]
   },
   {
@@ -1838,9 +1874,9 @@
    "manufacturer": "Western",
    "class": "motorcycle",
    "speed": 4.9,
-   "acceleration": null,
+   "acceleration": 5.8,
    "braking": null,
-   "handling": null,
+   "handling": 5.4,
    "seats": null,
    "price": null,
    "how": {
@@ -1852,7 +1888,9 @@
    "status": "confirmed",
    "sources": [
     "https://www.gtabase.com/articles/gta-6/gta-6-fastest-motorcycles-ranked-list-by-top-speed",
-    "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/"
+    "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/",
+    "https://allthings.how/gta-6-fastest-bikes/",
+    "https://discoverleonida.app/guides/best-motorcycles/"
    ]
   },
   {
@@ -1860,10 +1898,10 @@
    "name": "'72 Dinka Enduro",
    "manufacturer": "Dinka",
    "class": "motorcycle",
-   "speed": null,
-   "acceleration": null,
+   "speed": 3.9,
+   "acceleration": 5.7,
    "braking": null,
-   "handling": null,
+   "handling": 5.2,
    "seats": null,
    "price": null,
    "how": {
@@ -1872,10 +1910,251 @@
    },
    "unique": false,
    "edition": "ultimate",
-   "status": "reported",
+   "status": "confirmed",
    "sources": [
     "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/",
-    "https://op.gg/gta6/vehicles"
+    "https://op.gg/gta6/vehicles",
+    "https://allthings.how/gta-6-fastest-bikes/",
+    "https://discoverleonida.app/guides/best-motorcycles/"
+   ]
+  },
+  {
+   "id": "principe-emilios-lectro",
+   "name": "Principe Emilio's Lectro",
+   "manufacturer": "Principe",
+   "class": "motorcycle",
+   "speed": 7.4,
+   "acceleration": 8.1,
+   "braking": null,
+   "handling": 7.5,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Behind the double doors next to the main shop of Emilio's Auto Center in Rockridge.",
+    "cs": "Za dvoukřídlými dveřmi vedle hlavní dílny Emilio's Auto Center v Rockridge."
+   },
+   "note": {
+    "en": "Named variant of the Lectro, faster than the street version.",
+    "cs": "Pojmenovaná varianta Lectra, rychlejší než verze z ulice."
+   },
+   "unique": true,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-best-motorcycles-and-where-to-find-them/",
+    "https://discoverleonida.app/guides/best-motorcycles/",
+    "https://alcasthq.com/gta-6-fastest-motorcycles/"
+   ]
+  },
+  {
+   "id": "nagasaki-kds-sfb-1000",
+   "name": "Nagasaki KD's SFB 1000",
+   "manufacturer": "Nagasaki",
+   "class": "motorcycle",
+   "speed": 7.1,
+   "acceleration": 8.1,
+   "braking": null,
+   "handling": 8.1,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Reward from the Chapter 4 job Dre'Quan's Gift, waiting in the alley behind the Pay 'n' Spray in La Perle.",
+    "cs": "Odměna z úkolu Dre'Quan's Gift ve 4. kapitole, čeká v uličce za Pay 'n' Spray v La Perle."
+   },
+   "unique": true,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-best-motorcycles-and-where-to-find-them/",
+    "https://alcasthq.com/gta-6-fastest-motorcycles/",
+    "https://discoverleonida.app/guides/best-motorcycles/"
+   ]
+  },
+  {
+   "id": "nagasaki-smokescreen-carbon-rs",
+   "name": "Nagasaki Smokescreen Carbon RS",
+   "manufacturer": "Nagasaki",
+   "class": "motorcycle",
+   "speed": 7.0,
+   "acceleration": 8.0,
+   "braking": null,
+   "handling": 7.6,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "In a SCOOP container on the Port Gellhorn construction site; you need the Cut-Off Tool from Chapter 3.",
+    "cs": "V kontejneru SCOOP na staveništi v Port Gellhorn; potřebuješ Cut-Off Tool ze 3. kapitoly."
+   },
+   "unique": true,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-best-motorcycles-and-where-to-find-them/",
+    "https://alcasthq.com/gta-6-fastest-motorcycles/",
+    "https://discoverleonida.app/guides/best-motorcycles/"
+   ]
+  },
+  {
+   "id": "western-nightblade",
+   "name": "Western Nightblade",
+   "manufacturer": "Western",
+   "class": "motorcycle",
+   "speed": 4.4,
+   "acceleration": 5.9,
+   "braking": null,
+   "handling": 5.8,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://allthings.how/gta-6-fastest-bikes/",
+    "https://discoverleonida.app/guides/best-motorcycles/"
+   ]
+  },
+  {
+   "id": "western-zombie-bobber",
+   "name": "Western Zombie Bobber",
+   "manufacturer": "Western",
+   "class": "motorcycle",
+   "speed": 4.4,
+   "acceleration": 5.3,
+   "braking": null,
+   "handling": 5.5,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://allthings.how/gta-6-fastest-bikes/",
+    "https://discoverleonida.app/guides/best-motorcycles/"
+   ]
+  },
+  {
+   "id": "maibatsu-sanchez",
+   "name": "Maibatsu Sanchez",
+   "manufacturer": "Maibatsu",
+   "class": "motorcycle",
+   "speed": 3.9,
+   "acceleration": 5.9,
+   "braking": null,
+   "handling": 5.2,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Rent one for $250 at Rooster's Powersport Rentals by the Thrillbilly Mud Club, or steal one in the countryside. Built for off-road.",
+    "cs": "Půjč si ji za 250 $ v Rooster's Powersport Rentals u Thrillbilly Mud Clubu, nebo ji ukradni na venkově. Stavěná do terénu."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://allthings.how/gta-6-fastest-bikes/",
+    "https://discoverleonida.app/guides/best-motorcycles/",
+    "https://www.keengamer.com/articles/guides/gta-6-best-motorcycles-and-where-to-find-them/"
+   ]
+  },
+  {
+   "id": "maibatsu-manchez",
+   "name": "Maibatsu Manchez",
+   "manufacturer": "Maibatsu",
+   "class": "motorcycle",
+   "speed": 3.9,
+   "acceleration": 5.8,
+   "braking": null,
+   "handling": 5.2,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one in rural and off-road areas, then register it.",
+    "cs": "Ukradni ji na venkově nebo v terénu a zaregistruj."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://allthings.how/gta-6-fastest-bikes/",
+    "https://discoverleonida.app/guides/best-motorcycles/",
+    "https://www.keengamer.com/articles/guides/gta-6-best-motorcycles-and-where-to-find-them/"
+   ]
+  },
+  {
+   "id": "lcc-avarus",
+   "name": "LCC Avarus",
+   "manufacturer": "LCC",
+   "class": "motorcycle",
+   "speed": 3.6,
+   "acceleration": 4.7,
+   "braking": null,
+   "handling": 4.8,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://allthings.how/gta-6-fastest-bikes/",
+    "https://discoverleonida.app/guides/best-motorcycles/"
+   ]
+  },
+  {
+   "id": "taci-ragno",
+   "name": "Taci Ragno",
+   "manufacturer": "Taci",
+   "class": "motorcycle",
+   "speed": 2.6,
+   "acceleration": 3.6,
+   "braking": null,
+   "handling": 3.6,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://allthings.how/gta-6-fastest-bikes/",
+    "https://discoverleonida.app/guides/best-motorcycles/"
+   ]
+  },
+  {
+   "id": "nagasaki-nimbe",
+   "name": "Nagasaki Nimbe",
+   "manufacturer": "Nagasaki",
+   "class": "motorcycle",
+   "speed": 2.6,
+   "acceleration": 3.5,
+   "braking": null,
+   "handling": 3.6,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://allthings.how/gta-6-fastest-bikes/",
+    "https://discoverleonida.app/guides/best-motorcycles/"
    ]
   },
   {
