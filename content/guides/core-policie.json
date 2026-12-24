@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-21",
  "articles": [
   {
    "id": "gta-6-wanted-level-explained-stars-statuses",
@@ -1138,6 +1138,237 @@
    ],
    "updated": "2026-11-28",
    "legacyId": "kradena-auta-trackery"
+  },
+  {
+   "id": "gta-6-god-mode-glitch-drone-race",
+   "slug": {
+    "en": "gta-6-god-mode-glitch-drone-race",
+    "cs": "god-mode-glitch-v-gta-6-nesmrtelnost-pres-dronovy-zavod"
+   },
+   "chapter": "policie",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 god mode glitch: how to become invincible with a Top Fun drone race",
+    "cs": "God mode glitch v GTA 6: jak se stát nesmrtelným přes dronový závod Top Fun"
+   },
+   "summary": {
+    "en": "Pay $250 at a Top Fun Drones van, provoke the drone operator and start a race the moment he shoves you. You can't be hurt and the cops ignore your crimes until you repair a car at a gas station. Works on patch 1.003.001.",
+    "cs": "Zaplať $250 u dodávky Top Fun Drones, vyprovokuj operátora dronů a spusť závod přesně ve chvíli, kdy do tebe strčí. Nic ti neublíží a policie si tvých zločinů nevšímá, dokud na benzínce nenecháš opravit auto. Funguje na patchi 1.003.001."
+   },
+   "tags": [
+    "glitch",
+    "god-mode",
+    "invincibility",
+    "drone-race",
+    "top-fun",
+    "exploit",
+    "bank-robbery"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "medium",
+   "time": {
+    "en": "5 min",
+    "cs": "5 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "GTA 6 has no invincibility cheat – the 61 cheat codes include body armor, but nothing that makes you immortal. This glitch fills the gap. YouTuber Musty Sky showed it on December 9, 2026, a day after patch 1.003.001, and it still works on that version, which is the latest as of December 21. It traps your character in a broken drone race state: nothing can hurt you and crimes don't bring the police, but until you switch it off you also lose the phone, the weapon wheel and missions.",
+      "cs": "GTA 6 nemá cheat na nesmrtelnost – mezi 61 kódy je neprůstřelná vesta, ale nic, co by tě udělalo nezranitelným. Tuhle mezeru vyplňuje tento glitch. Youtuber Musty Sky ho ukázal 9. prosince 2026, den po patchi 1.003.001, a na této verzi, která je k 21. prosinci stále nejnovější, pořád funguje. Postavu zasekne v rozbitém stavu dronového závodu: nic ti neublíží a za zločiny nepřijede policie, jenže do vypnutí přijdeš i o telefon, kolo zbraní a mise."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Before you start",
+      "cs": "Než začneš"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Make a manual save. The glitch locks you out of saving, and that save is your way back if something goes wrong.",
+       "cs": "Ulož hru ručně. Glitch ti zablokuje ukládání a tahle pozice je tvoje cesta zpět, kdyby se něco pokazilo."
+      },
+      {
+       "en": "Equip the weapon you want to use. Once the glitch is on, the weapon wheel won't open and you keep only what's in your hands.",
+       "cs": "Vezmi do ruky zbraň, kterou chceš používat. Jakmile glitch běží, kolo zbraní se neotevře a zůstane ti jen to, co držíš."
+      },
+      {
+       "en": "Carry at least $250 for the race entry fee.",
+       "cs": "Měj u sebe aspoň $250 na startovné."
+      },
+      {
+       "en": "Any Top Fun Drones van works – they sit at the drone race spots on the map. Most guides use the one at Vice Beach on Washington Beach in Vice City. GTABase finds the timing more forgiving at the van east of Watson Bay and tighter at the one northeast of Port Gellhorn.",
+       "cs": "Poslouží jakákoli dodávka Top Fun Drones – stojí u dronových závodů vyznačených na mapě. Většina návodů používá tu u Vice Beach na Washington Beach ve Vice City. Podle GTABase je načasování shovívavější u dodávky východně od Watson Bay a těsnější u té severovýchodně od Port Gellhornu."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "How to switch god mode on",
+      "cs": "Jak god mode zapnout"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Walk up to the white Top Fun van, pay the $250 and close the menu without starting anything.",
+       "cs": "Dojdi k bílé dodávce Top Fun, zaplať $250 a menu zavři, aniž bys cokoli spustil."
+      },
+      {
+       "en": "Find the drone operator standing nearby – the man holding a tablet. Provoke him once: shove or bump into him, or tap the melee button to knock the tablet out of his hands. He turns hostile and comes after you.",
+       "cs": "Najdi poblíž operátora dronů – muže s tabletem v ruce. Jednou ho vyprovokuj: strč do něj, vraž do něj, nebo krátkým stiskem tlačítka pro boj zblízka mu vyraz tablet z rukou. Rozzlobí se a vyrazí za tebou."
+      },
+      {
+       "en": "Hurry back to the side of the van with the QR code (the sliding door) and open the Top Fun Drones menu again.",
+       "cs": "Rychle se vrať ke straně dodávky s QR kódem (posuvné dveře) a znovu otevři menu Top Fun Drones."
+      },
+      {
+       "en": "Highlight a Drone Race – not Free Mode, which can still give you a wanted level.",
+       "cs": "Najeď na Drone Race – ne na Free Mode, ve kterém hledanost dostat můžeš."
+      },
+      {
+       "en": "Confirm with X (PS5) or A (Xbox) a split second before the operator shoves you. His shove has to interrupt your character picking up the drone.",
+       "cs": "Potvrď tlačítkem X (PS5) nebo A (Xbox) zlomek vteřiny předtím, než do tebe operátor strčí. Jeho strčení musí přerušit chvíli, kdy postava zvedá dron."
+      },
+      {
+       "en": "If your character ends up holding the drone, drop it. Then try the weapon wheel: if it won't open, god mode is on. If the race starts normally instead, quit and try again – it usually takes a few attempts.",
+       "cs": "Pokud postava skončí s dronem v rukou, polož ho. Pak zkus kolo zbraní: když se neotevře, god mode běží. Pokud se místo toho normálně rozjede závod, ukonči ho a zkus to znovu – většinou to chce pár pokusů."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What it does",
+      "cs": "Co umí"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Bullets, explosions, melee hits, car crashes and falls don't hurt you, and you can't drown. Dangerous animals can still knock you over, but they can't kill you.",
+       "cs": "Kulky, výbuchy, rány zblízka, nárazy aut ani pády ti neublíží a neutopíš se. Nebezpečná zvířata tě můžou porazit, ale nezabijí tě."
+      },
+      {
+       "en": "Crimes don't trigger a wanted level, so you can rob banks and jewelry stores without the police showing up.",
+       "cs": "Zločiny nespustí hledanost, takže můžeš vykrádat banky a klenotnictví, aniž by přijela policie."
+      },
+      {
+       "en": "Players also use it to stroll around Mile Zero Air Station, the military base on Goose Key, without the guards being able to hurt them.",
+       "cs": "Hráči ho používají i k procházce po Mile Zero Air Station, vojenské základně na Goose Key, kde jim stráže nemůžou ublížit."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What you lose while it's on",
+      "cs": "O co do vypnutí přijdeš"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "No phone, no weapon wheel and no switching between Jason and Lucia.",
+       "cs": "Žádný telefon, žádné kolo zbraní a žádné přepínání mezi Jasonem a Lucií."
+      },
+      {
+       "en": "Story missions and many side activities won't start, and most map markers disappear.",
+       "cs": "Příběhové mise a řada vedlejších aktivit se nespustí a z mapy zmizí většina značek."
+      },
+      {
+       "en": "Fences won't buy anything, so stolen goods and marked bills have to wait until the glitch is off.",
+       "cs": "Překupníci nic nevykoupí, takže kradené zboží a značkované bankovky musí počkat, až glitch vypneš."
+      },
+      {
+       "en": "You can't save manually.",
+       "cs": "Ručně uložit nejde."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "How to switch it off",
+      "cs": "Jak glitch vypnout"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Drive any car to a gas station and choose Repair at the pump.",
+       "cs": "Zajeď s jakýmkoli autem na benzínku a u stojanu vyber Repair."
+      },
+      {
+       "en": "A short cutscene takes you back to the drone race you started.",
+       "cs": "Krátká scéna tě vrátí k dronovému závodu, který jsi spustil."
+      },
+      {
+       "en": "Land the drone and hold Circle (PS5) or B (Xbox) to quit the race. Everything works again and you can sell your haul to a fence.",
+       "cs": "Přistaň s dronem a podržením kolečka (PS5) nebo B (Xbox) závod ukonči. Všechno zase funguje a lup můžeš prodat překupníkovi."
+      },
+      {
+       "en": "If the phone or the weapon wheel stays locked, load the manual save you made at the start.",
+       "cs": "Pokud zůstane telefon nebo kolo zbraní zamčené, nahraj ruční pozici z úplného začátku."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "To be safe, switch it off at a gas station far from the crime scene – one guide reports that a crime can still be reported once the glitch ends.",
+      "cs": "Pro jistotu ho vypínej na benzínce daleko od místa činu – podle jednoho návodu může být zločin nahlášen ve chvíli, kdy glitch skončí."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "This is an exploit, not a feature. Rockstar hasn't commented on it and the next patch may remove it. One guide also warns that it can mess up your drone race progress, so don't lean on it for the Top Fun trophy.",
+      "cs": "Jde o chybu hry, ne o funkci. Rockstar se k ní nevyjádřil a další patch ji může odstranit. Jeden návod navíc varuje, že může rozhodit postup v dronových závodech, takže na něj při trofeji Top Fun nespoléhej."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-bank-vault-robberies-the-best-money",
+    "gta-6-bank-locations-all-22-bank-jobs-payouts",
+    "gta-6-wanted-level-explained-stars-statuses",
+    "how-to-lose-the-cops-in-gta-6",
+    "gta-6-cheats-how-to-unlock-and-enter",
+    "gta-6-ladder-money-glitch-stash-bag"
+   ],
+   "sources": [
+    {
+     "title": "Game Rant – GTA 6 has a new money glitch following the December 8 patch",
+     "url": "https://gamerant.com/gta-6-money-glitch-god-mode/"
+    },
+    {
+     "title": "GTABase – How to do the god mode glitch in GTA 6 (invincibility)",
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-do-the-god-mode-glitch-in-gta-6"
+    },
+    {
+     "title": "KeenGamer – GTA 6: how to do the god mode glitch",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-how-to-do-the-god-mode-glitch/"
+    },
+    {
+     "title": "iGeeksBlog – GTA 6 god mode glitch: how to activate it without cheats",
+     "url": "https://www.igeeksblog.com/how-to-activate-god-mode-gta-6/"
+    },
+    {
+     "title": "LibertyCity – GTA 6 drone race glitch: god mode and easy Top Fun wins",
+     "url": "https://libertycity.net/guides/gta-6/10891-gta-6-drone-race-glitch-god-mode-and-easy-top-fun-wins.html"
+    }
+   ],
+   "updated": "2026-12-21"
   }
  ]
 }
