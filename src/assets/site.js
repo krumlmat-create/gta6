@@ -476,6 +476,66 @@
     btns.forEach((b) => b.addEventListener('click', () => { btns.forEach((x) => x.setAttribute('aria-pressed', String(x === b))); paint(b.dataset.podW); }));
   });
 
+  // ---------- Rádia: 3D ladič (CSS 3D prstenec desek); bez JS zůstává jen seznam karet, s reduced-motion bez animací ----------
+  $$('[data-rt]').forEach((sec) => {
+    const rt = $('.rt', sec), st = $('[data-rt-stage]', sec), discs = $$('.rt__disc', sec), ticks = $$('.rt__scale i', sec), now = $('[data-rt-now]', sec), n = discs.length;
+    if (!n) return; sec.hidden = false;
+    let cur = 0, ang = 0, fam = '', drag = null;
+    const step = 360 / n, ok = (i) => !fam || discs[i].dataset.fam === fam;
+    const paint = (focus) => {
+      $('.rt__ring', sec).style.setProperty('--a', ang + 'deg');
+      discs.forEach((d, i) => { let k = Math.abs(i - cur) % n; k = Math.min(k, n - k); d.style.setProperty('--d', k); d.classList.toggle('is-on', i === cur); d.classList.toggle('is-off', !ok(i)); d.tabIndex = i === cur ? 0 : -1; d.setAttribute('aria-current', String(i === cur)); });
+      ticks.forEach((x, i) => { x.classList.toggle('is-on', i === cur); x.classList.toggle('is-off', !ok(i)); });
+      const d = discs[cur], card = document.getElementById(d.dataset.id);
+      st.style.setProperty('--ah', getComputedStyle(d).getPropertyValue('--rh'));
+      if (card) { const c = card.cloneNode(true); c.removeAttribute('id'); c.insertAdjacentHTML('beforeend', `<p style="margin:10px 0 0"><a href="#${d.dataset.id}" data-rt-jump>${esc(sec.dataset.rtOpen || "#")}</a></p>`); now.replaceChildren(c); }
+      if (focus) d.focus({ preventScroll: true });
+    };
+    const go = (i, focus) => { i = ((i % n) + n) % n; let dlt = i - cur; if (dlt > n / 2) dlt -= n; if (dlt < -n / 2) dlt += n; ang -= dlt * step; cur = i; paint(focus); try { history.replaceState(null, '', '#' + discs[i].dataset.id); } catch {} };
+    const move = (dir, focus) => { for (let k = 1; k <= n; k++) { const i = ((cur + dir * k) % n + n) % n; if (ok(i)) return go(i, focus); } };
+    discs.forEach((d, i) => d.addEventListener('click', () => { if (drag && drag.moved) return; if (i === cur) { const c = document.getElementById(d.dataset.id); if (c) c.scrollIntoView({ behavior: RM ? 'auto' : 'smooth', block: 'center' }); } else go(i); }));
+    ticks.forEach((x, i) => x.addEventListener('click', () => go(i)));
+    $$('[data-rt-step]', sec).forEach((b) => b.addEventListener('click', () => move(+b.dataset.rtStep)));
+    $('[data-rt-rand]', sec).addEventListener('click', () => { const pool = discs.map((_, i) => i).filter((i) => ok(i) && i !== cur); if (pool.length) go(pool[Math.floor(Math.random() * pool.length)]); });
+    $$('[data-rt-fam]', sec).forEach((b) => b.addEventListener('click', () => { fam = b.dataset.rtFam; $$('[data-rt-fam]', sec).forEach((x) => x.setAttribute('aria-pressed', String(x === b))); $$('.rlist .rcard').forEach((c) => { c.hidden = !!fam && c.dataset.fam !== fam; }); if (!ok(cur)) move(1); else paint(); }));
+    st.addEventListener('keydown', (e) => { const k = { ArrowLeft: -1, ArrowRight: 1, ArrowUp: -1, ArrowDown: 1 }[e.key]; if (k) { e.preventDefault(); move(k, true); } else if (e.key === 'Home') { e.preventDefault(); go(discs.findIndex((_, i) => ok(i)), true); } else if (e.key === 'End') { e.preventDefault(); for (let i = n - 1; i >= 0; i--) if (ok(i)) { go(i, true); break; } } });
+    st.addEventListener('pointerdown', (e) => { if (e.button) return; drag = { x: e.clientX, a: ang, moved: false }; });
+    addEventListener('pointermove', (e) => { if (!drag) return; const dx = e.clientX - drag.x; if (!drag.moved && Math.abs(dx) < 6) return; if (!drag.moved) { drag.moved = true; rt.classList.add('is-drag'); } ang = drag.a + dx * (360 / (st.clientWidth * 2.2)); $('.rt__ring', sec).style.setProperty('--a', ang + 'deg'); });
+    addEventListener('pointerup', () => { if (!drag) return; const d = drag; rt.classList.remove('is-drag'); if (d.moved) { const i = Math.round(-ang / step); cur = ((i % n) + n) % n; ang = -i * step; if (!ok(cur)) move(1); else { paint(); try { history.replaceState(null, '', '#' + discs[cur].dataset.id); } catch {} } } setTimeout(() => { drag = null; }, 0); });
+    const fb = $('[data-rt-flat]', sec), setFlat = (f) => { sec.classList.toggle('is-flat', f); fb.setAttribute('aria-pressed', String(f)); };
+    fb.addEventListener('click', () => { const f = !sec.classList.contains('is-flat'); setFlat(f); try { localStorage.setItem('g6:rtflat', f ? '1' : ''); } catch {} });
+    try { if (localStorage.getItem('g6:rtflat')) setFlat(true); } catch {}
+    const h = decodeURIComponent(location.hash.slice(1)), hi = discs.findIndex((d) => d.dataset.id === h);
+    if (hi >= 0) { cur = hi; ang = -hi * step; }
+    paint();
+  });
+
+  // ---------- Trofeje: 3D vitrína; poháry podle odškrtnutých trofejí, náklon myší (ne s reduced-motion) ----------
+  $$('[data-tc]').forEach((sec) => {
+    const cups = $$('.tc__cup', sec), box = $('.tc__case', sec); if (!cups.length) return;
+    const sync = (fresh) => { const got = {}; cups.forEach((c) => { const ch = document.querySelector(`[data-trk="trophies:${c.dataset.tcId}"]`), on = !!(ch && ch.checked); if (fresh === c.dataset.tcId && on && !c.classList.contains('is-got')) { c.classList.remove('is-new'); void c.offsetWidth; c.classList.add('is-new'); } c.classList.toggle('is-got', on); const g = (c.className.match(/tc__cup--(\w+)/) || [])[1]; got[g] = got[g] || [0, 0]; got[g][1]++; if (on) got[g][0]++; }); $$('[data-tc-n]', sec).forEach((el) => { const v = got[el.dataset.tcN] || [0, 0]; el.textContent = v[0] + '/' + v[1]; }); };
+    document.addEventListener('change', (e) => { const k = e.target.dataset && e.target.dataset.trk; if (k && k.startsWith('trophies:')) sync(k.slice(9)); });
+    document.addEventListener('click', (e) => { if (e.target.closest('[data-trk-reset="trophies"]')) setTimeout(() => sync(), 50); });
+    cups[0].tabIndex = 0;
+    cups.forEach((c, i) => {
+      c.addEventListener('click', () => { const row = document.getElementById(c.dataset.tcId); if (!row) return; row.scrollIntoView({ behavior: RM ? 'auto' : 'smooth', block: 'center' }); row.classList.remove('tc-flash'); void row.offsetWidth; row.classList.add('tc-flash'); const ch = $('input', row); if (ch) setTimeout(() => ch.focus({ preventScroll: true }), RM ? 0 : 450); });
+      c.addEventListener('keydown', (e) => { const d = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key]; let j = d ? i + d : e.key === 'Home' ? 0 : e.key === 'End' ? cups.length - 1 : -1; if (j < 0 && !d) return; e.preventDefault(); j = Math.max(0, Math.min(cups.length - 1, j)); cups[i].tabIndex = -1; cups[j].tabIndex = 0; cups[j].focus(); });
+    });
+    if (!RM && matchMedia('(hover:hover)').matches) { sec.addEventListener('pointermove', (e) => { const r = box.getBoundingClientRect(); const x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5; box.style.setProperty('--ry', (x * 14).toFixed(2) + 'deg'); box.style.setProperty('--rx', (7 - y * 8).toFixed(2) + 'deg'); }); sec.addEventListener('pointerleave', () => { box.style.removeProperty('--ry'); box.style.removeProperty('--rx'); }); }
+    sync();
+  });
+
+  // ---------- Výjimečná vozidla: CSS 3D parkoviště; stání podle počítadel standout:<id>, náklon myší (ne s reduced-motion) ----------
+  $$('[data-sv]').forEach((sec) => {
+    const lots = $$('.svl__lot', sec), plane = $('.svl__plane', sec); if (!lots.length) return;
+    const sync = () => lots.forEach((l) => { const id = l.dataset.svLot, inp = document.querySelector(`[data-trk-n="standout:${id}"] input`), bays = $$('i', l), v = Math.min(bays.length, Math.max(0, Math.round(+(inp && inp.value) || 0))); bays.forEach((b, i) => b.classList.toggle('is-on', i < v)); l.classList.toggle('is-full', v === bays.length); const n = $(`[data-sv-n="${id}"]`, l); if (n) n.textContent = v + '/' + bays.length; });
+    const later = (e) => { if (e.target.closest && e.target.closest('[data-trk-n^="standout:"],[data-trk-reset="standout"],[data-trk-reset]')) setTimeout(sync, 30); };
+    ['click', 'input', 'change'].forEach((ev) => document.addEventListener(ev, later));
+    lots.forEach((l, i) => l.addEventListener('keydown', (e) => { const d = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key]; if (!d) return; e.preventDefault(); const j = Math.max(0, Math.min(lots.length - 1, i + d)); l.tabIndex = -1; lots[j].tabIndex = 0; lots[j].focus(); }));
+    if (!RM && matchMedia('(hover:hover)').matches) { const box = $('[data-sv-box]', sec); box.addEventListener('pointermove', (e) => { const r = box.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5; plane.style.setProperty('--rz', (-4 + x * 10).toFixed(2) + 'deg'); plane.style.setProperty('--rx', (42 - y * 12).toFixed(2) + 'deg'); }); box.addEventListener('pointerleave', () => { plane.style.removeProperty('--rz'); plane.style.removeProperty('--rx'); }); }
+    sync();
+  });
+
   // ---------- mapový stůl (CSS 3D) na stránkách návodů ----------
   $$('[data-mt3]').forEach((sec) => {
     const st = $('[data-mt3-stage]', sec), pl = $('.mt3__plane', sec); let rx = 54, rz = -16, drag = null, moved = false;
