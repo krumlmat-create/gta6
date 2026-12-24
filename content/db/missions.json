@@ -565,6 +565,7 @@
    "giver": null,
    "type": "main",
    "missable": false,
+   "pnr": true,
    "tip": {
     "en": "Point of no return for this chapter: finish leftover side content and save before you play on.",
     "cs": "Poslední místo, odkud se dá v kapitole ještě volně hrát: dodělej zbylé vedlejšáky a ulož, než budeš pokračovat."
@@ -1034,6 +1035,7 @@
    "giver": null,
    "type": "main",
    "missable": false,
+   "pnr": true,
    "tip": {
     "en": "Point of no return for this chapter: finish leftover side content and save before you play on.",
     "cs": "Poslední místo, odkud se dá v kapitole ještě volně hrát: dodělej zbylé vedlejšáky a ulož, než budeš pokračovat."
@@ -2137,6 +2139,7 @@
    "giver": null,
    "type": "main",
    "missable": false,
+   "pnr": true,
    "tip": {
     "en": "Point of no return for this chapter: finish leftover side content and save before you play on.",
     "cs": "Poslední místo, odkud se dá v kapitole ještě volně hrát: dodělej zbylé vedlejšáky a ulož, než budeš pokračovat."
@@ -2280,6 +2283,7 @@
    "giver": null,
    "type": "main",
    "missable": false,
+   "pnr": true,
    "tip": {
     "en": "Point of no return for this chapter: finish leftover side content and save before you play on.",
     "cs": "Poslední místo, odkud se dá v kapitole ještě volně hrát: dodělej zbylé vedlejšáky a ulož, než budeš pokračovat."
