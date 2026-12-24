@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-24",
  "articles": [
   {
    "id": "how-to-save-in-gta-6-15-slots",
@@ -1156,6 +1156,10 @@
       {
        "en": "Hit markers: white = hit, yellow = down but alive, red = dead.",
        "cs": "Hit markery: bílá = zásah, žlutá = vyřazený, ale živý, červená = mrtvý."
+      },
+      {
+       "en": "One-handed shooting: fire a pistol from the hip (R2/RT without aiming), or carry two stash bags or a drink – then even a shotgun is fired one-handed, according to GTA BOOM's tests. The viral half-press trick (R2 to the first notch, RT halfway) is disputed: Game Rant got a one-handed pose with pistols and SMGs, but GTA BOOM couldn't reproduce it.",
+       "cs": "Střelba jednou rukou: vystřel z pistole od boku (R2/RT bez míření), nebo nes dva stash bagy či pití – podle testů GTA BOOM pak jednou rukou střílíš i z brokovnice. Virální trik s polovičním stiskem (R2 k prvnímu odporu, RT napůl) je sporný: Game Rantu fungoval s pistolemi a samopaly, GTA BOOM ho ale nezopakoval."
       }
      ]
     },
@@ -1179,9 +1183,21 @@
     {
      "title": "Beebom – All Apps on GTA 6 Phone",
      "url": "https://beebom.com/all-gta-6-phone-apps/"
+    },
+    {
+     "title": "GTA BOOM – How to shoot one-handed in GTA 6 (December 23, 2026)",
+     "url": "https://www.gtaboom.com/how-to-shoot-one-handed-in-gta-6-d3f1"
+    },
+    {
+     "title": "Game Rant – GTA 6 has a hidden one-handed aiming feature (December 22, 2026)",
+     "url": "https://gamerant.com/gta-6-one-handed-aiming-shooting-how/"
+    },
+    {
+     "title": "GTA Intel – Three ways to shoot one-handed in GTA 6 (December 23, 2026)",
+     "url": "https://gtaintel.com/news/three-ways-to-shoot-one-handed-in-gta-6"
     }
    ],
-   "updated": "2026-11-28",
+   "updated": "2026-12-24",
    "legacyId": "ovladani-triky"
   },
   {

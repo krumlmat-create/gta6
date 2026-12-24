@@ -1,6 +1,176 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-24",
  "articles": [
+  {
+   "id": "gta-6-no-post-game-rockstar-explains-ending",
+   "slug": {
+    "en": "gta-6-no-post-game-rockstar-explains",
+    "cs": "proc-gta-6-po-titulcich-nepokracuje"
+   },
+   "chapter": "novinky",
+   "kind": "news",
+   "title": {
+    "en": "Why GTA 6 has no post-game: Rockstar explains what happens after the credits",
+    "cs": "Proč GTA 6 po titulcích nepokračuje: Rockstar vysvětluje konec hry"
+   },
+   "summary": {
+    "en": "Rockstar North's Rob Nelson told VGC that the team considered a world after the credits but dropped it: with several endings, it would need too many versions of Leonida. Instead, the game returns you to just before the final mission.",
+    "cs": "Rob Nelson z Rockstar North řekl VGC, že tým zvažoval svět po titulcích, ale nakonec od něj upustil: kvůli několika koncům by potřeboval příliš mnoho verzí Leonidy. Hra tě proto vrátí těsně před poslední misi."
+   },
+   "tags": [
+    "rockstar",
+    "konce",
+    "rozhovor",
+    "po-titulcich"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "On December 22, 2026, VGC published the second part of its spoiler interview with Rob Nelson, GTA 6's producer and co-studio head at Rockstar North, recorded a few days before launch. Much of it is about the ending, and one answer settles a question players keep asking: why the game doesn't carry on after the credits.",
+      "cs": "Server VGC 22. prosince 2026 zveřejnil druhou část spoilerového rozhovoru s Robem Nelsonem, producentem GTA 6 a spoluvedoucím studia Rockstar North, nahraného pár dní před vydáním. Velká část se týká konce hry a jedna odpověď řeší otázku, kterou si hráči kladou pořád: proč hra po titulcích nepokračuje."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What happens after the credits",
+      "cs": "Co se stane po titulcích"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "There's no epilogue and no post-game chapter. When the credits end, the game puts you back at the point just before the final mission – a deliberate 'endgame state' instead of a world where the story is over.",
+      "cs": "Žádný epilog ani kapitola po příběhu není. Po titulcích tě hra vrátí do chvíle těsně před poslední misí – je to záměrný „stav před koncem“, ne svět, ve kterém už je příběh uzavřený."
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "You keep free roaming in the world as it was right before the last mission.",
+       "cs": "Dál volně hraješ ve světě, jaký byl těsně před poslední misí."
+      },
+      {
+       "en": "Side activities, collectibles and the 100% checklist carry on after the credits.",
+       "cs": "Vedlejší aktivity, sběratelské předměty i checklist na 100 % pokračují i po titulcích."
+      },
+      {
+       "en": "Beating the story adds a Cheats tab to the Progress menu.",
+       "cs": "Po dohrání příběhu přibude v menu Progress záložka s cheaty."
+      },
+      {
+       "en": "You can replay the finale and make different choices for another ending – Nelson himself urged players to go back and try the other options.",
+       "cs": "Finále můžeš zopakovat a zvolit jinak kvůli jinému konci – sám Nelson hráče vyzval, ať se vrátí a zkusí i ostatní možnosti."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Why Rockstar dropped the post-game",
+      "cs": "Proč Rockstar pokračování po příběhu zavrhl"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Nelson says the team did consider a world after the credits, but decided against it for several reasons:",
+      "cs": "Podle Nelsona tým svět po titulcích opravdu zvažoval, ale z několika důvodů od něj upustil:"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Too many versions of the world: every ending leaves Jason and Lucia in a different situation, and each one would need its own post-game state.",
+       "cs": "Příliš mnoho verzí světa: každý konec nechává Jasona a Lucii v jiné situaci a každý by potřeboval vlastní stav hry po příběhu."
+      },
+      {
+       "en": "The story had to end: Nelson asks why the couple would still be committing crimes once their story is wrapped up.",
+       "cs": "Příběh musel skončit: Nelson se ptá, proč by dvojice dál páchala zločiny, když je její příběh uzavřený."
+      },
+      {
+       "en": "A real ending: the team wanted closure, the way Red Dead Redemption 2 rounded off Arthur's story.",
+       "cs": "Skutečný konec: tým chtěl příběh uzavřít, podobně jako Red Dead Redemption 2 uzavřel Arthurův příběh."
+      },
+      {
+       "en": "GTA IV: Nelson didn't work on the base game, but he replayed it during development, and being dropped back into Liberty City after the ending felt empty to him – like being left in purgatory.",
+       "cs": "GTA IV: Nelson na původní hře nepracoval, ale během vývoje si ji znovu zahrál. Když ho po konci vrátila zpátky do Liberty City, připadalo mu to prázdné – jako by zůstal v očistci."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Other tips from the interview",
+      "cs": "Další tipy z rozhovoru"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Endings: the team deliberately doesn't spell out which decisions lead where. The one goal the game openly signposts is $2,000,000 in the family BuckMe savings.",
+       "cs": "Konce: tým záměrně neříká, která rozhodnutí kam vedou. Jediný cíl, na který hra otevřeně upozorňuje, je $2 000 000 na rodinném spoření BuckMe."
+      },
+      {
+       "en": "Relationship: it takes effort – check in, answer texts and say goodnight. A few days apart are fine as long as you keep texting.",
+       "cs": "Vztah: chce to snahu – ozývat se, odpovídat na zprávy a dávat dobrou noc. Pár dní od sebe nevadí, pokud si dál píšete."
+      },
+      {
+       "en": "Podcasts are a big part of the audio, and with headphones you can listen on foot, for example while working out.",
+       "cs": "Velkou roli ve zvuku hrají podcasty a se sluchátky je můžeš poslouchat i pěšky, třeba při cvičení."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Want to see every ending? Make a manual save in a spare slot before the finale – our endings guide (spoilers) lists what each one needs.",
+      "cs": "Chceš vidět všechny konce? Před finále si ručně ulož hru do volného slotu – co který konec potřebuje, najdeš v našem návodu ke koncům (spoilery)."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "VGC's interview itself contains major story spoilers. This summary leaves them out.",
+      "cs": "Samotný rozhovor na VGC obsahuje velké spoilery z příběhu. Toto shrnutí je vynechává."
+     }
+    }
+   ],
+   "related": [
+    "how-long-is-gta-6",
+    "gta-6-endings-explained-what-affects-them",
+    "jason-and-lucia-s-relationship-in-gta-6",
+    "gta-6-100-percent-roadmap-chapter-by-chapter",
+    "gta-6-cheats-how-to-unlock-and-enter"
+   ],
+   "sources": [
+    {
+     "title": "VGC – The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6's ending, GTA 4 influences, and more (December 22, 2026)",
+     "url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/"
+    },
+    {
+     "title": "Forbes – Replaying GTA 4 made Rockstar's boss scrap GTA 6's original post-game plan (December 22, 2026)",
+     "url": "https://www.forbes.com/sites/brianmazique/2026/12/22/replaying-gta-4-made-rockstars-boss-scrap-gta-6s-original-post-game-plan/"
+    },
+    {
+     "title": "GamerFuzion – GTA 6 has no post-game after the story, and Rockstar North's Rob Nelson explains why (December 22, 2026)",
+     "url": "https://www.gamerfuzion.com/gta-6-no-post-game-after-story-rockstar-rob-nelson-explains-endgame-structure/"
+    },
+    {
+     "title": "Retcon Magazine – Rockstar explains why there's no post-game in Grand Theft Auto VI",
+     "url": "https://retconmagazine.com/grand-theft-auto-vi-post-game-free-roam-absence-explanation/"
+    }
+   ],
+   "updated": "2026-12-24"
+  },
   {
    "id": "gta-6-vice-city-dreamin-circoloco-album",
    "slug": {

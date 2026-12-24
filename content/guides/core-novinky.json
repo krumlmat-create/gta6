@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "articles": [
   {
    "id": "gta-6-is-out-the-key-release-facts",
@@ -1215,6 +1215,13 @@
     {
      "type": "p",
      "text": {
+      "en": "On December 23, 2026, Travis Scott released a live-action music video for Burn This Sh*t Down, his song on the Deluxe Edition, on his YouTube channel. Manni L. Perez, who plays Lucia, stars alongside him. It's Scott's own video – Rockstar's involvement hasn't been confirmed – and because it's quite bloody, we don't embed it here.",
+      "cs": "Travis Scott 23. prosince 2026 vydal na svém kanálu YouTube hraný videoklip ke skladbě Burn This Sh*t Down z rozšířené edice. Po jeho boku hraje Manni L. Perez, představitelka Lucie. Je to Scottovo vlastní video – zapojení Rockstaru potvrzené není – a protože je dost krvavé, nevkládáme ho sem."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
       "en": "Grand Theft Auto VI: Original Score – the game's original music by the French duo Justice – came out on December 11, 2026. On streaming services it has 51 tracks: the 30 that are also on the 2CD and triple-vinyl editions plus 21 digital bonus tracks, more than three hours of music in total. Guests include Michael McDonald (Starting From Zero), The Weeknd (My Only Vice), Djo (The Night's Coming) and Tame Impala, SZA and King Gizzard & The Lizard Wizard (Flower in a Hurricane).",
       "cs": "Grand Theft Auto VI: Original Score – původní hudba ze hry od francouzského dua Justice – vyšel 11. prosince 2026. Na streamovacích službách má 51 skladeb: 30, které jsou i na 2CD a trojitém vinylu, a k nim 21 digitálních bonusů, dohromady přes tři hodiny hudby. Hostují Michael McDonald (Starting From Zero), The Weeknd (My Only Vice), Djo (The Night’s Coming) a Tame Impala, SZA a King Gizzard & The Lizard Wizard (Flower in a Hurricane)."
      }
@@ -1247,6 +1254,16 @@
        {
         "en": "Released November 23, 2026",
         "cs": "vyšlo 23. 11. 2026"
+       }
+      ],
+      [
+       {
+        "en": "Travis Scott – Burn This Sh*t Down (music video)",
+        "cs": "Travis Scott – Burn This Sh*t Down (videoklip)"
+       },
+       {
+        "en": "Released December 23, 2026 on Scott's YouTube channel",
+        "cs": "Vyšel 23. prosince 2026 na Scottově kanálu YouTube"
        }
       ],
       [
@@ -1341,9 +1358,21 @@
     {
      "title": "Static Multimedia – Vice City Dreamin' album for March 2027",
      "url": "https://staticmultimedia.com/circoloco-records-and-rockstar-games-announce-vice-city-dreamin-album-for-march-2027/"
+    },
+    {
+     "title": "Inven Global – GTA 6's Lucia joins Travis Scott in bloody \"Burn This Shit Down\" video (December 23, 2026)",
+     "url": "https://www.invenglobal.com/articles/30424/gta-6s-lucia-joins-travis-scott-in-bloody-burn-this-shit-down-video"
+    },
+    {
+     "title": "KeenGamer – Travis Scott brings GTA 6 to life with music video featuring Lucia actress (December 23, 2026)",
+     "url": "https://www.keengamer.com/articles/news/travis-scott-brings-gta-6-to-life-with-burn-this-shit-down-music-video-featuring-lucia-actress/"
+    },
+    {
+     "title": "Notebookcheck – GTA 6: Travis Scott poses as Jason in music video (December 23, 2026)",
+     "url": "https://www.notebookcheck.net/GTA-6-Travis-Scott-poses-as-Jason-in-music-video-gets-mocked-by-fans.1486916.0.html"
     }
    ],
-   "updated": "2026-12-14",
+   "updated": "2026-12-24",
    "legacyId": "co-prijde-hudba-a-dalsi-obsah",
    "related": [
     "gta-6-game-awards-2026-game-of-the-year",

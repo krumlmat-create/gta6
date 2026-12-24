@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "articles": [
   {
    "id": "gta-6-collectibles-and-100-completion-exactly",
@@ -1341,6 +1341,13 @@
      }
     },
     {
+     "type": "p",
+     "text": {
+      "en": "The CONSUME signs: at night, letters flicker on seven neon signs near Panos Plaza in Vice City, and read in order they spell CONSUME – most likely a nod to John Carpenter's 1988 film They Live. The signs are brand parodies such as Corporate Machine (Bean Machine) and We Sell Lies (Weazel News). So far it rests on a video by xGarbett that Game Rant reported on; there's no reward.",
+      "cs": "Nápisy CONSUME: v noci na sedmi neonech u Panos Plaza ve Vice City blikají písmena, která za sebou dávají slovo CONSUME – nejspíš pocta filmu Johna Carpentera Oni žijí (They Live) z roku 1988. Neony parodují značky, třeba Corporate Machine (Bean Machine) nebo We Sell Lies (Weazel News). Zatím to stojí na videu od xGarbetta, o kterém psal Game Rant; odměna za to není."
+     }
+    },
+    {
      "type": "tip",
      "text": {
       "en": "The hidden trophy In The Beginning… (\"cocktail with a view\" on Ocean Beach) also appears to be tied to a small easter egg – the exact trigger hasn't been verified yet.",
@@ -1396,10 +1403,21 @@
     {
      "title": "The Click – GTA 6 Platypus IV location",
      "url": "https://www.theclick.gg/gta-6-platypus-iv-location/"
+    },
+    {
+     "title": "Game Rant – GTA 6's flashing Vice City signs hide a secret message (December 23, 2026)",
+     "url": "https://gamerant.com/gta-6-secrets-easter-eggs-consume-signs/"
+    },
+    {
+     "title": "Cut.pro – GTA 6 CONSUME: the message in the neon signs (December 23, 2026)",
+     "url": "https://cut.pro/en/blog/gta-6-consume-neon-signs-they-live-2026"
     }
    ],
-   "updated": "2026-12-18",
-   "legacyId": "dalsi-easter-eggy"
+   "updated": "2026-12-24",
+   "legacyId": "dalsi-easter-eggy",
+   "related": [
+    "gta-6-pet-cemetery-ghost-cat-gomez-zombie-deer-tattoo"
+   ]
   },
   {
    "id": "useful-gear-in-gta-6-parachute-mask-slim",
@@ -3250,8 +3268,8 @@
     {
      "type": "p",
      "text": {
-      "en": "No. As of the morning of December 23, 2026, Rockstar hasn't announced a holiday update, a Christmas mission or snow for GTA 6, and the patch notes up to the December 8 update don't mention any. Videos of a snowy Leonida come from modded copies of the game: a modder used a mod menu to switch on unused snow effects.",
-      "cs": "Ne. K ránu 23. prosince 2026 Rockstar pro GTA 6 neohlásil sváteční aktualizaci, vánoční misi ani sníh a nic takového nezmiňují ani poznámky k patchům až po aktualizaci z 8. prosince. Videa se zasněženou Leonidou pocházejí z upravených (modovaných) kopií hry: jeden modder v nich přes mod menu zapnul nepoužité sněhové efekty."
+      "en": "No. As of December 24, 2026, Rockstar hasn't announced a holiday update, a Christmas mission or snow for GTA 6, and the patch notes up to the December 8 update don't mention any. Videos of a snowy Leonida come from modded copies of the game: a modder used a mod menu to switch on unused snow effects.",
+      "cs": "Ne. K 24. prosinci 2026 Rockstar pro GTA 6 neohlásil sváteční aktualizaci, vánoční misi ani sníh a nic takového nezmiňují ani poznámky k patchům až po aktualizaci z 8. prosince. Videa se zasněženou Leonidou pocházejí z upravených (modovaných) kopií hry: jeden modder v nich přes mod menu zapnul nepoužité sněhové efekty."
      }
     },
     {
@@ -3264,8 +3282,8 @@
     {
      "type": "p",
      "text": {
-      "en": "You may have seen headlines telling players to visit this house on December 25. That's a fan theory, not an announcement: it rests on the Thanksgiving radio ad and on snow effects reportedly found in the game files, and the sites running it admit that Rockstar hasn't confirmed anything. The same goes for the 'winter event from December 22' with early access for GTA+ members – it started with a single social media post on December 16, and Rockstar hadn't announced any such event by the morning of December 23. Dropping by on Christmas Day costs nothing – just don't count on a surprise.",
-      "cs": "Možná jsi narazil na titulky, které hráčům radí zajet k tomuhle domu 25. prosince. Jde o teorii fanoušků, ne o oznámení: stojí na reklamě k Díkůvzdání v rádiu a na sněhových efektech, které se prý našly v souborech hry, a i weby, které ji šíří, přiznávají, že Rockstar nic nepotvrdil. Totéž platí pro „zimní akci od 22. prosince“ s dřívějším přístupem pro členy GTA+ – začala jediným příspěvkem na sociálních sítích 16. prosince a k ránu 23. prosince Rockstar žádnou takovou akci neohlásil. Zastavit se tu na Boží hod nic nestojí – jen nepočítej s překvapením."
+      "en": "You may have seen headlines telling players to visit this house on December 25. That's a fan theory, not an announcement: it rests on the Thanksgiving radio ad and on snow effects reportedly found in the game files, and the sites running it admit that Rockstar hasn't confirmed anything. The same goes for the 'winter event from December 22' with early access for GTA+ members – it started with a single social media post on December 16, and Rockstar hadn't announced any such event by December 24. Dropping by on Christmas Day costs nothing – just don't count on a surprise.",
+      "cs": "Možná jsi narazil na titulky, které hráčům radí zajet k tomuhle domu 25. prosince. Jde o teorii fanoušků, ne o oznámení: stojí na reklamě k Díkůvzdání v rádiu a na sněhových efektech, které se prý našly v souborech hry, a i weby, které ji šíří, přiznávají, že Rockstar nic nepotvrdil. Totéž platí pro „zimní akci od 22. prosince“ s dřívějším přístupem pro členy GTA+ – začala jediným příspěvkem na sociálních sítích 16. prosince a do 24. prosince Rockstar žádnou takovou akci neohlásil. Zastavit se tu na Boží hod nic nestojí – jen nepočítej s překvapením."
      }
     },
     {
@@ -3330,9 +3348,17 @@
     {
      "title": "FinChannel – Rockstar has not announced a GTA VI snow update as holiday clips spread (December 22, 2026)",
      "url": "https://finchannel.com/rockstar-has-not-announced-a-gta-vi-snow-update-as-holiday-clips-spread/145992/gaming/2026/12/"
+    },
+    {
+     "title": "Insert Future – GTA 6 at Christmas: no snow or event, but GTA Online is giving away a car (December 23, 2026)",
+     "url": "https://insertfuture.com/en/article/gta-6-christmas-snow-event-gifts"
+    },
+    {
+     "title": "Endgame Tools – GTA 6 Christmas: no snow or event yet, but a Christmas House (December 23, 2026)",
+     "url": "https://endgametools.com/en/gta-6/news/gta-6-christmas"
     }
    ],
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   {
    "id": "gta-6-stranger-things-cave-manifest-canyon",
@@ -4971,6 +4997,231 @@
     }
    ],
    "updated": "2026-12-22"
+  },
+  {
+   "id": "gta-6-pet-cemetery-ghost-cat-gomez-zombie-deer-tattoo",
+   "slug": {
+    "en": "gta-6-pet-cemetery-easter-egg-ghost-cat-gomez",
+    "cs": "hrbitov-zvirat-v-gta-6-kocka-duch-gomez"
+   },
+   "chapter": "tajemstvi",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 Pet Cemetery easter egg: the Grayson ghost cat, Gomez and the Zombie Deer tattoo",
+    "cs": "Hřbitov zvířat v GTA 6: kočka duch z Graysonu, Gomez a tetování Zombie Deer"
+   },
+   "summary": {
+    "en": "Spot a black cat in Grayson twice, follow it into the Benson Real Estate office for Jason's Zombie Deer Motif tattoo, then light the last candle at the Pet Cemetery at night to bring the cat back as Gomez.",
+    "cs": "Dvakrát zahlédni v Graysonu černou kočku, jdi za ní do kanceláře Benson Real Estate pro Jasonovo tetování Zombie Deer Motif a v noci na hřbitově zvířat zapal poslední svíčku – kočka se vrátí jako Gomez."
+   },
+   "tags": [
+    "easter-egg",
+    "grayson",
+    "lummox",
+    "kocka",
+    "tetovani",
+    "waink"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "about 30 min + 2–3 in-game days",
+    "cs": "asi 30 min + 2–3 herní dny"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Grayson, the small town in Lummox County, hides a creepy little side story that Stephen King fans will recognise. A black cat keeps turning up around town and vanishing in a puff of green smoke. Follow it long enough and it leads you to an occult hideout and a pet cemetery in the woods, where you can bring it back from the dead.",
+      "cs": "Městečko Grayson v Lummox County skrývá malý strašidelný příběh, který fanoušci Stephena Kinga hned poznají. Po městě se objevuje černá kočka, která pokaždé zmizí v obláčku zeleného dýmu. Když za ní půjdeš dost dlouho, dovede tě do okultního doupěte a na hřbitov zvířat v lese, kde ji můžeš vzkřísit."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where the cat shows up",
+      "cs": "Kde se kočka objevuje"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Outside the bait shop",
+       "cs": "Před obchodem s rybářskými potřebami"
+      },
+      {
+       "en": "Near the bike shop and behind the church in north Grayson",
+       "cs": "U obchodu s koly a za kostelem na severu Graysonu"
+      },
+      {
+       "en": "Behind the Pay 'n' Spray and on the road that climbs the slope behind it",
+       "cs": "Za Pay 'n' Spray a na silnici, která za ním stoupá do svahu"
+      },
+      {
+       "en": "Outside the shops along the main road",
+       "cs": "Před obchody podél hlavní silnice"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Where it appears is random and it can turn up at any time of day, but a black cat is much easier to spot in daylight.",
+      "cs": "Kde se objeví, je náhodné, a ukázat se může kdykoli během dne, černou kočku ale mnohem snáz uvidíš za světla."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Step by step",
+      "cs": "Postup krok za krokem"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Find the black cat in Grayson and follow it. Don't lose it – it runs off and eventually vanishes in green smoke with a meow.",
+       "cs": "Najdi v Graysonu černou kočku a jdi za ní. Neztrať ji – uteče a nakonec zmizí se zamňoukáním v zeleném dýmu."
+      },
+      {
+       "en": "Leave town and let at least one in-game day pass, for example by sleeping in a safehouse. If the cat doesn't come back, sleep again – VICE's writer needed three days.",
+       "cs": "Odjeď z města a nech uběhnout aspoň jeden herní den, třeba přespáním v úkrytu. Když se kočka neobjeví, přespi znovu – autorovi VICE to trvalo tři dny."
+      },
+      {
+       "en": "Find the cat a second time and follow it until it disappears again.",
+       "cs": "Najdi kočku podruhé a sleduj ji, dokud znovu nezmizí."
+      },
+      {
+       "en": "Come back later (VICE and Gadget Bridge suggest at night) to the Benson Real Estate office north of the Pay 'n' Spray. The cat waits outside and the door, locked until now, is open.",
+       "cs": "Vrať se později (VICE a Gadget Bridge radí v noci) ke kanceláři Benson Real Estate severně od Pay 'n' Spray. Kočka čeká venku a dosud zamčené dveře jsou otevřené."
+      },
+      {
+       "en": "Inside is a ritual scene with candles, writing on the walls and dead animals. Read the notepad at reception for the backstory, scan the magazine under the desk with WAiNK to unlock the Zombie Deer Motif tattoo for Jason, and take the cash at the back.",
+       "cs": "Uvnitř je rituální scéna se svíčkami, nápisy na zdech a mrtvými zvířaty. Přečti si zápisník na recepci, ve WAiNK naskenuj časopis pod stolem – odemkne Jasonovi tetování Zombie Deer Motif – a vezmi peníze vzadu."
+      },
+      {
+       "en": "Step outside and follow the cat when it meows. It leads you into the woods on the hill right behind the Pay 'n' Spray, at the southern edge of town, to the Pet Cemetery. Scan it with WAiNK to log it under Curiosities.",
+       "cs": "Vyjdi ven a jdi za kočkou, když zamňouká. Dovede tě do lesa na kopci hned za Pay 'n' Spray na jižním okraji města, na hřbitov zvířat. Naskenuj ho ve WAiNK a zapíše se mezi Curiosities."
+      },
+      {
+       "en": "Return at night. Candles now burn in a ring around a stone slab with a dead black cat on it. Light the one candle that is still out and a short scene plays – the cat comes back to life as Gomez.",
+       "cs": "Vrať se v noci. Kolem kamenné desky s mrtvou černou kočkou teď v kruhu hoří svíčky. Zapal jedinou, která ještě nesvítí, a spustí se krátká scéna – kočka obživne jako Gomez."
+      },
+      {
+       "en": "Interact with Gomez: you can pet him or scold him. GTA BOOM reports that petting him gives you a Focus boost.",
+       "cs": "Interaguj s Gomezem: můžeš ho pohladit, nebo mu vynadat. Podle GTA BOOM ti pohlazení přidá Focus."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards",
+      "cs": "Odměny"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Reward",
+       "cs": "Odměna"
+      },
+      {
+       "en": "Note",
+       "cs": "Poznámka"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Zombie Deer Motif tattoo",
+        "cs": "Tetování Zombie Deer Motif"
+       },
+       {
+        "en": "Jason only; it's added to the magazine tattoos, and GTA BOOM says you can then get it at any tattoo studio",
+        "cs": "Jen pro Jasona; přibude mezi tetování z časopisů a podle GTA BOOM si ho pak necháš udělat v kterémkoli studiu"
+       }
+      ],
+      [
+       {
+        "en": "Cash",
+        "cs": "Hotovost"
+       },
+       {
+        "en": "At the back of the Benson office; sources don't give an amount",
+        "cs": "Vzadu v kanceláři Benson; zdroje částku neuvádějí"
+       }
+      ],
+      [
+       {
+        "en": "Pet Cemetery (Curiosities)",
+        "cs": "Pet Cemetery (Curiosities)"
+       },
+       {
+        "en": "One of the 35 Curiosities in WAiNK",
+        "cs": "Jedna z 35 Curiosities ve WAiNK"
+       }
+      ],
+      [
+       {
+        "en": "Gomez",
+        "cs": "Gomez"
+       },
+       {
+        "en": "The revived cat wanders the cemetery; petting him gives a Focus boost (GTA BOOM)",
+        "cs": "Vzkříšená kočka se toulá po hřbitově; pohlazení přidá Focus (GTA BOOM)"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "If the cat won't show up a second time, walk around the cemetery or sleep and come back on another day. You can visit the cemetery any time, but the candle ritual only works at night, after the cat has led you there.",
+      "cs": "Když se kočka podruhé neukáže, projdi se po hřbitově, nebo přespi a vrať se jiný den. Hřbitov můžeš navštívit kdykoli, ale rituál se svíčkami funguje jen v noci a až poté, co tě tam kočka dovede."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Guides differ on the details – how many spots the cat uses and whether you have to wait another day before the office opens. If the door is still locked, sleep once more and come back.",
+      "cs": "Návody se liší v detailech – kolik míst kočka střídá a jestli musíš před otevřením kanceláře počkat ještě den. Když jsou dveře pořád zamčené, přespi ještě jednou a vrať se."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-waink-guide-scanning-locations-cars-animals",
+    "how-tattoo-shops-gta-6",
+    "gta-6-electric-fang-arcade-secret-butterfly-lady-tattoo",
+    "more-gta-6-easter-eggs-dexter-s-apartment"
+   ],
+   "sources": [
+    {
+     "title": "VICE – Pet Cemetery GTA 6 location: how to start the secret black cat easter egg (December 17, 2026)",
+     "url": "https://www.vice.com/en/article/pet-cemetery-gta-6-location-how-to-start-the-secret-black-cat-easter-egg/"
+    },
+    {
+     "title": "GTA BOOM – GTA 6 Gomez easter egg: how to revive the undead cat at Grayson Pet Cemetery (updated December 21, 2026)",
+     "url": "https://www.gtaboom.com/gta-6-gomez-pet-cemetery-easter-egg-dbeb"
+    },
+    {
+     "title": "Game Rant – GTA 6 players can unlock a hidden tattoo by following a ghost cat in Grayson",
+     "url": "https://gamerant.com/gta-6-black-ghost-cat-grayson-pet-cemetery-sematary-easter-egg/"
+    },
+    {
+     "title": "Gadget Bridge – GTA 6: How to find the Pet Cemetery easter egg",
+     "url": "https://www.gadgetbridge.com/gta-6-how-to-find-the-pet-cemetery-easter-egg/"
+    },
+    {
+     "title": "Mobalytics – GTA 6 Pet Cemetery easter egg location and guide",
+     "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-pet-cemetery-easter-egg"
+    }
+   ],
+   "updated": "2026-12-24"
   }
  ]
 }

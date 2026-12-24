@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-24",
  "note": "Nástěnka záhad (/mysteries/). Fakta jen z našich návodů (pole guide), zdroje se berou z nich. area/trail = id oblastí ze src/mapdata.mjs (AREAS). state: solved | partial | open. threads.kind: unsolved | theory | rumor | unconfirmed.",
  "items": [
   {
@@ -127,6 +127,14 @@
    "hook": { "en": "A Snapmatic post by the artist 1010, five rooftop murals around Vice City and a garage in Salton with code 1010.", "cs": "Příspěvek umělce 1010 na Snapmaticu, pět maleb na střechách Vice City a garáž v Saltonu s kódem 1010." },
    "req": { "en": "Chapter 3 – the post is missable", "cs": "3. kapitola – příspěvek lze promeškat" },
    "reward": { "en": "A one-off '95 Grotti Cheetah in the 1010 livery and a garage", "cs": "Jedinečná '95 Grotti Cheetah v polepu 1010 a garáž" }
+  },
+  {
+   "id": "pet-cemetery", "guide": "gta-6-pet-cemetery-ghost-cat-gomez-zombie-deer-tattoo", "area": "grayson", "state": "solved",
+   "name": { "en": "The ghost cat of Grayson", "cs": "Kočka duch z Graysonu" },
+   "hook": { "en": "A black cat that vanishes in green smoke, an occult real estate office and a pet cemetery in the woods where one candle is still unlit.", "cs": "Černá kočka, která mizí v zeleném dýmu, okultní realitní kancelář a hřbitov zvířat v lese, kde jedna svíčka ještě nehoří." },
+   "req": { "en": "Spot the cat twice on different days; the candles only at night", "cs": "Zahlédnout kočku dvakrát v různé dny; svíčky jen v noci" },
+   "reward": { "en": "Jason's Zombie Deer Motif tattoo, cash, a WAiNK Curiosity and Gomez", "cs": "Jasonovo tetování Zombie Deer Motif, hotovost, Curiosity ve WAiNK a Gomez" },
+   "threads": [{ "kind": "unconfirmed", "text": { "en": "Petting Gomez reportedly gives a Focus boost – only one source so far.", "cs": "Pohlazení Gomeze prý přidá Focus – zatím jen jeden zdroj." } }]
   }
  ]
 }
