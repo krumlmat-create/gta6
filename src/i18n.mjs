@@ -738,3 +738,4 @@ Object.assign(T.pl.wlP, {
 T.en.radioSongHint = 'Looking for a song? Type an artist or track name and only the stations that play it stay in the list.';
 T.cs.radioSongHint = 'Hledáš písničku? Napiš interpreta nebo název skladby a v seznamu zůstanou jen stanice, které ji hrají.';
 T.pl.radioSongHint = 'Szukasz piosenki? Wpisz wykonawcę lub tytuł utworu, a na liście zostaną tylko stacje, które go grają.';
+T.en.wlP.toGuide = 'Guide'; T.cs.wlP.toGuide = 'Návod'; T.pl.wlP.toGuide = 'Poradnik';

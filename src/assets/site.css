@@ -1836,4 +1836,6 @@ tr.tc-flash{animation:tcFlash 1.6s ease}
 .wle small{display:block;margin-top:2px;font-size:12px;line-height:1.35;color:var(--ink-3);text-decoration:none}
 .wlg__grid:has(.wle--i){grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
 @media (max-width:700px){.wlg__grid:has(.wle--i){grid-template-columns:1fr}}
-.wlg__map{margin-left:auto;font:600 13px/1.2 var(--ui);white-space:nowrap}@media (max-width:700px){.wlg__h{flex-wrap:wrap}.wlg__map{margin-left:0;width:100%}}
+.wlg__map+.wlg__map{margin-left:14px}.wlg__map{margin-left:auto;font:600 13px/1.2 var(--ui);white-space:nowrap}@media (max-width:700px){.wlg__h{flex-wrap:wrap}.wlg__map{margin-left:0;width:100%}}
+
+@media (max-width:700px){.wle .wle__g::after{content:"›"}.wlg__map+.wlg__map{margin-left:0}}

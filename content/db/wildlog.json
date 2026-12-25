@@ -508,7 +508,8 @@
      "w": "Hawk & Little Mediator",
      "r": 18250
     }
-   }
+   },
+   "guide": "brets-target-decks-all-15-hunts-gta-6"
   },
   {
    "id": "fishing",
@@ -993,5 +994,12 @@
     "Star-Spangled Raccoon"
    ]
   }
- ]
+ ],
+ "guides": {
+  "Gomez": "gta-6-pet-cemetery-ghost-cat-gomez-zombie-deer-tattoo",
+  "Festive Poodle": "gta-6-christmas-house-key-lento-rudolph-tao-festive-poodle",
+  "Candy Fish": "gta-6-christmas-house-key-lento-rudolph-tao-festive-poodle",
+  "Karkinos": "brets-target-decks-all-15-hunts-gta-6",
+  "Dodo": "dodos-rising-protest-missions-gta-6"
+ }
 }
