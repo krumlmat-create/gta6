@@ -735,3 +735,6 @@ Object.assign(T.pl.wlP, {
   boat: 'łódź', shore: 'z brzegu', reward: 'do', where: 'Gdzie', weapon: 'Broń', placeHint: 'Wskazówka: wyszukaj miejsce (Mount Kalaga, Buckskin Swamp, Lake Leonida…), aby zobaczyć, co tam żyje.',
   infoNote: 'Rejony polowań, zalecana broń i nagrody za unikatowe zwierzęta pochodzą z poradnika łowieckiego KeenGamera (unikatowe zwierzęta pojawiają się dopiero po wskazówce od Breta). Rejony wędkowania, przynęty i potrzebę łodzi podaje Pindrop; NoobFeed umieszcza niektóre ryby gdzie indziej, więc traktuj rejony jako punkt wyjścia.',
 });
+T.en.radioSongHint = 'Looking for a song? Type an artist or track name and only the stations that play it stay in the list.';
+T.cs.radioSongHint = 'Hledáš písničku? Napiš interpreta nebo název skladby a v seznamu zůstanou jen stanice, které ji hrají.';
+T.pl.radioSongHint = 'Szukasz piosenki? Wpisz wykonawcę lub tytuł utworu, a na liście zostaną tylko stacje, które go grają.';

@@ -1,6 +1,16 @@
 [
   {
     "date": "2026-12-25",
+    "en": "The Animals page is now a full Wildlife logbook: all 255 entries in 8 groups (hunting, fishing, mammals, cats & dogs, reptiles, birds, sea life, oddities) with a checklist and a 3D diorama of Leonida's sky, land and sea that lights up as you log animals. Hunting entries show where to find each animal, the weapon to bring and the reward for the 8 Unique animals; fish show their hotspot, lure and whether you need a boat. Search by place to see what lives there.",
+    "cs": "Stránka Zvířata je teď celý zápisník přírody: všech 255 záznamů v 8 skupinách (lov, rybaření, savci, kočky a psi, plazi, ptáci, mořský život, kuriozity) s odškrtáváním a 3D dioramatem nebe, souše a moře Leonidy, které se rozsvěcí podle zapsaných zvířat. U lovné zvěře vidíš, kde ji najdeš, jakou zbraň vzít a odměnu za 8 unikátních zvířat; u ryb jejich místo, návnadu a jestli potřebuješ loď. Hledáním podle místa zjistíš, co tam žije."
+  },
+  {
+    "date": "2026-12-25",
+    "en": "Two new map layers: 35 fishing spots (one per fish, with lure and boat info) and the 8 Unique hunting animals with their rewards. The Radio page can now find a song: type an artist or track and only the stations that play it stay listed.",
+    "cs": "Dvě nové vrstvy mapy: 35 rybářských míst (jedno pro každou rybu, s návnadou a lodí) a 8 unikátních lovných zvířat s odměnami. Na stránce rádií teď najdeš písničku: napiš interpreta nebo skladbu a zůstanou jen stanice, které ji hrají."
+  },
+  {
+    "date": "2026-12-25",
     "en": "New guide: the Satan easter egg in Port Gellhorn. Hang out with two metalheads at night, ride their van to a bonfire in the woods and fight your way through hell to Satan's throne – the reward is a permanent max-health boost, the unique Hellspawn Comshot 12 shotgun, a Circles of Hell top and demon tattoos.",
     "cs": "Nový návod: Satan v Port Gellhornu. V noci se přidej ke dvěma metalistům, nech se odvézt jejich dodávkou k ohni v lese a prostřílej se peklem až k Satanovu trůnu – odměnou je trvale vyšší zdraví, unikátní brokovnice Hellspawn Comshot 12, tričko Circles of Hell a tetování s démony."
   },
