@@ -142,5 +142,8 @@
 "One fishing hotspot for each of the 35 fish in the Wildlife logbook, with the lure it needs and whether you need a boat. Pins sit in the middle of the named area; the hotspot itself shows on the in-game map once you know it.": "Jedno łowisko dla każdej z 35 ryb w dzienniku przyrody, z potrzebną przynętą i informacją, czy potrzebujesz łodzi. Pinezki stoją pośrodku podanego obszaru; samo łowisko pojawi się na mapie w grze, gdy już je poznasz.",
 "unique-animals": "unikatowe-zwierzeta",
 "Unique animals (hunting)": "Unikatowe zwierzęta (polowanie)",
-"Where the 8 Unique animals of the Hunting logbook appear, with the top reward for each. They only spawn after Bret gives you their clue.": "Gdzie pojawia się 8 unikatowych zwierząt z dziennika polowań i jaka jest najwyższa nagroda za każde. Pojawiają się dopiero po tym, jak Bret da ci wskazówkę."
+"Where the 8 Unique animals of the Hunting logbook appear, with the top reward for each. They only spawn after Bret gives you their clue.": "Gdzie pojawia się 8 unikatowych zwierząt z dziennika polowań i jaka jest najwyższa nagroda za każde. Pojawiają się dopiero po tym, jak Bret da ci wskazówkę.",
+"hunting-areas": "lowiska",
+"Hunting areas": "Łowiska",
+"Where the hunting animals of the Wildlife logbook live, one pin per named area, with the recommended weapon. Animals that roam all wetlands or forests are only in the logbook. Pins sit in the middle of the area, so look around it.": "Gdzie żyje zwierzyna łowna z dziennika przyrody – jedna pinezka na każdy nazwany obszar, z zalecaną bronią. Zwierzęta żyjące na wszystkich mokradłach lub w lasach są tylko w dzienniku. Pinezki stoją pośrodku obszaru, więc rozejrzyj się wokół."
 }

@@ -683,7 +683,7 @@ T.pl.svP = {
 Object.assign(T.en.dbDesc, { wildlife: 'All 255 logbook entries in 8 groups with a checklist.' }); Object.assign(T.cs.dbDesc, { wildlife: 'Všech 255 záznamů zápisníku v 8 skupinách s odškrtáváním.' }); Object.assign(T.pl.dbDesc, { wildlife: 'Wszystkie 255 wpisów dziennika w 8 grupach z odhaczaniem.' });
 T.en.wlP = {
   title: (n) => `GTA 6 animals: all ${n} Wildlife logbook entries (checklist)`, h1: 'GTA 6 animals: the Wildlife logbook',
-  desc: (n, g) => `Every GTA 6 Wildlife logbook entry in one checklist: ${n} animals in ${g} groups – hunting, fishing, birds, pets, sea life and the rare oddities – with a 3D diorama of your progress.`,
+  desc: (n, g) => `All ${n} GTA 6 Wildlife logbook entries in ${g} groups with a checklist: hunting, fishing, birds, pets, sea life and oddities, where to find them and a 3D diorama.`,
   lead: (n, g) => `The in-game Wildlife logbook has ${n} entries in ${g} groups. Tick what you have logged, watch the sky, land and sea of your 3D Leonida fill up, and read our field notes on the animals that matter most.`,
   dioH: 'Your Leonida diorama', dioHint: 'Sky for birds, land for hunting, mammals, pets, reptiles and oddities, sea for fish and sea life. Every dot is one logbook entry and lights up when you tick it; click a group to jump to its list, arrow keys move between groups.',
   tiers: { sky: 'Sky', land: 'Land', water: 'Sea' },
@@ -695,7 +695,7 @@ T.en.wlP = {
 };
 T.cs.wlP = {
   title: (n) => `Zvířata v GTA 6: všech ${n} záznamů zápisníku přírody (checklist)`, h1: 'Zvířata v GTA 6: zápisník přírody (Wildlife logbook)',
-  desc: (n, g) => `Všechny záznamy zápisníku přírody v GTA 6 na jednom místě: ${n} zvířat v ${g} skupinách – lov, rybaření, ptáci, mazlíčci, moře i vzácné kuriozity – s 3D dioramatem postupu.`,
+  desc: (n, g) => `Všech ${n} záznamů zápisníku přírody v GTA 6 v ${g} skupinách s odškrtáváním: lov, rybaření, ptáci, mazlíčci, moře i kuriozity, kde je najít a 3D diorama.`,
   lead: (n, g) => `Zápisník přírody ve hře má ${n} záznamů v ${g} skupinách. Odškrtávej, co máš zapsané, sleduj, jak se plní nebe, souš a moře tvé 3D Leonidy, a přečti si naše poznámky k nejdůležitějším zvířatům.`,
   dioH: 'Tvoje diorama Leonidy', dioHint: 'Nebe patří ptákům, souš lovné zvěři, savcům, mazlíčkům, plazům a kuriozitám, moře rybám a mořským tvorům. Každá tečka je jeden záznam a rozsvítí se po odškrtnutí; kliknutím na skupinu skočíš na její seznam, šipkami se mezi skupinami pohybuješ.',
   tiers: { sky: 'Nebe', land: 'Souš', water: 'Moře' },
@@ -707,7 +707,7 @@ T.cs.wlP = {
 };
 T.pl.wlP = {
   title: (n) => `Zwierzęta w GTA 6: wszystkie ${n} wpisów dziennika przyrody (checklista)`, h1: 'Zwierzęta w GTA 6: dziennik przyrody (Wildlife logbook)',
-  desc: (n, g) => `Wszystkie wpisy dziennika przyrody w GTA 6 w jednej checkliście: ${n} zwierząt w ${g} grupach – polowanie, wędkowanie, ptaki, pupile, morze i rzadkie osobliwości – z dioramą 3D postępu.`,
+  desc: (n, g) => `Wszystkie ${n} wpisów dziennika przyrody w GTA 6 w ${g} grupach z odhaczaniem: polowanie, wędkowanie, ptaki, pupile, morze i osobliwości, gdzie je znaleźć i diorama 3D.`,
   lead: (n, g) => `Dziennik przyrody w grze ma ${n} wpisów w ${g} grupach. Odhaczaj, co już masz, patrz, jak zapełnia się niebo, ląd i morze twojej Leonidy 3D, i przeczytaj nasze notatki o najważniejszych zwierzętach.`,
   dioH: 'Twoja diorama Leonidy', dioHint: 'Niebo dla ptaków, ląd dla zwierzyny łownej, ssaków, pupili, gadów i osobliwości, morze dla ryb i życia morskiego. Każda kropka to jeden wpis i zapala się po odhaczeniu; kliknij grupę, aby przejść do jej listy, strzałkami poruszasz się między grupami.',
   tiers: { sky: 'Niebo', land: 'Ląd', water: 'Morze' },
