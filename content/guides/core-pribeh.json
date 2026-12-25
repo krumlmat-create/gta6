@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-25",
  "articles": [
   {
    "id": "jason-duval-and-lucia-caminos-who-are-gta",
@@ -452,8 +452,15 @@
     {
      "type": "p",
      "text": {
-      "en": "Once you finish, you can carry on in free roam: complete the map, go for 100% and tackle challenges that unlock cheats. The world doesn't progress any further story-wise, though.",
-      "cs": "Po dohrání můžeš pokračovat ve volné hře: dodělat mapu, jít na 100 % a plnit výzvy, které odemykají cheaty. Svět se ale už dál příběhově nevyvíjí."
+      "en": "Once you finish, the story doesn't continue: after the credits the game takes you back to just before the final mission. From there you can keep playing in free roam – complete the map, go for 100%, tackle the challenges that unlock cheats and replay the finale for another ending. Rockstar North's Rob Nelson explained in December 2026 why there's no post-game: every ending would need its own version of the world.",
+      "cs": "Po dohrání příběh nepokračuje: po titulcích tě hra vrátí těsně před poslední misi. Odtud můžeš dál volně hrát – dodělat mapu, jít na 100 %, plnit výzvy, které odemykají cheaty, a finále zopakovat kvůli jinému konci. Proč hra nemá nic po příběhu, vysvětlil v prosinci 2026 Rob Nelson z Rockstar North: každý konec by potřeboval vlastní verzi světa."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "How many players have actually finished it? About a month after launch, trophy trackers showed the trophy for completing the story at around 11% of players on PS5 (PSNProfiles) and 11.77% on Xbox Series X|S (TrueAchievements). Dexerto, which spotted the numbers on December 21, also counted just 28% who had finished Chapter 3. For comparison, the story completion rate for GTA 5 on PlayStation is around 30%.",
+      "cs": "Kolik hráčů hru opravdu dohrálo? Zhruba měsíc po vydání ukazovaly sledovače trofejí trofej za dokončení příběhu jen u zhruba 11 % hráčů na PS5 (PSNProfiles) a u 11,77 % na Xboxu Series X|S (TrueAchievements). Dexerto, které si čísel všimlo 21. prosince, napočítalo také jen 28 % hráčů, kteří dokončili 3. kapitolu. Pro srovnání: příběh GTA 5 má na PlayStationu dohraný zhruba 30 % hráčů."
      }
     }
    ],
@@ -473,10 +480,29 @@
     {
      "title": "GamesRadar – How long is GTA 6",
      "url": "https://www.gamesradar.com/games/grand-theft-auto/how-long-is-gta-6-about-80-hours-according-to-one-rockstar-devs-playthrough/"
+    },
+    {
+     "title": "VGC – The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6's ending, GTA 4 influences, and more (December 22, 2026)",
+     "url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/"
+    },
+    {
+     "title": "Rockstar Report – Only 11% of GTA 6 PS5 players have finished the story (December 21, 2026)",
+     "url": "https://rockstarreport.com/news/gta-6-story-completion-rate-ps5-one-month"
+    },
+    {
+     "title": "EGW.News – Just 11% of GTA 6 players have beaten the main story (December 21, 2026)",
+     "url": "https://egw.news/gaming/news/39341/gta-6-completion-rate-sits-at-11-percent-a-month-a-rKvHSX82L"
+    },
+    {
+     "title": "That Park Place – 'GTA 6' main story completion rate is just 11% after one month (December 23, 2026)",
+     "url": "https://thatparkplace.com/gta-6-main-story-completion-rate-11-percent-one-month/"
     }
    ],
-   "updated": "2026-11-28",
-   "legacyId": "delka-hry"
+   "updated": "2026-12-25",
+   "legacyId": "delka-hry",
+   "related": [
+    "gta-6-no-post-game-rockstar-explains-ending"
+   ]
   },
   {
    "id": "gta-6-saves-mission-replay-and-missable-content",
@@ -581,8 +607,8 @@
     "cs": "Vztah Jasona a Lucie: jak ho zlepšit"
    },
    "summary": {
-    "en": "The four relationship levels, what raises and lowers it, and why it matters.",
-    "cs": "Čtyři úrovně vztahu, co ho zvyšuje a snižuje a proč na něm záleží."
+    "en": "The four relationship levels, what raises and lowers it, a quick exploit that maxes it out, and why it matters.",
+    "cs": "Čtyři úrovně vztahu, co ho zvyšuje a snižuje, rychlý trik, jak ho vytáhnout na maximum, a proč na něm záleží."
    },
    "tags": [
     "pribeh",
@@ -675,6 +701,62 @@
      ]
     },
     {
+     "type": "tip",
+     "text": {
+      "en": "Rockstar's own advice: producer Rob Nelson told VGC that the relationship takes effort – check in, answer texts and say goodnight. You can go a few days without meeting up, as long as you keep texting.",
+      "cs": "Rada přímo od Rockstaru: producent Rob Nelson řekl VGC, že vztah chce snahu – ozývat se, odpovídat na zprávy a dávat dobrou noc. Pár dní se klidně nemusíte vidět, pokud si dál píšete."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "The quick way to Hot Together: the Quick Buck getaway loop",
+      "cs": "Rychlá cesta k Hot Together: smyčka s útěkem z Quick Buck"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Several outlets describe an exploit that takes the relationship from the bottom level to Hot Together in about five minutes. It uses the fact that every clean getaway after a crime with no kills gives you a heart. It was shared by Schlayerr on X and in a video by iDealPlay.",
+      "cs": "Několik webů popisuje trik, kterým se vztah dostane z nejnižší úrovně až na Hot Together zhruba za pět minut. Využívá toho, že každý čistý útěk po zločinu bez obětí přidá srdíčko. Rozšířil ho Schlayerr na X a iDealPlay ve svém videu."
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Outside a mission, with Jason and Lucia together, go to the Quick Buck loan store in La Perle in the north of Vice City.",
+       "cs": "Mimo misi a s Jasonem i Lucií pohromadě zajeď do půjčovny Quick Buck v La Perle na severu Vice City."
+      },
+      {
+       "en": "Rob it quietly: go in through the back door, knock out the employee without killing anyone, destroy the camera in the corner, switch off the alarm at the wall panel and empty the safe.",
+       "cs": "Vykraď ji potichu: vejdi zadními dveřmi, zaměstnance omrač a nikoho nezabíjej, rozbij kameru v rohu, na panelu na zdi vypni alarm a vybraj trezor."
+      },
+      {
+       "en": "Leave the way you came and keep moving until the clean getaway message pops up. The relationship gets a +♥.",
+       "cs": "Odejdi stejnou cestou a pokračuj, dokud nevyskočí hláška o čistém útěku. Vztah dostane +♥."
+      },
+      {
+       "en": "Walk back into the store and straight out again – no need to touch the safe – and wait for the next clean getaway and the next heart. Repeat until you reach Hot Together.",
+       "cs": "Vejdi zpátky do obchodu a hned zase ven – na trezor už nesahej – a počkej na další čistý útěk a další srdíčko. Opakuj, dokud nedosáhneš Hot Together."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Versions differ slightly: The Tab's has you switch characters before each walk back in, and Cut.pro warns not to slam the door, because a noisy exit can alert the store.",
+      "cs": "Postupy se trochu liší: podle The Tab se před každým návratem přepíná postava a Cut.pro upozorňuje, ať nebouchneš dveřmi, protože hlučný odchod může obchod zalarmovat."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "This is an exploit, not a feature. It was reported working on patch 1.003.001, but Rockstar can fix it in any update – and the relationship still drops if you ignore your partner for days afterwards.",
+      "cs": "Jde o zneužití chyby, ne o funkci hry. Podle zpráv fungoval na patchi 1.003.001, ale Rockstar ho může opravit v kterékoli aktualizaci – a když pak partnera celé dny ignoruješ, vztah zase klesne."
+     }
+    },
+    {
      "type": "warn",
      "text": {
       "en": "Your relationship level is one of the main factors that decide the ending. A poor relationship leads to worse endings.",
@@ -694,10 +776,33 @@
     {
      "title": "GTABase – Bricked Up mission",
      "url": "https://www.gtabase.com/gta-6/missions/bricked-up"
+    },
+    {
+     "title": "Game Rant – GTA 6 exploit gets max Jason and Lucia relationship in minutes (December 21, 2026)",
+     "url": "https://gamerant.com/gta-6-max-relationship-exploit/"
+    },
+    {
+     "title": "The Tab – This glitch in GTA 6 means you can max out Lucia and Jason's relationship in minutes",
+     "url": "https://thetab.com/2026/12/10/this-glitch-in-gta-6-means-you-can-max-out-lucia-and-jasons-relationship-in-minutes"
+    },
+    {
+     "title": "VGTimes – GTA 6 relationship exploit: how to max out Jason and Lucia's bond in minutes (December 21, 2026)",
+     "url": "https://vgtimes.com/gaming-news/178431-gta-6-exploit-can-max-jason-and-lucias-relationship-in-minutes.html"
+    },
+    {
+     "title": "Cut.pro – GTA 6: max out your relationship with the Quick Buck trick (December 21, 2026)",
+     "url": "https://cut.pro/en/blog/gta-6-max-relationship-quick-buck-trick-2026"
+    },
+    {
+     "title": "VGC – The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6's ending, GTA 4 influences, and more (December 22, 2026)",
+     "url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/"
     }
    ],
-   "updated": "2026-11-28",
-   "legacyId": "vztah-jason-lucia"
+   "updated": "2026-12-24",
+   "legacyId": "vztah-jason-lucia",
+   "related": [
+    "gta-6-no-post-game-rockstar-explains-ending"
+   ]
   },
   {
    "id": "gta-6-ultimate-edition-when-each-bonus-unlocks",
@@ -1269,6 +1374,13 @@
      }
     },
     {
+     "type": "p",
+     "text": {
+      "en": "Rockstar confirmed in VGC's interview of December 22, 2026 that this is deliberate: the team considered a world after the credits but dropped it, because each ending would need its own version of Leonida. The game also signposts just one target openly – $2,000,000 in the family savings – and leaves the rest for you to work out.",
+      "cs": "Rockstar v rozhovoru pro VGC z 22. prosince 2026 potvrdil, že jde o záměr: tým zvažoval svět po titulcích, ale upustil od něj, protože by každý konec potřeboval vlastní verzi Leonidy. Hra navíc otevřeně ukazuje jen jeden cíl – $2 000 000 na rodinném spoření – a na zbytek musíš přijít sám."
+     }
+    },
+    {
      "type": "warn",
      "text": {
       "en": "Make a manual save in a separate slot before the finale – the single autosave is overwritten after the mission, and missions can't be replayed.",
@@ -1288,10 +1400,17 @@
     {
      "title": "Kotaku – You can keep playing GTA 6 after the credits",
      "url": "https://kotaku.com/yes-you-can-keep-playing-gta-6-after-the-credits-roll-and-dont-worry-thats-not-a-spoiler-2000756333"
+    },
+    {
+     "title": "VGC – The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6's ending, GTA 4 influences, and more (December 22, 2026)",
+     "url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/"
     }
    ],
-   "updated": "2026-11-28",
-   "legacyId": "konce-hry"
+   "updated": "2026-12-24",
+   "legacyId": "konce-hry",
+   "related": [
+    "gta-6-no-post-game-rockstar-explains-ending"
+   ]
   }
  ]
 }

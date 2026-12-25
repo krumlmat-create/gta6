@@ -1,0 +1,157 @@
+{
+ "updated": "2026-12-25",
+ "sources": [
+  "https://www.vice.com/en/article/gta-6-pc-release-date-ps5-controller-rumor/",
+  "https://www.dexerto.com/gta/gta-6-pc-speculation-picks-up-after-rockstar-test-apps-appear-on-steam-3435338/",
+  "https://hypebeast.com/2026/12/take-two-confirms-grand-theft-auto-6-pc-release",
+  "https://www.vice.com/en/article/how-long-will-gta-6-online-take-to-come-out/",
+  "https://outsidergaming.com/gta-6-online-release-date/",
+  "https://www.ibtimes.sg/gta-6-christmas-update-snow-coming-vice-city-what-rockstar-has-actually-confirmed-97661",
+  "https://www.gtaboom.com/will-gta-6-get-a-christmas-update-heres-whats-in-leonida-right-now-9b5b",
+  "https://ctcnews.ca/2026/12/22/gta-6-snow-not-live-footage-explained/",
+  "https://endgametools.com/en/gta-6/news/gta-6-christmas",
+  "https://gamerant.com/gta-6-snow-update-mod"
+ ],
+ "items": [
+  {
+   "id": "pc-not-announced",
+   "topic": "pc",
+   "state": "confirmed",
+   "date": "2026-12-20",
+   "claim": {"en": "GTA 6 is out only on PS5 and Xbox Series X|S; a PC version has no announced date", "cs": "GTA 6 vyšlo jen na PS5 a Xbox Series X|S; verze pro PC nemá oznámené datum"},
+   "note": {"en": "Rockstar and Take-Two list only the two consoles. Take-Two boss Strauss Zelnick said in May that consoles come first and gave no PC timing.", "cs": "Rockstar i Take-Two uvádějí jen obě konzole. Šéf Take-Two Strauss Zelnick v květnu řekl, že konzole mají přednost, a termín pro PC neuvedl."},
+   "guide": "gta-6-on-pc-nothing-announced-yet",
+   "sources": ["https://www.vice.com/en/article/gta-6-pc-release-date-ps5-controller-rumor/", "https://outsidergaming.com/gta-6-online-release-date/"]
+  },
+  {
+   "id": "pc-march-2027",
+   "topic": "pc",
+   "state": "report",
+   "date": "2026-12-20",
+   "claim": {"en": "GTA 6 comes to PC before the end of March 2027", "cs": "GTA 6 vyjde na PC do konce března 2027"},
+   "note": {"en": "GamesBeat reported this in October, citing four anonymous industry sources. Rockstar has never committed to it.", "cs": "V říjnu to napsal GamesBeat s odvoláním na čtyři nejmenované zdroje z oboru. Rockstar se k tomu nikdy nezavázal."},
+   "guide": "gta-6-on-pc-nothing-announced-yet",
+   "sources": ["https://www.vice.com/en/article/gta-6-pc-release-date-ps5-controller-rumor/", "https://hypebeast.com/2026/12/take-two-confirms-grand-theft-auto-6-pc-release"]
+  },
+  {
+   "id": "pc-dmca",
+   "topic": "pc",
+   "state": "rumour",
+   "date": "2026-12-09",
+   "claim": {"en": "Take-Two's takedown of unofficial PC ports confirms an official PC version", "cs": "Zásah Take-Two proti neoficiálním portům na PC potvrzuje oficiální verzi pro PC"},
+   "note": {"en": "The takedown itself is real: on 3 December GitHub removed a network of repositories with unofficial ports of a leaked console build. The notice speaks of a future “commercial release” but names no platform or date, so the PC reading is an interpretation, not an announcement.", "cs": "Samotný zásah je skutečný: 3. prosince GitHub smazal síť repozitářů s neoficiálními porty uniklé konzolové verze. Výzva mluví o budoucím „komerčním vydání“, ale nejmenuje platformu ani datum, takže výklad „PC potvrzeno“ je jen interpretace, ne oznámení."},
+   "sources": ["https://www.dexerto.com/gta/gta-6-pc-speculation-picks-up-after-rockstar-test-apps-appear-on-steam-3435338/", "https://hypebeast.com/2026/12/take-two-confirms-grand-theft-auto-6-pc-release"]
+  },
+  {
+   "id": "pc-steamdb-tga",
+   "topic": "pc",
+   "state": "false",
+   "date": "2026-12-10",
+   "claim": {"en": "New Rockstar test apps on SteamDB mean a PC reveal at The Game Awards", "cs": "Nové testovací aplikace Rockstaru na SteamDB znamenají odhalení PC verze na The Game Awards"},
+   "note": {"en": "The listings pointed to GTA 5 pages and old artwork, and no PC version was revealed at the show on 10 December.", "cs": "Záznamy vedly na stránky GTA 5 a ke starým obrázkům a na ceremoniálu 10. prosince žádná PC verze odhalená nebyla."},
+   "sources": ["https://www.dexerto.com/gta/gta-6-pc-speculation-picks-up-after-rockstar-test-apps-appear-on-steam-3435338/"]
+  },
+  {
+   "id": "pc-dualsense",
+   "topic": "pc",
+   "state": "rumour",
+   "date": "2026-12-20",
+   "claim": {"en": "A Sony DualSense campaign for PC players in early 2027 hints at the GTA 6 PC launch", "cs": "Kampaň Sony na ovladač DualSense pro hráče na PC na začátku roku 2027 naznačuje vydání GTA 6 na PC"},
+   "note": {"en": "A podcast guest heard of a DualSense push for February or March 2027. His sources never mentioned GTA 6; the link was made by fans.", "cs": "Host jednoho podcastu slyšel o kampani na DualSense v únoru nebo březnu 2027. Jeho zdroje GTA 6 vůbec nezmínily, spojitost si domysleli fanoušci."},
+   "sources": ["https://www.vice.com/en/article/gta-6-pc-release-date-ps5-controller-rumor/"]
+  },
+  {
+   "id": "online-single-player",
+   "topic": "online",
+   "state": "confirmed",
+   "date": "2026-12-18",
+   "claim": {"en": "GTA 6 launched as a single-player game; GTA Online keeps getting updates", "cs": "GTA 6 vyšlo jako hra pro jednoho hráče; GTA Online dál dostává aktualizace"},
+   "note": {"en": "Strauss Zelnick said so at the September shareholder meeting and again in November. Take-Two's November earnings list no GTA 6 online mode and no date.", "cs": "Strauss Zelnick to řekl na zářijové valné hromadě a znovu v listopadu. Listopadové výsledky Take-Two žádný online režim GTA 6 ani jeho datum neuvádějí."},
+   "guide": "gta-6-online-and-multiplayer-where-things-stand",
+   "sources": ["https://www.vice.com/en/article/how-long-will-gta-6-online-take-to-come-out/", "https://outsidergaming.com/gta-6-online-release-date/"]
+  },
+  {
+   "id": "online-2027",
+   "topic": "online",
+   "state": "report",
+   "date": "2026-12-18",
+   "claim": {"en": "GTA 6 Online arrives in 2027, possibly as a beta and later than summer", "cs": "GTA 6 Online přijde v roce 2027, možná jako beta a později než v létě"},
+   "note": {"en": "Bloomberg wrote in October that multiplayer is expected in 2027. Kotaku reported on 9 December, citing anonymous sources, that it is not ready: the plan was about six months after launch, some say later than summer 2027.", "cs": "Bloomberg v říjnu napsal, že multiplayer se čeká v roce 2027. Kotaku 9. prosince s odvoláním na nejmenované zdroje uvedl, že ještě není hotový: plán byl zhruba půl roku po vydání, podle některých to bude až po létě 2027."},
+   "guide": "gta-6-online-and-multiplayer-where-things-stand",
+   "sources": ["https://outsidergaming.com/gta-6-online-release-date/", "https://www.vice.com/en/article/how-long-will-gta-6-online-take-to-come-out/"]
+  },
+  {
+   "id": "online-dec-3",
+   "topic": "online",
+   "state": "false",
+   "date": "2026-12-15",
+   "claim": {"en": "GTA 6 Online launches on 3 December", "cs": "GTA 6 Online spustí 3. prosince"},
+   "note": {"en": "Fans worked the date out from GTA 5's history; Rockstar never named it. On 3 December Rockstar announced a holiday event for the old GTA Online instead.", "cs": "Fanoušci si datum spočítali podle historie GTA 5, Rockstar ho nikdy neuvedl. 3. prosince místo toho Rockstar oznámil vánoční událost pro staré GTA Online."},
+   "sources": ["https://outsidergaming.com/gta-6-online-release-date/"]
+  },
+  {
+   "id": "online-within-a-month",
+   "topic": "online",
+   "state": "false",
+   "date": "2026-12-21",
+   "claim": {"en": "GTA 6 Online launches within a month of the game, around Christmas", "cs": "GTA 6 Online vyjde do měsíce od hry, zhruba na Vánoce"},
+   "note": {"en": "A leaker claimed this in April. More than a month after launch there is still no online mode.", "cs": "Tvrdil to v dubnu jeden leaker. Víc než měsíc po vydání žádný online režim pořád není."},
+   "sources": ["https://www.gtaboom.com/will-gta-6-get-a-christmas-update-heres-whats-in-leonida-right-now-9b5b"]
+  },
+  {
+   "id": "holiday-gta-online-snow",
+   "topic": "holiday",
+   "state": "confirmed",
+   "date": "2026-12-18",
+   "claim": {"en": "Snow and a holiday event from 17 December to 6 January – but in GTA Online, not GTA 6", "cs": "Sníh a vánoční událost od 17. prosince do 6. ledna – ale v GTA Online, ne v GTA 6"},
+   "note": {"en": "Rockstar's 3 December announcement covers Los Santos and Blaine County in the old GTA Online. Nothing in it is for Leonida.", "cs": "Oznámení Rockstaru z 3. prosince se týká Los Santos a Blaine County ve starém GTA Online. Pro Leonidu v něm nic není."},
+   "sources": ["https://www.ibtimes.sg/gta-6-christmas-update-snow-coming-vice-city-what-rockstar-has-actually-confirmed-97661", "https://outsidergaming.com/gta-6-online-release-date/"]
+  },
+  {
+   "id": "holiday-gta6-event",
+   "topic": "holiday",
+   "state": "false",
+   "date": "2026-12-24",
+   "claim": {"en": "A winter snow event for GTA 6 starts on 22 December, first for GTA+ members", "cs": "Zimní událost se sněhem pro GTA 6 začne 22. prosince, nejdřív pro předplatitele GTA+"},
+   "note": {"en": "An unsourced social media post claimed this. 22 December came and went without any announcement, the latest patch notes contain only fixes, and by 24 December Rockstar still hadn't announced anything festive for GTA 6.", "cs": "Tvrdil to příspěvek na sociální síti bez zdroje. 22. prosinec proběhl bez jakéhokoli oznámení, poslední poznámky k aktualizaci obsahují jen opravy a ani do 24. prosince Rockstar pro GTA 6 nic svátečního neohlásil."},
+   "sources": ["https://ctcnews.ca/2026/12/22/gta-6-snow-not-live-footage-explained/", "https://www.ibtimes.sg/gta-6-christmas-update-snow-coming-vice-city-what-rockstar-has-actually-confirmed-97661", "https://endgametools.com/en/gta-6/news/gta-6-christmas", "https://gamerant.com/gta-6-snow-update-mod"]
+  },
+  {
+   "id": "holiday-snow-files",
+   "topic": "holiday",
+   "state": "leak",
+   "date": "2026-12-18",
+   "claim": {"en": "The game files contain unused snow effects", "cs": "V souborech hry jsou nepoužité efekty sněhu"},
+   "note": {"en": "Dataminers report snow materials in the files. Unused assets do not mean an update is coming, and Rockstar has said nothing about it.", "cs": "Dataminerové hlásí v souborech materiály sněhu. Nepoužité soubory ale neznamenají, že aktualizace přijde, a Rockstar k tomu nic neřekl."},
+   "sources": ["https://www.ibtimes.sg/gta-6-christmas-update-snow-coming-vice-city-what-rockstar-has-actually-confirmed-97661"]
+  },
+  {
+   "id": "holiday-snow-videos",
+   "topic": "holiday",
+   "state": "false",
+   "date": "2026-12-24",
+   "claim": {"en": "Videos of a snowy Vice City show a live update", "cs": "Videa se zasněženým Vice City ukazují živou aktualizaci"},
+   "note": {"en": "The footage was made with a mod menu on modified files. The fan-made snow mod covered by Game Rant on 24 December doesn't run on PS5 or Xbox either. There is no snow in the game you can play.", "cs": "Záběry vznikly v mod menu s upravenými soubory. Ani fanouškovský sněhový mod, o kterém 24. prosince psal Game Rant, na PS5 ani Xboxu nefunguje. Ve hře, kterou si můžeš zahrát, sníh není."},
+   "sources": ["https://ctcnews.ca/2026/12/22/gta-6-snow-not-live-footage-explained/", "https://www.ibtimes.sg/gta-6-christmas-update-snow-coming-vice-city-what-rockstar-has-actually-confirmed-97661", "https://gamerant.com/gta-6-snow-update-mod"]
+  },
+  {
+   "id": "holiday-key-lento-house",
+   "topic": "holiday",
+   "state": "confirmed",
+   "date": "2026-12-21",
+   "claim": {"en": "There is a decorated Christmas house in Key Lento", "cs": "V Key Lento stojí vánočně vyzdobený dům"},
+   "note": {"en": "It has been in the game since launch and lights up after sunset. It is a permanent part of the map, not a seasonal event.", "cs": "Je ve hře od vydání a po západu slunce se rozsvítí. Je to stálá součást mapy, ne sezónní událost."},
+   "sources": ["https://www.gtaboom.com/will-gta-6-get-a-christmas-update-heres-whats-in-leonida-right-now-9b5b", "https://ctcnews.ca/2026/12/22/gta-6-snow-not-live-footage-explained/"]
+  },
+  {
+   "id": "goty-2026",
+   "topic": "other",
+   "state": "confirmed",
+   "date": "2026-12-15",
+   "claim": {"en": "GTA 6 won Game of the Year at The Game Awards 2026", "cs": "GTA 6 vyhrálo Hru roku na The Game Awards 2026"},
+   "note": {"en": "Announced at the ceremony on 10 December.", "cs": "Vyhlášeno na ceremoniálu 10. prosince."},
+   "guide": "gta-6-game-awards-2026-game-of-the-year",
+   "sources": ["https://outsidergaming.com/gta-6-online-release-date/"]
+  }
+ ]
+}
