@@ -1840,3 +1840,4 @@ tr.tc-flash{animation:tcFlash 1.6s ease}
 
 @media (max-width:700px){.wle .wle__g::after{content:"›"}.wlg__map+.wlg__map{margin-left:0}}
 .wlg__h{flex-wrap:wrap}.wlg__map{white-space:normal}
+.wld__dots i{cursor:pointer}.wld__dots i:hover{transform:translateZ(10px) scale(1.35);border-color:hsl(var(--h) 90% 70%)}
