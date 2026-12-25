@@ -222,7 +222,7 @@
   const trkSave = () => store.set('trk', trk);
   // jednotky postupu: zaškrtávátko = 0/1, počítadlo (sběratelské) = n/max
   const units = (el) => (el.matches('[data-trk-n]') ? [Math.min(+trk[el.dataset.trkN] || 0, +el.dataset.max), +el.dataset.max] : [el.checked ? 1 : 0, 1]);
-  const trkUpdate = () => { $$('[data-trk-group]').forEach((g) => { const k = g.dataset.trkGroup; let done = 0, tot = 0; $$(`[data-trk^="${k}:"],[data-trk-n^="${k}:"]`).forEach((el) => { const [d, n] = units(el); done += d; tot += n; }); const ring = $('.ring', g); const p = tot ? Math.round((done / tot) * 100) : 0; if (ring) { ring.style.setProperty('--p', p); $('span', ring).textContent = p + '%'; } const txt = $('[data-trk-txt]', g); if (txt) txt.textContent = (S.progressTpl || '{a}/{b}').replace('{a}', done).replace('{b}', tot); }); };
+  const trkUpdate = () => { $$('[data-trk-group]').forEach((g) => { const k = g.dataset.trkGroup; let done = 0, tot = 0; const seen = new Set(); $$(`[data-trk^="${k}:"],[data-trk-n^="${k}:"]`).forEach((el) => { const id = el.dataset.trk || el.dataset.trkN; if (seen.has(id)) return; seen.add(id); const [d, n] = units(el); done += d; tot += n; }); const ring = $('.ring', g); const p = tot ? Math.round((done / tot) * 100) : 0; if (ring) { ring.style.setProperty('--p', p); $('span', ring).textContent = p + '%'; } const txt = $('[data-trk-txt]', g); if (txt) txt.textContent = (S.progressTpl || '{a}/{b}').replace('{a}', done).replace('{b}', tot); }); };
   $$('[data-trk]').forEach((c) => { c.checked = !!trk[c.dataset.trk]; c.closest('tr')?.classList.toggle('is-done', c.checked); c.addEventListener('change', () => { if (c.checked) trk[c.dataset.trk] = 1; else delete trk[c.dataset.trk]; trkSave(); $$('[data-trk]').forEach((o) => { if (o.dataset.trk === c.dataset.trk) { o.checked = c.checked; o.closest('tr')?.classList.toggle('is-done', c.checked); } }); trkUpdate(); }); });
   $$('[data-trk-n]').forEach((st) => { const k = st.dataset.trkN, max = +st.dataset.max, inp = $('input', st); const put = (v) => { v = Math.max(0, Math.min(max, Math.round(+v || 0))); if (v) trk[k] = v; else delete trk[k]; trkSave(); st._paint(); trkUpdate(); }; st._paint = () => { const v = Math.min(+trk[k] || 0, max); inp.value = v; st.classList.toggle('is-full', v >= max); st.closest('tr')?.classList.toggle('is-done', v >= max); }; st._paint(); st.addEventListener('click', (e) => { const b = e.target.closest('button[data-d]'); if (b) put((+trk[k] || 0) + +b.dataset.d); }); inp.addEventListener('change', () => put(inp.value)); inp.addEventListener('focus', () => inp.select()); });
   trkUpdate();
@@ -535,6 +535,18 @@
     if (!RM && matchMedia('(hover:hover)').matches) { const box = $('[data-sv-box]', sec); box.addEventListener('pointermove', (e) => { const r = box.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5; plane.style.setProperty('--rz', (-4 + x * 10).toFixed(2) + 'deg'); plane.style.setProperty('--rx', (42 - y * 12).toFixed(2) + 'deg'); }); box.addEventListener('pointerleave', () => { plane.style.removeProperty('--rz'); plane.style.removeProperty('--rx'); }); }
     sync();
   });
+
+  // ---------- Zápisník přírody: CSS 3D diorama (tečky podle zaškrtnutí wildlife:<klíč>), jen nezapsaná, náklon myší (ne s reduced-motion) ----------
+  $$('[data-wld]').forEach((sec) => {
+    const gs = $$('.wld__g', sec), stage = $('.wld__stage', sec); if (!gs.length) return;
+    const sync = () => gs.forEach((g) => { const dots = $$('i', g); let on = 0; dots.forEach((d) => { const c = document.querySelector(`[data-trk="wildlife:${d.dataset.k}"]`), v = !!(c && c.checked); d.classList.toggle('is-on', v); if (v) on++; }); g.classList.toggle('is-full', on === dots.length); const n = $('[data-wld-n]', g); if (n) n.textContent = on + '/' + dots.length; const h = document.querySelector(`[data-wlg-n="${g.dataset.wldG}"]`); if (h) h.textContent = on + '/' + dots.length; });
+    document.addEventListener('change', (e) => { if (e.target.matches && e.target.matches('[data-trk^="wildlife:"]')) sync(); });
+    document.addEventListener('click', (e) => { if (e.target.closest && e.target.closest('[data-trk-reset]')) setTimeout(sync, 30); });
+    gs.forEach((g, i) => g.addEventListener('keydown', (e) => { const d = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key]; if (!d) return; e.preventDefault(); const j = Math.max(0, Math.min(gs.length - 1, i + d)); g.tabIndex = -1; gs[j].tabIndex = 0; gs[j].focus(); }));
+    if (!RM && matchMedia('(hover:hover)').matches) { sec.addEventListener('pointermove', (e) => { const r = sec.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5; stage.style.setProperty('--rz', (-5 + x * 10).toFixed(2) + 'deg'); stage.style.setProperty('--rx', (50 - y * 12).toFixed(2) + 'deg'); }); sec.addEventListener('pointerleave', () => { stage.style.removeProperty('--rz'); stage.style.removeProperty('--rx'); }); }
+    sync();
+  });
+  $$('[data-wl-left]').forEach((c) => { const box = c.closest('[data-wl-list]'); if (box) c.addEventListener('change', () => box.classList.toggle('is-left', c.checked)); });
 
   // ---------- mapový stůl (CSS 3D) na stránkách návodů ----------
   $$('[data-mt3]').forEach((sec) => {
