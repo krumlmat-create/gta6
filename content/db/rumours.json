@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-25",
  "sources": [
   "https://www.vice.com/en/article/gta-6-pc-release-date-ps5-controller-rumor/",
   "https://www.dexerto.com/gta/gta-6-pc-speculation-picks-up-after-rockstar-test-apps-appear-on-steam-3435338/",
@@ -8,7 +8,9 @@
   "https://outsidergaming.com/gta-6-online-release-date/",
   "https://www.ibtimes.sg/gta-6-christmas-update-snow-coming-vice-city-what-rockstar-has-actually-confirmed-97661",
   "https://www.gtaboom.com/will-gta-6-get-a-christmas-update-heres-whats-in-leonida-right-now-9b5b",
-  "https://ctcnews.ca/2026/12/22/gta-6-snow-not-live-footage-explained/"
+  "https://ctcnews.ca/2026/12/22/gta-6-snow-not-live-footage-explained/",
+  "https://endgametools.com/en/gta-6/news/gta-6-christmas",
+  "https://gamerant.com/gta-6-snow-update-mod"
  ],
  "items": [
   {
@@ -109,10 +111,10 @@
    "id": "holiday-gta6-event",
    "topic": "holiday",
    "state": "false",
-   "date": "2026-12-22",
+   "date": "2026-12-24",
    "claim": {"en": "A winter snow event for GTA 6 starts on 22 December, first for GTA+ members", "cs": "Zimní událost se sněhem pro GTA 6 začne 22. prosince, nejdřív pro předplatitele GTA+"},
-   "note": {"en": "An unsourced social media post claimed this. 22 December came and went without any announcement, and the latest patch notes contain only fixes.", "cs": "Tvrdil to příspěvek na sociální síti bez zdroje. 22. prosinec proběhl bez jakéhokoli oznámení a poslední poznámky k aktualizaci obsahují jen opravy."},
-   "sources": ["https://ctcnews.ca/2026/12/22/gta-6-snow-not-live-footage-explained/", "https://www.ibtimes.sg/gta-6-christmas-update-snow-coming-vice-city-what-rockstar-has-actually-confirmed-97661"]
+   "note": {"en": "An unsourced social media post claimed this. 22 December came and went without any announcement, the latest patch notes contain only fixes, and by 24 December Rockstar still hadn't announced anything festive for GTA 6.", "cs": "Tvrdil to příspěvek na sociální síti bez zdroje. 22. prosinec proběhl bez jakéhokoli oznámení, poslední poznámky k aktualizaci obsahují jen opravy a ani do 24. prosince Rockstar pro GTA 6 nic svátečního neohlásil."},
+   "sources": ["https://ctcnews.ca/2026/12/22/gta-6-snow-not-live-footage-explained/", "https://www.ibtimes.sg/gta-6-christmas-update-snow-coming-vice-city-what-rockstar-has-actually-confirmed-97661", "https://endgametools.com/en/gta-6/news/gta-6-christmas", "https://gamerant.com/gta-6-snow-update-mod"]
   },
   {
    "id": "holiday-snow-files",
@@ -127,10 +129,10 @@
    "id": "holiday-snow-videos",
    "topic": "holiday",
    "state": "false",
-   "date": "2026-12-22",
+   "date": "2026-12-24",
    "claim": {"en": "Videos of a snowy Vice City show a live update", "cs": "Videa se zasněženým Vice City ukazují živou aktualizaci"},
-   "note": {"en": "The footage was made with a mod menu on modified files. There is no snow in the game you can play.", "cs": "Záběry vznikly v mod menu s upravenými soubory. Ve hře, kterou si můžeš zahrát, sníh není."},
-   "sources": ["https://ctcnews.ca/2026/12/22/gta-6-snow-not-live-footage-explained/", "https://www.ibtimes.sg/gta-6-christmas-update-snow-coming-vice-city-what-rockstar-has-actually-confirmed-97661"]
+   "note": {"en": "The footage was made with a mod menu on modified files. The fan-made snow mod covered by Game Rant on 24 December doesn't run on PS5 or Xbox either. There is no snow in the game you can play.", "cs": "Záběry vznikly v mod menu s upravenými soubory. Ani fanouškovský sněhový mod, o kterém 24. prosince psal Game Rant, na PS5 ani Xboxu nefunguje. Ve hře, kterou si můžeš zahrát, sníh není."},
+   "sources": ["https://ctcnews.ca/2026/12/22/gta-6-snow-not-live-footage-explained/", "https://www.ibtimes.sg/gta-6-christmas-update-snow-coming-vice-city-what-rockstar-has-actually-confirmed-97661", "https://gamerant.com/gta-6-snow-update-mod"]
   },
   {
    "id": "holiday-key-lento-house",

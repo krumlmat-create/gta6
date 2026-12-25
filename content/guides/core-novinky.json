@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "articles": [
   {
    "id": "gta-6-is-out-the-key-release-facts",
@@ -381,6 +381,20 @@
         "en": "Alinea Analytics year in review via TwistedVoxel",
         "cs": "Ročenka Alinea Analytics podle TwistedVoxel"
        }
+      ],
+      [
+       {
+        "en": "Data delivered by Akamai (from preloads opening on November 9 to launch on November 19)",
+        "cs": "Data doručená přes Akamai (od otevření předstahování 9. 11. do vydání 19. 11.)"
+       },
+       {
+        "en": "More than 1,990 petabytes – nearly 2 exabytes; console traffic on its network peaked at about 65 Tbps on launch day",
+        "cs": "Přes 1 990 petabajtů – skoro 2 exabajty; provoz konzolí v jeho síti vrcholil v den vydání na zhruba 65 Tbps"
+       },
+       {
+        "en": "Akamai (official blog, December 22)",
+        "cs": "Akamai (oficiální blog, 22. 12.)"
+       }
       ]
      ]
     },
@@ -453,9 +467,13 @@
     {
      "title": "Wolf's Gaming Blog – GTA 6 sales hit 61.8 million, generating $5.4 billion (analyst estimates)",
      "url": "https://wolfsgamingblog.com/2026/12/18/gta-6-sales-61-million-5-billion-revenue/"
+    },
+    {
+     "title": "Akamai – Everyone measured the GTAVI spike. Akamai helped deliver the game (December 22, 2026)",
+     "url": "https://www.akamai.com/blog/edge/akamai-delivered-gtavi-launch"
     }
    ],
-   "updated": "2026-12-20",
+   "updated": "2026-12-25",
    "legacyId": "prodeje-a-rekordy"
   },
   {

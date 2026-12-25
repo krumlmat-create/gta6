@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "articles": [
   {
    "id": "gta-6-collectibles-and-100-completion-exactly",
@@ -1700,6 +1700,14 @@
        "cs": "Wartham W-22 – odměna za první Bretův lovecký balíček."
       },
       {
+       "en": "Convict Kalinga .50 and Classique Emancipator Stallion – a unique .50 pistol at the end of the escape tunnel north of Leonida State Prison, and a tracker-free convertible with bulletproof tyres and windows behind garage code 120113 just west of Ambrosia.",
+       "cs": "Convict Kalinga .50 a Classique Emancipator Stallion – unikátní pistole ráže .50 na konci únikového tunelu severně od Leonida State Prison a kabriolet bez trackeru s neprůstřelnými pneumatikami a okny v garáži s kódem 120113 kousek západně od Ambrosie."
+      },
+      {
+       "en": "Hellspawn Comshot 12 – a unique shotgun (7-round magazine, can't be modified) for beating Satan in the Circles of Hell easter egg in Port Gellhorn.",
+       "cs": "Hellspawn Comshot 12 – unikátní brokovnice (zásobník na 7 nábojů, nejde upravovat) za poražení Satana v záhadě Circles of Hell v Port Gellhornu."
+      },
+      {
        "en": "Wyman's Cars (5 vehicles) – Ultimate Edition owners only.",
        "cs": "Wyman's Cars (5 vozů) – jen pro majitele Ultimate Edition."
       }
@@ -1809,10 +1817,27 @@
     {
      "title": "Insider Gaming – Fastest 6-star wanted level",
      "url": "https://insider-gaming.com/fastest-6-star-wanted-level-gta-6-escape"
+    },
+    {
+     "title": "Game Rant – GTA 6: Prison Tunnel Mystery Guide (Bulletproof Car & Unique Desert Eagle) (December 16, 2026)",
+     "url": "https://gamerant.com/gta-6-prison-break-tunnel-mystery-solution-code-bulletproof-car/"
+    },
+    {
+     "title": "GTALAB – Prison escape tunnel: Convict Kalinga .50 and the Emancipator Stallion (updated December 23, 2026)",
+     "url": "https://www.gtalab.gg/en/guides/convict-kalinga-prison-tunnel-emancipator-stallion"
+    },
+    {
+     "title": "Dot Esports – GTA 6 Satan fight: Circles of Hell location and Hellspawn shotgun (November 26, 2026)",
+     "url": "https://dotesports.com/gta/guides/gta-6-hell-satan-port-gellhorn"
     }
    ],
-   "updated": "2026-11-28",
-   "legacyId": "tajna-vozidla-a-zbrane"
+   "updated": "2026-12-25",
+   "legacyId": "tajna-vozidla-a-zbrane",
+   "related": [
+    "gta-6-prison-escape-tunnel-convict-kalinga-emancipator-stallion-120113",
+    "gta-6-circles-of-hell-satan-easter-egg-hellspawn-comshot",
+    "gta-6-president-russo-bunkers-codes-free-tank"
+   ]
   },
   {
    "id": "gta-6-cheats-how-to-unlock-and-enter",
@@ -3134,8 +3159,8 @@
     "cs": "Vánoční dům v GTA 6: kde je, loď Rudolph Tao a pudl Festive Poodle"
    },
    "summary": {
-    "en": "A stilt house on Key Lento's waterfront is decked out for Christmas all year round and is worth three WAiNK scans: the house, the Rudolph Tao speedboat and the Festive Poodle. Here's where to find it – and why there's no snow in GTA 6.",
-    "cs": "Dům na kůlech na nábřeží Key Lento je celý rok vyzdobený na Vánoce a vydá na tři skeny ve WAiNK: samotný dům, motorový člun Rudolph Tao a pudla Festive Poodle. Kde ho najdeš – a proč v GTA 6 sníh neuvidíš."
+    "en": "A stilt house on Key Lento's waterfront is decked out for Christmas all year round and is worth three WAiNK scans: the house, the Rudolph Tao speedboat and the Festive Poodle. Here's where to find it, what else you can do for Christmas in Leonida – and why there's no snow in GTA 6.",
+    "cs": "Dům na kůlech na nábřeží Key Lento je celý rok vyzdobený na Vánoce a vydá na tři skeny ve WAiNK: samotný dům, motorový člun Rudolph Tao a pudla Festive Poodle. Kde ho najdeš, co dalšího v Leonidě o Vánocích podniknout – a proč v GTA 6 sníh neuvidíš."
    },
    "tags": [
     "christmas",
@@ -3261,6 +3286,30 @@
     {
      "type": "h",
      "text": {
+      "en": "More ways to celebrate Christmas in Leonida",
+      "cs": "Další vánoční zážitky v Leonidě"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Catch the Candy fish: take the free Candy Cane Lure from the garage of the Anti Sugar Residence southwest of Ambrosia and fish from a boat on Lake Leonida – the whole route is in our fishing guide.",
+       "cs": "Chyť Candy fish: vezmi si zdarma nástrahu Candy Cane Lure z garáže u Anti Sugar Residence jihozápadně od Ambrosie a rybař z lodi na Lake Leonida – celý postup najdeš v našem návodu na rybaření."
+      },
+      {
+       "en": "Give a Benefactor Dubsta a festive livery: One-Eyed Willie's Auto Shop north of Lake Leonida (Ultimate Edition only) sells a Mystery Paint Job for $995, and on the Dubsta it comes out Christmas-themed. Reports differ on the design (red-and-green holly, or red and white with Santa on the hood) and on whether it's always the same, so treat the exact look as unconfirmed.",
+       "cs": "Dej Benefactor Dubsta vánoční polep: One-Eyed Willie's Auto Shop severně od Lake Leonida (jen v Ultimate Edition) nabízí za 995 $ Mystery Paint Job a na Dubstě vyjde ve vánočním stylu. Zprávy se liší v tom, jak přesně polep vypadá (červeno-zelený s cesmínou, nebo červeno-bílý se Santou na kapotě) a jestli je pokaždé stejný, takže přesný vzhled ber jako nepotvrzený."
+      },
+      {
+       "en": "Take the Rudolph Tao out on the water: if none of your vehicles has a tow bar, GamesRadar notes that you can fit one at a mod shop and then tow the boat's trailer to the water.",
+       "cs": "Vyvez Rudolph Tao na vodu: když žádné z tvých vozidel nemá tažné zařízení, podle GamesRadar ho namontuješ v autodílně a přívěs s lodí pak odtáhneš k vodě."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
       "en": "Is there snow or a Christmas event in GTA 6?",
       "cs": "Je v GTA 6 sníh nebo vánoční událost?"
      }
@@ -3268,8 +3317,8 @@
     {
      "type": "p",
      "text": {
-      "en": "No. As of December 24, 2026, Rockstar hasn't announced a holiday update, a Christmas mission or snow for GTA 6, and the patch notes up to the December 8 update don't mention any. Videos of a snowy Leonida come from modded copies of the game: a modder used a mod menu to switch on unused snow effects.",
-      "cs": "Ne. K 24. prosinci 2026 Rockstar pro GTA 6 neohlásil sváteční aktualizaci, vánoční misi ani sníh a nic takového nezmiňují ani poznámky k patchům až po aktualizaci z 8. prosince. Videa se zasněženou Leonidou pocházejí z upravených (modovaných) kopií hry: jeden modder v nich přes mod menu zapnul nepoužité sněhové efekty."
+      "en": "No. As of the morning of December 25, 2026, Rockstar hasn't announced a holiday update, a Christmas mission or snow for GTA 6, and the patch notes up to the December 8 update don't mention any. Videos of a snowy Leonida come from modded copies of the game: a modder used a mod menu to switch on unused snow effects.",
+      "cs": "Ne. K ránu 25. prosince 2026 Rockstar pro GTA 6 neohlásil sváteční aktualizaci, vánoční misi ani sníh a nic takového nezmiňují ani poznámky k patchům až po aktualizaci z 8. prosince. Videa se zasněženou Leonidou pocházejí z upravených (modovaných) kopií hry: jeden modder v nich přes mod menu zapnul nepoužité sněhové efekty."
      }
     },
     {
@@ -3282,8 +3331,8 @@
     {
      "type": "p",
      "text": {
-      "en": "You may have seen headlines telling players to visit this house on December 25. That's a fan theory, not an announcement: it rests on the Thanksgiving radio ad and on snow effects reportedly found in the game files, and the sites running it admit that Rockstar hasn't confirmed anything. The same goes for the 'winter event from December 22' with early access for GTA+ members – it started with a single social media post on December 16, and Rockstar hadn't announced any such event by December 24. Dropping by on Christmas Day costs nothing – just don't count on a surprise.",
-      "cs": "Možná jsi narazil na titulky, které hráčům radí zajet k tomuhle domu 25. prosince. Jde o teorii fanoušků, ne o oznámení: stojí na reklamě k Díkůvzdání v rádiu a na sněhových efektech, které se prý našly v souborech hry, a i weby, které ji šíří, přiznávají, že Rockstar nic nepotvrdil. Totéž platí pro „zimní akci od 22. prosince“ s dřívějším přístupem pro členy GTA+ – začala jediným příspěvkem na sociálních sítích 16. prosince a do 24. prosince Rockstar žádnou takovou akci neohlásil. Zastavit se tu na Boží hod nic nestojí – jen nepočítej s překvapením."
+      "en": "You may have seen headlines telling players to visit this house on December 25. That's a fan theory, not an announcement: it rests on the Thanksgiving radio ad and on snow effects reportedly found in the game files, and the sites running it admit that Rockstar hasn't confirmed anything. The same goes for the 'winter event from December 22' with early access for GTA+ members – it started with a single social media post on December 16, and Rockstar hadn't announced any such event by the morning of December 25. Dropping by on Christmas Day costs nothing – just don't count on a surprise.",
+      "cs": "Možná jsi narazil na titulky, které hráčům radí zajet k tomuhle domu 25. prosince. Jde o teorii fanoušků, ne o oznámení: stojí na reklamě k Díkůvzdání v rádiu a na sněhových efektech, které se prý našly v souborech hry, a i weby, které ji šíří, přiznávají, že Rockstar nic nepotvrdil. Totéž platí pro „zimní akci od 22. prosince“ s dřívějším přístupem pro členy GTA+ – začala jediným příspěvkem na sociálních sítích 16. prosince a do rána 25. prosince Rockstar žádnou takovou akci neohlásil. Zastavit se tu na Boží hod nic nestojí – jen nepočítej s překvapením."
      }
     },
     {
@@ -3298,7 +3347,9 @@
     "gta-6-waink-guide-scanning-locations-cars-animals",
     "rare-and-unique-cars-in-gta-6",
     "gta-6-marinas-docks-and-where-to-find-boats",
-    "gta-6-atlantis-sunken-ruins-radio-message"
+    "gta-6-atlantis-sunken-ruins-radio-message",
+    "fishing-in-gta-6-controls-lures-species",
+    "gta-6-car-customization-and-repairs-all-14"
    ],
    "sources": [
     {
@@ -3356,9 +3407,29 @@
     {
      "title": "Endgame Tools – GTA 6 Christmas: no snow or event yet, but a Christmas House (December 23, 2026)",
      "url": "https://endgametools.com/en/gta-6/news/gta-6-christmas"
+    },
+    {
+     "title": "GamesRadar – There may be no snow in Leonida this year, but you can still celebrate Christmas in GTA 6 (December 24, 2026)",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-christmas/"
+    },
+    {
+     "title": "Power Up Gaming – GTA 6 players can unlock a secret Christmas-themed G-Wagon (December 22, 2026)",
+     "url": "https://powerupgaming.co.uk/2026/12/22/gta-6-secret-christmas-themed-g-wagon/"
+    },
+    {
+     "title": "Leonida Bay – GTA 6 hides five Christmas easter eggs across Leonida (December 24, 2026)",
+     "url": "https://leonidabay.com/en/blog/gta-6-christmas-easter-eggs"
+    },
+    {
+     "title": "Magic Game World – GTA 6 One-Eyed Willie's location and how the $995 Mystery Paint Job works (December 11, 2026)",
+     "url": "https://www.magicgameworld.com/gta-6-one-eyed-willies-location-and-how-the-995-mystery-paint-job-works/"
+    },
+    {
+     "title": "Game Rant – GTA 6 snow update now feels unlikely, so a modder did it themselves (December 24, 2026)",
+     "url": "https://gamerant.com/gta-6-snow-update-mod"
     }
    ],
-   "updated": "2026-12-24"
+   "updated": "2026-12-25"
   },
   {
    "id": "gta-6-stranger-things-cave-manifest-canyon",
@@ -5222,6 +5293,629 @@
     }
    ],
    "updated": "2026-12-24"
+  },
+  {
+   "id": "gta-6-circles-of-hell-satan-easter-egg-hellspawn-comshot",
+   "slug": {
+    "en": "gta-6-satan-easter-egg-circles-of-hell-hellspawn-shotgun",
+    "cs": "satan-v-gta-6-circles-of-hell-brokovnice-hellspawn"
+   },
+   "chapter": "tajemstvi",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 Satan easter egg: Circles of Hell, max health and the Hellspawn Comshot 12",
+    "cs": "Satan v GTA 6: Circles of Hell, vyšší zdraví a brokovnice Hellspawn Comshot 12"
+   },
+   "summary": {
+    "en": "Hang out with two metalheads in a Port Gellhorn garage at night, ride their van to a bonfire in the woods and shoot your way through hell to Satan's throne. You get a permanent max-health boost, the unique Hellspawn Comshot 12 shotgun, a Circles of Hell top and new tattoo designs.",
+    "cs": "V noci se v garáži v Port Gellhorn připoj ke dvěma metalistům, nech se odvézt jejich dodávkou k ohni v lese a prostřílej se peklem až k Satanovu trůnu. Odměnou je trvale vyšší maximální zdraví, unikátní brokovnice Hellspawn Comshot 12, tričko Circles of Hell a nové motivy tetování."
+   },
+   "tags": [
+    "easter-egg",
+    "port-gellhorn",
+    "kelly",
+    "satan",
+    "boss",
+    "shotgun",
+    "health",
+    "tetovani"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Port Gellhorn hides one of the strangest side stories in GTA 6. Two metalheads spend their nights headbanging in a garage, and if you hang out with them, a painted van takes you to a bonfire in the woods – and from there straight to hell, where you have to knock Satan off his throne with a shotgun that never runs dry. It isn't part of the story, Jason and Lucia can both do it, and it pays out a permanent health boost.",
+      "cs": "Port Gellhorn skrývá jeden z nejpodivnějších vedlejších příběhů v GTA 6. Dva metalisti tu po nocích headbangují v garáži, a když s nimi chvíli posedíš, odveze tě pomalovaná dodávka k ohni v lese – a odtud rovnou do pekla, kde musíš brokovnicí s nekonečnou municí svrhnout Satana z trůnu. S příběhem to nesouvisí, zvládne to Jason i Lucia a odměnou je mimo jiné trvale vyšší zdraví."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where and when",
+      "cs": "Kde a kdy"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Port Gellhorn, Kelly County: a corner house on Gellhorn Ave in the north of town, close to the coast facing Draper Bay. It stands just north of the Kolt & Associates stash house and southwest of Hank's Waffles, and the wall says 'Welcome to the Hell hole'.",
+       "cs": "Port Gellhorn, Kelly County: rohový dům na Gellhorn Ave na severu města, kousek od pobřeží s výhledem na Draper Bay. Stojí kousek severně od skrýše Kolt & Associates a jihozápadně od Hank's Waffles a na zdi má nápis „Welcome to the Hell hole“."
+      },
+      {
+       "en": "Night only. When the event is on, the garage door is open, red light spills out and loud metal is playing. Guides give different windows (8 PM–5 AM, 10 PM–4 AM, midnight–4 AM) – between midnight and 4 AM it works according to all of them.",
+       "cs": "Jen v noci. Když je událost aktivní, jsou vrata garáže otevřená, ven proudí červené světlo a hraje hlasitý metal. Návody uvádějí různá okna (20:00–5:00, 22:00–4:00, půlnoc–4:00) – mezi půlnocí a čtvrtou ráno to podle všech funguje."
+      },
+      {
+       "en": "Go alone. With your partner in tow the garage stays shut, so split up first.",
+       "cs": "Přijď sám. S parťákem zůstane garáž zavřená, takže se nejdřív rozdělte."
+      },
+      {
+       "en": "Jason and Lucia can both do it. Most guides say it opens from Chapter 2 (PowerPyx lists no chapter requirement), so if the garage stays closed in Chapter 1, move the story on.",
+       "cs": "Zvládne to Jason i Lucia. Většina návodů uvádí, že se otevře od 2. kapitoly (PowerPyx žádnou podmínku neuvádí), takže když je garáž v 1. kapitole zavřená, posuň se v příběhu."
+      },
+      {
+       "en": "Door shut even at night? Leave the area and come back a little later.",
+       "cs": "Vrata jsou zavřená i v noci? Odjeď z okolí a za chvíli se vrať."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Step by step",
+      "cs": "Postup krok za krokem"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Walk into the garage. Two metalheads, Dave and Beelzebub, sit on the couch. Talk to them and keep it friendly: pick the positive answers, say you like the music, take the beer and don't mock them.",
+       "cs": "Vejdi do garáže. Na gauči sedí dva metalisti, Dave a Beelzebub. Dej se s nimi do řeči a buď přátelský: vybírej kladné odpovědi, pochval hudbu, vezmi si pivo a nedělej si z nich legraci."
+      },
+      {
+       "en": "Sit down with them and wait. After a few minutes their friend Steve – 'the serpent' – pulls up in a painted van. Go to the back of the van and choose Get In.",
+       "cs": "Sedni si k nim a čekej. Za pár minut přijede jejich kamarád Steve – „had“ – v pomalované dodávce. Jdi k zadním dveřím dodávky a vyber Get In."
+      },
+      {
+       "en": "The van takes you to a campsite in the woods outside Port Gellhorn, with a bonfire and a carved wooden throne. When the metalheads start chanting about a pretender on his dark throne, stand by the fire and hold L2/LT to look into the flames.",
+       "cs": "Dodávka tě odveze na tábořiště v lese za Port Gellhornem, kde hoří oheň a stojí vyřezávaný dřevěný trůn. Až metalisti začnou zpívat o uzurpátorovi na temném trůnu, postav se k ohni a podržením L2/LT se zadívej do plamenů."
+      },
+      {
+       "en": "You wake up in hell with a shotgun that never runs out of ammo. Fight through three burning areas full of demons; glowing portals take you from one to the next. Keep moving and shoot the small demons that sprint at you first – they're the most dangerous.",
+       "cs": "Probudíš se v pekle s brokovnicí, které nikdy nedojdou náboje. Probojuj se třemi hořícími oblastmi plnými démonů; z jedné do druhé tě přenesou zářící portály. Pořád se hýbej a jako první střílej malé démony, kteří se na tebe rozbíhají – jsou nejnebezpečnější."
+      },
+      {
+       "en": "The last portal leads to Satan's throne. How to beat him is below.",
+       "cs": "Poslední portál vede k Satanovu trůnu. Jak ho porazit, najdeš níže."
+      },
+      {
+       "en": "Once he's dead, you wake up at the campsite in daylight. Pick up the Hellspawn Comshot 12 lying by the wooden throne – it doesn't go into your loadout until you take it.",
+       "cs": "Po jeho porážce se probudíš za světla na tábořišti. Seber Hellspawn Comshot 12, která leží u dřevěného trůnu – do výbavy se ti sama nepřidá, dokud si ji nevezmeš."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "How to beat Satan",
+      "cs": "Jak porazit Satana"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Satan doesn't walk around or attack you directly. While his health bar is black he's shielded and your shots do nothing – instead he keeps summoning creatures, including bloated demons that explode when they get close.",
+      "cs": "Satan se nepohybuje a přímo neútočí. Dokud má ukazatel zdraví černý, je chráněný a tvoje rány nic nedělají – místo toho pořád vyvolává další stvoření, mimo jiné nafouklé démony, kteří u tebe vybuchnou."
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Kill what he summons, above all the exploding demons. Guides describe the creatures a little differently (exploding demons, black goats, sheep), but the rule is the same: thin out the summons until his bar turns red.",
+       "cs": "Zabíjej, co vyvolá, hlavně vybuchující démony. Návody ta stvoření popisují trochu jinak (vybuchující démoni, černé kozy, ovce), pravidlo je ale stejné: prořeď je, dokud ukazatel nezčervená."
+      },
+      {
+       "en": "While the bar is red, unload the shotgun into Satan. When it turns black again, clear the next wave and repeat until he falls.",
+       "cs": "Dokud je ukazatel červený, vyprázdni do Satana brokovnici. Až zase zčerná, vyčisti další vlnu a opakuj, dokud nepadne."
+      },
+      {
+       "en": "Circle the arena and keep your distance from the exploders. One blast in a crowd can take out several enemies at once.",
+       "cs": "Krouž po aréně a drž se od vybuchujících démonů dál. Jeden výbuch v hloučku dokáže sejmout několik nepřátel najednou."
+      },
+      {
+       "en": "Ammo is unlimited, so you never need to stop and look for more.",
+       "cs": "Munice je neomezená, takže nemusíš nic hledat ani šetřit."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "If you die in hell, you wake up at the campsite. Don't walk away: use the wooden throne (the Eat option) to go back in – you'll have to clear the first areas again. Leaving the campsite before Satan is dead ends the attempt with no rewards.",
+      "cs": "Když v pekle zemřeš, probudíš se na tábořišti. Neodcházej: u dřevěného trůnu vyber Eat a vrátíš se zpátky – první oblasti ale musíš projít znovu. Když tábořiště opustíš dřív, než Satan padne, pokus skončí bez odměny."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards",
+      "cs": "Odměny"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Reward",
+       "cs": "Odměna"
+      },
+      {
+       "en": "Note",
+       "cs": "Poznámka"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Permanent max-health boost",
+        "cs": "Trvale vyšší maximální zdraví"
+       },
+       {
+        "en": "Your maximum health goes up for good. No guide gives a confirmed figure.",
+        "cs": "Maximální zdraví se ti natrvalo zvýší. Ověřené číslo žádný návod neuvádí."
+       }
+      ],
+      [
+       {
+        "en": "Hellspawn Comshot 12",
+        "cs": "Hellspawn Comshot 12"
+       },
+       {
+        "en": "A unique version of the Goodwin Comshot 12 combat shotgun with a 7-round magazine. You can't modify it, and gun stores don't sell it.",
+        "cs": "Unikátní verze bojové brokovnice Goodwin Comshot 12 se zásobníkem na 7 nábojů. Nejde upravovat a v obchodech se zbraněmi ji nekoupíš."
+       }
+      ],
+      [
+       {
+        "en": "Circles of Hell top",
+        "cs": "Tričko Circles of Hell"
+       },
+       {
+        "en": "A new piece for your wardrobe.",
+        "cs": "Nový kus do šatníku."
+       }
+      ],
+      [
+       {
+        "en": "Demon tattoo designs",
+        "cs": "Motivy tetování s démony"
+       },
+       {
+        "en": "New designs you can then get at tattoo parlors.",
+        "cs": "Nové motivy, které si pak necháš udělat v tetovacích studiích."
+       }
+      ],
+      [
+       {
+        "en": "The metalheads' van",
+        "cs": "Dodávka metalistů"
+       },
+       {
+        "en": "Their painted Bravado van is a Standout Vehicle – PowerPyx lists it as the Fine Art Circles of Hell Youga. Scan it with WAiNK, or take it from outside the house afterwards.",
+        "cs": "Jejich pomalovaná dodávka Bravado patří mezi Standout Vehicles – PowerPyx ji uvádí jako Fine Art Circles of Hell Youga. Naskenuj ji ve WAiNK, nebo si ji potom vezmi před domem."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "No source mentions a trophy for this easter egg, and none says whether you can repeat it – so pick up the shotgun before you leave the campsite.",
+      "cs": "Žádný zdroj u téhle záhady neuvádí trofej ani to, jestli jde zopakovat – brokovnici si proto seber dřív, než z tábořiště odejdeš."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-health-stamina-and-training-strength-cardio",
+    "gta-6-kolt-associates-hideouts-safe-codes-la-cascara-motel",
+    "how-tattoo-shops-gta-6",
+    "rare-vehicles-and-unique-weapons-in-gta-6",
+    "rare-and-unique-cars-in-gta-6",
+    "gta-6-backrooms-easter-egg-lake-tallaloko-max-stamina-mind-maze"
+   ],
+   "sources": [
+    {
+     "title": "PowerPyx – GTA 6 Circles of Hell Easter Egg Walkthrough (December 24, 2026)",
+     "url": "https://www.powerpyx.com/gta-6-circles-of-hell-easter-egg-walkthrough"
+    },
+    {
+     "title": "Dot Esports – GTA 6 Satan fight: Circles of Hell location and Hellspawn shotgun (November 26, 2026)",
+     "url": "https://dotesports.com/gta/guides/gta-6-hell-satan-port-gellhorn"
+    },
+    {
+     "title": "MetaForge – GTA 6 Satan easter egg: permanent health and the free Hellspawn shotgun (updated December 13, 2026)",
+     "url": "https://metaforge.app/gta-6/gta-6-defeat-satan-guide"
+    },
+    {
+     "title": "Cut.pro – GTA 6 Satan: where to find Satan in Circles of Hell and how to beat him (November 26, 2026)",
+     "url": "https://cut.pro/en/blog/gta-6-hell-satan-circles-of-hell-2026"
+    },
+    {
+     "title": "Dexerto – GTA 6 Satan Easter egg: how to find and beat the Circles of Hell boss",
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/satan-easter-egg/"
+    }
+   ],
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "gta-6-prison-escape-tunnel-convict-kalinga-emancipator-stallion-120113",
+   "slug": {
+    "en": "gta-6-prison-tunnel-garage-code-120113-emancipator-stallion",
+    "cs": "tunel-z-veznice-v-gta-6-kod-garaze-120113-emancipator-stallion"
+   },
+   "chapter": "tajemstvi",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 prison escape tunnel: garage code 120113, the Convict Kalinga .50 and the Emancipator Stallion",
+    "cs": "Únikový tunel z věznice v GTA 6: kód garáže 120113, Convict Kalinga .50 a Emancipator Stallion"
+   },
+   "summary": {
+    "en": "A building just north of Leonida State Prison hides a failed escape tunnel. At its end lie a unique .50 pistol and a business card with code 120113, which opens a guarded garage west of Ambrosia with a tracker-free Stallion that has bulletproof tyres and windows.",
+    "cs": "Budova kousek severně od Leonida State Prison skrývá nepovedený únikový tunel. Na jeho konci leží unikátní pistole ráže .50 a vizitka s kódem 120113. Ten otevře hlídanou garáž západně od Ambrosie se Stallionem bez trackeru, který má neprůstřelné pneumatiky a okna."
+   },
+   "tags": [
+    "easter-egg",
+    "kelly",
+    "prison",
+    "garage-code",
+    "unique-weapon",
+    "unique-car",
+    "ambrosia"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Somebody tried to dig their way out of Leonida State Prison – and didn't make it. The tunnel is still there, and following it pays off twice: a unique hand cannon next to the would-be escapee, and a garage code that leads to the custom muscle car his accomplices had waiting for him.",
+      "cs": "Někdo se pokusil prokopat ven z Leonida State Prison – a nepovedlo se mu to. Tunel tam pořád je a vyplatí se ho projít hned dvakrát: vedle nešťastného uprchlíka leží unikátní těžká pistole a jeho vizitka tě dovede ke garáži s upraveným muscle carem, který pro něj komplicové chystali."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Part 1: the tunnel",
+      "cs": "1. část: tunel"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Head to the building just north of Leonida State Prison in Kelly County – Game Rant describes it as a red barn.",
+       "cs": "Zamiř k budově kousek severně od Leonida State Prison v Kelly County – Game Rant ji popisuje jako červenou stodolu."
+      },
+      {
+       "en": "Come alone. If the door won't open, your partner is with you – choose Split Up in the partner menu first.",
+       "cs": "Přijď sám. Když dveře nejdou otevřít, je s tebou parťák – nejdřív v nabídce parťáka vyber Split Up."
+      },
+      {
+       "en": "Go in through the side door. A workbench holds a map of the prison, and a hatch in the floor with a ladder leads down into the tunnel.",
+       "cs": "Vejdi bočními dveřmi. Na ponku leží mapa věznice a poklop v podlaze s žebříkem vede dolů do tunelu."
+      },
+      {
+       "en": "Follow the tunnel to the end. It's partly flooded and caved in, and at the dead end an inmate's body lies under fallen beams.",
+       "cs": "Projdi tunel až na konec. Je zčásti zatopený a zavalený a ve slepém konci leží pod spadlými trámy tělo vězně."
+      },
+      {
+       "en": "Pick up the Convict Kalinga .50 next to him and take the Anthony's Auto Repair business card. The garage code 120113 is on the back – the card is easy to miss, so don't leave without it.",
+       "cs": "Seber vedle něj Convict Kalinga .50 a vezmi si vizitku Anthony's Auto Repair. Na její zadní straně je kód garáže 120113 – vizitka se snadno přehlédne, tak bez ní neodcházej."
+      },
+      {
+       "en": "On the way back you overhear his accomplices talking about the failed escape, and the hatch above you is now boarded up. Shoot the planks to get out.",
+       "cs": "Cestou zpátky zaslechneš jeho komplice, jak se baví o nepovedeném útěku, a poklop nad tebou je teď zatlučený prkny. Prostřel je a dostaneš se ven."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Part 2: the garage with code 120113",
+      "cs": "2. část: garáž s kódem 120113"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Drive to the small house with a wooden garage just west of Ambrosia, on the Frogswater side of Kelly County.",
+       "cs": "Dojeď k malému domu s dřevěnou garáží kousek západně od Ambrosie, na straně k Frogswater v Kelly County."
+      },
+      {
+       "en": "Armed men guard the yard. Take them out or sneak past. Guns you pick up from them are only borrowed – you lose them if you die.",
+       "cs": "Dvůr hlídají ozbrojení muži. Vyřiď je, nebo se kolem nich proplíž. Zbraně, které po nich sebereš, máš jen půjčené – když zemřeš, přijdeš o ně."
+      },
+      {
+       "en": "Find the keypad on the side of the garage near the side door (guides place it slightly differently, so walk around the garage if you can't see it) and enter 120113.",
+       "cs": "Na boku garáže u bočních dveří najdi klávesnici (návody ji umisťují trochu různě, takže když ji nevidíš, obejdi garáž) a zadej 120113."
+      },
+      {
+       "en": "Inside waits the Classique Emancipator Stallion. It's locked and alarmed, so expect the alarm to go off when you break in.",
+       "cs": "Uvnitř čeká Classique Emancipator Stallion. Je zamčený a má alarm, takže počítej s tím, že se při vloupání rozječí."
+      },
+      {
+       "en": "Register it to keep it. It has no tracker, so Moses in Port Gellhorn will take it (if it's your first registration, it's free), and from Chapter 3 a Pay 'n' Spray can do it too. The vehicle scan lists $10,650 for registration. Until then it's only a temporary car that you lose if you die, get busted or restart.",
+       "cs": "Aby ti zůstal, zaregistruj ho. Nemá tracker, takže ho vezme Moses v Port Gellhornu (pokud je to tvoje první registrace, je zdarma), a od 3. kapitoly to zvládne i Pay 'n' Spray. Sken vozidla uvádí za registraci 10 650 $. Do té doby je to jen dočasné auto, o které přijdeš, když zemřeš, tě zatknou nebo restartuješ."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards",
+      "cs": "Odměny"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Reward",
+       "cs": "Odměna"
+      },
+      {
+       "en": "What you get",
+       "cs": "Co dostaneš"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Convict Kalinga .50",
+        "cs": "Convict Kalinga .50"
+       },
+       {
+        "en": "A unique version of the Fairview Kalinga .50 hand cannon. Game Rant mentions a flashlight attachment.",
+        "cs": "Unikátní verze těžké pistole Fairview Kalinga .50. Podle Game Rant má svítilnu."
+       }
+      ],
+      [
+       {
+        "en": "Classique Emancipator Stallion",
+        "cs": "Classique Emancipator Stallion"
+       },
+       {
+        "en": "A custom '68 Classique Stallion convertible with its own paint job, nitrous already fitted and no tracker. Its tyres and windows are bulletproof – but it has no roof, so you're still exposed from above. Sell value: $2,900.",
+        "cs": "Upravený kabriolet '68 Classique Stallion s vlastním lakem, namontovaným nitrem a bez trackeru. Pneumatiky a okna má neprůstřelné – střechu ale nemá, takže shora jsi pořád zranitelný. Prodejní cena: 2 900 $."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Forgot the code? GTA BOOM found a photo of the card in your phone's Gallery, in the Clues folder.",
+      "cs": "Zapomněl jsi kód? GTA BOOM našel fotku vizitky v telefonu v Galerii, ve složce Clues."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Guides don't say which chapter the tunnel opens in. If the building stays locked even when you're alone, carry on with the story and try again later.",
+      "cs": "Návody neuvádějí, od které kapitoly je tunel přístupný. Když zůstane budova zamčená, i když jsi sám, pokračuj v příběhu a zkus to později."
+     }
+    }
+   ],
+   "related": [
+    "rare-vehicles-and-unique-weapons-in-gta-6",
+    "gta-6-trackers-and-registration-how-to-keep",
+    "how-to-steal-cars-in-gta-6-waink",
+    "vid-hidden-weapon-variants-chapter-1-names",
+    "rare-and-unique-cars-in-gta-6",
+    "gta-6-circles-of-hell-satan-easter-egg-hellspawn-comshot"
+   ],
+   "sources": [
+    {
+     "title": "Game Rant – GTA 6: Prison Tunnel Mystery Guide (Bulletproof Car & Unique Desert Eagle) (December 16, 2026)",
+     "url": "https://gamerant.com/gta-6-prison-break-tunnel-mystery-solution-code-bulletproof-car/"
+    },
+    {
+     "title": "GTA BOOM – GTA 6 Classique Emancipator Stallion location and garage code (updated December 19, 2026)",
+     "url": "https://www.gtaboom.com/gta-6-classique-emancipator-stallion-location-ae82"
+    },
+    {
+     "title": "AlcastHQ – GTA 6 Emancipator Stallion: garage code 120113 and location (December 18, 2026)",
+     "url": "https://alcasthq.com/gta-6-emancipator-stallion/"
+    },
+    {
+     "title": "GTALAB – Prison escape tunnel: Convict Kalinga .50 and the Emancipator Stallion (updated December 23, 2026)",
+     "url": "https://www.gtalab.gg/en/guides/convict-kalinga-prison-tunnel-emancipator-stallion"
+    }
+   ],
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "gta-6-backrooms-easter-egg-lake-tallaloko-max-stamina-mind-maze",
+   "slug": {
+    "en": "gta-6-backrooms-easter-egg-max-stamina-mind-maze-tattoo",
+    "cs": "backrooms-v-gta-6-kontejner-u-lake-tallaloko-vydrz-a-tetovani"
+   },
+   "chapter": "tajemstvi",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 Backrooms easter egg: the Lake Tallaloko container, max stamina and the Mind Maze tattoo",
+    "cs": "Backrooms v GTA 6: kontejner u Lake Tallaloko, vyšší výdrž a tetování Mind Maze"
+   },
+   "summary": {
+    "en": "An open orange shipping container at an excavation site on Lake Tallaloko hides a mystery item marked ???. Try it and you end up in a Backrooms-style maze – find your way out for a permanent max-stamina boost and the Mind Maze tattoo.",
+    "cs": "Otevřený oranžový kontejner na výkopišti u Lake Tallaloko skrývá záhadnou věc označenou ???. Vyzkoušej ji a ocitneš se v bludišti ve stylu Backrooms – když z něj najdeš cestu ven, získáš trvale vyšší maximální výdrž a tetování Mind Maze."
+   },
+   "tags": [
+    "easter-egg",
+    "lummox",
+    "lake-tallaloko",
+    "backrooms",
+    "stamina",
+    "tetovani"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "about 10 min",
+    "cs": "asi 10 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Fans call it the Backrooms, after the internet horror legend; others call it the mushroom trip. Either way, a shipping container on the shore of Lake Tallaloko sends Jason on a short hallucination through endless rooms, floating containers and flooded corridors – and it's one of the few ways to raise your maximum stamina for good.",
+      "cs": "Fanoušci tomu říkají Backrooms podle internetové hororové legendy, jiní zase houbový trip. Tak či onak, lodní kontejner na břehu Lake Tallaloko pošle Jasona na krátkou halucinaci nekonečnými místnostmi, plovoucími kontejnery a zatopenými chodbami – a je to jeden z mála způsobů, jak si natrvalo zvýšit maximální výdrž."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where to find it",
+      "cs": "Kde ho najdeš"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Lummox County: the excavation site on the east shore of Lake Tallaloko, a short way north of Millport. Look for boxes, pallets and a short row of shipping containers.",
+       "cs": "Lummox County: výkopiště na východním břehu Lake Tallaloko, kousek severně od Millportu. Hledej bedny, palety a krátkou řadu lodních kontejnerů."
+      },
+      {
+       "en": "The right one is the open orange container on the right side of the site. The locked yellow container nearby is the wrong one.",
+       "cs": "Správný je otevřený oranžový kontejner na pravé straně výkopiště. Zamčený žlutý kontejner opodál to není."
+      },
+      {
+       "en": "It's available shortly after the prologue as Jason. PowerPyx and GTA Boss say Lucia can do it too once she's playable; other guides only show Jason.",
+       "cs": "Za Jasona je přístupný krátce po prologu. Podle PowerPyx a GTA Boss to zvládne i Lucia, jakmile za ni můžeš hrát; ostatní návody ukazují jen Jasona."
+      },
+      {
+       "en": "Any time of day works. In daylight a few people drink outside the container – just walk past them. At night floodlights light up the site.",
+       "cs": "Funguje to v kteroukoli denní dobu. Přes den před kontejnerem popíjí pár lidí – prostě je obejdi. V noci výkopiště osvětlují reflektory."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Step by step",
+      "cs": "Postup krok za krokem"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Save in a safehouse first – once the trip starts there's no way to quit, you have to finish the route.",
+       "cs": "Nejdřív ulož hru v úkrytu – jakmile trip začne, nedá se odejít a musíš trasu dokončit."
+      },
+      {
+       "en": "Walk to the far end of the orange container and interact with the item marked ??? on the table. A short scene plays, the hallucination begins and the door shuts behind you.",
+       "cs": "Dojdi na konec oranžového kontejneru a interaguj s věcí označenou ??? na stole. Spustí se krátká scéna, začne halucinace a dveře se za tebou zavřou."
+      },
+      {
+       "en": "Go from container to container until you reach a circuit breaker. Switching it changes the lights and opens the way on.",
+       "cs": "Procházej z kontejneru do kontejneru, až narazíš na jistič. Když ho přepneš, změní se světla a otevře se cesta dál."
+      },
+      {
+       "en": "Cross the floating logs, then climb the big room of floating containers using the pallets and logs. The exit at the very top is fake – it drops you into water.",
+       "cs": "Přejdi po plovoucích kládách a pak po paletách a kládách vyšplhej nahoru ve velké místnosti s plovoucími kontejnery. Východ úplně nahoře je falešný – spadneš z něj do vody."
+      },
+      {
+       "en": "Swim on through the flooded containers without dawdling – most guides say your breath is limited here – and get past the burning container to the last door.",
+       "cs": "Bez zdržování plav dál zatopenými kontejnery – podle většiny návodů ti tu dochází dech – a proklouzni kolem hořícího kontejneru k posledním dveřím."
+      },
+      {
+       "en": "At the high ledge, take the Jump prompt. Jason comes round back at the table in the container, and a lot of in-game time has passed.",
+       "cs": "Na vysoké římse potvrď výzvu Jump. Jason se probere zpátky u stolu v kontejneru a venku mezitím uběhlo hodně herního času."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards",
+      "cs": "Odměny"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "A permanent boost to your maximum stamina.",
+       "cs": "Trvale vyšší maximální výdrž."
+      },
+      {
+       "en": "The Mind Maze tattoo, a design for the left leg.",
+       "cs": "Tetování Mind Maze, motiv na levou nohu."
+      },
+      {
+       "en": "No cash and, according to GTA Scoop, no trophy.",
+       "cs": "Žádné peníze a podle GTA Scoop ani trofej."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "The route takes about ten minutes. Guides describe the item differently – a pill, a box of food, mushrooms – but whatever it is, it's the only thing on that table marked ???.",
+      "cs": "Celá trasa zabere asi deset minut. Návody tu věc popisují různě – pilulka, krabička s jídlem, houby – ať je to cokoli, je to jediná věc na tom stole označená ???."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Sources disagree on two details: whether you can actually run out of breath in the flooded section, and whether Lucia can do it. The location and the rewards match across all of them.",
+      "cs": "Zdroje se rozcházejí ve dvou detailech: jestli ti v zatopené části opravdu může dojít dech a jestli to zvládne i Lucia. Místo a odměny se ale shodují u všech."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-health-stamina-and-training-strength-cardio",
+    "gta-6-evergreen-cabin-code-7304-tallaloko-knife",
+    "how-tattoo-shops-gta-6",
+    "gta-6-circles-of-hell-satan-easter-egg-hellspawn-comshot",
+    "gta-6-pet-cemetery-ghost-cat-gomez-zombie-deer-tattoo"
+   ],
+   "sources": [
+    {
+     "title": "Game Rant – This strange GTA 6 easter egg takes you to the Backrooms (November 22, 2026)",
+     "url": "https://gamerant.com/gta-6-where-to-find-the-backrooms-dimension/"
+    },
+    {
+     "title": "Zero1 Gaming – GTA 6 Backrooms easter egg: how to enter and escape (November 25, 2026)",
+     "url": "https://zero1gaming.io/guides/gta-6-backrooms-easter-egg-how-to-enter-and-escape"
+    },
+    {
+     "title": "GTA6Info wiki – Backrooms Easter Egg (edited November 29, 2026)",
+     "url": "https://gta6info.com/wiki/Backrooms_Easter_Egg"
+    },
+    {
+     "title": "NoobFeed – GTA 6 Backrooms easter egg (December 3, 2026)",
+     "url": "https://www.noobfeed.com/articles/gta-6-backrooms-easter-egg"
+    },
+    {
+     "title": "Every Easter Egg – Backrooms easter egg in GTA 6 (updated December 23, 2026)",
+     "url": "https://everyeasteregg.com/egg/backrooms"
+    }
+   ],
+   "updated": "2026-12-25"
   }
  ]
 }

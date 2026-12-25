@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "note": "Nástěnka záhad (/mysteries/). Fakta jen z našich návodů (pole guide), zdroje se berou z nich. area/trail = id oblastí ze src/mapdata.mjs (AREAS). state: solved | partial | open. threads.kind: unsolved | theory | rumor | unconfirmed.",
  "items": [
   {
@@ -135,6 +135,30 @@
    "req": { "en": "Spot the cat twice on different days; the candles only at night", "cs": "Zahlédnout kočku dvakrát v různé dny; svíčky jen v noci" },
    "reward": { "en": "Jason's Zombie Deer Motif tattoo, cash, a WAiNK Curiosity and Gomez", "cs": "Jasonovo tetování Zombie Deer Motif, hotovost, Curiosity ve WAiNK a Gomez" },
    "threads": [{ "kind": "unconfirmed", "text": { "en": "Petting Gomez reportedly gives a Focus boost – only one source so far.", "cs": "Pohlazení Gomeze prý přidá Focus – zatím jen jeden zdroj." } }]
+  },
+  {
+   "id": "circles-of-hell", "guide": "gta-6-circles-of-hell-satan-easter-egg-hellspawn-comshot", "area": "port-gellhorn", "state": "solved",
+   "name": { "en": "Satan's throne", "cs": "Satanův trůn" },
+   "hook": { "en": "Two metalheads headbang in a red-lit Port Gellhorn garage at night. Their friend 'the serpent' drives you to a bonfire in the woods – and the flames show you hell.", "cs": "Dva metalisti v noci headbangují v garáži v Port Gellhornu zalité červeným světlem. Jejich kamarád „had“ tě odveze k ohni v lese – a v plamenech uvidíš peklo." },
+   "req": { "en": "At night (safest between midnight and 4 AM), alone, from Chapter 2", "cs": "V noci (nejjistěji mezi půlnocí a 4:00), sám, od 2. kapitoly" },
+   "reward": { "en": "Permanent max health, the Hellspawn Comshot 12, a Circles of Hell top and demon tattoos", "cs": "Trvale vyšší zdraví, Hellspawn Comshot 12, tričko Circles of Hell a tetování s démony" },
+   "threads": [{ "kind": "unconfirmed", "text": { "en": "How much max health you gain isn't confirmed – one guide says about 6%.", "cs": "O kolik se zvýší maximální zdraví, není potvrzené – jeden návod uvádí asi 6 %." } }]
+  },
+  {
+   "id": "prison-tunnel", "guide": "gta-6-prison-escape-tunnel-convict-kalinga-emancipator-stallion-120113", "area": "ambrosia", "trail": ["kelly-county", "ambrosia"], "state": "solved",
+   "name": { "en": "The prison escape tunnel", "cs": "Únikový tunel z věznice" },
+   "hook": { "en": "A barn north of Leonida State Prison with a prison map on the workbench, a hatch down to a flooded tunnel and an inmate who never made it out.", "cs": "Stodola severně od Leonida State Prison s mapou věznice na ponku, poklop do zatopeného tunelu a vězeň, který se ven už nedostal." },
+   "req": { "en": "Go alone; garage code 120113 from the business card", "cs": "Přijít sám; kód garáže 120113 z vizitky" },
+   "reward": { "en": "Convict Kalinga .50 and the bulletproof Classique Emancipator Stallion", "cs": "Convict Kalinga .50 a neprůstřelný Classique Emancipator Stallion" },
+   "threads": [{ "kind": "unconfirmed", "text": { "en": "Guides disagree on how much of the Stallion is bulletproof: tyres and windows for sure, the body only according to one source.", "cs": "Návody se neshodnou, co všechno je na Stallionu neprůstřelné: pneumatiky a okna určitě, karoserie jen podle jednoho zdroje." } }]
+  },
+  {
+   "id": "backrooms", "guide": "gta-6-backrooms-easter-egg-lake-tallaloko-max-stamina-mind-maze", "area": "lake-tallaloko", "state": "solved",
+   "name": { "en": "The Backrooms container", "cs": "Kontejner Backrooms" },
+   "hook": { "en": "An orange container at a lakeside dig, a mystery item marked ??? – and a maze of floating containers and flooded rooms with no way to quit.", "cs": "Oranžový kontejner na výkopišti u jezera, záhadná věc označená ??? – a bludiště plovoucích kontejnerů a zatopených místností, ze kterého se nedá odejít." },
+   "req": { "en": "Shortly after the prologue, as Jason", "cs": "Krátce po prologu, za Jasona" },
+   "reward": { "en": "Permanent max stamina and the Mind Maze tattoo", "cs": "Trvale vyšší výdrž a tetování Mind Maze" },
+   "threads": [{ "kind": "unconfirmed", "text": { "en": "Whether Lucia can do it too – PowerPyx and GTA Boss say yes, other guides only show Jason.", "cs": "Jestli to zvládne i Lucia – PowerPyx a GTA Boss tvrdí, že ano, ostatní návody ukazují jen Jasona." } }]
   }
  ]
 }

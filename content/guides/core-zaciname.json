@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "articles": [
   {
    "id": "how-to-save-in-gta-6-15-slots",
@@ -1574,6 +1574,33 @@
      ]
     },
     {
+     "type": "h",
+     "text": {
+      "en": "Permanent boosts from secrets",
+      "cs": "Trvalé bonusy ze záhad"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Max health: beat Satan in the Circles of Hell easter egg in Port Gellhorn (at night, alone, from Chapter 2).",
+       "cs": "Maximální zdraví: poraž Satana v záhadě Circles of Hell v Port Gellhornu (v noci, sám, od 2. kapitoly)."
+      },
+      {
+       "en": "Max stamina: finish the Backrooms trip in the orange container by Lake Tallaloko (available shortly after the prologue).",
+       "cs": "Maximální výdrž: dokonči trip Backrooms v oranžovém kontejneru u Lake Tallaloko (přístupný krátce po prologu)."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Both are one-off rewards on top of what you build up in the gym.",
+      "cs": "Obojí jsou jednorázové odměny navíc k tomu, co natrénuješ v posilovně."
+     }
+    },
+    {
      "type": "p",
      "text": {
       "en": "Healing: the fastest option is Zombix medicine (buy it in stores, find it around the world, use it from the loadout menu). Food, drinks and sleeping in a safehouse also help. Protein bars, sodas and sleep restore stamina. Adrenaline temporarily tops up both health and stamina.",
@@ -1611,10 +1638,23 @@
     {
      "title": "outputlag – GTA 6 Beginner Tips",
      "url": "https://outputlag.com/guides/gta-6-beginner-tips/"
+    },
+    {
+     "title": "Dot Esports – GTA 6 Satan fight: Circles of Hell location and Hellspawn shotgun (November 26, 2026)",
+     "url": "https://dotesports.com/gta/guides/gta-6-hell-satan-port-gellhorn"
+    },
+    {
+     "title": "Zero1 Gaming – GTA 6 Backrooms easter egg: how to enter and escape (November 25, 2026)",
+     "url": "https://zero1gaming.io/guides/gta-6-backrooms-easter-egg-how-to-enter-and-escape"
     }
    ],
-   "updated": "2026-11-28",
-   "legacyId": "zdravi-vydrz-fitness"
+   "updated": "2026-12-25",
+   "legacyId": "zdravi-vydrz-fitness",
+   "related": [
+    "gta-6-circles-of-hell-satan-easter-egg-hellspawn-comshot",
+    "gta-6-backrooms-easter-egg-lake-tallaloko-max-stamina-mind-maze",
+    "vid-fitness-buffs-focus-gym-fridge-fishing"
+   ]
   },
   {
    "id": "gta-6-phone-apps-what-each-one-does",

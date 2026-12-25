@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "articles": [
   {
    "id": "jason-duval-and-lucia-caminos-who-are-gta",
@@ -455,6 +455,13 @@
       "en": "Once you finish, the story doesn't continue: after the credits the game takes you back to just before the final mission. From there you can keep playing in free roam – complete the map, go for 100%, tackle the challenges that unlock cheats and replay the finale for another ending. Rockstar North's Rob Nelson explained in December 2026 why there's no post-game: every ending would need its own version of the world.",
       "cs": "Po dohrání příběh nepokračuje: po titulcích tě hra vrátí těsně před poslední misi. Odtud můžeš dál volně hrát – dodělat mapu, jít na 100 %, plnit výzvy, které odemykají cheaty, a finále zopakovat kvůli jinému konci. Proč hra nemá nic po příběhu, vysvětlil v prosinci 2026 Rob Nelson z Rockstar North: každý konec by potřeboval vlastní verzi světa."
      }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "How many players have actually finished it? About a month after launch, trophy trackers showed the trophy for completing the story at around 11% of players on PS5 (PSNProfiles) and 11.77% on Xbox Series X|S (TrueAchievements). Dexerto, which spotted the numbers on December 21, also counted just 28% who had finished Chapter 3. For comparison, the story completion rate for GTA 5 on PlayStation is around 30%.",
+      "cs": "Kolik hráčů hru opravdu dohrálo? Zhruba měsíc po vydání ukazovaly sledovače trofejí trofej za dokončení příběhu jen u zhruba 11 % hráčů na PS5 (PSNProfiles) a u 11,77 % na Xboxu Series X|S (TrueAchievements). Dexerto, které si čísel všimlo 21. prosince, napočítalo také jen 28 % hráčů, kteří dokončili 3. kapitolu. Pro srovnání: příběh GTA 5 má na PlayStationu dohraný zhruba 30 % hráčů."
+     }
     }
    ],
    "sources": [
@@ -477,9 +484,21 @@
     {
      "title": "VGC – The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6's ending, GTA 4 influences, and more (December 22, 2026)",
      "url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/"
+    },
+    {
+     "title": "Rockstar Report – Only 11% of GTA 6 PS5 players have finished the story (December 21, 2026)",
+     "url": "https://rockstarreport.com/news/gta-6-story-completion-rate-ps5-one-month"
+    },
+    {
+     "title": "EGW.News – Just 11% of GTA 6 players have beaten the main story (December 21, 2026)",
+     "url": "https://egw.news/gaming/news/39341/gta-6-completion-rate-sits-at-11-percent-a-month-a-rKvHSX82L"
+    },
+    {
+     "title": "That Park Place – 'GTA 6' main story completion rate is just 11% after one month (December 23, 2026)",
+     "url": "https://thatparkplace.com/gta-6-main-story-completion-rate-11-percent-one-month/"
     }
    ],
-   "updated": "2026-12-24",
+   "updated": "2026-12-25",
    "legacyId": "delka-hry",
    "related": [
     "gta-6-no-post-game-rockstar-explains-ending"
