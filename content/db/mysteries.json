@@ -1,0 +1,164 @@
+{
+ "updated": "2026-12-25",
+ "note": "Nástěnka záhad (/mysteries/). Fakta jen z našich návodů (pole guide), zdroje se berou z nich. area/trail = id oblastí ze src/mapdata.mjs (AREAS). state: solved | partial | open. threads.kind: unsolved | theory | rumor | unconfirmed.",
+ "items": [
+  {
+   "id": "ufo", "guide": "gta-6-ufo-easter-egg-alien-abduction", "area": "port-gellhorn", "state": "solved",
+   "name": { "en": "The UFO abduction", "cs": "Únos UFO" },
+   "hook": { "en": "A car with open doors on a forest road near the Starlet Motel, clothes leading into the trees and a blue light in the sky.", "cs": "Auto s otevřenými dveřmi na lesní silnici u Starlet Motelu, oblečení vedoucí do lesa a modré světlo na obloze." },
+   "req": { "en": "Chapter 2, after 2 AM, alone", "cs": "2. kapitola, po 2:00 v noci, sám" },
+   "reward": { "en": "Hidden trophy The Truth Is Out There", "cs": "Skrytá trofej The Truth Is Out There" },
+   "threads": [ { "kind": "unconfirmed", "text": { "en": "As Lucia you can reportedly get inside the ship and see hatching eggs – only one source so far.", "cs": "Za Lucii se prý dá dostat dovnitř lodi k líhnoucím se vejcím – zatím jen jeden zdroj." } } ]
+  },
+  {
+   "id": "bigfoot", "guide": "gta-6-bigfoot-mr-mangrove-swamp-encounter", "area": "cottonmouth-lake", "state": "solved",
+   "name": { "en": "Bigfoot in the swamp", "cs": "Bigfoot v bažinách" },
+   "hook": { "en": "The Skunk Ape feeds on a deer by the road south of Hamlet, then leads you to an effigy in green mist. Kirk's questline starts at Cottonmouth Lake.", "cs": "Skunk Ape žere srnu u silnice jižně od Hamletu a pak tě zavede k fetiši v zelené mlze. Kirkova linka začíná u Cottonmouth Lake." },
+   "req": { "en": "Free roam; Kirk's questline from Chapter 2", "cs": "Volný pohyb; Kirkova linka od 2. kapitoly" },
+   "reward": { "en": "Mister Mangrove Laird 350 tranquilizer rifle", "cs": "Uspávací puška Mister Mangrove Laird 350" }
+  },
+  {
+   "id": "dexter", "guide": "more-gta-6-easter-eggs-dexter-s-apartment", "area": "washington-beach", "state": "solved",
+   "name": { "en": "Dexter's apartment", "cs": "Dexterův byt" },
+   "hook": { "en": "Trinity Apartments on the Washington Island waterfront: a killer's kit on the roof and a familiar boat moored below.", "cs": "Trinity Apartments na nábřeží Washington Island: vrahova výbava na střeše a povědomá loď kotvící pod domem." },
+   "req": { "en": "No requirement reported", "cs": "Žádná podmínka nehlášena" },
+   "reward": { "en": "Lure Predator L35P boat you can take", "cs": "Loď Lure Predator L35P, kterou si můžeš vzít" },
+   "threads": [ { "kind": "theory", "text": { "en": "Rockstar hasn't confirmed that the building is a Dexter reference.", "cs": "Rockstar nepotvrdil, že jde o odkaz na Dextera." } } ]
+  },
+  {
+   "id": "conspiracy-house", "guide": "more-gta-6-easter-eggs-dexter-s-apartment", "area": "belville", "state": "solved",
+   "name": { "en": "The conspiracy theorist's garage", "cs": "Garáž konspirátora" },
+   "hook": { "en": "A Belville house from a 2021 San Andreas photo. In the garage, notes by a man who thinks he lives in a video game – and that 'J and L' break its rules.", "cs": "Dům v Belville z fotky v San Andreas z roku 2021. V garáži poznámky muže, který věří, že žije ve videohře – a že „J a L“ porušují její pravidla." },
+   "req": { "en": "No requirement reported", "cs": "Žádná podmínka nehlášena" },
+   "reward": { "en": "Lore only", "cs": "Jen příběh" }
+  },
+  {
+   "id": "tower-egg", "guide": "more-gta-6-easter-eggs-dexter-s-apartment", "area": "hamlet", "state": "solved",
+   "name": { "en": "The Easter egg on the radio mast", "cs": "Velikonoční vejce na stožáru" },
+   "hook": { "en": "Six or seven minutes of caged ladders north of Hamlet lead to a bird's nest with a painted egg. Throw it at the road.", "cs": "Šest až sedm minut po žebřících v kleci severně od Hamletu a nahoře čeká ptačí hnízdo s malovaným vejcem. Hoď ho na silnici." },
+   "req": { "en": "A steady hand on the ladders", "cs": "Pevná ruka na žebřících" },
+   "reward": { "en": "A short cutscene and a parachute for the way down", "cs": "Krátká scéna a padák na cestu dolů" }
+  },
+  {
+   "id": "liberty-ship", "guide": "more-gta-6-easter-eggs-dexter-s-apartment", "area": "millport", "state": "open",
+   "name": { "en": "Platypus IV and the number 290428", "cs": "Platypus IV a číslo 290428" },
+   "hook": { "en": "A freighter in the Millport cargo port carries 'Liberty City' and 290428 on its stern – the Platypus brought Niko Bellic to Liberty City in GTA IV.", "cs": "Nákladní loď v přístavu Millport má na zádi „Liberty City“ a 290428 – loď Platypus přivezla v GTA IV Nika Bellice do Liberty City." },
+   "req": { "en": "No requirement reported", "cs": "Žádná podmínka nehlášena" },
+   "reward": { "en": "Nothing playable", "cs": "Nic hratelného" },
+   "threads": [ { "kind": "theory", "text": { "en": "Fans read 290428 as April 29, 2028 – GTA IV's 20th anniversary – and guess at a Liberty City expansion. Rockstar hasn't commented.", "cs": "Fanoušci čtou 290428 jako 29. dubna 2028 – 20. výročí GTA IV – a tipují rozšíření o Liberty City. Rockstar to nekomentoval." } } ]
+  },
+  {
+   "id": "dslr", "guide": "how-to-get-the-dslr-camera-in-gta-6", "area": "grassrivers", "state": "solved",
+   "name": { "en": "The photographer's DSLR", "cs": "Fotografova zrcadlovka" },
+   "hook": { "en": "A wildlife photographer on the shore by the Grassrivers Visitor Center. Barge into him and his camera is yours for good.", "cs": "Fotograf divoké přírody na břehu u návštěvnického centra Grassrivers. Vraz do něj a fotoaparát je natrvalo tvůj." },
+   "req": { "en": "Daylight", "cs": "Za světla" },
+   "reward": { "en": "DSLR camera in the Equipment slot (zoom, works with WAiNK)", "cs": "Zrcadlovka ve výbavě (zoom, funguje s WAiNK)" }
+  },
+  {
+   "id": "evergreen-cabin", "guide": "gta-6-evergreen-cabin-code-7304-tallaloko-knife", "area": "lake-tallaloko", "trail": ["mile-zero-air-station", "watson-bay", "lake-tallaloko"], "state": "solved",
+   "name": { "en": "Evergreen Cabin, code 7304", "cs": "Evergreen Cabin, kód 7304" },
+   "hook": { "en": "Two emails – one in a sunken research station, one in a Watson Bay back office – point to four monuments and a keypad at a lakeside resort.", "cs": "Dva e-maily – jeden v potopené výzkumné stanici, druhý v kanceláři ve Watson Bay – vedou ke čtyřem pomníkům a klávesnici v chatě u jezera." },
+   "req": { "en": "Chapter 2 finished, scuba gear, a night visit", "cs": "Dohraná 2. kapitola, potápěčská výstroj, návštěva v noci" },
+   "reward": { "en": "Tallaloko Knife and jewelry worth over $60,000", "cs": "Nůž Tallaloko Knife a šperky za víc než 60 000 $" }
+  },
+  {
+   "id": "atlantis", "guide": "gta-6-atlantis-sunken-ruins-radio-message", "area": "leonida-bay", "trail": ["abismo-key", "leonida-bay"], "state": "partial",
+   "name": { "en": "Atlantis and the voice on the radio", "cs": "Atlantida a hlas v rádiu" },
+   "hook": { "en": "Stone ruins on the floor of Leonida Bay, a distorted voice in a CircoLoco Records Radio song and a scaly carcass on Abismo Key.", "cs": "Kamenné ruiny na dně Leonida Bay, zkreslený hlas v písni na CircoLoco Records Radio a šupinatá mršina na Abismo Key." },
+   "req": { "en": "A boat and scuba gear", "cs": "Loď a potápěčská výstroj" },
+   "reward": { "en": "No reward found yet (the carcass counts as a WAiNK Curiosity)", "cs": "Zatím žádná odměna (mršina se počítá jako zajímavost WAiNK)" },
+   "threads": [
+    { "kind": "unsolved", "text": { "en": "The sealed entrance in the ruins – nobody has opened it.", "cs": "Zapečetěný vchod do ruin – zatím ho nikdo neotevřel." } },
+    { "kind": "theory", "text": { "en": "That the radio voice, the ruins and the carcass belong together is a player theory; Rockstar hasn't commented.", "cs": "Že hlas z rádia, ruiny a mršina spolu souvisí, je teorie hráčů; Rockstar se nevyjádřil." } }
+   ]
+  },
+  {
+   "id": "christmas-house", "guide": "gta-6-christmas-house-key-lento-rudolph-tao-festive-poodle", "area": "key-lento", "state": "solved",
+   "name": { "en": "The Christmas house", "cs": "Vánoční dům" },
+   "hook": { "en": "A stilt house on Key Lento's waterfront, decorated all year, with a festive speedboat out front and a poodle in a Santa suit.", "cs": "Dům na kůlech na nábřeží Key Lento, vyzdobený celý rok, se slavnostním člunem před domem a pudlem v kostýmu Santy." },
+   "req": { "en": "From Chapter 1; lights only after dark", "cs": "Od 1. kapitoly; světla svítí jen po setmění" },
+   "reward": { "en": "Three WAiNK scans: the house, the Rudolph Tao boat, the Festive Poodle", "cs": "Tři skeny WAiNK: dům, člun Rudolph Tao a Festive Poodle" },
+   "threads": [ { "kind": "rumor", "text": { "en": "'Visit the house on December 25' and a 'winter event from December 22' are fan theories and one social media post – nothing announced by Rockstar.", "cs": "„Navštiv dům 25. prosince“ a „zimní událost od 22. prosince“ jsou teorie fanoušků a jeden příspěvek na sociálních sítích – Rockstar nic neoznámil." } } ]
+  },
+  {
+   "id": "stranger-cave", "guide": "gta-6-stranger-things-cave-manifest-canyon", "area": "manifest-canyon", "dx": -38, "dy": 18, "state": "partial",
+   "name": { "en": "The 'Stranger Things' cave", "cs": "Jeskyně „ze Stranger Things“" },
+   "hook": { "en": "A gap in the rocks by the railway leads to a hidden camp: a bike, tally marks on the wall and a crack with light shining through.", "cs": "Škvíra ve skalách u železnice vede do skrytého tábora: kolo, čárky na zdi a prasklina, kterou prosvítá světlo." },
+   "req": { "en": "No requirement reported", "cs": "Žádná podmínka nehlášena" },
+   "reward": { "en": "Chrissie (Purple) collectible card", "cs": "Sběratelská karta Chrissie (fialová)" },
+   "threads": [
+    { "kind": "unsolved", "text": { "en": "The glowing crack in the wall – nobody has triggered anything there.", "cs": "Zářící prasklina ve zdi – zatím u ní nikdo nic nespustil." } },
+    { "kind": "theory", "text": { "en": "The link to Stranger Things is a fan reading; Rockstar hasn't said a word.", "cs": "Spojení se Stranger Things je výklad fanoušků; Rockstar mlčí." } }
+   ]
+  },
+  {
+   "id": "russo-bunkers", "guide": "gta-6-president-russo-bunkers-codes-free-tank", "area": "north-mariana-county", "trail": ["downtown", "little-cuba", "waning-sands", "north-mariana-county"], "state": "solved",
+   "name": { "en": "President Russo's bunkers", "cs": "Bunkry prezidenta Russa" },
+   "hook": { "en": "A veteran in Downtown, an apartment in Little Cuba, a bunker on Sharktooth Island and a hatch in the Mariana woods – no map marker anywhere.", "cs": "Veterán v Downtownu, byt v Little Cuba, bunkr na Sharktooth Island a poklop v lesích Mariany – bez jediné značky na mapě." },
+   "req": { "en": "A boat; Chapter 3 per most guides", "cs": "Loď; podle většiny návodů 3. kapitola" },
+   "reward": { "en": "Russo's 1922, Cold War 556 and the Hauners Ridgway armored car", "cs": "Russo's 1922, Cold War 556 a obrněný vůz Hauners Ridgway" }
+  },
+  {
+   "id": "vice-city-portal", "guide": "gta-6-vice-city-portal-easter-egg-tommy-vercetti-shirt", "area": "peregrine-bay", "trail": ["key-lento", "downtown", "port-gellhorn", "hamlet", "peregrine-bay"], "state": "solved",
+   "name": { "en": "The portal to old Vice City", "cs": "Portál do starého Vice City" },
+   "hook": { "en": "A radio tower in Key Lento, 12 substations spelling an old cheat and a purple portal at the Turtle Head power station after 7 PM.", "cs": "Rádiová věž v Key Lento, 12 rozvoden skládajících starý cheat a fialový portál v elektrárně Turtle Head po 19:00." },
+   "req": { "en": "One character, no fast travel, a long day", "cs": "Jedna postava, žádné rychlé cestování, celý den" },
+   "reward": { "en": "Tommy Vercetti's shirt and the Western Malibu Zombie Bobber", "cs": "Košile Tommyho Vercettiho a motorka Western Malibu Zombie Bobber" }
+  },
+  {
+   "id": "electric-fang", "guide": "gta-6-electric-fang-arcade-secret-butterfly-lady-tattoo", "area": "stockyard", "state": "partial", "ue": true,
+   "name": { "en": "The Electric Fang arcade", "cs": "Automat v Electric Fang" },
+   "hook": { "en": "The DELUXX cabinet in a Stockyard tattoo parlor: play it once and the shop glows neon, play it again and a plane drops a white lobster.", "cs": "Automat DELUXX v tetovacím salonu ve Stockyardu: zahraj si jednou a salon se rozzáří neonem, podruhé shodí letadlo bílého humra." },
+   "req": { "en": "Ultimate Edition, at night", "cs": "Ultimate Edition, v noci" },
+   "reward": { "en": "Butterfly Lady back tattoo and a free FAILE T-shirt", "cs": "Tetování Butterfly Lady na záda a tričko FAILE zdarma" },
+   "threads": [ { "kind": "unsolved", "text": { "en": "What the white lobster means – no further step has turned up.", "cs": "Co znamená bílý humr – žádný další krok se zatím neukázal." } } ]
+  },
+  {
+   "id": "nancy", "guide": "gta-6-nancy-mystery-cell-tower-code-6156-crawler", "area": "moreau", "trail": ["manifest-canyon", "moreau"], "state": "partial",
+   "name": { "en": "Nancy and the cell tower", "cs": "Nancy a vysílač" },
+   "hook": { "en": "A hut under a cell tower, a call from a woman who knows your past and, days later, a computer with a garage code.", "cs": "Bouda pod vysílačem, hovor od ženy, která zná tvou minulost, a o pár dní později počítač s kódem ke garáži." },
+   "req": { "en": "Wait about four in-game days", "cs": "Počkat asi čtyři herní dny" },
+   "reward": { "en": "Nancy's Crawler (white 1982 Canis Crawler) and a cash pickup", "cs": "Nancy's Crawler (bílý Canis Crawler 1982) a hotovost" },
+   "threads": [ { "kind": "unsolved", "text": { "en": "Code 7522 from the same house – no keypad found for it yet.", "cs": "Kód 7522 ze stejného domu – zatím k němu nikdo nenašel klávesnici." } } ]
+  },
+  {
+   "id": "murals-1010", "guide": "gta-6-1010-murals-all-5-locations-1010-cheetah", "area": "salton", "trail": ["downtown", "salton"], "state": "solved", "missable": true,
+   "name": { "en": "The 1010 murals", "cs": "Malby 1010" },
+   "hook": { "en": "A Snapmatic post by the artist 1010, five rooftop murals around Vice City and a garage in Salton with code 1010.", "cs": "Příspěvek umělce 1010 na Snapmaticu, pět maleb na střechách Vice City a garáž v Saltonu s kódem 1010." },
+   "req": { "en": "Chapter 3 – the post is missable", "cs": "3. kapitola – příspěvek lze promeškat" },
+   "reward": { "en": "A one-off '95 Grotti Cheetah in the 1010 livery and a garage", "cs": "Jedinečná '95 Grotti Cheetah v polepu 1010 a garáž" }
+  },
+  {
+   "id": "pet-cemetery", "guide": "gta-6-pet-cemetery-ghost-cat-gomez-zombie-deer-tattoo", "area": "grayson", "state": "solved",
+   "name": { "en": "The ghost cat of Grayson", "cs": "Kočka duch z Graysonu" },
+   "hook": { "en": "A black cat that vanishes in green smoke, an occult real estate office and a pet cemetery in the woods where one candle is still unlit.", "cs": "Černá kočka, která mizí v zeleném dýmu, okultní realitní kancelář a hřbitov zvířat v lese, kde jedna svíčka ještě nehoří." },
+   "req": { "en": "Spot the cat twice on different days; the candles only at night", "cs": "Zahlédnout kočku dvakrát v různé dny; svíčky jen v noci" },
+   "reward": { "en": "Jason's Zombie Deer Motif tattoo, cash, a WAiNK Curiosity and Gomez", "cs": "Jasonovo tetování Zombie Deer Motif, hotovost, Curiosity ve WAiNK a Gomez" },
+   "threads": [{ "kind": "unconfirmed", "text": { "en": "Petting Gomez reportedly gives a Focus boost – only one source so far.", "cs": "Pohlazení Gomeze prý přidá Focus – zatím jen jeden zdroj." } }]
+  },
+  {
+   "id": "circles-of-hell", "guide": "gta-6-circles-of-hell-satan-easter-egg-hellspawn-comshot", "area": "port-gellhorn", "state": "solved",
+   "name": { "en": "Satan's throne", "cs": "Satanův trůn" },
+   "hook": { "en": "Two metalheads headbang in a red-lit Port Gellhorn garage at night. Their friend 'the serpent' drives you to a bonfire in the woods – and the flames show you hell.", "cs": "Dva metalisti v noci headbangují v garáži v Port Gellhornu zalité červeným světlem. Jejich kamarád „had“ tě odveze k ohni v lese – a v plamenech uvidíš peklo." },
+   "req": { "en": "At night (safest between midnight and 4 AM), alone, from Chapter 2", "cs": "V noci (nejjistěji mezi půlnocí a 4:00), sám, od 2. kapitoly" },
+   "reward": { "en": "Permanent max health, the Hellspawn Comshot 12, a Circles of Hell top and demon tattoos", "cs": "Trvale vyšší zdraví, Hellspawn Comshot 12, tričko Circles of Hell a tetování s démony" },
+   "threads": [{ "kind": "unconfirmed", "text": { "en": "How much max health you gain isn't confirmed – one guide says about 6%.", "cs": "O kolik se zvýší maximální zdraví, není potvrzené – jeden návod uvádí asi 6 %." } }]
+  },
+  {
+   "id": "prison-tunnel", "guide": "gta-6-prison-escape-tunnel-convict-kalinga-emancipator-stallion-120113", "area": "ambrosia", "trail": ["kelly-county", "ambrosia"], "state": "solved",
+   "name": { "en": "The prison escape tunnel", "cs": "Únikový tunel z věznice" },
+   "hook": { "en": "A barn north of Leonida State Prison with a prison map on the workbench, a hatch down to a flooded tunnel and an inmate who never made it out.", "cs": "Stodola severně od Leonida State Prison s mapou věznice na ponku, poklop do zatopeného tunelu a vězeň, který se ven už nedostal." },
+   "req": { "en": "Go alone; garage code 120113 from the business card", "cs": "Přijít sám; kód garáže 120113 z vizitky" },
+   "reward": { "en": "Convict Kalinga .50 and the bulletproof Classique Emancipator Stallion", "cs": "Convict Kalinga .50 a neprůstřelný Classique Emancipator Stallion" },
+   "threads": [{ "kind": "unconfirmed", "text": { "en": "Guides disagree on how much of the Stallion is bulletproof: tyres and windows for sure, the body only according to one source.", "cs": "Návody se neshodnou, co všechno je na Stallionu neprůstřelné: pneumatiky a okna určitě, karoserie jen podle jednoho zdroje." } }]
+  },
+  {
+   "id": "backrooms", "guide": "gta-6-backrooms-easter-egg-lake-tallaloko-max-stamina-mind-maze", "area": "lake-tallaloko", "state": "solved",
+   "name": { "en": "The Backrooms container", "cs": "Kontejner Backrooms" },
+   "hook": { "en": "An orange container at a lakeside dig, a mystery item marked ??? – and a maze of floating containers and flooded rooms with no way to quit.", "cs": "Oranžový kontejner na výkopišti u jezera, záhadná věc označená ??? – a bludiště plovoucích kontejnerů a zatopených místností, ze kterého se nedá odejít." },
+   "req": { "en": "Shortly after the prologue, as Jason", "cs": "Krátce po prologu, za Jasona" },
+   "reward": { "en": "Permanent max stamina and the Mind Maze tattoo", "cs": "Trvale vyšší výdrž a tetování Mind Maze" },
+   "threads": [{ "kind": "unconfirmed", "text": { "en": "Whether Lucia can do it too – PowerPyx and GTA Boss say yes, other guides only show Jason.", "cs": "Jestli to zvládne i Lucia – PowerPyx a GTA Boss tvrdí, že ano, ostatní návody ukazují jen Jasona." } }]
+  }
+ ]
+}

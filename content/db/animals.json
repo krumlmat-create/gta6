@@ -86,7 +86,8 @@
         "https://www.gamesradar.com/games/grand-theft-auto/gta-6-animals/",
         "https://www.gamesradar.com/games/grand-theft-auto/gta-6-locations",
         "https://beebom.com/gta-6-animals/"
-      ]
+      ],
+      "log": "Leonida Panther"
     },
     {
       "id": "wild-boar",
@@ -404,7 +405,8 @@
       "sources": [
         "https://gameinformer.com/exclusive/2026/09/29/exclusive-grand-theft-auto-vi-includes-over-170-animal-species",
         "https://www.gamesradar.com/games/grand-theft-auto/gta-6-animals/"
-      ]
+      ],
+      "log": "Leonida Manatee"
     },
     {
       "id": "flamingo",
@@ -422,7 +424,8 @@
         "https://gameinformer.com/exclusive/2026/09/29/exclusive-grand-theft-auto-vi-includes-over-170-animal-species",
         "https://www.gamesradar.com/games/grand-theft-auto/gta-6-animals/",
         "https://www.powerpyx.com/?p=373486"
-      ]
+      ],
+      "log": "American Flamingo"
     },
     {
       "id": "pelican",
@@ -439,7 +442,8 @@
       "sources": [
         "https://gameinformer.com/exclusive/2026/09/29/exclusive-grand-theft-auto-vi-includes-over-170-animal-species",
         "https://www.gamesradar.com/games/grand-theft-auto/gta-6-animals/"
-      ]
+      ],
+      "log": "Eastern Brown Pelican"
     }
   ]
 }
