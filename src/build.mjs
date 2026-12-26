@@ -28,7 +28,7 @@ const write = writer(OUT);
 
 // ================= DATA =================
 const dbf = (n) => readJson(path.join(ROOT, 'content/db', n + '.json')) || { items: [] };
-const D = {}; for (const n of ['vehicles', 'weapons', 'characters', 'factions', 'regions', 'places', 'animals', 'missions', 'trophies', 'collectibles', 'cheats', 'radio', 'timeline', 'faq', 'glossary', 'videos', 'strangers', 'mysteries', 'rumours', 'standout', 'wildlog']) D[n] = dbf(n);
+const D = {}; for (const n of ['vehicles', 'weapons', 'characters', 'factions', 'regions', 'places', 'animals', 'missions', 'trophies', 'collectibles', 'cheats', 'radio', 'timeline', 'faq', 'glossary', 'videos', 'strangers', 'mysteries', 'rumours', 'standout', 'wildlog', 'codes']) D[n] = dbf(n);
 D.game = readJson(path.join(ROOT, 'content/db/game.json')) || { facts: [], editions: [], ratings: [] };
 const MEDIA = readJson(path.join(ROOT, 'content/db/media-core.json')) || { creators: [], videos: [], communities: [] };
 const ITEMS = (n) => D[n].items || [];
@@ -71,6 +71,7 @@ GUIDES.sort((a, b) => CHAPTERS.indexOf(a.chapter) - CHAPTERS.indexOf(b.chapter) 
 
 const MAPD = loadMap();
 const RUM_GUIDE = new Map(); for (const x of ITEMS('rumours')) if (x.guide && !RUM_GUIDE.has(x.guide)) RUM_GUIDE.set(x.guide, x.id); // návod → první tvrzení na stránce Fámy a fakta
+const CODE_GUIDE = new Set(ITEMS('codes').map((c) => c.guide)); // návody s kódem → odkaz na trezor kódů
 const MYS_GUIDE = new Map(); for (const m of ITEMS('mysteries')) if (!MYS_GUIDE.has(m.guide)) MYS_GUIDE.set(m.guide, m.id); // návod → první případ na nástěnce záhad
 const TILEV = '1'; // verze dlaždic oficiální mapy (static/tiles); změnit při nové sadě dlaždic
 const QHUB = (dbf('questions').items || []).filter((q) => q && q.id && q.q && Array.isArray(q.links)); overlay(QHUB, 'db-questions'); // rozcestník „Co chceš udělat?“ (content/db/questions.json)
@@ -124,7 +125,7 @@ for (const lang of LANGS) {
   const base = lang === LANGS[0] ? '/' : `/${lang}/`;
   const P = {
     home: base, guides: `${base}${S.guides}/`, chapter: (id) => `${base}${S.chapter}/${C[id][2]}/`, guide: (a) => (a._hub ? P[a._hub] : `${base}${S.guide}/${a._slug[lang]}/`),
-    strangers: `${base}${S.strangers}/`, mysteries: `${base}${S.mysteries}/`, rumours: `${base}${S.rumours}/`, missions: `${base}${S.missions}/`, vehicles: `${base}${S.vehicles}/`, vehicle: (id) => `${base}${S.vehicle}/${id}/`, weapons: `${base}${S.weapons}/`, weapon: (id) => `${base}${S.weapon}/${id}/`,
+    strangers: `${base}${S.strangers}/`, mysteries: `${base}${S.mysteries}/`, codes: `${base}${S.codes}/`, rumours: `${base}${S.rumours}/`, missions: `${base}${S.missions}/`, vehicles: `${base}${S.vehicles}/`, vehicle: (id) => `${base}${S.vehicle}/${id}/`, weapons: `${base}${S.weapons}/`, weapon: (id) => `${base}${S.weapon}/${id}/`,
     characters: `${base}${S.characters}/`, character: (id) => `${base}${S.character}/${id}/`, factions: `${base}${S.factions}/`, map: `${base}${S.map}/`, region: (id) => `${base}${S.region}/${id}/`,
     wildlife: `${base}${S.wildlife}/`, trophies: `${base}${S.trophies}/`, collectibles: `${base}${S.collectibles}/`, cheats: `${base}${S.cheats}/`, radio: `${base}${S.radio}/`, timeline: `${base}${S.timeline}/`,
     game: `${base}${S.game}/`, faq: `${base}${S.faq}/`, glossary: `${base}${S.glossary}/`, compare: `${base}${S.compare}/`, quiz: `${base}${S.quiz}/`, tracker: `${base}${S.tracker}/`, search: `${base}${S.search}/`,
@@ -211,7 +212,7 @@ for (const lang of LANGS) {
 
   // ---------- layout ----------
   const navGuides = CHAPTERS.map((id) => `<a href="${href(P.chapter(id))}">${motif(id)}<span><b>${esc(C[id][0])}</b><small>${esc(C[id][1])}</small></span></a>`).join('');
-  const dbLinks = [['missions', P.missions], ['strangers', P.strangers], ...(ITEMS('mysteries').length ? [['mysteries', P.mysteries]] : []), ['vehicles', P.vehicles], ...(ITEMS('standout').length ? [['standout', P.standout]] : []), ['weapons', P.weapons], ['characters', P.characters], ['factions', P.factions], ['map', P.map], ['trophies', P.trophies], ['collectibles', P.collectibles], ['cheats', P.cheats], ['radio', P.radio], ['wildlife', P.wildlife], ['clubs', P.clubs]];
+  const dbLinks = [['missions', P.missions], ['strangers', P.strangers], ...(ITEMS('mysteries').length ? [['mysteries', P.mysteries]] : []), ...(ITEMS('codes').length ? [['codes', P.codes]] : []), ['vehicles', P.vehicles], ...(ITEMS('standout').length ? [['standout', P.standout]] : []), ['weapons', P.weapons], ['characters', P.characters], ['factions', P.factions], ['map', P.map], ['trophies', P.trophies], ['collectibles', P.collectibles], ['cheats', P.cheats], ['radio', P.radio], ['wildlife', P.wildlife], ['clubs', P.clubs]];
   const toolLinks = [['tracker', P.tracker], ['hundred', P.hundred], ['compare', P.compare], ...(MONEY.length ? [['money', P.money]] : []), ['race', P.fastest], ['best', P.best], ['quiz', P.quiz], ['persona', P.persona], ['map', P.map], ['search', P.search]];
   const gameLinks = [['game', P.game], ['trailers', P.trailers], ['timeline', P.timeline], ['cast', P.cast], ['faq', P.faq], ['glossary', P.glossary], ['videos', P.videos], ['creators', P.creators], ['whatsnew', P.whatsnew], ...(ITEMS('rumours').length ? [['rumours', P.rumours]] : [])];
   const megaItem = ([k, u]) => `<a href="${href(u)}">${TOOL_ICO[k] || ICONS.book}<span><b>${esc(t.dbNames[k])}</b><small>${esc(t.dbDesc[k] || '')}</small></span></a>`;
@@ -407,7 +408,7 @@ ${list.length ? `<div class="glist">${list.map(gcard).join('')}</div>` : `<p cla
 <section class="band band--tight"><div class="wrap art"><div>
 <div class="prose${a.spoiler ? ' spoiler-wrap' : ''}"${a.spoiler ? ` data-sp-ch="${spCh(a)}"` : ''}>${a.spoiler ? spGate(spCh(a)) : ''}${a.teaser || a._teaser ? `<p class="art__recap"><b>${esc(t.recapH)}:</b> ${esc(tx(a.summary))}</p>` : ''}${a.body.map(block).join('\n')}</div>
 ${(() => { const k = { 'fastest-cars-in-gta-6-top-10': ['fastest', t.race.more], 'fastest-bikes-in-gta-6': ['fastest', t.race.more], 'best-weapons-in-gta-6-by-game-stage': ['best', t.best.link] }[a.id]; return k ? `<p class="art__tool"><a class="btn btn--hot btn--sm" href="${href(P[k[0]])}">${esc(k[1])} →</a></p>` : ''; })()}
-${RUM_GUIDE.has(a.id) ? `<p class="art__tool"><a class="btn btn--ghost btn--sm btn--wrap" href="${href(P.rumours + '#r-' + RUM_GUIDE.get(a.id))}">${esc(t.rum.onTower)} →</a></p>` : ''}${MYS_GUIDE.has(a.id) && P.mysteries ? `<p class="art__tool"><a class="btn btn--ghost btn--sm btn--wrap" href="${href(P.mysteries + '#c-' + MYS_GUIDE.get(a.id))}">${esc(t.mb.cta)} →</a></p>` : ''}
+${RUM_GUIDE.has(a.id) ? `<p class="art__tool"><a class="btn btn--ghost btn--sm btn--wrap" href="${href(P.rumours + '#r-' + RUM_GUIDE.get(a.id))}">${esc(t.rum.onTower)} →</a></p>` : ''}${CODE_GUIDE.has(a.id) ? `<p class="art__tool"><a class="btn btn--ghost btn--sm btn--wrap" href="${href(P.codes + '#k-' + ITEMS('codes').find((c) => c.guide === a.id).id)}">${esc(t.vk.cta)} →</a></p>` : ''}${MYS_GUIDE.has(a.id) && P.mysteries ? `<p class="art__tool"><a class="btn btn--ghost btn--sm btn--wrap" href="${href(P.mysteries + '#c-' + MYS_GUIDE.get(a.id))}">${esc(t.mb.cta)} →</a></p>` : ''}
 ${GUIDE_LAYERS[a.id] ? mapTable(GUIDE_LAYERS[a.id], a.title && a.title.en) : ''}
 ${mission ? `<p style="margin-top:28px"><label class="switch" style="font-size:16px"><input type="checkbox" class="check" data-trk="missions:${esc(mission.id)}"> ${t.done}</label></p>` : ''}
 ${prev || next ? `<nav class="prevnext">${prev ? `<a href="${href(P.guide(prev))}"><small>← ${t.prev}</small><b>${esc(tx(prev.title))}</b></a>` : '<span></span>'}${next ? `<a href="${href(P.guide(next))}"><small>${t.next} →</small><b>${esc(tx(next.title))}</b></a>` : ''}</nav>` : ''}
@@ -528,6 +529,50 @@ ${filterBar({ extra: `<span class="chips" role="group" aria-label="${esc(MB.fSta
 </div></section>`,
     });
     addS({ y: 'page', t: MB.h1, s: MB.desc(MYS.length, nOpen), c: t.dbNames.mysteries, k: 'mysteries easter eggs secrets unsolved zahady tajemstvi zagadki', u: P.mysteries, w: 1.2 });
+  }
+
+  // ================= TREZOR KÓDŮ: pevné kódy k trezorům, dveřím a garážím (trk codes:<id>) =================
+  // 2D seznam karet vždy; nahoře CSS 3D trezor s klávesnicí (vault.js, bez knihovny): číslice zužují seznam, známý kód otevře dvířka.
+  const KOD = ITEMS('codes').map((c) => ({ ...c, g: GUIDES.find((a) => a.id === c.guide) })).filter((c) => c.g);
+  if (KOD.length) {
+    const VK = t.vk; const KC = { hideout: '#FF3E9A', secret: '#7C5CFF', story: '#FFB347', property: '#2EC4B6', unsolved: '#9AA0B4' };
+    const KINDS = ['hideout', 'secret', 'story', 'property', 'unsolved'].filter((k) => KOD.some((c) => c.kind === k));
+    const nH = KOD.filter((c) => c.kind === 'hideout').length; const nFix = KOD.filter((c) => c.kind !== 'unsolved').length;
+    const regIds = new Set(ITEMS('regions').map((r) => r.id)); const ar = (id) => MAPD.areas[id];
+    const areaTxt = (c) => (c.area && ar(c.area) ? (regIds.has(c.area) ? `<a href="${href(P.region(c.area))}">${esc(ar(c.area)[0])}</a>` : esc(ar(c.area)[0])) : '');
+    const sp = (c) => (c.g.spoiler ? spCh(c.g) : 0);
+    const card = (c) => `<article class="vcode" id="k-${esc(c.id)}" data-row data-code="${esc(c.code)}" data-kind="${c.kind}"${sp(c) ? ` data-sp="${sp(c)}"` : ''} data-text="${esc(norm([c.code, tx(c.place), tx(c.clue), tx(c.gang), tx(c.g.title), c.area && ar(c.area) ? ar(c.area)[0] : ''].join(' ')))}" style="--c:${KC[c.kind]}">
+<header class="vcode__h"><span class="vcode__k">${esc(VK.kinds[c.kind])}</span><span class="vcode__l">${esc(VK.locks[c.lock || 'safe'])}</span>${badge(c.g.status)}</header>
+<p class="vcode__n" aria-label="${esc(VK.lcd)}: ${esc(c.code.split('').join(' '))}"><span class="name">${esc(c.code)}</span><button type="button" class="iconbtn vcode__cp" data-vk-copy="${esc(c.code)}" aria-label="${esc(VK.copy)} ${esc(c.code)}">⧉</button></p>
+<h3 class="vcode__t"><a href="${href(P.guide(c.g))}">${esc(tx(c.place))}</a></h3>
+<dl class="vcode__kv">${c.gang ? `<dt>${esc(VK.gang)}</dt><dd>${esc(tx(c.gang))}</dd>` : ''}${c.area && ar(c.area) ? `<dt>${esc(VK.where)}</dt><dd>${areaTxt(c)}</dd>` : ''}${c.clue ? `<dt>${esc(VK.clue)}</dt><dd><small>${esc(tx(c.clue))}</small></dd>` : ''}</dl>
+<footer class="vcode__f">${c.kind === 'unsolved' ? `<span class="vcode__q">${esc(VK.unsolvedNote)}</span>` : `<label><input type="checkbox" class="check" data-trk="codes:${esc(c.id)}" aria-label="${esc(VK.done)}: ${esc(c.code)} – ${esc(tx(c.place))}"><span>${esc(VK.done)}</span></label>`}<a class="btn btn--ghost btn--sm" href="${href(P.guide(c.g))}">${esc(VK.guide)} →</a></footer></article>`;
+    const keys = ['1', '2', '3', '4', '5', '6', '7', '8', '9', 'C', '0', '⌫'];
+    const vault = `<section class="vk" data-vk aria-labelledby="vk-h"><div class="vk__txt"><h2 id="vk-h">${esc(VK.vaultH)}</h2><p>${esc(VK.vaultLead)}</p><p class="vk__res" data-vk-res aria-live="polite"></p><p class="vk__actions"><button type="button" class="btn btn--ghost btn--sm" data-vk-rand>🎲 ${esc(VK.random)}</button></p></div>
+<div class="vk__stage"><div class="vk__box" data-vk-box><div class="vk__body" aria-hidden="true"><i class="vk__side vk__side--l"></i><i class="vk__side vk__side--r"></i><i class="vk__side vk__side--t"></i><div class="vk__inside"><b data-vk-in-code></b><span data-vk-in-place></span></div></div>
+<div class="vk__door" aria-hidden="true"><span class="vk__wheel"><i></i><i></i><i></i></span><span class="vk__bolt"></span></div>
+<div class="vk__pad" role="group" aria-label="${esc(VK.pad)}"><output class="vk__lcd" data-vk-lcd aria-label="${esc(VK.lcd)}">${esc(VK.idle)}</output><div class="vk__keys">${keys.map((k) => `<button type="button" class="vk__key" data-vk-key="${k === 'C' ? 'clear' : k === '⌫' ? 'back' : k}"${k === 'C' ? ` aria-label="${esc(VK.clear)}"` : k === '⌫' ? ` aria-label="${esc(VK.back)}"` : ''}>${k}</button>`).join('')}</div></div></div></div></section>`;
+    const cfg = `<script>window.VKCFG=${json({ s: { idle: VK.idle, no: VK.no, unk: VK.unk, ok: VK.ok, match: VK.match(9, '{c}').replace('9', '{n}'), none: VK.none, copied: VK.copied, opened: VK.opened }, items: KOD.map((c) => ({ id: c.id, c: c.code, p: tx(c.place), u: c.kind === 'unsolved' ? 1 : 0 })) })};</script><script src="${asset('/assets/vault.js')}?v=${site.updated}" defer></script>`;
+    const crack = GUIDES.find((a) => a.id === 'how-crack-a-safe-gta-6');
+    const srcs = uniq(KOD.flatMap((c) => (c.g.sources || []).slice(0, 3)), (s) => (typeof s === 'string' ? s : s.url));
+    const faq = [[VK.q1, VK.a1], [VK.q2, VK.a2], [VK.q3, VK.a3]];
+    page(P.codes, {
+      title: VK.title(nFix), desc: VK.desc(nFix, nH).slice(0, 158), alt: altSeg('codes'), lastmod: D.codes.updated,
+      ld: [ldCrumbs([[P.chapter('penize'), C.penize[0]], [P.codes, t.dbNames.codes]]), { '@context': 'https://schema.org', '@type': 'ItemList', name: VK.h1, numberOfItems: nFix, itemListElement: KOD.filter((c) => c.kind !== 'unsolved').map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: `${tx(c.place)}: ${c.code}`, url: abs(P.codes) + '#k-' + c.id })) }, { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }],
+      body: `${pageHead(VK.h1, VK.lead(nFix, nH), [[P.chapter('penize'), C.penize[0]], [null, t.dbNames.codes]])}
+<section class="band band--tight"><div class="wrap">${vault}</div></section>
+<section class="band band--tight"><div class="wrap" data-filterable>
+<div class="trk" data-trk-group="codes"><div class="ring"><span>0%</span></div><div class="trk__txt"><b data-trk-txt></b><small>${esc(VK.progress(nFix))} · ${t.trackerNote}</small></div><button class="btn btn--ghost btn--sm" type="button" data-trk-reset="codes">${t.resetP}</button></div>
+${filterBar({ sp: true, extra: `<span class="chips" role="group" aria-label="${esc(VK.fKind)}">${KINDS.map((k) => `<button class="chip" type="button" data-f-chip="kind" data-v="${k}" aria-pressed="false" style="--c:${KC[k]}">${esc(VK.kinds[k])} <b>${KOD.filter((c) => c.kind === k).length}</b></button>`).join('')}</span>` })}
+<p class="sf-src">${esc(VK.spoilNote)}</p>
+<div class="vgrid">${KOD.map(card).join('')}</div>
+<section class="box"><h2>${esc(VK.randomH)}</h2><p>${esc(VK.randomP)}</p>${crack ? `<p><a class="btn btn--ghost btn--sm" href="${href(P.guide(crack))}">${esc(VK.randomCta)} →</a></p>` : ''}</section>
+<section class="box"><h2>${esc(VK.faqH)}</h2>${faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join('')}</section>
+<p class="sf-src">${esc(VK.srcNote)}</p>${srcList(srcs)}
+</div></section>`,
+      scripts: cfg,
+    });
+    addS({ y: 'page', t: VK.h1, s: VK.desc(nFix, nH), c: t.dbNames.codes, k: 'codes safe codes door code keypad kody trezor sejf ' + KOD.map((c) => c.code).join(' '), u: P.codes, w: 1.3 });
   }
 
   // ================= FÁMY A FAKTA: tvrzení se stavem důvěryhodnosti, CSS 3D věž (patra = stav) =================
@@ -1006,7 +1051,7 @@ ${srcList(COMP.sources)}</div></section>` });
   addS({ y: 'page', t: hp.title, s: hp.lead, c: t.dbNames.tracker, k: '100% checklist completion a long road', u: P.hundred, w: 1.2 });
   // Můj postup: 2D přehled kroužků (vždy), 3D „síň postupu“ (CSS 3D, progress.js, jen s pohybem a bez úspory dat) a přenos postupu odkazem / QR / souborem
   const PS = t.ps3; const PSC = ['#FF3E9A', '#FFB347', '#2EE6D6', '#A374FF', '#5FD38A', '#F2B24A', '#FF6B5A', '#6FA8FF'];
-  const psTrk = [['missions', ITEMS('missions').length, P.missions], ['strangers', ITEMS('strangers').reduce((n, q) => n + q.missions.length, 0), P.strangers], ...(ITEMS('mysteries').length ? [['mysteries', ITEMS('mysteries').length, P.mysteries]] : []), ['trophies', ITEMS('trophies').length, P.trophies], ['garage', ITEMS('vehicles').length, P.vehicles], ...(ITEMS('standout').length ? [['standout', ITEMS('standout').reduce((n, c) => n + c.count, 0), P.standout]] : []), ['collectibles', ITEMS('collectibles').reduce((n, c) => n + (collN(c) || 1), 0), P.collectibles], ['wildlife', ITEMS('wildlog').reduce((n, g) => n + g.names.length, 0) || ITEMS('animals').length, P.wildlife], ['cheats', ITEMS('cheats').length, P.cheats]];
+  const psTrk = [['missions', ITEMS('missions').length, P.missions], ['strangers', ITEMS('strangers').reduce((n, q) => n + q.missions.length, 0), P.strangers], ...(ITEMS('mysteries').length ? [['mysteries', ITEMS('mysteries').length, P.mysteries]] : []), ...(ITEMS('codes').length ? [['codes', ITEMS('codes').filter((c) => c.kind !== 'unsolved').length, P.codes]] : []), ['trophies', ITEMS('trophies').length, P.trophies], ['garage', ITEMS('vehicles').length, P.vehicles], ...(ITEMS('standout').length ? [['standout', ITEMS('standout').reduce((n, c) => n + c.count, 0), P.standout]] : []), ['collectibles', ITEMS('collectibles').reduce((n, c) => n + (collN(c) || 1), 0), P.collectibles], ['wildlife', ITEMS('wildlog').reduce((n, g) => n + g.names.length, 0) || ITEMS('animals').length, P.wildlife], ['cheats', ITEMS('cheats').length, P.cheats]];
   const psMap = MAP_GROUPS.map(([g, nm]) => { const ls = MAPD.layers.filter((l) => l.g === g).map((l) => l.id); const n = MAPD.items.filter((it) => ls.includes(it.layer)).length; return { k: 'map-' + g, kind: 'map', t: PS.mapG + ': ' + tx(nm), u: P.map + '#l=' + ls.join(','), n, ls }; }).filter((x) => x.n);
   const psTowers = [{ k: 'h100', kind: 'h100', t: t.dbNames.hundred, u: P.hundred, n: 100 }, ...psTrk.map(([k, n, u]) => ({ k, kind: 'trk', t: t.dbNames[k], u, n })), ...psMap, { k: 'explored', kind: 'explored', t: PS.explored, u: P.map, n: 100 }].map((x, i) => ({ ...x, u: href(x.u), c: PSC[i % PSC.length] }));
   const psMapN = psMap.reduce((n, x) => n + x.n, 0);

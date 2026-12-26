@@ -739,3 +739,55 @@ T.en.radioSongHint = 'Looking for a song? Type an artist or track name and only 
 T.cs.radioSongHint = 'Hledáš písničku? Napiš interpreta nebo název skladby a v seznamu zůstanou jen stanice, které ji hrají.';
 T.pl.radioSongHint = 'Szukasz piosenki? Wpisz wykonawcę lub tytuł utworu, a na liście zostaną tylko stacje, które go grają.';
 T.en.wlP.toGuide = 'Guide'; T.cs.wlP.toGuide = 'Návod'; T.pl.wlP.toGuide = 'Poradnik';
+// Trezor kódů: všechny pevné kódy k trezorům, dveřím a garážím na jednom místě, CSS 3D trezor s klávesnicí (od 26. 12. 2026)
+SEG.en.codes = 'codes'; SEG.cs.codes = 'kody'; SEG.pl.codes = 'kody-sejfow';
+Object.assign(T.en.dbNames, { codes: 'Code vault' }); Object.assign(T.cs.dbNames, { codes: 'Trezor kódů' }); Object.assign(T.pl.dbNames, { codes: 'Sejf kodów' });
+Object.assign(T.en.dbDesc, { codes: 'Every fixed safe, door and garage code – type it on a 3D keypad.' }); Object.assign(T.cs.dbDesc, { codes: 'Všechny pevné kódy k trezorům, dveřím a garážím – vyťukej je na 3D klávesnici.' }); Object.assign(T.pl.dbDesc, { codes: 'Wszystkie stałe kody do sejfów, drzwi i garaży – wpisz je na klawiaturze 3D.' });
+T.en.vk = {
+  title: (n) => `GTA 6 codes: all ${n} safe, door and garage codes in one list`, h1: 'GTA 6 code vault',
+  desc: (n, h) => `All ${n} fixed GTA 6 codes: ${h} gang hideout safes, secret garages, bunkers and story doors, with where the clue is. Type a code on our 3D keypad to see what it opens.`,
+  lead: (n, h) => `${n} codes that are the same in every playthrough – ${h} gang hideout safes plus secret garages, bunkers and mission doors. Type digits on the keypad and the vault shows what they open; tick the ones you have used.`,
+  kinds: { hideout: 'Gang hideout', secret: 'Secret', story: 'Mission', property: 'Property', unsolved: 'Unsolved' },
+  locks: { safe: 'Safe', door: 'Door', garage: 'Garage', hatch: 'Hatch', unknown: 'Unknown lock' },
+  gang: 'Gang', clue: 'Clue in the game', where: 'Where', guide: 'Full guide', done: 'Used it', onMap: 'On the map',
+  vaultH: 'Try a code', vaultLead: 'Type digits on the keypad (or on your keyboard). The list below narrows with every digit, and when you hit a known code the vault opens and tells you where it belongs.',
+  pad: 'Keypad', clear: 'Clear', back: 'Delete last digit', enter: 'Enter', random: 'Random code', lcd: 'Code display',
+  idle: 'ENTER CODE', no: 'NO MATCH', unk: 'NO DOOR YET', ok: 'OPEN',
+  match: (n, c) => `${n} codes start with ${c}`, none: 'No known code starts with these digits. Store, bank and pawn shop codes change every time, so those are never in a list.', opened: 'Opens', unsolvedNote: 'Nobody has found what this code opens yet.',
+  copy: 'Copy code', copied: 'Code copied', progress: (n) => `${n} codes`, fKind: 'Type', spoilNote: 'Mission codes are blurred until you reach their chapter (spoiler filter).',
+  randomH: 'Codes that change every time', randomP: 'Safes in stores, pawn shops, jewelry stores and banks get a new code on every robbery, even at the same place, so no list can have them. Look for a note in the back office, on a desk or on a knocked-out guard, and use Focus to highlight it. Without a code, small safes can be picked and most can be blown.', randomCta: 'How to crack a safe',
+  faqH: 'Questions', q1: 'Are GTA 6 safe codes the same for everyone?', a1: 'Gang hideout safes, secret garages, bunkers and mission doors use the same code in every playthrough. Safes in stores, pawn shops, jewelry stores and banks roll a new code on each robbery.', q2: 'What are the Kolt & Associates safe codes?', a2: 'Brooks Boatworks 6823, La Cascara Motel 6969 and Kingpin Bowling 0300, all in Port Gellhorn. All three are on a wall map in the Brooks office.', q3: 'Which code is still a mystery?', a3: 'The number 7522 on a note next to Nancy in Manifest Canyon. Nobody has found a keypad it opens yet.',
+  srcNote: 'Every code comes from one of our full guides, which cite their sources. Hideout codes are the ones three independent code lists agree on.', cta: 'All codes in the code vault',
+};
+T.cs.vk = {
+  title: (n) => `Kódy v GTA 6: všech ${n} kódů k trezorům, dveřím a garážím`, h1: 'Trezor kódů GTA 6',
+  desc: (n, h) => `Všech ${n} pevných kódů z GTA 6: ${h} trezorů v úkrytech gangů, tajné garáže, bunkry a dveře z misí i s tím, kde je nápověda. Vyťukej kód na 3D klávesnici a uvidíš, co otevře.`,
+  lead: (n, h) => `${n} kódů, které jsou v každé hře stejné – ${h} trezorů v úkrytech gangů a k tomu tajné garáže, bunkry a dveře z misí. Vyťukej číslice na klávesnici a trezor ukáže, co otevřou; použité si odškrtni.`,
+  kinds: { hideout: 'Úkryt gangu', secret: 'Tajemství', story: 'Mise', property: 'Nemovitost', unsolved: 'Nevyřešený' },
+  locks: { safe: 'Trezor', door: 'Dveře', garage: 'Garáž', hatch: 'Poklop', unknown: 'Neznámý zámek' },
+  gang: 'Gang', clue: 'Nápověda ve hře', where: 'Kde', guide: 'Celý návod', done: 'Použil jsem', onMap: 'Na mapě',
+  vaultH: 'Zkus kód', vaultLead: 'Vyťukej číslice na klávesnici (nebo na své klávesnici). Seznam níže se s každou číslicí zúží, a když trefíš známý kód, trezor se otevře a řekne ti, kam patří.',
+  pad: 'Klávesnice', clear: 'Smazat', back: 'Smazat poslední číslici', enter: 'Potvrdit', random: 'Náhodný kód', lcd: 'Displej s kódem',
+  idle: 'ZADEJ KÓD', no: 'NEZNÁMÝ', unk: 'DVEŘE NENALEZENY', ok: 'OTEVŘENO',
+  match: (n, c) => `Kódy začínající ${c}: ${n}`, none: 'Žádný známý kód takhle nezačíná. Kódy v obchodech, bankách a zastavárnách se pokaždé mění, takže v žádném seznamu nejsou.', opened: 'Otevírá', unsolvedNote: 'Zatím nikdo nenašel, co tenhle kód otevírá.',
+  copy: 'Kopírovat kód', copied: 'Kód zkopírován', progress: (n) => `${n} kódů`, fKind: 'Typ', spoilNote: 'Kódy z misí jsou rozmazané, dokud nedojdeš do jejich kapitoly (filtr spoilerů).',
+  randomH: 'Kódy, které se pokaždé mění', randomP: 'Trezory v obchodech, zastavárnách, klenotnictvích a bankách mají při každé loupeži nový kód, i na stejném místě, takže je žádný seznam mít nemůže. Hledej lístek v kanceláři, na stole nebo u omráčené stráže a zvýrazni ho Focusem. Bez kódu jdou malé trezory vypáčit a většinu lze odpálit.', randomCta: 'Jak otevřít trezor',
+  faqH: 'Otázky', q1: 'Jsou kódy k trezorům v GTA 6 pro všechny stejné?', a1: 'Trezory v úkrytech gangů, tajné garáže, bunkry a dveře z misí mají v každé hře stejný kód. Trezory v obchodech, zastavárnách, klenotnictvích a bankách mají při každé loupeži nový.', q2: 'Jaké jsou kódy k trezorům Kolt & Associates?', a2: 'Brooks Boatworks 6823, La Cascara Motel 6969 a Kingpin Bowling 0300, všechno v Port Gellhorn. Všechny tři jsou na mapě na zdi v kanceláři Brooks.', q3: 'Který kód je pořád záhadou?', a3: 'Číslo 7522 na lístku vedle Nancy v Manifest Canyon. Zatím nikdo nenašel klávesnici, kterou by otevřelo.',
+  srcNote: 'Každý kód pochází z některého našeho návodu a ten uvádí zdroje. U úkrytů gangů jsou jen kódy, na kterých se shodnou tři nezávislé seznamy.', cta: 'Všechny kódy v trezoru kódů',
+};
+T.pl.vk = {
+  title: (n) => `Kody w GTA 6: wszystkie ${n} kody do sejfów, drzwi i garaży`, h1: 'Sejf kodów GTA 6',
+  desc: (n, h) => `Wszystkie ${n} stałe kody z GTA 6: ${h} sejfów w kryjówkach gangów, tajne garaże, bunkry i drzwi z misji wraz z miejscem wskazówki. Wpisz kod na klawiaturze 3D i zobacz, co otwiera.`,
+  lead: (n, h) => `${n} kodów, które są takie same w każdej rozgrywce – ${h} sejfów w kryjówkach gangów, a do tego tajne garaże, bunkry i drzwi z misji. Wpisz cyfry na klawiaturze, a sejf pokaże, co otwierają; użyte odhacz.`,
+  kinds: { hideout: 'Kryjówka gangu', secret: 'Sekret', story: 'Misja', property: 'Nieruchomość', unsolved: 'Nierozwiązany' },
+  locks: { safe: 'Sejf', door: 'Drzwi', garage: 'Garaż', hatch: 'Właz', unknown: 'Nieznany zamek' },
+  gang: 'Gang', clue: 'Wskazówka w grze', where: 'Gdzie', guide: 'Pełny poradnik', done: 'Użyłem', onMap: 'Na mapie',
+  vaultH: 'Wypróbuj kod', vaultLead: 'Wpisz cyfry na klawiaturze (lub na swojej klawiaturze). Lista poniżej zawęża się z każdą cyfrą, a gdy trafisz znany kod, sejf się otworzy i powie, gdzie pasuje.',
+  pad: 'Klawiatura', clear: 'Wyczyść', back: 'Usuń ostatnią cyfrę', enter: 'Zatwierdź', random: 'Losowy kod', lcd: 'Wyświetlacz kodu',
+  idle: 'WPISZ KOD', no: 'BRAK', unk: 'BRAK DRZWI', ok: 'OTWARTE',
+  match: (n, c) => `Kody zaczynające się od ${c}: ${n}`, none: 'Żaden znany kod tak się nie zaczyna. Kody w sklepach, bankach i lombardach zmieniają się za każdym razem, więc nie ma ich na żadnej liście.', opened: 'Otwiera', unsolvedNote: 'Nikt jeszcze nie odkrył, co otwiera ten kod.',
+  copy: 'Kopiuj kod', copied: 'Skopiowano kod', progress: (n) => `${n} kodów`, fKind: 'Typ', spoilNote: 'Kody z misji są rozmyte, dopóki nie dojdziesz do ich rozdziału (filtr spoilerów).',
+  randomH: 'Kody, które zmieniają się za każdym razem', randomP: 'Sejfy w sklepach, lombardach, u jubilerów i w bankach dostają nowy kod przy każdym napadzie, nawet w tym samym miejscu, więc żadna lista ich nie zawiera. Szukaj kartki w biurze na zapleczu, na biurku lub przy ogłuszonym strażniku i podświetl ją Focusem. Bez kodu małe sejfy można wytrychem otworzyć, a większość wysadzić.', randomCta: 'Jak otworzyć sejf',
+  faqH: 'Pytania', q1: 'Czy kody do sejfów w GTA 6 są dla wszystkich takie same?', a1: 'Sejfy w kryjówkach gangów, tajne garaże, bunkry i drzwi z misji mają ten sam kod w każdej rozgrywce. Sejfy w sklepach, lombardach, u jubilerów i w bankach losują nowy kod przy każdym napadzie.', q2: 'Jakie są kody do sejfów Kolt & Associates?', a2: 'Brooks Boatworks 6823, La Cascara Motel 6969 i Kingpin Bowling 0300, wszystkie w Port Gellhorn. Wszystkie trzy są na mapie na ścianie w biurze Brooks.', q3: 'Który kod wciąż jest zagadką?', a3: 'Liczba 7522 na kartce obok Nancy w Manifest Canyon. Nikt jeszcze nie znalazł klawiatury, którą by otworzyła.',
+  srcNote: 'Każdy kod pochodzi z jednego z naszych pełnych poradników, które podają źródła. Przy kryjówkach gangów są tylko kody, co do których zgadzają się trzy niezależne listy.', cta: 'Wszystkie kody w sejfie kodów',
+};

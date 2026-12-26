@@ -211,3 +211,17 @@ IGN pro GTA 6 vlastní interaktivní mapu ani wiki podle hledání nemá (výsle
 - **KeenGamer – hunting guide (61 animals)**, **Pindrop – fishing spots (36)** a **NoobFeed – fishing spots (35)**: KeenGamer dává u všech 61 lovných zvířat oblast a doporučenou zbraň, u 8 unikátních i odměnu; Pindrop u 35 ryb oblast, návnadu a potřebu lodi; NoobFeed jen vzdálenosti od orientačních bodů a u několika ryb jiné místo než Pindrop. Nikdo nespojuje zápisník, lov, rybaření a mapu dohromady.
 - **Odpověď dnes:** (1) **Zápisník přírody** (`/wildlife/`, `/cs/zvirata/`, `/pl/zwierzeta/`): všech 255 záznamů v 8 skupinách s odškrtáváním, CSS 3D diorama (nebe / souš / moře, tečka za každý záznam), hledání podle jména i místa („Mount Kalaga“ ukáže, co tam žije), filtr skupin a „jen nezapsaná“, u lovu oblast + zbraň s odkazem na stránku zbraně + odměna u unikátních, u ryb oblast + návnada + loď; 25 terénních poznámek sdílí zaškrtnutí se zápisníkem; FAQ, ItemList, nový titulek a popis. (2) **Tři nové vrstvy mapy:** Rybářská místa (35), Loviště (59) a Unikátní zvířata (8), všechny s odkazem zpět na zápisník; rozcestník otázek má novou otázku o lovu a rybaření. (3) Hledání skladby napříč stanicemi na stránce rádií.
 - **Kde jsme pozadu dál:** přesné souřadnice lovišť a rybářských míst (GTABoom má 96 + 39 značek, my špendlíky uprostřed oblasti), oblasti ostatních skupin (ptáci, mořský život, kuriozity) a ověření druhým zdrojem u míst lovu a rybaření.
+
+## Aktualizace 26. 12. 2026: ConquestCapped (mapa a kódy) a Gfinity Esports (rozcestník návodů)
+
+Zdroje: [ConquestCapped – interaktivní mapa](https://conquestcapped.com/guides/gta-6/interactive-map/), [ConquestCapped – kódy k trezorům](https://conquestcapped.com/guides/gta-6/safe-codes/), [Gfinity Esports – rozcestník](https://www.gfinityesports.com/article/gta-6-guides-your-ultimate-hub-for-everything-leonida). Hledání „IGN / GameRant GTA 6 map/guide“ vrátilo jen jiné weby, IGN a GameRant zkusit příště přímo. Playhub.com odmítl automatické čtení.
+
+**ConquestCapped** (nový konkurent, EN/DE/FR, dlaždice z gtadb.org pod CC BY 4.0)
+- Lépe než my: každá vrstva mapy je svázaná s jedním návodem a tabulka „vrstva → návod“ je přehledná; vrstva Unikátní zbraně (89 špendlíků), Trvalé bonusy (7) a Zastavárny a překupníci (21); stránka se všemi kódy k trezorům, dveřím a garážím; němčina a francouzština.
+- Hůř než my: 436 špendlíků v 15 vrstvách (my 1 741 ve 47 vrstvách), žádné odškrtávání, postup ani 3D, sběratelské karty nejsou jednotlivě; historie změn uvádí vydání hry „10. 12. 2026“ (chyba).
+- Reakce: „Trezor kódů“ (`/codes/`) – 36 pevných kódů z našich návodů, 3D trezor s klávesnicí, odškrtávání, kód u špendlíků vrstvy Operace gangů. Kódy si nekopírujeme od nich: úkryty gangů jsou jen ty, na kterých se shodnou tři seznamy (GTA Playbook, ConquestCapped, MetaForge), jak už uvádí náš návod.
+
+**Gfinity Esports** (rozcestník, publikováno 21. 11., aktualizováno 23. 12. 2026)
+- Lépe: široké pokrytí témat (~150 článků) v jasných kategoriích, sekce o redakčních zásadách („Why trust…“).
+- Hůř: jen seznam odkazů bez mapy, filtrů, hledání a postupu; affiliate bannery se slevou na hru; aspoň jeden odkaz vede na špatný článek.
+- Pro nás: naše stránka O webu by mohla mít podobný odstavec „proč nám věřit“ (zdroje, dva nezávislé zdroje, štítky ověřeno/hlášeno) – zařazeno do backlogu.

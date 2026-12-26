@@ -1,0 +1,596 @@
+{
+ "updated": "2026-12-26",
+ "note": "Trezor kódů (/codes/). Kódy jen z našich návodů (pole guide), zdroje se berou z nich. area = id oblasti ze src/mapdata.mjs (nepovinné). kind: hideout | secret | story | property | unsolved. lock: safe | door | garage | hatch | unknown. gang: řetězec nebo {en,cs}. op = název operace ve vrstvě mapy gangops (content/map/gangops.tsv), kód se pak ukáže u špendlíku.",
+ "items": [
+  {
+   "id": "kolt-brooks",
+   "code": "6823",
+   "kind": "hideout",
+   "lock": "safe",
+   "guide": "gta-6-kolt-associates-hideouts-safe-codes-la-cascara-motel",
+   "area": "port-gellhorn",
+   "gang": "Kolt & Associates",
+   "place": {
+    "en": "Brooks Boatworks, Port Gellhorn",
+    "cs": "Brooks Boatworks, Port Gellhorn"
+   },
+   "clue": {
+    "en": "Wall map in the Brooks office, with all three Kolt codes",
+    "cs": "Mapa na zdi v kanceláři Brooks se všemi třemi kódy Kolt"
+   },
+   "op": "Brooks Boatworks"
+  },
+  {
+   "id": "kolt-cascara",
+   "code": "6969",
+   "kind": "hideout",
+   "lock": "safe",
+   "guide": "gta-6-kolt-associates-hideouts-safe-codes-la-cascara-motel",
+   "area": "port-gellhorn",
+   "gang": "Kolt & Associates",
+   "place": {
+    "en": "La Cascara Motel, Port Gellhorn",
+    "cs": "La Cascara Motel, Port Gellhorn"
+   },
+   "clue": {
+    "en": "The same Brooks wall map",
+    "cs": "Stejná mapa na zdi v Brooks"
+   },
+   "op": "La Cascara Motel"
+  },
+  {
+   "id": "kolt-kingpin",
+   "code": "0300",
+   "kind": "hideout",
+   "lock": "safe",
+   "guide": "gta-6-kolt-associates-hideouts-safe-codes-la-cascara-motel",
+   "area": "port-gellhorn",
+   "gang": "Kolt & Associates",
+   "place": {
+    "en": "Kingpin Bowling, Port Gellhorn",
+    "cs": "Kingpin Bowling, Port Gellhorn"
+   },
+   "clue": {
+    "en": "The same Brooks wall map",
+    "cs": "Stejná mapa na zdi v Brooks"
+   },
+   "op": "Kingpin Bowling"
+  },
+  {
+   "id": "m7-nova",
+   "code": "7777",
+   "kind": "hideout",
+   "lock": "safe",
+   "guide": "gta-6-safe-codes-reported-list-and-why-most-are-random",
+   "area": "hamlet",
+   "gang": "M7",
+   "place": {
+    "en": "Nova Auto Junkyard, Hamlet",
+    "cs": "Nova Auto Junkyard, Hamlet"
+   },
+   "clue": {
+    "en": "Painted on a wall by the safe",
+    "cs": "Namalovaný na zdi u trezoru"
+   }
+  },
+  {
+   "id": "kf-sunrise",
+   "code": "6769",
+   "kind": "hideout",
+   "lock": "safe",
+   "guide": "gta-6-safe-codes-reported-list-and-why-most-are-random",
+   "area": "gullet-marsh",
+   "gang": "Kingfishers",
+   "place": {
+    "en": "Sunrise RV Park, Gullet Marsh",
+    "cs": "Sunrise RV Park, Gullet Marsh"
+   },
+   "clue": {
+    "en": "A notepad nearby; guides differ on where",
+    "cs": "Blok poblíž; návody se liší, kde přesně"
+   },
+   "op": "Sunrise RV Park"
+  },
+  {
+   "id": "lpn-palmer",
+   "code": "1886",
+   "kind": "hideout",
+   "lock": "safe",
+   "guide": "gta-6-safe-codes-reported-list-and-why-most-are-random",
+   "area": "bobcat-key",
+   "gang": "La Polilla Negra",
+   "place": {
+    "en": "Palmer Fishing Warehouse, Bobcat Key",
+    "cs": "Palmer Fishing Warehouse, Bobcat Key"
+   },
+   "clue": {
+    "en": "On the computer on the ground floor",
+    "cs": "V počítači v přízemí"
+   },
+   "op": "Palmer Fishing Warehouse"
+  },
+  {
+   "id": "lpn-watson",
+   "code": "1819",
+   "kind": "hideout",
+   "lock": "safe",
+   "guide": "gta-6-safe-codes-reported-list-and-why-most-are-random",
+   "area": "watson-bay",
+   "gang": "La Polilla Negra",
+   "place": {
+    "en": "Watson Bay Safehouse",
+    "cs": "Watson Bay Safehouse"
+   },
+   "op": "Watson Bay Safehouse"
+  },
+  {
+   "id": "gb-facility",
+   "code": "1122",
+   "kind": "hideout",
+   "lock": "safe",
+   "guide": "gta-6-safe-codes-reported-list-and-why-most-are-random",
+   "area": "balsero",
+   "gang": "The Guardia Brothers",
+   "place": {
+    "en": "Saber Shipping Facility, Balsero",
+    "cs": "Saber Shipping Facility, Balsero"
+   },
+   "clue": {
+    "en": "Wall map in the facility office ('1122 Oficina')",
+    "cs": "Mapa na zdi v kanceláři areálu („1122 Oficina“)"
+   },
+   "op": "Saber Shipping Facility"
+  },
+  {
+   "id": "gb-yard",
+   "code": "8046",
+   "kind": "hideout",
+   "lock": "safe",
+   "guide": "gta-6-safe-codes-reported-list-and-why-most-are-random",
+   "area": "little-cuba",
+   "gang": "The Guardia Brothers",
+   "place": {
+    "en": "Saber Shipping Yard, Little Cuba",
+    "cs": "Saber Shipping Yard, Little Cuba"
+   },
+   "clue": {
+    "en": "The same Saber map ('8046 Botas')",
+    "cs": "Stejná mapa v Saber („8046 Botas“)"
+   },
+   "op": "Saber Shipping Yard"
+  },
+  {
+   "id": "gb-casa",
+   "code": "1965",
+   "kind": "hideout",
+   "lock": "safe",
+   "guide": "gta-6-safe-codes-reported-list-and-why-most-are-random",
+   "area": "little-cuba",
+   "gang": "The Guardia Brothers",
+   "place": {
+    "en": "Casa Guardia, Little Cuba",
+    "cs": "Casa Guardia, Little Cuba"
+   },
+   "clue": {
+    "en": "The same Saber map ('1965 Meetup Spot')",
+    "cs": "Stejná mapa v Saber („1965 Meetup Spot“)"
+   },
+   "op": "Casa Guardia"
+  },
+  {
+   "id": "s4s-janjak",
+   "code": "4444",
+   "kind": "hideout",
+   "lock": "safe",
+   "guide": "gta-6-safe-codes-reported-list-and-why-most-are-random",
+   "area": "la-perle",
+   "gang": "San4San",
+   "place": {
+    "en": "Janjak's Garage, La Perle",
+    "cs": "Janjak's Garage, La Perle"
+   },
+   "clue": {
+    "en": "Guides differ: a note on the fridge or a car's plate",
+    "cs": "Návody se liší: lístek na lednici, nebo SPZ auta"
+   },
+   "op": "JanJak's Garage"
+  },
+  {
+   "id": "s4s-drip",
+   "code": "4124",
+   "kind": "hideout",
+   "lock": "safe",
+   "guide": "gta-6-safe-codes-reported-list-and-why-most-are-random",
+   "area": "la-perle",
+   "gang": "San4San",
+   "place": {
+    "en": "Drip Drops sneaker trade, La Perle",
+    "cs": "Drip Drops (obchod s teniskami), La Perle"
+   },
+   "clue": {
+    "en": "A note on site",
+    "cs": "Lístek přímo na místě"
+   },
+   "op": "Illegal Sneaker Trade"
+  },
+  {
+   "id": "fc-wolf",
+   "code": "1982",
+   "kind": "hideout",
+   "lock": "safe",
+   "guide": "gta-6-safe-codes-reported-list-and-why-most-are-random",
+   "area": "belville",
+   "gang": "Final Chapter",
+   "place": {
+    "en": "Biker hideout behind The Thirsty Wolf bar, Belville",
+    "cs": "Motorkářský úkryt za barem The Thirsty Wolf, Belville"
+   },
+   "clue": {
+    "en": "The founding year on the gang's flag",
+    "cs": "Rok založení na vlajce gangu"
+   },
+   "op": "Biker Hideout"
+  },
+  {
+   "id": "fc-farmfix",
+   "code": "2121",
+   "kind": "hideout",
+   "lock": "safe",
+   "guide": "gta-6-safe-codes-reported-list-and-why-most-are-random",
+   "area": "belville",
+   "gang": "Final Chapter",
+   "place": {
+    "en": "Farm Fix meth lab, north Belville",
+    "cs": "Varna Farm Fix, sever Belville"
+   },
+   "clue": {
+    "en": "A note down in the lab",
+    "cs": "Lístek dole ve varně"
+   },
+   "op": "Farm Fix Meth Lab"
+  },
+  {
+   "id": "oc-carrier",
+   "code": "9256",
+   "kind": "hideout",
+   "lock": "safe",
+   "guide": "gta-6-safe-codes-reported-list-and-why-most-are-random",
+   "area": "balsero",
+   "gang": {
+    "en": "Other criminals",
+    "cs": "Ostatní zločinci"
+   },
+   "place": {
+    "en": "Leonida Carrier Warehouse, Balsero",
+    "cs": "Leonida Carrier Warehouse, Balsero"
+   },
+   "op": "Leonida Carrier Warehouse"
+  },
+  {
+   "id": "oc-chatfield",
+   "code": "5800",
+   "kind": "hideout",
+   "lock": "safe",
+   "guide": "gta-6-safe-codes-reported-list-and-why-most-are-random",
+   "gang": {
+    "en": "Other criminals",
+    "cs": "Ostatní zločinci"
+   },
+   "place": {
+    "en": "Chatfield Storage & Logistics, Waxman Island",
+    "cs": "Chatfield Storage & Logistics, Waxman Island"
+   },
+   "op": "Chatfield Storage & Logistics"
+  },
+  {
+   "id": "oc-cigar",
+   "code": "1426",
+   "kind": "hideout",
+   "lock": "door",
+   "guide": "gta-6-safe-codes-reported-list-and-why-most-are-random",
+   "area": "la-perle",
+   "gang": {
+    "en": "Other criminals",
+    "cs": "Ostatní zločinci"
+   },
+   "place": {
+    "en": "Cigar Import Front, La Perle",
+    "cs": "Cigar Import Front, La Perle"
+   },
+   "clue": {
+    "en": "Door keypad, not a safe",
+    "cs": "Klávesnice u dveří, ne trezor"
+   },
+   "op": "Cigar Import Front"
+  },
+  {
+   "id": "nancy-garage",
+   "code": "6156",
+   "kind": "secret",
+   "lock": "garage",
+   "guide": "gta-6-nancy-mystery-cell-tower-code-6156-crawler",
+   "area": "moreau",
+   "place": {
+    "en": "Nancy's garage near Moreau",
+    "cs": "Nancyina garáž u Moreau"
+   },
+   "clue": {
+    "en": "The 'Garage Lock Up' note at the Manifest Canyon cell tower",
+    "cs": "Lístek „Garage Lock Up“ u vysílače v Manifest Canyon"
+   }
+  },
+  {
+   "id": "nancy-7522",
+   "code": "7522",
+   "kind": "unsolved",
+   "lock": "unknown",
+   "guide": "gta-6-nancy-mystery-cell-tower-code-6156-crawler",
+   "area": "manifest-canyon",
+   "place": {
+    "en": "Note on a filing cabinet next to Nancy",
+    "cs": "Lístek na kartotéce vedle Nancy"
+   },
+   "clue": {
+    "en": "Nobody has found a keypad it opens yet",
+    "cs": "Zatím nikdo nenašel klávesnici, kterou otevře"
+   }
+  },
+  {
+   "id": "1010-storage",
+   "code": "1010",
+   "kind": "secret",
+   "lock": "garage",
+   "guide": "gta-6-1010-murals-all-5-locations-1010-cheetah",
+   "area": "salton",
+   "place": {
+    "en": "Southside Storage roller door, Salton",
+    "cs": "Rolovací vrata Southside Storage, Salton"
+   },
+   "clue": {
+    "en": "The five 1010 murals",
+    "cs": "Pět maleb 1010"
+   }
+  },
+  {
+   "id": "evergreen",
+   "code": "7304",
+   "kind": "secret",
+   "lock": "door",
+   "guide": "gta-6-evergreen-cabin-code-7304-tallaloko-knife",
+   "area": "lake-tallaloko",
+   "place": {
+    "en": "Evergreen Cabin, Lake Tallaloko (upstairs door)",
+    "cs": "Evergreen Cabin, jezero Tallaloko (dveře v patře)"
+   },
+   "clue": {
+    "en": "The monument puzzle; the door opens only after you photograph two emails",
+    "cs": "Hádanka s pomníky; dveře se otevřou až po vyfocení dvou e-mailů"
+   }
+  },
+  {
+   "id": "russo-door",
+   "code": "010317",
+   "kind": "secret",
+   "lock": "door",
+   "guide": "gta-6-president-russo-bunkers-codes-free-tank",
+   "area": "waning-sands",
+   "place": {
+    "en": "Bunker door, Sharktooth Island (north of Waning Sands)",
+    "cs": "Dveře bunkru, Sharktooth Island (severně od Waning Sands)"
+   },
+   "clue": {
+    "en": "The birth date from the recording, leading zero included",
+    "cs": "Datum narození z nahrávky, i s nulou na začátku"
+   }
+  },
+  {
+   "id": "russo-safe",
+   "code": "2975",
+   "kind": "secret",
+   "lock": "safe",
+   "guide": "gta-6-president-russo-bunkers-codes-free-tank",
+   "area": "waning-sands",
+   "place": {
+    "en": "Safe in the Sharktooth Island bunker",
+    "cs": "Trezor v bunkru na Sharktooth Island"
+   },
+   "clue": {
+    "en": "5297 from the radio, reordered by Protocol #2",
+    "cs": "5297 z rádia přeskládané podle protokolu č. 2"
+   }
+  },
+  {
+   "id": "russo-hatch",
+   "code": "085355",
+   "kind": "secret",
+   "lock": "hatch",
+   "guide": "gta-6-president-russo-bunkers-codes-free-tank",
+   "area": "north-mariana-county",
+   "place": {
+    "en": "IAA Black Site hatch, between Big Pine and Tola Bay",
+    "cs": "Poklop IAA Black Site mezi Big Pine a Tola Bay"
+   },
+   "clue": {
+    "en": "OBSESS in calculator letters",
+    "cs": "OBSESS psané kalkulačkovými číslicemi"
+   }
+  },
+  {
+   "id": "prison-garage",
+   "code": "120113",
+   "kind": "secret",
+   "lock": "garage",
+   "guide": "gta-6-prison-escape-tunnel-convict-kalinga-emancipator-stallion-120113",
+   "area": "ambrosia",
+   "place": {
+    "en": "Garage just west of Ambrosia",
+    "cs": "Garáž kousek západně od Ambrosie"
+   },
+   "clue": {
+    "en": "On the back of the Anthony's Auto Repair card",
+    "cs": "Na zadní straně vizitky Anthony's Auto Repair"
+   }
+  },
+  {
+   "id": "trailer-card",
+   "code": "44017",
+   "kind": "secret",
+   "lock": "safe",
+   "guide": "gta-6-safe-codes-reported-list-and-why-most-are-random",
+   "area": "cottonmouth-lake",
+   "place": {
+    "en": "Trailer at Cottonmouth Lake, Grassrivers (hidden safe)",
+    "cs": "Přívěs u Cottonmouth Lake, Grassrivers (skrytý trezor)"
+   },
+   "clue": {
+    "en": "The digits are hidden inside the trailer; holds a collectible card",
+    "cs": "Číslice jsou schované v přívěsu; uvnitř sběratelská karta"
+   }
+  },
+  {
+   "id": "noflush-hq",
+   "code": "85540133",
+   "kind": "secret",
+   "lock": "door",
+   "guide": "vid-truffade-thrax-free-quest-and-garage-glitch",
+   "place": {
+    "en": "NoFlush HQ door",
+    "cs": "Dveře HQ skupiny NoFlush"
+   },
+   "clue": {
+    "en": "A note on the wall",
+    "cs": "Lístek na zdi"
+   }
+  },
+  {
+   "id": "moses-shed",
+   "code": "2727",
+   "kind": "story",
+   "lock": "door",
+   "guide": "moses-steal-vehicles-strand-gta-6",
+   "area": "grayson",
+   "place": {
+    "en": "Shed at a homestead near Grayson (Vamos '74)",
+    "cs": "Kůlna na usedlosti u Grayson (Vamos '74)"
+   }
+  },
+  {
+   "id": "property-laperle",
+   "code": "92665",
+   "kind": "property",
+   "lock": "door",
+   "guide": "gta-6-businesses-and-properties",
+   "area": "la-perle",
+   "place": {
+    "en": "Del Rio Boulevard property, La Perle",
+    "cs": "Nemovitost na Del Rio Boulevard, La Perle"
+   },
+   "clue": {
+    "en": "Vanessa's laptop, Chapter 3",
+    "cs": "Vanessin notebook, 3. kapitola"
+   }
+  },
+  {
+   "id": "lab-door",
+   "code": "0420",
+   "kind": "story",
+   "lock": "door",
+   "guide": "mission-lab-fees",
+   "area": "key-lento",
+   "place": {
+    "en": "Hidden lab behind Moonstone Boutique, Key Lento",
+    "cs": "Skrytá laboratoř za Moonstone Boutique, Key Lento"
+   },
+   "clue": {
+    "en": "The notebook you take during the mission",
+    "cs": "Zápisník, který během mise vezmeš"
+   }
+  },
+  {
+   "id": "brian-lockup",
+   "code": "7700",
+   "kind": "story",
+   "lock": "door",
+   "guide": "mission-lab-fees",
+   "area": "key-lento",
+   "place": {
+    "en": "Brian's lockup, Key Lento",
+    "cs": "Brianův sklad, Key Lento"
+   },
+   "clue": {
+    "en": "You get it during the mission; the lockup is also a fence",
+    "cs": "Dostaneš ho během mise; sklad pak slouží i jako překupník"
+   }
+  },
+  {
+   "id": "waxman-garage",
+   "code": "2404",
+   "kind": "story",
+   "lock": "garage",
+   "guide": "mission-first-impressions",
+   "place": {
+    "en": "Garage wall panel, Waxman Island",
+    "cs": "Panel na zdi garáže, Waxman Island"
+   }
+  },
+  {
+   "id": "delight-safe",
+   "code": "2008",
+   "kind": "story",
+   "lock": "safe",
+   "guide": "mission-afternoon-delight",
+   "place": {
+    "en": "Office safe",
+    "cs": "Trezor v kanceláři"
+   }
+  },
+  {
+   "id": "yasmani-casa",
+   "code": "1680",
+   "kind": "story",
+   "lock": "safe",
+   "guide": "mission-yasmanis-jewelry-jobs",
+   "place": {
+    "en": "Casa de Empeño safe",
+    "cs": "Trezor v Casa de Empeño"
+   }
+  },
+  {
+   "id": "yasmani-richardson",
+   "code": "6815",
+   "kind": "story",
+   "lock": "safe",
+   "guide": "mission-yasmanis-jewelry-jobs",
+   "place": {
+    "en": "Richardson Jewelry safe",
+    "cs": "Trezor v Richardson Jewelry"
+   }
+  },
+  {
+   "id": "yasmani-donovan",
+   "code": "0104",
+   "kind": "story",
+   "lock": "safe",
+   "guide": "mission-yasmanis-jewelry-jobs",
+   "place": {
+    "en": "Donovan Banks & Co. safe",
+    "cs": "Trezor v Donovan Banks & Co."
+   }
+  },
+  {
+   "id": "pete-safe",
+   "code": "3718",
+   "kind": "story",
+   "lock": "safe",
+   "guide": "pilot-pete-missions-gta-6",
+   "place": {
+    "en": "Safe in Pilot Pete's hangar",
+    "cs": "Trezor v hangáru Pilota Peta"
+   },
+   "clue": {
+    "en": "Reported code, one source",
+    "cs": "Hlášený kód, jeden zdroj"
+   }
+  }
+ ]
+}
