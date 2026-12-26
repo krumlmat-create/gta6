@@ -1901,3 +1901,4 @@ tr.tc-flash{animation:tcFlash 1.6s ease}
 .vcode.sp-hidden .vcode__t,.vcode.sp-hidden .vcode__kv{filter:blur(5px)}
 .chips .chip b{font-weight:700;opacity:.7;margin-left:2px}
 .vcode__kv small{font-size:inherit}
+.srcs__how{margin:10px 0 0;font-size:14px}
