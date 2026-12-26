@@ -71,13 +71,14 @@
   const noteOpen = new Set();
 
   // ---------- ikonky vrstev (16×16, bílé tahy) ----------
-  const IC = {
+  const IC = { fastfood: 'M2 7.2C2 4.4 4.7 2.5 8 2.5s6 1.9 6 4.7zM1.5 8.6h13v1.6h-13zM2.4 11.6h11.2c0 1.1-.9 1.9-2 1.9H4.4c-1.1 0-2-.8-2-1.9z',
     cards: 'M4.5 2.5h7a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-7a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM6 6h4M6 8.5h4', flamingos: 'M8 14V8.5M8 8.5c3 0 4.2-2.6 2.3-4.6-1.6-1.6-4.3-.6-4.3 1.6 0 1 .8 1.4 1.6 1.2M5.5 14h5', waink: 'M3.5 5.5h9a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-9a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1zM6 5.5l1-2h2l1 2M8 7.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4z', ahol: 'M6.5 6.5h3v7h-3zM7.2 6.5V4.5h1.6v2M10.5 3.5l2-1M10.5 5.5h2.2M10.5 7.5l2 1',
     magazines: 'M2.5 3.5h4a1.5 1.5 0 0 1 1.5 1.5v8a1.2 1.2 0 0 0-1.2-1.2H2.5zM13.5 3.5h-4A1.5 1.5 0 0 0 8 5v8a1.2 1.2 0 0 1 1.2-1.2h4.3z', underwater: 'M8 4.5v9M5 7h6M3 9.5c0 2.6 2.4 4 5 4s5-1.4 5-4M8 2a1.2 1.2 0 1 0 0 2.4A1.2 1.2 0 0 0 8 2z', meditation: 'M8 13c-3 0-5.2-1.8-5.5-4.2 2.2 0 4.3 1 5.5 3 1.2-2 3.3-3 5.5-3C13.2 11.2 11 13 8 13zM8 11.8c-1.1-2.2-1.1-5.2 0-7.6 1.1 2.4 1.1 5.4 0 7.6z',
     stuntjumps: 'M2 13h12L3.5 7.5zM10 6.5l2.5-3M12.5 3.5h-2.2M12.5 3.5v2.2', bridges: 'M1.5 10.5h13M3.5 10.5V7.5M12.5 10.5V7.5M3.5 7.5c2.5 3.2 6.5 3.2 9 0M6 10.5V9.4M10 10.5V9.4', basejumps: 'M2 8a6 5.2 0 0 1 12 0M2 8l6 5.5L14 8M8 8v5.5M5 8l3 5.5M11 8l-3 5.5', knifeflights: 'M8 2v12M3 8.5l5-2.2 5 2.2M5.8 13l2.2-1 2.2 1',
+    fishing: 'M2 8c2.2-3 6-3.6 9-1.2L14 4.8v6.4L11 9.2C8 11.6 4.2 11 2 8zM5 7.6h.01', game: 'M3 13c1-4 3-6 5-6s4 2 5 6M5 7.5L3.5 3l3 2.5M11 7.5l1.5-4.5-3 2.5M6.6 9.6h.01M9.4 9.6h.01', hunting: 'M8 2v3M8 11v3M2 8h3M11 8h3M8 4.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z',
     races: 'M4 14V2.5M4 3.2h8l-2 3 2 3H4', pool: 'M8 2.5a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11zM8 6a2 2 0 1 0 0 4 2 2 0 0 0 0-4z', golf: 'M6 14V2.5l6 2.8L6 8.1M3.5 14h5', ranges: 'M8 2a6 6 0 1 0 0 12A6 6 0 0 0 8 2zM8 5a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM8 7.6a.4.4 0 1 0 0 .8.4.4 0 0 0 0-.8z', gyms: 'M2 8h12M4 5v6M12 5v6M2.5 6.5v3M13.5 6.5v3', moses: 'M2 10.5l1.5-4h9l1.5 4v2.5H2zM4.8 13v1M11.2 13v1M4.5 10.5h.01M11.5 10.5h.01',
     gangops: 'M4 8a4 4 0 1 1 8 0v2.2l-1 1V13H5v-1.8l-1-1zM6.4 8.4h.01M9.6 8.4h.01M7.3 11h1.4', banks: 'M2 6.2L8 3l6 3.2zM3.5 7.5v4.5M6.5 7.5v4.5M9.5 7.5v4.5M12.5 7.5v4.5M2 13.2h12', pawn: 'M3 6l2-3h6l2 3-5 7zM3 6h10M6.5 3L8 6l1.5-3', payday: 'M10.6 5.4c0-1.1-1.2-2-2.6-2s-2.5.8-2.5 2c0 2.6 5.1 1.6 5.1 4.3 0 1.3-1.2 2.3-2.6 2.3s-2.7-.8-2.7-2.1M8 2v12', fences: 'M3 6h10l-1 8H4zM6 6V4.6a2 2 0 0 1 4 0V6',
-    ammunation: 'M2 5.5h11.5v3H8.6l-1 4.5H4.4l1-4.5H2z', modshops: 'M10.2 2.2a3 3 0 0 0-2.9 4L2.6 10.9a1.4 1.4 0 0 0 2 2l4.7-4.7a3 3 0 0 0 4.2-2.7l-1.9 1.9-1.9-1.1-1-1.9z', tattoo: 'M3 13l3-1 7-7-2-2-7 7zM9.6 4.4l2 2', garages: 'M2 7l6-4 6 4v7H2zM5 14V9h6v5M5 11h6', safehouses: 'M2 8l6-5 6 5M4 7v7h8V7M7 14v-3h2v3',
+    ammunation: 'M2 5.5h11.5v3H8.6l-1 4.5H4.4l1-4.5H2z', modshops: 'M10.2 2.2a3 3 0 0 0-2.9 4L2.6 10.9a1.4 1.4 0 0 0 2 2l4.7-4.7a3 3 0 0 0 4.2-2.7l-1.9 1.9-1.9-1.1-1-1.9z', tattoo: 'M3 13l3-1 7-7-2-2-7 7zM9.6 4.4l2 2', clothing: 'M5.5 2.5L2 4.5l1.3 2.8 1.7-.8V13.5h6V6.5l1.7.8L14 4.5l-3.5-2c-.4 1-1.4 1.6-2.5 1.6S5.9 3.5 5.5 2.5z', barbers: 'M5 4.5a1.8 1.8 0 1 0 0 .01M5 11.5a1.8 1.8 0 1 0 0 .01M6.4 5.6L13.5 12M6.4 10.4L13.5 4', paynspray: 'M5.5 6.5h5v7h-5zM6.5 6.5V4.5h3v2M9.5 3.5h2M12.5 2.5l1 .5M12.5 4.5l1-.5', carwash: 'M2.5 10.5l1.2-3.2c.2-.5.6-.8 1.1-.8h6.4c.5 0 .9.3 1.1.8l1.2 3.2v2.5h-11zM4.5 13v1M11.5 13v1M5 3.5c0 .8-.8 1.2-.8 2M8 2.5c0 .8-.8 1.2-.8 2M11 3.5c0 .8-.8 1.2-.8 2', garages: 'M2 7l6-4 6 4v7H2zM5 14V9h6v5M5 11h6', safehouses: 'M2 8l6-5 6 5M4 7v7h8V7M7 14v-3h2v3',
     trains: 'M5 2h6a1.5 1.5 0 0 1 1.5 1.5V10A1.5 1.5 0 0 1 11 11.5H5A1.5 1.5 0 0 1 3.5 10V3.5A1.5 1.5 0 0 1 5 2zM3.5 7.5h9M6 11.5L4.5 14M10 11.5l1.5 2.5', aircraft: 'M8 1.8c.7 0 1 .9 1 1.9V6l5 3v1.4l-5-1.5v3.2l1.5 1.1v.8L8 13.4 5.5 14v-.8L7 12.1V8.9l-5 1.5V9l5-3V3.7c0-1 .3-1.9 1-1.9z', marinas: 'M2 10h12l-2 3.2H4zM8 2v8M8 3l4.5 5H8',
     nightlife: 'M3 3h10L8 9zM8 9v4.5M5.5 14h5', landmarks: 'M8 2l1.8 3.8 4.2.5-3.1 2.9.8 4.1L8 11.3l-3.7 2 .8-4.1L2 6.3l4.2-.5z', secrets: 'M6 6.2a2 2 0 1 1 3 1.7c-.7.4-1 .8-1 1.6v.6M8 12.5v.3',
   };
@@ -144,10 +145,11 @@
 
   // ---------- trasa sběru: nejbližší soused + 2-opt (s časovým limitem) přes nenalezená viditelná místa ----------
   // Začíná u středu výřezu (nebo u otevřeného místa). Místa s přibližnou polohou jsou v trase podle středu své oblasti.
-  let routeOn = false, route = null; const routeLayer = L.layerGroup();
+  let routeOn = false, route = null, rScope = null; const routeLayer = L.layerGroup();
+  const rPool = (sc) => visible().filter((it) => it[7] != null && !found[it[0]] && (!sc || it[2] === sc));
   const RMAX = 700;
   const planRoute = () => {
-    const pts = visible().filter((it) => it[7] != null && !found[it[0]]).slice(0, RMAX);
+    const pool = rPool(rScope); const pts = pool.slice(0, RMAX);
     if (!pts.length) { route = { its: [], km: 0 }; routeLayer.clearLayers(); return; }
     const c = map.getCenter(); const st = openId && D.byId.get(openId); const sx = st ? st[7] : c.lng, sy = st ? st[8] : c.lat;
     const n = pts.length; const X = Float64Array.from(pts, (it) => it[7]), Y = Float64Array.from(pts, (it) => it[8]);
@@ -156,20 +158,20 @@
     const dd = (a, b) => Math.hypot(X[a] - X[b], Y[a] - Y[b]); const t0 = performance.now(); let better = true;
     while (better && performance.now() - t0 < 60) { better = false; for (let i = 0; i < n - 2; i++) for (let j = i + 2; j < n - 1; j++) { const a = ord[i], b = ord[i + 1], c2 = ord[j], d = ord[j + 1]; if (dd(a, c2) + dd(b, d) < dd(a, b) + dd(c2, d) - 0.5) { for (let l = i + 1, r = j; l < r; l++, r--) [ord[l], ord[r]] = [ord[r], ord[l]]; better = true; } } }
     let m = Math.hypot(X[ord[0]] - sx, Y[ord[0]] - sy); for (let k = 1; k < n; k++) m += dd(ord[k - 1], ord[k]);
-    route = { its: ord.map((i) => pts[i]), km: m / 1000, cut: visible().filter((it) => it[7] != null && !found[it[0]]).length > RMAX };
+    route = { its: ord.map((i) => pts[i]), km: m / 1000, cut: pool.length > RMAX, start: [Math.round(sx), Math.round(sy)] };
     routeLayer.clearLayers(); const lls = route.its.map((it) => ll(it[7], it[8]));
     L.polyline(lls, { className: 'mroute__glow', weight: 9, interactive: false, smoothFactor: 1.5 }).addTo(routeLayer);
     L.polyline(lls, { className: 'mroute', weight: 3, interactive: false, smoothFactor: 1.5 }).addTo(routeLayer);
     L.circleMarker(lls[0], { className: 'mroute__start', radius: 8, interactive: false }).addTo(routeLayer);
   };
   const routeNext = () => { if (!route || !route.its.length) return; const it = route.its.find((x) => !found[x[0]]) || route.its[0]; if (v3) v3.focus(it); else { openItem(it, true); if (matchMedia('(max-width:900px)').matches) root.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); } };
-  const setRoute = (on) => { routeOn = on; if (on) { routeLayer.addTo(map); planRoute(); } else { route = null; routeLayer.clearLayers(); routeLayer.remove(); } if (v3) v3.update(routeOn && route ? route.its : visible(), route); renderList(); if (on && route && route.its.length) toast(tpl(T.routeToast, route.its.length)); };
-  const routeHTML = () => {
-    const open = visible().filter((it) => it[7] != null && !found[it[0]]).length;
-    if (!routeOn) return open > 1 ? `<div class="mroute-box"><button type="button" class="btn btn--light btn--sm" data-route="1">${esc(tpl(T.routePlan, open))}</button><p>${esc(T.routeHint)}</p></div>` : '';
+  const setRoute = (on) => { routeOn = on; if (!on) rScope = null; sync(); if (on) { routeLayer.addTo(map); planRoute(); } else { route = null; routeLayer.clearLayers(); routeLayer.remove(); } if (v3) v3.update(routeOn && route ? route.its : visible(), route); renderList(); if (on && route && route.its.length) toast(tpl(T.routeToast, route.its.length)); };
+  const routeHTML = (sc = null) => {
+    const open = rPool(sc).length;
+    if (!routeOn || (sc && rScope !== sc)) return open > 1 ? `<div class="mroute-box"><button type="button" class="btn btn--light btn--sm" data-route="1" data-rs="${sc || ''}">${esc(tpl(sc ? T.routeArea : T.routePlan, open))}</button>${sc ? '' : `<p>${esc(T.routeHint)}</p>`}</div>` : '';
     if (!route || !route.its.length) return `<div class="mroute-box is-on"><p>${esc(T.routeDone)}</p><button type="button" class="btn btn--ghost btn--sm" data-route="0">${esc(T.routeOff)}</button></div>`;
-    const km = route.km < 10 ? route.km.toFixed(1) : Math.round(route.km); const nx = route.its[0];
-    return `<div class="mroute-box is-on"><p class="mroute-box__h"><b>${esc(tpl(T.routeStops, route.its.length))}</b> · ${esc(tpl(T.routeKm, km))}${route.cut ? ` · ${esc(tpl(T.routeCut, RMAX))}` : ''}</p><p>${esc(T.routeNextL)}: <b>${esc(nx[3] || L_(nx).n)}</b>${nx[2] && D.areas[nx[2]] ? ` <small>${esc(D.areas[nx[2]][0])}</small>` : ''}</p><p class="mbtns"><button type="button" class="btn btn--light btn--sm" data-route-next>${esc(T.routeGo)}</button><button type="button" class="btn btn--ghost btn--sm" data-route="1">${esc(T.routeRe)}</button><button type="button" class="btn btn--ghost btn--sm" data-route="0">${esc(T.routeOff)}</button></p></div>`;
+    const km = String(route.km < 10 ? route.km.toFixed(1) : Math.round(route.km)).replace('.', document.documentElement.lang === 'en' ? '.' : ','); const nx = route.its[0];
+    return `<div class="mroute-box is-on">${rScope && D.areas[rScope] ? `<p class="mroute-box__sc">${esc(tpl(T.routeScope, D.areas[rScope][0]))} <button type="button" class="linkbtn" data-route="1" data-rs="">${esc(T.routeAll)}</button></p>` : ''}<p class="mroute-box__h"><b>${esc(tpl(T.routeStops, route.its.length))}</b> · ${esc(tpl(T.routeKm, km))}${route.cut ? ` · ${esc(tpl(T.routeCut, RMAX))}` : ''}</p><p>${esc(T.routeNextL)}: <b>${esc(nx[3] || L_(nx).n)}</b>${nx[2] && D.areas[nx[2]] ? ` <small>${esc(D.areas[nx[2]][0])}</small>` : ''}</p><p class="mbtns"><button type="button" class="btn btn--light btn--sm" data-route-next>${esc(T.routeGo)}</button><button type="button" class="btn btn--ghost btn--sm" data-route="1">${esc(T.routeRe)}</button><button type="button" class="btn btn--ghost btn--sm" data-route="0">${esc(T.routeOff)}</button><button type="button" class="btn btn--ghost btn--sm" data-route-share>${esc(T.routeShare)}</button></p></div>`;
   };
   document.addEventListener('map:found', () => { if (routeOn && D) { planRoute(); if (v3) v3.update(route.its, route); if (!area && !q && !mode) renderList(); } });
   const refreshAll = () => { drawMarkers(); renderList(); };
@@ -213,14 +215,14 @@
       elList.innerHTML = `${back}<h2>${esc(T.mine)}</h2><p>${esc(T.pinDrag)}</p><label class="mfield"><span>${esc(T.pinTitle)}</span><input data-pin-t maxlength="60" value="${esc(p.t)}"></label><label class="mfield"><span>${esc(T.noteBtn)}</span><textarea data-pin-n rows="4" maxlength="2000" placeholder="${esc(T.notePh)}">${esc(p.n)}</textarea></label><div class="mswatch" role="group" aria-label="${esc(T.pinColor)}">${PC.map((c) => `<button type="button" data-pin-c="${c}" style="--c:${c}" aria-pressed="${c === p.c}" aria-label="${c}"></button>`).join('')}</div><p class="mbtns"><button class="btn btn--light btn--sm" type="button" data-back>${esc(T.done)}</button><button class="btn btn--ghost btn--sm" type="button" data-pin-del>${esc(T.del)}</button></p>`;
       return;
     }
-    if (mode === 'code') { elList.innerHTML = `${back}<h2>${esc(T.codeH)}</h2><p>${esc(T.codeHelp)}</p><label class="mfield"><span>${esc(T.codeLbl)}</span><textarea data-code rows="5" spellcheck="false" placeholder="G6M1.…"></textarea></label><p class="mbtns"><button class="btn btn--light btn--sm" type="button" data-code-load>${esc(T.codeLoad)}</button><button class="btn btn--ghost btn--sm" type="button" data-act="copycode">${esc(T.copyCode)}</button></p>`; return; }
+    if (mode === 'code') { elList.innerHTML = `${back}<h2>${esc(T.codeH)}</h2><p>${esc(T.codeHelp)}</p>${cfg.sync && T.syncAll ? `<p class="msync"><a href="${esc(cfg.sync)}">${esc(T.syncAll)} ›</a></p>` : ''}<label class="mfield"><span>${esc(T.codeLbl)}</span><textarea data-code rows="5" spellcheck="false" placeholder="G6M1.…"></textarea></label><p class="mbtns"><button class="btn btn--light btn--sm" type="button" data-code-load>${esc(T.codeLoad)}</button><button class="btn btn--ghost btn--sm" type="button" data-act="copycode">${esc(T.copyCode)}</button></p>`; return; }
     const vis = visible();
     if (area) {
       const a = D.areas[area];
       if (a && a[4] === 1) { const list = vis.filter((it) => it[2] && D.areas[it[2]] && D.areas[it[2]][1] === a[1]); const rows = [...byArea(list)].sort((x, y) => y[1].length - x[1].length);
         elList.innerHTML = `${back}<h2>${esc(a[0])}</h2><p>${esc(T.countyHint)}</p>${progHTML(list)}${rows.map(([b, l2]) => `<button class="arow" type="button" data-area="${b}" style="--c:${color(l2)}"><span>${esc(D.areas[b][0])}</span><span><i></i>${l2.filter((it) => found[it[0]]).length}/${l2.length}</span></button>`).join('') || `<p>${esc(T.empty)}</p>`}`;
       } else { const list = vis.filter((it) => it[2] === area);
-        elList.innerHTML = `${back}<h2>${esc(a ? a[0] : T.unplaced)}</h2><p>${a ? esc(D.counties[a[1]].name) : ''}</p>${progHTML(list)}${list.map((it) => itemHTML(it, false)).join('') || `<p>${esc(T.empty)}</p>`}`; }
+        elList.innerHTML = `${back}<h2>${esc(a ? a[0] : T.unplaced)}</h2><p>${a ? esc(D.counties[a[1]].name) : ''}</p>${progHTML(list)}${a ? routeHTML(area) : ''}${list.map((it) => itemHTML(it, false)).join('') || `<p>${esc(T.empty)}</p>`}`; }
     } else if (q) {
       const m = byArea(vis); const rows = [...m].sort((x, y) => y[1].length - x[1].length);
       const pinHits = sel.has('mine') ? pins.filter((p) => norm(p.t + ' ' + p.n).includes(q)) : [];
@@ -252,7 +254,8 @@
     const r = t.closest('[data-area]'); if (r) { selectArea(r.dataset.area, true); return; }
     const op = t.closest('[data-open-pin]'); if (op) { openPin(op.dataset.openPin, true); return; }
     const so = t.closest('[data-solo]'); if (so) { solo(so.dataset.solo); return; }
-    const rt = t.closest('[data-route]'); if (rt) { setRoute(rt.dataset.route === '1'); $('[data-route-next], [data-route]', elList)?.focus(); return; }
+    if (t.closest('[data-route-share]') && route) { const p = new URLSearchParams(location.hash.slice(1)); p.delete('i'); p.set('c', route.start.join(',')); const u = location.origin + location.pathname + '#' + p.toString(); toast((await copy(u)) ? T.routeCopied : u); return; }
+    const rt = t.closest('[data-route]'); if (rt) { if (rt.hasAttribute('data-rs')) rScope = rt.dataset.rs || null; setRoute(rt.dataset.route === '1'); $('[data-route-next], [data-route]', elList)?.focus(); return; }
     if (t.closest('[data-route-next]')) { routeNext(); return; }
     const go = t.closest('[data-go]'); if (go) { const it = D.byId.get(go.dataset.go); if (it) { if (v3) v3.focus(it); else openItem(it, true); if (matchMedia('(max-width:900px)').matches) root.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); } return; }
     const pl = t.closest('[data-place]'); if (pl) { const [x, y] = pl.dataset.place.split(',').map(Number); map.flyTo(ll(x, y), 6, { duration: reduce ? 0 : 0.8 }); const p = PLACES && PLACES.find((r) => r[0] === pl.dataset.placeN && r[3] === x && r[4] === y); L.popup({ className: 'mpop mpop--place', maxWidth: 260 }).setLatLng(ll(x, y)).setContent(p ? placeHTML(p) : `<b>${esc(pl.dataset.placeN)}</b>`).openOn(map); return; }
@@ -279,7 +282,7 @@
   function renderLayers() {
     const pre = (D.presets || []).map((p) => `<button type="button" class="pchip" data-preset="${p.id}">${esc(p.n)}</button>`).join('');
     elLayers.innerHTML = `<div class="imap__pre"><span>${esc(T.presets)}</span>${pre}</div>` + D.groups.map(([g, name]) => { const ls2 = D.layers.filter((l) => l.g === g); return `<div class="imap__grp"><h3>${esc(name)}<span><button type="button" data-g-all="${g}">${esc(T.all)}</button><button type="button" data-g-none="${g}">${esc(T.none)}</button></span></h3>${ls2.map((l) => `<span class="lc"><button type="button" class="lchip" style="--c:${l.c}" data-layer="${l.id}" aria-pressed="${sel.has(l.id)}"><i class="lchip__ic">${ico(l.id)}</i>${esc(l.n)} <small>${l.k}${l.t && l.t !== l.k ? '/' + l.t : ''}</small></button><button type="button" class="lsolo" data-solo="${l.id}" title="${esc(T.solo)}" aria-label="${esc(T.solo)}: ${esc(l.n)}">${soloIco}</button></span>`).join('')}</div>`; }).join('')
-      + `<div class="imap__grp"><h3>${esc(T.mineH)}<span><button type="button" data-addpin>${esc(T.addPin)}</button></span></h3><span class="lc"><button type="button" class="lchip" style="--c:#FFD23F" data-layer="mine" aria-pressed="${sel.has('mine')}"><i></i>${esc(T.mine)} <small>${pins.length}</small></button></span><span class="lc"><button type="button" class="lchip" style="--c:#9AA7B8" data-names aria-pressed="${showNames}"><i></i>${esc(T.placeNames)} <small>${D.placesCount || ''}</small></button></span></div>`;
+      + `<div class="imap__grp"><h3>${esc(T.mineH)}<span><button type="button" data-addpin>${esc(T.addPin)}</button></span></h3><span class="lc"><button type="button" class="lchip" style="--c:#FFD23F" data-layer="mine" aria-pressed="${sel.has('mine')}"><i></i>${esc(T.mine)} <small>${pins.length}</small></button></span><span class="lc"><button type="button" class="lchip" style="--c:#9AA7B8" data-names aria-pressed="${showNames}"><i></i>${esc(T.placeNames)} <small>${D.placesCount || ''}</small></button></span><span class="lc"><button type="button" class="lchip" style="--c:#7B5CFF" data-fog aria-pressed="${fogOn}" title="${esc(T.fogTip || '')}"><i></i>${esc(T.fog || 'Fog')} <small></small></button></span></div>`; fogLater();
   }
   const layersChanged = () => { ls.set('map:layers', [...sel]); mode = null; sync(); refreshAll(); };
   const fitVisible = () => { const pts = visible().filter((it) => it[7] != null).map((it) => ll(it[7], it[8])); if (pts.length) map.flyToBounds(L.latLngBounds(pts), { padding: [40, 40], maxZoom: 5.5, duration: reduce ? 0 : 0.8 }); };
@@ -288,6 +291,7 @@
     const t = e.target;
     const b = t.closest('[data-layer]'); const all = t.closest('[data-g-all]'); const none = t.closest('[data-g-none]'); const so = t.closest('[data-solo]'); const pr = t.closest('[data-preset]');
     if (t.closest('[data-addpin]')) { startPinning(); return; }
+    if (t.closest('[data-fog]')) { fogOn = !fogOn; ls.set('map:fog', fogOn); fogDraw(); return; }
     if (t.closest('[data-names]')) { showNames = !showNames; ls.set('map:names', showNames); t.closest('[data-names]').setAttribute('aria-pressed', showNames); drawNames(); return; }
     if (so) { solo(so.dataset.solo); return; }
     if (pr) { const p = D.presets.find((x) => x.id === pr.dataset.preset); sel = new Set([...p.layers, ...(sel.has('mine') ? ['mine'] : [])]); renderLayers(); layersChanged(); return; }
@@ -332,7 +336,7 @@
     v3busy = true; b3.classList.add('is-loading'); b3.setAttribute('aria-busy', 'true');
     try {
       const m = await import(cfg.map3d); const c = map.getCenter(); const fit = openId && D.byId.get(openId); map.closePopup(); stopPinning();
-      v3 = m.default({ stage: $('.imap__stage', root), T, D, found, tileUrl: cfg.tileUrl, hasTile, sea: MAN && MAN.sea, items: routeOn && route ? route.its : visible(), route: routeOn ? route : null, center: { x: c.lng, y: c.lat, z: map.getZoom() }, focus: fit || null,
+      v3 = m.default({ stage: $('.imap__stage', root), T, D, found, tileUrl: cfg.tileUrl, hasTile, sea: MAN && MAN.sea, items: routeOn && route ? route.its : visible(), route: routeOn ? route : null, fogPts: () => (fogOn ? Object.keys(found).map((id) => D.byId.get(id)).filter((it) => it && it[7] != null).map((it) => [it[7], it[8]]) : null), center: { x: c.lng, y: c.lat, z: map.getZoom() }, focus: fit || null,
         onArea: (a) => { area = a; mode = null; sync(); renderList(); if (D.areas[a][4] > 1) showHull(a, true); else clearHull(true); },
         onPick: (it) => setTimeout(() => openItem(it, true), 30),
         onClose: (view) => { v3 = null; root.classList.remove('is-3d'); b3.setAttribute('aria-pressed', 'false'); if (view) map.setView(ll(view.x, view.y), view.z, { animate: false }); b3.focus({ preventScroll: true }); } });
@@ -390,12 +394,43 @@
   };
   let lt = 0; function relayout() { clearTimeout(lt); lt = setTimeout(() => { declutter(); drawNames(); }, 60); }
   const paintZoom = () => { const z = map.getZoom(); elMap.dataset.z = z < 1.75 ? '1' : z < 3.5 ? '2' : z < 5 ? '3' : '4'; labelLayer.eachLayer((m) => { const el = m.getElement(); if (!el) return; const [a, b] = LV[m.options.lvl]; el.style.display = z >= a && z < b ? 'block' : 'none'; }); };
+  // Mlha průzkumu (od 21. 12. 2026): mapa je zahalená, každé odškrtnuté místo rozežene mlhu v okruhu FOG_R metrů.
+  // Canvas v pane „fog“ (mezi plochami a značkami), kreslí se jen po posunu / zoomu, bez animace. „Prozkoumáno“ = podíl
+  // buněk mřížky 300 m, ve kterých leží nějaké místo mapy, a které jsou do FOG_R od nalezeného místa.
+  const FOG_R = 300, FOG_C = 300; let fogOn = ls.get('map:fog', false) === true, fogCv = null, fogRaf = 0, fogCells = null;
+  map.createPane('fog'); const fogPane = map.getPane('fog'); fogPane.style.zIndex = 450; fogPane.style.pointerEvents = 'none';
+  const fogPct = () => {
+    if (!D) return 0; const ck = (x, y) => Math.floor(x / FOG_C) + ',' + Math.floor(y / FOG_C);
+    if (!fogCells) { fogCells = new Set(); for (const it of D.items) if (it[7] != null) fogCells.add(ck(it[7], it[8])); }
+    const clr = new Set(); const k = Math.ceil(FOG_R / FOG_C);
+    for (const id of Object.keys(found)) { const it = D.byId.get(id); if (!it || it[7] == null) continue; const cx = Math.floor(it[7] / FOG_C), cy = Math.floor(it[8] / FOG_C); for (let i = -k; i <= k; i++) for (let j = -k; j <= k; j++) { const key = (cx + i) + ',' + (cy + j); if (fogCells.has(key) && Math.hypot(((cx + i + 0.5) * FOG_C) - it[7], ((cy + j + 0.5) * FOG_C) - it[8]) <= FOG_R) clr.add(key); } }
+    return fogCells.size ? Math.round((clr.size / fogCells.size) * 100) : 0;
+  };
+  const fogDraw = () => {
+    fogRaf = 0; if (v3 && v3.fog) v3.fog(); const b = $('[data-fog]', elLayers); if (b) { b.setAttribute('aria-pressed', fogOn); const sm = $('small', b); if (sm && D) { const v = fogPct(); sm.textContent = (T.fogPct || '{n} %').replace('{n}', v); ls.set('map:explored', v); } }
+    if (!fogOn || !D) { if (fogCv) fogCv.hidden = true; return; }
+    if (!fogCv) { fogCv = document.createElement('canvas'); fogCv.className = 'mfog'; fogCv.setAttribute('aria-hidden', 'true'); fogPane.append(fogCv); }
+    const sz = map.getSize(); const dpr = Math.min(devicePixelRatio || 1, 2); const pad = 120; const w = sz.x + pad * 2, h = sz.y + pad * 2;
+    fogCv.hidden = false; fogCv.width = Math.round(w * dpr); fogCv.height = Math.round(h * dpr); fogCv.style.width = w + 'px'; fogCv.style.height = h + 'px';
+    L.DomUtil.setPosition(fogCv, map.containerPointToLayerPoint([-pad, -pad]));
+    const c = fogCv.getContext('2d'); c.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const g = c.createLinearGradient(0, 0, w, h); g.addColorStop(0, 'rgba(28,14,64,.86)'); g.addColorStop(1, 'rgba(20,11,46,.9)'); c.fillStyle = g; c.fillRect(0, 0, w, h);
+    const r = FOG_R * Math.pow(2, map.getZoom()) / 32; if (r < 1) return;
+    c.globalCompositeOperation = 'destination-out';
+    for (const id of Object.keys(found)) { const it = D.byId.get(id); if (!it || it[7] == null) continue; const p = map.latLngToContainerPoint(ll(it[7], it[8])); const x = p.x + pad, y = p.y + pad; if (x < -r || y < -r || x > w + r || y > h + r) continue; const rg = c.createRadialGradient(x, y, r * 0.35, x, y, r); rg.addColorStop(0, 'rgba(0,0,0,1)'); rg.addColorStop(1, 'rgba(0,0,0,0)'); c.fillStyle = rg; c.beginPath(); c.arc(x, y, r, 0, 6.2832); c.fill(); }
+    c.globalCompositeOperation = 'source-over';
+  };
+  const fogLater = () => { if (!fogRaf) fogRaf = requestAnimationFrame(fogDraw); };
+  map.on('zoomstart', () => { if (fogCv) fogCv.hidden = true; });
+  map.on('zoomend moveend resize', fogLater);
+  document.addEventListener('map:found', fogLater);
   map.on('zoomend', () => { paintZoom(); relayout(); });
   map.on('moveend resize', relayout); cluster.on('animationend', relayout);
 
   // ---------- adresa (#l=…&a=… a odkaz na položku #i=…) ----------
-  const sync = () => { const p = new URLSearchParams(); if (sel.size) p.set('l', [...sel].join(',')); if (area) p.set('a', area); history.replaceState(null, '', p.toString() ? '#' + p.toString() : location.pathname + location.search); };
-  const fromHash = () => { const p = new URLSearchParams(location.hash.slice(1)); const l = p.get('l'); if (l) sel = new Set(l.split(',').filter((id) => id === 'mine' || D.layers.some((x) => x.id === id))); const a = p.get('a'); area = a && D.areas[a] ? a : null; return p.get('i'); };
+  const sync = () => { const p = new URLSearchParams(); if (sel.size) p.set('l', [...sel].join(',')); if (area) p.set('a', area); if (routeOn) { p.set('r', '1'); if (rScope) p.set('ra', rScope); } history.replaceState(null, '', p.toString() ? '#' + p.toString() : location.pathname + location.search); };
+  const fromHash = () => { const p = new URLSearchParams(location.hash.slice(1)); const l = p.get('l'); if (l) sel = new Set(l.split(',').filter((id) => id === 'mine' || D.layers.some((x) => x.id === id))); const a = p.get('a'); area = a && D.areas[a] ? a : null; const ra = p.get('ra'); const c = (p.get('c') || '').split(',').map(Number); rInit = p.get('r') === '1' ? { sc: ra && D.areas[ra] ? ra : null, c: c.length === 2 && c.every(Number.isFinite) ? c : null } : null; return p.get('i'); };
+  let rInit = null;
   const goItem = (id) => {
     const it = D.byId.get(id); if (!it) return false;
     const l = L_(it); if (!sel.has(l.id)) { sel.add(l.id); ls.set('map:layers', [...sel]); }
@@ -417,7 +452,9 @@
     map.fitBounds(vpts.length ? L.latLngBounds(vpts).pad(0.12) : LAND, { animate: false, maxZoom: 5 });
     paintZoom(); drawMarkers();
     if (!(item && goItem(item))) { renderList(); if (area) selectArea(area, true); }
+    if (rInit) { const ri = rInit; rInit = null; rScope = ri.sc; if (ri.c) map.setView(ll(ri.c[0], ri.c[1]), Math.max(map.getZoom(), 3), { animate: false }); setRoute(true); }
     root.classList.add('is-ready');
+    if (new URLSearchParams(location.hash.slice(1)).get('v') === '3d' && can3d()) toggle3d();
     if (cfg.places) fetch(cfg.places).then((r) => r.json()).then((pl) => { PLACES = pl.items; NAMED = prepPlaces(PLACES); D.placesCount = PLACES.length; const b = $('[data-names] small', elLayers); if (b) b.textContent = PLACES.length; drawNames(); if (q) renderList(); }).catch(() => {});
   }).catch(() => { elList.innerHTML = `<p>${esc(T.error)}</p>`; });
 })();

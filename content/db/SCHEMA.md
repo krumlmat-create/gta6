@@ -10,3 +10,4 @@ Every human-readable text field is bilingual: {"en": "...", "cs": "..."}.
 - Numbers as numbers (not strings). Unknown = null (never guess).
 - No copying sentences from sources: write your own words. No rumors, no leaks, no pre-release speculation unless it is confirmed in the released game.
 - Validate with python3 json.load before finishing.
+- radio.json: each station has "family" (hiphop | latin | world | pop | rock | electronic | roots | jazz | talk) – the genre group used by the 3D tuner filter on the radio page; labels live in src/i18n.mjs (radioP.fams).

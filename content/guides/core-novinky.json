@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-26",
  "articles": [
   {
    "id": "gta-6-is-out-the-key-release-facts",
@@ -163,8 +163,8 @@
     "cs": "Prodeje a rekordy: 3,79 miliardy dolarů za první den"
    },
    "summary": {
-    "en": "Official numbers from Take-Two and analyst estimates – what's confirmed and what's just an estimate.",
-    "cs": "Oficiální čísla od Take-Two a odhady analytiků – co je potvrzené a co jen odhad."
+    "en": "Official numbers from Take-Two, Circana's US sales data and analyst estimates – what's confirmed and what's just an estimate.",
+    "cs": "Oficiální čísla od Take-Two, data Circany z amerického trhu a odhady analytiků – co je potvrzené a co jen odhad."
    },
    "tags": [
     "prodeje",
@@ -230,6 +230,62 @@
       ],
       [
        {
+        "en": "US launch by dollar sales",
+        "cs": "Start v USA podle tržeb"
+       },
+       {
+        "en": "Biggest video game launch in US history",
+        "cs": "Největší start videohry v historii USA"
+       },
+       {
+        "en": "Circana (US market data)",
+        "cs": "Circana (data z trhu USA)"
+       }
+      ],
+      [
+       {
+        "en": "US ranking, life to date (through November 28)",
+        "cs": "Pořadí v USA za celou dobu (do 28. listopadu)"
+       },
+       {
+        "en": "Best-selling game ever on both PS5 and Xbox Series by dollar sales",
+        "cs": "Nejprodávanější hra všech dob na PS5 i Xbox Series podle tržeb"
+       },
+       {
+        "en": "Circana",
+        "cs": "Circana"
+       }
+      ],
+      [
+       {
+        "en": "US charts for November and 2026 so far",
+        "cs": "Žebříčky USA za listopad a za rok 2026"
+       },
+       {
+        "en": "No. 1 on both",
+        "cs": "1. místo v obou"
+       },
+       {
+        "en": "Circana",
+        "cs": "Circana"
+       }
+      ],
+      [
+       {
+        "en": "US spending on games in November 2026",
+        "cs": "Útrata za hry v USA v listopadu 2026"
+       },
+       {
+        "en": "$7.14 billion, a November record (up 31% year on year)",
+        "cs": "7,14 mld. USD, listopadový rekord (meziročně +31 %)"
+       },
+       {
+        "en": "Circana",
+        "cs": "Circana"
+       }
+      ],
+      [
+       {
         "en": "Sold in week one",
         "cs": "Prodáno za 1. týden"
        },
@@ -269,6 +325,76 @@
         "en": "Guinness / contemporary figures",
         "cs": "Guinness / dobové údaje"
        }
+      ],
+      [
+       {
+        "en": "Sold in the first 21 days",
+        "cs": "Prodáno za prvních 21 dní"
+       },
+       {
+        "en": "More than 60 million units (estimate)",
+        "cs": "Přes 60 mil. kusů (odhad)"
+       },
+       {
+        "en": "Alinea Analytics via Game Rant",
+        "cs": "Alinea Analytics podle Game Rant"
+       }
+      ],
+      [
+       {
+        "en": "Sold by December 14",
+        "cs": "Prodáno do 14. prosince"
+       },
+       {
+        "en": "About 61.4 million units: 46.8M on PS5, 14.6M on Xbox (estimate)",
+        "cs": "Asi 61,4 mil. kusů: 46,8 mil. na PS5, 14,6 mil. na Xboxu (odhad)"
+       },
+       {
+        "en": "Alinea Analytics via Vice",
+        "cs": "Alinea Analytics podle Vice"
+       }
+      ],
+      [
+       {
+        "en": "Gross revenue by December 14",
+        "cs": "Hrubé tržby do 14. prosince"
+       },
+       {
+        "en": "About $5.4 billion (estimate)",
+        "cs": "Asi 5,4 mld. USD (odhad)"
+       },
+       {
+        "en": "Alinea Analytics via Vice",
+        "cs": "Alinea Analytics podle Vice"
+       }
+      ],
+      [
+       {
+        "en": "Sold in 2026 (new releases, through December 16)",
+        "cs": "Prodáno v roce 2026 (novinky, do 16. prosince)"
+       },
+       {
+        "en": "About 61.8 million units – the best-selling new game of the year (estimate)",
+        "cs": "Zhruba 61,8 milionu kusů – nejprodávanější novinka roku (odhad)"
+       },
+       {
+        "en": "Alinea Analytics year in review via TwistedVoxel",
+        "cs": "Ročenka Alinea Analytics podle TwistedVoxel"
+       }
+      ],
+      [
+       {
+        "en": "Data delivered by Akamai (from preloads opening on November 9 to launch on November 19)",
+        "cs": "Data doručená přes Akamai (od otevření předstahování 9. 11. do vydání 19. 11.)"
+       },
+       {
+        "en": "More than 1,990 petabytes – nearly 2 exabytes; console traffic on its network peaked at about 65 Tbps on launch day",
+        "cs": "Přes 1 990 petabajtů – skoro 2 exabajty; provoz konzolí v jeho síti vrcholil v den vydání na zhruba 65 Tbps"
+       },
+       {
+        "en": "Akamai (official blog, December 22)",
+        "cs": "Akamai (oficiální blog, 22. 12.)"
+       }
       ]
      ]
     },
@@ -277,6 +403,20 @@
      "text": {
       "en": "On November 27, analytics firm Alinea Analytics estimated first-week sales at roughly 53 million copies and $4.7 billion. Take-Two hasn't confirmed these figures, so treat them as an estimate. According to the same source, around 7 million players have already logged more than 50 hours.",
       "cs": "Analytická firma Alinea Analytics 27. listopadu odhadla prodeje za první týden na zhruba 53 milionů kopií a 4,7 miliardy dolarů. Take-Two tato čísla nepotvrdilo, proto je ber jako odhad. Podle stejného zdroje má už asi 7 milionů hráčů nahráno přes 50 hodin."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Alinea Analytics' December 15 update puts GTA 6 at roughly 61.4 million copies and $5.4 billion in gross revenue by December 14 – about 46.8 million on PS5 and 14.6 million on Xbox. For comparison, GTA V needed 869 days to reach 60 million. Take-Two hasn't published new official figures since November 20, so these are still estimates. Alinea's 2026 year in review, which covers new releases through December 16, puts GTA 6 at about 61.8 million copies – the best-selling new game of the year.",
+      "cs": "Podle aktualizace Alinea Analytics z 15. prosince se do 14. prosince prodalo zhruba 61,4 milionu kopií GTA VI s hrubými tržbami kolem 5,4 miliardy dolarů – přibližně 46,8 milionu na PS5 a 14,6 milionu na Xboxu. Pro srovnání: GTA V potřebovalo na 60 milionů 869 dní. Take-Two od 20. listopadu nová oficiální čísla nezveřejnilo, takže jde stále o odhady. Ročenka Alinea Analytics za rok 2026, která zahrnuje nové hry do 16. prosince, uvádí u GTA 6 zhruba 61,8 milionu kopií – nejprodávanější novinku roku."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Circana's US sales report for November, published on December 17, adds hard numbers from the American market. Its tracking month ended on November 28, so it covers GTA 6's first ten days on sale. According to Circana analyst Mat Piscatella, that was enough for the biggest video game launch in US history and for GTA 6 to become the best-selling game ever on both PS5 and Xbox Series consoles in the US – both measured in dollar sales. Americans spent a November record of $7.14 billion on games, 31% more than a year earlier; the previous November high was $6.97 billion in 2020. Circana doesn't publish copy counts for individual games, so there's still no official number of copies sold in the US.",
+      "cs": "Listopadová zpráva firmy Circana o prodejích v USA, zveřejněná 17. prosince, přidává tvrdá čísla z amerického trhu. Její sledovaný měsíc skončil 28. listopadu, takže zachycuje prvních deset dní GTA 6 v prodeji. Podle analytika Circany Mata Piscatelly to stačilo na největší start videohry v historii USA a GTA 6 se zároveň stalo nejprodávanější hrou všech dob na PS5 i na konzolích Xbox Series v USA – obojí měřeno tržbami. Američané v listopadu utratili za hry rekordních 7,14 mld. USD, o 31 % víc než před rokem; dosavadní listopadové maximum bylo 6,97 mld. USD z roku 2020. Počty prodaných kopií jednotlivých her Circana nezveřejňuje, takže oficiální počet kusů prodaných v USA pořád chybí."
      }
     },
     {
@@ -299,9 +439,41 @@
     {
      "title": "FOX 5 NY – Sensor Tower odhady k vydání",
      "url": "https://www.fox5ny.com/news/gta-vi-pulls-estimated-1-84-billion-release-day-more-than-double-gta-vs-launch-record"
+    },
+    {
+     "title": "Vice – How much money has GTA 6 made so far? December 2026 sales update",
+     "url": "https://www.vice.com/en/article/gta-6-sales-so-far-december-2026/"
+    },
+    {
+     "title": "Game Rant – New report puts GTA 6 at 60 million copies sold in 21 days",
+     "url": "https://gamerant.com/gta-6-60-million-copies-sold-21-days/"
+    },
+    {
+     "title": "GamesBeat – Grand Theft Auto VI sets records for November (and every other month), Circana",
+     "url": "https://gamesbeat.com/grand-theft-auto-vi-sets-records-for-november-and-every-other-month-circana/"
+    },
+    {
+     "title": "Push Square – GTA 6 is already the PS5's best-selling game in USA",
+     "url": "https://www.pushsquare.com/news/2026/12/gta-6-is-already-the-ps5s-best-selling-game-in-usa"
+    },
+    {
+     "title": "RockstarINTEL – GTA VI breaks all-time sales records and surges console sales",
+     "url": "https://rockstarintel.com/gta-vi-breaks-all-time-sales-records-and-surges-console-sales/"
+    },
+    {
+     "title": "TwistedVoxel – GTA VI sales estimated at 61.8 million, the best-selling new game of 2026",
+     "url": "https://twistedvoxel.com/gta-vi-sales-2026-alinea-analytics/"
+    },
+    {
+     "title": "Wolf's Gaming Blog – GTA 6 sales hit 61.8 million, generating $5.4 billion (analyst estimates)",
+     "url": "https://wolfsgamingblog.com/2026/12/18/gta-6-sales-61-million-5-billion-revenue/"
+    },
+    {
+     "title": "Akamai – Everyone measured the GTAVI spike. Akamai helped deliver the game (December 22, 2026)",
+     "url": "https://www.akamai.com/blog/edge/akamai-delivered-gtavi-launch"
     }
    ],
-   "updated": "2026-11-28",
+   "updated": "2026-12-25",
    "legacyId": "prodeje-a-rekordy"
   },
   {
@@ -768,6 +940,16 @@
         "en": "Fixed in 1.003.001. On an older version, load your last save.",
         "cs": "Opraveno v 1.003.001. Na starší verzi nahraj poslední uložení."
        }
+      ],
+      [
+       {
+        "en": "The plate on a registered car keeps changing to BOB RU",
+        "cs": "SPZ registrovaného auta se pořád mění na BOB RU"
+       },
+       {
+        "en": "No fix yet – a respray only helps for a day or two. Our BOB RU guide lists what players have tried.",
+        "cs": "Oprava zatím není – přelakování pomůže jen na den dva. Co hráči zkoušeli, najdeš v našem návodu k BOB RU."
+       }
       ]
      ]
     },
@@ -802,13 +984,18 @@
     {
      "title": "Rockstar Support – GTAVI Title Update 930.087.001 Notes (PS5 / Xbox Series X|S)",
      "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+    },
+    {
+     "title": "GTA6BUGS – License plate keeps changing to BOB RU on registered cars (updated December 16, 2026)",
+     "url": "https://gta6bugs.com/bugs/gta-6-license-plate-changes-to-bob-ru-registered-car"
     }
    ],
-   "updated": "2026-12-13",
+   "updated": "2026-12-26",
    "legacyId": "zname-chyby-a-obchvaty",
    "related": [
     "gta-6-update-1-003-000",
-    "gta-6-update-1-003-001"
+    "gta-6-update-1-003-001",
+    "gta-6-bob-ru-license-plate-bug"
    ]
   },
   {
@@ -839,8 +1026,15 @@
     {
      "type": "p",
      "text": {
-      "en": "GTA 6 launched without online multiplayer. Rockstar describes the game as a single-player experience and, as of December 13, 2026, still hasn't officially announced a date or window for an online mode – there was no news about it at The Game Awards on December 10 either.",
-      "cs": "GTA VI vyšlo bez online multiplayeru. Rockstar hru popisuje jako zážitek pro jednoho hráče a ke 13. prosinci 2026 stále oficiálně neoznámil datum ani období online režimu – žádná zpráva o něm nepřišla ani na The Game Awards 10. prosince."
+      "en": "GTA 6 launched without online multiplayer. Rockstar describes the game as a single-player experience and, as of December 22, 2026, still hasn't officially announced a date or window for an online mode – there was no news about it at The Game Awards on December 10 either.",
+      "cs": "GTA VI vyšlo bez online multiplayeru. Rockstar hru popisuje jako zážitek pro jednoho hráče a k 22. prosinci 2026 stále oficiálně neoznámil datum ani období online režimu – žádná zpráva o něm nepřišla ani na The Game Awards 10. prosince."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "That hasn't stopped the rumors. On December 20, a post claiming to be a datamine of the Xbox version listed PS5–Xbox cross-play, a premium currency called Gold Bars, returning Shark Cards and co-op and PvP modes. A day later the well-known dataminer Tex2 called it fake: the cross-network terms it cites are standard Xbox system components and the 32-player references are leftovers from Red Dead Redemption 2. Rockstar hasn't commented, so treat it as a rumor until the Newswire says otherwise.",
+      "cs": "To ale nezastavilo spekulace. 20. prosince se objevil příspěvek, který se vydával za datamine verze pro Xbox a sliboval crossplay mezi PS5 a Xboxem, prémiovou měnu Gold Bars, návrat Shark Cards a kooperativní i PvP režimy. O den později ho známý dataminer Tex2 označil za podvrh: pojmy o propojení sítí jsou běžné součásti systému Xboxu a zmínky o 32 hráčích jsou pozůstatky z Red Dead Redemption 2. Rockstar se k tomu nevyjádřil, takže to ber jako fámu, dokud Newswire neřekne něco jiného."
      }
     },
     {
@@ -881,9 +1075,21 @@
     {
      "title": "KeenGamer – The Game Awards 2026 winners & nominees full list",
      "url": "https://www.keengamer.com/articles/news/the-game-awards-2026-winners-nominees-full-list/"
+    },
+    {
+     "title": "Dexerto – GTA 6 Online leak debunked as insider reveals Rockstar has \"hidden\" everything (December 21, 2026)",
+     "url": "https://www.dexerto.com/gta/gta-6-online-leak-debunked-as-insider-reveals-rockstar-has-hidden-everything-3438377/"
+    },
+    {
+     "title": "ComicBook – Rockstar Games insider comments on new GTA 6 Online leak (December 21, 2026)",
+     "url": "https://comicbook.com/gaming/news/rockstar-games-insider-comments-on-new-gta-6-online-leak/"
+    },
+    {
+     "title": "Nacionale – Ist der GTA 6 Online-Leak echt? (December 21, 2026)",
+     "url": "https://nacionale.com/de/articles/ist-gta-6-online-leak-echt-crossplay-goldbarren-shark-cards-tex2"
     }
    ],
-   "updated": "2026-12-13",
+   "updated": "2026-12-22",
    "legacyId": "gta-online-stav",
    "related": [
     "gta-6-game-awards-2026-game-of-the-year"
@@ -917,8 +1123,8 @@
     {
      "type": "p",
      "text": {
-      "en": "Rockstar lists only PS5 and Xbox Series X|S as GTA 6 platforms. As of December 13, 2026, a PC version hasn't been officially announced and has no date – Rockstar didn't mention one at The Game Awards on December 10 either.",
-      "cs": "Rockstar uvádí jako platformy GTA VI pouze PS5 a Xbox Series X|S. PC verze nebyla ke 13. prosinci 2026 oficiálně oznámena a nemá žádné datum – Rockstar se o ní nezmínil ani na The Game Awards 10. prosince."
+      "en": "Rockstar lists only PS5 and Xbox Series X|S as GTA 6 platforms. As of December 23, 2026, a PC version hasn't been officially announced and has no date – Rockstar didn't mention one at The Game Awards on December 10 either.",
+      "cs": "Rockstar uvádí jako platformy GTA VI pouze PS5 a Xbox Series X|S. PC verze nebyla ke 23. prosinci 2026 oficiálně oznámena a nemá žádné datum – Rockstar se o ní nezmínil ani na The Game Awards 10. prosince."
      }
     },
     {
@@ -936,10 +1142,17 @@
      }
     },
     {
+     "type": "p",
+     "text": {
+      "en": "Take-Two has kept up the pressure since. According to IBTimes, another GitHub notice dated December 15 lists nine more port projects, and on December 19 several outlets reported that the publisher had moved on to cease-and-desist letters: two developers of one of the best-known unofficial ports reportedly received them and left the project. On December 22, GitHub processed another notice that took down the most popular unofficial port together with its whole network of 2,441 repositories, according to Notebookcheck, TalkEsport and VGTimes; like the earlier ones, it says the ports are built from PS5 and Xbox builds that leaked around November 20. Neither Take-Two nor Rockstar has commented, the letters haven't been published, and none of this says anything about an official PC release date.",
+      "cs": "Take-Two od té doby tlak nepolevuje. Podle IBTimes uvádí další oznámení na GitHubu z 15. prosince devět dalších projektů portu a 19. prosince několik webů napsalo, že vydavatel přešel k výzvám k zastavení činnosti (cease-and-desist): dva vývojáři jednoho z nejznámějších neoficiálních portů je prý dostali a z projektu odešli. 22. prosince GitHub vyřídil další oznámení, které podle Notebookchecku, TalkEsportu a VGTimes stáhlo nejoblíbenější neoficiální port i s celou sítí 2 441 repozitářů; stejně jako dřívější tvrdí, že porty vznikají z verzí pro PS5 a Xbox, které unikly kolem 20. listopadu. Take-Two ani Rockstar se nevyjádřili, dopisy nebyly zveřejněny a o datu oficiální PC verze z toho nic nevyplývá."
+     }
+    },
+    {
      "type": "warn",
      "text": {
-      "en": "Any 'GTA 6 PC download', 'crack' or 'PC beta' is a scam and often contains malware. There is no official PC version.",
-      "cs": "Jakékoli „GTA 6 PC download“, „crack“ nebo „PC beta“ jsou podvod a často obsahují malware. Oficiální PC verze neexistuje."
+      "en": "Any 'GTA 6 PC download', 'crack' or 'PC beta' is a scam and often contains malware. There is no official PC version. In December, fake websites imitating one of the unofficial port projects were caught spreading malware too.",
+      "cs": "Jakékoli „GTA 6 PC download“, „crack“ nebo „PC beta“ jsou podvod a často obsahují malware. Oficiální PC verze neexistuje. V prosinci se navíc objevily falešné weby napodobující jeden z neoficiálních portů, které šířily malware."
      }
     }
    ],
@@ -967,9 +1180,33 @@
     {
      "title": "GamesRadar+ – The Game Awards 2026 live coverage",
      "url": "https://www.gamesradar.com/news/live/game-awards-2026-live-coverage-everything-announced/"
+    },
+    {
+     "title": "TwistedVoxel – Take-Two reportedly sends cease-and-desist letters to GTA VI PC port developers (December 19, 2026)",
+     "url": "https://twistedvoxel.com/gta-vi-pc-port-take-two-legal-notices/"
+    },
+    {
+     "title": "Tech4Gamers – Take-Two reportedly sent cease and desist letter to GTA 6 PC port devs",
+     "url": "https://tech4gamers.com/take-two-cease-and-desist-letter-gta-6-pc-port-devs/"
+    },
+    {
+     "title": "IBTimes Australia – GTA 6 PC port crackdown escalates as Take-Two sends cease-and-desist letters",
+     "url": "https://www.ibtimes.com.au/take-two-legal-warnings-gta-vi-pc-ports-1881145"
+    },
+    {
+     "title": "Notebookcheck – Take-Two DMCAs popular GTA 6 PC port and 2,441 GitHub repos in new takedown (December 23, 2026)",
+     "url": "https://www.notebookcheck.net/Take-Two-DMCAs-popular-Vodka-GTA-6-PC-port-and-2-441-GitHub-repos-in-new-takedown.1486542.0.html"
+    },
+    {
+     "title": "TalkEsport – GTA 6 PC port taken down as Take-Two hits 2,441 GitHub repos (December 22, 2026)",
+     "url": "https://www.talkesport.com/gta-6/vodka-gta-6-pc-port-take-two-github-takedown/"
+    },
+    {
+     "title": "VGTimes – GTA 6 fan port and 2,440 related repositories removed from GitHub (December 22, 2026)",
+     "url": "https://vgtimes.com/gaming-news/178507-gta-6-fan-port-vodka-and-2440-related-repositories-removed-from-github.html"
     }
    ],
-   "updated": "2026-12-13",
+   "updated": "2026-12-23",
    "legacyId": "pc-verze-stav",
    "related": [
     "gta-6-game-awards-2026-game-of-the-year"
@@ -1011,6 +1248,13 @@
     {
      "type": "p",
      "text": {
+      "en": "On December 23, 2026, Travis Scott released a live-action music video for Burn This Sh*t Down, his song on the Deluxe Edition, on his YouTube channel. Manni L. Perez, who plays Lucia, stars alongside him. It's Scott's own video – Rockstar's involvement hasn't been confirmed – and because it's quite bloody, we don't embed it here.",
+      "cs": "Travis Scott 23. prosince 2026 vydal na svém kanálu YouTube hraný videoklip ke skladbě Burn This Sh*t Down z rozšířené edice. Po jeho boku hraje Manni L. Perez, představitelka Lucie. Je to Scottovo vlastní video – zapojení Rockstaru potvrzené není – a protože je dost krvavé, nevkládáme ho sem."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
       "en": "Grand Theft Auto VI: Original Score – the game's original music by the French duo Justice – came out on December 11, 2026. On streaming services it has 51 tracks: the 30 that are also on the 2CD and triple-vinyl editions plus 21 digital bonus tracks, more than three hours of music in total. Guests include Michael McDonald (Starting From Zero), The Weeknd (My Only Vice), Djo (The Night's Coming) and Tame Impala, SZA and King Gizzard & The Lizard Wizard (Flower in a Hurricane).",
       "cs": "Grand Theft Auto VI: Original Score – původní hudba ze hry od francouzského dua Justice – vyšel 11. prosince 2026. Na streamovacích službách má 51 skladeb: 30, které jsou i na 2CD a trojitém vinylu, a k nim 21 digitálních bonusů, dohromady přes tři hodiny hudby. Hostují Michael McDonald (Starting From Zero), The Weeknd (My Only Vice), Djo (The Night’s Coming) a Tame Impala, SZA a King Gizzard & The Lizard Wizard (Flower in a Hurricane)."
      }
@@ -1043,6 +1287,16 @@
        {
         "en": "Released November 23, 2026",
         "cs": "vyšlo 23. 11. 2026"
+       }
+      ],
+      [
+       {
+        "en": "Travis Scott – Burn This Sh*t Down (music video)",
+        "cs": "Travis Scott – Burn This Sh*t Down (videoklip)"
+       },
+       {
+        "en": "Released December 23, 2026 on Scott's YouTube channel",
+        "cs": "Vyšel 23. prosince 2026 na Scottově kanálu YouTube"
        }
       ],
       [
@@ -1137,9 +1391,21 @@
     {
      "title": "Static Multimedia – Vice City Dreamin' album for March 2027",
      "url": "https://staticmultimedia.com/circoloco-records-and-rockstar-games-announce-vice-city-dreamin-album-for-march-2027/"
+    },
+    {
+     "title": "Inven Global – GTA 6's Lucia joins Travis Scott in bloody \"Burn This Shit Down\" video (December 23, 2026)",
+     "url": "https://www.invenglobal.com/articles/30424/gta-6s-lucia-joins-travis-scott-in-bloody-burn-this-shit-down-video"
+    },
+    {
+     "title": "KeenGamer – Travis Scott brings GTA 6 to life with music video featuring Lucia actress (December 23, 2026)",
+     "url": "https://www.keengamer.com/articles/news/travis-scott-brings-gta-6-to-life-with-burn-this-shit-down-music-video-featuring-lucia-actress/"
+    },
+    {
+     "title": "Notebookcheck – GTA 6: Travis Scott poses as Jason in music video (December 23, 2026)",
+     "url": "https://www.notebookcheck.net/GTA-6-Travis-Scott-poses-as-Jason-in-music-video-gets-mocked-by-fans.1486916.0.html"
     }
    ],
-   "updated": "2026-12-14",
+   "updated": "2026-12-24",
    "legacyId": "co-prijde-hudba-a-dalsi-obsah",
    "related": [
     "gta-6-game-awards-2026-game-of-the-year",
