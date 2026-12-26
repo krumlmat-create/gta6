@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-26",
  "sources": [
   {
    "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
@@ -757,10 +757,17 @@
    "type": "main",
    "missable": false,
    "spoiler": true,
-   "status": "reported",
+   "status": "confirmed",
    "sources": [
-    "https://www.gtabase.com/gta-6/missions"
-   ]
+    "https://www.gtabase.com/gta-6/missions",
+    "https://gta6.house/guides/gta-6-lucia-chapter-2-hairstyle-missable",
+    "https://vgtimes.com/gaming-news/178680-gta-6-players-can-permanently-lose-lucias-default-hairstyle-how-to-keep-it.html",
+    "https://www.iplaygta6.com/2026/12/lucia-natural-hairstyle-back.html"
+   ],
+   "tip": {
+    "en": "Change only the hair color to keep Lucia's default hairstyle – a new cut removes it for good.",
+    "cs": "Chceš-li Lucii nechat výchozí účes, změň jen barvu vlasů – nový střih ho odstraní natrvalo."
+   }
   },
   {
    "id": "how-do-i-look",

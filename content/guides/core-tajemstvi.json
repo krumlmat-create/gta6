@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "articles": [
   {
    "id": "gta-6-collectibles-and-100-completion-exactly",
@@ -1105,17 +1105,20 @@
    "chapter": "tajemstvi",
    "kind": "guide",
    "title": {
-    "en": "GTA 6 UFO easter egg: alien abduction (The Truth Is Out There trophy)",
-    "cs": "UFO a únos mimozemšťany (trofej The Truth Is Out There)"
+    "en": "GTA 6 UFO easter egg: the alien abduction, the dream code and the alien rescue (max health, stamina and Focus)",
+    "cs": "UFO v GTA 6: únos, kód ze snu a záchrana mimozemšťana (vyšší zdraví, výdrž a Focus)"
    },
    "summary": {
-    "en": "GTA 6's most famous easter egg: a nighttime UFO encounter near the Starlet Motel in Kelly County. Exact steps and requirements.",
-    "cs": "Nejznámější easter egg GTA VI: noční setkání s UFO u Starlet Motel v Kelly County. Přesný postup a podmínky."
+    "en": "Get abducted by a UFO near the Starlet Motel for the hidden trophy The Truth Is Out There – then sleep, solve the dream and rescue the alien from a facility south of Hamlet for a permanent boost to max health, stamina and Focus.",
+    "cs": "Nech se unést UFO u Starlet Motelu a získej skrytou trofej The Truth Is Out There – pak se vyspi, vyřeš sen a zachraň mimozemšťana ze zařízení jižně od Hamletu. Odměnou je trvale vyšší maximální zdraví, výdrž i Focus."
    },
    "tags": [
     "easter-egg",
     "ufo",
-    "trofeje"
+    "trofeje",
+    "stamina",
+    "focus",
+    "health"
    ],
    "spoiler": false,
    "status": "confirmed",
@@ -1175,6 +1178,101 @@
       "en": "Players report that as Lucia you can even get inside the ship, where there are hatching eggs – an obvious nod to Alien. So far, only one source confirms this detail.",
       "cs": "Hráči hlásí, že s Lucií se dá dostat i dovnitř lodi, kde jsou líhnoucí se vajíčka – zjevná pocta filmu Vetřelec. Tento detail zatím potvrzuje jen jeden zdroj."
      }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Part 2: the dream",
+      "cs": "2. část: sen"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "The abduction is only the start. Back home, sleep in a bed as the character who was taken – the dream can take a few nights to show up. Inside it, work through the rooms in this order:",
+      "cs": "Únosem to teprve začíná. Vyspi se v posteli za postavu, kterou UFO uneslo – sen může přijít až po několika nocích. V něm projdi místnosti v tomhle pořadí:"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "White room, then the egg room: crouch and move slowly. Rush or stand up and the eggs wake – a tentacle drags you back to the start.",
+       "cs": "Bílá místnost a pak místnost s vejci: přikrč se a pohybuj se pomalu. Když spěcháš nebo se postavíš, vejce se probudí a chapadlo tě odtáhne zpátky na začátek."
+      },
+      {
+       "en": "In the room with the solar system, interact with Earth. It zooms in on a fenced building next to a tall radio tower – remember it, that's where you'll go for real.",
+       "cs": "V místnosti se sluneční soustavou použij Zemi. Přiblíží se na oplocenou budovu u vysoké vysílací věže – zapamatuj si ji, tam pak vyrazíš doopravdy."
+      },
+      {
+       "en": "At the keypad, count the light bars in each of the four groups from left to right: that's your four-digit code. It's different in every save, so write yours down instead of copying one from the internet.",
+       "cs": "U klávesnice spočítej světelné dílky v každé ze čtyř skupin zleva doprava: to je tvůj čtyřmístný kód. V každé uložené hře je jiný, tak si ho zapiš a neopisuj ho z internetu."
+      },
+      {
+       "en": "At the control panel, press the four buttons until all four lights turn blue. KeenGamer's order was 4-3-4-3-1 (buttons counted from the left); MetaForge needed a different one, so keep at it until everything is blue.",
+       "cs": "U ovládacího panelu mačkej čtyři tlačítka, dokud všechna čtyři světla nezmodrají. KeenGameru fungovalo pořadí 4-3-4-3-1 (tlačítka počítaná zleva), MetaForge potřeboval jiné, takže zkoušej, dokud není všechno modré."
+      },
+      {
+       "en": "Pull the lever and three doors open. Take the milk bottle from the table in the left room, stay out of the middle room – it hurts you – and put the milk into the machine in the right room. The dream ends.",
+       "cs": "Zatáhni za páku a otevřou se troje dveře. Z levé místnosti vezmi ze stolu láhev mléka, do prostřední nechoď – ublíží ti – a mléko vlož do stroje v pravé místnosti. Tím sen skončí."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Part 3: rescue the alien",
+      "cs": "3. část: záchrana mimozemšťana"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Drive to the fenced compound with the tall radio tower in the swamp south of Hamlet, near an old airfield (MetaForge: turn off Boundary Rd at the Grassrivers Pelican sign as you come off the bridge from Key Lento). Ram the gate with a car.",
+       "cs": "Zajeď k oplocenému areálu s vysokou vysílací věží v bažinách jižně od Hamletu, nedaleko starého letiště (podle MetaForge odboč z Boundary Rd u cedule Grassrivers Pelican, když sjedeš z mostu od Key Lento). Bránu prorazíš autem."
+      },
+      {
+       "en": "Enter your dream code on the keypad of the Restricted Area door and take the lift down to the basement.",
+       "cs": "Na klávesnici u dveří s nápisem Restricted Area zadej kód ze snu a sjeď výtahem do suterénu."
+      },
+      {
+       "en": "Solve the same button panel as in the dream and take the milk to the machine. The pod opens.",
+       "cs": "Vyřeš stejný panel s tlačítky jako ve snu a odnes mléko ke stroji. Kapsle se otevře."
+      },
+      {
+       "en": "An alarm sounds and gas starts filling the rooms: pick up the alien and carry it outside fast.",
+       "cs": "Spustí se poplach a místnosti se začnou plnit plynem: vezmi mimozemšťana a rychle ho vynes ven."
+      },
+      {
+       "en": "Outside, the UFO beams the alien up and wipes out the government SUVs that turn up.",
+       "cs": "Venku si mimozemšťana vyzvedne UFO a zničí vládní SUV, která přijedou."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Reward",
+      "cs": "Odměna"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "A permanent boost to max health, stamina and Focus – three messages pop up at once. There's no weapon, car or outfit.",
+       "cs": "Trvale vyšší maximální zdraví, výdrž i Focus – naráz vyskočí tři hlášky. Žádná zbraň, auto ani oblečení."
+      },
+      {
+       "en": "Guides disagree on who gets it: most say the character who carries the alien out, KeenGamer says both if your partner is with you. Do the rescue with the character who was abducted and check both afterwards.",
+       "cs": "Kdo bonus dostane, se návody přou: většina tvrdí, že postava, která mimozemšťana vynese, podle KeenGameru oba, pokud je partner s tebou. Záchranu udělej za postavu, kterou UFO uneslo, a pak zkontroluj obě."
+      },
+      {
+       "en": "Keep your partner alive at the facility. Players report that if they die there, a question mark can stay on the map, and reloading doesn't always fix it.",
+       "cs": "Hlídej, aby ti v areálu nezemřel partner. Podle hráčů pak může na mapě zůstat otazník a nahrání pozice to ne vždy spraví."
+      }
+     ]
     }
    ],
    "sources": [
@@ -1189,10 +1287,35 @@
     {
      "title": "Omelete – Jogadores já encontraram alienígenas e Pé-Grande",
      "url": "https://www.omelete.com.br/gta-6/gta-6-jogadores-ja-encontraram-alienigenas-e-pe-grande"
+    },
+    {
+     "title": "KeenGamer – GTA 6 Alien Abduction Mission Walkthrough (updated December 1, 2026)",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-alien-dreams-walkthrough-ufo-abduction/"
+    },
+    {
+     "title": "MetaForge – GTA 6 UFO Easter Egg: Permanent Health, Stamina and Focus (updated December 13, 2026)",
+     "url": "https://metaforge.app/gta-6/gta-6-ufo-abduction-guide"
+    },
+    {
+     "title": "Output Lag – GTA 6 Abandoned Site Code, UFO Location and Alien Dream (updated December 17, 2026)",
+     "url": "https://outputlag.com/guides/gta-6-ufo-location/"
+    },
+    {
+     "title": "GTA 6 Collectibles Map – Alien Dreams: save the alien for a boost to all 3 stats",
+     "url": "https://gta6collectiblesmap.com/articles/gta-6-alien-dreams-save-the-alien"
+    },
+    {
+     "title": "FpsGen – GTA 6 Aliens: UFO Location, Bunker Code & Full Quest",
+     "url": "https://fpsgen.com/guides/gta-6-aliens-ufo-easter-egg"
     }
    ],
-   "updated": "2026-11-28",
-   "legacyId": "ufo-easter-egg"
+   "updated": "2026-12-26",
+   "legacyId": "ufo-easter-egg",
+   "related": [
+    "gta-6-health-stamina-and-training-strength-cardio",
+    "gta-6-mill-station-radar-base-experimental-drug-max-health",
+    "gta-6-iguana-shooting-contest-max-focus"
+   ]
   },
   {
    "id": "gta-6-bigfoot-mr-mangrove-swamp-encounter",
@@ -5916,6 +6039,184 @@
     }
    ],
    "updated": "2026-12-25"
+  },
+  {
+   "id": "gta-6-mill-station-radar-base-experimental-drug-max-health",
+   "slug": {
+    "en": "gta-6-mill-station-radar-base-experimental-drug-max-health",
+    "cs": "radarova-zakladna-mill-station-v-gta-6-experimental-drug-a-vyssi-zdravi"
+   },
+   "chapter": "tajemstvi",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 Mill Station Radar Base: where to find the Experimental Drug for max health",
+    "cs": "Radarová základna Mill Station v GTA 6: kde najít Experimental Drug pro vyšší zdraví"
+   },
+   "summary": {
+    "en": "A guarded radar base in Grassrivers, just north of Watson Bay, hides a lab with an Experimental Drug. Sneak in over the roofs, take it from the tray next to the reclining chair, and whoever takes it gets a permanent boost to max health. A scoped Hostile Super400 shotgun and an office safe are in the same building.",
+    "cs": "Hlídaná radarová základna v Grassrivers kousek severně od Watson Bay skrývá laboratoř s látkou Experimental Drug. Proplíž se dovnitř přes střechy, vezmi ji z podnosu vedle polohovacího křesla a ten, kdo ji užije, má natrvalo vyšší maximální zdraví. Ve stejné budově najdeš i brokovnici Hostile Super400 s puškohledem a trezor v kanceláři."
+   },
+   "tags": [
+    "easter-egg",
+    "grassrivers",
+    "mariana",
+    "robbery",
+    "health",
+    "zdravi"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "medium",
+   "time": {
+    "en": "about 15 min",
+    "cs": "asi 15 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Mill Station Radar Base is a walled compound with old concrete radar towers right by the main road in Grassrivers (Mariana County), just north of Watson Bay. The map shows it as a robbery opportunity, but the real prize isn't the cash: a lab inside holds an Experimental Drug that raises your maximum health for good. MetaForge lists it as available in any chapter.",
+      "cs": "Mill Station Radar Base je obehnaný areál se starými betonovými radarovými věžemi hned u hlavní silnice v Grassrivers (Mariana County), kousek severně od Watson Bay. Mapa ho ukazuje jako příležitost k loupeži, jenže hlavní cenou nejsou peníze: v laboratoři uvnitř leží Experimental Drug, který ti natrvalo zvýší maximální zdraví. Podle MetaForge je přístupný v kterékoli kapitole."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Before you go",
+      "cs": "Než vyrazíš"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Switch to the character who should get the boost. Only the one who takes the drug gets the extra health, and Xbox & Play says only one of the two can take it – pick whoever you play most.",
+       "cs": "Přepni na postavu, která má bonus dostat. Vyšší zdraví získá jen ten, kdo látku užije, a podle Xbox & Play ji může vzít jen jeden z dvojice – vyber toho, za koho hraješ nejvíc."
+      },
+      {
+       "en": "Bring a suppressed weapon. Guards in body armor patrol the yard and the building, and the scientists in the lab call for help if they panic.",
+       "cs": "Vezmi si zbraň s tlumičem. Po dvoře i budově hlídkují strážní v neprůstřelných vestách a vědci v laboratoři v panice přivolají pomoc."
+      },
+      {
+       "en": "Make a manual save nearby so you can retry if it all goes loud. An off-road vehicle parked by the fence makes the getaway easier.",
+       "cs": "Ulož si hru poblíž, ať to můžeš zkusit znovu, kdyby se rozjela přestřelka. Terénní auto zaparkované u plotu ti usnadní útěk."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "How to get in",
+      "cs": "Jak se dostat dovnitř"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Leave the main gate alone – guards stand right behind it. Park on the road outside the fence instead.",
+       "cs": "Hlavní bránu vynech – hned za ní stojí stráže. Zaparkuj radši na silnici za plotem."
+      },
+      {
+       "en": "Climb a dumpster or trash can by the outer wall and get onto the roofs above the yard. Guides start from different sides (GTA BOOM from the south behind the yellow barricades, VULKK and Mobalytics from the north wall); what matters is staying up high.",
+       "cs": "Vylez po kontejneru nebo popelnici u vnější zdi na střechy nad dvorem. Návody začínají z různých stran (GTA BOOM z jihu za žlutými zátarasy, VULKK a Mobalytics od severní zdi); důležité je zůstat nahoře."
+      },
+      {
+       "en": "Cross the rooftops to the main building and go down the ladder or through the roof hatch into the storage room. Inside, the map switches to a floor plan of the building.",
+       "cs": "Přejdi po střechách k hlavní budově a slez po žebříku nebo poklopem ve střeše do skladu. Uvnitř se mapa přepne na půdorys budovy."
+      },
+      {
+       "en": "Thin out the guards before you head for the lab: whistle to lure them one at a time and knock them out. Don't go through the east doors into the chemists' lab while guards are still up – you'll be spotted.",
+       "cs": "Než vyrazíš do laboratoře, prořeď stráže: hvízdni, vylákej je po jednom a omráč je. Dokud jsou strážní na nohou, nechoď východními dveřmi do laboratoře chemiků – všimnou si tě."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where the Experimental Drug is",
+      "cs": "Kde leží Experimental Drug"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Head for the small test room on the east side of the lab section. Look for a reclining, dentist-style chair with a metal tray or cart next to it. The prompt reads Experimental Drug – the piles of pills on the lab tables are ordinary loot you can sell. Take it and a message confirms that your max health has increased.",
+      "cs": "Míř do malé testovací místnosti na východní straně laboratoře. Hledej polohovací křeslo jako od zubaře a vedle něj kovový podnos nebo vozík. Výzva zní Experimental Drug – hromádky prášků na laboratorních stolech jsou obyčejná kořist na prodej. Vezmi si ji a hra ti oznámí, že se zvýšilo maximální zdraví."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Other loot in the base",
+      "cs": "Další kořist v základně"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Hostile Super400 – a scoped shotgun variant in the storage room where you come in.",
+       "cs": "Hostile Super400 – varianta brokovnice s puškohledem ve skladu, kudy vlezeš dovnitř."
+      },
+      {
+       "en": "A small office safe: guides report roughly $5,000 to $9,000 together with the cash lying around.",
+       "cs": "Malý trezor v kanceláři: podle návodů v něm je i s penězi, které se válí kolem, zhruba $5 000 až 9 000."
+      },
+      {
+       "en": "Pills on the lab tables – loot you can sell.",
+       "cs": "Prášky na laboratorních stolech – kořist na prodej."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "If shots are fired, don't hang around: climb the nearest wall and drive off before the police arrive.",
+      "cs": "Když padnou výstřely, nezdržuj se: přelez nejbližší zeď a ujeď dřív, než dorazí policie."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Guides disagree on the details – which wall to climb, exactly where the shotgun lies and how much is in the safe. Mobalytics' page description even says stamina, but its own text, the in-game message and every other guide say max health.",
+      "cs": "V detailech se návody rozcházejí – přes kterou zeď lézt, kde přesně leží brokovnice a kolik je v trezoru. Popis stránky Mobalytics dokonce zmiňuje výdrž, jenže jeho vlastní text, hláška ve hře i všechny ostatní návody mluví o maximálním zdraví."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-health-stamina-and-training-strength-cardio",
+    "gta-6-circles-of-hell-satan-easter-egg-hellspawn-comshot",
+    "gta-6-iguana-shooting-contest-max-focus",
+    "how-fence-stolen-loot-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "GTA BOOM – How to Get the Max Health Upgrade at Mill Station Radar Base in GTA 6 (updated December 18, 2026)",
+     "url": "https://www.gtaboom.com/gta-6-mill-station-radar-base-robbery-67f4"
+    },
+    {
+     "title": "VULKK – GTA 6 Mill Station Radar Base Robbery, Max Health Upgrade (December 19, 2026)",
+     "url": "https://vulkk.com/2026/12/19/how-to-rob-mill-station-radar-base-and-get-a-maximum-health-upgrade-in-gta-6/"
+    },
+    {
+     "title": "MetaForge – GTA 6 Permanent Max Health Upgrade: Experimental Drug Location (updated December 20, 2026)",
+     "url": "https://metaforge.app/gta-6/gta-6-experimental-drug-max-health"
+    },
+    {
+     "title": "Mobalytics – GTA 6 Mill Station Radar Base Easter Egg Guide (updated December 20, 2026)",
+     "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-mill-station-radar-base-easter-egg"
+    },
+    {
+     "title": "Xbox & Play – Experimental Drug in GTA 6: Should Jason or Lucia Take It?",
+     "url": "https://xboxplay.games/gta-6/gta-6-where-to-find-the-experimental-drug-max-health-77862"
+    },
+    {
+     "title": "Insider Gaming – All GTA 6 Permanent Stat Boosts For Health, Focus & Stamina (December 24, 2026)",
+     "url": "https://insider-gaming.com/gta-6-permanent-stat-boost/"
+    }
+   ],
+   "updated": "2026-12-26"
   }
  ]
 }

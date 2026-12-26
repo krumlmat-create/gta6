@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "note": "Nástěnka záhad (/mysteries/). Fakta jen z našich návodů (pole guide), zdroje se berou z nich. area/trail = id oblastí ze src/mapdata.mjs (AREAS). state: solved | partial | open. threads.kind: unsolved | theory | rumor | unconfirmed.",
  "items": [
   {
@@ -7,7 +7,7 @@
    "name": { "en": "The UFO abduction", "cs": "Únos UFO" },
    "hook": { "en": "A car with open doors on a forest road near the Starlet Motel, clothes leading into the trees and a blue light in the sky.", "cs": "Auto s otevřenými dveřmi na lesní silnici u Starlet Motelu, oblečení vedoucí do lesa a modré světlo na obloze." },
    "req": { "en": "Chapter 2, after 2 AM, alone", "cs": "2. kapitola, po 2:00 v noci, sám" },
-   "reward": { "en": "Hidden trophy The Truth Is Out There", "cs": "Skrytá trofej The Truth Is Out There" },
+   "reward": { "en": "Hidden trophy The Truth Is Out There; after the dream and the alien rescue, max health, stamina and Focus", "cs": "Skrytá trofej The Truth Is Out There; po snu a záchraně mimozemšťana vyšší zdraví, výdrž i Focus" },
    "threads": [ { "kind": "unconfirmed", "text": { "en": "As Lucia you can reportedly get inside the ship and see hatching eggs – only one source so far.", "cs": "Za Lucii se prý dá dostat dovnitř lodi k líhnoucím se vejcím – zatím jen jeden zdroj." } } ]
   },
   {

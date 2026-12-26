@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-26",
  "articles": [
   {
    "id": "pilot-pete-missions-gta-6",
@@ -973,10 +973,18 @@
       "en": "Stay close to Felix in the early warehouse section and clear every cultist before moving up, otherwise you get flanked.",
       "cs": "V úvodní části skladu zůstávej u Felixe a vyčisti všechny kultisty, než půjdeš výš, jinak tě obejdou."
      }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Peach! gives Lucia a short bob, and her original Chapter 2 hairstyle can't be bought back afterwards. If you care about that look, keep an older save.",
+      "cs": "Peach! dá Lucii krátké mikádo a její původní účes z 2. kapitoly si pak už nekoupíš. Pokud ti na něm záleží, nech si starší uloženou pozici."
+     }
     }
    ],
    "related": [
-    "strangers-and-freaks-trophy-which-8-strands-count"
+    "strangers-and-freaks-trophy-which-8-strands-count",
+    "gta-6-lucia-chapter-2-hairstyle-missable"
    ],
    "sources": [
     {
@@ -994,9 +1002,13 @@
     {
      "title": "GTABase - Strangers & Freaks missions",
      "url": "https://www.gtabase.com/gta-6/strangers-missions/"
+    },
+    {
+     "title": "VGTimes – GTA 6 Players Can Permanently Lose Lucia's Default Hairstyle (December 25, 2026)",
+     "url": "https://vgtimes.com/gaming-news/178680-gta-6-players-can-permanently-lose-lucias-default-hairstyle-how-to-keep-it.html"
     }
    ],
-   "updated": "2026-11-28"
+   "updated": "2026-12-26"
   },
   {
    "id": "randys-wish-list-gta-6",
@@ -10202,6 +10214,174 @@
     }
    ],
    "updated": "2026-12-17"
+  },
+  {
+   "id": "gta-6-iguana-shooting-contest-max-focus",
+   "slug": {
+    "en": "gta-6-iguana-shooting-contest-max-focus",
+    "cs": "soutez-ve-strelbe-na-leguany-v-gta-6-vyssi-focus"
+   },
+   "chapter": "aktivity",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 Iguana Shooting Contest: where to find the ecologists and win a permanent Focus boost",
+    "cs": "Soutěž ve střelbě na leguány v GTA 6: kde najít ekology a vyhrát trvale vyšší Focus"
+   },
+   "summary": {
+    "en": "Three self-styled ecologists hold a timed iguana cull in the woods east of Port Gellhorn. Take their bet, shoot more of the invasive lizards than they do in about 45 seconds, and the winner gets a permanent max Focus boost plus double the stake.",
+    "cs": "Trojice samozvaných ekologů pořádá v lese východně od Port Gellhornu časovaný hon na leguány. Přijmi sázku, postřílej za zhruba 45 sekund víc invazních ještěrek než oni a vítěz získá trvale vyšší maximální Focus a dvojnásobek vkladu."
+   },
+   "tags": [
+    "random-encounter",
+    "port-gellhorn",
+    "kelly",
+    "iguana",
+    "focus",
+    "nahodne-setkani"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "about 5 min",
+    "cs": "asi 5 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "The contest is a random encounter run by a small group calling itself the Leonida Ecological Society. There's no marker on the map until you're close, so listen for gunfire in the woods – Focus mode helps you hear where it's coming from.",
+      "cs": "Soutěž je náhodné setkání, které pořádá malá skupinka říkající si Leonida Ecological Society. Na mapě ji neuvidíš, dokud nejsi blízko, takže poslouchej střelbu v lese – ve Focus módu snáz poznáš, odkud zní."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where and when",
+      "cs": "Kde a kdy"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Kelly County: a clearing in the woods just east of Port Gellhorn, next to road works with orange barrels and concrete barriers.",
+       "cs": "Kelly County: mýtina v lese kousek východně od Port Gellhornu, vedle silničních prací s oranžovými sudy a betonovými zábranami."
+      },
+      {
+       "en": "During the day, from Chapter 2 onward (NoobFeed, MetaForge, AlcastHQ). If nobody's there, leave the area and come back later.",
+       "cs": "Přes den, od 2. kapitoly (NoobFeed, MetaForge, AlcastHQ). Když tam nikdo není, odjeď z oblasti a vrať se později."
+      },
+      {
+       "en": "Focus is L3 + R3 on PS5 and LS + RS on Xbox.",
+       "cs": "Focus zapneš na PS5 přes L3 + R3, na Xboxu přes LS + RS."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "How to win",
+      "cs": "Jak vyhrát"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Make a manual save before you talk to them. If you lose, you don't get the boost – just reload and try again.",
+       "cs": "Než s nimi promluvíš, ulož si hru ručně. Když prohraješ, bonus nedostaneš – prostě nahraj pozici a zkus to znovu."
+      },
+      {
+       "en": "Talk to the group and accept the challenge. They want a bet: guides have seen stakes of $100, $250, $500 and $1,000, so carry at least $1,000 to be safe.",
+       "cs": "Promluv se skupinou a výzvu přijmi. Chtějí sázku: návody zmiňují vklady $100, $250, $500 i $1 000, takže pro jistotu měj u sebe aspoň $1 000."
+      },
+      {
+       "en": "First comes a 30-second warm-up on targets that doesn't count toward the bet. No rifle? Take the red Duke 556 from the drum – a pistol makes winning much harder.",
+       "cs": "Nejdřív přijde třicetisekundová rozcvička na terče, která se do sázky nepočítá. Nemáš pušku? Vezmi si červenou Duke 556 ze sudu – s pistolí se vyhrává mnohem hůř."
+      },
+      {
+       "en": "When the cage opens, iguanas scatter for about 45 seconds. Pop Focus straight away and shoot more of them than the ecologists do. The score swings fast, so a lead of two or three isn't safe.",
+       "cs": "Jakmile se otevře klec, leguáni se na zhruba 45 sekund rozutečou. Hned zapni Focus a postřílej jich víc než ekologové. Skóre se rychle mění, takže náskok dvou tří kusů není jistý."
+      },
+      {
+       "en": "Win and the lead ecologist grudgingly pays up, and a message tells you your max Focus has increased.",
+       "cs": "Když vyhraješ, hlavní ekolog ti neochotně vyplatí výhru a hra ohlásí, že se ti zvýšil maximální Focus."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards",
+      "cs": "Odměny"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "A permanent max Focus increase – only for the character who wins, so Jason and Lucia each need a win of their own.",
+       "cs": "Trvale vyšší maximální Focus – jen pro postavu, která vyhraje, takže Jason i Lucia potřebují každý vlastní výhru."
+      },
+      {
+       "en": "Your stake back plus the same amount on top.",
+       "cs": "Vklad zpět a stejnou částku navíc."
+      },
+      {
+       "en": "You keep the Duke 556 rifle.",
+       "cs": "Puška Duke 556 ti zůstane."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Fill your Focus bar before the cage opens: smoke a cigarette during their speech (Items > Smokes and Drugs > Cigarettes).",
+      "cs": "Než se klec otevře, dobij si Focus: během jejich proslovu si zapal cigaretu (Items > Smokes and Drugs > Cigarettes)."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Never shoot or throw anything near the ecologists. Iguanas run right past their feet, and one stray hit turns the group hostile – the contest ends and you get nothing. Shooting them after you've won still hurts your Criminal profile.",
+      "cs": "Nikdy nestřílej ani nic neházej poblíž ekologů. Leguáni jim běhají přímo pod nohama a jediná zbloudilá rána obrátí skupinu proti tobě – soutěž skončí a nedostaneš nic. Střelba do nich po výhře ti zase pokazí Criminal profile."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-health-stamina-and-training-strength-cardio",
+    "best-aim-settings-in-gta-6-targeting-modes",
+    "gta-6-mill-station-radar-base-experimental-drug-max-health",
+    "vid-fitness-buffs-focus-gym-fridge-fishing"
+   ],
+   "sources": [
+    {
+     "title": "NoobFeed – GTA 6 Iguana Shooting Contest Easter Egg (December 6, 2026)",
+     "url": "https://www.noobfeed.com/articles/gta-6-iguana-shooting-contest-easter-egg"
+    },
+    {
+     "title": "iGeeksBlog – GTA 6 Iguana Shooting Challenge: how to get a permanent Focus boost (December 10, 2026)",
+     "url": "https://www.igeeksblog.com/gta-6-iguana-shooting-challenge/"
+    },
+    {
+     "title": "MetaForge – GTA 6 Iguana Shooting Contest: Location and Max Focus (updated December 24, 2026)",
+     "url": "https://metaforge.app/gta-6/gta-6-iguana-shooting-contest"
+    },
+    {
+     "title": "GTA Dojo – Iguana shooting contest: location, how to win and the Focus reward (updated December 18, 2026)",
+     "url": "https://gtadojo.com/guides/iguana-shooting-contest-location"
+    },
+    {
+     "title": "Pro-Gamer – GTA 6 Guide: Increase Max Focus Fast (Iguana Challenge)",
+     "url": "https://pro-gamer.gg/gta-6-increase-max-focus-fast-iguana-challenge-port-gellhorn-guide/"
+    },
+    {
+     "title": "Insider Gaming – All GTA 6 Permanent Stat Boosts For Health, Focus & Stamina (December 24, 2026)",
+     "url": "https://insider-gaming.com/gta-6-permanent-stat-boost/"
+    }
+   ],
+   "updated": "2026-12-26"
   }
  ]
 }

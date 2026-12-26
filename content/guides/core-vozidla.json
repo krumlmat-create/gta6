@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-26",
  "articles": [
   {
    "id": "fastest-cars-in-gta-6-top-10",
@@ -2345,6 +2345,230 @@
     }
    ],
    "updated": "2026-12-20"
+  },
+  {
+   "id": "gta-6-bob-ru-license-plate-bug",
+   "slug": {
+    "en": "gta-6-bob-ru-license-plate-bug",
+    "cs": "spz-bob-ru-v-gta-6-proc-se-meni-poznavaci-znacka"
+   },
+   "chapter": "vozidla",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 BOB RU license plate bug: why your plate keeps changing and what you can do",
+    "cs": "SPZ BOB RU v GTA 6: proč se ti mění poznávací značka a co s tím"
+   },
+   "summary": {
+    "en": "Plates on registered cars keep turning into BOB RU a day or two after a respray. It's cosmetic – the car stays yours – and as of December 26 no patch has fixed it. What's known, what players have tried and how plates work in GTA 6.",
+    "cs": "Registrovaným autům se poznávací značka den dva po přelakování změní na BOB RU. Je to jen kosmetická vada – auto zůstává tvoje – a k 26. prosinci ji žádný patch neopravil. Co se ví, co hráči zkoušeli a jak v GTA 6 fungují SPZ."
+   },
+   "tags": [
+    "bug",
+    "license-plate",
+    "bob-ru",
+    "registration",
+    "pay-n-spray",
+    "spz"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Since launch, players have been finding the same plate text – BOB RU – on cars they've registered. The usual pattern: you respray the car at a Pay 'n' Spray, get a fresh random plate, and one or two in-game days later it reads BOB RU again. Insider Gaming has seen the plate on all kinds of vehicles. Nobody knows what the letters stand for, and Rockstar hasn't commented.",
+      "cs": "Hráči od vydání nacházejí na registrovaných autech pořád stejný nápis na SPZ – BOB RU. Obvyklý průběh: auto přelakuješ v Pay 'n' Spray, dostane novou náhodnou značku a za jeden dva herní dny na ní zase svítí BOB RU. Insider Gaming ho viděl na nejrůznějších vozidlech. Co písmena znamenají, nikdo neví, a Rockstar se k tomu nevyjádřil."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What we know",
+      "cs": "Co se ví"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "It's purely cosmetic: the car still drives, saves and stays registered to you.",
+       "cs": "Je to čistě kosmetické: auto dál jezdí, ukládá se a zůstává na tebe zaregistrované."
+      },
+      {
+       "en": "Reports center on personal cars registered from Chapter 3 onward, for both Jason and Lucia. Jason's starting Vapid Ganado from Chapter 1 doesn't seem to be affected.",
+       "cs": "Hlášení se týkají hlavně osobních aut registrovaných od 3. kapitoly, a to za Jasona i za Lucii. Jasonova úvodní Vapid Ganado z 1. kapitoly zasažená zřejmě není."
+      },
+      {
+       "en": "It's been reported on both PS5 and Xbox Series X|S.",
+       "cs": "Hlášení jsou z PS5 i z Xboxu Series X|S."
+      },
+      {
+       "en": "Patches 1.003.000 (November 30) and 1.003.001 (December 8) don't mention plates, and players kept seeing BOB RU after both. As of December 26 there's no newer patch.",
+       "cs": "Patche 1.003.000 (30. listopadu) a 1.003.001 (8. prosince) o SPZ nic neříkají a hráči BOB RU viděli i po nich. K 26. prosinci novější patch nevyšel."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What players have tried",
+      "cs": "Co hráči zkoušeli"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Attempt",
+       "cs": "Pokus"
+      },
+      {
+       "en": "Result",
+       "cs": "Výsledek"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Respray at a Pay 'n' Spray",
+        "cs": "Přelakování v Pay 'n' Spray"
+       },
+       {
+        "en": "Only works for a while – the new plate turns back into BOB RU after one or two in-game days.",
+        "cs": "Pomůže jen na chvíli – nová značka se za jeden dva herní dny změní zpátky na BOB RU."
+       }
+      ],
+      [
+       {
+        "en": "Change the plate style at a mod shop",
+        "cs": "Jiný vzhled SPZ v dílně"
+       },
+       {
+        "en": "No – only the design and frame change, the text stays.",
+        "cs": "Ne – změní se jen motiv a rámeček, nápis zůstane."
+       }
+      ],
+      [
+       {
+        "en": "Respray, register, then restore the original paint at a mod shop",
+        "cs": "Přelakovat, zaregistrovat a v dílně vrátit původní lak"
+       },
+       {
+        "en": "One player says it worked; others couldn't find the restore option. Unconfirmed.",
+        "cs": "Jednomu hráči to prý pomohlo, jiní volbu pro obnovení laku nenašli. Nepotvrzeno."
+       }
+      ],
+      [
+       {
+        "en": "Save right after the respray and reload if the plate reverts",
+        "cs": "Uložit hned po přelakování a při návratu značky nahrát pozici"
+       },
+       {
+        "en": "Unconfirmed.",
+        "cs": "Nepotvrzeno."
+       }
+      ],
+      [
+       {
+        "en": "Leave the car in a garage for an in-game day",
+        "cs": "Nechat auto herní den v garáži"
+       },
+       {
+        "en": "Unconfirmed.",
+        "cs": "Nepotvrzeno."
+       }
+      ],
+      [
+       {
+        "en": "Register the car again or sell it",
+        "cs": "Auto znovu zaregistrovat nebo prodat"
+       },
+       {
+        "en": "Not recommended – a new registration will probably get the same plate.",
+        "cs": "Nedoporučuje se – nová registrace nejspíš dostane stejnou značku."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "How plates work in GTA 6",
+      "cs": "Jak v GTA 6 fungují SPZ"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "You can't type your own plate text. Mod shops only let you change the plate design (Cosmetics > Plates) and add a frame.",
+       "cs": "Vlastní text na SPZ napsat nejde. V dílně změníš jen vzhled značky (Cosmetics > Plates) a přidáš rámeček."
+      },
+      {
+       "en": "Designs come in four groups – Standard, School, Sport and Wildlife – priced from $55 to $130, plus $5 for a frame (GTA Playbook).",
+       "cs": "Motivy jsou ve čtyřech skupinách – Standard, School, Sport a Wildlife – za $55 až $130, rámeček stojí $5 navíc (GTA Playbook)."
+      },
+      {
+       "en": "Registering a car swaps its plate for a new random number – that part is normal. A standout car loses its special plate the same way, so save before you register a car whose plate you like.",
+       "cs": "Při registraci dostane auto novou náhodnou značku – to je v pořádku. Výjimečné auto stejně tak přijde o svou speciální SPZ, takže než zaregistruješ auto, jehož značka se ti líbí, ulož hru."
+      },
+      {
+       "en": "The police recognise a stolen car by its color, not its plate – that's why the respray is what counts.",
+       "cs": "Policie poznává kradené auto podle barvy, ne podle SPZ – proto rozhoduje přelakování."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Report the bug through Rockstar Support. It isn't on any patch list yet, and more reports make a fix in the next update more likely.",
+      "cs": "Nahlas chybu přes Rockstar Support. Zatím není v žádném seznamu oprav a čím víc hlášení, tím spíš ji opraví další aktualizace."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-trackers-and-registration-how-to-keep",
+    "gta-6-known-bugs-and-workarounds",
+    "rare-and-unique-cars-in-gta-6",
+    "how-to-sell-stolen-cars-in-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "Insider Gaming – What is BOB RU in GTA 6? License Plate Bug, Explained (December 21, 2026)",
+     "url": "https://insider-gaming.com/what-is-bob-ru-in-gta-6-license-plate-bug-explained/"
+    },
+    {
+     "title": "GTA Playbook – GTA 6 license plates: change them, custom text, BOB RU (updated December 25, 2026)",
+     "url": "https://gtaplaybook.com/gta6/answers/license-plates/"
+    },
+    {
+     "title": "GTA6BUGS – License plate keeps changing to BOB RU on registered cars (updated December 16, 2026)",
+     "url": "https://gta6bugs.com/bugs/gta-6-license-plate-changes-to-bob-ru-registered-car"
+    },
+    {
+     "title": "GTA6BUGS – BOB RU plates: update 01.003.000 didn't fix it (December 4, 2026)",
+     "url": "https://gta6bugs.com/news/gta-6-bob-ru-license-plate-bug-not-fixed-player-data"
+    },
+    {
+     "title": "GTA Cheat Sheet – License plate keeps changing to BOB RU on registered cars (updated December 18, 2026)",
+     "url": "https://gtacheatsheet.com/gta-6/fixes/gta-6-license-plate-keeps-changing-to-bob-ru-registered-car"
+    },
+    {
+     "title": "TposeGaming – GTA 6 BOB RU License Plate Bug: Is There a Fix? (updated December 5, 2026)",
+     "url": "https://tposegaming.com/gta-6-bob-ru-license-plate/"
+    },
+    {
+     "title": "ShowGamer – GTA 6 BOB RU License Plate Bug: Causes and How to Fix It",
+     "url": "https://showgamer.com/en/guides/8730-oshibka-bob-ru-v-gta-6-pochemu-menyayutsya-nomera-mashin-i-kak-ispravit"
+    },
+    {
+     "title": "Rockstar Support – GTAVI Title Update 930.087.001 Notes (last updated December 8, 2026)",
+     "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001"
+    }
+   ],
+   "updated": "2026-12-26"
   }
  ]
 }

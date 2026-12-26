@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-26",
  "articles": [
   {
    "id": "gta-6-no-post-game-rockstar-explains-ending",
@@ -108,6 +108,20 @@
     {
      "type": "h",
      "text": {
+      "en": "The last safehouse",
+      "cs": "Poslední úkryt"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Nelson also talked about the safehouse you end the story in – and keep after the credits. It's the biggest Rockstar has ever given players, with a helipad and a garage full of supercars, and that's the point: it hands you everything a GTA player could want, while the couple still don't have what they actually care about. Nelson calls it a way of flipping the series' power fantasy.",
+      "cs": "Nelson mluvil i o úkrytu, ve kterém příběh končí – a který ti zůstane i po titulcích. Je největší, jaký kdy Rockstar hráčům dal, s heliportem a garáží plnou superaut, a to je záměr: dá ti všechno, co si hráč GTA může přát, zatímco dvojice pořád nemá to, na čem jí opravdu záleží. Podle Nelsona tím série obrací svou fantazii o moci naruby."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
       "en": "Other tips from the interview",
       "cs": "Další tipy z rozhovoru"
      }
@@ -167,9 +181,17 @@
     {
      "title": "Retcon Magazine – Rockstar explains why there's no post-game in Grand Theft Auto VI",
      "url": "https://retconmagazine.com/grand-theft-auto-vi-post-game-free-roam-absence-explanation/"
+    },
+    {
+     "title": "Game Rant – Rockstar Dev Comments on GTA 6's Final Safehouse (December 23, 2026)",
+     "url": "https://gamerant.com/gta-6-penthouse-rob-nelson-comment/"
+    },
+    {
+     "title": "GamersExtra – GTA 6's lavish final safehouse hides a costly trade-off, Rockstar lead explains (December 22, 2026)",
+     "url": "https://gamersextra.com/news/gta-6-s-lavish-final-safehouse-hides-a-costly-trade-off-rockstar-lead-explains/"
     }
    ],
-   "updated": "2026-12-24"
+   "updated": "2026-12-26"
   },
   {
    "id": "gta-6-vice-city-dreamin-circoloco-album",

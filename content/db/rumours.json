@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "sources": [
   "https://www.vice.com/en/article/gta-6-pc-release-date-ps5-controller-rumor/",
   "https://www.dexerto.com/gta/gta-6-pc-speculation-picks-up-after-rockstar-test-apps-appear-on-steam-3435338/",
@@ -111,10 +111,10 @@
    "id": "holiday-gta6-event",
    "topic": "holiday",
    "state": "false",
-   "date": "2026-12-24",
+   "date": "2026-12-26",
    "claim": {"en": "A winter snow event for GTA 6 starts on 22 December, first for GTA+ members", "cs": "Zimní událost se sněhem pro GTA 6 začne 22. prosince, nejdřív pro předplatitele GTA+"},
-   "note": {"en": "An unsourced social media post claimed this. 22 December came and went without any announcement, the latest patch notes contain only fixes, and by 24 December Rockstar still hadn't announced anything festive for GTA 6.", "cs": "Tvrdil to příspěvek na sociální síti bez zdroje. 22. prosinec proběhl bez jakéhokoli oznámení, poslední poznámky k aktualizaci obsahují jen opravy a ani do 24. prosince Rockstar pro GTA 6 nic svátečního neohlásil."},
-   "sources": ["https://ctcnews.ca/2026/12/22/gta-6-snow-not-live-footage-explained/", "https://www.ibtimes.sg/gta-6-christmas-update-snow-coming-vice-city-what-rockstar-has-actually-confirmed-97661", "https://endgametools.com/en/gta-6/news/gta-6-christmas", "https://gamerant.com/gta-6-snow-update-mod"]
+   "note": {"en": "An unsourced social media post claimed this. 22 December came and went without any announcement, the latest patch notes contain only fixes, and Christmas passed too: by 26 December Rockstar still hadn't announced anything festive for GTA 6.", "cs": "Tvrdil to příspěvek na sociální síti bez zdroje. 22. prosinec proběhl bez jakéhokoli oznámení, poslední poznámky k aktualizaci obsahují jen opravy a minuly i Vánoce: ani do 26. prosince Rockstar pro GTA 6 nic svátečního neohlásil."},
+   "sources": ["https://ctcnews.ca/2026/12/22/gta-6-snow-not-live-footage-explained/", "https://www.ibtimes.sg/gta-6-christmas-update-snow-coming-vice-city-what-rockstar-has-actually-confirmed-97661", "https://endgametools.com/en/gta-6/news/gta-6-christmas", "https://gamerant.com/gta-6-snow-update-mod", "https://rec0ded88.com/news/rockstar-confirms-no-gta-6-christmas-update-as-modded-snow-clips-spread/", "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001"]
   },
   {
    "id": "holiday-snow-files",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "articles": [
   {
    "id": "gta-6-is-out-the-key-release-facts",
@@ -940,6 +940,16 @@
         "en": "Fixed in 1.003.001. On an older version, load your last save.",
         "cs": "Opraveno v 1.003.001. Na starší verzi nahraj poslední uložení."
        }
+      ],
+      [
+       {
+        "en": "The plate on a registered car keeps changing to BOB RU",
+        "cs": "SPZ registrovaného auta se pořád mění na BOB RU"
+       },
+       {
+        "en": "No fix yet – a respray only helps for a day or two. Our BOB RU guide lists what players have tried.",
+        "cs": "Oprava zatím není – přelakování pomůže jen na den dva. Co hráči zkoušeli, najdeš v našem návodu k BOB RU."
+       }
       ]
      ]
     },
@@ -974,13 +984,18 @@
     {
      "title": "Rockstar Support – GTAVI Title Update 930.087.001 Notes (PS5 / Xbox Series X|S)",
      "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+    },
+    {
+     "title": "GTA6BUGS – License plate keeps changing to BOB RU on registered cars (updated December 16, 2026)",
+     "url": "https://gta6bugs.com/bugs/gta-6-license-plate-changes-to-bob-ru-registered-car"
     }
    ],
-   "updated": "2026-12-13",
+   "updated": "2026-12-26",
    "legacyId": "zname-chyby-a-obchvaty",
    "related": [
     "gta-6-update-1-003-000",
-    "gta-6-update-1-003-001"
+    "gta-6-update-1-003-001",
+    "gta-6-bob-ru-license-plate-bug"
    ]
   },
   {

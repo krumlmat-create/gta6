@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-26",
  "articles": [
   {
    "id": "how-change-clothes-gta-6",
@@ -397,9 +397,17 @@
       "en": "A visit to a salon together with your partner is one of the activities that adds relationship hearts.",
       "cs": "Společná návštěva salonu s partnerem patří mezi aktivity, které přidávají srdíčka ve vztahu."
      }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Lucia's long, loose waves from the start of Chapter 2 aren't sold at any salon. Buy her a new cut and that look is gone for good – change only her hair color if you want to keep it.",
+      "cs": "Dlouhé volné vlny, které Lucia nosí na začátku 2. kapitoly, žádný salon neprodává. Když jí koupíš nový střih, je tenhle účes navždy pryč – chceš-li si ho nechat, měň jen barvu vlasů."
+     }
     }
    ],
    "related": [
+    "gta-6-lucia-chapter-2-hairstyle-missable",
     "how-tattoo-shops-gta-6",
     "how-change-clothes-gta-6"
    ],
@@ -423,9 +431,13 @@
     {
      "title": "KeenGamer - relationship guide",
      "url": "https://www.keengamer.com/articles/guides/gta-6-relationship-guide-how-to-raise-jason-and-lucias-bond/"
+    },
+    {
+     "title": "TheGamer – GTA 6 Doesn't Let You Get Lucia's Chapter 2 Hairstyle Back (December 25, 2026)",
+     "url": "https://www.thegamer.com/gta-6-lucia-chapter-2-hairstyle-unique-fans-want-back/"
     }
    ],
-   "updated": "2026-11-28"
+   "updated": "2026-12-26"
   },
   {
    "id": "how-tattoo-shops-gta-6",
@@ -4482,6 +4494,142 @@
     }
    ],
    "updated": "2026-11-28"
+  },
+  {
+   "id": "gta-6-lucia-chapter-2-hairstyle-missable",
+   "slug": {
+    "en": "gta-6-lucia-chapter-2-hairstyle-missable",
+    "cs": "luciin-uces-z-2-kapitoly-v-gta-6-jak-si-ho-udrzet"
+   },
+   "chapter": "postava",
+   "kind": "howto",
+   "title": {
+    "en": "How to keep Lucia's Chapter 2 hairstyle in GTA 6 (once it's cut, it's gone)",
+    "cs": "Jak si v GTA 6 udržet Luciin účes z 2. kapitoly (po ostříhání už se nevrátí)"
+   },
+   "summary": {
+    "en": "The long, loose waves Lucia wears when Chapter 2 opens aren't sold at any salon. Buy her a new cut – even in the story mission New Look – and that look is gone for good. To keep it, change only her hair color.",
+    "cs": "Dlouhé volné vlny, které Lucia nosí na začátku 2. kapitoly, žádný salon neprodává. Když jí koupíš nový střih – i v příběhové misi New Look – je tenhle účes nadobro pryč. Chceš-li si ho nechat, měň jen barvu vlasů."
+   },
+   "tags": [
+    "lucia",
+    "hairstyle",
+    "salon",
+    "missable",
+    "new-look",
+    "uces"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "When Chapter 2 opens, Lucia has long, loose, center-parted waves. That exact style isn't in any salon's catalog or in the mirror menu, so once you change it there's no way to buy it back. Players noticed around December 22, and TheGamer and VGTimes picked it up on Christmas Day.",
+      "cs": "Na začátku 2. kapitoly má Lucia dlouhé volné vlny s pěšinkou uprostřed. Přesně tenhle účes nenajdeš v nabídce žádného salonu ani v menu u zrcadla, takže jakmile ho změníš, zpátky si ho nekoupíš. Hráči si toho všimli kolem 22. prosince, na Boží hod o tom psaly TheGamer a VGTimes."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What removes it",
+      "cs": "Co ho odstraní"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "New Look (Chapter 2): the story sends Lucia to Pearl House Hair Salon in Port Gellhorn. Buying a new cut finishes the mission – and replaces her default hair.",
+       "cs": "New Look (2. kapitola): příběh pošle Lucii do Pearl House Hair Salon v Port Gellhornu. Koupí nového střihu misi splníš – a přijdeš o její výchozí účes."
+      },
+      {
+       "en": "Any new cut at a salon later on.",
+       "cs": "Jakýkoli nový střih v salonu později."
+      },
+      {
+       "en": "Peach! (Chapter 3): this mission in Andy's Cellerica line gives Lucia a short bob whether you want one or not. Skip it if her hair matters more to you than finishing the line.",
+       "cs": "Peach! (3. kapitola): tahle mise z Andyho linky Cellerica dá Lucii krátké mikádo, ať chceš, nebo ne. Pokud ti na jejím účesu záleží víc než na dokončení linky, misi vynech."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "How to keep it",
+      "cs": "Jak si ho udržet"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Make a manual save before New Look, so you can go back if you change your mind.",
+       "cs": "Před misí New Look si ulož hru ručně, ať se můžeš vrátit, kdyby sis to rozmyslel."
+      },
+      {
+       "en": "At Pearl House Hair Salon, change only Lucia's hair color, not the cut. A color change is enough to complete the mission.",
+       "cs": "V Pearl House Hair Salon změň Lucii jen barvu vlasů, ne střih. Na splnění mise barva stačí."
+      },
+      {
+       "en": "Previews in the salon are free – look through the styles as much as you like, just don't buy one.",
+       "cs": "Náhledy v salonu jsou zdarma – prohlížej si účesy, jak chceš, jen žádný nekupuj."
+      },
+      {
+       "en": "Don't buy a new cut anywhere later either.",
+       "cs": "Ani později si nikde nový střih nekupuj."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "If it's already gone",
+      "cs": "Když už je pryč"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Only an older save brings the original back for sure. The closest match players point to is 90s Beachy Waves at Barnacle Beauties in Key Lento; gta6.house also suggests Long Wavy Side Part at Lori Scott Hair & Beauty in Watson Bay.",
+      "cs": "Původní účes ti s jistotou vrátí jen starší uložená pozice. Nejbližší náhradou je podle hráčů 90s Beachy Waves v Barnacle Beauties v Key Lento; gta6.house doporučuje i Long Wavy Side Part v Lori Scott Hair & Beauty ve Watson Bay."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Guides differ slightly: TheGamer advises not touching her hair at all from the start of Chapter 2, while gta6.house, VGTimes and iPlayGTA6 say a color change is safe. A few players claim the style came back after time in a safehouse, but nobody has found a reliable way.",
+      "cs": "Návody se mírně liší: TheGamer radí na vlasy od začátku 2. kapitoly vůbec nesahat, podle gta6.house, VGTimes a iPlayGTA6 je změna barvy bezpečná. Pár hráčů tvrdí, že se jim účes po čase v úkrytu vrátil, spolehlivý postup ale nikdo nenašel."
+     }
+    }
+   ],
+   "related": [
+    "how-barbers-and-salons-gta-6",
+    "mission-new-look",
+    "andy-cellerichain-strand-gta-6",
+    "how-change-clothes-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "TheGamer – GTA 6 Doesn't Let You Get Lucia's Chapter 2 Hairstyle Back (December 25, 2026)",
+     "url": "https://www.thegamer.com/gta-6-lucia-chapter-2-hairstyle-unique-fans-want-back/"
+    },
+    {
+     "title": "VGTimes – GTA 6 Players Can Permanently Lose Lucia's Default Hairstyle: How to Keep It (December 25, 2026)",
+     "url": "https://vgtimes.com/gaming-news/178680-gta-6-players-can-permanently-lose-lucias-default-hairstyle-how-to-keep-it.html"
+    },
+    {
+     "title": "gta6.house – How to keep Lucia's Chapter 2 hairstyle in GTA 6 (December 25, 2026)",
+     "url": "https://gta6.house/guides/gta-6-lucia-chapter-2-hairstyle-missable"
+    },
+    {
+     "title": "iPlayGTA6 – Lucia's Natural Hairstyle: Can You Get It Back?",
+     "url": "https://www.iplaygta6.com/2026/12/lucia-natural-hairstyle-back.html"
+    }
+   ],
+   "updated": "2026-12-26"
   }
  ]
 }
