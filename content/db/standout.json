@@ -1,0 +1,321 @@
+{
+ "updated": "2026-12-24",
+ "sources": [
+  {
+   "title": "All Things How – How many vehicles are in GTA 6 (standout categories)",
+   "url": "https://allthings.how/gta-6-how-many-vehicles-cars/"
+  },
+  {
+   "title": "KeenGamer – GTA 6 complete car list: all cars and standout variants",
+   "url": "https://www.keengamer.com/articles/guides/gta-6-complete-car-list-all-cars-and-standout-variants/"
+  },
+  {
+   "title": "The Games Wiki – GTA VI vehicles (25 standout categories, 280–281 in total)",
+   "url": "https://thegameswiki.com/gta6/wiki/vehicles"
+  },
+  {
+   "title": "GTA Wiki – Vehicles in GTA VI",
+   "url": "https://gta.wiki/w/Vehicles_in_GTA_VI"
+  }
+ ],
+ "total": 281,
+ "note": {
+  "en": "Counts per collection follow All Things How, whose totals add up to the 281 on the in-game Stats page; The Games Wiki and KeenGamer also give 281 in total. KeenGamer counts only cars, so its numbers are lower for collections that include bikes or boats. A collection marked as one source has only one published full count so far.",
+  "cs": "Počty v kolekcích jsou podle All Things How, jejichž součet dává 281 jako počítadlo na stránce statistik ve hře; celkem 281 uvádí i The Games Wiki a KeenGamer. KeenGamer počítá jen auta, takže u kolekcí s motorkami nebo loďmi má čísla nižší. Kolekce se štítkem „jeden zdroj“ má zatím jediný zveřejněný úplný počet."
+ },
+ "how": [
+  {
+   "en": "Standout vehicles are one-off versions of normal models with their own paint, parts and sometimes better performance.",
+   "cs": "Výjimečná vozidla (Standout Vehicles) jsou jedinečné verze běžných modelů s vlastním lakem, díly a někdy i lepšími jízdními vlastnostmi."
+  },
+  {
+   "en": "Some are parked around Leonida, others come from story missions, side activities and collectibles.",
+   "cs": "Některá stojí zaparkovaná po Leonidě, jiná získáš za příběhové mise, vedlejší aktivity a sběratelské předměty."
+  },
+  {
+   "en": "Track them in the Progress menu under Vehicles: every collection has its own Discovered bar, and an opened entry often hints where to look.",
+   "cs": "Sleduješ je v menu Progress v části Vehicles: každá kolekce má vlastní ukazatel Discovered a otevřená položka často napoví, kde hledat."
+  },
+  {
+   "en": "They are counted separately from the base vehicles and are not needed for 100% completion.",
+   "cs": "Počítají se zvlášť od základních vozidel a na 100% dokončení nejsou potřeba."
+  }
+ ],
+ "items": [
+  {
+   "id": "ultra-luxe",
+   "name": "Ultra-Luxe",
+   "count": 19,
+   "cars": 13,
+   "desc": {
+    "en": "Rare high-end machines priced for Leonida's richest.",
+    "cs": "Vzácné luxusní stroje pro nejbohatší obyvatele Leonidy."
+   },
+   "status": "reported"
+  },
+  {
+   "id": "street-racer",
+   "name": "Street Racer",
+   "count": 17,
+   "cars": 17,
+   "desc": {
+    "en": "Tuned, modified cars built for illegal street racing in Vice City.",
+    "cs": "Vyladěná a upravená auta pro nelegální pouliční závody ve Vice City."
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "stock-car",
+   "name": "Stock Car",
+   "count": 7,
+   "cars": 7,
+   "desc": {
+    "en": "Circuit racers set up for competitive track events.",
+    "cs": "Okruhová auta připravená na závody na dráze."
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "race-bikes",
+   "name": "Race Bikes",
+   "count": 11,
+   "cars": null,
+   "desc": {
+    "en": "Race-prepared motorcycles for the track and off-road circuits.",
+    "cs": "Závodně připravené motorky na okruhy i terén."
+   },
+   "status": "reported"
+  },
+  {
+   "id": "demolition-derby",
+   "name": "Demolition Derby",
+   "count": 6,
+   "cars": 6,
+   "desc": {
+    "en": "Stripped and reinforced wrecks for crash-heavy derby races.",
+    "cs": "Osekaná a vyztužená auta pro demoliční derby."
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "mudder",
+   "name": "Mudder",
+   "count": 6,
+   "cars": 4,
+   "desc": {
+    "en": "One-off builds made for the Thrillbilly Mud Club pits.",
+    "cs": "Jedinečné stavby pro bahno Thrillbilly Mud Clubu."
+   },
+   "status": "reported"
+  },
+  {
+   "id": "donks",
+   "name": "Donks",
+   "count": 5,
+   "cars": 5,
+   "desc": {
+    "en": "Lifted cars on oversized wheels.",
+    "cs": "Vysoko posazená auta na obřích kolech."
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "lowriders",
+   "name": "Lowriders",
+   "count": 5,
+   "cars": 5,
+   "desc": {
+    "en": "Lowered custom cars, each with its own livery.",
+    "cs": "Snížená customizovaná auta, každé s vlastním polepem."
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "hot-rods",
+   "name": "Hot Rods",
+   "count": 10,
+   "cars": 7,
+   "desc": {
+    "en": "Hot-rod style: open engines, flames and straight-line speed.",
+    "cs": "Styl hot rodů: odkryté motory, plameny a rychlost na rovince."
+   },
+   "status": "reported"
+  },
+  {
+   "id": "ripped-and-shredded",
+   "name": "Ripped & Shredded",
+   "count": 13,
+   "cars": 13,
+   "desc": {
+    "en": "Muscle cars modified for raw power and aggression.",
+    "cs": "Muscle cars upravené na hrubou sílu."
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "retro",
+   "name": "Retro",
+   "count": 20,
+   "cars": 12,
+   "desc": {
+    "en": "Classics brought up to date with modern modifications.",
+    "cs": "Klasiky vylepšené moderními úpravami."
+   },
+   "status": "reported"
+  },
+  {
+   "id": "all-terrain",
+   "name": "All-Terrain",
+   "count": 17,
+   "cars": 12,
+   "desc": {
+    "en": "Off-road specialists for cross-country racing and exploring.",
+    "cs": "Terénní specialisté na závody napříč krajinou i průzkum."
+   },
+   "status": "reported"
+  },
+  {
+   "id": "driveshaft-famous",
+   "name": "DriveShaft Famous",
+   "count": 8,
+   "cars": 7,
+   "desc": {
+    "en": "Cars that made it into the in-game DriveShaft magazine.",
+    "cs": "Auta, která se dostala do herního magazínu DriveShaft."
+   },
+   "status": "reported"
+  },
+  {
+   "id": "chopper",
+   "name": "Chopper",
+   "count": 7,
+   "cars": null,
+   "desc": {
+    "en": "Custom choppers built for cruising the highways.",
+    "cs": "Customizované choppery na dálniční vyjížďky."
+   },
+   "status": "reported"
+  },
+  {
+   "id": "topper",
+   "name": "Topper",
+   "count": 6,
+   "cars": 6,
+   "desc": {
+    "en": "Promo vehicles carrying giant advertising toppers on the roof.",
+    "cs": "Reklamní vozy s obřím poutačem na střeše."
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "blinged-up",
+   "name": "Blinged Up",
+   "count": 15,
+   "cars": 12,
+   "desc": {
+    "en": "Flashy customs covered in gold.",
+    "cs": "Okázalé customy pokryté zlatem."
+   },
+   "status": "reported"
+  },
+  {
+   "id": "girlypop",
+   "name": "Girlypop",
+   "count": 16,
+   "cars": 12,
+   "desc": {
+    "en": "One-offs in every shade of pink.",
+    "cs": "Unikáty ve všech odstínech růžové."
+   },
+   "status": "reported"
+  },
+  {
+   "id": "patriot",
+   "name": "Patriot",
+   "count": 12,
+   "cars": 8,
+   "desc": {
+    "en": "Vehicles that show off national pride in their paintwork.",
+    "cs": "Vozidla s vlasteneckým lakem."
+   },
+   "status": "reported"
+  },
+  {
+   "id": "swamp-style",
+   "name": "Swamp Style",
+   "count": 10,
+   "cars": 3,
+   "desc": {
+    "en": "One-offs adapted for life in the swamps.",
+    "cs": "Unikáty přizpůsobené životu v bažinách."
+   },
+   "status": "reported"
+  },
+  {
+   "id": "leonida-man",
+   "name": "Leonida Man",
+   "count": 30,
+   "cars": 18,
+   "desc": {
+    "en": "Weird and wonderful head-turners that only Leonida could produce.",
+    "cs": "Podivné a bláznivé kousky, které vymyslí jen Leonida."
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "fine-art",
+   "name": "Fine Art",
+   "count": 17,
+   "cars": 14,
+   "desc": {
+    "en": "Vehicles turned into rolling artworks.",
+    "cs": "Vozidla proměněná v pojízdná umělecká díla."
+   },
+   "status": "reported"
+  },
+  {
+   "id": "law-and-order",
+   "name": "Law & Order",
+   "count": 5,
+   "cars": 3,
+   "desc": {
+    "en": "Unique vehicles of Leonida's law enforcement agencies.",
+    "cs": "Jedinečná vozidla bezpečnostních složek Leonidy."
+   },
+   "status": "reported"
+  },
+  {
+   "id": "clout-chaser",
+   "name": "Clout Chaser",
+   "count": 8,
+   "cars": 5,
+   "desc": {
+    "en": "Vehicles plastered with slogans and Leonida brands.",
+    "cs": "Vozidla polepená slogany a značkami z Leonidy."
+   },
+   "status": "reported"
+  },
+  {
+   "id": "pedal-power",
+   "name": "Pedal Power",
+   "count": 6,
+   "cars": null,
+   "desc": {
+    "en": "One-off bicycles with custom paint and parts.",
+    "cs": "Jedinečná kola s vlastním lakem a doplňky."
+   },
+   "status": "reported"
+  },
+  {
+   "id": "throwback",
+   "name": "Throwback",
+   "count": 5,
+   "cars": 3,
+   "desc": {
+    "en": "Old-school styles that never go out of fashion.",
+    "cs": "Styl staré školy, který nikdy nevyjde z módy."
+   },
+   "status": "reported"
+  }
+ ]
+}

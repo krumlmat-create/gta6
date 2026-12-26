@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-26",
  "articles": [
   {
    "id": "gta-6-collectibles-and-100-completion-exactly",
@@ -512,7 +512,10 @@
     }
    ],
    "updated": "2026-11-28",
-   "legacyId": "collectible-cards"
+   "legacyId": "collectible-cards",
+   "related": [
+    "gta-6-stranger-things-cave-manifest-canyon"
+   ]
   },
   {
    "id": "gta-6-waink-guide-scanning-locations-cars-animals",
@@ -577,8 +580,8 @@
        "cs": "Zvířata se „studují“ dalekohledem (Binoculars) – 100 z 255 pro 100 %."
       },
       {
-       "en": "AHOL Street Art (112 pieces) and 1010 Murals (5) are scanned the same way, but they have their own section and don't count toward the 100 WAiNK locations.",
-       "cs": "AHOL Street Art (112 kusů) a 1010 Murals (5) se skenují stejně, ale mají vlastní sekci a do 100 WAiNK lokací se nepočítají."
+       "en": "AHOL Street Art (112 pieces) is scanned the same way, but it has its own section and doesn't count toward the 100 WAiNK locations. The five 1010 Murals don't count either – you photograph those with the regular Camera app, not WAiNK.",
+       "cs": "AHOL Street Art (112 kusů) se skenuje stejně, ale má vlastní sekci a do 100 WAiNK lokací se nepočítá. Nepočítá se ani pět maleb 1010 – ty se fotí obyčejnou aplikací Camera, ne přes WAiNK."
       },
       {
        "en": "Scanning a car also tells you whether it has a tracker or keyless ignition.",
@@ -606,10 +609,21 @@
     {
      "title": "WePlayVI – All collectibles and rewards",
      "url": "https://weplayvi.com/gta-6/guides/all-collectibles-and-rewards"
+    },
+    {
+     "title": "PowerPyx – GTA 6 All 1010 Mural Locations",
+     "url": "https://www.powerpyx.com/gta-6-all-1010-mural-locations/"
+    },
+    {
+     "title": "KeenGamer – GTA 6: all 5 1010 mural locations and the Cheetah garage code",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-all-5-1010-mural-locations-and-cheetah-garage-code/"
     }
    ],
-   "updated": "2026-11-28",
-   "legacyId": "waink-skenovani"
+   "updated": "2026-12-22",
+   "legacyId": "waink-skenovani",
+   "related": [
+    "gta-6-1010-murals-all-5-locations-1010-cheetah"
+   ]
   },
   {
    "id": "gta-6-cocaine-flamingos-how-to-spot-them",
@@ -1091,17 +1105,20 @@
    "chapter": "tajemstvi",
    "kind": "guide",
    "title": {
-    "en": "GTA 6 UFO easter egg: alien abduction (The Truth Is Out There trophy)",
-    "cs": "UFO a únos mimozemšťany (trofej The Truth Is Out There)"
+    "en": "GTA 6 UFO easter egg: the alien abduction, the dream code and the alien rescue (max health, stamina and Focus)",
+    "cs": "UFO v GTA 6: únos, kód ze snu a záchrana mimozemšťana (vyšší zdraví, výdrž a Focus)"
    },
    "summary": {
-    "en": "GTA 6's most famous easter egg: a nighttime UFO encounter near the Starlet Motel in Kelly County. Exact steps and requirements.",
-    "cs": "Nejznámější easter egg GTA VI: noční setkání s UFO u Starlet Motel v Kelly County. Přesný postup a podmínky."
+    "en": "Get abducted by a UFO near the Starlet Motel for the hidden trophy The Truth Is Out There – then sleep, solve the dream and rescue the alien from a facility south of Hamlet for a permanent boost to max health, stamina and Focus.",
+    "cs": "Nech se unést UFO u Starlet Motelu a získej skrytou trofej The Truth Is Out There – pak se vyspi, vyřeš sen a zachraň mimozemšťana ze zařízení jižně od Hamletu. Odměnou je trvale vyšší maximální zdraví, výdrž i Focus."
    },
    "tags": [
     "easter-egg",
     "ufo",
-    "trofeje"
+    "trofeje",
+    "stamina",
+    "focus",
+    "health"
    ],
    "spoiler": false,
    "status": "confirmed",
@@ -1161,6 +1178,101 @@
       "en": "Players report that as Lucia you can even get inside the ship, where there are hatching eggs – an obvious nod to Alien. So far, only one source confirms this detail.",
       "cs": "Hráči hlásí, že s Lucií se dá dostat i dovnitř lodi, kde jsou líhnoucí se vajíčka – zjevná pocta filmu Vetřelec. Tento detail zatím potvrzuje jen jeden zdroj."
      }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Part 2: the dream",
+      "cs": "2. část: sen"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "The abduction is only the start. Back home, sleep in a bed as the character who was taken – the dream can take a few nights to show up. Inside it, work through the rooms in this order:",
+      "cs": "Únosem to teprve začíná. Vyspi se v posteli za postavu, kterou UFO uneslo – sen může přijít až po několika nocích. V něm projdi místnosti v tomhle pořadí:"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "White room, then the egg room: crouch and move slowly. Rush or stand up and the eggs wake – a tentacle drags you back to the start.",
+       "cs": "Bílá místnost a pak místnost s vejci: přikrč se a pohybuj se pomalu. Když spěcháš nebo se postavíš, vejce se probudí a chapadlo tě odtáhne zpátky na začátek."
+      },
+      {
+       "en": "In the room with the solar system, interact with Earth. It zooms in on a fenced building next to a tall radio tower – remember it, that's where you'll go for real.",
+       "cs": "V místnosti se sluneční soustavou použij Zemi. Přiblíží se na oplocenou budovu u vysoké vysílací věže – zapamatuj si ji, tam pak vyrazíš doopravdy."
+      },
+      {
+       "en": "At the keypad, count the light bars in each of the four groups from left to right: that's your four-digit code. It's different in every save, so write yours down instead of copying one from the internet.",
+       "cs": "U klávesnice spočítej světelné dílky v každé ze čtyř skupin zleva doprava: to je tvůj čtyřmístný kód. V každé uložené hře je jiný, tak si ho zapiš a neopisuj ho z internetu."
+      },
+      {
+       "en": "At the control panel, press the four buttons until all four lights turn blue. KeenGamer's order was 4-3-4-3-1 (buttons counted from the left); MetaForge needed a different one, so keep at it until everything is blue.",
+       "cs": "U ovládacího panelu mačkej čtyři tlačítka, dokud všechna čtyři světla nezmodrají. KeenGameru fungovalo pořadí 4-3-4-3-1 (tlačítka počítaná zleva), MetaForge potřeboval jiné, takže zkoušej, dokud není všechno modré."
+      },
+      {
+       "en": "Pull the lever and three doors open. Take the milk bottle from the table in the left room, stay out of the middle room – it hurts you – and put the milk into the machine in the right room. The dream ends.",
+       "cs": "Zatáhni za páku a otevřou se troje dveře. Z levé místnosti vezmi ze stolu láhev mléka, do prostřední nechoď – ublíží ti – a mléko vlož do stroje v pravé místnosti. Tím sen skončí."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Part 3: rescue the alien",
+      "cs": "3. část: záchrana mimozemšťana"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Drive to the fenced compound with the tall radio tower in the swamp south of Hamlet, near an old airfield (MetaForge: turn off Boundary Rd at the Grassrivers Pelican sign as you come off the bridge from Key Lento). Ram the gate with a car.",
+       "cs": "Zajeď k oplocenému areálu s vysokou vysílací věží v bažinách jižně od Hamletu, nedaleko starého letiště (podle MetaForge odboč z Boundary Rd u cedule Grassrivers Pelican, když sjedeš z mostu od Key Lento). Bránu prorazíš autem."
+      },
+      {
+       "en": "Enter your dream code on the keypad of the Restricted Area door and take the lift down to the basement.",
+       "cs": "Na klávesnici u dveří s nápisem Restricted Area zadej kód ze snu a sjeď výtahem do suterénu."
+      },
+      {
+       "en": "Solve the same button panel as in the dream and take the milk to the machine. The pod opens.",
+       "cs": "Vyřeš stejný panel s tlačítky jako ve snu a odnes mléko ke stroji. Kapsle se otevře."
+      },
+      {
+       "en": "An alarm sounds and gas starts filling the rooms: pick up the alien and carry it outside fast.",
+       "cs": "Spustí se poplach a místnosti se začnou plnit plynem: vezmi mimozemšťana a rychle ho vynes ven."
+      },
+      {
+       "en": "Outside, the UFO beams the alien up and wipes out the government SUVs that turn up.",
+       "cs": "Venku si mimozemšťana vyzvedne UFO a zničí vládní SUV, která přijedou."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Reward",
+      "cs": "Odměna"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "A permanent boost to max health, stamina and Focus – three messages pop up at once. There's no weapon, car or outfit.",
+       "cs": "Trvale vyšší maximální zdraví, výdrž i Focus – naráz vyskočí tři hlášky. Žádná zbraň, auto ani oblečení."
+      },
+      {
+       "en": "Guides disagree on who gets it: most say the character who carries the alien out, KeenGamer says both if your partner is with you. Do the rescue with the character who was abducted and check both afterwards.",
+       "cs": "Kdo bonus dostane, se návody přou: většina tvrdí, že postava, která mimozemšťana vynese, podle KeenGameru oba, pokud je partner s tebou. Záchranu udělej za postavu, kterou UFO uneslo, a pak zkontroluj obě."
+      },
+      {
+       "en": "Keep your partner alive at the facility. Players report that if they die there, a question mark can stay on the map, and reloading doesn't always fix it.",
+       "cs": "Hlídej, aby ti v areálu nezemřel partner. Podle hráčů pak může na mapě zůstat otazník a nahrání pozice to ne vždy spraví."
+      }
+     ]
     }
    ],
    "sources": [
@@ -1175,10 +1287,35 @@
     {
      "title": "Omelete – Jogadores já encontraram alienígenas e Pé-Grande",
      "url": "https://www.omelete.com.br/gta-6/gta-6-jogadores-ja-encontraram-alienigenas-e-pe-grande"
+    },
+    {
+     "title": "KeenGamer – GTA 6 Alien Abduction Mission Walkthrough (updated December 1, 2026)",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-alien-dreams-walkthrough-ufo-abduction/"
+    },
+    {
+     "title": "MetaForge – GTA 6 UFO Easter Egg: Permanent Health, Stamina and Focus (updated December 13, 2026)",
+     "url": "https://metaforge.app/gta-6/gta-6-ufo-abduction-guide"
+    },
+    {
+     "title": "Output Lag – GTA 6 Abandoned Site Code, UFO Location and Alien Dream (updated December 17, 2026)",
+     "url": "https://outputlag.com/guides/gta-6-ufo-location/"
+    },
+    {
+     "title": "GTA 6 Collectibles Map – Alien Dreams: save the alien for a boost to all 3 stats",
+     "url": "https://gta6collectiblesmap.com/articles/gta-6-alien-dreams-save-the-alien"
+    },
+    {
+     "title": "FpsGen – GTA 6 Aliens: UFO Location, Bunker Code & Full Quest",
+     "url": "https://fpsgen.com/guides/gta-6-aliens-ufo-easter-egg"
     }
    ],
-   "updated": "2026-11-28",
-   "legacyId": "ufo-easter-egg"
+   "updated": "2026-12-26",
+   "legacyId": "ufo-easter-egg",
+   "related": [
+    "gta-6-health-stamina-and-training-strength-cardio",
+    "gta-6-mill-station-radar-base-experimental-drug-max-health",
+    "gta-6-iguana-shooting-contest-max-focus"
+   ]
   },
   {
    "id": "gta-6-bigfoot-mr-mangrove-swamp-encounter",
@@ -1294,7 +1431,7 @@
     "hamlet"
    ],
    "spoiler": false,
-   "status": "reported",
+   "status": "confirmed",
    "difficulty": null,
    "time": null,
    "body": [
@@ -1308,8 +1445,8 @@
     {
      "type": "p",
      "text": {
-      "en": "The conspiracy theorist's house: in Bellville (Leonard County) stands a house whose photo was already hanging on a bar wall in GTA San Andreas Definitive Edition back in 2021. In the garage is the hideout of a man who believes he lives in a video game – his notes mention identical NPCs, empty interiors, being unable to leave Leonida, and two people, \"J and L,\" to whom the rules of the world don't apply.",
-      "cs": "Dům konspirátora: v Bellville (Leonard County) stojí dům, jehož fotka visela už v roce 2021 na zdi baru v GTA San Andreas Definitive Edition. V garáži je úkryt muže, který věří, že žije ve videohře – jeho poznámky zmiňují identické NPC, prázdné interiéry, nemožnost opustit Leonidu i dva lidi „J a L“, na které pravidla světa neplatí."
+      "en": "The conspiracy theorist's house: in Belville (Leonard County) stands a house whose photo was already hanging on a bar wall in GTA San Andreas Definitive Edition back in 2021. In the garage is the hideout of a man who believes he lives in a video game – his notes mention identical NPCs, empty interiors, being unable to leave Leonida, and two people, \"J and L,\" to whom the rules of the world don't apply.",
+      "cs": "Dům konspirátora: v Belville (Leonard County) stojí dům, jehož fotka visela už v roce 2021 na zdi baru v GTA San Andreas Definitive Edition. V garáži je úkryt muže, který věří, že žije ve videohře – jeho poznámky zmiňují identické NPC, prázdné interiéry, nemožnost opustit Leonidu i dva lidi „J a L“, na které pravidla světa neplatí."
      }
     },
     {
@@ -1324,6 +1461,13 @@
      "text": {
       "en": "Liberty City on a cargo ship: the freighter Platypus IV, docked at the cargo port in Millport (Lummox County), has 'Liberty City' and the number 290428 painted on its stern. In GTA IV, a ship called the Platypus brought Niko Bellic to Liberty City. Fans read the number as April 29, 2028 – GTA IV's 20th anniversary – and are guessing at a remaster or a Liberty City expansion, but Rockstar hasn't commented, and nothing about the ship is playable.",
       "cs": "Liberty City na nákladní lodi: na zádi lodi Platypus IV, která kotví v nákladním přístavu v Millportu (Lummox County), stojí nápis Liberty City a číslo 290428. V GTA IV přivezla loď Platypus do Liberty City Nika Bellice. Fanoušci číslo čtou jako 29. dubna 2028 – 20. výročí GTA IV – a spekulují o remasteru nebo rozšíření o Liberty City. Rockstar se ale nevyjádřil a s lodí se nepojí nic hratelného."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "The CONSUME signs: at night, letters flicker on seven neon signs near Panos Plaza in Vice City, and read in order they spell CONSUME – most likely a nod to John Carpenter's 1988 film They Live. The signs are brand parodies such as Corporate Machine (Bean Machine) and We Sell Lies (Weazel News). So far it rests on a video by xGarbett that Game Rant reported on; there's no reward.",
+      "cs": "Nápisy CONSUME: v noci na sedmi neonech u Panos Plaza ve Vice City blikají písmena, která za sebou dávají slovo CONSUME – nejspíš pocta filmu Johna Carpentera Oni žijí (They Live) z roku 1988. Neony parodují značky, třeba Corporate Machine (Bean Machine) nebo We Sell Lies (Weazel News). Zatím to stojí na videu od xGarbetta, o kterém psal Game Rant; odměna za to není."
      }
     },
     {
@@ -1346,6 +1490,10 @@
     {
      "title": "Dexerto – San Andreas screenshot house",
      "url": "https://www.dexerto.com/gta/gta-6-screenshot-hidden-in-san-andreas-back-in-2021-was-real-and-the-house-has-a-dark-secret-3429837/"
+    },
+    {
+     "title": "GTA6BUGS – GTA 6 Belville house from San Andreas DE: garage secret",
+     "url": "https://gta6bugs.com/easter-eggs/san-andreas-ufo-house"
     },
     {
      "title": "IBTimes – Literal easter egg from a tower",
@@ -1378,10 +1526,21 @@
     {
      "title": "The Click – GTA 6 Platypus IV location",
      "url": "https://www.theclick.gg/gta-6-platypus-iv-location/"
+    },
+    {
+     "title": "Game Rant – GTA 6's flashing Vice City signs hide a secret message (December 23, 2026)",
+     "url": "https://gamerant.com/gta-6-secrets-easter-eggs-consume-signs/"
+    },
+    {
+     "title": "Cut.pro – GTA 6 CONSUME: the message in the neon signs (December 23, 2026)",
+     "url": "https://cut.pro/en/blog/gta-6-consume-neon-signs-they-live-2026"
     }
    ],
-   "updated": "2026-12-13",
-   "legacyId": "dalsi-easter-eggy"
+   "updated": "2026-12-24",
+   "legacyId": "dalsi-easter-eggy",
+   "related": [
+    "gta-6-pet-cemetery-ghost-cat-gomez-zombie-deer-tattoo"
+   ]
   },
   {
    "id": "useful-gear-in-gta-6-parachute-mask-slim",
@@ -1664,6 +1823,14 @@
        "cs": "Wartham W-22 – odměna za první Bretův lovecký balíček."
       },
       {
+       "en": "Convict Kalinga .50 and Classique Emancipator Stallion – a unique .50 pistol at the end of the escape tunnel north of Leonida State Prison, and a tracker-free convertible with bulletproof tyres and windows behind garage code 120113 just west of Ambrosia.",
+       "cs": "Convict Kalinga .50 a Classique Emancipator Stallion – unikátní pistole ráže .50 na konci únikového tunelu severně od Leonida State Prison a kabriolet bez trackeru s neprůstřelnými pneumatikami a okny v garáži s kódem 120113 kousek západně od Ambrosie."
+      },
+      {
+       "en": "Hellspawn Comshot 12 – a unique shotgun (7-round magazine, can't be modified) for beating Satan in the Circles of Hell easter egg in Port Gellhorn.",
+       "cs": "Hellspawn Comshot 12 – unikátní brokovnice (zásobník na 7 nábojů, nejde upravovat) za poražení Satana v záhadě Circles of Hell v Port Gellhornu."
+      },
+      {
        "en": "Wyman's Cars (5 vehicles) – Ultimate Edition owners only.",
        "cs": "Wyman's Cars (5 vozů) – jen pro majitele Ultimate Edition."
       }
@@ -1773,10 +1940,27 @@
     {
      "title": "Insider Gaming – Fastest 6-star wanted level",
      "url": "https://insider-gaming.com/fastest-6-star-wanted-level-gta-6-escape"
+    },
+    {
+     "title": "Game Rant – GTA 6: Prison Tunnel Mystery Guide (Bulletproof Car & Unique Desert Eagle) (December 16, 2026)",
+     "url": "https://gamerant.com/gta-6-prison-break-tunnel-mystery-solution-code-bulletproof-car/"
+    },
+    {
+     "title": "GTALAB – Prison escape tunnel: Convict Kalinga .50 and the Emancipator Stallion (updated December 23, 2026)",
+     "url": "https://www.gtalab.gg/en/guides/convict-kalinga-prison-tunnel-emancipator-stallion"
+    },
+    {
+     "title": "Dot Esports – GTA 6 Satan fight: Circles of Hell location and Hellspawn shotgun (November 26, 2026)",
+     "url": "https://dotesports.com/gta/guides/gta-6-hell-satan-port-gellhorn"
     }
    ],
-   "updated": "2026-11-28",
-   "legacyId": "tajna-vozidla-a-zbrane"
+   "updated": "2026-12-25",
+   "legacyId": "tajna-vozidla-a-zbrane",
+   "related": [
+    "gta-6-prison-escape-tunnel-convict-kalinga-emancipator-stallion-120113",
+    "gta-6-circles-of-hell-satan-easter-egg-hellspawn-comshot",
+    "gta-6-president-russo-bunkers-codes-free-tank"
+   ]
   },
   {
    "id": "gta-6-cheats-how-to-unlock-and-enter",
@@ -2855,7 +3039,9 @@
     "how-fence-stolen-loot-gta-6",
     "gta-6-collectible-cards-all-18-sets",
     "rare-vehicles-and-unique-weapons-in-gta-6",
-    "more-gta-6-easter-eggs-dexter-s-apartment"
+    "more-gta-6-easter-eggs-dexter-s-apartment",
+    "gta-6-stranger-things-cave-manifest-canyon",
+    "gta-6-nancy-mystery-cell-tower-code-6156-crawler"
    ],
    "sources": [
     {
@@ -3082,6 +3268,2955 @@
     }
    ],
    "updated": "2026-12-16"
+  },
+  {
+   "id": "gta-6-christmas-house-key-lento-rudolph-tao-festive-poodle",
+   "slug": {
+    "en": "gta-6-christmas-house-key-lento-rudolph-tao-festive-poodle",
+    "cs": "vanocni-dum-v-gta-6-key-lento-rudolph-tao-festive-poodle"
+   },
+   "chapter": "tajemstvi",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 Christmas house: location, the Rudolph Tao boat and the Festive Poodle",
+    "cs": "Vánoční dům v GTA 6: kde je, loď Rudolph Tao a pudl Festive Poodle"
+   },
+   "summary": {
+    "en": "A stilt house on Key Lento's waterfront is decked out for Christmas all year round and is worth three WAiNK scans: the house, the Rudolph Tao speedboat and the Festive Poodle. Here's where to find it, what else you can do for Christmas in Leonida – and why there's no snow in GTA 6.",
+    "cs": "Dům na kůlech na nábřeží Key Lento je celý rok vyzdobený na Vánoce a vydá na tři skeny ve WAiNK: samotný dům, motorový člun Rudolph Tao a pudla Festive Poodle. Kde ho najdeš, co dalšího v Leonidě o Vánocích podniknout – a proč v GTA 6 sníh neuvidíš."
+   },
+   "tags": [
+    "christmas",
+    "holiday",
+    "key-lento",
+    "waink",
+    "curiosity",
+    "standout-vehicle",
+    "animals",
+    "easter-egg"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Key Lento has its own little piece of Christmas. On the island's waterfront stands a red-and-white house on stilts with Santa, his sleigh and reindeer on the roof, candy canes, snowmen and gift boxes around the yard, and a festive speedboat on a trailer out front. It isn't a holiday update or a timed event: the decorations have been there since launch and stay up all year. The lights only come on after dark, so go at night for the best view.",
+      "cs": "Key Lento má svůj kousek Vánoc. Na nábřeží ostrova stojí červenobílý dům na kůlech se Santou, saněmi a soby na střeše, se zahradou plnou cukrových holí, sněhuláků a dárků a se svátečně vyzdobeným motorovým člunem na přívěsu před domem. Nejde o sváteční aktualizaci ani časovou akci: výzdoba tu je od vydání hry a drží se celý rok. Světýlka se rozsvítí až po setmění, takže pro nejhezčí pohled přijeď v noci."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where to find it",
+      "cs": "Kde dům najdeš"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Key Lento, Mariana County – on Sunset Drive along the island's northern waterfront.",
+       "cs": "Key Lento, Mariana County – na Sunset Drive podél severního nábřeží ostrova."
+      },
+      {
+       "en": "Landmarks: just southwest of the Badger R&D Tower and less than 100 m from the Key Lento Fleeca Bank. From Jason's first house it's about half a mile (800 m) to the southwest.",
+       "cs": "Orientační body: kousek jihozápadně od Badger R&D Tower a necelých 100 m od pobočky Fleeca Bank v Key Lento. Od Jasonova prvního domu je to asi 800 m na jihozápad."
+      },
+      {
+       "en": "You can go there as early as Chapter 1, while Jason still lives in Key Lento.",
+       "cs": "Zajet tam můžeš už v 1. kapitole, kdy Jason ještě bydlí v Key Lento."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What to scan with WAiNK",
+      "cs": "Co vyfotit přes WAiNK"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Scan",
+       "cs": "Sken"
+      },
+      {
+       "en": "Counts towards",
+       "cs": "Počítá se do"
+      },
+      {
+       "en": "Note",
+       "cs": "Poznámka"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "The house",
+        "cs": "Dům"
+       },
+       {
+        "en": "Curiosities",
+        "cs": "Curiosities"
+       },
+       {
+        "en": "Counts in daylight too, when the lights are off",
+        "cs": "Započítá se i ve dne, kdy světla nesvítí"
+       }
+      ],
+      [
+       {
+        "en": "Rudolph Tao – a Nagasaki speedboat with a red nose and a holiday greeting",
+        "cs": "Rudolph Tao – motorový člun Nagasaki s červeným nosem a svátečním přáním"
+       },
+       {
+        "en": "Standout Vehicles – Leonida Man set",
+        "cs": "Standout Vehicles – sada Leonida Man"
+       },
+       {
+        "en": "Locked and alarmed, but no tracker. It sits on a trailer, so to take it you need a vehicle with a tow hitch.",
+        "cs": "Je zamčený a má alarm, ale žádný tracker. Stojí na přívěsu, takže na odtažení potřebuješ vůz s tažným zařízením."
+       }
+      ],
+      [
+       {
+        "en": "Festive Poodle – a dog in a Santa outfit",
+        "cs": "Festive Poodle – pes ve vánočním převleku"
+       },
+       {
+        "en": "Animals (Other tab)",
+        "cs": "Animals (záložka Other)"
+       },
+       {
+        "en": "Scan it at the house",
+        "cs": "Vyfoť ho u domu"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Climb onto the roof for a photo next to Santa's sleigh. It doesn't unlock anything – there's no mission, cash or item at the house, the scans are the whole reward.",
+      "cs": "Vylez na střechu a vyfoť se vedle Santových saní. Nic to neodemkne – v domě není mise, peníze ani předmět, odměnou jsou jen skeny."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "More ways to celebrate Christmas in Leonida",
+      "cs": "Další vánoční zážitky v Leonidě"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Catch the Candy fish: take the free Candy Cane Lure from the garage of the Anti Sugar Residence southwest of Ambrosia and fish from a boat on Lake Leonida – the whole route is in our fishing guide.",
+       "cs": "Chyť Candy fish: vezmi si zdarma nástrahu Candy Cane Lure z garáže u Anti Sugar Residence jihozápadně od Ambrosie a rybař z lodi na Lake Leonida – celý postup najdeš v našem návodu na rybaření."
+      },
+      {
+       "en": "Give a Benefactor Dubsta a festive livery: One-Eyed Willie's Auto Shop north of Lake Leonida (Ultimate Edition only) sells a Mystery Paint Job for $995, and on the Dubsta it comes out Christmas-themed. Reports differ on the design (red-and-green holly, or red and white with Santa on the hood) and on whether it's always the same, so treat the exact look as unconfirmed.",
+       "cs": "Dej Benefactor Dubsta vánoční polep: One-Eyed Willie's Auto Shop severně od Lake Leonida (jen v Ultimate Edition) nabízí za 995 $ Mystery Paint Job a na Dubstě vyjde ve vánočním stylu. Zprávy se liší v tom, jak přesně polep vypadá (červeno-zelený s cesmínou, nebo červeno-bílý se Santou na kapotě) a jestli je pokaždé stejný, takže přesný vzhled ber jako nepotvrzený."
+      },
+      {
+       "en": "Take the Rudolph Tao out on the water: if none of your vehicles has a tow bar, GamesRadar notes that you can fit one at a mod shop and then tow the boat's trailer to the water.",
+       "cs": "Vyvez Rudolph Tao na vodu: když žádné z tvých vozidel nemá tažné zařízení, podle GamesRadar ho namontuješ v autodílně a přívěs s lodí pak odtáhneš k vodě."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Is there snow or a Christmas event in GTA 6?",
+      "cs": "Je v GTA 6 sníh nebo vánoční událost?"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "No. As of the morning of December 25, 2026, Rockstar hasn't announced a holiday update, a Christmas mission or snow for GTA 6, and the patch notes up to the December 8 update don't mention any. Videos of a snowy Leonida come from modded copies of the game: a modder used a mod menu to switch on unused snow effects.",
+      "cs": "Ne. K ránu 25. prosince 2026 Rockstar pro GTA 6 neohlásil sváteční aktualizaci, vánoční misi ani sníh a nic takového nezmiňují ani poznámky k patchům až po aktualizaci z 8. prosince. Videa se zasněženou Leonidou pocházejí z upravených (modovaných) kopií hry: jeden modder v nich přes mod menu zapnul nepoužité sněhové efekty."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "The festive period Rockstar announced for December 17 to January 6 is for GTA Online – the multiplayer side of GTA V. It brings snowball deathmatches, a free Maibatsu MonstroCiti and a rare snowfall later in the month, but none of it reaches GTA 6.",
+      "cs": "Sváteční období, které Rockstar ohlásil na 17. prosince až 6. ledna, patří do GTA Online – multiplayeru GTA V. Přináší deathmatche se sněhovými koulemi, Maibatsu MonstroCiti zdarma a později v prosinci i vzácné sněžení, do GTA 6 se ale nic z toho nedostane."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "You may have seen headlines telling players to visit this house on December 25. That's a fan theory, not an announcement: it rests on the Thanksgiving radio ad and on snow effects reportedly found in the game files, and the sites running it admit that Rockstar hasn't confirmed anything. The same goes for the 'winter event from December 22' with early access for GTA+ members – it started with a single social media post on December 16, and Rockstar hadn't announced any such event by the morning of December 25. Dropping by on Christmas Day costs nothing – just don't count on a surprise.",
+      "cs": "Možná jsi narazil na titulky, které hráčům radí zajet k tomuhle domu 25. prosince. Jde o teorii fanoušků, ne o oznámení: stojí na reklamě k Díkůvzdání v rádiu a na sněhových efektech, které se prý našly v souborech hry, a i weby, které ji šíří, přiznávají, že Rockstar nic nepotvrdil. Totéž platí pro „zimní akci od 22. prosince“ s dřívějším přístupem pro členy GTA+ – začala jediným příspěvkem na sociálních sítích 16. prosince a do rána 25. prosince Rockstar žádnou takovou akci neohlásil. Zastavit se tu na Boží hod nic nestojí – jen nepočítej s překvapením."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "The only seasonal touch spotted in GTA 6 so far is a Thanksgiving-themed radio ad for Uncle Jack's on WKTT at the end of November. If Rockstar adds anything for Christmas, it will announce it on the Newswire first.",
+      "cs": "Jediná sezónní drobnost, které si hráči v GTA 6 zatím všimli, je reklama na Uncle Jack's v duchu Díkůvzdání, kterou koncem listopadu vysílala stanice WKTT. Pokud Rockstar na Vánoce něco přidá, oznámí to nejdřív na Newswire."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-waink-guide-scanning-locations-cars-animals",
+    "rare-and-unique-cars-in-gta-6",
+    "gta-6-marinas-docks-and-where-to-find-boats",
+    "gta-6-atlantis-sunken-ruins-radio-message",
+    "fishing-in-gta-6-controls-lures-species",
+    "gta-6-car-customization-and-repairs-all-14"
+   ],
+   "sources": [
+    {
+     "title": "OutputLag – GTA 6 Christmas house location, boat and poodle",
+     "url": "https://outputlag.com/guides/gta-6-christmas-house/"
+    },
+    {
+     "title": "GTA Culture – GTA 6 Christmas house location: Rudolph Tao and Festive Poodle",
+     "url": "https://gtaculture.com/guides/gta-6-christmas-house"
+    },
+    {
+     "title": "6Cheats – GTA 6 Christmas: is there snow, a holiday event or festive content?",
+     "url": "https://www.6cheats.com/en/guides/gta-6-christmas-snow-holiday-event"
+    },
+    {
+     "title": "GameBrief – Is there a GTA 6 Christmas event? Christmas house and snow",
+     "url": "https://www.gamebrief.net/gta-6/gta-6-christmas-event-update-is-there-one"
+    },
+    {
+     "title": "Rockstar Newswire – Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti",
+     "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti"
+    },
+    {
+     "title": "Rockstar Support – GTAVI Title Update 930.087.001 Notes (PS5 / Xbox Series X|S)",
+     "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+    },
+    {
+     "title": "GamingHQ – GTA 6 players should visit this mysterious location on Christmas Day (December 20, 2026)",
+     "url": "https://gaminghq.eu/2026/12/20/gta-6-christmas-house-festive-surprise/"
+    },
+    {
+     "title": "GTA6.house – GTA 6 Christmas event? Head to Key Lento on December 25 (rumour)",
+     "url": "https://gta6.house/news/gta-6-christmas-house-key-lento-december-25"
+    },
+    {
+     "title": "Joking Joystick – Does GTA VI have a Christmas event or snow in December 2026?",
+     "url": "https://jokingjoystick.com/news/gta-vi/does-gta-vi-have-a-christmas-event-or-snow-in-december-2026-what-rockstar-has-actually-confirmed/"
+    },
+    {
+     "title": "IBTimes Singapore – GTA 6 Christmas update: is snow coming to Vice City? (December 18, 2026)",
+     "url": "https://www.ibtimes.sg/gta-6-christmas-update-snow-coming-vice-city-what-rockstar-has-actually-confirmed-97661"
+    },
+    {
+     "title": "CTC News – GTA 6 snow is not live despite leaked-looking footage (December 22, 2026)",
+     "url": "https://ctcnews.ca/2026/12/22/gta-6-snow-not-live-footage-explained/"
+    },
+    {
+     "title": "FinChannel – Rockstar has not announced a GTA VI snow update as holiday clips spread (December 22, 2026)",
+     "url": "https://finchannel.com/rockstar-has-not-announced-a-gta-vi-snow-update-as-holiday-clips-spread/145992/gaming/2026/12/"
+    },
+    {
+     "title": "Insert Future – GTA 6 at Christmas: no snow or event, but GTA Online is giving away a car (December 23, 2026)",
+     "url": "https://insertfuture.com/en/article/gta-6-christmas-snow-event-gifts"
+    },
+    {
+     "title": "Endgame Tools – GTA 6 Christmas: no snow or event yet, but a Christmas House (December 23, 2026)",
+     "url": "https://endgametools.com/en/gta-6/news/gta-6-christmas"
+    },
+    {
+     "title": "GamesRadar – There may be no snow in Leonida this year, but you can still celebrate Christmas in GTA 6 (December 24, 2026)",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-christmas/"
+    },
+    {
+     "title": "Power Up Gaming – GTA 6 players can unlock a secret Christmas-themed G-Wagon (December 22, 2026)",
+     "url": "https://powerupgaming.co.uk/2026/12/22/gta-6-secret-christmas-themed-g-wagon/"
+    },
+    {
+     "title": "Leonida Bay – GTA 6 hides five Christmas easter eggs across Leonida (December 24, 2026)",
+     "url": "https://leonidabay.com/en/blog/gta-6-christmas-easter-eggs"
+    },
+    {
+     "title": "Magic Game World – GTA 6 One-Eyed Willie's location and how the $995 Mystery Paint Job works (December 11, 2026)",
+     "url": "https://www.magicgameworld.com/gta-6-one-eyed-willies-location-and-how-the-995-mystery-paint-job-works/"
+    },
+    {
+     "title": "Game Rant – GTA 6 snow update now feels unlikely, so a modder did it themselves (December 24, 2026)",
+     "url": "https://gamerant.com/gta-6-snow-update-mod"
+    }
+   ],
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "gta-6-stranger-things-cave-manifest-canyon",
+   "slug": {
+    "en": "gta-6-stranger-things-cave-manifest-canyon",
+    "cs": "jeskyne-ze-stranger-things-v-gta-6-manifest-canyon"
+   },
+   "chapter": "tajemstvi",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 Stranger Things cave: how to find the hidden camp in Manifest Canyon",
+    "cs": "Jeskyně ze Stranger Things v GTA 6: jak najít skrytý tábor v Manifest Canyonu"
+   },
+   "summary": {
+    "en": "A narrow gap in the rocks of Manifest Canyon leads to a hidden cave with a camp, a bike, tally marks on the wall and a glowing crack – plus the purple Chrissie card. How to get in, and why players link it to Stranger Things.",
+    "cs": "Úzká škvíra ve skalách Manifest Canyonu vede do skryté jeskyně s tábořištěm, kolem, čárkami na stěně a svítící puklinou – a k tomu s fialovou kartou Chrissie. Jak se dostat dovnitř a proč ji hráči spojují se Stranger Things."
+   },
+   "tags": [
+    "stranger-things",
+    "cave",
+    "manifest-canyon",
+    "kelly-county",
+    "collectible-cards",
+    "nine1nine-dancers",
+    "mystery",
+    "easter-egg"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Manifest Canyon in Kelly County hides a cave that's easy to drive straight past. Behind a narrow gap in the rocks by the railway, a low tunnel leads to a small camp: a bike, a coil of rope, a crate, tally marks scratched into the wall and a crack with light shining through it. The cave isn't new – collectible card guides have listed it as the spot for one of the cards since early December – but players only started sharing it as a Stranger Things easter egg in mid-December.",
+      "cs": "Manifest Canyon v Kelly County skrývá jeskyni, kolem které snadno projedeš bez povšimnutí. Za úzkou škvírou ve skalách u železnice vede nízký tunel k malému tábořišti: kolo, smotané lano, bedna, čárky vyryté do stěny a puklina, kterou prosvítá světlo. Jeskyně není nová – návody ke sběratelským kartám ji jako místo jedné z karet uvádějí už od začátku prosince –, jako easter egg ze Stranger Things ji ale hráči začali sdílet až v polovině prosince."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where the cave is",
+      "cs": "Kde jeskyně je"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Manifest Canyon, Kelly County – north-east of Port Gellhorn, where the railway crosses the highway on a bridge.",
+       "cs": "Manifest Canyon, Kelly County – severovýchodně od Port Gellhorn, kde železnice přechází po mostě přes dálnici."
+      },
+      {
+       "en": "The entrance is on the bare rock slope to the right of the tracks, next to the railway tunnel: a narrow vertical gap between two rocks that's easy to miss from the road.",
+       "cs": "Vchod je na holém skalním svahu napravo od kolejí, vedle železničního tunelu: úzká svislá škvíra mezi dvěma skalami, kterou ze silnice snadno přehlédneš."
+      },
+      {
+       "en": "No mission or time of day has been reported as a requirement, and both Jason and Lucia can get in.",
+       "cs": "Podle dosavadních zjištění není potřeba žádná mise ani denní doba a dovnitř se dostane Jason i Lucie."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "How to get in",
+      "cs": "Jak se dostat dovnitř"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Drive north-east from Port Gellhorn to the railway bridge over the highway in Manifest Canyon and turn onto the dirt track between the orange cliffs.",
+       "cs": "Z Port Gellhorn jeď na severovýchod k železničnímu mostu přes dálnici v Manifest Canyonu a odboč na polní cestu mezi oranžovými útesy."
+      },
+      {
+       "en": "Park at the foot of the pale rock slope facing the railway tunnel and climb the bare rock to the right of the tracks.",
+       "cs": "Zaparkuj pod světlým skalním svahem čelem k železničnímu tunelu a vyšplhej po holé skále napravo od kolejí."
+      },
+      {
+       "en": "Squeeze through the narrow gap into the first chamber, climb onto the ledge above the loose boards and turn right.",
+       "cs": "Protáhni se úzkou škvírou do první komory, vylez na římsu nad volně ležícími prkny a zahni doprava."
+      },
+      {
+       "en": "Crouch through the low, round tunnel glowing pink. The camp is at the far end.",
+       "cs": "V podřepu projdi nízkým kulatým tunelem, který svítí do růžova. Na jeho konci je tábořiště."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What's inside",
+      "cs": "Co je uvnitř"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "A makeshift camp with a bike, a coil of rope and a crate",
+       "cs": "Provizorní tábořiště s kolem, smotaným lanem a bednou"
+      },
+      {
+       "en": "Tally marks scratched into the wall by the round opening, as if someone had been counting days",
+       "cs": "Čárky vyryté do stěny u kulatého otvoru, jako by tu někdo počítal dny"
+      },
+      {
+       "en": "Further in, past a loose tire and a hanging chain, light shines through a crack in the wall. Nobody has found a way to open it or trigger anything there yet.",
+       "cs": "Dál, za pohozenou pneumatikou a visícím řetězem, prosvítá puklinou ve stěně světlo. Zatím nikdo nepřišel na to, jak ji otevřít nebo tam něco spustit."
+      },
+      {
+       "en": "The purple Chrissie card – see below",
+       "cs": "Fialová karta Chrissie – viz níže"
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "The Chrissie card",
+      "cs": "Karta Chrissie"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Between the rope and a gray crate, next to a bright pink magazine, lies Chrissie (Purple) – card no. 8 of the 36 in the Nine1Nine Dancers set. Pick it up and it goes straight into your Collections list. It's one of three Chrissie cards: the pink one is in Port Gellhorn and the red one at the MacAlister Gold Mine in Lummox County.",
+      "cs": "Mezi lanem a šedou bednou, vedle křiklavě růžového časopisu, leží Chrissie (Purple) – karta č. 8 z 36 v sadě Nine1Nine Dancers. Jakmile ji sebereš, přibude ti v seznamu Collections. Je to jedna ze tří karet Chrissie: růžová je v Port Gellhorn a červená u MacAlister Gold Mine v Lummox County."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "A sold card stays in your Collections list, so you can sell this one at a pawn shop without losing progress toward the set.",
+      "cs": "Prodaná karta ti v seznamu Collections zůstane, takže ji můžeš prodat v zastavárně a o postup v sadě nepřijdeš."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Why players call it the Stranger Things cave",
+      "cs": "Proč se jí říká jeskyně ze Stranger Things"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Rockstar hasn't said a word about the cave. Fans compare it to Max's hiding place in the fifth season of Stranger Things – a lonely camp in a cave with the days counted on the wall – and point out that the name on the card, Chrissie, echoes Chrissy Cunningham from season 4. Some call it Vecna's cave. It's a neat detail either way, but treat the link to the show as a fan theory.",
+      "cs": "Rockstar se k jeskyni nijak nevyjádřil. Fanoušci ji přirovnávají k úkrytu, ve kterém se v páté řadě Stranger Things schovává Max – osamělé tábořiště v jeskyni se dny počítanými na stěně –, a upozorňují, že jméno na kartě, Chrissie, připomíná Chrissy Cunningham ze 4. řady. Někteří jí říkají Vecnova jeskyně. Je to pěkný detail, spojení se seriálem ale ber jako teorii fanoušků."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "While you're in the canyon: the Red Rocks meditation spot is right by the same railway bridge, and the Monument of Leonidan Supremacy – one of the four monuments behind the Evergreen Cabin code – stands in Manifest Canyon too.",
+      "cs": "Když už jsi v kaňonu: hned u stejného železničního mostu je meditační místo Red Rocks a v Manifest Canyonu stojí i Monument of Leonidan Supremacy – jeden ze čtyř pomníků, ze kterých se skládá kód k Evergreen Cabin."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-collectible-cards-all-18-sets",
+    "gta-6-evergreen-cabin-code-7304-tallaloko-knife",
+    "gta-6-atlantis-sunken-ruins-radio-message",
+    "gta-6-bigfoot-mr-mangrove-swamp-encounter",
+    "gta-6-nancy-mystery-cell-tower-code-6156-crawler"
+   ],
+   "sources": [
+    {
+     "title": "Dexerto – GTA 6 Stranger Things Easter egg: Max's cave location",
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/stranger-things-easter-egg/"
+    },
+    {
+     "title": "EtalonGame – GTA 6 red cave location and purple Chrissie card guide",
+     "url": "https://etalongame.com/en/gta-6-manifest-canyon-red-cave/"
+    },
+    {
+     "title": "PowerPyx – GTA 6 Nine1Nine Dancers collectible card set locations",
+     "url": "https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/"
+    },
+    {
+     "title": "gta6.house – Manifest Canyon in GTA 6",
+     "url": "https://gta6.house/library/locations/manifest-canyon"
+    }
+   ],
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "gta-6-president-russo-bunkers-codes-free-tank",
+   "slug": {
+    "en": "gta-6-president-russo-bunkers-codes-free-tank",
+    "cs": "bunkry-prezidenta-russa-v-gta-6-kody-a-tank-zdarma"
+   },
+   "chapter": "tajemstvi",
+   "kind": "guide",
+   "title": {
+    "en": "President Russo's bunkers in GTA 6: all codes, Russo's 1922 and the free Hauners Ridgway",
+    "cs": "Bunkry prezidenta Russa v GTA 6: všechny kódy, Russo's 1922 a Hauners Ridgway zdarma"
+   },
+   "summary": {
+    "en": "A secret trail with no map marker: a veteran in Downtown Vice City, an apartment in Little Cuba and two bunkers, ending with the armored car players call the free tank. Every code (010317, 2975, 085355), every step and what the Ridgway can and can't do.",
+    "cs": "Tajná stopa bez značky na mapě: veterán v Downtown Vice City, byt v Little Cuba a dva bunkry, na jejichž konci čeká obrněný vůz, kterému hráči říkají tank zdarma. Všechny kódy (010317, 2975, 085355), všechny kroky a co Ridgway umí a neumí."
+   },
+   "tags": [
+    "bunker",
+    "president-russo",
+    "secret",
+    "codes",
+    "free-tank",
+    "hauners-ridgway",
+    "russos-1922",
+    "cold-war-556",
+    "sharktooth-island",
+    "iaa-black-site"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "President Russo's bunkers is one of the best-hidden secrets in GTA 6. Nothing marks it on the map: the trail leads from a veteran in Downtown Vice City to an apartment in Little Cuba and on to two bunkers. Your reward is a unique pistol, an assault rifle and the Hauners Ridgway, a WWII-era armored car with a turret that fires explosive shells. GTABase files it under Strangers & Freaks, and you can play it as Jason or Lucia.",
+      "cs": "Bunkry prezidenta Russa patří k nejlépe schovaným tajemstvím GTA 6. Na mapě je nic neoznačuje: stopa vede od veterána v Downtown Vice City do bytu v Little Cuba a odtud do dvou bunkrů. Odměnou je unikátní pistole, útočná puška a Hauners Ridgway – obrněný vůz z doby druhé světové války s věží, která střílí výbušné granáty. GTABase tuhle linku řadí mezi Strangers & Freaks a projít ji můžeš za Jasona i za Lucii."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Before you start",
+      "cs": "Než začneš"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "When: gta6.house and Waypoint VI list it from Chapter 3. Guided says it got the trail going as early as Chapter 1, once it could roam freely.",
+       "cs": "Kdy: gta6.house a Waypoint VI ho uvádějí od 3. kapitoly. Podle Guided jde stopu rozjet už v 1. kapitole, jakmile se můžeš volně pohybovat po mapě."
+      },
+      {
+       "en": "You'll need a boat for the first bunker (or a long swim), and the flashlight comes in handy in the second.",
+       "cs": "K prvnímu bunkru potřebuješ loď (nebo delší plavání) a ve druhém se ti bude hodit baterka."
+      },
+      {
+       "en": "Codes at a glance: bunker door 010317, safe 2975, hatch 085355.",
+       "cs": "Kódy v kostce: dveře bunkru 010317, trezor 2975, poklop 085355."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "1. The veteran and Jose Bermudez's apartment",
+      "cs": "1. Veterán a byt Jose Bermudeze"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Go to the IAA's Friends of Freedom memorial on Catalan Boulevard, on the east side of Downtown Vice City – it's also one of the WAiNK landmarks. A man is sitting by the wall.",
+       "cs": "Jeď k památníku IAA's Friends of Freedom na Catalan Boulevard na východní straně Downtown Vice City – je to zároveň jedna z památek pro WAiNK. U zdi tam sedí muž."
+      },
+      {
+       "en": "Talk to him and keep asking \"What really happened?\" until he sends you to Jose Bermudez.",
+       "cs": "Dej se s ním do řeči a ptej se „What really happened?“, dokud tě nepošle za Josem Bermudezem."
+      },
+      {
+       "en": "Head to Little Cuba and find the salmon-colored building with Cuban flags on NW 4th Avenue. Jose's apartment is upstairs.",
+       "cs": "Zamiř do Little Cuba k lososově růžovému domu s kubánskými vlajkami na NW 4th Avenue. Josův byt je v patře."
+      },
+      {
+       "en": "Take the fallout shelter blueprint, play the recording – it mentions a birth date, January 3, 1917 – and look at the photo of Sharktooth Island.",
+       "cs": "Vezmi plánek protiatomového krytu, pusť si nahrávku – zazní v ní datum narození 3. ledna 1917 – a prohlédni si fotku ostrova Sharktooth Island."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "2. The bunker on Sharktooth Island",
+      "cs": "2. Bunkr na Sharktooth Island"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Sharktooth Island lies off the coast north of Waning Sands in Leonard County. Go by boat or swim across.",
+       "cs": "Sharktooth Island leží u pobřeží severně od Waning Sands v Leonard County. Dopluj tam lodí, nebo přeplav."
+      },
+      {
+       "en": "Find the round bunker door and enter 010317 – the birth date from the recording, leading zero included.",
+       "cs": "Najdi kulaté dveře bunkru a zadej 010317 – datum narození z nahrávky i s nulou na začátku."
+      },
+      {
+       "en": "Inside, switch on the power at the power box, then go to the president's desk: open the drawer and pick up the red phone. A radio in another room comes on.",
+       "cs": "Uvnitř zapni proud v rozvodné skříni a jdi k prezidentovu stolu: otevři šuplík a zvedni červený telefon. V jiné místnosti se zapne rádio."
+      },
+      {
+       "en": "Play the radio recording. It reads out 5-2-9-7 and tells you to use Protocol #2; a document in the bunker lists Protocol #2 as 2341.",
+       "cs": "Pusť si nahrávku v rádiu. Zazní v ní čísla 5-2-9-7 a pokyn použít Protocol #2; dokument v bunkru uvádí, že Protocol #2 je 2341."
+      },
+      {
+       "en": "Reorder the numbers by the protocol – the 2nd, 3rd and 4th digit, then the 1st – and 5297 becomes 2975, the safe code.",
+       "cs": "Přeskládej čísla podle protokolu – 2., 3. a 4. číslice a nakonec 1. – a z 5297 vznikne 2975, kód k trezoru."
+      },
+      {
+       "en": "The safe holds Russo's 1922, a heavy pistol, and a photo: the front shows where the second bunker is, the back says OBSESS.",
+       "cs": "V trezoru je Russo's 1922, těžká pistole, a fotka: na přední straně je místo druhého bunkru, na zadní stojí OBSESS."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "OBSESS is the hatch code written in calculator letters: O = 0, B = 8, S = 5, E = 3, so it reads 085355.",
+      "cs": "OBSESS je kód k poklopu napsaný jako na kalkulačce: O = 0, B = 8, S = 5, E = 3, takže vyjde 085355."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "3. The IAA Black Site and the Hauners Ridgway",
+      "cs": "3. IAA Black Site a Hauners Ridgway"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Drive to the woods between Big Pine and Tola Bay in North Mariana County, south of the Ammu-Nation by the highway. The base's main door is a decoy: look for a hatch in the ground with a keypad on a nearby tree. It's easier to spot in daylight.",
+       "cs": "Jeď do lesů mezi Big Pine a Tola Bay v North Mariana County, jižně od Ammu-Nation u dálnice. Hlavní dveře objektu jsou jen návnada: hledej v zemi poklop s klávesnicí na stromě poblíž. Za světla ho najdeš snáz."
+      },
+      {
+       "en": "Enter 085355 and climb down into the IAA Black Site.",
+       "cs": "Zadej 085355 a slez dolů do IAA Black Site."
+      },
+      {
+       "en": "Switch on your flashlight, restore the power in the rooms on the left and play the recording in the office.",
+       "cs": "Rozsviť baterku, v místnostech vlevo obnov proud a v kanceláři si pusť nahrávku."
+      },
+      {
+       "en": "In the control room, press the button that opens the vehicle bay. Grab the Cold War 556 assault rifle and drive the Hauners Ridgway out of the hangar.",
+       "cs": "V řídicí místnosti stiskni tlačítko, které otevře garáž s vozidly. Seber útočnou pušku Cold War 556 a vyjeď z hangáru s Hauners Ridgway."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What the Ridgway can and can't do",
+      "cs": "Co Ridgway umí a neumí"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "It's a wheeled WWII-era armored car with a rotating turret that fires explosive shells. The tracked tank, the Rhino, is at Mile Zero Air Station.",
+       "cs": "Je to kolový obrněný vůz z doby druhé světové války s otočnou věží, která střílí výbušné granáty. Pásový tank Rhino stojí na Mile Zero Air Station."
+      },
+      {
+       "en": "You can't register it with Scooter Bros or keep it in a garage – the game doesn't let you register military vehicles. You won't lose it, though: if it's destroyed or left behind, it reappears in the hangar.",
+       "cs": "U Scooter Bros ho nezaregistruješ a do garáže ho neuložíš – vojenská vozidla hra registrovat nedovolí. Neztratíš ho ale: když ho zničíš nebo někde necháš, objeví se znovu v hangáru."
+      },
+      {
+       "en": "It gets you into Mile Zero Air Station without a fight: take the dirt road north of the Pay 'n' Spray in Southwind to the back of the base and roll slowly up to the blockade and then the gate – the soldiers let you through. Get out and steal anything inside, though, and you're wanted straight away.",
+       "cs": "Dostaneš se s ním na Mile Zero Air Station bez boje: po polní cestě severně od Pay 'n' Spray v Southwind dojeď k zadní části základny a pomalu se přibliž k zátarasu a pak k bráně – vojáci tě pustí. Jakmile ale vystoupíš a uvnitř něco ukradneš, hned dostaneš hledanost."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Glitch, not a feature: on December 16, Dexerto reported a player who got the Ridgway registered during Moses Watkins' vehicle registration mission by wedging his garage shutter open with tires and driving it inside – Moses even resprayed it. It has only been shown once, may not work for everyone and Rockstar may patch it, so save before you try.",
+      "cs": "Chyba, ne funkce: 16. prosince Dexerto informoval o hráči, kterému se Ridgway podařilo zaregistrovat při misi Mosese Watkinse na registraci vozidla – vrata jeho garáže zapříčil pneumatikami, vjel dovnitř a Moses mu vůz dokonce přelakoval. Zatím jde o jediný doložený případ, nemusí fungovat každému a Rockstar ho může opravit, takže si před pokusem ulož hru."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "The secret doesn't end with the armored car. Once you've collected the rewards, play the Black Site recording again: a new button in the control room starts a follow-up called Project Rumba. We're leaving its details out of this guide.",
+      "cs": "Obrněným vozem to nekončí. Až si vezmeš odměny, pusť si nahrávku v Black Site znovu: nové tlačítko v řídicí místnosti spustí navazující úkol Project Rumba. Jeho podrobnosti v tomhle návodu neprozrazujeme."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-mile-zero-air-station-fighter-jet",
+    "moses-steal-vehicles-strand-gta-6",
+    "gta-6-ufo-easter-egg-alien-abduction",
+    "more-gta-6-easter-eggs-dexter-s-apartment",
+    "gta-6-evergreen-cabin-code-7304-tallaloko-knife"
+   ],
+   "sources": [
+    {
+     "title": "Game Rant – How to open the mysterious bunker in GTA 6",
+     "url": "https://gamerant.com/gta-6-president-bunker-location-all-codes/"
+    },
+    {
+     "title": "GTABase – President Russo's Bunkers",
+     "url": "https://www.gtabase.com/gta-6/strangers/president-russos-bunkers"
+    },
+    {
+     "title": "GTA BOOM – How to open the Sharktooth Island bunker and get Russo's 1922",
+     "url": "https://www.gtaboom.com/gta-6-sharktooth-island-bunker-easter-egg-9dd5"
+    },
+    {
+     "title": "gta6.house – IAA Black Site: hatch code, rifle and tank",
+     "url": "https://gta6.house/library/locations/iaa-black-site"
+    },
+    {
+     "title": "gta6.house – Hauners Ridgway: free tank at the IAA Black Site",
+     "url": "https://gta6.house/library/vehicles/hauners-ridgway"
+    },
+    {
+     "title": "Waypoint VI – President's bunker: every code, the free tank and Russo's pistol",
+     "url": "https://waypointvi.com/guides/presidents-bunker/"
+    },
+    {
+     "title": "Guided – How to get the Hauners Ridgway in Chapter 1",
+     "url": "https://guided.news/en/guides/gta-6-hauners-ridgway-tank-chapter-1/"
+    },
+    {
+     "title": "Game Rant – GTA 6 military base location (and how to enter without a wanted level)",
+     "url": "https://gamerant.com/gta-6-military-base-location-no-wanted-level/"
+    },
+    {
+     "title": "Dexerto – GTA 6 glitch lets players register a tank and customize it",
+     "url": "https://www.dexerto.com/gta/gta-6-glitch-lets-players-register-a-tank-and-they-can-even-customize-it-3437273/"
+    }
+   ],
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "gta-6-vice-city-portal-easter-egg-tommy-vercetti-shirt",
+   "slug": {
+    "en": "gta-6-vice-city-portal-easter-egg-tommy-vercetti-shirt",
+    "cs": "portal-do-vice-city-v-gta-6-kosile-tommyho-vercettiho"
+   },
+   "chapter": "tajemstvi",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 Vice City portal easter egg: all 12 substations in order, Tommy Vercetti's shirt and the Zombie Bobber",
+    "cs": "Portál do Vice City v GTA 6: všech 12 rozvoden po řadě, košile Tommyho Vercettiho a Zombie Bobber"
+   },
+   "summary": {
+    "en": "Switch on the Badger R&D radio tower in Key Lento, work through 12 LPL substations in the right order without fast travel, then open a portal at the Turtle Head power station after 7 PM. Behind it waits a PS2-era Malibu Club, Tommy's shirt and a bike to ride home.",
+    "cs": "Zapni rádiovou věž Badger R&D v Key Lento, projeď ve správném pořadí 12 rozvoden LPL bez rychlého cestování a po 19:00 otevři portál v elektrárně Turtle Head. Za ním čeká Malibu Club v grafice z éry PS2, Tommyho košile a motorka na cestu domů."
+   },
+   "tags": [
+    "easter-egg",
+    "vice-city",
+    "tommy-vercetti",
+    "portal",
+    "malibu-club",
+    "kent-paul",
+    "outfit",
+    "motorcycle",
+    "key-lento"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "hard",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "GTA 6's biggest nod to its 2002 predecessor is a hidden chain of switches that ends in a portal to the old Vice City. YouTuber Memeio shared it on November 23, and walkthroughs from VICE, VGC, ConquestCapped, U7BUY and Mobalytics now agree on every step. The letters on the 12 substations spell LIFEISPASSINGMEBY – the original game's cheat for a faster clock – and the switches follow that cheat's PlayStation 2 button code.",
+      "cs": "Největší poklona GTA 6 předchůdci z roku 2002 je skrytý řetěz vypínačů, který končí portálem do starého Vice City. YouTuber Memeio ho ukázal 23. listopadu a návody od VICE, VGC, ConquestCapped, U7BUY a Mobalytics se dnes shodují na každém kroku. Písmena na 12 rozvodnách skládají LIFEISPASSINGMEBY – cheat původní hry na rychlejší hodiny – a vypínače kopírují tlačítkový kód stejného cheatu z PlayStation 2."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Before you start",
+      "cs": "Než začneš"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Do the whole run as one character and keep the other one away. Every guide confirms it with Jason; Lucia is reported to work only on her own. With both protagonists together, the portal doesn't appear.",
+       "cs": "Celou výpravu absolvuj za jednu postavu a druhou nech jinde. S Jasonem to potvrzují všechny návody, Lucie podle hlášení funguje jen sama. Když jsou protagonisté spolu, portál se neobjeví."
+      },
+      {
+       "en": "No guide names a strict story requirement, but several recommend reaching Chapter 3 so the whole map is open.",
+       "cs": "Žádný návod neuvádí pevnou podmínku v příběhu, několik jich ale doporučuje dostat se do 3. kapitoly, aby byla otevřená celá mapa."
+      },
+      {
+       "en": "Start in the morning, so you cross the map in daylight and reach the power station after 7 PM. A helicopter saves a lot of driving; bring a parachute.",
+       "cs": "Začni ráno, ať mapu projedeš za světla a k elektrárně dorazíš po 19:00. Vrtulník ušetří spoustu ježdění; vezmi si padák."
+      },
+      {
+       "en": "Make a manual save before the first switch.",
+       "cs": "Před prvním vypínačem si ručně ulož hru."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "The chain breaks if you fast travel with RydeMe, take a taxi, use auto-drive, order a car through an app, sleep or skip time, switch characters, die or get busted. Repairing your vehicle resets it in most runs too, and Mobalytics advises against starting other missions on the way. Refuelling and losing a wanted level are safe.",
+      "cs": "Řetěz se přeruší, když použiješ rychlé cestování přes RydeMe, taxi nebo autopilota, objednáš si auto přes aplikaci, půjdeš spát nebo přeskočíš čas, přepneš postavu, zemřeš nebo tě zatknou. Ve většině případů postup vynuluje i oprava vozidla a Mobalytics radí cestou nezačínat jiné mise. Natankovat a setřást hledanost můžeš bez obav."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Step 1: switch on the radio tower",
+      "cs": "Krok 1: zapni rádiovou věž"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Go to the Badger R&D radio tower in Key Lento – the tallest tower in the area, just south of Jason's safehouse – and climb to the control room at the top, where LPL and JoySystem posters hang.",
+       "cs": "Jeď k rádiové věži Badger R&D v Key Lento – je to nejvyšší věž v okolí, kousek jižně od Jasonova úkrytu – a vyšplhej do řídicí místnosti nahoře, kde visí plakáty LPL a JoySystem."
+      },
+      {
+       "en": "Pull the lever on the power box next to the ladder, under the High Voltage sign.",
+       "cs": "Přepni páku na rozvodné skříni u žebříku pod cedulí High Voltage."
+      },
+      {
+       "en": "Press the button on the switchboard beside the TV. When it works, the TV shows the Malibu Club logo and a sound plays. A dark screen means the power is off – pull the lever and try again.",
+       "cs": "Stiskni tlačítko na ovládacím panelu vedle televize. Když se to povede, na obrazovce naskočí logo Malibu Club a ozve se zvuk. Tmavá obrazovka znamená, že není zapnutý proud – přepni páku a zkus to znovu."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Step 2: the 12 substations in order",
+      "cs": "Krok 2: 12 rozvoden ve správném pořadí"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Each LPL substation has a big letter on its wall and switches marked D, A, W and •. Some are buttons inside a small building, others are levers outside – what matters is the label. A wrong switch fails silently, so check the letter and the label before you press.",
+      "cs": "Každá rozvodna LPL má na zdi velké písmeno a vypínače označené D, A, W a •. Někde jsou to tlačítka uvnitř malé budovy, jinde páky venku – rozhoduje označení. Špatný vypínač nic neohlásí, proto si před stisknutím zkontroluj písmeno i označení."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "#",
+       "cs": "#"
+      },
+      {
+       "en": "Letter on the wall",
+       "cs": "Písmeno na zdi"
+      },
+      {
+       "en": "Where",
+       "cs": "Kde"
+      },
+      {
+       "en": "Switch",
+       "cs": "Vypínač"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "1",
+        "cs": "1"
+       },
+       {
+        "en": "L",
+        "cs": "L"
+       },
+       {
+        "en": "South Downtown, Vice City: the riverside LPL yard under the big elevated highway junction (jump the fence)",
+        "cs": "Jih Downtownu ve Vice City: areál LPL u řeky pod velkou mimoúrovňovou křižovatkou (přeskoč plot)"
+       },
+       {
+        "en": "D",
+        "cs": "D"
+       }
+      ],
+      [
+       {
+        "en": "2",
+        "cs": "2"
+       },
+       {
+        "en": "iF",
+        "cs": "iF"
+       },
+       {
+        "en": "West Balsero: by the big highway interchange, next to a Ron gas station – the door is at the back",
+        "cs": "Balsero (západ): u velké dálniční křižovatky vedle benzinky Ron – dveře jsou vzadu"
+       },
+       {
+        "en": "D",
+        "cs": "D"
+       }
+      ],
+      [
+       {
+        "en": "3",
+        "cs": "3"
+       },
+       {
+        "en": "Ei",
+        "cs": "Ei"
+       },
+       {
+        "en": "Northeast Key Lento, on the waterfront north of Kenton's scuba shop: a locked door next to a roller door – it's alarmed, so expect police",
+        "cs": "Key Lento (severovýchod), na nábřeží severně od Kentonova potápěčského obchodu: zamčené dveře vedle rolovacích vrat – mají alarm, počítej s policií"
+       },
+       {
+        "en": "•",
+        "cs": "•"
+       }
+      ],
+      [
+       {
+        "en": "4",
+        "cs": "4"
+       },
+       {
+        "en": "S",
+        "cs": "S"
+       },
+       {
+        "en": "Penmarch Isle, Vice Beach: a small corrugated hut behind the hospital",
+        "cs": "Penmarch Isle, Vice Beach: malá plechová bouda za nemocnicí"
+       },
+       {
+        "en": "A",
+        "cs": "A"
+       }
+      ],
+      [
+       {
+        "en": "5",
+        "cs": "5"
+       },
+       {
+        "en": "P",
+        "cs": "P"
+       },
+       {
+        "en": "West Bayside, under the elevated highway (VGC places it on the Crosstown side): use the outdoor lever, not the alarmed door",
+        "cs": "Bayside (západ), pod dálniční estakádou (VGC ji řadí ke Crosstownu): použij páku venku, ne dveře s alarmem"
+       },
+       {
+        "en": "•",
+        "cs": "•"
+       }
+      ],
+      [
+       {
+        "en": "6",
+        "cs": "6"
+       },
+       {
+        "en": "A",
+        "cs": "A"
+       },
+       {
+        "en": "Port Gellhorn, a couple of blocks north of Watkins Auto Parts: several outdoor levers – pull the one marked A",
+        "cs": "Port Gellhorn, pár bloků severně od Watkins Auto Parts: několik pák venku – přepni tu označenou A"
+       },
+       {
+        "en": "A",
+        "cs": "A"
+       }
+      ],
+      [
+       {
+        "en": "7",
+        "cs": "7"
+       },
+       {
+        "en": "Ss",
+        "cs": "Ss"
+       },
+       {
+        "en": "East Hamlet: a small brick building behind a chain-link fence, just east of the Big Shots gun store",
+        "cs": "Hamlet (východ): malá cihlová budova za drátěným plotem, kousek východně od obchodu se zbraněmi Big Shots"
+       },
+       {
+        "en": "A",
+        "cs": "A"
+       }
+      ],
+      [
+       {
+        "en": "8",
+        "cs": "8"
+       },
+       {
+        "en": "iN",
+        "cs": "iN"
+       },
+       {
+        "en": "Gloriana Key, south of Catalan Bay: the electrical building in the southeast corner of the water treatment plant (ram the gate) – ignore the decoy • cabinet nearby",
+        "cs": "Gloriana Key, jižně od Catalan Bay: elektrická budova v jihovýchodním rohu čističky odpadních vod (bránu prorazíš autem) – skříň s • kousek vedle je jen návnada"
+       },
+       {
+        "en": "A",
+        "cs": "A"
+       }
+      ],
+      [
+       {
+        "en": "9",
+        "cs": "9"
+       },
+       {
+        "en": "G",
+        "cs": "G"
+       },
+       {
+        "en": "West Hamlet, just north of Boone Speedway: a low building marked SUBSTATION, levers round the back",
+        "cs": "Hamlet (západ), kousek severně od Boone Speedway: nízká budova s nápisem SUBSTATION, páky jsou vzadu"
+       },
+       {
+        "en": "•",
+        "cs": "•"
+       }
+      ],
+      [
+       {
+        "en": "10",
+        "cs": "10"
+       },
+       {
+        "en": "Me",
+        "cs": "Me"
+       },
+       {
+        "en": "Southern Port Gellhorn, outside Gellhorn Raceway: the lever right under the Me letters",
+        "cs": "Jih Port Gellhorn, u okruhu Gellhorn Raceway: páka přímo pod písmeny Me"
+       },
+       {
+        "en": "W",
+        "cs": "W"
+       }
+      ],
+      [
+       {
+        "en": "11",
+        "cs": "11"
+       },
+       {
+        "en": "B",
+        "cs": "B"
+       },
+       {
+        "en": "South Hamlet, near Hamlet Thrift and Hamlet Pawn: two levers side by side – take the left one",
+        "cs": "Hamlet (jih), u Hamlet Thrift a Hamlet Pawn: dvě páky vedle sebe – použij levou"
+       },
+       {
+        "en": "D",
+        "cs": "D"
+       }
+      ],
+      [
+       {
+        "en": "12",
+        "cs": "12"
+       },
+       {
+        "en": "Y",
+        "cs": "Y"
+       },
+       {
+        "en": "North Mariana County, by Breakwater Quarry southwest of Vice City International Airport: a white building with a blue stripe, lever under the Y",
+        "cs": "North Mariana County, u lomu Breakwater Quarry jihozápadně od letiště Vice City International Airport: bílá budova s modrým pruhem, páka pod písmenem Y"
+       },
+       {
+        "en": "W",
+        "cs": "W"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Three stops are in Hamlet (7, 9 and 11) and two in Port Gellhorn (6 and 10), but you can't group them – only the order counts. A helicopter makes the back-and-forth bearable.",
+      "cs": "Tři zastávky jsou v Hamletu (7, 9 a 11) a dvě v Port Gellhorn (6 a 10), seskupit je ale nejde – rozhoduje jen pořadí. S vrtulníkem je to cestování sem a tam snesitelné."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Step 3: the portal at Turtle Head",
+      "cs": "Krok 3: portál v Turtle Head"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "After the 12th switch, a text from an unknown number reads \"U-235 REACTOR2 19-06\". That's your confirmation: fast travel is safe again, so save now. No text means a stop was wrong or the chain broke – if the TV in the radio tower is dark, start over.",
+       "cs": "Po dvanáctém vypínači ti z neznámého čísla přijde zpráva „U-235 REACTOR2 19-06“. To je potvrzení: rychlé cestování je zase bezpečné, tak si hru ulož. Když zpráva nepřijde, některá zastávka byla špatně nebo se řetěz přerušil – pokud je televize v rádiové věži zhasnutá, začni znovu."
+      },
+      {
+       "en": "Go to the LPL power station at Turtle Head (T.H. Power Station), east of Hamlet on Peregrine Bay, between 7 PM and 6 AM – that's the \"19-06\" in the message.",
+       "cs": "Vydej se do elektrárny LPL v Turtle Head (T.H. Power Station) východně od Hamletu u Peregrine Bay, a to mezi 19:00 a 6:00 – to je ono „19-06“ ve zprávě."
+      },
+      {
+       "en": "Fly in by helicopter (there's a helipad nearby) or with a parachute, or drive through the inner gates.",
+       "cs": "Přileť vrtulníkem (poblíž je heliport) nebo seskoč padákem, případně projeď vnitřními branami."
+      },
+      {
+       "en": "Look for sparks at Reactor 2. Pull the lever to the left of the big door, and a purple portal framed by lightning opens – walk through it.",
+       "cs": "U Reactor 2 hledej jiskry. Přepni páku vlevo od velkých dveří, otevře se fialový portál orámovaný blesky – projdi jím."
+      },
+      {
+       "en": "You arrive in the Malibu Club in PS2-era graphics. Order a drink or dance if you like, then take the stairs behind the bar to Kent Paul. Talking to him opens a portal back to present-day Leonida.",
+       "cs": "Ocitneš se v Malibu Clubu v grafice z éry PS2. Klidně si objednej drink nebo si zatancuj, pak vyjdi po schodech za barem ke Kentu Paulovi. Rozhovor s ním otevře portál zpátky do současné Leonidy."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards",
+      "cs": "Odměny"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Tommy Vercetti's teal Hawaiian shirt, added to your wardrobe automatically.",
+       "cs": "Tyrkysová havajská košile Tommyho Vercettiho, která se sama přidá do šatníku."
+      },
+      {
+       "en": "The Western Malibu Zombie Bobber, a bike with an American flag paint job, parked near the exit. Register it at a Pay 'n' Spray or put it in a garage straight away, or it can disappear. Once registered it's listed as the Zombie Bobber, but it keeps the flag design.",
+       "cs": "Motorka Western Malibu Zombie Bobber s lakem v barvách americké vlajky, zaparkovaná u východu. Hned ji zaregistruj v Pay 'n' Spray nebo zaparkuj v garáži, jinak může zmizet. Po registraci se jmenuje jen Zombie Bobber, vlajkový lak si ale nechá."
+      },
+      {
+       "en": "Later, Kent Paul calls you from an unknown number.",
+       "cs": "Později ti Kent Paul zavolá z neznámého čísla."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Guides differ only in small details: how they describe a few of the substation locations, and whether the outdoor switches are buttons or levers. The order of letters and switches above is the same in all of them.",
+      "cs": "Návody se liší jen v drobnostech: jak popisují polohu několika rozvoden a jestli jsou venkovní vypínače tlačítka, nebo páky. Pořadí písmen a vypínačů v tabulce je ve všech stejné."
+     }
+    }
+   ],
+   "related": [
+    "vid-clown-elevator-vice-city-portal-saw-trap",
+    "more-gta-6-easter-eggs-dexter-s-apartment",
+    "gta-6-atlantis-sunken-ruins-radio-message",
+    "vid-125-easter-eggs-secrets-checklist"
+   ],
+   "sources": [
+    {
+     "title": "VGC – GTA 6: full Vice City retro easter egg walkthrough, all rewards",
+     "url": "https://www.videogameschronicle.com/guide/gta-6-vice-city-retro-easter-egg-walkthrough-rewards/"
+    },
+    {
+     "title": "ConquestCapped – GTA 6 Vice City portal easter egg: all 12 substations in order",
+     "url": "https://conquestcapped.com/guides/gta-6/vice-city-portal/"
+    },
+    {
+     "title": "U7BUY – GTA 6 Vice City portal: all 12 locations and switch order",
+     "url": "https://www.u7buy.com/blog/gta-6-vice-city-portal/"
+    },
+    {
+     "title": "VICE – How to unlock Tommy Vercetti's shirt in GTA 6",
+     "url": "https://www.vice.com/en/article/gta-6-tommy-vercetti-shirt-vice-city-easter-egg/"
+    },
+    {
+     "title": "Mobalytics – GTA 6 Tommy Vercetti easter egg guide",
+     "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-tommy-vercetti-easter-egg"
+    },
+    {
+     "title": "Memeio on X – the first video of the Vice City portal (November 23, 2026)",
+     "url": "https://x.com/MemeioYT/status/2124773456231444900"
+    }
+   ],
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "gta-6-electric-fang-arcade-secret-butterfly-lady-tattoo",
+   "slug": {
+    "en": "gta-6-electric-fang-arcade-secret-butterfly-lady-tattoo",
+    "cs": "tajemstvi-electric-fang-v-gta-6-arkadovy-automat-a-tetovani-butterfly-lady"
+   },
+   "chapter": "tajemstvi",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 Electric Fang secret: the arcade machine, the Butterfly Lady tattoo and a free FAILE shirt",
+    "cs": "Tajemství Electric Fang v GTA 6: arkádový automat, tetování Butterfly Lady a tričko FAILE zdarma"
+   },
+   "summary": {
+    "en": "The DELUXX arcade cabinet in the back room of Electric Fang Tattoo hides an easter egg: play it once to unlock the Butterfly Lady back tattoo, play it again for a lobster scene and a free FAILE T-shirt at Stock 305. Ultimate Edition only.",
+    "cs": "Arkádový automat DELUXX v zadní místnosti Electric Fang Tattoo skrývá easter egg: první hra odemkne tetování na záda Butterfly Lady, druhá spustí scénu s humrem a přinese tričko FAILE zdarma ve Stock 305. Jen s Ultimate Edition."
+   },
+   "tags": [
+    "easter-egg",
+    "tattoo",
+    "electric-fang",
+    "stock-305",
+    "faile",
+    "ultimate-edition",
+    "outfit",
+    "stockyard"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "15 min",
+    "cs": "15 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Electric Fang Tattoo, an Ultimate Edition tattoo parlor in Stockyard, has more going on than its catalog. Its walls are covered in black-and-white art by FAILE, the real-world artist duo, and the arcade cabinet in the back room is interactive. Play it twice and you unlock a tattoo that isn't on sale at first, plus a free T-shirt. Creator xGarbett posted the find on X on December 14, 2026, and several written guides have since walked through the same steps.",
+      "cs": "Electric Fang Tattoo, tetovací salon z Ultimate Edition ve Stockyardu, skrývá víc než jen katalog. Stěny pokrývá černobílé umění skutečné umělecké dvojice FAILE a arkádový automat v zadní místnosti jde použít. Když si na něm zahraješ dvakrát, odemkneš tetování, které zpočátku není v nabídce, a k tomu tričko zdarma. Tvůrce xGarbett nález zveřejnil na X 14. prosince 2026 a od té doby stejný postup popsalo několik písemných návodů."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where to find Electric Fang",
+      "cs": "Kde Electric Fang najdeš"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Stockyard, Vice City (Vice-Dale County) – in the same building as Hub Gallery, just south of Sound4Sound Studio.",
+       "cs": "Stockyard, Vice City (Vice-Dale County) – ve stejné budově jako Hub Gallery, kousek jižně od Sound4Sound Studio."
+      },
+      {
+       "en": "Use the side entrance by the red neon sign next to a pink outdoor staircase.",
+       "cs": "Vchod je z boku, u červeného neonu vedle růžového venkovního schodiště."
+      },
+      {
+       "en": "On the map, filter Style > Tattoos to show the parlor's icon. Stock 305, where you pick up the shirt, is in Stockyard too.",
+       "cs": "Na mapě zapni filtr Style > Tattoos a ukáže se ikona salonu. Stock 305, kde si vyzvedneš tričko, je také ve Stockyardu."
+      },
+      {
+       "en": "You need the Ultimate Edition or the Ultimate upgrade – without it, both shops stay locked.",
+       "cs": "Potřebuješ Ultimate Edition nebo upgrade na ni – bez ní zůstanou oba obchody zavřené."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Step by step",
+      "cs": "Postup krok za krokem"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Go at night. Several guides say the first step only triggers after dark, and waiting costs nothing.",
+       "cs": "Přijď v noci. Podle několika návodů se první krok spustí jen po setmění a počkat tě nic nestojí."
+      },
+      {
+       "en": "Walk through to the back room and interact with the DELUXX arcade cabinet (Triangle on PS5, Y on Xbox).",
+       "cs": "Projdi do zadní místnosti a použij arkádový automat DELUXX (trojúhelník na PS5, Y na Xboxu)."
+      },
+      {
+       "en": "The lights cut out and the black-and-white parlor glows neon for a few seconds, as if under a black light. Wait until it goes back to normal.",
+       "cs": "Světla zhasnou a černobílý salon na pár vteřin zazáří neonem jako pod UV lampou. Počkej, až se vrátí do normálu."
+      },
+      {
+       "en": "Talk to the tattoo artist in the white ski mask and open the Back section. At the very end of the list there's a new design, Butterfly Lady – a large back piece marked Exclusive. Buy it (one guide lists it at $6,620).",
+       "cs": "Promluv s tatérem v bílé kukle a otevři sekci Back (záda). Úplně na konci seznamu přibyl nový motiv Butterfly Lady – velké tetování přes záda s označením Exclusive. Kup si ho (jeden návod uvádí cenu $6,620)."
+      },
+      {
+       "en": "Leave the shop, then come back later that night or on another night and play the arcade again. Not every guide includes this step, but Game Rant's does, so stepping outside first is the safe route.",
+       "cs": "Odejdi ze salonu, vrať se později téže noci nebo jindy v noci a zahraj si znovu. Ne každý návod tenhle krok uvádí, Game Rant ale ano, takže vyjít nejdřív ven je jistota."
+      },
+      {
+       "en": "This time a short scene plays: a plane drops a package and a white lobster appears. A notification tells you a clothing gift is waiting at Store 305 – the clothing store marked Stock 305 on the map.",
+       "cs": "Tentokrát se přehraje krátká scéna: letadlo shodí balík a objeví se bílý humr. Upozornění ti oznámí, že ve Store 305 na tebe čeká dárek v podobě oblečení – jde o obchod, který mapa označuje jako Stock 305."
+      },
+      {
+       "en": "Drive to Stock 305 and open the T-shirt section. The Faile T-Shirt Storm Gray is yours for free – if the price says $310, you're looking at a different shirt.",
+       "cs": "Zajeď do Stock 305 a otevři sekci triček. Faile T-Shirt Storm Gray tam dostaneš zdarma – pokud vidíš cenu $310, díváš se na jiné tričko."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Good to know",
+      "cs": "Co je dobré vědět"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "The video walkthroughs show Jason. One guide says Lucia gets a white FAILE crop top instead of the T-shirt, but no other source has confirmed it yet.",
+       "cs": "Video návody ukazují Jasona. Jeden uvádí, že Lucia místo trička dostane bílý crop top FAILE, další zdroj to ale zatím nepotvrdil."
+      },
+      {
+       "en": "Videos show it working as early as Chapter 1. Game Rant calls Chapter 3, when the story takes you to Vice City anyway, the easiest time to do it.",
+       "cs": "Videa ukazují, že to jde už v 1. kapitole. Podle Game Rant je nejpohodlnější kapitola 3, kdy tě do Vice City zavede příběh."
+      },
+      {
+       "en": "Nobody has worked out what the lobster means. No further step has turned up, so the tattoo and the shirt are the whole reward for now.",
+       "cs": "Co znamená humr, zatím nikdo nevyluštil. Žádný další krok se neobjevil, takže tetování a tričko jsou zatím celá odměna."
+      },
+      {
+       "en": "The cabinet's name nods to Deluxx Fluxx, FAILE's real arcade art installation.",
+       "cs": "Název automatu odkazuje na Deluxx Fluxx, skutečnou arkádovou instalaci dvojice FAILE."
+      }
+     ]
+    },
+    {
+     "type": "video",
+     "youtubeId": "wmwYaDRw0tA",
+     "title": "Getting This SECRET Tattoo Triggers a Strange Easter Egg in GTA 6!",
+     "creator": "xGarbett"
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Electric Fang also sells its own exclusive designs on top of this secret one – our tattoo shop guide lists the style of all 11 studios.",
+      "cs": "Electric Fang má kromě tohoto tajného motivu i vlastní exkluzivní návrhy – styl všech 11 studií najdeš v našem návodu k tetovacím salonům."
+     }
+    }
+   ],
+   "related": [
+    "how-tattoo-shops-gta-6",
+    "gta-6-standard-vs-ultimate-edition",
+    "gta-6-ultimate-edition-when-each-bonus-unlocks",
+    "how-change-clothes-gta-6",
+    "gta-6-vice-city-portal-easter-egg-tommy-vercetti-shirt"
+   ],
+   "sources": [
+    {
+     "title": "Game Rant – GTA 6 Ultimate Edition shop has easy-to-miss unlockables",
+     "url": "https://gamerant.com/gta-6-ultimate-edition-unlockables-electric-fang/"
+    },
+    {
+     "title": "ComingSoon – GTA 6 players discover a bizarre tattoo shop and its unexpected surprise",
+     "url": "https://www.comingsoon.net/games/news/2246015-gta-6-bizarre-tattoo-shop-unexpected-surprise"
+    },
+    {
+     "title": "Duuro Plays – GTA 6 Electric Fang arcade secret and FAILE T-shirt",
+     "url": "https://duuro.net/blog/gta-6-electric-fang-arcade-secret"
+    },
+    {
+     "title": "Leonida Hub – GTA 6 secret tattoo: the Electric Fang arcade, where it is and what happens",
+     "url": "https://leonidahub.org/en/news/gta-6-s-secret-tattoo-that-triggers-an-easter-egg-the-electric-fang-arcade-where-it-is-and-what-happens"
+    },
+    {
+     "title": "xGarbett on X – the Electric Fang arcade machine (December 14, 2026)",
+     "url": "https://x.com/xGarbett/status/2132608492137758794"
+    },
+    {
+     "title": "xGarbett – Getting This SECRET Tattoo Triggers a Strange Easter Egg in GTA 6! (YouTube)",
+     "url": "https://www.youtube.com/watch?v=wmwYaDRw0tA"
+    }
+   ],
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "gta-6-nancy-mystery-cell-tower-code-6156-crawler",
+   "slug": {
+    "en": "gta-6-nancy-mystery-cell-tower-code-6156-crawler",
+    "cs": "zahada-nancy-v-gta-6-vysilac-kod-6156-a-nancys-crawler"
+   },
+   "chapter": "tajemstvi",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 Nancy mystery: the Manifest Canyon cell tower, code 6156 and Nancy's Crawler",
+    "cs": "Záhada Nancy v GTA 6: vysílač v Manifest Canyon, kód 6156 a Nancy's Crawler"
+   },
+   "summary": {
+    "en": "A locked hut under a cell tower in Manifest Canyon starts one of GTA 6's creepiest side mysteries: a call from a stranger who knows your past, a computer with the garage code 6156 and a free white 1982 Canis Crawler on the Lummox County coast. Here's the whole chain, how long to wait and what's still unsolved.",
+    "cs": "Zamčená bouda pod vysílačem v Manifest Canyon spouští jednu z nejstrašidelnějších vedlejších záhad GTA 6: hovor od neznámé ženy, která zná tvou minulost, počítač s kódem 6156 ke garáži a bílý Canis Crawler z roku 1982 zdarma na pobřeží Lummox County. Celý postup, jak dlouho čekat a co zůstává nevyřešené."
+   },
+   "tags": [
+    "mystery",
+    "easter-egg",
+    "manifest-canyon",
+    "kelly-county",
+    "lummox-county",
+    "moreau",
+    "codes",
+    "standout-vehicle",
+    "canis-crawler"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "30 min + 4 in-game days",
+    "cs": "30 min + 4 herní dny"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Manifest Canyon in Kelly County hides a side mystery with a real payoff. On a hilltop stands a red-and-white cell tower with a fenced hut at its foot. A speaker tells you to keep away – push on the door anyway and your phone rings, and the woman on the line knows exactly who you are. Come back a few in-game days later and the hut is open: its computer leads you to a garage on the Lummox County coast with a free 1982 Canis Crawler inside. Guides have covered the chain since early December, and a clip that creator xGarbett posted on X on December 21 put it back in the spotlight.",
+      "cs": "Manifest Canyon v Kelly County skrývá vedlejší záhadu, která se vyplatí. Na kopci stojí červenobílý vysílač a pod ním oplocená bouda. Reproduktor tě varuje, ať se držíš dál – když přesto zatlačíš na dveře, zazvoní ti telefon a žena na druhé straně přesně ví, kdo jsi. Za pár herních dní je bouda otevřená a počítač uvnitř tě dovede ke garáži na pobřeží Lummox County, kde čeká Canis Crawler z roku 1982 zdarma. Návody se záhadě věnují od začátku prosince a 21. prosince ji znovu zviditelnil klip, který tvůrce xGarbett zveřejnil na X."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where the tower is",
+      "cs": "Kde vysílač najdeš"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Manifest Canyon, Kelly County – on a hilltop north-east of Port Gellhorn. Look for a red-and-white communications tower with a fenced utility hut at its base.",
+       "cs": "Manifest Canyon, Kelly County – na kopci severovýchodně od Port Gellhornu. Hledej červenobílý komunikační stožár s oplocenou technickou boudou u paty."
+      },
+      {
+       "en": "Drive up the dirt track to the top. The chain-link fence doesn't stop you – walk straight in.",
+       "cs": "Vyjeď nahoru po prašné cestě. Pletivový plot tě nezastaví – můžeš rovnou dovnitř."
+      },
+      {
+       "en": "No chapter, mission or time of day has been reported as a requirement, and both Jason and Lucia can start it.",
+       "cs": "Žádná kapitola, mise ani denní doba se podle dostupných návodů nevyžaduje a spustit to může Jason i Lucia."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Step by step",
+      "cs": "Postup krok za krokem"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Walk up to the hut. A speaker announces that the site is for authorized personnel only. Ignore it and keep pushing against the locked door.",
+       "cs": "Dojdi k boudě. Reproduktor oznámí, že vstup je jen pro oprávněné osoby. Nevšímej si ho a dál se opírej do zamčených dveří."
+      },
+      {
+       "en": "An unknown number calls you. The caller knows things about your past – Jason's time in the army, or Lucia's past if you're playing as her – and tells you to stay away. Keep pushing on the door during the call for a few extra lines.",
+       "cs": "Zavolá ti neznámé číslo. Volající zná podrobnosti z tvé minulosti – Jasonovu službu v armádě, nebo Luciinu minulost, pokud hraješ za ni – a varuje tě, ať se tu neukazuješ. Když budeš během hovoru dál tlačit na dveře, uslyšíš pár replik navíc."
+      },
+      {
+       "en": "Leave and let several in-game days pass. Guides disagree on exactly how many: Game Rant and GTA6.house say four, GameSpot four to five, others two to three. Sleeping at a safehouse is the quickest way – sleep four or five times to be safe.",
+       "cs": "Odjeď a nech uplynout několik herních dní. Návody se v počtu rozcházejí: Game Rant a GTA6.house uvádějí čtyři, GameSpot čtyři až pět, jiné dva až tři. Nejrychleji to jde spánkem v safehousu – pro jistotu se vyspi čtyřikrát až pětkrát."
+      },
+      {
+       "en": "Return to the tower. The hut is open now. Read everything on the computer – it explains who Nancy is, and the 'Garage Lock Up' note gives you the code 6156. Snap the screens with your phone camera so you don't have to write anything down. One guide also reports a shotgun in the hut.",
+       "cs": "Vrať se k vysílači. Bouda je teď otevřená. Přečti si všechno na počítači – dozvíš se, kdo je Nancy, a v poznámce „Garage Lock Up“ najdeš kód 6156. Obrazovky si vyfoť telefonem, ať si nemusíš nic zapisovat. Jeden návod hlásí v boudě i brokovnici."
+      },
+      {
+       "en": "Drive to Nancy's place on the Lummox County coast near Moreau: a waterside homestead by a cliff with a separate green garage.",
+       "cs": "Zamiř k Nancyinu domu na pobřeží Lummox County u Moreau: je to usedlost u vody pod útesem se samostatnou zelenou garáží."
+      },
+      {
+       "en": "Type 6156 into the keypad by the garage door, flip the switch inside to raise the main door and drive the Crawler out.",
+       "cs": "Na klávesnici u dveří garáže zadej 6156, uvnitř přepni vypínač, aby se zvedla hlavní vrata, a vyjeď s Crawlerem ven."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Read the computer before you use the code. Duuro, EZG (citing a test by Rare Thief) and Pro-Gamer all say the garage stays empty if you punch in 6156 without having opened the 'Garage Lock Up' note first.",
+      "cs": "Než kód použiješ, přečti si počítač. Duuro, EZG (s odkazem na test Rare Thief) i Pro-Gamer shodně uvádějí, že když zadáš 6156 bez otevření poznámky „Garage Lock Up“, zůstane garáž prázdná."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Nancy's Crawler",
+      "cs": "Nancy's Crawler"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Property",
+       "cs": "Vlastnost"
+      },
+      {
+       "en": "Details",
+       "cs": "Podrobnosti"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Car",
+        "cs": "Auto"
+       },
+       {
+        "en": "Nancy's Crawler – a custom white 1982 Canis Crawler, a two-seat off-roader",
+        "cs": "Nancy's Crawler – upravený bílý Canis Crawler z roku 1982, dvoumístný terénní vůz"
+       }
+      ],
+      [
+       {
+        "en": "Standout Vehicle",
+        "cs": "Standout vozidlo"
+       },
+       {
+        "en": "Yes – GTABase and Pro-Gamer list it as a Standout, and Pro-Gamer files it under All-Terrain",
+        "cs": "Ano – GTABase i Pro-Gamer ho vedou jako Standout, Pro-Gamer v sadě All-Terrain"
+       }
+      ],
+      [
+       {
+        "en": "Tracker",
+        "cs": "Tracker"
+       },
+       {
+        "en": "None; it starts with a normal key, no Key Cloner needed",
+        "cs": "Žádný; startuje běžným klíčkem, Key Cloner není potřeba"
+       }
+      ],
+      [
+       {
+        "en": "Registration",
+        "cs": "Registrace"
+       },
+       {
+        "en": "About $2,350; with no tracker, Moses can register it from Chapter 2. You need a free garage slot.",
+        "cs": "Asi $2,350; bez trackeru ho od 2. kapitoly zaregistruje Moses. Potřebuješ volné místo v garáži."
+       }
+      ],
+      [
+       {
+        "en": "Sell value",
+        "cs": "Prodejní cena"
+       },
+       {
+        "en": "About $2,150–$2,365",
+        "cs": "Asi $2,150–$2,365"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Fans call it the Jurassic Park Jeep. GameSpot also points to a second car in the same style: a Vapid Montagne XL with the plate RAW-WRR in Millport, eastern Lummox County – registering it swaps the plate.",
+      "cs": "Fanoušci mu říkají džíp z Jurského parku. GameSpot upozorňuje i na druhé auto ve stejném stylu: Vapid Montagne XL se značkou RAW-WRR v Millportu na východě Lummox County – registrací se ale značka změní."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What the mystery is about",
+      "cs": "O čem záhada je"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Spoiler for the mystery itself: the computer reveals that Nancy had been watching Jason and Lucia and selling what she found to a data buyer called Golden Data Collection. In the house next to the garage you find her body and a phone with a recorded message – the buyers got rid of her once they no longer needed her, and the recording says the tower is tapped. There's a cash pickup at the property too: GameSpot reports $10,000, other guides about $6,000.",
+      "cs": "Spoiler k samotné záhadě: z počítače se dozvíš, že Nancy sledovala Jasona a Lucii a to, co zjistila, prodávala kupci dat jménem Golden Data Collection. V domě vedle garáže najdeš její tělo a telefon s nahraným vzkazem – kupci se jí zbavili, jakmile ji už nepotřebovali, a podle nahrávky je vysílač odposlouchávaný. Na pozemku najdeš i hotovost: GameSpot uvádí $10,000, jiné návody asi $6,000."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Code 7522: still unsolved",
+      "cs": "Kód 7522: zatím bez řešení"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "On a filing cabinet next to Nancy there's a note with another four-digit number, 7522. As of December 22 nobody has found a keypad it opens, so don't waste time trying it on random doors. And don't mix it up with 7304, the Evergreen Cabin code from the monument puzzle.",
+      "cs": "Na kartotéce vedle Nancy leží lístek s dalším čtyřmístným číslem 7522. K 22. prosinci nikdo nenašel klávesnici, kterou by otevřelo, takže ho nezkoušej naslepo na všech dveřích. A nepleť si ho s kódem 7304 od Evergreen Cabin z hádanky s pomníky."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "While you're in the canyon: GameSpot says a collectible card waits at the top of the tower, and the Stranger Things cave with the purple Chrissie card is in Manifest Canyon too.",
+      "cs": "Když už jsi v kaňonu: podle GameSpotu čeká na vrcholu vysílače sběratelská karta a v Manifest Canyon je i jeskyně ve stylu Stranger Things s fialovou kartou Chrissie."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-stranger-things-cave-manifest-canyon",
+    "rare-and-unique-cars-in-gta-6",
+    "gta-6-evergreen-cabin-code-7304-tallaloko-knife",
+    "gta-6-trackers-and-registration-how-to-keep",
+    "how-to-sell-stolen-cars-in-gta-6",
+    "gta-6-collectible-cards-all-18-sets"
+   ],
+   "sources": [
+    {
+     "title": "Game Rant – How to solve the Nancy code mystery in GTA 6 (December 7, 2026)",
+     "url": "https://gamerant.com/gta-6-nancy-chinese-spy-mystery-code/"
+    },
+    {
+     "title": "GameSpot – the GTA 6 Jurassic Park cars and Nancy (December 9, 2026)",
+     "url": "https://www.gamespot.com/articles/gta-6-jurassic-park-vehicles/"
+    },
+    {
+     "title": "GTA6.house – Nancy code mystery: cell tower",
+     "url": "https://gta6.house/guides/gta-6-nancy-code-mystery-cell-tower"
+    },
+    {
+     "title": "Duuro Plays – GTA 6 Nancy's Crawler: garage code and location",
+     "url": "https://duuro.net/blog/gta-6-nancys-crawler"
+    },
+    {
+     "title": "EZG – GTA 6 Nancy mystery: code 6156, free Crawler and 7522",
+     "url": "https://www.ezg.com/blog/gta-6-nancy-mystery-code-6156-7522"
+    },
+    {
+     "title": "Magic Game World – GTA 6 Nancy's Crawler: tower code and Moreau garage",
+     "url": "https://www.magicgameworld.com/gta-6-nancys-crawler-tower-code-moreau-garage-guide/"
+    },
+    {
+     "title": "Pro-Gamer – GTA 6 Manifest Canyon mystery: code 6156 and a free Crawler (December 21, 2026)",
+     "url": "https://pro-gamer.gg/gta-6-manifest-canyon-jason-mystery/"
+    },
+    {
+     "title": "ComingSoon / PlayStation LifeStyle – GTA 6's Manifest Canyon hides a creepy mystery involving Jason (December 21, 2026)",
+     "url": "https://www.comingsoon.net/games/news/2249916-gta-6-manifest-canyon-jason-duval-mystery"
+    },
+    {
+     "title": "xGarbett on X – the Manifest Canyon tower call (December 21, 2026)",
+     "url": "https://x.com/xGarbett/status/2135061913759600871"
+    },
+    {
+     "title": "GTABase – Nancy's Crawler",
+     "url": "https://www.gtabase.com/gta-6/vehicles/nancys-crawler"
+    }
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "gta-6-1010-murals-all-5-locations-1010-cheetah",
+   "slug": {
+    "en": "gta-6-1010-murals-all-5-locations-1010-cheetah",
+    "cs": "malby-1010-v-gta-6-vsech-5-mist-a-1010-cheetah"
+   },
+   "chapter": "tajemstvi",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 1010 Murals: all 5 locations and how to get the 1010 Cheetah",
+    "cs": "Malby 1010 v GTA 6: všech 5 míst a jak získat 1010 Cheetah"
+   },
+   "summary": {
+    "en": "After a Snapmatic post by the artist 1010 in Chapter 3, photograph five murals around Vice City and you get the code to a Salton garage with a one-off pink-and-purple '95 Grotti Cheetah. All five spots, how the photo works and how not to miss the post.",
+    "cs": "Po příspěvku umělce 1010 na Snapmaticu ve 3. kapitole vyfoť pět maleb po Vice City a dostaneš kód ke garáži v Saltonu s jedinečnou růžovofialovou '95 Grotti Cheetah. Všech pět míst, jak funguje focení a jak příspěvek nepropásnout."
+   },
+   "tags": [
+    "collectibles",
+    "1010-murals",
+    "snapmatic",
+    "vice-city",
+    "grotti-cheetah",
+    "standout-vehicle",
+    "missable",
+    "salton"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "45 min",
+    "cs": "45 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "The 1010 Murals are a small, missable side quest in Chapter 3. The artist 1010 announces a collab with Grotti on Snapmatic, and once you've seen the post you can photograph five pieces of their work around Vice City – most of them painted on rooftops you can only see from above. Finish the set and 1010 sends you to a garage with a one-off Grotti Cheetah. The murals don't count toward 100% or toward the 100 WAiNK scans, so this one is purely about the car.",
+      "cs": "Malby 1010 jsou malý vedlejší úkol ve 3. kapitole, který se dá propásnout. Umělec 1010 na Snapmaticu oznámí spolupráci s Grotti a jakmile příspěvek uvidíš, můžeš po Vice City vyfotit pět jeho děl, většinou namalovaných na střechách, které jsou vidět jen shora. Za celou sadu tě 1010 pošle do garáže s jedinečnou Grotti Cheetah. Do 100 % ani do 100 skenů WAiNK se malby nepočítají, takže tady jde čistě o auto."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "How the quest starts",
+      "cs": "Jak úkol začne"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "In Chapter 3, after the story mission Dealer's Choice, open Snapmatic on your phone and check the discovery feed (the middle tab with the eye icon). Look for the post 'New 1010 X Grotti Collab' from @1010 showing the back of a pink-and-purple Cheetah.",
+       "cs": "Ve 3. kapitole po příběhové misi Dealer's Choice otevři v telefonu Snapmatic a podívej se do objevovacího kanálu (prostřední karta s ikonou oka). Hledej příspěvek „New 1010 X Grotti Collab“ od @1010, na kterém je zadní část růžovofialové Cheetah."
+      },
+      {
+       "en": "Open the post and read the comments. That starts the 'Find 1010's Murals' tracker under Exploration (0/5); progress also shows under Progress > Collections > 1010 Murals.",
+       "cs": "Otevři příspěvek a přečti si komentáře. Tím se spustí sledování „Find 1010's Murals“ v sekci Exploration (0/5); postup uvidíš i v Progress > Collections > 1010 Murals."
+      },
+      {
+       "en": "Murals you photograph before you've seen the post don't count. If it isn't there yet, check Snapmatic again after an in-game day or switch characters.",
+       "cs": "Malby vyfocené dřív, než příspěvek uvidíš, se nepočítají. Pokud tam ještě není, zkontroluj Snapmatic znovu za herní den nebo přepni postavu."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "The post is missable. It gets pushed out as the story moves on – reported cut-offs range from about 45% to 55% story completion, although some players still found it in Chapter 4. Make a manual save early in Chapter 3; reloading an older Chapter 3 save is the only fix anyone has reported.",
+      "cs": "Příspěvek se dá propásnout. S postupem příběhu zmizí – hlášená hranice se pohybuje zhruba mezi 45 a 55 % dokončení příběhu, i když někteří hráči ho našli ještě ve 4. kapitole. Na začátku 3. kapitoly si udělej ruční uložení; jediná hlášená oprava je nahrát starší uloženou pozici ze 3. kapitoly."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "How to photograph a mural",
+      "cs": "Jak malbu vyfotit"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "At each spot, find the round black-and-white 1010 mark on the ground and stand on it.",
+       "cs": "Na každém místě najdi na zemi kulatou černobílou značku 1010 a postav se na ni."
+      },
+      {
+       "en": "Tap D-pad Up and pick the regular Camera app – not WAiNK, which opens when you hold Up.",
+       "cs": "Krátce stiskni šipku nahoru a vyber obyčejnou aplikaci Camera – ne WAiNK, který se otevře podržením šipky."
+      },
+      {
+       "en": "Aim at the mural until the controller vibrates, then take the photo (R2 / RT). A good shot goes straight to 1010 in a chat and the counter goes up. If the game says something's missing, the mural isn't fully in frame yet.",
+       "cs": "Miř na malbu, dokud ovladač nezavibruje, a vyfoť (R2 / RT). Povedená fotka odejde rovnou do chatu s 1010 a počítadlo se posune. Když hra hlásí, že něco chybí, malba ještě není celá v záběru."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "All five murals",
+      "cs": "Všech pět maleb"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Mural",
+       "cs": "Malba"
+      },
+      {
+       "en": "Where",
+       "cs": "Kde"
+      },
+      {
+       "en": "How to get the shot",
+       "cs": "Jak na snímek"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Loophole Architecture",
+        "cs": "Loophole Architecture"
+       },
+       {
+        "en": "Parlor Apartments, Rockridge (Northbrook Drive and Santiago Avenue)",
+        "cs": "Parlor Apartments, Rockridge (Northbrook Drive a Santiago Avenue)"
+       },
+       {
+        "en": "Lobby elevator to the top, then out through the red roof door. From the mark by the ledge, aim west at the coloured rings on the round roof across the street.",
+        "cs": "Výtahem z haly nahoru a červenými dveřmi na střechu. Ze značky u římsy miř na západ na barevné kruhy na kulaté střeše přes ulici."
+       }
+      ],
+      [
+       {
+        "en": "Compliance Theater",
+        "cs": "Compliance Theater"
+       },
+       {
+        "en": "Piker Financial Center, Downtown (SE 2nd Avenue)",
+        "cs": "Piker Financial Center, Downtown (SE 2nd Avenue)"
+       },
+       {
+        "en": "Get in through the white double doors (Snap Gun, or force them and set off the alarm), take the elevator to the roof – or land a helicopter there – and climb the southern antenna. Aim down at the painted roof below.",
+        "cs": "Dovnitř se dostaneš bílými dvoukřídlými dveřmi (Snap Gun, nebo je vyraz a spustíš alarm), výtahem vyjeď na střechu – nebo tam přistaň vrtulníkem – a vylez na jižní anténu. Miř dolů na pomalovanou střechu pod sebou."
+       }
+      ],
+      [
+       {
+        "en": "Extraction Service",
+        "cs": "Extraction Service"
+       },
+       {
+        "en": "New Quay Plaza, Downtown (SE 1st Avenue)",
+        "cs": "New Quay Plaza, Downtown (SE 1st Avenue)"
+       },
+       {
+        "en": "Lobby elevator to the top floor, stairs to the roof, then the north-west corner by the helipad. Aim west at the teal-and-green artwork on the lower roof next door.",
+        "cs": "Výtahem z haly do nejvyššího patra, po schodech na střechu a do severozápadního rohu u heliportu. Miř na západ na tyrkysovozelenou malbu na nižší střeše vedle."
+       }
+      ],
+      [
+       {
+        "en": "Privatized Pains Socialized Gains",
+        "cs": "Privatized Pains Socialized Gains"
+       },
+       {
+        "en": "Ocean Beach, by the Effluvia bar",
+        "cs": "Ocean Beach, u baru Effluvia"
+       },
+       {
+        "en": "From the mark on the Barlow Street sidewalk just north-west of Effluvia, aim south-east and up at the painted underside of the parking garage.",
+        "cs": "Ze značky na chodníku v Barlow Street kousek severozápadně od Effluvie miř na jihovýchod a nahoru na pomalovaný spodek parkovacího domu."
+       }
+      ],
+      [
+       {
+        "en": "You Signed the Terms & Conditions",
+        "cs": "You Signed the Terms & Conditions"
+       },
+       {
+        "en": "Crosstown, Mule City Line station",
+        "cs": "Crosstown, stanice Mule City Line"
+       },
+       {
+        "en": "Stand on the mark on the sidewalk just south of the elevated station and wait for the pink-and-purple train. Photograph its painted side while it's stopped.",
+        "cs": "Postav se na značku na chodníku kousek jižně od nadzemní stanice a počkej na růžovofialový vlak. Jeho pomalovaný bok vyfoť, když stojí."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "These are the spots most guides agree on (PowerPyx, KeenGamer, VGC, VICE and The Tab). Some describe the targets from the other side – Shacknews names the roofs of Mamma Cita's Cafe and Flavor's Bar, the buildings you look down at from Piker Financial Center and New Quay Plaza – so trust the mark on the ground and the controller vibration more than street names.",
+      "cs": "Na těchto místech se shoduje většina návodů (PowerPyx, KeenGamer, VGC, VICE a The Tab). Některé popisují cíle z druhé strany – Shacknews jmenuje střechy Mamma Cita's Cafe a Flavor's Bar, tedy budovy, na které se z Piker Financial Center a New Quay Plaza díváš shora – takže víc než názvům ulic věř značce na zemi a vibraci ovladače."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "The reward: the 1010 Cheetah",
+      "cs": "Odměna: 1010 Cheetah"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "After the fifth photo, 1010 thanks you and sends a picture of a garage: Southside Storage at the southern tip of Salton on SW 6th Street, just north of the Slator Towing yard.",
+       "cs": "Po páté fotce ti 1010 poděkuje a pošle obrázek garáže: Southside Storage na jižním cípu Saltonu v SW 6th Street, kousek severně od odtahovky Slator Towing."
+      },
+      {
+       "en": "Enter the code 1010 on the keypad by the roller door. Inside is a one-off '95 Grotti Cheetah in a pink-and-purple 1010 livery (Ultra-Luxe Standout set). It's a different car from the Ultimate Edition Cheetah and rated faster: Speed 7.7 against 6.6.",
+       "cs": "Na klávesnici u rolovacích vrat zadej kód 1010. Uvnitř stojí jedinečná '95 Grotti Cheetah v růžovofialovém polepu 1010 (Standout sada Ultra-Luxe). Je to jiné auto než Cheetah z Ultimate Edition a má lepší hodnocení: Speed 7.7 proti 6.6."
+      },
+      {
+       "en": "The garage is yours afterwards and adds one parking space. Shacknews adds that you also unlock an 'Artist 1010' livery for your other vehicles.",
+       "cs": "Garáž ti pak zůstane a přidá jedno parkovací místo. Podle Shacknews navíc odemkneš polep „Artist 1010“ pro další vozidla."
+      },
+      {
+       "en": "Registration is disputed: PowerPyx, KeenGamer, VICE and gtaculture say you pay the fee as for any stolen car (gtaculture reports about $30,000), while GamesRadar says the car registered itself when driven out. Scan it with WAiNK before you leave to see what your game asks for.",
+       "cs": "S registrací je to sporné: PowerPyx, KeenGamer, VICE a gtaculture píšou, že zaplatíš poplatek jako za každé kradené auto (gtaculture uvádí asi $30,000), GamesRadar naopak tvrdí, že se auto při výjezdu z garáže zaregistrovalo samo. Před odjezdem ho naskenuj přes WAiNK a uvidíš, co chce tvoje hra."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Earned cars like this one don't respawn. Register it before you take it anywhere risky, and don't sell it unless you're sure.",
+      "cs": "Auta získaná jako odměna, včetně tohohle, se znovu neobjeví. Než s ním vyrazíš někam riskovat, zaregistruj ho, a neprodávej ho, pokud si nejsi jistý."
+     }
+    }
+   ],
+   "related": [
+    "rare-and-unique-cars-in-gta-6",
+    "gta-6-waink-guide-scanning-locations-cars-animals",
+    "gta-6-safehouses-and-garages-by-region-with-prices",
+    "gta-6-collectibles-and-100-completion-exactly",
+    "how-get-and-use-the-snap-gun-gta-6",
+    "gta-6-trackers-and-registration-how-to-keep"
+   ],
+   "sources": [
+    {
+     "title": "PowerPyx – GTA 6 All 1010 Mural Locations",
+     "url": "https://www.powerpyx.com/gta-6-all-1010-mural-locations/"
+    },
+    {
+     "title": "KeenGamer – GTA 6: all 5 1010 mural locations and the Cheetah garage code",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-all-5-1010-mural-locations-and-cheetah-garage-code/"
+    },
+    {
+     "title": "VGC – GTA 6: all 1010 Mural locations, secret mission walkthrough (December 18, 2026)",
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-1010-mural-locations-secret-mission-walkthrough/"
+    },
+    {
+     "title": "VICE – All 1010 Murals GTA 6 locations and how to get the secret Grotti Cheetah",
+     "url": "https://www.vice.com/en/article/gta-6-1010-murals-locations/"
+    },
+    {
+     "title": "The Tab – Where to find all five 1010 Murals in GTA 6 and unlock the secret '95 Grotti Cheetah",
+     "url": "https://thetab.com/2026/12/15/where-to-find-all-five-1010-murals-in-gta-6-and-unlock-the-secret-95-grotti-cheetah"
+    },
+    {
+     "title": "gtaculture – GTA 6 1010 Murals: all 5 locations and the 1010 Cheetah garage",
+     "url": "https://gtaculture.com/guides/gta-6-1010-murals"
+    },
+    {
+     "title": "GamesRadar+ – Where to find the 1010 Murals in GTA 6",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-1010-murals/"
+    },
+    {
+     "title": "GameSpot – All 1010 Murals in GTA 6: locations and rewards",
+     "url": "https://www.gamespot.com/articles/gta-6-1010-murals-grotti-cheetah/"
+    },
+    {
+     "title": "Shacknews – 1010 mural locations for the Grotti Snapmatic post in GTA 6",
+     "url": "https://www.shacknews.com/article/151516/1010-murals-locations-grotti-snapmatic-gta6"
+    }
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "gta-6-pet-cemetery-ghost-cat-gomez-zombie-deer-tattoo",
+   "slug": {
+    "en": "gta-6-pet-cemetery-easter-egg-ghost-cat-gomez",
+    "cs": "hrbitov-zvirat-v-gta-6-kocka-duch-gomez"
+   },
+   "chapter": "tajemstvi",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 Pet Cemetery easter egg: the Grayson ghost cat, Gomez and the Zombie Deer tattoo",
+    "cs": "Hřbitov zvířat v GTA 6: kočka duch z Graysonu, Gomez a tetování Zombie Deer"
+   },
+   "summary": {
+    "en": "Spot a black cat in Grayson twice, follow it into the Benson Real Estate office for Jason's Zombie Deer Motif tattoo, then light the last candle at the Pet Cemetery at night to bring the cat back as Gomez.",
+    "cs": "Dvakrát zahlédni v Graysonu černou kočku, jdi za ní do kanceláře Benson Real Estate pro Jasonovo tetování Zombie Deer Motif a v noci na hřbitově zvířat zapal poslední svíčku – kočka se vrátí jako Gomez."
+   },
+   "tags": [
+    "easter-egg",
+    "grayson",
+    "lummox",
+    "kocka",
+    "tetovani",
+    "waink"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "about 30 min + 2–3 in-game days",
+    "cs": "asi 30 min + 2–3 herní dny"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Grayson, the small town in Lummox County, hides a creepy little side story that Stephen King fans will recognise. A black cat keeps turning up around town and vanishing in a puff of green smoke. Follow it long enough and it leads you to an occult hideout and a pet cemetery in the woods, where you can bring it back from the dead.",
+      "cs": "Městečko Grayson v Lummox County skrývá malý strašidelný příběh, který fanoušci Stephena Kinga hned poznají. Po městě se objevuje černá kočka, která pokaždé zmizí v obláčku zeleného dýmu. Když za ní půjdeš dost dlouho, dovede tě do okultního doupěte a na hřbitov zvířat v lese, kde ji můžeš vzkřísit."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where the cat shows up",
+      "cs": "Kde se kočka objevuje"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Outside the bait shop",
+       "cs": "Před obchodem s rybářskými potřebami"
+      },
+      {
+       "en": "Near the bike shop and behind the church in north Grayson",
+       "cs": "U obchodu s koly a za kostelem na severu Graysonu"
+      },
+      {
+       "en": "Behind the Pay 'n' Spray and on the road that climbs the slope behind it",
+       "cs": "Za Pay 'n' Spray a na silnici, která za ním stoupá do svahu"
+      },
+      {
+       "en": "Outside the shops along the main road",
+       "cs": "Před obchody podél hlavní silnice"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Where it appears is random and it can turn up at any time of day, but a black cat is much easier to spot in daylight.",
+      "cs": "Kde se objeví, je náhodné, a ukázat se může kdykoli během dne, černou kočku ale mnohem snáz uvidíš za světla."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Step by step",
+      "cs": "Postup krok za krokem"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Find the black cat in Grayson and follow it. Don't lose it – it runs off and eventually vanishes in green smoke with a meow.",
+       "cs": "Najdi v Graysonu černou kočku a jdi za ní. Neztrať ji – uteče a nakonec zmizí se zamňoukáním v zeleném dýmu."
+      },
+      {
+       "en": "Leave town and let at least one in-game day pass, for example by sleeping in a safehouse. If the cat doesn't come back, sleep again – VICE's writer needed three days.",
+       "cs": "Odjeď z města a nech uběhnout aspoň jeden herní den, třeba přespáním v úkrytu. Když se kočka neobjeví, přespi znovu – autorovi VICE to trvalo tři dny."
+      },
+      {
+       "en": "Find the cat a second time and follow it until it disappears again.",
+       "cs": "Najdi kočku podruhé a sleduj ji, dokud znovu nezmizí."
+      },
+      {
+       "en": "Come back later (VICE and Gadget Bridge suggest at night) to the Benson Real Estate office north of the Pay 'n' Spray. The cat waits outside and the door, locked until now, is open.",
+       "cs": "Vrať se později (VICE a Gadget Bridge radí v noci) ke kanceláři Benson Real Estate severně od Pay 'n' Spray. Kočka čeká venku a dosud zamčené dveře jsou otevřené."
+      },
+      {
+       "en": "Inside is a ritual scene with candles, writing on the walls and dead animals. Read the notepad at reception for the backstory, scan the magazine under the desk with WAiNK to unlock the Zombie Deer Motif tattoo for Jason, and take the cash at the back.",
+       "cs": "Uvnitř je rituální scéna se svíčkami, nápisy na zdech a mrtvými zvířaty. Přečti si zápisník na recepci, ve WAiNK naskenuj časopis pod stolem – odemkne Jasonovi tetování Zombie Deer Motif – a vezmi peníze vzadu."
+      },
+      {
+       "en": "Step outside and follow the cat when it meows. It leads you into the woods on the hill right behind the Pay 'n' Spray, at the southern edge of town, to the Pet Cemetery. Scan it with WAiNK to log it under Curiosities.",
+       "cs": "Vyjdi ven a jdi za kočkou, když zamňouká. Dovede tě do lesa na kopci hned za Pay 'n' Spray na jižním okraji města, na hřbitov zvířat. Naskenuj ho ve WAiNK a zapíše se mezi Curiosities."
+      },
+      {
+       "en": "Return at night. Candles now burn in a ring around a stone slab with a dead black cat on it. Light the one candle that is still out and a short scene plays – the cat comes back to life as Gomez.",
+       "cs": "Vrať se v noci. Kolem kamenné desky s mrtvou černou kočkou teď v kruhu hoří svíčky. Zapal jedinou, která ještě nesvítí, a spustí se krátká scéna – kočka obživne jako Gomez."
+      },
+      {
+       "en": "Interact with Gomez: you can pet him or scold him. GTA BOOM reports that petting him gives you a Focus boost.",
+       "cs": "Interaguj s Gomezem: můžeš ho pohladit, nebo mu vynadat. Podle GTA BOOM ti pohlazení přidá Focus."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards",
+      "cs": "Odměny"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Reward",
+       "cs": "Odměna"
+      },
+      {
+       "en": "Note",
+       "cs": "Poznámka"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Zombie Deer Motif tattoo",
+        "cs": "Tetování Zombie Deer Motif"
+       },
+       {
+        "en": "Jason only; it's added to the magazine tattoos, and GTA BOOM says you can then get it at any tattoo studio",
+        "cs": "Jen pro Jasona; přibude mezi tetování z časopisů a podle GTA BOOM si ho pak necháš udělat v kterémkoli studiu"
+       }
+      ],
+      [
+       {
+        "en": "Cash",
+        "cs": "Hotovost"
+       },
+       {
+        "en": "At the back of the Benson office; sources don't give an amount",
+        "cs": "Vzadu v kanceláři Benson; zdroje částku neuvádějí"
+       }
+      ],
+      [
+       {
+        "en": "Pet Cemetery (Curiosities)",
+        "cs": "Pet Cemetery (Curiosities)"
+       },
+       {
+        "en": "One of the 35 Curiosities in WAiNK",
+        "cs": "Jedna z 35 Curiosities ve WAiNK"
+       }
+      ],
+      [
+       {
+        "en": "Gomez",
+        "cs": "Gomez"
+       },
+       {
+        "en": "The revived cat wanders the cemetery; petting him gives a Focus boost (GTA BOOM)",
+        "cs": "Vzkříšená kočka se toulá po hřbitově; pohlazení přidá Focus (GTA BOOM)"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "If the cat won't show up a second time, walk around the cemetery or sleep and come back on another day. You can visit the cemetery any time, but the candle ritual only works at night, after the cat has led you there.",
+      "cs": "Když se kočka podruhé neukáže, projdi se po hřbitově, nebo přespi a vrať se jiný den. Hřbitov můžeš navštívit kdykoli, ale rituál se svíčkami funguje jen v noci a až poté, co tě tam kočka dovede."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Guides differ on the details – how many spots the cat uses and whether you have to wait another day before the office opens. If the door is still locked, sleep once more and come back.",
+      "cs": "Návody se liší v detailech – kolik míst kočka střídá a jestli musíš před otevřením kanceláře počkat ještě den. Když jsou dveře pořád zamčené, přespi ještě jednou a vrať se."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-waink-guide-scanning-locations-cars-animals",
+    "how-tattoo-shops-gta-6",
+    "gta-6-electric-fang-arcade-secret-butterfly-lady-tattoo",
+    "more-gta-6-easter-eggs-dexter-s-apartment"
+   ],
+   "sources": [
+    {
+     "title": "VICE – Pet Cemetery GTA 6 location: how to start the secret black cat easter egg (December 17, 2026)",
+     "url": "https://www.vice.com/en/article/pet-cemetery-gta-6-location-how-to-start-the-secret-black-cat-easter-egg/"
+    },
+    {
+     "title": "GTA BOOM – GTA 6 Gomez easter egg: how to revive the undead cat at Grayson Pet Cemetery (updated December 21, 2026)",
+     "url": "https://www.gtaboom.com/gta-6-gomez-pet-cemetery-easter-egg-dbeb"
+    },
+    {
+     "title": "Game Rant – GTA 6 players can unlock a hidden tattoo by following a ghost cat in Grayson",
+     "url": "https://gamerant.com/gta-6-black-ghost-cat-grayson-pet-cemetery-sematary-easter-egg/"
+    },
+    {
+     "title": "Gadget Bridge – GTA 6: How to find the Pet Cemetery easter egg",
+     "url": "https://www.gadgetbridge.com/gta-6-how-to-find-the-pet-cemetery-easter-egg/"
+    },
+    {
+     "title": "Mobalytics – GTA 6 Pet Cemetery easter egg location and guide",
+     "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-pet-cemetery-easter-egg"
+    }
+   ],
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "gta-6-circles-of-hell-satan-easter-egg-hellspawn-comshot",
+   "slug": {
+    "en": "gta-6-satan-easter-egg-circles-of-hell-hellspawn-shotgun",
+    "cs": "satan-v-gta-6-circles-of-hell-brokovnice-hellspawn"
+   },
+   "chapter": "tajemstvi",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 Satan easter egg: Circles of Hell, max health and the Hellspawn Comshot 12",
+    "cs": "Satan v GTA 6: Circles of Hell, vyšší zdraví a brokovnice Hellspawn Comshot 12"
+   },
+   "summary": {
+    "en": "Hang out with two metalheads in a Port Gellhorn garage at night, ride their van to a bonfire in the woods and shoot your way through hell to Satan's throne. You get a permanent max-health boost, the unique Hellspawn Comshot 12 shotgun, a Circles of Hell top and new tattoo designs.",
+    "cs": "V noci se v garáži v Port Gellhorn připoj ke dvěma metalistům, nech se odvézt jejich dodávkou k ohni v lese a prostřílej se peklem až k Satanovu trůnu. Odměnou je trvale vyšší maximální zdraví, unikátní brokovnice Hellspawn Comshot 12, tričko Circles of Hell a nové motivy tetování."
+   },
+   "tags": [
+    "easter-egg",
+    "port-gellhorn",
+    "kelly",
+    "satan",
+    "boss",
+    "shotgun",
+    "health",
+    "tetovani"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Port Gellhorn hides one of the strangest side stories in GTA 6. Two metalheads spend their nights headbanging in a garage, and if you hang out with them, a painted van takes you to a bonfire in the woods – and from there straight to hell, where you have to knock Satan off his throne with a shotgun that never runs dry. It isn't part of the story, Jason and Lucia can both do it, and it pays out a permanent health boost.",
+      "cs": "Port Gellhorn skrývá jeden z nejpodivnějších vedlejších příběhů v GTA 6. Dva metalisti tu po nocích headbangují v garáži, a když s nimi chvíli posedíš, odveze tě pomalovaná dodávka k ohni v lese – a odtud rovnou do pekla, kde musíš brokovnicí s nekonečnou municí svrhnout Satana z trůnu. S příběhem to nesouvisí, zvládne to Jason i Lucia a odměnou je mimo jiné trvale vyšší zdraví."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where and when",
+      "cs": "Kde a kdy"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Port Gellhorn, Kelly County: a corner house on Gellhorn Ave in the north of town, close to the coast facing Draper Bay. It stands just north of the Kolt & Associates stash house and southwest of Hank's Waffles, and the wall says 'Welcome to the Hell hole'.",
+       "cs": "Port Gellhorn, Kelly County: rohový dům na Gellhorn Ave na severu města, kousek od pobřeží s výhledem na Draper Bay. Stojí kousek severně od skrýše Kolt & Associates a jihozápadně od Hank's Waffles a na zdi má nápis „Welcome to the Hell hole“."
+      },
+      {
+       "en": "Night only. When the event is on, the garage door is open, red light spills out and loud metal is playing. Guides give different windows (8 PM–5 AM, 10 PM–4 AM, midnight–4 AM) – between midnight and 4 AM it works according to all of them.",
+       "cs": "Jen v noci. Když je událost aktivní, jsou vrata garáže otevřená, ven proudí červené světlo a hraje hlasitý metal. Návody uvádějí různá okna (20:00–5:00, 22:00–4:00, půlnoc–4:00) – mezi půlnocí a čtvrtou ráno to podle všech funguje."
+      },
+      {
+       "en": "Go alone. With your partner in tow the garage stays shut, so split up first.",
+       "cs": "Přijď sám. S parťákem zůstane garáž zavřená, takže se nejdřív rozdělte."
+      },
+      {
+       "en": "Jason and Lucia can both do it. Most guides say it opens from Chapter 2 (PowerPyx lists no chapter requirement), so if the garage stays closed in Chapter 1, move the story on.",
+       "cs": "Zvládne to Jason i Lucia. Většina návodů uvádí, že se otevře od 2. kapitoly (PowerPyx žádnou podmínku neuvádí), takže když je garáž v 1. kapitole zavřená, posuň se v příběhu."
+      },
+      {
+       "en": "Door shut even at night? Leave the area and come back a little later.",
+       "cs": "Vrata jsou zavřená i v noci? Odjeď z okolí a za chvíli se vrať."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Step by step",
+      "cs": "Postup krok za krokem"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Walk into the garage. Two metalheads, Dave and Beelzebub, sit on the couch. Talk to them and keep it friendly: pick the positive answers, say you like the music, take the beer and don't mock them.",
+       "cs": "Vejdi do garáže. Na gauči sedí dva metalisti, Dave a Beelzebub. Dej se s nimi do řeči a buď přátelský: vybírej kladné odpovědi, pochval hudbu, vezmi si pivo a nedělej si z nich legraci."
+      },
+      {
+       "en": "Sit down with them and wait. After a few minutes their friend Steve – 'the serpent' – pulls up in a painted van. Go to the back of the van and choose Get In.",
+       "cs": "Sedni si k nim a čekej. Za pár minut přijede jejich kamarád Steve – „had“ – v pomalované dodávce. Jdi k zadním dveřím dodávky a vyber Get In."
+      },
+      {
+       "en": "The van takes you to a campsite in the woods outside Port Gellhorn, with a bonfire and a carved wooden throne. When the metalheads start chanting about a pretender on his dark throne, stand by the fire and hold L2/LT to look into the flames.",
+       "cs": "Dodávka tě odveze na tábořiště v lese za Port Gellhornem, kde hoří oheň a stojí vyřezávaný dřevěný trůn. Až metalisti začnou zpívat o uzurpátorovi na temném trůnu, postav se k ohni a podržením L2/LT se zadívej do plamenů."
+      },
+      {
+       "en": "You wake up in hell with a shotgun that never runs out of ammo. Fight through three burning areas full of demons; glowing portals take you from one to the next. Keep moving and shoot the small demons that sprint at you first – they're the most dangerous.",
+       "cs": "Probudíš se v pekle s brokovnicí, které nikdy nedojdou náboje. Probojuj se třemi hořícími oblastmi plnými démonů; z jedné do druhé tě přenesou zářící portály. Pořád se hýbej a jako první střílej malé démony, kteří se na tebe rozbíhají – jsou nejnebezpečnější."
+      },
+      {
+       "en": "The last portal leads to Satan's throne. How to beat him is below.",
+       "cs": "Poslední portál vede k Satanovu trůnu. Jak ho porazit, najdeš níže."
+      },
+      {
+       "en": "Once he's dead, you wake up at the campsite in daylight. Pick up the Hellspawn Comshot 12 lying by the wooden throne – it doesn't go into your loadout until you take it.",
+       "cs": "Po jeho porážce se probudíš za světla na tábořišti. Seber Hellspawn Comshot 12, která leží u dřevěného trůnu – do výbavy se ti sama nepřidá, dokud si ji nevezmeš."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "How to beat Satan",
+      "cs": "Jak porazit Satana"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Satan doesn't walk around or attack you directly. While his health bar is black he's shielded and your shots do nothing – instead he keeps summoning creatures, including bloated demons that explode when they get close.",
+      "cs": "Satan se nepohybuje a přímo neútočí. Dokud má ukazatel zdraví černý, je chráněný a tvoje rány nic nedělají – místo toho pořád vyvolává další stvoření, mimo jiné nafouklé démony, kteří u tebe vybuchnou."
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Kill what he summons, above all the exploding demons. Guides describe the creatures a little differently (exploding demons, black goats, sheep), but the rule is the same: thin out the summons until his bar turns red.",
+       "cs": "Zabíjej, co vyvolá, hlavně vybuchující démony. Návody ta stvoření popisují trochu jinak (vybuchující démoni, černé kozy, ovce), pravidlo je ale stejné: prořeď je, dokud ukazatel nezčervená."
+      },
+      {
+       "en": "While the bar is red, unload the shotgun into Satan. When it turns black again, clear the next wave and repeat until he falls.",
+       "cs": "Dokud je ukazatel červený, vyprázdni do Satana brokovnici. Až zase zčerná, vyčisti další vlnu a opakuj, dokud nepadne."
+      },
+      {
+       "en": "Circle the arena and keep your distance from the exploders. One blast in a crowd can take out several enemies at once.",
+       "cs": "Krouž po aréně a drž se od vybuchujících démonů dál. Jeden výbuch v hloučku dokáže sejmout několik nepřátel najednou."
+      },
+      {
+       "en": "Ammo is unlimited, so you never need to stop and look for more.",
+       "cs": "Munice je neomezená, takže nemusíš nic hledat ani šetřit."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "If you die in hell, you wake up at the campsite. Don't walk away: use the wooden throne (the Eat option) to go back in – you'll have to clear the first areas again. Leaving the campsite before Satan is dead ends the attempt with no rewards.",
+      "cs": "Když v pekle zemřeš, probudíš se na tábořišti. Neodcházej: u dřevěného trůnu vyber Eat a vrátíš se zpátky – první oblasti ale musíš projít znovu. Když tábořiště opustíš dřív, než Satan padne, pokus skončí bez odměny."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards",
+      "cs": "Odměny"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Reward",
+       "cs": "Odměna"
+      },
+      {
+       "en": "Note",
+       "cs": "Poznámka"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Permanent max-health boost",
+        "cs": "Trvale vyšší maximální zdraví"
+       },
+       {
+        "en": "Your maximum health goes up for good. No guide gives a confirmed figure.",
+        "cs": "Maximální zdraví se ti natrvalo zvýší. Ověřené číslo žádný návod neuvádí."
+       }
+      ],
+      [
+       {
+        "en": "Hellspawn Comshot 12",
+        "cs": "Hellspawn Comshot 12"
+       },
+       {
+        "en": "A unique version of the Goodwin Comshot 12 combat shotgun with a 7-round magazine. You can't modify it, and gun stores don't sell it.",
+        "cs": "Unikátní verze bojové brokovnice Goodwin Comshot 12 se zásobníkem na 7 nábojů. Nejde upravovat a v obchodech se zbraněmi ji nekoupíš."
+       }
+      ],
+      [
+       {
+        "en": "Circles of Hell top",
+        "cs": "Tričko Circles of Hell"
+       },
+       {
+        "en": "A new piece for your wardrobe.",
+        "cs": "Nový kus do šatníku."
+       }
+      ],
+      [
+       {
+        "en": "Demon tattoo designs",
+        "cs": "Motivy tetování s démony"
+       },
+       {
+        "en": "New designs you can then get at tattoo parlors.",
+        "cs": "Nové motivy, které si pak necháš udělat v tetovacích studiích."
+       }
+      ],
+      [
+       {
+        "en": "The metalheads' van",
+        "cs": "Dodávka metalistů"
+       },
+       {
+        "en": "Their painted Bravado van is a Standout Vehicle – PowerPyx lists it as the Fine Art Circles of Hell Youga. Scan it with WAiNK, or take it from outside the house afterwards.",
+        "cs": "Jejich pomalovaná dodávka Bravado patří mezi Standout Vehicles – PowerPyx ji uvádí jako Fine Art Circles of Hell Youga. Naskenuj ji ve WAiNK, nebo si ji potom vezmi před domem."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "No source mentions a trophy for this easter egg, and none says whether you can repeat it – so pick up the shotgun before you leave the campsite.",
+      "cs": "Žádný zdroj u téhle záhady neuvádí trofej ani to, jestli jde zopakovat – brokovnici si proto seber dřív, než z tábořiště odejdeš."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-health-stamina-and-training-strength-cardio",
+    "gta-6-kolt-associates-hideouts-safe-codes-la-cascara-motel",
+    "how-tattoo-shops-gta-6",
+    "rare-vehicles-and-unique-weapons-in-gta-6",
+    "rare-and-unique-cars-in-gta-6",
+    "gta-6-backrooms-easter-egg-lake-tallaloko-max-stamina-mind-maze"
+   ],
+   "sources": [
+    {
+     "title": "PowerPyx – GTA 6 Circles of Hell Easter Egg Walkthrough (December 24, 2026)",
+     "url": "https://www.powerpyx.com/gta-6-circles-of-hell-easter-egg-walkthrough"
+    },
+    {
+     "title": "Dot Esports – GTA 6 Satan fight: Circles of Hell location and Hellspawn shotgun (November 26, 2026)",
+     "url": "https://dotesports.com/gta/guides/gta-6-hell-satan-port-gellhorn"
+    },
+    {
+     "title": "MetaForge – GTA 6 Satan easter egg: permanent health and the free Hellspawn shotgun (updated December 13, 2026)",
+     "url": "https://metaforge.app/gta-6/gta-6-defeat-satan-guide"
+    },
+    {
+     "title": "Cut.pro – GTA 6 Satan: where to find Satan in Circles of Hell and how to beat him (November 26, 2026)",
+     "url": "https://cut.pro/en/blog/gta-6-hell-satan-circles-of-hell-2026"
+    },
+    {
+     "title": "Dexerto – GTA 6 Satan Easter egg: how to find and beat the Circles of Hell boss",
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/satan-easter-egg/"
+    }
+   ],
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "gta-6-prison-escape-tunnel-convict-kalinga-emancipator-stallion-120113",
+   "slug": {
+    "en": "gta-6-prison-tunnel-garage-code-120113-emancipator-stallion",
+    "cs": "tunel-z-veznice-v-gta-6-kod-garaze-120113-emancipator-stallion"
+   },
+   "chapter": "tajemstvi",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 prison escape tunnel: garage code 120113, the Convict Kalinga .50 and the Emancipator Stallion",
+    "cs": "Únikový tunel z věznice v GTA 6: kód garáže 120113, Convict Kalinga .50 a Emancipator Stallion"
+   },
+   "summary": {
+    "en": "A building just north of Leonida State Prison hides a failed escape tunnel. At its end lie a unique .50 pistol and a business card with code 120113, which opens a guarded garage west of Ambrosia with a tracker-free Stallion that has bulletproof tyres and windows.",
+    "cs": "Budova kousek severně od Leonida State Prison skrývá nepovedený únikový tunel. Na jeho konci leží unikátní pistole ráže .50 a vizitka s kódem 120113. Ten otevře hlídanou garáž západně od Ambrosie se Stallionem bez trackeru, který má neprůstřelné pneumatiky a okna."
+   },
+   "tags": [
+    "easter-egg",
+    "kelly",
+    "prison",
+    "garage-code",
+    "unique-weapon",
+    "unique-car",
+    "ambrosia"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Somebody tried to dig their way out of Leonida State Prison – and didn't make it. The tunnel is still there, and following it pays off twice: a unique hand cannon next to the would-be escapee, and a garage code that leads to the custom muscle car his accomplices had waiting for him.",
+      "cs": "Někdo se pokusil prokopat ven z Leonida State Prison – a nepovedlo se mu to. Tunel tam pořád je a vyplatí se ho projít hned dvakrát: vedle nešťastného uprchlíka leží unikátní těžká pistole a jeho vizitka tě dovede ke garáži s upraveným muscle carem, který pro něj komplicové chystali."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Part 1: the tunnel",
+      "cs": "1. část: tunel"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Head to the building just north of Leonida State Prison in Kelly County – Game Rant describes it as a red barn.",
+       "cs": "Zamiř k budově kousek severně od Leonida State Prison v Kelly County – Game Rant ji popisuje jako červenou stodolu."
+      },
+      {
+       "en": "Come alone. If the door won't open, your partner is with you – choose Split Up in the partner menu first.",
+       "cs": "Přijď sám. Když dveře nejdou otevřít, je s tebou parťák – nejdřív v nabídce parťáka vyber Split Up."
+      },
+      {
+       "en": "Go in through the side door. A workbench holds a map of the prison, and a hatch in the floor with a ladder leads down into the tunnel.",
+       "cs": "Vejdi bočními dveřmi. Na ponku leží mapa věznice a poklop v podlaze s žebříkem vede dolů do tunelu."
+      },
+      {
+       "en": "Follow the tunnel to the end. It's partly flooded and caved in, and at the dead end an inmate's body lies under fallen beams.",
+       "cs": "Projdi tunel až na konec. Je zčásti zatopený a zavalený a ve slepém konci leží pod spadlými trámy tělo vězně."
+      },
+      {
+       "en": "Pick up the Convict Kalinga .50 next to him and take the Anthony's Auto Repair business card. The garage code 120113 is on the back – the card is easy to miss, so don't leave without it.",
+       "cs": "Seber vedle něj Convict Kalinga .50 a vezmi si vizitku Anthony's Auto Repair. Na její zadní straně je kód garáže 120113 – vizitka se snadno přehlédne, tak bez ní neodcházej."
+      },
+      {
+       "en": "On the way back you overhear his accomplices talking about the failed escape, and the hatch above you is now boarded up. Shoot the planks to get out.",
+       "cs": "Cestou zpátky zaslechneš jeho komplice, jak se baví o nepovedeném útěku, a poklop nad tebou je teď zatlučený prkny. Prostřel je a dostaneš se ven."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Part 2: the garage with code 120113",
+      "cs": "2. část: garáž s kódem 120113"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Drive to the small house with a wooden garage just west of Ambrosia, on the Frogswater side of Kelly County.",
+       "cs": "Dojeď k malému domu s dřevěnou garáží kousek západně od Ambrosie, na straně k Frogswater v Kelly County."
+      },
+      {
+       "en": "Armed men guard the yard. Take them out or sneak past. Guns you pick up from them are only borrowed – you lose them if you die.",
+       "cs": "Dvůr hlídají ozbrojení muži. Vyřiď je, nebo se kolem nich proplíž. Zbraně, které po nich sebereš, máš jen půjčené – když zemřeš, přijdeš o ně."
+      },
+      {
+       "en": "Find the keypad on the side of the garage near the side door (guides place it slightly differently, so walk around the garage if you can't see it) and enter 120113.",
+       "cs": "Na boku garáže u bočních dveří najdi klávesnici (návody ji umisťují trochu různě, takže když ji nevidíš, obejdi garáž) a zadej 120113."
+      },
+      {
+       "en": "Inside waits the Classique Emancipator Stallion. It's locked and alarmed, so expect the alarm to go off when you break in.",
+       "cs": "Uvnitř čeká Classique Emancipator Stallion. Je zamčený a má alarm, takže počítej s tím, že se při vloupání rozječí."
+      },
+      {
+       "en": "Register it to keep it. It has no tracker, so Moses in Port Gellhorn will take it (if it's your first registration, it's free), and from Chapter 3 a Pay 'n' Spray can do it too. The vehicle scan lists $10,650 for registration. Until then it's only a temporary car that you lose if you die, get busted or restart.",
+       "cs": "Aby ti zůstal, zaregistruj ho. Nemá tracker, takže ho vezme Moses v Port Gellhornu (pokud je to tvoje první registrace, je zdarma), a od 3. kapitoly to zvládne i Pay 'n' Spray. Sken vozidla uvádí za registraci 10 650 $. Do té doby je to jen dočasné auto, o které přijdeš, když zemřeš, tě zatknou nebo restartuješ."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards",
+      "cs": "Odměny"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Reward",
+       "cs": "Odměna"
+      },
+      {
+       "en": "What you get",
+       "cs": "Co dostaneš"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Convict Kalinga .50",
+        "cs": "Convict Kalinga .50"
+       },
+       {
+        "en": "A unique version of the Fairview Kalinga .50 hand cannon. Game Rant mentions a flashlight attachment.",
+        "cs": "Unikátní verze těžké pistole Fairview Kalinga .50. Podle Game Rant má svítilnu."
+       }
+      ],
+      [
+       {
+        "en": "Classique Emancipator Stallion",
+        "cs": "Classique Emancipator Stallion"
+       },
+       {
+        "en": "A custom '68 Classique Stallion convertible with its own paint job, nitrous already fitted and no tracker. Its tyres and windows are bulletproof – but it has no roof, so you're still exposed from above. Sell value: $2,900.",
+        "cs": "Upravený kabriolet '68 Classique Stallion s vlastním lakem, namontovaným nitrem a bez trackeru. Pneumatiky a okna má neprůstřelné – střechu ale nemá, takže shora jsi pořád zranitelný. Prodejní cena: 2 900 $."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Forgot the code? GTA BOOM found a photo of the card in your phone's Gallery, in the Clues folder.",
+      "cs": "Zapomněl jsi kód? GTA BOOM našel fotku vizitky v telefonu v Galerii, ve složce Clues."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Guides don't say which chapter the tunnel opens in. If the building stays locked even when you're alone, carry on with the story and try again later.",
+      "cs": "Návody neuvádějí, od které kapitoly je tunel přístupný. Když zůstane budova zamčená, i když jsi sám, pokračuj v příběhu a zkus to později."
+     }
+    }
+   ],
+   "related": [
+    "rare-vehicles-and-unique-weapons-in-gta-6",
+    "gta-6-trackers-and-registration-how-to-keep",
+    "how-to-steal-cars-in-gta-6-waink",
+    "vid-hidden-weapon-variants-chapter-1-names",
+    "rare-and-unique-cars-in-gta-6",
+    "gta-6-circles-of-hell-satan-easter-egg-hellspawn-comshot"
+   ],
+   "sources": [
+    {
+     "title": "Game Rant – GTA 6: Prison Tunnel Mystery Guide (Bulletproof Car & Unique Desert Eagle) (December 16, 2026)",
+     "url": "https://gamerant.com/gta-6-prison-break-tunnel-mystery-solution-code-bulletproof-car/"
+    },
+    {
+     "title": "GTA BOOM – GTA 6 Classique Emancipator Stallion location and garage code (updated December 19, 2026)",
+     "url": "https://www.gtaboom.com/gta-6-classique-emancipator-stallion-location-ae82"
+    },
+    {
+     "title": "AlcastHQ – GTA 6 Emancipator Stallion: garage code 120113 and location (December 18, 2026)",
+     "url": "https://alcasthq.com/gta-6-emancipator-stallion/"
+    },
+    {
+     "title": "GTALAB – Prison escape tunnel: Convict Kalinga .50 and the Emancipator Stallion (updated December 23, 2026)",
+     "url": "https://www.gtalab.gg/en/guides/convict-kalinga-prison-tunnel-emancipator-stallion"
+    }
+   ],
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "gta-6-backrooms-easter-egg-lake-tallaloko-max-stamina-mind-maze",
+   "slug": {
+    "en": "gta-6-backrooms-easter-egg-max-stamina-mind-maze-tattoo",
+    "cs": "backrooms-v-gta-6-kontejner-u-lake-tallaloko-vydrz-a-tetovani"
+   },
+   "chapter": "tajemstvi",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 Backrooms easter egg: the Lake Tallaloko container, max stamina and the Mind Maze tattoo",
+    "cs": "Backrooms v GTA 6: kontejner u Lake Tallaloko, vyšší výdrž a tetování Mind Maze"
+   },
+   "summary": {
+    "en": "An open orange shipping container at an excavation site on Lake Tallaloko hides a mystery item marked ???. Try it and you end up in a Backrooms-style maze – find your way out for a permanent max-stamina boost and the Mind Maze tattoo.",
+    "cs": "Otevřený oranžový kontejner na výkopišti u Lake Tallaloko skrývá záhadnou věc označenou ???. Vyzkoušej ji a ocitneš se v bludišti ve stylu Backrooms – když z něj najdeš cestu ven, získáš trvale vyšší maximální výdrž a tetování Mind Maze."
+   },
+   "tags": [
+    "easter-egg",
+    "lummox",
+    "lake-tallaloko",
+    "backrooms",
+    "stamina",
+    "tetovani"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "about 10 min",
+    "cs": "asi 10 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Fans call it the Backrooms, after the internet horror legend; others call it the mushroom trip. Either way, a shipping container on the shore of Lake Tallaloko sends Jason on a short hallucination through endless rooms, floating containers and flooded corridors – and it's one of the few ways to raise your maximum stamina for good.",
+      "cs": "Fanoušci tomu říkají Backrooms podle internetové hororové legendy, jiní zase houbový trip. Tak či onak, lodní kontejner na břehu Lake Tallaloko pošle Jasona na krátkou halucinaci nekonečnými místnostmi, plovoucími kontejnery a zatopenými chodbami – a je to jeden z mála způsobů, jak si natrvalo zvýšit maximální výdrž."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where to find it",
+      "cs": "Kde ho najdeš"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Lummox County: the excavation site on the east shore of Lake Tallaloko, a short way north of Millport. Look for boxes, pallets and a short row of shipping containers.",
+       "cs": "Lummox County: výkopiště na východním břehu Lake Tallaloko, kousek severně od Millportu. Hledej bedny, palety a krátkou řadu lodních kontejnerů."
+      },
+      {
+       "en": "The right one is the open orange container on the right side of the site. The locked yellow container nearby is the wrong one.",
+       "cs": "Správný je otevřený oranžový kontejner na pravé straně výkopiště. Zamčený žlutý kontejner opodál to není."
+      },
+      {
+       "en": "It's available shortly after the prologue as Jason. PowerPyx and GTA Boss say Lucia can do it too once she's playable; other guides only show Jason.",
+       "cs": "Za Jasona je přístupný krátce po prologu. Podle PowerPyx a GTA Boss to zvládne i Lucia, jakmile za ni můžeš hrát; ostatní návody ukazují jen Jasona."
+      },
+      {
+       "en": "Any time of day works. In daylight a few people drink outside the container – just walk past them. At night floodlights light up the site.",
+       "cs": "Funguje to v kteroukoli denní dobu. Přes den před kontejnerem popíjí pár lidí – prostě je obejdi. V noci výkopiště osvětlují reflektory."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Step by step",
+      "cs": "Postup krok za krokem"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Save in a safehouse first – once the trip starts there's no way to quit, you have to finish the route.",
+       "cs": "Nejdřív ulož hru v úkrytu – jakmile trip začne, nedá se odejít a musíš trasu dokončit."
+      },
+      {
+       "en": "Walk to the far end of the orange container and interact with the item marked ??? on the table. A short scene plays, the hallucination begins and the door shuts behind you.",
+       "cs": "Dojdi na konec oranžového kontejneru a interaguj s věcí označenou ??? na stole. Spustí se krátká scéna, začne halucinace a dveře se za tebou zavřou."
+      },
+      {
+       "en": "Go from container to container until you reach a circuit breaker. Switching it changes the lights and opens the way on.",
+       "cs": "Procházej z kontejneru do kontejneru, až narazíš na jistič. Když ho přepneš, změní se světla a otevře se cesta dál."
+      },
+      {
+       "en": "Cross the floating logs, then climb the big room of floating containers using the pallets and logs. The exit at the very top is fake – it drops you into water.",
+       "cs": "Přejdi po plovoucích kládách a pak po paletách a kládách vyšplhej nahoru ve velké místnosti s plovoucími kontejnery. Východ úplně nahoře je falešný – spadneš z něj do vody."
+      },
+      {
+       "en": "Swim on through the flooded containers without dawdling – most guides say your breath is limited here – and get past the burning container to the last door.",
+       "cs": "Bez zdržování plav dál zatopenými kontejnery – podle většiny návodů ti tu dochází dech – a proklouzni kolem hořícího kontejneru k posledním dveřím."
+      },
+      {
+       "en": "At the high ledge, take the Jump prompt. Jason comes round back at the table in the container, and a lot of in-game time has passed.",
+       "cs": "Na vysoké římse potvrď výzvu Jump. Jason se probere zpátky u stolu v kontejneru a venku mezitím uběhlo hodně herního času."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Rewards",
+      "cs": "Odměny"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "A permanent boost to your maximum stamina.",
+       "cs": "Trvale vyšší maximální výdrž."
+      },
+      {
+       "en": "The Mind Maze tattoo, a design for the left leg.",
+       "cs": "Tetování Mind Maze, motiv na levou nohu."
+      },
+      {
+       "en": "No cash and, according to GTA Scoop, no trophy.",
+       "cs": "Žádné peníze a podle GTA Scoop ani trofej."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "The route takes about ten minutes. Guides describe the item differently – a pill, a box of food, mushrooms – but whatever it is, it's the only thing on that table marked ???.",
+      "cs": "Celá trasa zabere asi deset minut. Návody tu věc popisují různě – pilulka, krabička s jídlem, houby – ať je to cokoli, je to jediná věc na tom stole označená ???."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Sources disagree on two details: whether you can actually run out of breath in the flooded section, and whether Lucia can do it. The location and the rewards match across all of them.",
+      "cs": "Zdroje se rozcházejí ve dvou detailech: jestli ti v zatopené části opravdu může dojít dech a jestli to zvládne i Lucia. Místo a odměny se ale shodují u všech."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-health-stamina-and-training-strength-cardio",
+    "gta-6-evergreen-cabin-code-7304-tallaloko-knife",
+    "how-tattoo-shops-gta-6",
+    "gta-6-circles-of-hell-satan-easter-egg-hellspawn-comshot",
+    "gta-6-pet-cemetery-ghost-cat-gomez-zombie-deer-tattoo"
+   ],
+   "sources": [
+    {
+     "title": "Game Rant – This strange GTA 6 easter egg takes you to the Backrooms (November 22, 2026)",
+     "url": "https://gamerant.com/gta-6-where-to-find-the-backrooms-dimension/"
+    },
+    {
+     "title": "Zero1 Gaming – GTA 6 Backrooms easter egg: how to enter and escape (November 25, 2026)",
+     "url": "https://zero1gaming.io/guides/gta-6-backrooms-easter-egg-how-to-enter-and-escape"
+    },
+    {
+     "title": "GTA6Info wiki – Backrooms Easter Egg (edited November 29, 2026)",
+     "url": "https://gta6info.com/wiki/Backrooms_Easter_Egg"
+    },
+    {
+     "title": "NoobFeed – GTA 6 Backrooms easter egg (December 3, 2026)",
+     "url": "https://www.noobfeed.com/articles/gta-6-backrooms-easter-egg"
+    },
+    {
+     "title": "Every Easter Egg – Backrooms easter egg in GTA 6 (updated December 23, 2026)",
+     "url": "https://everyeasteregg.com/egg/backrooms"
+    }
+   ],
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "gta-6-mill-station-radar-base-experimental-drug-max-health",
+   "slug": {
+    "en": "gta-6-mill-station-radar-base-experimental-drug-max-health",
+    "cs": "radarova-zakladna-mill-station-v-gta-6-experimental-drug-a-vyssi-zdravi"
+   },
+   "chapter": "tajemstvi",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 Mill Station Radar Base: where to find the Experimental Drug for max health",
+    "cs": "Radarová základna Mill Station v GTA 6: kde najít Experimental Drug pro vyšší zdraví"
+   },
+   "summary": {
+    "en": "A guarded radar base in Grassrivers, just north of Watson Bay, hides a lab with an Experimental Drug. Sneak in over the roofs, take it from the tray next to the reclining chair, and whoever takes it gets a permanent boost to max health. A scoped Hostile Super400 shotgun and an office safe are in the same building.",
+    "cs": "Hlídaná radarová základna v Grassrivers kousek severně od Watson Bay skrývá laboratoř s látkou Experimental Drug. Proplíž se dovnitř přes střechy, vezmi ji z podnosu vedle polohovacího křesla a ten, kdo ji užije, má natrvalo vyšší maximální zdraví. Ve stejné budově najdeš i brokovnici Hostile Super400 s puškohledem a trezor v kanceláři."
+   },
+   "tags": [
+    "easter-egg",
+    "grassrivers",
+    "mariana",
+    "robbery",
+    "health",
+    "zdravi"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "medium",
+   "time": {
+    "en": "about 15 min",
+    "cs": "asi 15 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Mill Station Radar Base is a walled compound with old concrete radar towers right by the main road in Grassrivers (Mariana County), just north of Watson Bay. The map shows it as a robbery opportunity, but the real prize isn't the cash: a lab inside holds an Experimental Drug that raises your maximum health for good. MetaForge lists it as available in any chapter.",
+      "cs": "Mill Station Radar Base je obehnaný areál se starými betonovými radarovými věžemi hned u hlavní silnice v Grassrivers (Mariana County), kousek severně od Watson Bay. Mapa ho ukazuje jako příležitost k loupeži, jenže hlavní cenou nejsou peníze: v laboratoři uvnitř leží Experimental Drug, který ti natrvalo zvýší maximální zdraví. Podle MetaForge je přístupný v kterékoli kapitole."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Before you go",
+      "cs": "Než vyrazíš"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Switch to the character who should get the boost. Only the one who takes the drug gets the extra health, and Xbox & Play says only one of the two can take it – pick whoever you play most.",
+       "cs": "Přepni na postavu, která má bonus dostat. Vyšší zdraví získá jen ten, kdo látku užije, a podle Xbox & Play ji může vzít jen jeden z dvojice – vyber toho, za koho hraješ nejvíc."
+      },
+      {
+       "en": "Bring a suppressed weapon. Guards in body armor patrol the yard and the building, and the scientists in the lab call for help if they panic.",
+       "cs": "Vezmi si zbraň s tlumičem. Po dvoře i budově hlídkují strážní v neprůstřelných vestách a vědci v laboratoři v panice přivolají pomoc."
+      },
+      {
+       "en": "Make a manual save nearby so you can retry if it all goes loud. An off-road vehicle parked by the fence makes the getaway easier.",
+       "cs": "Ulož si hru poblíž, ať to můžeš zkusit znovu, kdyby se rozjela přestřelka. Terénní auto zaparkované u plotu ti usnadní útěk."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "How to get in",
+      "cs": "Jak se dostat dovnitř"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Leave the main gate alone – guards stand right behind it. Park on the road outside the fence instead.",
+       "cs": "Hlavní bránu vynech – hned za ní stojí stráže. Zaparkuj radši na silnici za plotem."
+      },
+      {
+       "en": "Climb a dumpster or trash can by the outer wall and get onto the roofs above the yard. Guides start from different sides (GTA BOOM from the south behind the yellow barricades, VULKK and Mobalytics from the north wall); what matters is staying up high.",
+       "cs": "Vylez po kontejneru nebo popelnici u vnější zdi na střechy nad dvorem. Návody začínají z různých stran (GTA BOOM z jihu za žlutými zátarasy, VULKK a Mobalytics od severní zdi); důležité je zůstat nahoře."
+      },
+      {
+       "en": "Cross the rooftops to the main building and go down the ladder or through the roof hatch into the storage room. Inside, the map switches to a floor plan of the building.",
+       "cs": "Přejdi po střechách k hlavní budově a slez po žebříku nebo poklopem ve střeše do skladu. Uvnitř se mapa přepne na půdorys budovy."
+      },
+      {
+       "en": "Thin out the guards before you head for the lab: whistle to lure them one at a time and knock them out. Don't go through the east doors into the chemists' lab while guards are still up – you'll be spotted.",
+       "cs": "Než vyrazíš do laboratoře, prořeď stráže: hvízdni, vylákej je po jednom a omráč je. Dokud jsou strážní na nohou, nechoď východními dveřmi do laboratoře chemiků – všimnou si tě."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where the Experimental Drug is",
+      "cs": "Kde leží Experimental Drug"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Head for the small test room on the east side of the lab section. Look for a reclining, dentist-style chair with a metal tray or cart next to it. The prompt reads Experimental Drug – the piles of pills on the lab tables are ordinary loot you can sell. Take it and a message confirms that your max health has increased.",
+      "cs": "Míř do malé testovací místnosti na východní straně laboratoře. Hledej polohovací křeslo jako od zubaře a vedle něj kovový podnos nebo vozík. Výzva zní Experimental Drug – hromádky prášků na laboratorních stolech jsou obyčejná kořist na prodej. Vezmi si ji a hra ti oznámí, že se zvýšilo maximální zdraví."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Other loot in the base",
+      "cs": "Další kořist v základně"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Hostile Super400 – a scoped shotgun variant in the storage room where you come in.",
+       "cs": "Hostile Super400 – varianta brokovnice s puškohledem ve skladu, kudy vlezeš dovnitř."
+      },
+      {
+       "en": "A small office safe: guides report roughly $5,000 to $9,000 together with the cash lying around.",
+       "cs": "Malý trezor v kanceláři: podle návodů v něm je i s penězi, které se válí kolem, zhruba $5 000 až 9 000."
+      },
+      {
+       "en": "Pills on the lab tables – loot you can sell.",
+       "cs": "Prášky na laboratorních stolech – kořist na prodej."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "If shots are fired, don't hang around: climb the nearest wall and drive off before the police arrive.",
+      "cs": "Když padnou výstřely, nezdržuj se: přelez nejbližší zeď a ujeď dřív, než dorazí policie."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Guides disagree on the details – which wall to climb, exactly where the shotgun lies and how much is in the safe. Mobalytics' page description even says stamina, but its own text, the in-game message and every other guide say max health.",
+      "cs": "V detailech se návody rozcházejí – přes kterou zeď lézt, kde přesně leží brokovnice a kolik je v trezoru. Popis stránky Mobalytics dokonce zmiňuje výdrž, jenže jeho vlastní text, hláška ve hře i všechny ostatní návody mluví o maximálním zdraví."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-health-stamina-and-training-strength-cardio",
+    "gta-6-circles-of-hell-satan-easter-egg-hellspawn-comshot",
+    "gta-6-iguana-shooting-contest-max-focus",
+    "how-fence-stolen-loot-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "GTA BOOM – How to Get the Max Health Upgrade at Mill Station Radar Base in GTA 6 (updated December 18, 2026)",
+     "url": "https://www.gtaboom.com/gta-6-mill-station-radar-base-robbery-67f4"
+    },
+    {
+     "title": "VULKK – GTA 6 Mill Station Radar Base Robbery, Max Health Upgrade (December 19, 2026)",
+     "url": "https://vulkk.com/2026/12/19/how-to-rob-mill-station-radar-base-and-get-a-maximum-health-upgrade-in-gta-6/"
+    },
+    {
+     "title": "MetaForge – GTA 6 Permanent Max Health Upgrade: Experimental Drug Location (updated December 20, 2026)",
+     "url": "https://metaforge.app/gta-6/gta-6-experimental-drug-max-health"
+    },
+    {
+     "title": "Mobalytics – GTA 6 Mill Station Radar Base Easter Egg Guide (updated December 20, 2026)",
+     "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-mill-station-radar-base-easter-egg"
+    },
+    {
+     "title": "Xbox & Play – Experimental Drug in GTA 6: Should Jason or Lucia Take It?",
+     "url": "https://xboxplay.games/gta-6/gta-6-where-to-find-the-experimental-drug-max-health-77862"
+    },
+    {
+     "title": "Insider Gaming – All GTA 6 Permanent Stat Boosts For Health, Focus & Stamina (December 24, 2026)",
+     "url": "https://insider-gaming.com/gta-6-permanent-stat-boost/"
+    }
+   ],
+   "updated": "2026-12-26"
   }
  ]
 }
