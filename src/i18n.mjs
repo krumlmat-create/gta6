@@ -793,3 +793,6 @@ T.pl.vk = {
 };
 // Odkaz pod seznamem zdrojů na pravidla ověřování (stránka O webu) – důvěryhodnost (od 26. 12. 2026)
 T.en.howVerify = 'How we verify: two independent sources, own words, labelled spoilers'; T.cs.howVerify = 'Jak ověřujeme: dva nezávislé zdroje, vlastní slova, označené spoilery'; T.pl.howVerify = 'Jak weryfikujemy: dwa niezależne źródła, własne słowa, oznaczone spoilery';
+Object.assign(T.en.vk, { mapH: 'Codes on the map', mapLead: 'Every code with a known area as a pin on Leonida, colored by type. Click a pin to type it on the keypad.', mapStage: 'Codes on a 3D map of Leonida. Arrow keys turn the map, Tab moves between pins.', byArea: 'By area' });
+Object.assign(T.cs.vk, { mapH: 'Kódy na mapě', mapLead: 'Každý kód se známou oblastí jako špendlík na Leonidě, barva podle typu. Klikni na špendlík a kód se vyťuká na klávesnici.', mapStage: 'Kódy na 3D mapě Leonidy. Šipky otáčí mapou, Tab přechází mezi špendlíky.', byArea: 'Podle oblasti' });
+Object.assign(T.pl.vk, { mapH: 'Kody na mapie', mapLead: 'Każdy kod ze znanym obszarem jako pinezka na Leonidzie, kolor według typu. Kliknij pinezkę, a kod wpisze się na klawiaturze.', mapStage: 'Kody na mapie 3D Leonidy. Strzałki obracają mapę, Tab przechodzi między pinezkami.', byArea: 'Według obszaru' });
