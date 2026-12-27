@@ -225,3 +225,12 @@ Zdroje: [ConquestCapped – interaktivní mapa](https://conquestcapped.com/guide
 - Lépe: široké pokrytí témat (~150 článků) v jasných kategoriích, sekce o redakčních zásadách („Why trust…“).
 - Hůř: jen seznam odkazů bez mapy, filtrů, hledání a postupu; affiliate bannery se slevou na hru; aspoň jeden odkaz vede na špatný článek.
 - Pro nás: naše stránka O webu by mohla mít podobný odstavec „proč nám věřit“ (zdroje, dva nezávislé zdroje, štítky ověřeno/hlášeno) – zařazeno do backlogu.
+
+## Denní aktualizace 27. 12. 2026: Scarface, loď duchů, By Invitation Only, Project Rumba a staří dvojníci
+
+Zdroje: GTA BOOM, Insider Gaming, Rare Thief, TheGamer, KeenGamer, GTA Playbook, PowerPyx (25. 12.), games.gg, HeistAtlas, GTA Scoop, VGTimes a Power Up Gaming (25.–26. 12.). Odkazy jsou u jednotlivých návodů.
+
+- Lépe než konkurence: každý z nich má jen svou verzi postupu (u Scarface se pět návodů rozchází v čase, schodech i dveřích, u lodi duchů v typu nože). My uvádíme, na čem se shodnou, a rozpory pojmenujeme. Navíc máme špendlíky na mapě (motel i auto u Scarface, maják, Capri, kanál se Želvami ninja, Eager Beaver), tabulku tajných variant zbraní s odkazy, kód 090607 v Trezoru kódů, záznamy na Nástěnce záhad a ve Fámách a faktech a češtinu s polštinou.
+- Hůř než konkurence: Insider Gaming, GTA BOOM a GTA Playbook mají u Scarface, lodi duchů a Želv ninja vlastní video nebo obrázky. U nás je video jen u Project Rumba (100% Guides). Kanály ostatních videí nástroj neověřil, protože YouTube odmítl automatické čtení.
+- Staří dvojníci: zpravodajské weby (VGTimes, Power Up Gaming, The GTA 6 News) mají jen článek. My máme strukturovaný návod se stavem „hlášeno“, oddělenými teoriemi a tvrzením o bunkru 3612 ve Fámách a faktech.
+- Další kroky: doplnit ověřená videa k lodi duchů a By Invitation Only, až půjde přečíst kanál. Zvážit návody ze seznamu GTA Playbook, které zatím nemáme: Mario block, Killer Karen, Merman (+3 % Focus), La Llorona (+1 % Focus), Silent Hill hotel (kód 955214), Domestobot a Spaceship House. U každého je potřeba druhý zdroj.

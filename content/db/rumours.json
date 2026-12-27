@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "sources": [
   "https://www.vice.com/en/article/gta-6-pc-release-date-ps5-controller-rumor/",
   "https://www.dexerto.com/gta/gta-6-pc-speculation-picks-up-after-rockstar-test-apps-appear-on-steam-3435338/",
@@ -152,6 +152,16 @@
    "note": {"en": "Announced at the ceremony on 10 December.", "cs": "Vyhlášeno na ceremoniálu 10. prosince."},
    "guide": "gta-6-game-awards-2026-game-of-the-year",
    "sources": ["https://outsidergaming.com/gta-6-online-release-date/"]
+  },
+  {
+   "id": "other-clones-bunker-3612",
+   "topic": "other",
+   "state": "rumour",
+   "date": "2026-12-27",
+   "claim": {"en": "Jason and Lucia are clones, and the real ones lie in a secret bunker behind the code 3612", "cs": "Jason a Lucia jsou klony a ti skuteční leží v tajném bunkru za kódem 3612"},
+   "note": {"en": "A viral social media post made the claim, and VGTimes repeated the bunker story on 25 December. No guide has found the bunker and Rockstar hasn't commented. What is real: older doubles of Jason and Lucia can ambush you near the Eager Beaver gas station in the Port Gellhorn area.", "cs": "Tvrdil to virální příspěvek na sociálních sítích a VGTimes historku o bunkru zopakoval 25. prosince. Žádný návod bunkr nenašel a Rockstar se nevyjádřil. Skutečné je tohle: u benzinky Eager Beaver v okolí Port Gellhorn tě můžou přepadnout starší dvojníci Jasona a Lucie."},
+   "guide": "gta-6-old-jason-lucia-doubles-eager-beaver-ambush",
+   "sources": ["https://vgtimes.com/gaming-news/178748-players-discover-aged-up-clones-of-jason-and-lucia-in-gta-6.html", "https://powerupgaming.co.uk/2026/12/26/gta-6-players-attacked-old-clones-jason-lucia/"]
   }
  ]
 }

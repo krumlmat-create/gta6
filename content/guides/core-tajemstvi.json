@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "articles": [
   {
    "id": "gta-6-collectibles-and-100-completion-exactly",
@@ -1416,25 +1416,35 @@
    "chapter": "tajemstvi",
    "kind": "guide",
    "title": {
-    "en": "More GTA 6 easter eggs: Dexter's apartment, the conspiracy house, the tower egg and a Liberty City ship",
-    "cs": "Další easter eggy: Dexterův byt, dům konspirátora, vajíčko z věže a loď z Liberty City"
+    "en": "More GTA 6 easter eggs: the Ninja Turtles' sewer, Dexter's apartment, the conspiracy house and a Liberty City ship",
+    "cs": "Další easter eggy: kanál Želv ninja, Dexterův byt, dům konspirátora a loď z Liberty City"
    },
    "summary": {
-    "en": "Verified hidden details players have found since launch: a nod to the TV series Dexter, the garage of a man who knows he lives in a video game, a literal \"Easter egg\" on a radio mast and a ship straight out of GTA IV.",
-    "cs": "Ověřené skryté detaily, které hráči našli od vydání: odkaz na seriál Dexter, garáž muže, který ví, že žije ve hře, doslovné „velikonoční vajíčko“ na stožáru a loď jako vystřiženou z GTA IV."
+    "en": "Verified hidden details players have found since launch: the Ninja Turtles hiding in a storm drain, a nod to the TV series Dexter, the garage of a man who knows he lives in a video game, a literal \"Easter egg\" on a radio mast and a ship straight out of GTA IV.",
+    "cs": "Ověřené skryté detaily, které hráči našli od vydání: Želvy ninja schované v dešťovém kanálu, odkaz na seriál Dexter, garáž muže, který ví, že žije ve hře, doslovné „velikonoční vajíčko“ na stožáru a loď jako vystřiženou z GTA IV."
    },
    "tags": [
     "easter-egg",
     "secrets",
     "vice-city",
     "liberty-city",
-    "hamlet"
+    "hamlet",
+    "ninja-turtles",
+    "tmnt",
+    "lake-tallaloko"
    ],
    "spoiler": false,
    "status": "confirmed",
    "difficulty": null,
    "time": null,
    "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "The Ninja Turtles' sewer: at the southern end of Lake Tallaloko in East Lummox County, by the dam and north of Millport, a storm drain empties out right below the M7 weed grow. Park by the road, hop the guardrail and walk down the concrete slope (or the steps by the brick pump house) to the outflow. At night – after 10 PM is the safe bet – four turtles and a big rat sit on the east side next to two empty pizza boxes, under green ooze leaking from a crack; by day you'll only find the pizza boxes. Walk in slowly, or the rat runs off. Scan the ooze with WAiNK: it's the Intriguing Substance in the Curiosities set. There's no trophy, but TechWiser points out a The Legends of Ratface card by a chair up the stairs above the drain.",
+      "cs": "Kanál Želv ninja: na jižním konci Lake Tallaloko v East Lummox County, u přehrady a severně od Millportu, ústí přímo pod pěstírnou M7 dešťový kanál. Zaparkuj u silnice, přelez svodidla a sejdi po betonovém svahu (nebo po schodech u cihlové čerpací stanice) k výtoku. V noci – jistota je po 22:00 – sedí na východní straně čtyři želvy a velká krysa vedle dvou prázdných krabic od pizzy a nad nimi z praskliny vytéká zelený sliz; ve dne tam najdeš jen krabice. Přibližuj se pomalu, jinak krysa uteče. Sliz naskenuj ve WAiNK: je to Intriguing Substance ze sady Curiosities. Trofej za to není, ale TechWiser upozorňuje na kartu ze sady The Legends of Ratface u židle nahoře na schodech nad kanálem."
+     }
+    },
     {
      "type": "p",
      "text": {
@@ -1534,9 +1544,25 @@
     {
      "title": "Cut.pro – GTA 6 CONSUME: the message in the neon signs (December 23, 2026)",
      "url": "https://cut.pro/en/blog/gta-6-consume-neon-signs-they-live-2026"
+    },
+    {
+     "title": "VICE – How to find the GTA 6 TMNT easter egg (November 25, 2026)",
+     "url": "https://www.vice.com/en/article/gta-6-tmnt-easter-egg-location/"
+    },
+    {
+     "title": "Insider Gaming – How to find the Teenage Mutant Ninja Turtles easter egg in GTA 6 (December 9, 2026)",
+     "url": "https://insider-gaming.com/gta-6-teenage-mutant-ninja-turtles-easter-egg/"
+    },
+    {
+     "title": "TechWiser – GTA 6 Teenage Mutant Ninja Turtles easter egg location (December 16, 2026)",
+     "url": "https://techwiser.com/gta-6-teenage-mutant-ninja-turtles-easter-egg-location/"
+    },
+    {
+     "title": "GTA Playbook – GTA 6 easter eggs: Ninja Turtles location and every secret (updated December 27, 2026)",
+     "url": "https://gtaplaybook.com/gta6/answers/easter-eggs/"
     }
    ],
-   "updated": "2026-12-24",
+   "updated": "2026-12-27",
    "legacyId": "dalsi-easter-eggy",
    "related": [
     "gta-6-pet-cemetery-ghost-cat-gomez-zombie-deer-tattoo"
@@ -3751,12 +3777,12 @@
    "chapter": "tajemstvi",
    "kind": "guide",
    "title": {
-    "en": "President Russo's bunkers in GTA 6: all codes, Russo's 1922 and the free Hauners Ridgway",
-    "cs": "Bunkry prezidenta Russa v GTA 6: všechny kódy, Russo's 1922 a Hauners Ridgway zdarma"
+    "en": "President Russo's bunkers in GTA 6: all codes, the free Hauners Ridgway and the Project Rumba puzzle",
+    "cs": "Bunkry prezidenta Russa v GTA 6: všechny kódy, Hauners Ridgway zdarma a hádanka Project Rumba"
    },
    "summary": {
-    "en": "A secret trail with no map marker: a veteran in Downtown Vice City, an apartment in Little Cuba and two bunkers, ending with the armored car players call the free tank. Every code (010317, 2975, 085355), every step and what the Ridgway can and can't do.",
-    "cs": "Tajná stopa bez značky na mapě: veterán v Downtown Vice City, byt v Little Cuba a dva bunkry, na jejichž konci čeká obrněný vůz, kterému hráči říkají tank zdarma. Všechny kódy (010317, 2975, 085355), všechny kroky a co Ridgway umí a neumí."
+    "en": "A secret trail with no map marker: a veteran in Downtown Vice City, an apartment in Little Cuba and two bunkers, ending with the armored car players call the free tank – and Project Rumba, a brainwashing puzzle that pays out a permanent Focus boost and the Brainwasher 1922. Every code (010317, 2975, 085355, 090607), every step and what the Ridgway can and can't do.",
+    "cs": "Tajná stopa bez značky na mapě: veterán v Downtown Vice City, byt v Little Cuba a dva bunkry, na jejichž konci čeká obrněný vůz, kterému hráči říkají tank zdarma – a Project Rumba, hádanka s vymýváním mozku, za kterou dostaneš trvale vyšší Focus a pistoli Brainwasher 1922. Všechny kódy (010317, 2975, 085355, 090607), všechny kroky a co Ridgway umí a neumí."
    },
    "tags": [
     "bunker",
@@ -3768,7 +3794,11 @@
     "russos-1922",
     "cold-war-556",
     "sharktooth-island",
-    "iaa-black-site"
+    "iaa-black-site",
+    "project-rumba",
+    "brainwashing",
+    "brainwasher-1922",
+    "focus"
    ],
    "spoiler": false,
    "status": "confirmed",
@@ -3778,8 +3808,8 @@
     {
      "type": "p",
      "text": {
-      "en": "President Russo's bunkers is one of the best-hidden secrets in GTA 6. Nothing marks it on the map: the trail leads from a veteran in Downtown Vice City to an apartment in Little Cuba and on to two bunkers. Your reward is a unique pistol, an assault rifle and the Hauners Ridgway, a WWII-era armored car with a turret that fires explosive shells. GTABase files it under Strangers & Freaks, and you can play it as Jason or Lucia.",
-      "cs": "Bunkry prezidenta Russa patří k nejlépe schovaným tajemstvím GTA 6. Na mapě je nic neoznačuje: stopa vede od veterána v Downtown Vice City do bytu v Little Cuba a odtud do dvou bunkrů. Odměnou je unikátní pistole, útočná puška a Hauners Ridgway – obrněný vůz z doby druhé světové války s věží, která střílí výbušné granáty. GTABase tuhle linku řadí mezi Strangers & Freaks a projít ji můžeš za Jasona i za Lucii."
+      "en": "President Russo's bunkers is one of the best-hidden secrets in GTA 6. Nothing marks it on the map: the trail leads from a veteran in Downtown Vice City to an apartment in Little Cuba and on to two bunkers. Your reward is a unique pistol, an assault rifle and the Hauners Ridgway, a WWII-era armored car with a turret that fires explosive shells; the follow-up, Project Rumba, adds a second pistol and a permanent Focus boost. GTABase files it under Strangers & Freaks, and you can play it as Jason or Lucia.",
+      "cs": "Bunkry prezidenta Russa patří k nejlépe schovaným tajemstvím GTA 6. Na mapě je nic neoznačuje: stopa vede od veterána v Downtown Vice City do bytu v Little Cuba a odtud do dvou bunkrů. Odměnou je unikátní pistole, útočná puška a Hauners Ridgway – obrněný vůz z doby druhé světové války s věží, která střílí výbušné granáty; navazující Project Rumba přidá druhou pistoli a trvale vyšší Focus. GTABase tuhle linku řadí mezi Strangers & Freaks a projít ji můžeš za Jasona i za Lucii."
      }
     },
     {
@@ -3801,8 +3831,8 @@
        "cs": "K prvnímu bunkru potřebuješ loď (nebo delší plavání) a ve druhém se ti bude hodit baterka."
       },
       {
-       "en": "Codes at a glance: bunker door 010317, safe 2975, hatch 085355.",
-       "cs": "Kódy v kostce: dveře bunkru 010317, trezor 2975, poklop 085355."
+       "en": "Codes at a glance: bunker door 010317, safe 2975, hatch 085355; in Project Rumba, door 090607 and the password President Russo 0612.",
+       "cs": "Kódy v kostce: dveře bunkru 010317, trezor 2975, poklop 085355; v Project Rumba dveře 090607 a heslo President Russo 0612."
       }
      ]
     },
@@ -3937,11 +3967,84 @@
      }
     },
     {
+     "type": "h",
+     "text": {
+      "en": "4. Project Rumba: the brainwashing puzzle",
+      "cs": "4. Project Rumba: hádanka s vymýváním mozku"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "The trail doesn't end with the armored car. Once you've taken the Ridgway and the rifle, go back to the Black Site's control room and press the other button on the terminal – not the one that opened the vehicle bay. A room off the corridor now has a TV switched on and a chair marked ???. Sit down (hold R2 on PS5, RT on Xbox) and you're pulled into a first-person simulation. Guides call it the brainwashing puzzle; Game Rant and gta6.house name the program M1 Ultra.",
+      "cs": "Obrněným vozem stopa nekončí. Až si odvezeš Ridgway a pušku, vrať se do řídicí místnosti Black Site a stiskni na terminálu druhé tlačítko – ne to, které otevřelo garáž s vozidly. V místnosti u chodby teď běží televize a stojí tam křeslo označené ???. Posaď se (podrž R2 na PS5, RT na Xboxu) a ocitneš se v simulaci z pohledu první osoby. Návody jí říkají hádanka s vymýváním mozku; Game Rant a gta6.house program nazývají M1 Ultra."
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "The simulation is a facility built around one looping corridor, and you can only walk forward. The clock behind the reception desk is your time machine: interact with it to switch between the clean past and the ruined future.",
+       "cs": "Simulace je zařízení postavené kolem jediné smyčky chodby a jít se dá jen dopředu. Hodiny za recepcí jsou tvůj stroj času: interakcí s nimi přepínáš mezi čistou minulostí a zpustošenou budoucností."
+      },
+      {
+       "en": "Four red phones tell the story, two in the past and two in the future.",
+       "cs": "Příběh vyprávějí čtyři červené telefony, dva v minulosti a dva v budoucnosti."
+      },
+      {
+       "en": "Keypad door (past): 090607. The digits hang above the beds in the room you wake up in, and Focus shows white trails to them – but you can simply type the code.",
+       "cs": "Dveře s klávesnicí (minulost): 090607. Číslice visí nad postelemi v místnosti, kde se probudíš, a Focus k nim ukáže bílé stopy. Kód ale můžeš rovnou zadat."
+      },
+      {
+       "en": "Computer password (in the room behind that door): President Russo 0612, entered with the D-pad.",
+       "cs": "Heslo do počítače (v místnosti za těmi dveřmi): President Russo 0612, zadává se směrovými tlačítky."
+      },
+      {
+       "en": "Choose Find the Source on the computer to open the lab door in the future. In the lab, inspect the photo (L2) and hold R2 until the screen edges turn red: the case below the photo holds a pistol.",
+       "cs": "Na počítači zvol Find the Source a v budoucnosti se otevřou dveře laboratoře. Tam si prohlédni fotku (L2) a drž R2, dokud okraje obrazovky nezčervenají: v kufříku pod fotkou leží pistole."
+      },
+      {
+       "en": "Back at the computer, Break the Cycle opens the red doors.",
+       "cs": "Zpátky u počítače otevře volba Break the Cycle červené dveře."
+      }
+     ]
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Have the pistol drawn before you step through the red doors.",
+       "cs": "Než projdeš červenými dveřmi, měj pistoli v ruce."
+      },
+      {
+       "en": "President Russo sprints down the hallway. You have to take him down for good before he reaches the end – a wound does not count, so aim for the head.",
+       "cs": "Chodbou proběhne prezident Russo. Musíš ho definitivně zastavit dřív, než doběhne na konec – zranění nestačí, takže miř na hlavu."
+      },
+      {
+       "en": "Walk through the door at the end of the hall. You wake up in the TV room, and the Brainwasher 1922 pistol is lying by the TV.",
+       "cs": "Projdi dveřmi na konci chodby. Probudíš se v místnosti s televizí a vedle ní leží pistole Brainwasher 1922."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Rewards: a permanent Focus boost and the Brainwasher 1922, a unique pistol. TheGamer and Gfinity also mention a new Brainwashed tattoo design at tattoo parlors; GTA Scoop couldn't confirm it.",
+      "cs": "Odměny: trvale vyšší Focus a Brainwasher 1922, unikátní pistole. TheGamer a Gfinity zmiňují i nový motiv tetování Brainwashed v tetovacích salonech; GTA Scoop ho potvrdit nedokázal."
+     }
+    },
+    {
      "type": "tip",
      "text": {
-      "en": "The secret doesn't end with the armored car. Once you've collected the rewards, play the Black Site recording again: a new button in the control room starts a follow-up called Project Rumba. We're leaving its details out of this guide.",
-      "cs": "Obrněným vozem to nekončí. Až si vezmeš odměny, pusť si nahrávku v Black Site znovu: nové tlačítko v řídicí místnosti spustí navazující úkol Project Rumba. Jeho podrobnosti v tomhle návodu neprozrazujeme."
+      "en": "If Russo gets away or survives, the attempt fails. According to GTA Scoop the loop resets and you go again from the chair, but save before you sit down just in case.",
+      "cs": "Když Russo uteče nebo přežije, pokus nevyjde. Podle GTA Scoop se smyčka vrátí na začátek a zkusíš to znovu z křesla, pro jistotu si ale před usednutím ulož hru."
      }
+    },
+    {
+     "type": "video",
+     "youtubeId": "ejO0FV44d1k",
+     "title": "GTA 6 Kill the President Easter Egg MK Ultra (Bunker + Brainwasher 1922 Pistol)",
+     "creator": "100% Guides"
     }
    ],
    "related": [
@@ -3987,9 +4090,33 @@
     {
      "title": "Dexerto – GTA 6 glitch lets players register a tank and customize it",
      "url": "https://www.dexerto.com/gta/gta-6-glitch-lets-players-register-a-tank-and-they-can-even-customize-it-3437273/"
+    },
+    {
+     "title": "TheGamer – How to solve the President Russo brainwashing puzzle in GTA 6 (November 30, 2026)",
+     "url": "https://www.thegamer.com/grand-theft-auto-6-president-russo-brainwashing-puzzle-bunker-safe-code-location-how-to-solve-guide/"
+    },
+    {
+     "title": "Gfinity Esports – GTA 6: how to complete the brainwashing easter egg, all codes and location (updated December 8, 2026)",
+     "url": "https://www.gfinityesports.com/article/gta-6-how-to-complete-the-brainwashing-easter-egg-all-codes-location"
+    },
+    {
+     "title": "GTA Scoop – GTA 6 brainwashing puzzle: how to kill President Russo (updated December 5, 2026)",
+     "url": "https://gtascoop.com/guides/gta-6-brainwashing-puzzle/"
+    },
+    {
+     "title": "Game Rant – How to assassinate the president in GTA 6 (brainwashing) (November 22, 2026)",
+     "url": "https://gamerant.com/gta-6-brainwashing-puzzle-assassinate-president-guide/"
+    },
+    {
+     "title": "gta6.house – GTA 6 brainwashing quest (updated November 28, 2026)",
+     "url": "https://gta6.house/guides/gta-6-brainwashing-quest-assassinate-president-russo"
+    },
+    {
+     "title": "YouTube – GTA 6 Kill the President Easter Egg MK Ultra (100% Guides)",
+     "url": "https://www.youtube.com/watch?v=ejO0FV44d1k"
     }
    ],
-   "updated": "2026-12-18"
+   "updated": "2026-12-27"
   },
   {
    "id": "gta-6-vice-city-portal-easter-egg-tommy-vercetti-shirt",
@@ -6217,6 +6344,540 @@
     }
    ],
    "updated": "2026-12-26"
+  },
+  {
+   "id": "gta-6-scarface-easter-egg-little-friend-w-10-sunlite-motel",
+   "slug": {
+    "en": "gta-6-scarface-easter-egg-little-friend-w-10-sunlite-motel",
+    "cs": "easter-egg-scarface-v-gta-6-little-friend-w-10-a-sunlite-motel"
+   },
+   "chapter": "tajemstvi",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 Scarface easter egg: how to get the Little Friend W-10, Tony's shirt and the Cereza Manana",
+    "cs": "Easter egg Scarface v GTA 6: jak získat Little Friend W-10, Tonyho košili a Cereza Manana"
+   },
+   "summary": {
+    "en": "Show up at the Sunlite Motel in Ocean Beach between noon and 1 PM and GTA 6 replays the aftermath of a famous Scarface scene: a getaway car speeds off, a locked room upstairs opens and the Little Friend W-10 SMG is yours. The getaway car, with Tony's Hawaiian shirt in the trunk, is parked on Waxman Island.",
+    "cs": "Přijeď do Sunlite Motelu v Ocean Beach mezi polednem a jednou hodinou a GTA 6 ti přehraje dohru slavné scény ze Zjizvené tváře: únikové auto zmizí, zamčený pokoj v patře se otevře a samopal Little Friend W-10 je tvůj. Únikové auto s Tonyho havajskou košilí v kufru pak najdeš na Waxman Island."
+   },
+   "tags": [
+    "easter-egg",
+    "scarface",
+    "little-friend-w-10",
+    "ocean-beach",
+    "sunlite-motel",
+    "weapon-variant",
+    "cereza-manana",
+    "waxman-island"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "about 10 min",
+    "cs": "asi 10 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "The Scarface easter egg is a tribute to Tony Montana, the hero of the 1983 film – the SMG you get is named after his most famous line. It comes in three parts: a scene that only plays out around midday at the Sunlite Motel in Ocean Beach, the room it unlocks with the Little Friend W-10 inside, and the getaway car on Waxman Island with Tony's shirt in the trunk. Nothing marks it on the map and no mission starts.",
+      "cs": "Easter egg Scarface je pocta Tonymu Montanovi, hrdinovi Zjizvené tváře z roku 1983 – samopal, který získáš, nese jméno podle jeho nejslavnější hlášky. Má tři části: scénu, která se v Sunlite Motelu v Ocean Beach odehraje jen kolem poledne, pokoj, který se po ní otevře a ve kterém leží Little Friend W-10, a únikové auto na Waxman Island s Tonyho košilí v kufru. Na mapě ho nic neoznačuje a žádná mise se nespustí."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where and when",
+      "cs": "Kde a kdy"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Where: the Sunlite Motel on the Ocean Beach strip, opposite the Muscle Sands outdoor gym on the beach. Bobby Hurricane's diner, with its red awning and café tables, takes up the ground floor, and the Atlantis Hotel and the Cortez Hotel are next door.",
+       "cs": "Kde: Sunlite Motel na nábřeží Ocean Beach, naproti venkovní posilovně Muscle Sands na pláži. V přízemí je bistro Bobby Hurricane's s červenou markýzou a stolky venku, hned vedle stojí hotely Atlantis a Cortez."
+      },
+      {
+       "en": "When: between 12:00 and 1:00 PM in-game. All five guides we checked include that hour; some say it still worked at 2 or 3 PM, but the window is short, so don't count on it.",
+       "cs": "Kdy: mezi 12:00 a 13:00 herního času. Tuhle hodinu uvádí všech pět návodů, které jsme prošli; podle některých to šlo ještě ve 14:00 nebo v 15:00, okno je ale krátké, tak na to nespoléhej."
+      },
+      {
+       "en": "Who: GTA BOOM and gta6.house triggered it as Jason, on his own. No guide ties it to a chapter, and Rare Thief even did it on a save after the credits. Leave your partner out of it to be safe.",
+       "cs": "Za koho: GTA BOOM a gta6.house ho spustili za Jasona bez parťáka. Žádný návod ho nespojuje s konkrétní kapitolou a Rare Thief ho zvládl dokonce na pozici po titulcích. Pro jistotu jeď bez parťáka."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Don't stand outside the motel waiting for noon. Wait a few blocks away and drive up just after 12:00 – gta6.house says that's more reliable.",
+      "cs": "Nečekej na poledne přímo před motelem. Počkej o pár bloků dál a přijeď těsně po 12:00 – podle gta6.house to funguje spolehlivěji."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "How to trigger the scene",
+      "cs": "Jak spustit scénu"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Park off the main road. Rare Thief found that a car left at the curb right in front of the diner can stop the scene from starting – if one is there, drive away and come back.",
+       "cs": "Zaparkuj mimo hlavní silnici. Rare Thief zjistil, že auto stojící u obrubníku přímo před bistrem může spuštění scény zablokovat – pokud tam nějaké stojí, odjeď a vrať se."
+      },
+      {
+       "en": "Take the stairs behind the motel sign and the café tables up to the walkway on the upper floor. The first door on the right is locked – try it anyway, most guides do.",
+       "cs": "Vyjdi po schodech za cedulí motelu a stolky kavárny na pavlač v patře. První dveře vpravo jsou zamčené – stejně je zkus, většina návodů to dělá."
+      },
+      {
+       "en": "Walk past the other rooms to the far end of the walkway and go down the stairs there – not the ones you came up. Follow the narrow passage out to the sidewalk on the main road.",
+       "cs": "Projdi kolem ostatních pokojů až na konec pavlače a sejdi tamními schody – ne těmi, kterými jsi přišel. Úzkou uličkou dojdi na chodník u hlavní silnice."
+      },
+      {
+       "en": "Watch the street: a red convertible tears off and a man in a yellow shirt is left lying in the road. That's the signal.",
+       "cs": "Sleduj ulici: rudý kabriolet prudce odjede a na silnici zůstane ležet muž ve žluté košili. To je znamení."
+      },
+      {
+       "en": "Go back up the stairs you used the first time. The locked door is now broken open.",
+       "cs": "Vrať se nahoru schody, kterými jsi šel poprvé. Zamčené dveře jsou teď vyražené."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "The guides walk around the building in slightly different ways (Rare Thief uses the white metal stairs in the back alley), but the pattern never changes: try the locked door, leave the building a different way, watch the getaway, come back.",
+      "cs": "Návody obcházejí budovu trochu jinak (Rare Thief používá bílé kovové schody v zadní uličce), postup je ale pořád stejný: zkus zamčené dveře, opusť budovu jinudy, počkej na únik auta a vrať se."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What's in the room",
+      "cs": "Co je v pokoji"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Little Friend W-10 – a compact SMG with a built-in suppressor that goes in your sidearm slot. It lies on the floor just inside the door; check your weapon wheel to make sure you picked it up.",
+       "cs": "Little Friend W-10 – kompaktní samopal s vestavěným tlumičem, který patří do slotu na boční zbraň. Leží na zemi hned za dveřmi; ve výběru zbraní si ověř, že ho opravdu máš."
+      },
+      {
+       "en": "Cash on the table to the left. GTA BOOM also found a Moreland 850 shotgun by the bed.",
+       "cs": "Peníze na stole vlevo. GTA BOOM tam u postele našel i brokovnici Moreland 850."
+      },
+      {
+       "en": "The bathroom recreates the film's most notorious scene. It's gory, and there's nothing in it you need.",
+       "cs": "Koupelna napodobuje nejznámější scénu filmu. Je krvavá a nic v ní nepotřebuješ."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Tony's shirt and car on Waxman Island",
+      "cs": "Tonyho košile a auto na Waxman Island"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Drive to the south shore of Waxman Island, the small island on the causeway to Ocean Beach. The boat ramp is behind The Savannah Restaurant & Bar.",
+       "cs": "Jeď na jižní břeh Waxman Island, malého ostrova na hrázi do Ocean Beach. Rampa pro lodě je za restaurací The Savannah Restaurant & Bar."
+      },
+      {
+       "en": "The red Albany Cereza Manana convertible is parked by the water, next to a boat on a trailer.",
+       "cs": "U vody stojí rudý kabriolet Albany Cereza Manana vedle lodi na přívěsu."
+      },
+      {
+       "en": "Break into the trunk and take the Hawaiian Shirt. It goes straight into your wardrobe under shirts – Rare Thief lists it as a red tiger-print Hawaiian shirt you can wear open or over a white tank top.",
+       "cs": "Vylom kufr a vezmi si Hawaiian Shirt. Uloží se rovnou do šatníku mezi košile – Rare Thief ji popisuje jako červenou havajskou košili s tygřím vzorem, kterou můžeš nosit rozepnutou nebo přes bílé tílko."
+      },
+      {
+       "en": "Keep the car if you like: it isn't locked and has no tracker. You can sell it for $1,550 or register it at a Pay 'n' Spray for $4,900.",
+       "cs": "Auto si klidně nech: není zamčené a nemá sledovač. Můžeš ho prodat za $1 550, nebo ho za $4 900 zaregistrovat v Pay 'n' Spray."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Nothing happened? Check the clock (12:00–1:00 PM), make sure you left the building by the far stairs and not the ones you came up, move any car parked at the curb and try alone. If the hour slips away, reload a save from before noon or come back the next day.",
+      "cs": "Nic se nestalo? Zkontroluj čas (12:00–13:00), ujisti se, že jsi z budovy vyšel vzdálenějšími schody, a ne těmi, kterými jsi přišel, odstraň auto stojící u obrubníku a zkus to sám. Když hodina uteče, nahraj pozici z doby před polednem, nebo přijď další den."
+     }
+    }
+   ],
+   "related": [
+    "vid-hidden-weapon-variants-chapter-1-names",
+    "gta-6-trackers-and-registration-how-to-keep",
+    "how-change-clothes-gta-6",
+    "gta-6-vice-city-portal-easter-egg-tommy-vercetti-shirt",
+    "more-gta-6-easter-eggs-dexter-s-apartment"
+   ],
+   "sources": [
+    {
+     "title": "Game Rant – GTA 6 Scarface easter egg: Little Friend SMG location (November 25, 2026)",
+     "url": "https://gamerant.com/gta-6-scarface-tony-montana-little-friend-smg-location-easter-egg/"
+    },
+    {
+     "title": "GTA BOOM – GTA 6 Scarface easter egg: how to get the Little Friend W-10 (updated November 28, 2026)",
+     "url": "https://www.gtaboom.com/gta-6-scarface-easter-egg-little-friend-w10-be00"
+    },
+    {
+     "title": "Insider Gaming – How to find and trigger the Scarface easter egg in GTA 6 (December 9, 2026)",
+     "url": "https://insider-gaming.com/how-to-find-and-trigger-the-scarface-easter-egg-in-gta-6-little-friend-w-10-smg-free-shirt-vehicle/"
+    },
+    {
+     "title": "Rare Thief – GTA VI Scarface easter egg not working? How to trigger it (updated December 23, 2026)",
+     "url": "https://rarethief.com/gta-vi-scarface-easter-egg-guide/"
+    },
+    {
+     "title": "gta6.house – GTA 6 Scarface easter egg: get the Little Friend W-10 (updated December 15, 2026)",
+     "url": "https://gta6.house/guides/gta-6-scarface-easter-egg-little-friend-w-10"
+    },
+    {
+     "title": "GTA Playbook – GTA 6 easter eggs: Ninja Turtles location and every secret (updated December 27, 2026)",
+     "url": "https://gtaplaybook.com/gta6/answers/easter-eggs/"
+    }
+   ],
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "gta-6-ghost-ship-haunted-lighthouse-cursed-knife",
+   "slug": {
+    "en": "gta-6-ghost-ship-haunted-lighthouse-cursed-knife",
+    "cs": "lod-duchu-v-gta-6-strasidelny-majak-st-lucia-a-cursed-knife"
+   },
+   "chapter": "tajemstvi",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 Ghost Ship: the haunted St. Lucia Lighthouse and how to get the Cursed Knife",
+    "cs": "Loď duchů v GTA 6: strašidelný maják St. Lucia a jak získat Cursed Knife"
+   },
+   "summary": {
+    "en": "After dark, two ghostly keepers argue on top of the St. Lucia Lighthouse on Little Hardin Island. Follow the old photo and the logbook, dive where the fog kills your engine and take the Cursed Knife from a skeleton on the seabed – then climb back up to see the ghost ship for a few seconds.",
+    "cs": "Po setmění se na vrcholu majáku St. Lucia na ostrově Little Hardin Island hádají dva přízrační strážci. Jdi po stopě staré fotky a deníku, ponoř se tam, kde ti v mlze zhasne motor, a vezmi Cursed Knife od kostlivce na mořském dně – pak vylez zpátky nahoru a na pár vteřin uvidíš loď duchů."
+   },
+   "tags": [
+    "easter-egg",
+    "ghost-ship",
+    "lighthouse",
+    "cursed-knife",
+    "little-hardin-island",
+    "leonard",
+    "scuba",
+    "weapon-variant",
+    "night"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "medium",
+   "time": {
+    "en": "about 30 min at night",
+    "cs": "asi 30 min v noci"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "The St. Lucia Lighthouse stands on the northern tip of Little Hardin Island, off Leonida's north-east coast in Leonard County. By day it's just scenery. At night it tells one of GTA 6's best ghost stories – two keepers, a chest pulled out of the sea and a little boat that never made it back – and the reward is a unique knife you have to dive for.",
+      "cs": "Maják St. Lucia stojí na severním cípu ostrova Little Hardin Island u severovýchodního pobřeží Leonidy v Leonard County. Ve dne je to jen kulisa. V noci ale vypráví jeden z nejlepších duchařských příběhů GTA 6 – dva strážci majáku, truhla vytažená z moře a loďka, která se už nevrátila – a odměnou je unikátní nůž, pro který se musíš potopit."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What you need",
+      "cs": "Co budeš potřebovat"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Night. Land around 11 PM and be at the top of the tower by midnight; most players finish between midnight and 3 AM. Nothing happens in daylight.",
+       "cs": "Noc. Přistaň kolem 23:00 a o půlnoci buď nahoře na věži; většina hráčů to stihne mezi půlnocí a třetí ráno. Ve dne se nic nestane."
+      },
+      {
+       "en": "A boat or a jet ski – no road leads to the island. KeenGamer sets off from the docks behind the Pay 'n' Spray in Waning Sands and heads north.",
+       "cs": "Loď, nebo vodní skútr – na ostrov nevede silnice. KeenGamer vyráží z mola za Pay 'n' Spray ve Waning Sands a pluje na sever."
+      },
+      {
+       "en": "Scuba gear and a metal detector. You pick both up on the island (step 4); the Key Cloner is only needed if you want to drive the boat they come from. Diving itself unlocks with Kenton after Island Dreams.",
+       "cs": "Potápěčská výstroj a detektor kovů. Obojí najdeš přímo na ostrově (krok 4); Key Cloner potřebuješ, jen pokud chceš odjet lodí, na které leží. Samotné potápění se odemkne u Kentona po misi Island Dreams."
+      },
+      {
+       "en": "Who: TheGamer and gta6.house did it from Chapter 3 with Jason and suggest going alone. GTA Playbook says it works for Jason or Lucia, with or without your partner.",
+       "cs": "Za koho: TheGamer a gta6.house to hráli od 3. kapitoly za Jasona a radí jet sám. Podle GTA Playbook to funguje za Jasona i za Lucii, s parťákem i bez něj."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Step by step",
+      "cs": "Krok za krokem"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Moor at the dock by the lighthouse and climb the tower: the outside stairs, then a long ladder and a short one up to the gallery. Two ghostly keepers are arguing up there, and one of them goes over the railing.",
+       "cs": "Přistaň u mola pod majákem a vylez na věž: po venkovním schodišti, pak po dlouhém a krátkém žebříku až na ochoz. Nahoře se hádají dva přízrační strážci a jeden z nich přepadne přes zábradlí."
+      },
+      {
+       "en": "Climb back down. At the foot of the stairs lies an old photo of two keepers; the back names them as Frank Pudney and Godfrey Asher and dates it 1909.",
+       "cs": "Slez dolů. U paty schodiště leží stará fotka dvou strážců; na zadní straně stojí jména Frank Pudney a Godfrey Asher a rok 1909."
+      },
+      {
+       "en": "Cross to the small islet just west of the lighthouse and force the door of the stone house. A logbook drops by the fireplace. It tells of a chest hauled up from the sea, storms that kept returning around 1:30 AM and a plan to give the chest back to the water.",
+       "cs": "Přejdi na malý ostrůvek kousek západně od majáku a vylom dveře kamenného domku. U krbu vypadne deník. Píše se v něm o truhle vylovené z moře, o bouřích, které se vracely kolem půl druhé ráno, a o plánu vrátit truhlu zpátky do vody."
+      },
+      {
+       "en": "Take the scuba gear and the metal detector from the fishing boat at the jetty north of the islet.",
+       "cs": "Z rybářské lodi u mola severně od ostrůvku si vezmi potápěčskou výstroj a detektor kovů."
+      },
+      {
+       "en": "Head out east of the lighthouse and circle at a steady speed until fog rolls over the water. Voices start whispering and your engine dies – this is the spot. No fog? Loop around the top of the island and try again.",
+       "cs": "Vyjeď na moře východně od majáku a krouži stálou rychlostí, dokud se nad vodou neobjeví mlha. Ozvou se šepotající hlasy a motor zhasne – tady to je. Mlha nepřišla? Objeď severní cíp ostrova a zkus to znovu."
+      },
+      {
+       "en": "Dive and let the metal detector guide you – it's pitch black down there at night. On the seabed lies a small wooden boat with a skeleton. Pick up the Cursed Knife next to it (L1 on PS5, LB on Xbox).",
+       "cs": "Ponoř se a řiď se detektorem kovů – v noci je pod vodou úplná tma. Na dně leží malá dřevěná loďka s kostlivcem. Vedle něj seber Cursed Knife (L1 na PS5, LB na Xboxu)."
+      },
+      {
+       "en": "Swim back to your boat – the engine starts again, though it can take a moment – and return to the top of the lighthouse. Look out to sea with binoculars: a green three-master appears on the horizon for a few seconds and then fades away.",
+       "cs": "Doplav zpátky k lodi – motor znovu naskočí, i když to může chvíli trvat – a vrať se na vrchol majáku. Rozhlédni se dalekohledem po moři: na obzoru se na pár vteřin objeví zelený trojstěžník a pak zmizí."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "None of the guides found a way to board the ghost ship, and you don't need to: the knife is the reward and the sighting ends the story. Stay on the gallery – if you go down for a closer look, you'll miss it.",
+      "cs": "Žádný návod nenašel způsob, jak se na loď duchů nalodit, a ani to není potřeba: odměnou je nůž a pohled na loď příběh uzavře. Zůstaň na ochozu – když sejdeš dolů, abys ji viděl zblízka, propásneš ji."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "The Cursed Knife",
+      "cs": "Cursed Knife"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "KeenGamer and GTA Playbook describe it as a unique melee variant of the knife: the same moves as the standard one, but with a strange blade covered in symbols, and KeenGamer mentions a green glow. GTA Playbook found no better stats. Game Rant is the only guide that calls it a throwing knife. Like other weapon variants it stays yours, and if it goes missing, you can take it out of a weapon locker.",
+      "cs": "KeenGamer a GTA Playbook ho popisují jako unikátní variantu nože na blízko: stejné pohyby jako u obyčejného nože, ale zvláštní čepel pokrytá symboly, KeenGamer navíc zmiňuje zelenou záři. Lepší vlastnosti GTA Playbook nenašel. Jako vrhací nůž ho označuje jen Game Rant. Stejně jako jiné varianty zbraní ti zůstane, a kdyby se ztratil, vezmeš si ho ze skříně na zbraně."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Ran out of night? You don't lose progress. Come back the next night – the fog returns even if you bring a different boat. Expect a storm on the way home.",
+      "cs": "Došla ti noc? O postup nepřijdeš. Vrať se další noc – mlha se vrátí, i když připluješ jinou lodí. Na cestě zpátky počítej s bouřkou."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "One guide claims the knife only works at night. No other source mentions it, so treat it as unconfirmed.",
+      "cs": "Jeden návod tvrdí, že nůž funguje jen v noci. Žádný jiný zdroj to nezmiňuje, takže to ber jako nepotvrzené."
+     }
+    }
+   ],
+   "related": [
+    "kenton-diving-treasure-shipwrecks-gta-6",
+    "vid-hidden-weapon-variants-chapter-1-names",
+    "how-get-a-boat-gta-6",
+    "how-get-key-cloner-gta-6",
+    "gta-6-atlantis-sunken-ruins-radio-message"
+   ],
+   "sources": [
+    {
+     "title": "TheGamer – Where to find the Cursed Knife in GTA 6 (December 10, 2026)",
+     "url": "https://www.thegamer.com/grand-theft-auto-6-haunted-lighthouse-ghost-ship-cursed-knife-location-guide/"
+    },
+    {
+     "title": "KeenGamer – GTA 6: Ghost Ship walkthrough and Cursed Knife location (December 7, 2026)",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-ghost-ship-walkthrough-and-cursed-knife-location/"
+    },
+    {
+     "title": "Game Rant – GTA 6 Ghost Ship easter egg location and walkthrough (November 23, 2026)",
+     "url": "https://gamerant.com/gta-6-ghost-ship-lighthouse-mystery-easter-egg/"
+    },
+    {
+     "title": "GTA Playbook – GTA 6 haunted lighthouse: Ghost Ship and Cursed Knife (updated December 24, 2026)",
+     "url": "https://gtaplaybook.com/gta6/answers/haunted-lighthouse/"
+    },
+    {
+     "title": "gta6.house – GTA 6 Cursed Knife location and haunted lighthouse (December 10, 2026)",
+     "url": "https://gta6.house/guides/gta-6-cursed-knife-haunted-lighthouse"
+    }
+   ],
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "gta-6-old-jason-lucia-doubles-eager-beaver-ambush",
+   "slug": {
+    "en": "gta-6-old-jason-lucia-doubles-eager-beaver-ambush",
+    "cs": "stari-dvojnici-jasona-a-lucie-v-gta-6-prepadeni-u-eager-beaver"
+   },
+   "chapter": "tajemstvi",
+   "kind": "guide",
+   "title": {
+    "en": "Old Jason and Lucia doubles in GTA 6: the 'clone' ambush at the Eager Beaver gas station",
+    "cs": "Staří dvojníci Jasona a Lucie v GTA 6: přepadení „klonů“ u benzinky Eager Beaver"
+   },
+   "summary": {
+    "en": "Since Christmas, players have been sharing clips of an older double of Jason or Lucia dragging them out of their car near the Eager Beaver gas station in the Port Gellhorn area. What we know about the encounter, how players are triggering it, what you get for winning – and which clone theories are only theories.",
+    "cs": "Od Vánoc hráči sdílejí klipy, ve kterých je u benzinky Eager Beaver v okolí Port Gellhorn vytáhne z auta starší dvojník Jasona nebo Lucie. Co o setkání víme, jak ho hráči spouštějí, co dostaneš za vítězství – a které teorie o klonech jsou jen teorie."
+   },
+   "tags": [
+    "easter-egg",
+    "random-encounter",
+    "port-gellhorn",
+    "kelly",
+    "clones",
+    "doubles",
+    "jason",
+    "lucia"
+   ],
+   "spoiler": false,
+   "status": "reported",
+   "difficulty": null,
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "On December 25, a short clip spread fast: an older, grey-haired version of the character you are playing walks up to your car, drags you out and attacks, yelling that they want their face back. Within a day VGTimes, The GTA 6 News and Power Up Gaming had picked it up, and GTA Playbook added it to its easter egg list as a random encounter by the Eager Beaver gas station.",
+      "cs": "25. prosince se rychle rozšířil krátký klip: k tvému autu přijde starší, šedivý dvojník postavy, za kterou zrovna hraješ, vytáhne tě ven a napadne tě s křikem, že chce zpátky svůj obličej. Během jediného dne o tom psaly VGTimes, The GTA 6 News i Power Up Gaming a GTA Playbook ho zařadil do svého seznamu easter eggů jako náhodné setkání u benzinky Eager Beaver."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where and how it happens",
+      "cs": "Kde a jak se to stane"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Where: by the Eager Beaver gas station in Kelly County, according to Power Up Gaming. GTA Playbook files it under Port Gellhorn, and VGTimes also places it at a gas station in the Port Gellhorn area.",
+       "cs": "Kde: u benzinky Eager Beaver v Kelly County, podle Power Up Gaming. GTA Playbook ho řadí k Port Gellhorn a VGTimes ho také popisuje u benzinky v okolí Port Gellhorn."
+      },
+      {
+       "en": "Who you meet: as Jason, a shirtless man with grey hair; as Lucia, a woman with greying blonde hair who comes at you with a knife. The double always matches the character you're playing.",
+       "cs": "Koho potkáš: za Jasona šedovlasého muže bez trička, za Lucii ženu s prošedivělými blond vlasy, která se na tebe vrhne s nožem. Dvojník vždycky odpovídá postavě, za kterou hraješ."
+      },
+      {
+       "en": "How players trigger it (Power Up Gaming): sit in a car near the gas station without moving, or keep driving past it. It isn't guaranteed and can take several tries.",
+       "cs": "Jak ho hráči spouštějí (Power Up Gaming): sedni si do auta poblíž benzinky a nehýbej se, nebo kolem ní opakovaně projížděj. Zaručené to není a může to chtít několik pokusů."
+      },
+      {
+       "en": "No chapter or time of day has been confirmed. One of the clips shows the attack at dawn, at about 5:30 AM in-game.",
+       "cs": "Kapitola ani denní doba zatím potvrzené nejsou. Jeden z klipů ukazuje útok za svítání, kolem 5:30 herního času."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What to do",
+      "cs": "Co dělat"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "You can't talk your way out of it – the double keeps attacking until one of you goes down. Win and, according to VGTimes and Power Up Gaming, it drops an adrenaline shot you can pick up. Nobody has reported losing money or their car.",
+      "cs": "Vymluvit se nedá – dvojník útočí, dokud jeden z vás nepadne. Když vyhraješ, podle VGTimes a Power Up Gaming po něm zůstane injekce adrenalinu, kterou můžeš sebrat. Nikdo zatím nehlásil, že by přišel o peníze nebo o auto."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Clones? What we actually know",
+      "cs": "Klony? Co opravdu víme"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Rockstar hasn't commented, and the game doesn't explain who the doubles are.",
+       "cs": "Rockstar se k tomu nevyjádřil a hra nevysvětluje, kdo dvojníci jsou."
+      },
+      {
+       "en": "Many players connect them to Dr Merle's 'Stop, Don't Flush!' strand (The Final Flush) and a theory that someone is harvesting the protagonists' DNA. That's speculation – nothing in the game confirms it.",
+       "cs": "Řada hráčů je spojuje s linkou Dr Merle a plakáty „Stop, Don't Flush!“ (The Final Flush) a s teorií, že někdo sbírá DNA hlavních postav. Jsou to spekulace – nic ve hře to nepotvrzuje."
+      },
+      {
+       "en": "A viral social media post claims the 'real' Jason and Lucia lie in a secret bunker behind the code 3612. None of the guides we checked has found such a bunker, so treat it as unverified.",
+       "cs": "Virální příspěvek na sociálních sítích tvrdí, že „skuteční“ Jason a Lucia leží v tajném bunkru za kódem 3612. Žádný z návodů, které jsme prošli, takový bunkr nenašel, takže to ber jako neověřené."
+      },
+      {
+       "en": "It isn't the first lookalike sighting: in late November, players shared clips of a different Jason and Lucia lookalike pair stopping them on the road and trying to take their car (BroBible, gta6hawk).",
+       "cs": "Nejde o první setkání s dvojníky: koncem listopadu hráči sdíleli klipy, ve kterých je na silnici zastavila jiná dvojice podobná Jasonovi a Lucii a pokusila se jim vzít auto (BroBible, gta6hawk)."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "So far the reports trace back to a handful of player clips, and nobody has published a reliable trigger. Save before you try – it may take a while.",
+      "cs": "Zatím všechny zprávy vycházejí z několika hráčských klipů a spolehlivý spouštěč nikdo nezveřejnil. Před pokusem si ulož hru – může to chvíli trvat."
+     }
+    }
+   ],
+   "related": [
+    "dr-merle-and-freddie-stamina-missions-gta-6",
+    "gta-6-health-body-armor-adrenaline-and-melee",
+    "gta-6-nancy-mystery-cell-tower-code-6156-crawler",
+    "gta-6-ufo-easter-egg-alien-abduction",
+    "more-gta-6-easter-eggs-dexter-s-apartment"
+   ],
+   "sources": [
+    {
+     "title": "VGTimes – Players discover aged-up clones of Jason and Lucia in GTA 6 (December 25, 2026)",
+     "url": "https://vgtimes.com/gaming-news/178748-players-discover-aged-up-clones-of-jason-and-lucia-in-gta-6.html"
+    },
+    {
+     "title": "Power Up Gaming – GTA 6 players are getting attacked by old clones of Jason and Lucia (December 26, 2026)",
+     "url": "https://powerupgaming.co.uk/2026/12/26/gta-6-players-attacked-old-clones-jason-lucia/"
+    },
+    {
+     "title": "The GTA 6 News – Aged Jason and Lucia clones ambush players in a random event (December 25, 2026)",
+     "url": "https://thegta6news.com/news/gta-6-aged-jason-lucia-clones-random-event"
+    },
+    {
+     "title": "GTA Playbook – GTA 6 easter eggs: Ninja Turtles location and every secret (updated December 27, 2026)",
+     "url": "https://gtaplaybook.com/gta6/answers/easter-eggs/"
+    },
+    {
+     "title": "BroBible – Older versions of Jason and Lucia roam the game and try to take your car (November 30, 2026)",
+     "url": "https://brobible.com/culture/article/leaked-versions-of-jason-lucia-in-grand-theft-auto-6/"
+    },
+    {
+     "title": "gta6hawk – Jason and Lucia lookalike NPCs found in GTA 6 (December 1, 2026)",
+     "url": "https://gta6hawk.com/gta-6-leaked-2022-models/"
+    }
+   ],
+   "updated": "2026-12-27"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "articles": [
   {
    "id": "pilot-pete-missions-gta-6",
@@ -10382,6 +10382,182 @@
     }
    ],
    "updated": "2026-12-26"
+  },
+  {
+   "id": "gta-6-by-invitation-only-capri-cops-secret-mission",
+   "slug": {
+    "en": "gta-6-by-invitation-only-capri-cops-secret-mission",
+    "cs": "by-invitation-only-v-gta-6-tajna-mise-s-policisty-z-capri"
+   },
+   "chapter": "aktivity",
+   "kind": "howto",
+   "title": {
+    "en": "By Invitation Only in GTA 6: how to start the secret Capri cops mission and get the CPD Moreland 850",
+    "cs": "By Invitation Only v GTA 6: jak spustit tajnou misi s policisty z Capri a získat CPD Moreland 850"
+   },
+   "summary": {
+    "en": "Get yourself arrested in Capri and the town's crooked cops don't take you to jail – they lock you in a cage at a remote house. Break out, get your gear and the unique CPD Moreland 850 shotgun back from the police SUV, and free the other prisoners for extra Focus.",
+    "cs": "Nech se v Capri zatknout a tamní zkorumpovaní policisté tě neodvezou do vězení, ale zavřou tě do klece v odlehlém domě. Utečeš, z policejního SUV si vezmeš zpátky výbavu i unikátní brokovnici CPD Moreland 850 a za osvobození ostatních vězňů dostaneš Focus navíc."
+   },
+   "tags": [
+    "capri",
+    "mariana",
+    "police",
+    "secret-mission",
+    "by-invitation-only",
+    "cpd-moreland-850",
+    "weapon-variant",
+    "focus",
+    "strangers-and-freaks"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "medium",
+   "time": {
+    "en": "about 15 min",
+    "cs": "asi 15 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "By Invitation Only has no map marker and no phone call. It starts when you let Capri's police arrest you: instead of a cell, you wake up in a cage in a house outside town, next to other prisoners and a gold-painted street performer. PowerPyx, games.gg and HeistAtlas file it with the Strangers & Freaks side stories, and PowerPyx counts it toward the trophy. Be warned that it's one of GTA 6's darker side stories, with people locked in cages and a killing that happens off-screen.",
+      "cs": "By Invitation Only nemá značku na mapě ani telefonát. Začne, když se necháš zatknout policií v Capri: místo v cele se probudíš v kleci v domě za městem, vedle dalších vězňů a pouliční umělkyně natřené zlatou barvou. PowerPyx, games.gg a HeistAtlas ji řadí k vedlejším příběhům Strangers & Freaks a PowerPyx ji započítává do trofeje. Připrav se, že jde o jeden z temnějších vedlejších příběhů GTA 6: lidé zavření v klecích a vražda, která se odehraje mimo záběr."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "How to start it",
+      "cs": "Jak ji spustit"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "When: from Chapter 3, according to games.gg and HeistAtlas; PowerPyx says any chapter in which you can reach Capri. HeistAtlas still got it in Chapter 5.",
+       "cs": "Kdy: podle games.gg a HeistAtlas od 3. kapitoly, podle PowerPyx v jakékoli kapitole, kdy se do Capri dostaneš. HeistAtlas ji spustil ještě v 5. kapitole."
+      },
+      {
+       "en": "Who: Jason or Lucia, on your own.",
+       "cs": "Za koho: Jason, nebo Lucia, bez parťáka."
+      },
+      {
+       "en": "Where: central Capri (Mariana County), around the pavilion on Beacon Circle by the Beacon Lane Market sign – look for the gold-painted street performer outside the Bean Machine. PowerPyx says hanging around the Capri police station works too.",
+       "cs": "Kde: centrum Capri (Mariana County), okolí altánu na Beacon Circle u cedule Beacon Lane Market – hledej pouliční umělkyni natřenou zlatou barvou před kavárnou Bean Machine. Podle PowerPyx funguje i okolí policejní stanice v Capri."
+      }
+     ]
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Walk around until a Capri patrol stops you. When the officers question you, talk back – answers like 'Just Visiting' or 'Not Your Business' – until they arrest you. The other way in is to pick up one or two wanted stars and surrender.",
+       "cs": "Procházej se, dokud tě nezastaví hlídka z Capri. Když se tě policisté vyptávají, odmlouvej – odpovědi jako „Just Visiting“ nebo „Not Your Business“ – dokud tě nezatknou. Druhá možnost: získej jednu nebo dvě hvězdy hledanosti a vzdej se."
+      },
+      {
+       "en": "Don't run and don't fight back – that turns it into an ordinary police chase. If they let you go with a warning, keep walking and get stopped again.",
+       "cs": "Neutíkej a nebraň se – z toho by byla obyčejná honička s policií. Když tě pustí s varováním, choď dál a nech se zastavit znovu."
+      },
+      {
+       "en": "You know it worked when a cutscene plays instead of the BUSTED screen.",
+       "cs": "Že to vyšlo, poznáš podle toho, že místo obrazovky BUSTED naskočí animace."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Breaking out",
+      "cs": "Útěk"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "You wake up in a cage. HeistAtlas places the house by the water just north of Capri, on the southern edge of Kelly County. Wait until an officer leads the street performer outside.",
+       "cs": "Probudíš se v kleci. HeistAtlas umisťuje dům k vodě kousek severně od Capri, na jižní okraj Kelly County. Počkej, až policista odvede pouliční umělkyni ven."
+      },
+      {
+       "en": "Break the cage by hitting it with the melee button (Square / X); about three hits do it.",
+       "cs": "Rozbij klec tlačítkem pro boj zblízka (čtverec / X); stačí zhruba tři rány."
+      },
+      {
+       "en": "Take the cage keys from the officer by the garage door – search him once he's down.",
+       "cs": "Klíče od klecí vezmi policistovi u vrat garáže – prohledej ho, až bude ležet."
+      },
+      {
+       "en": "At the police SUV, open the trunk. 'Retrieve Gear' gives your weapons back; the CPD Moreland 850 is a separate prompt (L1 / LB). Take both.",
+       "cs": "U policejního SUV otevři kufr. „Retrieve Gear“ ti vrátí zbraně; CPD Moreland 850 má samostatnou výzvu (L1 / LB). Vezmi obojí."
+      },
+      {
+       "en": "Deal with the officers – PowerPyx and ComicBook say it doesn't count against you. The last one, a trainee, surrenders. Letting him go is the safe choice: HeistAtlas has unconfirmed reports that killing him after he gives up hurts your Criminal Profile.",
+       "cs": "Vypořádej se s policisty – podle PowerPyx a ComicBook se ti to nepřičte. Poslední z nich, nováček, se vzdá. Bezpečnější je nechat ho jít: HeistAtlas má nepotvrzené zprávy, že když ho zabiješ, až se vzdá, uškodí ti to v Criminal Profile."
+      },
+      {
+       "en": "Optional: open the other cages with the keys or shoot the locks. Freeing the prisoners raises your Focus.",
+       "cs": "Nepovinné: otevři ostatní klece klíči, nebo prostřel zámky. Za osvobození vězňů se ti zvýší Focus."
+      },
+      {
+       "en": "Leave in a police car or take the boat at the dock. The map stays blank until every officer is down.",
+       "cs": "Odjeď policejním autem, nebo lodí od mola. Dokud nevyřídíš všechny policisty, zůstane mapa prázdná."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "CPD Moreland 850",
+      "cs": "CPD Moreland 850"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "A police-issue variant of the Moreland 850 pump shotgun. games.gg and HeistAtlas list damage 7.5, accuracy 4.9 and handling 4.9 (the standard Moreland has 4.2 and 5.6) and range 2.5. It comes with eight shells and can't be modified.",
+      "cs": "Policejní varianta pumpovací brokovnice Moreland 850. games.gg a HeistAtlas uvádějí poškození 7,5, přesnost 4,9, ovladatelnost 4,9 (běžná Moreland má 4,2 a 5,6) a dostřel 2,5. Dostaneš k ní osm nábojů a upravovat se nedá."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Take the shotgun before you leave. games.gg and HeistAtlas say it's gone once you drive off; only PowerPyx says you can still pick it up later from a chair in the backyard.",
+      "cs": "Brokovnici si vezmi, než odjedeš. Podle games.gg a HeistAtlas je pak pryč; jen PowerPyx tvrdí, že ji později najdeš na židli na zahradě za domem."
+     }
+    }
+   ],
+   "related": [
+    "strangers-and-freaks-trophy-which-8-strands-count",
+    "vid-hidden-weapon-variants-chapter-1-names",
+    "busted-vs-wasted-in-gta-6",
+    "gta-6-criminal-profile-explained-from-professional-2",
+    "gta-6-health-stamina-and-training-strength-cardio"
+   ],
+   "sources": [
+    {
+     "title": "PowerPyx – GTA 6 By Invitation Only walkthrough (December 25, 2026)",
+     "url": "https://www.powerpyx.com/gta-6-by-invitation-only-walkthrough/"
+    },
+    {
+     "title": "ComicBook – How to get GTA 6's most disturbing side quest: By Invitation Only (updated December 12, 2026)",
+     "url": "https://comicbook.com/gaming/feature/how-to-get-gta-6s-most-disturbing-side-quest-by-invitation-only/"
+    },
+    {
+     "title": "games.gg – GTA 6 By Invitation Only: Capri Cops mission walkthrough (December 12, 2026)",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-by-invitation-only-capri-cops-mission-walkthrough/"
+    },
+    {
+     "title": "HeistAtlas – Capri Cops: how to trigger the secret police mission (updated December 26, 2026)",
+     "url": "https://heistatlas.com/en/database/missions/capri-cops/"
+    },
+    {
+     "title": "Dexerto – GTA 6 By Invitation Only: location and how it happens",
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/crimes-and-cops/by-invitation-only/"
+    }
+   ],
+   "updated": "2026-12-27"
   }
  ]
 }

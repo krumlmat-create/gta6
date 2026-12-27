@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-27",
  "articles": [
   {
    "id": "vid-gta-6-money-methods-ranked",
@@ -1903,6 +1903,125 @@
     {
      "type": "h",
      "text": {
+      "en": "Secret variants with their own guides",
+      "cs": "Tajné varianty s vlastními návody"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Variant",
+       "cs": "Varianta"
+      },
+      {
+       "en": "How to get it",
+       "cs": "Jak ji získat"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Little Friend W-10",
+        "cs": "Little Friend W-10"
+       },
+       {
+        "en": "Scarface easter egg at the Sunlite Motel in Ocean Beach, between 12:00 and 1:00 PM",
+        "cs": "Easter egg Scarface v Sunlite Motelu v Ocean Beach, mezi 12:00 a 13:00"
+       }
+      ],
+      [
+       {
+        "en": "Cursed Knife",
+        "cs": "Cursed Knife"
+       },
+       {
+        "en": "Ghost Ship easter egg: on the seabed east of the St. Lucia Lighthouse on Little Hardin Island, at night",
+        "cs": "Easter egg s lodí duchů: na mořském dně východně od majáku St. Lucia na Little Hardin Island, v noci"
+       }
+      ],
+      [
+       {
+        "en": "CPD Moreland 850",
+        "cs": "CPD Moreland 850"
+       },
+       {
+        "en": "By Invitation Only: in the trunk of the police SUV after the Capri cops lock you up",
+        "cs": "By Invitation Only: v kufru policejního SUV, když tě policisté z Capri zavřou"
+       }
+      ],
+      [
+       {
+        "en": "Russo's 1922 + Cold War 556",
+        "cs": "Russo's 1922 + Cold War 556"
+       },
+       {
+        "en": "President Russo's bunkers: the safe on Sharktooth Island (code 2975) and the IAA Black Site",
+        "cs": "Bunkry prezidenta Russa: trezor na Sharktooth Island (kód 2975) a IAA Black Site"
+       }
+      ],
+      [
+       {
+        "en": "Brainwasher 1922",
+        "cs": "Brainwasher 1922"
+       },
+       {
+        "en": "Project Rumba, the brainwashing puzzle at the end of the bunkers trail",
+        "cs": "Project Rumba, hádanka s vymýváním mozku na konci stopy k bunkrům"
+       }
+      ],
+      [
+       {
+        "en": "Tallaloko Knife",
+        "cs": "Tallaloko Knife"
+       },
+       {
+        "en": "Evergreen Cabin at Lake Tallaloko (code 7304)",
+        "cs": "Evergreen Cabin u Lake Tallaloko (kód 7304)"
+       }
+      ],
+      [
+       {
+        "en": "Convict Kalinga .50",
+        "cs": "Convict Kalinga .50"
+       },
+       {
+        "en": "End of the prison escape tunnel north of Leonida State Prison",
+        "cs": "Konec únikového tunelu severně od Leonida State Prison"
+       }
+      ],
+      [
+       {
+        "en": "Hellspawn Comshot 12",
+        "cs": "Hellspawn Comshot 12"
+       },
+       {
+        "en": "Beat Satan in the Circles of Hell easter egg in Port Gellhorn",
+        "cs": "Poraz Satana v easter eggu Circles of Hell v Port Gellhorn"
+       }
+      ],
+      [
+       {
+        "en": "Furry DW-9",
+        "cs": "Furry DW-9"
+       },
+       {
+        "en": "No Paws Clause: choose the gun instead of the cash",
+        "cs": "No Paws Clause: vyber si zbraň místo peněz"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Each row has its own step-by-step guide – you will find them among the related guides below.",
+      "cs": "Ke každému řádku máme podrobný návod – najdeš ho mezi souvisejícími návody níže."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
       "en": "Videos with routes",
       "cs": "Videa s trasami"
      }
@@ -1969,7 +2088,13 @@
     "what-happens-to-your-weapons-in-gta-6",
     "gta-6-no-paws-clause-furry-mission-furry-dw-9",
     "all-24-ammu-nation-stores-gta-6-by-county",
-    "gta-6-evergreen-cabin-code-7304-tallaloko-knife"
+    "gta-6-evergreen-cabin-code-7304-tallaloko-knife",
+    "gta-6-scarface-easter-egg-little-friend-w-10-sunlite-motel",
+    "gta-6-ghost-ship-haunted-lighthouse-cursed-knife",
+    "gta-6-by-invitation-only-capri-cops-secret-mission",
+    "gta-6-president-russo-bunkers-codes-free-tank",
+    "gta-6-prison-escape-tunnel-convict-kalinga-emancipator-stallion-120113",
+    "gta-6-circles-of-hell-satan-easter-egg-hellspawn-comshot"
    ],
    "sources": [
     {
@@ -2005,7 +2130,7 @@
      "url": "https://www.dtgre.com/2026/11/gta-6-missing-weapons-stash-bags-trunk-impound.html"
     }
    ],
-   "updated": "2026-12-17",
+   "updated": "2026-12-27",
    "slug": {
     "en": "hidden-weapon-variants-gta-6-every-named-one",
     "cs": "skryte-varianty-zbrani-gta-6-vsechny-jmenovane-dvou"

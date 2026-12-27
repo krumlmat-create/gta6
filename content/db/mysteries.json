@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "note": "Nástěnka záhad (/mysteries/). Fakta jen z našich návodů (pole guide), zdroje se berou z nich. area/trail = id oblastí ze src/mapdata.mjs (AREAS). state: solved | partial | open. threads.kind: unsolved | theory | rumor | unconfirmed.",
  "items": [
   {
@@ -96,7 +96,7 @@
    "name": { "en": "President Russo's bunkers", "cs": "Bunkry prezidenta Russa" },
    "hook": { "en": "A veteran in Downtown, an apartment in Little Cuba, a bunker on Sharktooth Island and a hatch in the Mariana woods – no map marker anywhere.", "cs": "Veterán v Downtownu, byt v Little Cuba, bunkr na Sharktooth Island a poklop v lesích Mariany – bez jediné značky na mapě." },
    "req": { "en": "A boat; Chapter 3 per most guides", "cs": "Loď; podle většiny návodů 3. kapitola" },
-   "reward": { "en": "Russo's 1922, Cold War 556 and the Hauners Ridgway armored car", "cs": "Russo's 1922, Cold War 556 a obrněný vůz Hauners Ridgway" }
+   "reward": { "en": "Russo's 1922, Cold War 556 and the Hauners Ridgway armored car; Project Rumba adds the Brainwasher 1922 and a permanent Focus boost", "cs": "Russo's 1922, Cold War 556 a obrněný vůz Hauners Ridgway; Project Rumba přidá Brainwasher 1922 a trvale vyšší Focus" }
   },
   {
    "id": "vice-city-portal", "guide": "gta-6-vice-city-portal-easter-egg-tommy-vercetti-shirt", "area": "peregrine-bay", "trail": ["key-lento", "downtown", "port-gellhorn", "hamlet", "peregrine-bay"], "state": "solved",
@@ -159,6 +159,43 @@
    "req": { "en": "Shortly after the prologue, as Jason", "cs": "Krátce po prologu, za Jasona" },
    "reward": { "en": "Permanent max stamina and the Mind Maze tattoo", "cs": "Trvale vyšší výdrž a tetování Mind Maze" },
    "threads": [{ "kind": "unconfirmed", "text": { "en": "Whether Lucia can do it too – PowerPyx and GTA Boss say yes, other guides only show Jason.", "cs": "Jestli to zvládne i Lucia – PowerPyx a GTA Boss tvrdí, že ano, ostatní návody ukazují jen Jasona." } }]
+  },
+  {
+   "id": "ghost-ship", "guide": "gta-6-ghost-ship-haunted-lighthouse-cursed-knife", "area": "little-hardin-island", "state": "solved",
+   "name": { "en": "The Ghost Ship", "cs": "Loď duchů" },
+   "hook": { "en": "Two ghostly keepers argue on top of a lighthouse at night, a logbook speaks of a chest from the sea – and the fog stops your engine in the same spot every time.", "cs": "Na vrcholu majáku se v noci hádají dva přízrační strážci, deník mluví o truhle z moře – a mlha ti pokaždé zastaví motor na stejném místě." },
+   "req": { "en": "Night, a boat and scuba gear; Chapter 3 per TheGamer", "cs": "Noc, loď a potápěčská výstroj; podle TheGamer 3. kapitola" },
+   "reward": { "en": "The Cursed Knife and a glimpse of the ghost ship", "cs": "Cursed Knife a pohled na loď duchů" },
+   "threads": [ { "kind": "unconfirmed", "text": { "en": "Whether the Cursed Knife is a melee or a throwing knife – Game Rant says throwing, the other guides say melee.", "cs": "Jestli je Cursed Knife nůž na blízko, nebo vrhací – Game Rant tvrdí vrhací, ostatní návody na blízko." } } ]
+  },
+  {
+   "id": "scarface", "guide": "gta-6-scarface-easter-egg-little-friend-w-10-sunlite-motel", "area": "ocean-beach", "state": "solved",
+   "name": { "en": "The Scarface motel", "cs": "Motel ze Zjizvené tváře" },
+   "hook": { "en": "A locked motel room in Ocean Beach, a red convertible tearing away at noon and a man left lying in the road.", "cs": "Zamčený motelový pokoj v Ocean Beach, rudý kabriolet, který v poledne zmizí, a muž ležící na silnici." },
+   "req": { "en": "12:00–1:00 PM in-game, alone (as Jason per two guides)", "cs": "12:00–13:00 herního času, bez parťáka (podle dvou návodů za Jasona)" },
+   "reward": { "en": "Little Friend W-10, the Hawaiian Shirt and the Albany Cereza Manana", "cs": "Little Friend W-10, Hawaiian Shirt a Albany Cereza Manana" }
+  },
+  {
+   "id": "capri-cops", "guide": "gta-6-by-invitation-only-capri-cops-secret-mission", "area": "capri", "state": "solved",
+   "name": { "en": "The Capri cage", "cs": "Klec v Capri" },
+   "hook": { "en": "Capri's police arrest you – and instead of a cell, you wake up in a cage in a house outside town.", "cs": "Policie v Capri tě zatkne – a místo v cele se probudíš v kleci v domě za městem." },
+   "req": { "en": "Get arrested in central Capri; from Chapter 3 per most guides", "cs": "Nech se zatknout v centru Capri; podle většiny návodů od 3. kapitoly" },
+   "reward": { "en": "CPD Moreland 850 and extra Focus for freeing the prisoners", "cs": "CPD Moreland 850 a Focus navíc za osvobození vězňů" }
+  },
+  {
+   "id": "ninja-turtles", "guide": "more-gta-6-easter-eggs-dexter-s-apartment", "area": "lake-tallaloko", "state": "solved",
+   "name": { "en": "The Ninja Turtles' sewer", "cs": "Kanál Želv ninja" },
+   "hook": { "en": "Pizza boxes in a storm drain by Lake Tallaloko – and at night, four turtles and a rat under a crack leaking green ooze.", "cs": "Krabice od pizzy v dešťovém kanálu u Lake Tallaloko – a v noci čtyři želvy a krysa pod prasklinou, ze které vytéká zelený sliz." },
+   "req": { "en": "After 10 PM; approach slowly", "cs": "Po 22:00; přibližuj se pomalu" },
+   "reward": { "en": "A WAiNK entry (Intriguing Substance); no trophy", "cs": "Záznam ve WAiNK (Intriguing Substance); žádná trofej" }
+  },
+  {
+   "id": "aged-doubles", "guide": "gta-6-old-jason-lucia-doubles-eager-beaver-ambush", "area": "port-gellhorn", "state": "partial",
+   "name": { "en": "The old doubles", "cs": "Staří dvojníci" },
+   "hook": { "en": "An older, grey-haired double of your own character drags you out of your car by a gas station near Port Gellhorn, yelling for their face back.", "cs": "Starší šedivý dvojník tvé vlastní postavy tě u benzinky nedaleko Port Gellhorn vytáhne z auta a křičí, že chce zpátky svůj obličej." },
+   "req": { "en": "Near the Eager Beaver gas station; no reliable trigger yet", "cs": "U benzinky Eager Beaver; spolehlivý spouštěč zatím nikdo nezná" },
+   "reward": { "en": "An adrenaline shot, per two reports", "cs": "Injekce adrenalinu, podle dvou zpráv" },
+   "threads": [ { "kind": "unsolved", "text": { "en": "Who the doubles are – the game never says, and Rockstar hasn't commented.", "cs": "Kdo dvojníci jsou – hra to neříká a Rockstar se nevyjádřil." } }, { "kind": "theory", "text": { "en": "A link to Dr Merle's 'Stop, Don't Flush!' strand and stolen DNA – player speculation only.", "cs": "Souvislost s linkou Dr Merle „Stop, Don't Flush!“ a ukradenou DNA – jen spekulace hráčů." } }, { "kind": "rumor", "text": { "en": "A bunker with the 'real' Jason and Lucia behind the code 3612 – unverified.", "cs": "Bunkr se „skutečnými“ Jasonem a Lucií za kódem 3612 – neověřené." } } ]
   }
  ]
 }
