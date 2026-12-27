@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-26",
  "articles": [
   {
    "id": "how-to-save-in-gta-6-15-slots",
@@ -1156,6 +1156,10 @@
       {
        "en": "Hit markers: white = hit, yellow = down but alive, red = dead.",
        "cs": "Hit markery: bílá = zásah, žlutá = vyřazený, ale živý, červená = mrtvý."
+      },
+      {
+       "en": "One-handed shooting: fire a pistol from the hip (R2/RT without aiming), or carry two stash bags or a drink – then even a shotgun is fired one-handed, according to GTA BOOM's tests. The viral half-press trick (R2 to the first notch, RT halfway) is disputed: Game Rant got a one-handed pose with pistols and SMGs, but GTA BOOM couldn't reproduce it.",
+       "cs": "Střelba jednou rukou: vystřel z pistole od boku (R2/RT bez míření), nebo nes dva stash bagy či pití – podle testů GTA BOOM pak jednou rukou střílíš i z brokovnice. Virální trik s polovičním stiskem (R2 k prvnímu odporu, RT napůl) je sporný: Game Rantu fungoval s pistolemi a samopaly, GTA BOOM ho ale nezopakoval."
       }
      ]
     },
@@ -1179,9 +1183,21 @@
     {
      "title": "Beebom – All Apps on GTA 6 Phone",
      "url": "https://beebom.com/all-gta-6-phone-apps/"
+    },
+    {
+     "title": "GTA BOOM – How to shoot one-handed in GTA 6 (December 23, 2026)",
+     "url": "https://www.gtaboom.com/how-to-shoot-one-handed-in-gta-6-d3f1"
+    },
+    {
+     "title": "Game Rant – GTA 6 has a hidden one-handed aiming feature (December 22, 2026)",
+     "url": "https://gamerant.com/gta-6-one-handed-aiming-shooting-how/"
+    },
+    {
+     "title": "GTA Intel – Three ways to shoot one-handed in GTA 6 (December 23, 2026)",
+     "url": "https://gtaintel.com/news/three-ways-to-shoot-one-handed-in-gta-6"
     }
    ],
-   "updated": "2026-11-28",
+   "updated": "2026-12-24",
    "legacyId": "ovladani-triky"
   },
   {
@@ -1458,8 +1474,8 @@
     "cs": "Zdraví, výdrž a trénink: Strength, Cardio, Focus"
    },
    "summary": {
-    "en": "How to heal, how to permanently raise your max health and stamina, and why a little training every day is the way to go.",
-    "cs": "Jak se léčit, jak si trvale zvýšit maximální zdraví a výdrž a proč trénovat každý den kousek."
+    "en": "How to heal, every way to permanently raise your max health, stamina and Focus, and why a little training every day is the way to go.",
+    "cs": "Jak se léčit, všechny způsoby, jak si trvale zvýšit maximální zdraví, výdrž a Focus, a proč trénovat každý den kousek."
    },
    "tags": [
     "zdravi",
@@ -1558,6 +1574,170 @@
      ]
     },
     {
+     "type": "h",
+     "text": {
+      "en": "Permanent boosts from secrets",
+      "cs": "Trvalé bonusy ze záhad"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Besides training, a handful of secrets and side activities raise a stat for good. Only the character who completes one gets the boost, so plan who does what.",
+      "cs": "Kromě tréninku zvýší statistiku natrvalo i několik tajemství a vedlejších aktivit. Bonus dostane jen postava, která je splní, takže si rozmysli, kdo co udělá."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Stat",
+       "cs": "Statistika"
+      },
+      {
+       "en": "How to get it",
+       "cs": "Jak ho získat"
+      },
+      {
+       "en": "When / who",
+       "cs": "Kdy / kdo"
+      },
+      {
+       "en": "Guide",
+       "cs": "Návod"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Health",
+        "cs": "Zdraví"
+       },
+       {
+        "en": "Beat Satan in the Circles of Hell easter egg in Port Gellhorn (at night, alone)",
+        "cs": "Poraž Satana v záhadě Circles of Hell v Port Gellhornu (v noci, sám)"
+       },
+       {
+        "en": "From Chapter 2",
+        "cs": "Od 2. kapitoly"
+       },
+       "gta-6-circles-of-hell-satan-easter-egg-hellspawn-comshot"
+      ],
+      [
+       {
+        "en": "Health",
+        "cs": "Zdraví"
+       },
+       {
+        "en": "Take the Experimental Drug at Mill Station Radar Base in Grassrivers",
+        "cs": "Vezmi si Experimental Drug na radarové základně Mill Station v Grassrivers"
+       },
+       {
+        "en": "Any chapter; only one of the two can take it",
+        "cs": "Kdykoli; vzít ho může jen jeden z dvojice"
+       },
+       "gta-6-mill-station-radar-base-experimental-drug-max-health"
+      ],
+      [
+       {
+        "en": "Health, Stamina, Focus",
+        "cs": "Zdraví, výdrž, Focus"
+       },
+       {
+        "en": "Finish the UFO questline: the abduction, the dream and the alien rescue",
+        "cs": "Dokonči linku s UFO: únos, sen a záchranu mimozemšťana"
+       },
+       {
+        "en": "From Chapter 2",
+        "cs": "Od 2. kapitoly"
+       },
+       "gta-6-ufo-easter-egg-alien-abduction"
+      ],
+      [
+       {
+        "en": "Stamina",
+        "cs": "Výdrž"
+       },
+       {
+        "en": "Get through the Backrooms trip in the orange container at Lake Tallaloko",
+        "cs": "Projdi trip Backrooms v oranžovém kontejneru u Lake Tallaloko"
+       },
+       {
+        "en": "Shortly after the prologue",
+        "cs": "Krátce po prologu"
+       },
+       "gta-6-backrooms-easter-egg-lake-tallaloko-max-stamina-mind-maze"
+      ],
+      [
+       {
+        "en": "Stamina",
+        "cs": "Výdrž"
+       },
+       {
+        "en": "The Final Flush, Dr Merle's Strangers & Freaks mission – step into the chamber yourself",
+        "cs": "The Final Flush, mise Dr. Merle ze Strangers & Freaks – do komory musíš vlézt sám"
+       },
+       {
+        "en": "From Chapter 1",
+        "cs": "Od 1. kapitoly"
+       },
+       "dr-merle-and-freddie-stamina-missions-gta-6"
+      ],
+      [
+       {
+        "en": "Stamina",
+        "cs": "Výdrž"
+       },
+       {
+        "en": "Eat the strawberry Kyle offers after his chemicals job",
+        "cs": "Sněz jahodu, kterou ti Kyle nabídne po zakázce s chemikáliemi"
+       },
+       {
+        "en": "From Chapter 2",
+        "cs": "Od 2. kapitoly"
+       },
+       "kyle-mckittrick-farm-missions-gta-6"
+      ],
+      [
+       {
+        "en": "Focus",
+        "cs": "Focus"
+       },
+       {
+        "en": "Win the Iguana Shooting Contest east of Port Gellhorn",
+        "cs": "Vyhraj soutěž ve střelbě na leguány východně od Port Gellhornu"
+       },
+       {
+        "en": "From Chapter 2, during the day",
+        "cs": "Od 2. kapitoly, přes den"
+       },
+       "gta-6-iguana-shooting-contest-max-focus"
+      ],
+      [
+       {
+        "en": "Focus",
+        "cs": "Focus"
+       },
+       {
+        "en": "Project Rumba, the follow-up to President Russo's bunkers",
+        "cs": "Project Rumba, pokračování bunkrů prezidenta Russa"
+       },
+       {
+        "en": "From Chapter 3, after the bunkers",
+        "cs": "Od 3. kapitoly, po bunkrech"
+       },
+       "gta-6-president-russo-bunkers-codes-free-tank"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "All of these come on top of what you build up in the gym, and they don't fade if you stop training. No guide gives exact amounts. MetaForge also lists Shirley's Rum – Jason's liquor store job in Key Lento, Chapter 1 only – as a Focus boost; no other guide confirms that yet.",
+      "cs": "Všechny tyhle bonusy se přičítají k tomu, co natrénuješ v posilovně, a když přestaneš trénovat, nezmizí. Přesná čísla žádný návod neuvádí. MetaForge mezi ně počítá i Shirley's Rum – Jasonovu zakázku v obchodě s alkoholem v Key Lento, jen v 1. kapitole – jako bonus k Focusu; jiný návod to zatím nepotvrzuje."
+     }
+    },
+    {
      "type": "p",
      "text": {
       "en": "Healing: the fastest option is Zombix medicine (buy it in stores, find it around the world, use it from the loadout menu). Food, drinks and sleeping in a safehouse also help. Protein bars, sodas and sleep restore stamina. Adrenaline temporarily tops up both health and stamina.",
@@ -1595,10 +1775,38 @@
     {
      "title": "outputlag – GTA 6 Beginner Tips",
      "url": "https://outputlag.com/guides/gta-6-beginner-tips/"
+    },
+    {
+     "title": "Dot Esports – GTA 6 Satan fight: Circles of Hell location and Hellspawn shotgun (November 26, 2026)",
+     "url": "https://dotesports.com/gta/guides/gta-6-hell-satan-port-gellhorn"
+    },
+    {
+     "title": "Zero1 Gaming – GTA 6 Backrooms easter egg: how to enter and escape (November 25, 2026)",
+     "url": "https://zero1gaming.io/guides/gta-6-backrooms-easter-egg-how-to-enter-and-escape"
+    },
+    {
+     "title": "AlcastHQ – GTA 6 Permanent Upgrades: All Health, Stamina and Focus Boosts (updated December 18, 2026)",
+     "url": "https://alcasthq.com/gta-6-permanent-upgrades/"
+    },
+    {
+     "title": "MetaForge – GTA 6 Permanent Upgrades: Health, Stamina and Focus (updated December 24, 2026)",
+     "url": "https://metaforge.app/gta-6/gta-6-permanent-upgrades"
+    },
+    {
+     "title": "Insider Gaming – All GTA 6 Permanent Stat Boosts For Health, Focus & Stamina (December 24, 2026)",
+     "url": "https://insider-gaming.com/gta-6-permanent-stat-boost/"
     }
    ],
-   "updated": "2026-11-28",
-   "legacyId": "zdravi-vydrz-fitness"
+   "updated": "2026-12-26",
+   "legacyId": "zdravi-vydrz-fitness",
+   "related": [
+    "gta-6-circles-of-hell-satan-easter-egg-hellspawn-comshot",
+    "gta-6-backrooms-easter-egg-lake-tallaloko-max-stamina-mind-maze",
+    "vid-fitness-buffs-focus-gym-fridge-fishing",
+    "gta-6-mill-station-radar-base-experimental-drug-max-health",
+    "gta-6-iguana-shooting-contest-max-focus",
+    "gta-6-ufo-easter-egg-alien-abduction"
+   ]
   },
   {
    "id": "gta-6-phone-apps-what-each-one-does",
