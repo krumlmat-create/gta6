@@ -6,7 +6,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { site, support, chat, social, verify, indexNow } from './config.mjs';
 import { LANGS, T, CH, CHAPTERS, SEG } from './i18n.mjs';
-import { heroScene, motif, leonidaMap, clubBoard, leonidaBase, leonida3d } from './art.mjs';
+import { heroScene, motif, leonidaMap, clubBoard, leonidaBase, leonida3d, leonidaShape } from './art.mjs';
 import { loadMap, AREAS, GROUPS as MAP_GROUPS } from './mapdata.mjs';
 import * as CL from './clubs.mjs';
 import { PERSONA_IDS, PERSONA_Q } from './persona.mjs';
@@ -28,7 +28,7 @@ const write = writer(OUT);
 
 // ================= DATA =================
 const dbf = (n) => readJson(path.join(ROOT, 'content/db', n + '.json')) || { items: [] };
-const D = {}; for (const n of ['vehicles', 'weapons', 'characters', 'factions', 'regions', 'places', 'animals', 'missions', 'trophies', 'collectibles', 'cheats', 'radio', 'timeline', 'faq', 'glossary', 'videos', 'strangers', 'mysteries', 'rumours', 'standout', 'wildlog', 'codes']) D[n] = dbf(n);
+const D = {}; for (const n of ['vehicles', 'weapons', 'characters', 'factions', 'regions', 'places', 'animals', 'missions', 'trophies', 'collectibles', 'cheats', 'radio', 'timeline', 'faq', 'glossary', 'videos', 'strangers', 'mysteries', 'rumours', 'standout', 'wildlog', 'codes', 'mapsize']) D[n] = dbf(n);
 D.game = readJson(path.join(ROOT, 'content/db/game.json')) || { facts: [], editions: [], ratings: [] };
 const MEDIA = readJson(path.join(ROOT, 'content/db/media-core.json')) || { creators: [], videos: [], communities: [] };
 const ITEMS = (n) => D[n].items || [];
@@ -131,7 +131,7 @@ for (const lang of LANGS) {
     game: `${base}${S.game}/`, faq: `${base}${S.faq}/`, glossary: `${base}${S.glossary}/`, compare: `${base}${S.compare}/`, quiz: `${base}${S.quiz}/`, tracker: `${base}${S.tracker}/`, search: `${base}${S.search}/`,
     videos: `${base}${S.videos}/`, creators: `${base}${S.creators}/`, support: `${base}${S.support}/`, about: `${base}${S.about}/`, privacy: `${base}${S.privacy}/`,
     money: `${base}${S.money}/`, cast: `${base}${S.cast}/`, trailers: `${base}${S.trailers}/`, persona: `${base}${S.persona}/`, whatsnew: `${base}${S.whatsnew}/`,
-    standout: `${base}${S.standout}/`, fastest: `${base}${S.fastest}/`, best: `${base}${S.best}/`, clubs: `${base}${S.clubs}/`, club: (id) => `${base}${S.clubs}/${id}/`, hundred: `${base}${S.hundred}/`,
+    mapsize: `${base}${S.mapsize}/`, standout: `${base}${S.standout}/`, fastest: `${base}${S.fastest}/`, best: `${base}${S.best}/`, clubs: `${base}${S.clubs}/`, club: (id) => `${base}${S.clubs}/${id}/`, hundred: `${base}${S.hundred}/`,
   };
   const PL = Object.fromEntries(LANGS.map((l) => [l, l])); void PL;
   const altOf = (fn) => Object.fromEntries(LANGS.map((l) => { try { return [l, fn(l)]; } catch { return [l, null]; } }).filter(([, u]) => u));
@@ -213,13 +213,13 @@ for (const lang of LANGS) {
   // ---------- layout ----------
   const navGuides = CHAPTERS.map((id) => `<a href="${href(P.chapter(id))}">${motif(id)}<span><b>${esc(C[id][0])}</b><small>${esc(C[id][1])}</small></span></a>`).join('');
   const dbLinks = [['missions', P.missions], ['strangers', P.strangers], ...(ITEMS('mysteries').length ? [['mysteries', P.mysteries]] : []), ...(ITEMS('codes').length ? [['codes', P.codes]] : []), ['vehicles', P.vehicles], ...(ITEMS('standout').length ? [['standout', P.standout]] : []), ['weapons', P.weapons], ['characters', P.characters], ['factions', P.factions], ['map', P.map], ['trophies', P.trophies], ['collectibles', P.collectibles], ['cheats', P.cheats], ['radio', P.radio], ['wildlife', P.wildlife], ['clubs', P.clubs]];
-  const toolLinks = [['tracker', P.tracker], ['hundred', P.hundred], ['compare', P.compare], ...(MONEY.length ? [['money', P.money]] : []), ['race', P.fastest], ['best', P.best], ['quiz', P.quiz], ['persona', P.persona], ['map', P.map], ['search', P.search]];
+  const toolLinks = [['tracker', P.tracker], ['hundred', P.hundred], ['compare', P.compare], ...(MONEY.length ? [['money', P.money]] : []), ['race', P.fastest], ['best', P.best], ['quiz', P.quiz], ['persona', P.persona], ['map', P.map], ...(ITEMS('mapsize').length ? [['mapsize', P.mapsize]] : []), ['search', P.search]];
   const gameLinks = [['game', P.game], ['trailers', P.trailers], ['timeline', P.timeline], ['cast', P.cast], ['faq', P.faq], ['glossary', P.glossary], ['videos', P.videos], ['creators', P.creators], ['whatsnew', P.whatsnew], ...(ITEMS('rumours').length ? [['rumours', P.rumours]] : [])];
   const megaItem = ([k, u]) => `<a href="${href(u)}">${TOOL_ICO[k] || ICONS.book}<span><b>${esc(t.dbNames[k])}</b><small>${esc(t.dbDesc[k] || '')}</small></span></a>`;
   const layout = ({ pathName, title, desc, body, ld = null, alt = {}, bodyClass = '', noindex = false, scripts = '', head = '', progress = false, ogType = 'website' }) => {
     const full = title ? `${title} | ${site.name}` : `${t.homeTitle} | ${site.name}`;
     const langSwitch = `<nav class="langs" aria-label="${t.langLabel}">${LANGS.map((l) => (l === lang ? `<span aria-current="true">${l.toUpperCase()}</span>` : `<a href="${href(alt[l] || (l === LANGS[0] ? '/' : `/${l}/`))}" hreflang="${l}" lang="${l}">${l.toUpperCase()}</a>`)).join('')}</nav>`;
-    const SITE = { root: PREVIEW ? rel() : '/', lang, preview: PREVIEW, chat: VERCEL ? '/api/chat' : chat.endpoint, types: t.searchTypes, popular: t.searchTypes, guidesPath: P.guides.slice(1), statNames: t.stats, progressTpl: t.progress('{a}', '{b}'), resultsTpl: t.results('{n}'), offline: t.offline, quiz: { next: t.quiz.next, again: t.quiz.again, ranks: t.quiz.ranks, scoreTpl: t.quiz.score('{a}', '{b}') }, t: { types: t.searchUi.types, recent: t.searchUi.recent, popular: t.searchUi.popular, didYouMean: t.searchUi.didYouMean, noResults: t.noResults, copied: t.copied, searching: t.chat.searching, none: t.chat.none, chapters: t.chat.chapters, more: t.chat.more, sources: t.chat.sources, cmpAdd: t.compareAdd, cmpRemove: t.compareRemove, cmpEmpty: t.compareEmpty, cmp3d: t.cmp3d, resetConfirm: t.resetConfirm, race: { u: P.fastest, l: t.race.raceIt } } };
+    const SITE = { root: PREVIEW ? rel() : '/', lang, preview: PREVIEW, chat: VERCEL ? '/api/chat' : chat.endpoint, types: t.searchTypes, popular: t.searchTypes, guidesPath: P.guides.slice(1), statNames: t.stats, progressTpl: t.progress('{a}', '{b}'), resultsTpl: t.results('{n}'), offline: t.offline, tilt: t.tilt, quiz: { next: t.quiz.next, again: t.quiz.again, ranks: t.quiz.ranks, scoreTpl: t.quiz.score('{a}', '{b}') }, t: { types: t.searchUi.types, recent: t.searchUi.recent, popular: t.searchUi.popular, didYouMean: t.searchUi.didYouMean, noResults: t.noResults, copied: t.copied, searching: t.chat.searching, none: t.chat.none, chapters: t.chat.chapters, more: t.chat.more, sources: t.chat.sources, cmpAdd: t.compareAdd, cmpRemove: t.compareRemove, cmpEmpty: t.compareEmpty, cmp3d: t.cmp3d, resetConfirm: t.resetConfirm, race: { u: P.fastest, l: t.race.raceIt } } };
     const types = ['all', 'guide', 'mission', 'vehicle', 'weapon', 'trophy', 'character', 'place', 'faq'];
     const html = `<!doctype html>
 <html lang="${t.htmlLang}" data-theme="dark"><head>
@@ -583,6 +583,47 @@ ${filterBar({ sp: true, extra: `<span class="chips" role="group" aria-label="${e
     addS({ y: 'page', t: VK.h1, s: VK.desc(nFix, nH), c: t.dbNames.codes, k: 'codes safe codes door code keypad kody trezor sejf ' + KOD.map((c) => c.code).join(' '), u: P.codes, w: 1.3 });
   }
 
+  // ================= VELIKOST MAPY: Leonida ve stejném měřítku jako jiné hry a skutečná města =================
+  // 2D: obrys Leonidy (vlastní schematická mapa, art.mjs) + čtverce o stejné ploše; 3D: CSS vrstvy nad plochou (mapsize.js, bez knihovny).
+  if (ITEMS('mapsize').length) {
+    const MS = t.ms; const MD = D.mapsize; const SH = leonidaShape(); const loc = { cs: 'cs-CZ', pl: 'pl-PL' }[lang] || 'en-US';
+    const fmt = (n, d = 1) => Number(n).toLocaleString(loc, { maximumFractionDigits: d });
+    const EST = MD.estimates; const est0 = EST.find((e) => e.default) || EST[0];
+    const lo = fmt(Math.min(...EST.map((e) => e.km2)), 0), hi = fmt(Math.max(...EST.map((e) => e.km2)), 0);
+    const g5 = MD.items.find((i) => i.id === 'gta5land').km2; const kAvg = fmt(est0.km2 / g5, 1);
+    const ITM = MD.items; const sel0 = new Set(MD.defaults[lang] || MD.defaults.en);
+    const srcA = (ix) => (ix || []).map((i) => MD.sources[i]).filter(Boolean);
+    const srcLinks = (it) => [...srcA(it.src).map((s) => `<a href="${esc(s.url)}" rel="noopener nofollow" target="_blank">${esc(s.title.split(' – ')[0])}</a>`), ...(it.wiki ? [`<a href="${esc(it.wiki)}" rel="noopener nofollow" target="_blank">${esc(MS.cityBadge)}</a>`] : [])].join(', ');
+    // geometrie: rámeček F km (čtverec), Leonida i čtverce vystředěné; vše v % rámečku – stejný výpočet má mapsize.js
+    const [bx0, by0, bx1, by1] = SH.box; const geo = (E, ids) => { const k = Math.sqrt(E / SH.area); const LW = (bx1 - bx0) * k, LH = (by1 - by0) * k; const sides = ids.map((id) => Math.sqrt(ITM.find((i) => i.id === id).km2)); const F = Math.max(LW, LH, ...sides) * 1.06; const pc = (v) => (v / F * 100).toFixed(2) + '%'; return { F, L: { l: pc((F - LW) / 2), t: pc((F - LH) / 2), w: pc(LW), h: pc(LH) }, sq: ids.map((id, j) => { const sd = sides[j]; return { id, l: pc((F - sd) / 2), t: pc((F - sd) / 2), w: pc(sd) }; }), bar: pc(5) }; };
+    const ids0 = ITM.filter((i) => sel0.has(i.id)).sort((a, b) => b.km2 - a.km2).map((i) => i.id); const G = geo(est0.km2, ids0);
+    const sqHtml = G.sq.map((q, j) => { const it = ITM.find((i) => i.id === q.id); return `<div class="ms__sq" data-id="${it.id}" style="--c:${it.c};--i:${j};left:${q.l};top:${q.t};width:${q.w};height:${q.w}"><span>${esc(MS.names[it.id])}</span></div>`; }).join('');
+    const ratioTxt = (E, it) => { const nm = MS.names[it.id]; const r = it.km2 / E; return r > 1.1 ? MS.bigger(nm, 'Leonida', fmt(r, 1)) : r < 1 / 1.1 ? MS.fits(fmt(1 / r, 1), nm) : MS.same(nm); };
+    const ratios0 = ITM.filter((i) => sel0.has(i.id)).map((it) => `<li style="--c:${it.c}">${esc(ratioTxt(est0.km2, it))}</li>`).join('');
+    const chip = (type, name, val, label, checked, extra = '') => `<label class="ms__chip"${extra}><input type="${type}" name="${name}" value="${val}"${checked ? ' checked' : ''}><span>${label}</span></label>`;
+    const ctl = `<div class="ms__ctl"><fieldset class="ms__fs"><legend>${esc(MS.estH)}</legend><div class="ms__chips">${EST.map((e) => chip('radio', 'ms-est', e.id, `${esc(MS.est[e.id])} <b>${fmt(e.km2)} km²</b>`, e === est0)).join('')}</div><p class="ms__note" data-ms-note>${esc(MS.estNote[est0.id])}</p></fieldset>
+${['game', 'city'].map((g) => `<fieldset class="ms__fs"><legend>${esc(MS.cmpH)}: ${esc(MS.groups[g])}</legend><div class="ms__chips">${ITM.filter((i) => i.g === g).sort((a, b) => (g === 'city' ? ((b.lang === lang) - (a.lang === lang)) || b.km2 - a.km2 : b.km2 - a.km2)).map((it) => chip('checkbox', 'ms-it', it.id, `<i style="--c:${it.c}"></i>${esc(MS.names[it.id])} <b>${fmt(it.km2)}</b>`, sel0.has(it.id))).join('')}</div></fieldset>`).join('')}
+<p class="ms__note">${esc(MS.rdrNote)}</p></div>`;
+    const stage = `<div class="ms__viz"><div class="ms__bar"><div class="chseg" role="group" aria-label="${esc(MS.stage)}"><button type="button" data-ms-view="2d" aria-pressed="true">${esc(MS.view2d)}</button><button type="button" data-ms-view="3d" aria-pressed="false">${esc(MS.view3d)}</button></div><span class="ms__rot" hidden data-ms-rot><button type="button" class="iconbtn" data-ms-r="-1" aria-label="${esc(MS.rotL)}">↺</button><button type="button" class="iconbtn" data-ms-r="1" aria-label="${esc(MS.rotR)}">↻</button></span></div>
+<div class="ms__stage" data-ms-stage tabindex="0" role="img" aria-label="${esc(MS.stage)}"><div class="ms__plane" data-ms-plane><div class="ms__grid" aria-hidden="true"></div><svg class="ms__leo" data-ms-leo viewBox="${bx0} ${by0} ${bx1 - bx0} ${by1 - by0}" style="left:${G.L.l};top:${G.L.t};width:${G.L.w};height:${G.L.h}" aria-hidden="true" focusable="false"><path d="${SH.d}"/></svg><span class="ms__leolbl" data-ms-leolbl style="left:${G.L.l};top:${G.L.t}">Leonida <b data-ms-km>${fmt(est0.km2)} km²</b></span><div data-ms-sqs>${sqHtml}</div></div><span class="ms__scale" data-ms-scale style="width:calc(${G.bar} * .88)">${esc(MS.scale)}</span></div>
+<ul class="ms__ratios" data-ms-ratios aria-live="polite">${ratios0}</ul><noscript><p class="ms__note">${esc(MS.noJs)}</p></noscript></div>`;
+    const rows = [...EST.map((e) => `<tr data-ms-row data-km2="${e.km2}"><th scope="row">Leonida – ${esc(MS.est[e.id])}</th><td class="num" data-label="${esc(MS.thArea)}">${fmt(e.km2)} km²</td><td class="num" data-label="${esc(MS.thRatio)}" data-ms-r>${fmt(e.km2 / est0.km2, 2)}×</td><td data-label="${esc(MS.thSrc)}">${srcLinks(e)}</td></tr>`), ...[...ITM].sort((a, b) => b.km2 - a.km2).map((it) => `<tr data-ms-row data-km2="${it.km2}"><th scope="row"><i class="ms__dot" style="--c:${it.c}"></i>${esc(MS.names[it.id])}</th><td class="num" data-label="${esc(MS.thArea)}">${it.min ? `${fmt(it.min)}–${fmt(it.max)}` : fmt(it.km2)} km²</td><td class="num" data-label="${esc(MS.thRatio)}" data-ms-r>${fmt(it.km2 / est0.km2, 2)}×</td><td data-label="${esc(MS.thSrc)}">${srcLinks(it)}</td></tr>`)].join('');
+    const faq = MS.faq(lo, hi, fmt(est0.km2, 0));
+    const cfg = { A: SH.area, box: SH.box, est: Object.fromEntries(EST.map((e) => [e.id, e.km2])), notes: MS.estNote, items: ITM.map((i) => ({ id: i.id, a: i.km2, c: i.c, n: MS.names[i.id] })), loc, s: { bigger: MS.bigger('{a}', '{b}', '{k}'), fits: MS.fits('{n}', '{b}'), same: MS.same('{b}') } };
+    page(P.mapsize, {
+      title: MS.title, desc: MS.desc(lo, hi, kAvg).slice(0, 160), alt: altSeg('mapsize'), lastmod: MD.updated,
+      ld: [ldCrumbs([[P.map, t.dbNames.map], [P.mapsize, t.dbNames.mapsize]]), { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }],
+      body: `${pageHead(MS.h1, MS.lead(lo, hi), [[P.map, t.dbNames.map], [null, t.dbNames.mapsize]])}
+<section class="band band--tight"><div class="wrap"><div class="ms" data-ms>${stage}${ctl}</div></div></section>
+<section class="band band--tight"><div class="wrap"><div class="ms__facts"><section class="box"><h2>${esc(MS.factsH)}</h2><ul>${MS.facts(MD.official.gta5, MD.official.rdr2).map((f) => `<li>${esc(f)}</li>`).join('')}</ul></section><section class="box"><h2>${esc(MS.crossH)} <span class="badge b-rep">${esc(MS.crossBadge)}</span></h2><p>${esc(MS.cross(MD.cross.walk, MD.cross.drive))}</p><p><a class="btn btn--ghost btn--sm" href="${href(P.map)}">${esc(t.dbNames.map)} →</a></p></section></div>
+<section class="box"><h2>${esc(MS.tableH)}</h2><div class="tbl tbl--stack"><table class="ms__tbl"><thead><tr><th scope="col">${esc(MS.thName)}</th><th scope="col">${esc(MS.thArea)}</th><th scope="col">${esc(MS.thRatio)}</th><th scope="col">${esc(MS.thSrc)}</th></tr></thead><tbody>${rows}</tbody></table></div><p class="sf-src">${esc(MS.srcNote)}</p></section>
+<section class="box"><h2>${esc(MS.faqH)}</h2>${faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join('')}</section>${srcList(MD.sources)}
+</div></section>`,
+      scripts: `<script>window.MSCFG=${json(cfg)};</script><script src="${asset('/assets/mapsize.js')}?v=${site.updated}" defer></script>`,
+    });
+    addS({ y: 'page', t: MS.h1, s: MS.desc(lo, hi, kAvg), c: t.dbNames.map, k: 'map size km2 how big leonida velikost mapy rozloha wielkosc mapy gta 5 rdr2', u: P.mapsize, w: 1.3 });
+  }
+
   // ================= FÁMY A FAKTA: tvrzení se stavem důvěryhodnosti, CSS 3D věž (patra = stav) =================
   const RUM = ITEMS('rumours');
   if (RUM.length) { const R = t.rum; const ST = ['confirmed', 'report', 'leak', 'rumour', 'false']; const TOP = ['pc', 'online', 'holiday', 'other'].filter((k) => RUM.some((x) => x.topic === k));
@@ -756,7 +797,7 @@ ${all.map((w, i) => `<tr data-row data-cls="${esc(w.category)}" data-text="${esc
     const similar = ITEMS('vehicles').filter((x) => x !== v && x.class === v.class).sort((a, b) => Math.abs((a.speed ?? 0) - (v.speed ?? 0)) - Math.abs((b.speed ?? 0) - (v.speed ?? 0))).slice(0, 6);
     const guides = GUIDES.filter((a) => (a.chapter === 'vozidla' || a.chapter === 'tajemstvi') && norm(JSON.stringify(a.body)).includes(norm(v.name))).slice(0, 5);
     page(P.vehicle(v.id), {
-      title: `${v.name} – GTA 6`, desc: `${v.name} (${clsN(v.class)}) ${tx(v.how).slice(0, 140)}`, alt: altSeg('vehicle', v.id), ld: ldCrumbs([[P.vehicles, t.dbNames.vehicles], [P.vehicle(v.id), v.name]]),
+      title: t.entT.veh(v.name), desc: (t.entT.vehD(v.name, clsN(v.class), ['speed', 'acceleration', 'handling'].filter((k) => typeof v[k] === 'number').map((k) => `${t.stats[k]} ${lang === 'en' ? v[k] : String(v[k]).replace('.', ',')}/10`).join(', ')) + tx(v.how)).slice(0, 158), alt: altSeg('vehicle', v.id), ld: ldCrumbs([[P.vehicles, t.dbNames.vehicles], [P.vehicle(v.id), v.name]]),
       body: `${pageHead(v.name, `${clsN(v.class)}${v.manufacturer ? ' · ' + v.manufacturer : ''}`, [[P.vehicles, t.dbNames.vehicles], [null, v.name]])}
 <section class="band band--tight"><div class="wrap ent"><div class="prose">
 <h2>${t.howGet}</h2><p>${esc(tx(v.how))}</p>${(() => { const mi = MAPD.items.find((i) => i.layer === 'rarevehicles' && i.title === v.name); return mi ? `<p><a class="btn btn--ghost btn--sm" href="${href(P.map)}#i=${mi.id}">${esc(t.map.onMap)} →</a></p>` : ''; })()}${v.note ? `<aside class="note"><strong>${t.tip}</strong><p>${esc(tx(v.note))}</p></aside>` : ''}
@@ -784,8 +825,8 @@ ${ITEMS('weapons').map((w) => `<tr data-row data-cat="${esc(w.category)}" data-t
     CMPDATA['weapon:' + w.id] = { key: 'weapon:' + w.id, name: w.name, sub: w.category, u: fu(P.weapon(w.id)), stats: { damage: w.damage, accuracy: w.accuracy, range: w.range, fireRate: w.fireRate } };
     const similar = ITEMS('weapons').filter((x) => x !== w && x.category === w.category).slice(0, 6);
     page(P.weapon(w.id), {
-      title: `${w.name} – GTA 6`, desc: `${w.name} (${w.category}). ${tx(w.where).slice(0, 140)}`, alt: altSeg('weapon', w.id), ld: ldCrumbs([[P.weapons, t.dbNames.weapons], [P.weapon(w.id), w.name]]),
-      body: `${pageHead(w.name, `${w.category}${w.slot ? ' · ' + tx(w.slot) : ''}`, [[P.weapons, t.dbNames.weapons], [null, w.name]])}
+      title: t.entT.wep(w.name, w.price != null), desc: (t.entT.wepD(w.name, clsN(w.category), [...['damage', 'range'].filter((k) => typeof w[k] === 'number').map((k) => `${t.stats[k]} ${lang === 'en' ? w[k] : String(w[k]).replace('.', ',')}/10`), ...(w.price != null ? [`${t.cols.price} $${w.price.toLocaleString('en-US')}`] : [])].join(', ')) + tx(w.where)).slice(0, 158), alt: altSeg('weapon', w.id), ld: ldCrumbs([[P.weapons, t.dbNames.weapons], [P.weapon(w.id), w.name]]),
+      body: `${pageHead(w.name, `${clsN(w.category)}${w.slot ? ' · ' + tx(w.slot) : ''}`, [[P.weapons, t.dbNames.weapons], [null, w.name]])}
 <section class="band band--tight"><div class="wrap ent"><div class="prose"><h2>${t.where}</h2><p>${esc(tx(w.where))}</p>${w.note ? `<aside class="note"><strong>${t.tip}</strong><p>${esc(tx(w.note))}</p></aside>` : ''}
 ${classFig(w, ITEMS('weapons').filter((x) => x.category === w.category), ['damage', 'accuracy', 'range', 'fireRate'], w.category, P.weapon)}
 ${similar.length ? `<h2>${t.similar}</h2><ul>${similar.map((s) => `<li><a href="${href(P.weapon(s.id))}">${esc(s.name)}</a></li>`).join('')}</ul>` : ''}</div>
@@ -840,7 +881,7 @@ ${given.length ? `<h2>${t.dbNames.missions}</h2><ul>${given.map((m) => `<li>${WA
   page(P.map, {
     title: mt.title, desc: mt.desc.replace('%N', MAPD.items.length), alt: altSeg('map'), ld: ldCrumbs([[P.map, t.dbNames.map]]),
     scripts: mapScripts(null), head: mapHead,
-    body: `${pageHead(mt.h1, mt.lead, [[null, t.dbNames.map]])}
+    body: `${pageHead(mt.h1, mt.lead, [[null, t.dbNames.map]], ITEMS('mapsize').length ? `<p class="art__tool"><a class="btn btn--ghost btn--sm" href="${href(P.mapsize)}">📐 ${esc(t.ms.mapCta)} →</a></p>` : '')}
 <section class="band band--tight"><div class="wrap">${imap()}</div></section>
 <section class="band band--tight"><div class="wrap">${mapTable(['cards', 'flamingos', 'waink', 'stuntjumps', 'gas', 'stores', 'liquor'].map((id) => ML.find((l) => l.id === id)).filter(Boolean), '', t.mt3.hub)}</div></section>
 <section class="band band--tight"><div class="wrap"><h2 class="h-sec">${esc(mt.layersAll)}</h2><div class="chips">${MAPD.groups.map(([g]) => ML.filter((l) => l.g === g).map((l) => `<a class="chip" href="${href(layerUrl(l))}">${esc(tx(l.name))} <small>${l.known}${l.total && l.total !== l.known ? '/' + l.total : ''}</small></a>`).join('')).join('')}</div></div></section>

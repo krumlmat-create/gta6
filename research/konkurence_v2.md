@@ -234,3 +234,26 @@ Zdroje: GTA BOOM, Insider Gaming, Rare Thief, TheGamer, KeenGamer, GTA Playbook,
 - Hůř než konkurence: Insider Gaming, GTA BOOM a GTA Playbook mají u Scarface, lodi duchů a Želv ninja vlastní video nebo obrázky. U nás je video jen u Project Rumba (100% Guides). Kanály ostatních videí nástroj neověřil, protože YouTube odmítl automatické čtení.
 - Staří dvojníci: zpravodajské weby (VGTimes, Power Up Gaming, The GTA 6 News) mají jen článek. My máme strukturovaný návod se stavem „hlášeno“, oddělenými teoriemi a tvrzením o bunkru 3612 ve Fámách a faktech.
 - Další kroky: doplnit ověřená videa k lodi duchů a By Invitation Only, až půjde přečíst kanál. Zvážit návody ze seznamu GTA Playbook, které zatím nemáme: Mario block, Killer Karen, Merman (+3 % Focus), La Llorona (+1 % Focus), Silent Hill hotel (kód 955214), Domestobot a Spaceship House. U každého je potřeba druhý zdroj.
+
+## Aktualizace 27. 12. 2026: GameTrek, CheatCC, GamesRadar+ (vedlejší aktivity) a nástroje na velikost mapy (GameMapa, GTA Tracker, Stevivor, MapaGTA6.pl)
+
+Zdroje: [GameTrek](https://gmtreks.com/gta6), [CheatCC – map guide](https://www.cheatcc.com/articles/gta-6-map-guide/), [GamesRadar+ – side activities](https://www.gamesradar.com/games/grand-theft-auto/gta-6-side-activities/), [GameMapa – map size comparison](https://gamemapa.com/en/gta-6/tools/map-size-comparison/), [GTA Tracker – map comparison](https://gtatracker.gg/maps/gta-6-map-comparison), [Stevivor – GTA 6 map](https://stevivor.com/guides/gta-6-map/), [MapaGTA6.pl – map size](https://mapagta6.pl/en/blog/gta-6-map-size/). IGN a GameRant hledání vrátilo jen agregátory, jejich vlastní rozcestník se nenašel.
+
+**GameTrek** (gmtreks.com, nový konkurent, EN)
+- Lépe než my: velmi jemné stránky po položkách se stejným vzorem titulku („[Zbraň] Location“, „[Zbraň] Stats and Price“), přes 30 stránek jen pro pistole, roadmapy trofejí a seznamy propásnutelného; účet pro přihlášení.
+- Hůř: v přečtené části žádné odškrtávání, 3D ani jiné jazyky; duplicitní položky v rozcestníku a chybějící náhledy.
+- Pro nás: zvážit samostatné stránky po variantách zbraní (máme je jen jako vrstvu mapy a v databázi) – do backlogu.
+
+**CheatCC** (map guide, 17.–18. 12. 2026)
+- Lépe: tabulka „chci dělat X → jdi do Y“ (8 aktivit), počty budov (5 588, z toho 1 563 přístupných, podíl po čtvrtích), poctivé poznámky k tomu, co není známo.
+- Hůř: žádná vložená mapa, dlouhý esej s jedním malým nástrojem, kasinová reklama v postranním panelu, počty bez jmenovaného zdroje.
+- Pro nás: rozcestník „Co chceš udělat?“ už máme (20 otázek s odkazy na vrstvy mapy, dnes přibyla otázka na velikost mapy). Počty budov mají jen jeden nejmenovaný zdroj, proto zatím ne.
+
+**GamesRadar+** (vedlejší aktivity, naposledy 30. 9. 2026)
+- Lépe: přehledná mřížka 19 aktivit nahoře, viditelné datum aktualizace a zdroj u každé položky.
+- Hůř: obsah z doby před vydáním, žádné nástroje, mapa ani počty míst.
+
+**Nástroje na velikost mapy** (GameMapa, GTA Tracker; články Stevivor a MapaGTA6.pl)
+- Lépe než my (do dneška): stránku o velikosti mapy jsme neměli vůbec. GameMapa porovná 2–4 mapy nebo města jako čtverce o stejné ploše (Kyjev, Varšava, Manhattan, Miami), GTA Tracker má překryv, pravítko a měření KeWiS (GTA V 48,15 km² souše, 75,84 km² celkem).
+- Hůř: GameMapa nemá obrys Leonidy ani 3D a jen 4 města; GTA Tracker je naposledy aktualizovaný 25. 9. 2026 a nezná oficiální mapu z 19. 11.; žádný z nich nemá česká ani polská města a každý ukazuje jen jeden odhad.
+- Reakce dnes: stránka **Jak velká je mapa GTA 6?** (`/map-size/`, `/cs/velikost-mapy/`, `/pl/wielkosc-mapy/`): obrys Leonidy z naší vlastní mapy ve skutečném měřítku přes čtverce o stejné ploše (6 her, 10 měst včetně Prahy, Brna, Ostravy, Plzně, Olomouce, Varšavy, Krakova a Vratislavi), přepínání čtyř odhadů (83,2 / 93 / 96,3 / 125 km²) s metodou a zdrojem, pohled 2D a CSS 3D vrstvy, tabulka s poměry, FAQ. Kontrola: obrys v našem schématu při 93 km² vychází na 9,6 × 14,1 km, MapaGTA6.pl naměřila hlavní ostrov asi 10 × 15 km.

@@ -9,6 +9,29 @@
   // postup příběhem: 0 = skrýt vše … 1–5 = kapitola … 6 = dohráno (starší přepínač „spoilers“ = 6)
   const getProg = () => { let p = store.get('prog', null); if (p == null) p = store.get('spoilers', false) ? 6 : 0; return Math.max(0, Math.min(6, +p || 0)); };
   const toast = (msg) => { const t = document.createElement('div'); t.className = 'toast'; t.textContent = msg; document.body.appendChild(t); setTimeout(() => t.remove(), 1800); };
+  // Náklon telefonu pro 3D prvky. Android/ostatní: posluchač hned. iOS 13+ vyžaduje svolení z gesta uživatele, proto
+  // jedno malé tlačítko „Zapnout náklon“ (jen na dotykových zařízeních a jen kde je nějaký 3D prvek). Volbu si pamatujeme:
+  // po povolení stačí příště první dotyk (iOS se už neptá), po zavření se tlačítko neukáže.
+  const G6T = (() => {
+    const ok = 'DeviceOrientationEvent' in window; const ios = ok && typeof DeviceOrientationEvent.requestPermission === 'function';
+    const q = []; let granted = !ios, btn = null, offered = false;
+    const attach = () => { granted = true; q.splice(0).forEach((fn) => addEventListener('deviceorientation', fn, { passive: true })); if (btn) { btn.remove(); btn = null; } };
+    const ask = () => DeviceOrientationEvent.requestPermission().then((r) => { if (r === 'granted') { store.set('tilt:ios', 'yes'); attach(); } else { store.set('tilt:ios', 'no'); if (btn) { btn.remove(); btn = null; } } }).catch(() => {});
+    const offer = () => {
+      if (offered) return; offered = true; const pref = store.get('tilt:ios', ''); if (pref === 'no' || !matchMedia('(pointer: coarse)').matches) return;
+      if (pref === 'yes') { addEventListener('touchend', ask, { once: true, passive: true }); return; }
+      if (!S.tilt) return; try { if (sessionStorage.getItem('tilt:seen')) return; } catch {}
+      // nenabízet hned přes úvodní obsah: až po prvním odrolování, jednou za návštěvu, samo zmizí po 12 s
+      const show = () => { if (granted || scrollY < innerHeight * 0.5) return; removeEventListener('scroll', show); try { sessionStorage.setItem('tilt:seen', '1'); } catch {} build(); setTimeout(() => { if (btn) { btn.remove(); btn = null; } }, 12000); };
+      addEventListener('scroll', show, { passive: true });
+    };
+    const build = () => { btn = document.createElement('div'); btn.className = 'tiltask';
+      btn.innerHTML = `<button type="button" class="tiltask__on">📱 ${esc(S.tilt.on)}</button><button type="button" class="tiltask__x" aria-label="${esc(S.tilt.no)}">×</button>`;
+      btn.querySelector('.tiltask__on').addEventListener('click', ask); btn.querySelector('.tiltask__x').addEventListener('click', () => { store.set('tilt:ios', 'no'); btn.remove(); btn = null; });
+      document.body.appendChild(btn);
+    };
+    return { ok, on(fn) { if (!ok) return; if (granted) addEventListener('deviceorientation', fn, { passive: true }); else { q.push(fn); offer(); } } };
+  })();
   const href = (p) => S.root + p.replace(/^\//, '') + (S.preview && p.endsWith('/') ? 'index.html' : '');
 
   // ---------- motiv ----------
@@ -213,7 +236,7 @@
     let raf = 0; const turn = (x, y) => { cancelAnimationFrame(raf); raf = requestAnimationFrame(() => { stg.style.setProperty('--ry', (-24 + x * 22).toFixed(1) + 'deg'); stg.style.setProperty('--rx', (-16 - y * 10).toFixed(1) + 'deg'); }); };
     fig.addEventListener('pointermove', (e) => { if (e.pointerType === 'touch') return; const r = fig.getBoundingClientRect(); turn((e.clientX - r.left) / r.width * 2 - 1, (e.clientY - r.top) / r.height * 2 - 1); });
     fig.addEventListener('pointerleave', () => turn(0, 0));
-    if (matchMedia('(pointer: coarse)').matches && 'DeviceOrientationEvent' in window && typeof DeviceOrientationEvent.requestPermission !== 'function') { let g0 = null; addEventListener('deviceorientation', (e) => { if (e.gamma == null) return; if (g0 == null) g0 = e.gamma; turn(Math.max(-1, Math.min(1, (e.gamma - g0) / 25)), 0); }, { passive: true }); }
+    if (matchMedia('(pointer: coarse)').matches && G6T.ok) { let g0 = null; G6T.on((e) => { if (e.gamma == null) return; if (g0 == null) g0 = e.gamma; turn(Math.max(-1, Math.min(1, (e.gamma - g0) / 25)), 0); }); }
   }
   $$('.c3d[data-c3d]').forEach(c3dLive);
 
@@ -380,9 +403,9 @@
       el.addEventListener('pointermove', (e) => { const r = el.getBoundingClientRect(); const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height; cancelAnimationFrame(raf); raf = requestAnimationFrame(() => { el.style.setProperty('--tx', (x * 2 - 1).toFixed(3)); el.style.setProperty('--ty', (y * 2 - 1).toFixed(3)); el.style.setProperty('--mx', (x * 100).toFixed(1) + '%'); el.style.setProperty('--my', (y * 100).toFixed(1) + '%'); el.classList.add('is-tilt'); }); });
       el.addEventListener('pointerleave', () => { cancelAnimationFrame(raf); el.classList.remove('is-tilt'); el.style.setProperty('--tx', 0); el.style.setProperty('--ty', 0); });
     });
-    else if (cards.length && 'DeviceOrientationEvent' in window && typeof DeviceOrientationEvent.requestPermission !== 'function') {
+    else if (cards.length && G6T.ok) {
       cards.forEach((el) => el.classList.add('tiltable')); let raf = 0, b0 = null, g0 = null; const root = document.documentElement;
-      addEventListener('deviceorientation', (e) => { if (e.beta == null) return; if (b0 == null) { b0 = e.beta; g0 = e.gamma; } cancelAnimationFrame(raf); raf = requestAnimationFrame(() => { const cl = (v) => Math.max(-1, Math.min(1, v)); root.style.setProperty('--gx', cl((e.gamma - g0) / 30).toFixed(3)); root.style.setProperty('--gy', cl((e.beta - b0) / 30).toFixed(3)); }); }, { passive: true });
+      G6T.on((e) => { if (e.beta == null) return; if (b0 == null) { b0 = e.beta; g0 = e.gamma; } cancelAnimationFrame(raf); raf = requestAnimationFrame(() => { const cl = (v) => Math.max(-1, Math.min(1, v)); root.style.setProperty('--gx', cl((e.gamma - g0) / 30).toFixed(3)); root.style.setProperty('--gy', cl((e.beta - b0) / 30).toFixed(3)); }); });
     }
   }
 
@@ -545,7 +568,7 @@
     sec.addEventListener('click', (e) => { const dot = e.target.closest && e.target.closest('.wld__dots i'); if (!dot) return; const el = document.getElementById('wle-' + dot.dataset.k); if (!el) return; e.preventDefault(); const box = el.closest('[data-wl-list]'), q = box && box.querySelector('[data-f-q]'), sel = box && box.querySelector('[data-f="g"]'); if (el.hidden && q) { q.value = ''; if (sel) sel.value = ''; q.dispatchEvent(new Event('input', { bubbles: true })); } history.replaceState(null, '', '#wle-' + dot.dataset.k); el.scrollIntoView({ behavior: RM ? 'auto' : 'smooth', block: 'center' }); const c = el.querySelector('input'); if (c) c.focus({ preventScroll: true }); });
     gs.forEach((g, i) => g.addEventListener('keydown', (e) => { const d = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key]; if (!d) return; e.preventDefault(); const j = Math.max(0, Math.min(gs.length - 1, i + d)); g.tabIndex = -1; gs[j].tabIndex = 0; gs[j].focus(); }));
     if (!RM && matchMedia('(hover:hover)').matches) { sec.addEventListener('pointermove', (e) => { const r = sec.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5; stage.style.setProperty('--rz', (-5 + x * 10).toFixed(2) + 'deg'); stage.style.setProperty('--rx', (50 - y * 12).toFixed(2) + 'deg'); }); sec.addEventListener('pointerleave', () => { stage.style.removeProperty('--rz'); stage.style.removeProperty('--rx'); }); }
-    else if (!RM && 'DeviceOrientationEvent' in window && typeof DeviceOrientationEvent.requestPermission !== 'function') { let g0 = null, vis = false, raf = 0; new IntersectionObserver((es) => { vis = es[0].isIntersecting; }).observe(sec); addEventListener('deviceorientation', (e) => { if (!vis || e.gamma == null) return; if (g0 == null) g0 = e.gamma; cancelAnimationFrame(raf); raf = requestAnimationFrame(() => stage.style.setProperty('--rz', (Math.max(-1, Math.min(1, (e.gamma - g0) / 25)) * 8).toFixed(2) + 'deg')); }, { passive: true }); }
+    else if (!RM && G6T.ok) { let g0 = null, vis = false, raf = 0; new IntersectionObserver((es) => { vis = es[0].isIntersecting; }).observe(sec); G6T.on((e) => { if (!vis || e.gamma == null) return; if (g0 == null) g0 = e.gamma; cancelAnimationFrame(raf); raf = requestAnimationFrame(() => stage.style.setProperty('--rz', (Math.max(-1, Math.min(1, (e.gamma - g0) / 25)) * 8).toFixed(2) + 'deg')); }); }
     sync();
   });
   $$('[data-wl-left]').forEach((c) => { const box = c.closest('[data-wl-list]'); if (box) c.addEventListener('change', () => box.classList.toggle('is-left', c.checked)); });
