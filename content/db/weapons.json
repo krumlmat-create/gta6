@@ -328,6 +328,66 @@
    ]
   },
   {
+   "id": "schlamm-drx",
+   "name": "Schlamm DRX",
+   "category": "pistol",
+   "damage": 4.0,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "handling": null,
+   "magazine": null,
+   "price": 2100,
+   "where": {
+    "en": "Any Ammu-Nation, $2,100.",
+    "cs": "V každém Ammu-Nation, 2 100 $."
+   },
+   "slot": {
+    "en": "Short weapon (handgun)",
+    "cs": "Krátká zbraň (pistole)"
+   },
+   "note": {
+    "en": "Pistol; the most expensive standard handgun. Damage from one source; Accuracy, Range and Handling are not published by two sources yet.",
+    "cs": "Pistole; nejdražší běžná pistole. Damage z jednoho zdroje; Accuracy, Range a Handling zatím dva zdroje nezveřejnily."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+    "https://alcasthq.com/gta-6-weapons-list/"
+   ]
+  },
+  {
+   "id": "wortham-wcr1",
+   "name": "Wortham WCR1",
+   "category": "pistol",
+   "damage": 2.2,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "handling": null,
+   "magazine": null,
+   "price": 600,
+   "where": {
+    "en": "Ammu-Nation, $600, once more of the store's stock unlocks (sources differ on what unlocks it: buying a few guns or progress).",
+    "cs": "Ammu-Nation, 600 $, až se odemkne větší nabídka obchodu (zdroje se liší v tom, co ji odemkne: nákup několika zbraní, nebo postup hrou)."
+   },
+   "slot": {
+    "en": "Short weapon (handgun)",
+    "cs": "Krátká zbraň (pistole)"
+   },
+   "note": {
+    "en": "Compact revolver; the cheapest handgun. Damage from one source; Accuracy, Range and Handling are not published by two sources yet.",
+    "cs": "Kompaktní revolver; nejlevnější krátká zbraň. Damage z jednoho zdroje; Accuracy, Range a Handling zatím dva zdroje nezveřejnily."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+    "https://alcasthq.com/gta-6-weapons-list/"
+   ]
+  },
+  {
    "id": "vom-feuer-vf5",
    "name": "Vom Feuer VF5",
    "category": "smg",
@@ -474,6 +534,66 @@
    "status": "reported",
    "sources": [
     "https://playday.one/2026/11/18/all-weapons-in-gta-6/"
+   ]
+  },
+  {
+   "id": "bzi-vatra",
+   "name": "BZI Vatra",
+   "category": "smg",
+   "damage": 4.2,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "handling": null,
+   "magazine": null,
+   "price": 1200,
+   "where": {
+    "en": "Any Ammu-Nation, $1,200.",
+    "cs": "V každém Ammu-Nation, 1 200 $."
+   },
+   "slot": {
+    "en": "Not verified",
+    "cs": "Neověřeno"
+   },
+   "note": {
+    "en": "SMG. Damage from one source; Accuracy, Range and Handling are not published by two sources yet.",
+    "cs": "Samopal. Damage z jednoho zdroje; Accuracy, Range a Handling zatím dva zdroje nezveřejnily."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+    "https://alcasthq.com/gta-6-weapons-list/"
+   ]
+  },
+  {
+   "id": "schlamm-dw-9",
+   "name": "Schlamm DW-9",
+   "category": "smg",
+   "damage": 4.2,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "handling": null,
+   "magazine": null,
+   "price": null,
+   "where": {
+    "en": "Any Ammu-Nation (price confirmed by one source only: $1,750).",
+    "cs": "V každém Ammu-Nation (cenu potvrzuje jen jeden zdroj: 1 750 $)."
+   },
+   "slot": {
+    "en": "Not verified",
+    "cs": "Neověřeno"
+   },
+   "note": {
+    "en": "SMG. Damage from one source; Accuracy, Range and Handling are not published by two sources yet.",
+    "cs": "Samopal. Damage z jednoho zdroje; Accuracy, Range a Handling zatím dva zdroje nezveřejnily."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+    "https://alcasthq.com/gta-6-weapons-list/"
    ]
   },
   {
@@ -656,6 +776,156 @@
    "sources": [
     "https://playday.one/2026/11/18/all-weapons-in-gta-6/",
     "https://www.dexerto.com/wikis/gta-6/weapons/"
+   ]
+  },
+  {
+   "id": "fortune-son-gorse-425",
+   "name": "Fortune & Son Gorse 425",
+   "category": "shotgun",
+   "damage": 7.5,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "handling": null,
+   "magazine": null,
+   "price": 850,
+   "where": {
+    "en": "Any Ammu-Nation, $850.",
+    "cs": "V každém Ammu-Nation, 850 $."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "Stubby shotgun, cheap and strong up close. Damage from one source; Accuracy, Range and Handling are not published by two sources yet.",
+    "cs": "Krátká brokovnice, levná a silná na blízko. Damage z jednoho zdroje; Accuracy, Range a Handling zatím dva zdroje nezveřejnily."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+    "https://alcasthq.com/gta-6-weapons-list/"
+   ]
+  },
+  {
+   "id": "mason-keen-longshot",
+   "name": "Mason & Keen Longshot",
+   "category": "shotgun",
+   "damage": 8.0,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "handling": null,
+   "magazine": null,
+   "price": 1425,
+   "where": {
+    "en": "Any Ammu-Nation, $1,425.",
+    "cs": "V každém Ammu-Nation, 1 425 $."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "Sporting shotgun. Damage from one source; Accuracy, Range and Handling are not published by two sources yet.",
+    "cs": "Sportovní brokovnice. Damage z jednoho zdroje; Accuracy, Range a Handling zatím dva zdroje nezveřejnily."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+    "https://alcasthq.com/gta-6-weapons-list/"
+   ]
+  },
+  {
+   "id": "mason-keen-shortstraw",
+   "name": "Mason & Keen Shortstraw",
+   "category": "shotgun",
+   "damage": 8.0,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "handling": null,
+   "magazine": null,
+   "price": 1625,
+   "where": {
+    "en": "Ammu-Nation, $1,625, once more of the store's stock unlocks (sources differ on what unlocks it: buying a few guns or progress).",
+    "cs": "Ammu-Nation, 1 625 $, až se odemkne větší nabídka obchodu (zdroje se liší v tom, co ji odemkne: nákup několika zbraní, nebo postup hrou)."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "Sawed-off shotgun. Damage from one source; Accuracy, Range and Handling are not published by two sources yet.",
+    "cs": "Upilovaná brokovnice. Damage z jednoho zdroje; Accuracy, Range a Handling zatím dva zdroje nezveřejnily."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+    "https://alcasthq.com/gta-6-weapons-list/"
+   ]
+  },
+  {
+   "id": "girardi-az1200",
+   "name": "Girardi AZ1200",
+   "category": "shotgun",
+   "damage": 7.4,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "handling": null,
+   "magazine": null,
+   "price": 2300,
+   "where": {
+    "en": "Ammu-Nation, $2,300, once more of the store's stock unlocks (sources differ on what unlocks it: buying a few guns or progress).",
+    "cs": "Ammu-Nation, 2 300 $, až se odemkne větší nabídka obchodu (zdroje se liší v tom, co ji odemkne: nákup několika zbraní, nebo postup hrou)."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "Semi-auto shotgun. Damage from one source; Accuracy, Range and Handling are not published by two sources yet.",
+    "cs": "Poloautomatická brokovnice. Damage z jednoho zdroje; Accuracy, Range a Handling zatím dva zdroje nezveřejnily."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+    "https://alcasthq.com/gta-6-weapons-list/"
+   ]
+  },
+  {
+   "id": "girardi-super400",
+   "name": "Girardi Super400",
+   "category": "shotgun",
+   "damage": 7.4,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "handling": null,
+   "magazine": null,
+   "price": 2825,
+   "where": {
+    "en": "Any Ammu-Nation, $2,825.",
+    "cs": "V každém Ammu-Nation, 2 825 $."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "Heavy shotgun. Damage from one source; Accuracy, Range and Handling are not published by two sources yet.",
+    "cs": "Těžká brokovnice. Damage z jednoho zdroje; Accuracy, Range a Handling zatím dva zdroje nezveřejnily."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+    "https://alcasthq.com/gta-6-weapons-list/"
    ]
   },
   {
@@ -867,6 +1137,66 @@
    "sources": [
     "https://playday.one/2026/11/18/all-weapons-in-gta-6/",
     "https://www.dexerto.com/wikis/gta-6/weapons/"
+   ]
+  },
+  {
+   "id": "hillinger-heathen",
+   "name": "Hillinger Heathen",
+   "category": "rifle",
+   "damage": 5.0,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "handling": null,
+   "magazine": null,
+   "price": 2450,
+   "where": {
+    "en": "Ammu-Nation, $2,450 (one source says Expanded Ammu-Nation stores only).",
+    "cs": "Ammu-Nation, 2 450 $ (podle jednoho zdroje jen Expanded Ammu-Nation)."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "Bullpup assault rifle. Damage from one source; Accuracy, Range and Handling are not published by two sources yet.",
+    "cs": "Útočná puška typu bullpup. Damage z jednoho zdroje; Accuracy, Range a Handling zatím dva zdroje nezveřejnily."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+    "https://alcasthq.com/gta-6-weapons-list/"
+   ]
+  },
+  {
+   "id": "adb-fra",
+   "name": "ADB FRA",
+   "category": "rifle",
+   "damage": 5.8,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "handling": null,
+   "magazine": null,
+   "price": 2900,
+   "where": {
+    "en": "Ammu-Nation, $2,900, once more of the store's stock unlocks (sources differ on what unlocks it: buying a few guns or progress).",
+    "cs": "Ammu-Nation, 2 900 $, až se odemkne větší nabídka obchodu (zdroje se liší v tom, co ji odemkne: nákup několika zbraní, nebo postup hrou)."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "Battle rifle; the priciest assault rifle at Ammu-Nation. Damage from one source; Accuracy, Range and Handling are not published by two sources yet.",
+    "cs": "Bitevní puška; nejdražší útočná puška v Ammu-Nation. Damage z jednoho zdroje; Accuracy, Range a Handling zatím dva zdroje nezveřejnily."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+    "https://alcasthq.com/gta-6-weapons-list/"
    ]
   },
   {
