@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-28",
  "articles": [
   {
    "id": "how-to-save-in-gta-6-15-slots",
@@ -1719,6 +1719,21 @@
         "cs": "Focus"
        },
        {
+        "en": "Free the ghost girl from your burning haunted car (Lummox County)",
+        "cs": "Vysvoboď přízračnou dívku z hořícího posedlého auta (Lummox County)"
+       },
+       {
+        "en": "At night, alone, in a car of your own",
+        "cs": "V noci, sám, ve vlastním autě"
+       },
+       "gta-6-ghost-girl-haunted-car-focus-boost"
+      ],
+      [
+       {
+        "en": "Focus",
+        "cs": "Focus"
+       },
+       {
         "en": "Project Rumba, the follow-up to President Russo's bunkers",
         "cs": "Project Rumba, pokračování bunkrů prezidenta Russa"
        },
@@ -1795,9 +1810,13 @@
     {
      "title": "Insider Gaming – All GTA 6 Permanent Stat Boosts For Health, Focus & Stamina (December 24, 2026)",
      "url": "https://insider-gaming.com/gta-6-permanent-stat-boost/"
+    },
+    {
+     "title": "KeenGamer – GTA 6: Ghost Girl location and haunted car walkthrough (December 9, 2026)",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-ghost-girl-location-and-haunted-car-walkthrough/"
     }
    ],
-   "updated": "2026-12-26",
+   "updated": "2026-12-28",
    "legacyId": "zdravi-vydrz-fitness",
    "related": [
     "gta-6-circles-of-hell-satan-easter-egg-hellspawn-comshot",
@@ -1805,7 +1824,8 @@
     "vid-fitness-buffs-focus-gym-fridge-fishing",
     "gta-6-mill-station-radar-base-experimental-drug-max-health",
     "gta-6-iguana-shooting-contest-max-focus",
-    "gta-6-ufo-easter-egg-alien-abduction"
+    "gta-6-ufo-easter-egg-alien-abduction",
+    "gta-6-ghost-girl-haunted-car-focus-boost"
    ]
   },
   {

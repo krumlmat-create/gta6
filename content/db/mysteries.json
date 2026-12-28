@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "note": "Nástěnka záhad (/mysteries/). Fakta jen z našich návodů (pole guide), zdroje se berou z nich. area/trail = id oblastí ze src/mapdata.mjs (AREAS). state: solved | partial | open. threads.kind: unsolved | theory | rumor | unconfirmed.",
  "items": [
   {
@@ -196,6 +196,14 @@
    "req": { "en": "Near the Eager Beaver gas station; no reliable trigger yet", "cs": "U benzinky Eager Beaver; spolehlivý spouštěč zatím nikdo nezná" },
    "reward": { "en": "An adrenaline shot, per two reports", "cs": "Injekce adrenalinu, podle dvou zpráv" },
    "threads": [ { "kind": "unsolved", "text": { "en": "Who the doubles are – the game never says, and Rockstar hasn't commented.", "cs": "Kdo dvojníci jsou – hra to neříká a Rockstar se nevyjádřil." } }, { "kind": "theory", "text": { "en": "A link to Dr Merle's 'Stop, Don't Flush!' strand and stolen DNA – player speculation only.", "cs": "Souvislost s linkou Dr Merle „Stop, Don't Flush!“ a ukradenou DNA – jen spekulace hráčů." } }, { "kind": "rumor", "text": { "en": "A bunker with the 'real' Jason and Lucia behind the code 3612 – unverified.", "cs": "Bunkr se „skutečnými“ Jasonem a Lucií za kódem 3612 – neověřené." } } ]
+  },
+  {
+   "id": "ghost-girl", "guide": "gta-6-ghost-girl-haunted-car-focus-boost", "area": "mount-kalaga-national-park", "state": "solved",
+   "name": { "en": "The ghost girl", "cs": "Přízračná dívka" },
+   "hook": { "en": "Fog turns green on a mountain road after midnight, your engine dies and a pale woman crawls over the hood – then she moves into your car.", "cs": "Na horské silnici po půlnoci zezelená mlha, motor zhasne a po kapotě se plazí bledá žena – a pak se ti nastěhuje do auta." },
+   "req": { "en": "At night (best 1–4 AM), alone, in a car of your own", "cs": "V noci (nejlépe 1:00–4:00), sám, ve vlastním autě" },
+   "reward": { "en": "A permanent Focus boost for shooting her free from the burning car", "cs": "Trvale vyšší Focus za to, že ji výstřelem vysvobodíš z hořícího auta" },
+   "threads": [ { "kind": "unsolved", "text": { "en": "Who she is – the game never names her or tells her story; 'La Llorona' is only a fan nickname.", "cs": "Kdo to je – hra jí nedává jméno ani nevypráví její příběh; „La Llorona“ je jen přezdívka od fanoušků." } } ]
   }
  ]
 }

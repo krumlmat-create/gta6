@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "articles": [
   {
    "id": "gta-6-controls-on-foot-combat-ps5-xbox",
@@ -5054,8 +5054,8 @@
         "cs": "~0,6 GB / ~1,8 GB"
        },
        {
-        "en": "13 fixes; still the latest version on Dec 27",
-        "cs": "13 oprav; k 27. 12. stále nejnovější verze"
+        "en": "13 fixes; still the latest version on Dec 28",
+        "cs": "13 oprav; k 28. 12. stále nejnovější verze"
        }
       ]
      ]
@@ -5077,8 +5077,8 @@
     {
      "type": "p",
      "text": {
-      "en": "Not yet. As of December 27, 2026, version 1.003.001 from December 8 is still the latest: we checked the Rockstar Support notes again on December 27, and they were last changed on December 8. Rockstar hasn't announced a date or notes for the next update – '1.004' is only the number fan sites expect, and Game Rant's January 4, 2027 is a guess based on earlier patches arriving on Mondays and Tuesdays. According to GamePro, the earlier patches began rolling out around 11:00 CET on weekdays, so that's the time to check.",
-      "cs": "Zatím ne. K 27. prosinci 2026 je nejnovější verze 1.003.001 z 8. prosince: poznámky na Rockstar Support jsme znovu zkontrolovali 27. 12. a naposledy se měnily 8. 12. Rockstar k další aktualizaci neoznámil datum ani poznámky – „1.004“ je jen číslo, které čekají fanouškovské weby, a 4. leden 2027 od Game Rant je odhad podle toho, že dosavadní patche vycházely v pondělí a v úterý. Podle GamePro se dřívější patche začínaly šířit ve všední dny kolem 11:00 středoevropského času, takže tehdy má smysl kontrolovat."
+      "en": "Not yet. As of December 28, 2026, version 1.003.001 from December 8 is still the latest: we checked the Rockstar Support notes again on December 28, and they were last changed on December 8. Rockstar hasn't announced a date or notes for the next update – '1.004' is only the number fan sites expect, and Game Rant's January 4, 2027 is a guess based on earlier patches arriving on Mondays and Tuesdays. According to GamePro, the earlier patches began rolling out around 11:00 CET on weekdays, so that's the time to check. The hidden Reduce Vignetting setting that a dataminer found in the files on December 26 isn't a new update either – see our vignette guide.",
+      "cs": "Zatím ne. K 28. prosinci 2026 je nejnovější verze 1.003.001 z 8. prosince: poznámky na Rockstar Support jsme znovu zkontrolovali 28. 12. a naposledy se měnily 8. 12. Rockstar k další aktualizaci neoznámil datum ani poznámky – „1.004“ je jen číslo, které čekají fanouškovské weby, a 4. leden 2027 od Game Rant je odhad podle toho, že dosavadní patche vycházely v pondělí a v úterý. Podle GamePro se dřívější patche začínaly šířit ve všední dny kolem 11:00 středoevropského času, takže tehdy má smysl kontrolovat. Ani skryté nastavení Reduce Vignetting, které dataminer 26. prosince našel v souborech, není nová aktualizace – víc v návodu k vinětaci."
      }
     },
     {
@@ -5161,7 +5161,8 @@
     "gta-6-update-1-003-001",
     "gta-6-update-1-003-000",
     "gta-6-update-01-002-002",
-    "gta-6-known-bugs-and-workarounds"
+    "gta-6-known-bugs-and-workarounds",
+    "gta-6-vignette-dark-screen-edges-turn-off"
    ],
    "sources": [
     {
@@ -5209,7 +5210,7 @@
      "url": "https://gamerant.com/gta-6-future-updates-release-january-4-2027/"
     }
    ],
-   "updated": "2026-12-27"
+   "updated": "2026-12-28"
   },
   {
    "id": "gta-6-crashing-freezing-fixes-ps5-xbox",
@@ -6654,10 +6655,17 @@
      }
     },
     {
+     "type": "p",
+     "text": {
+      "en": "A real setting may be on its way. On December 26, dataminer Tex2 reported a hidden option called Reduce Vignetting in the game files, described as softening the vignette effects applied to the screen. It isn't in the menu yet, it would tone the effect down rather than switch it off, and Rockstar hasn't confirmed it or given a date. Tex2 thinks Rockstar could even turn it on server-side, without a download, and no patch notes so far mention it. Until it shows up in Settings, treat it as a datamine, not a promise.",
+      "cs": "Skutečné nastavení možná přibude. Dataminer Tex2 26. prosince oznámil, že v souborech hry je skrytá volba Reduce Vignetting, která podle popisu zmírňuje vinětaci na obrazovce. V nabídce zatím není, efekt by jen ztlumila, nevypnula, a Rockstar ji nepotvrdil ani neuvedl datum. Podle Tex2 ji Rockstar může zapnout i na serveru, bez stahování aktualizace, a žádné dosavadní poznámky k patchům ji nezmiňují. Dokud se v nastavení neobjeví, ber ji jako nález v datech, ne jako slib."
+     }
+    },
+    {
      "type": "tip",
      "text": {
-      "en": "If it bothers you on long drives or flights, do some of them at dusk or at night, or slow down. Rockstar hasn't promised a toggle; if a patch adds one, we'll update this guide.",
-      "cs": "Pokud tě ruší při dlouhých jízdách nebo letech, dej si část z nich za soumraku nebo v noci, případně zpomal. Rockstar přepínač neslíbil; pokud ho některý patch přidá, návod upravíme."
+      "en": "If it bothers you on long drives or flights, do some of them at dusk or at night, or slow down. Rockstar still hasn't promised a toggle; as soon as Reduce Vignetting appears in the menu, we'll update this guide.",
+      "cs": "Pokud tě ruší při dlouhých jízdách nebo letech, dej si část z nich za soumraku nebo v noci, případně zpomal. Rockstar přepínač pořád neslíbil; jakmile se Reduce Vignetting objeví v nabídce, návod upravíme."
      }
     }
    ],
@@ -6695,9 +6703,25 @@
     {
      "title": "Notebookcheck – GTA 6: controversial graphics effect sparks debate among players",
      "url": "https://www.notebookcheck.net/GTA-6-Controversial-graphics-effect-sparks-debate-among-thousands-of-players.1465248.0.html"
+    },
+    {
+     "title": "GTA BOOM – Dataminer says GTA 6 files contain a hidden 'Reduce Vignetting' setting (December 27, 2026)",
+     "url": "https://www.gtaboom.com/dataminer-says-gta-6-files-contain-a-hidden-reduce-vignetting-setting-2bd5"
+    },
+    {
+     "title": "VGTimes – GTA 6 Reduce Vignetting setting found in game files, could be enabled server-side (December 26, 2026)",
+     "url": "https://vgtimes.com/gaming-news/178780-gta-6-dataminer-finds-hidden-setting-to-reduce-screen-vignetting.html"
+    },
+    {
+     "title": "Insider Gaming – GTA 6 update has secretly fixed vignette effect, dataminer claims (December 27, 2026)",
+     "url": "https://insider-gaming.com/gta-6-vignette-effect-update-dataminer/"
+    },
+    {
+     "title": "PlanetGTA6 – GTA 6: hidden vignette option found, unconfirmed (December 27, 2026)",
+     "url": "https://www.planetgta6.com/en/news/gta-6-hidden-vignette-option-found-unconfirmed/"
     }
    ],
-   "updated": "2026-12-19"
+   "updated": "2026-12-28"
   }
  ]
 }

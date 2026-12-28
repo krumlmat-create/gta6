@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-28",
  "articles": [
   {
    "id": "gta-6-is-out-the-key-release-facts",
@@ -1026,8 +1026,8 @@
     {
      "type": "p",
      "text": {
-      "en": "GTA 6 launched without online multiplayer. Rockstar describes the game as a single-player experience and, as of December 22, 2026, still hasn't officially announced a date or window for an online mode – there was no news about it at The Game Awards on December 10 either.",
-      "cs": "GTA VI vyšlo bez online multiplayeru. Rockstar hru popisuje jako zážitek pro jednoho hráče a k 22. prosinci 2026 stále oficiálně neoznámil datum ani období online režimu – žádná zpráva o něm nepřišla ani na The Game Awards 10. prosince."
+      "en": "GTA 6 launched without online multiplayer. Rockstar describes the game as a single-player experience and, as of December 28, 2026, still hasn't officially announced a date or window for an online mode – there was no news about it at The Game Awards on December 10 either.",
+      "cs": "GTA VI vyšlo bez online multiplayeru. Rockstar hru popisuje jako zážitek pro jednoho hráče a k 28. prosinci 2026 stále oficiálně neoznámil datum ani období online režimu – žádná zpráva o něm nepřišla ani na The Game Awards 10. prosince."
      }
     },
     {
@@ -1035,6 +1035,13 @@
      "text": {
       "en": "That hasn't stopped the rumors. On December 20, a post claiming to be a datamine of the Xbox version listed PS5–Xbox cross-play, a premium currency called Gold Bars, returning Shark Cards and co-op and PvP modes. A day later the well-known dataminer Tex2 called it fake: the cross-network terms it cites are standard Xbox system components and the 32-player references are leftovers from Red Dead Redemption 2. Rockstar hasn't commented, so treat it as a rumor until the Newswire says otherwise.",
       "cs": "To ale nezastavilo spekulace. 20. prosince se objevil příspěvek, který se vydával za datamine verze pro Xbox a sliboval crossplay mezi PS5 a Xboxem, prémiovou měnu Gold Bars, návrat Shark Cards a kooperativní i PvP režimy. O den později ho známý dataminer Tex2 označil za podvrh: pojmy o propojení sítí jsou běžné součásti systému Xboxu a zmínky o 32 hráčích jsou pozůstatky z Red Dead Redemption 2. Rockstar se k tomu nevyjádřil, takže to ber jako fámu, dokud Newswire neřekne něco jiného."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "The newest hard fact is a trademark, not an announcement. Take-Two Interactive applied to register the name SixM in the UK on December 21, 2026 (UK00004492441) and in the US on December 23 (serial number 50286541). The filings cover software for modifying and running multiplayer games, hosting dedicated game servers, a marketplace for player-made content such as maps, vehicles and clothing, and publishing user-created mods. The name echoes FiveM, the multiplayer mod platform behind GTA V's roleplay servers, but neither filing mentions GTA, and Rockstar and Take-Two haven't said what SixM is for. Companies also register names they never use, and TalkEsport notes that a fan-made multiplayer project had been calling itself SixM since August.",
+      "cs": "Nejnovějším tvrdým faktem je ochranná známka, ne oznámení. Take-Two Interactive přihlásil název SixM 21. prosince 2026 ve Velké Británii (UK00004492441) a 23. prosince v USA (číslo přihlášky 50286541). Přihlášky pokrývají software na úpravy a provoz her pro více hráčů, hostování dedikovaných herních serverů, tržiště s obsahem od hráčů, jako jsou mapy, vozidla nebo oblečení, a vydávání módů, které vytvořili hráči. Název připomíná FiveM, platformu pro multiplayerové módy, na které běží roleplay servery GTA V, jenže ani jedna přihláška GTA nezmiňuje a Rockstar ani Take-Two neřekli, k čemu má SixM sloužit. Firmy si navíc registrují i názvy, které nikdy nepoužijí, a TalkEsport upozorňuje, že se tak už od srpna jmenoval fanouškovský multiplayerový projekt."
      }
     },
     {
@@ -1087,9 +1094,25 @@
     {
      "title": "Nacionale – Ist der GTA 6 Online-Leak echt? (December 21, 2026)",
      "url": "https://nacionale.com/de/articles/ist-gta-6-online-leak-echt-crossplay-goldbarren-shark-cards-tex2"
+    },
+    {
+     "title": "TheGTA6News – GTA 6 publisher Take-Two files SixM trademark in US and UK (December 25, 2026)",
+     "url": "https://thegta6news.com/news/gta-6-take-two-sixm-trademark"
+    },
+    {
+     "title": "GameBeacon – Take-Two files SixM trademark applications in the UK and US (December 25, 2026)",
+     "url": "https://gamebeacon.co/take-two-files-sixm-trademark-applications-uk-us/"
+    },
+    {
+     "title": "Rockstar Report – Take-Two files SixM trademark for game mods and server hosting (December 25, 2026)",
+     "url": "https://rockstarreport.com/news/take-two-sixm-trademark-gta-6-roleplay"
+    },
+    {
+     "title": "TalkEsport – Take-Two files SixM trademark, a name GTA 6 fans used first (December 26, 2026)",
+     "url": "https://www.talkesport.com/gta-6/sixm-trademark-take-two-gta-6/"
     }
    ],
-   "updated": "2026-12-22",
+   "updated": "2026-12-28",
    "legacyId": "gta-online-stav",
    "related": [
     "gta-6-game-awards-2026-game-of-the-year"

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "articles": [
   {
    "id": "gta-6-collectibles-and-100-completion-exactly",
@@ -6878,6 +6878,238 @@
     }
    ],
    "updated": "2026-12-27"
+  },
+  {
+   "id": "gta-6-ghost-girl-haunted-car-focus-boost",
+   "slug": {
+    "en": "gta-6-ghost-girl-haunted-car-focus-boost",
+    "cs": "prizracna-divka-v-gta-6-posedle-auto-a-vyssi-focus"
+   },
+   "chapter": "tajemstvi",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 ghost girl: where she appears, the haunted car and how to free her for a Focus boost",
+    "cs": "Přízračná dívka v GTA 6: kde se zjevuje, posedlé auto a jak ji vysvobodit pro vyšší Focus"
+   },
+   "summary": {
+    "en": "After midnight on a mountain road in Lummox County, a ghost stops your car in green fog and moves in. Keep driving it until it catches fire, shoot her free through the window and you get a permanent Focus boost.",
+    "cs": "Po půlnoci na horské silnici v Lummox County ti přízrak v zelené mlze zastaví auto a nastěhuje se do něj. Jezdi s ním, dokud nezačne hořet, vysvoboď ji výstřelem do okna a získáš trvale vyšší Focus."
+   },
+   "tags": [
+    "easter-egg",
+    "ghost",
+    "ghost-girl",
+    "la-llorona",
+    "haunted-car",
+    "focus",
+    "lummox",
+    "grayson",
+    "night"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "1–2 in-game days",
+    "cs": "1–2 herní dny"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "The ghost girl – fan sites also call her the Ghost Lady or La Llorona, while the game never names her – is one of GTA 6's best night-time scares. There's no mission marker and nothing on the map: you need the right road, the right hour and a car you don't mind losing. The payoff is one of the few permanent Focus boosts.",
+      "cs": "Přízračná dívka – fanouškovské weby jí říkají i Ghost Lady nebo La Llorona, hra jí žádné jméno nedává – patří k nejlepším nočním lekačkám GTA 6. Nemá značku mise a na mapě ji nenajdeš: potřebuješ správnou silnici, správnou hodinu a auto, o které ti nevadí přijít. Odměnou je jedno z mála trvalých zvýšení Focusu."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What you need",
+      "cs": "Co budeš potřebovat"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Night. Every guide agrees on darkness, and 1–4 AM is the safest window. KeenGamer and Rare Thief allow a wider 9 PM–5 AM; Rare Thief met her around 2 AM.",
+       "cs": "Noc. Na tmě se shodnou všechny návody a nejjistější je okno mezi 1:00 a 4:00. KeenGamer a Rare Thief uvádějí širší rozpětí 21:00–5:00 a Rare Thief ji potkal kolem druhé ráno."
+      },
+      {
+       "en": "A car of your own – not a stolen one and not a motorcycle. Game Rant says it should have four seats. Jason's Declasse '72 Tulip from Chapter 2 is what most guides used. Don't bring one you love: it ends up in flames.",
+       "cs": "Vlastní auto – ne kradené a ne motorku. Podle Game Rant by mělo mít čtyři sedadla. Většina návodů použila Jasonův Declasse '72 Tulip z 2. kapitoly. Neber auto, které máš rád: nakonec shoří."
+      },
+      {
+       "en": "No company: send your partner off with Split Up (hold right on the D-pad) and lose any wanted level first.",
+       "cs": "Žádný doprovod: parťáka pošli pryč přes Split Up (podrž šipku doprava) a předem se zbav hledanosti."
+      },
+      {
+       "en": "A pistol for the ending, plus $50 in cash if you want a reading from Rita, the psychic in Grayson.",
+       "cs": "Pistoli na závěr a 50 $ v hotovosti, pokud se chceš nechat vyložit Ritou, věštkyní z Graysonu."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where she appears",
+      "cs": "Kde se zjevuje"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Head into Mount Kalaga National Park in Lummox County and drive the winding road north of Bret's Killtelligence Provisions, where it passes under a railway overpass west of Lake Tallaloko and north of the Kalaga Reservoir. That's the spot every guide names. KeenGamer and Rare Thief count six possible spawn points in Lummox and Kelly County, so if nothing happens, try the back roads around Grayson, which several guides give as the backup.",
+      "cs": "Zamiř do Mount Kalaga National Park v Lummox County a jeď po klikaté silnici severně od Bretova obchodu Killtelligence Provisions – v místě, kde podjíždí železniční nadjezd západně od Lake Tallaloko a severně od přehrady Kalaga Reservoir. Tohle místo uvádějí všechny návody. KeenGamer a Rare Thief napočítali v Lummoxu a Kelly County šest míst, kde se může objevit. Když se nic neděje, zkus vedlejší silnice kolem Graysonu, které několik návodů uvádí jako zálohu."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "The first encounter",
+      "cs": "První setkání"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Drive slowly along the road. When she's close, thick fog rolls in and turns green, the street lights flicker and your engine dies.",
+       "cs": "Jeď po silnici pomalu. Když je blízko, přivalí se hustá mlha, zezelená, pouliční lampy zablikají a motor zhasne."
+      },
+      {
+       "en": "A pale woman with long hair crawls over the hood up to the windshield – and vanishes.",
+       "cs": "Po kapotě se k čelnímu sklu připlazí bledá žena s dlouhými vlasy – a zmizí."
+      },
+      {
+       "en": "Step out, use Call Out (L2 on PS5, LT on Xbox) and choose 'Hello?'. Crying starts coming out of the car radio.",
+       "cs": "Vystup, použij Call Out (L2 na PS5, LT na Xboxu) a vyber „Hello?“. Z autorádia se začne linout pláč."
+      },
+      {
+       "en": "Get back in. She appears in the passenger seat, screams and disappears. From now on, that car is haunted.",
+       "cs": "Nastup zpátky. Objeví se na sedadle spolujezdce, zaječí a zmizí. Od této chvíle v tom autě straší."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Living with a haunted car",
+      "cs": "Život s posedlým autem"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Keep using the same car. The scares come one at a time with gaps in between: Jason and Lucia start talking about the car, the engine or headlights switch on by themselves, she rises up on the back seat and later bursts out of the trunk. The last scare sets the car on fire with her trapped in the front seat. KeenGamer spaces the scares about 15 real-time minutes apart, while Rare Thief waited roughly a day for the fire.",
+      "cs": "Dál jezdi stejným autem. Lekačky přicházejí jedna po druhé a s přestávkami: Jason a Lucia se začnou o autě bavit, motor nebo světla se zapnou samy, přízrak se vynoří na zadním sedadle a později vyskočí z kufru. Poslední lekačka auto zapálí a dívka v něm zůstane uvězněná vpředu. Podle KeenGamer jdou lekačky po zhruba 15 minutách skutečného času, Rare Thief ale na požár čekal asi den."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Want to speed it up? Game Rant and ShowGamer drive to Rita, the psychic in Grayson: after 9 PM she does a reading for $50 in cash, senses the ghost and tells you to find a priest or a shaman. Then park outside a store, browse for at least two real-time minutes and return to the car – each stop like this tends to trigger the next scare. KeenGamer, Rare Thief and Hold To Reset treat Rita as optional, and the scares came for them without her.",
+      "cs": "Chceš to urychlit? Game Rant a ShowGamer jezdí za Ritou, věštkyní v Graysonu: po 21:00 ti za 50 $ v hotovosti vyloží budoucnost, vycítí ducha a poradí ti najít kněze nebo šamana. Pak zaparkuj u obchodu, aspoň dvě minuty skutečného času si prohlížej zboží a vrať se k autu – každá taková zastávka obvykle spustí další lekačku. KeenGamer, Rare Thief a Hold To Reset berou Ritu jako nepovinnou a lekačky jim přišly i bez ní."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "How to free her",
+      "cs": "Jak ji vysvobodit"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "When the car bursts into flames with her stuck inside, get clear and draw a pistol.",
+       "cs": "Když auto vzplane a ona zůstane uvnitř, odstup a vytáhni pistoli."
+      },
+      {
+       "en": "Shoot out the side window before the car explodes. That frees her for good and gives you a permanent Focus boost.",
+       "cs": "Prostřel boční okno dřív, než auto vybuchne. Tím ji natrvalo vysvobodíš a získáš trvale vyšší Focus."
+      },
+      {
+       "en": "If you only watch, the car explodes with her inside. The haunting ends, but you get nothing for it.",
+       "cs": "Když se jen díváš, auto s ní vybuchne. Strašení skončí, ale nic za to nedostaneš."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "No guide puts a number on the Focus boost, and there's no cash or unique weapon. Game Rant and ShowGamer also mention positive Criminal Profile points for freeing her. The trophy is disputed: KeenGamer, Rare Thief and ShowGamer say the first encounter unlocks the hidden trophy The Truth Is Out There (Witness a strange event), while Hold To Reset says she gives no trophy and ties it to the UFO abduction instead. If you already have it from the UFO, it makes no difference.",
+      "cs": "Kolik Focusu přibude, žádný návod neuvádí, a peníze ani unikátní zbraň nedostaneš. Game Rant a ShowGamer navíc zmiňují kladné body do Criminal Profile za to, že ji vysvobodíš. Sporná je trofej: podle KeenGamer, Rare Thief a ShowGamer odemkne skrytou trofej The Truth Is Out There (Witness a strange event) už první setkání, kdežto Hold To Reset píše, že za ni trofej není a patří k únosu UFO. Pokud ji máš z UFO, je to jedno."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Afterwards",
+      "cs": "Co potom"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Get the car back through the Scooter Bros app: the repair uses one of your daily credits, and the car comes back without its passenger.",
+       "cs": "Auto si vrátíš přes aplikaci Scooter Bros: oprava stojí jeden z denních kreditů a auto se vrátí už bez pasažérky."
+      },
+      {
+       "en": "Selling or wrecking the car before the fire ends the haunting too, but you lose the Focus boost.",
+       "cs": "Prodej nebo zničení auta před požárem strašení taky ukončí, jenže o vyšší Focus přijdeš."
+      },
+      {
+       "en": "Up for one more scare? Wait about an in-game hour, drive another car of yours to one of the spots and she'll float above the road. Four of the guides describe this second sighting; none mentions a reward.",
+       "cs": "Máš chuť na ještě jednu lekačku? Počkej asi hodinu herního času, zajeď jiným svým autem na některé z míst a uvidíš ji vznášet se nad silnicí. Tohle druhé zjevení popisují čtyři návody, odměnu žádný nezmiňuje."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Guides disagree on the details: the time window (9 PM–5 AM or 1–4 AM), whether any car you own works or it has to be a registered four-seater, and whether Rita's reading is needed. If she doesn't show, try another night, another spot or a different car of yours.",
+      "cs": "Návody se v detailech rozcházejí: v časovém okně (21:00–5:00, nebo 1:00–4:00), v tom, jestli stačí jakékoli tvoje auto, nebo musí jít o registrovaný čtyřmístný vůz, i v tom, jestli je potřeba návštěva u Rity. Když se neukáže, zkus jinou noc, jiné místo nebo jiné své auto."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-health-stamina-and-training-strength-cardio",
+    "gta-6-ufo-easter-egg-alien-abduction",
+    "gta-6-ghost-ship-haunted-lighthouse-cursed-knife",
+    "gta-6-iguana-shooting-contest-max-focus",
+    "how-summon-personal-vehicle-gta-6",
+    "gta-6-criminal-profile-explained-from-professional-2"
+   ],
+   "sources": [
+    {
+     "title": "Game Rant – You can free the ghost girl haunting your car in GTA 6 (December 14, 2026)",
+     "url": "https://gamerant.com/gta-6-ghost-girl-location-how-to-save-haunted-car/"
+    },
+    {
+     "title": "KeenGamer – GTA 6: Ghost Girl location and haunted car walkthrough (December 9, 2026)",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-ghost-girl-location-and-haunted-car-walkthrough/"
+    },
+    {
+     "title": "Rare Thief – GTA VI Ghost Girl: location and the haunted car (updated December 11, 2026)",
+     "url": "https://rarethief.com/gta-vi-ghost-lady-guide/"
+    },
+    {
+     "title": "Hold To Reset – Where to find the La Llorona ghost in GTA 6 (updated December 14, 2026)",
+     "url": "https://holdtoreset.com/where-to-find-the-la-llorona-ghost-in-gta-6/"
+    },
+    {
+     "title": "ShowGamer – GTA 6 ghost girl guide: how to save her and get a Focus boost (December 14, 2026)",
+     "url": "https://showgamer.com/en/guides/9566-kak-spasti-devushku-prizraka-v-gta-6-i-poluchit-bonus-k-koncentracii"
+    },
+    {
+     "title": "gta6.house – Rita in GTA 6: the Grayson psychic's $50 readings (December 14, 2026)",
+     "url": "https://gta6.house/library/characters/rita"
+    }
+   ],
+   "updated": "2026-12-28"
   }
  ]
 }

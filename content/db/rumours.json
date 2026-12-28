@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "sources": [
   "https://www.vice.com/en/article/gta-6-pc-release-date-ps5-controller-rumor/",
   "https://www.dexerto.com/gta/gta-6-pc-speculation-picks-up-after-rockstar-test-apps-appear-on-steam-3435338/",
@@ -10,7 +10,9 @@
   "https://www.gtaboom.com/will-gta-6-get-a-christmas-update-heres-whats-in-leonida-right-now-9b5b",
   "https://ctcnews.ca/2026/12/22/gta-6-snow-not-live-footage-explained/",
   "https://endgametools.com/en/gta-6/news/gta-6-christmas",
-  "https://gamerant.com/gta-6-snow-update-mod"
+  "https://gamerant.com/gta-6-snow-update-mod",
+  "https://thegta6news.com/news/gta-6-take-two-sixm-trademark",
+  "https://www.gtaboom.com/dataminer-says-gta-6-files-contain-a-hidden-reduce-vignetting-setting-2bd5"
  ],
  "items": [
   {
@@ -162,6 +164,26 @@
    "note": {"en": "A viral social media post made the claim, and VGTimes repeated the bunker story on 25 December. No guide has found the bunker and Rockstar hasn't commented. What is real: older doubles of Jason and Lucia can ambush you near the Eager Beaver gas station in the Port Gellhorn area.", "cs": "Tvrdil to virální příspěvek na sociálních sítích a VGTimes historku o bunkru zopakoval 25. prosince. Žádný návod bunkr nenašel a Rockstar se nevyjádřil. Skutečné je tohle: u benzinky Eager Beaver v okolí Port Gellhorn tě můžou přepadnout starší dvojníci Jasona a Lucie."},
    "guide": "gta-6-old-jason-lucia-doubles-eager-beaver-ambush",
    "sources": ["https://vgtimes.com/gaming-news/178748-players-discover-aged-up-clones-of-jason-and-lucia-in-gta-6.html", "https://powerupgaming.co.uk/2026/12/26/gta-6-players-attacked-old-clones-jason-lucia/"]
+  },
+  {
+   "id": "online-sixm-trademark",
+   "topic": "online",
+   "state": "rumour",
+   "date": "2026-12-28",
+   "claim": {"en": "Take-Two's SixM trademark means official GTA 6 roleplay servers, a successor to FiveM", "cs": "Ochranná známka SixM od Take-Two znamená oficiální roleplay servery pro GTA 6, nástupce FiveM"},
+   "note": {"en": "The filings are real: Take-Two applied for SixM in the UK on 21 December and in the US on 23 December, covering multiplayer mod software, dedicated server hosting and a marketplace for player-made content. What it is for is interpretation – neither filing mentions GTA, and Rockstar and Take-Two haven't commented.", "cs": "Přihlášky jsou skutečné: Take-Two si SixM přihlásil 21. prosince ve Velké Británii a 23. prosince v USA a pokrývají software pro multiplayerové módy, hostování dedikovaných serverů a tržiště s obsahem od hráčů. K čemu má sloužit, je ale jen výklad – ani jedna přihláška GTA nezmiňuje a Rockstar ani Take-Two se nevyjádřili."},
+   "guide": "gta-6-online-and-multiplayer-where-things-stand",
+   "sources": ["https://thegta6news.com/news/gta-6-take-two-sixm-trademark", "https://gamebeacon.co/take-two-files-sixm-trademark-applications-uk-us/", "https://rockstarreport.com/news/take-two-sixm-trademark-gta-6-roleplay", "https://www.talkesport.com/gta-6/sixm-trademark-take-two-gta-6/"]
+  },
+  {
+   "id": "other-reduce-vignetting-setting",
+   "topic": "other",
+   "state": "leak",
+   "date": "2026-12-28",
+   "claim": {"en": "A hidden 'Reduce Vignetting' setting is in the game files and will soften the dark screen edges", "cs": "V souborech hry je skryté nastavení „Reduce Vignetting“, které zmírní tmavé okraje obrazu"},
+   "note": {"en": "Dataminer Tex2 posted it on 26 December, described as softening the vignette effects applied to the screen. It isn't in the settings menu, it would only soften the effect rather than remove it, and Tex2 thinks Rockstar can switch it on server-side. Rockstar hasn't confirmed it or given a date, and no patch notes mention it.", "cs": "Dataminer Tex2 ho zveřejnil 26. prosince s popisem, že zmírňuje vinětaci na obrazovce. V nabídce nastavení není, efekt by jen zmírnilo, neodstranilo, a podle Tex2 ho Rockstar může zapnout na serveru. Rockstar ho nepotvrdil ani neuvedl datum a žádné poznámky k patchům ho nezmiňují."},
+   "guide": "gta-6-vignette-dark-screen-edges-turn-off",
+   "sources": ["https://www.gtaboom.com/dataminer-says-gta-6-files-contain-a-hidden-reduce-vignetting-setting-2bd5", "https://vgtimes.com/gaming-news/178780-gta-6-dataminer-finds-hidden-setting-to-reduce-screen-vignetting.html", "https://insider-gaming.com/gta-6-vignette-effect-update-dataminer/", "https://www.planetgta6.com/en/news/gta-6-hidden-vignette-option-found-unconfirmed/"]
   }
  ]
 }
