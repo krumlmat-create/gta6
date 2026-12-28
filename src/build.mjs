@@ -888,7 +888,7 @@ ${similar.length ? `<h2>${t.similar}</h2><ul>${similar.map((s) => `<li><a href="
     const money = (n) => (lang === 'en' ? '$' + n.toLocaleString('en-US') : n.toLocaleString(lang === 'pl' ? 'pl-PL' : 'cs-CZ').replace(/\s/g, '\u00a0') + '\u00a0$');
     const KINDS = Object.keys(WV.kinds).filter((k) => WVARS.some((v) => v.kind === k));
     const shop = WVARS.filter((v) => v.kind === 'shop'); const cost = shop.reduce((s, v) => s + (v.price || 0), 0);
-    const card = (v) => `<article class="dbc wvc" id="v-${esc(v.id)}" data-row data-kind="${v.kind}"${v.sp ? ` data-sp="${v.sp}"` : ''} data-text="${esc(norm([v.name, aName(v), v.base ? v.base.name : '', tx(v.it.desc)].join(' ')))}" style="--c:${WVK[v.kind]}">
+    const card = (v) => `<article class="dbc wvc" id="v-${esc(v.id)}" data-row data-kind="${v.kind}" data-o="${WVARS.indexOf(v)}" data-pr="${v.price || ''}" data-nm="${esc(norm(v.name))}" data-ar="${esc(norm(aName(v)) || 'zzz')}"${v.sp ? ` data-sp="${v.sp}"` : ''} data-text="${esc(norm([v.name, aName(v), v.base ? v.base.name : '', tx(v.it.desc)].join(' ')))}" style="--c:${WVK[v.kind]}">
 <a class="wvc__fig" href="${href(wvU(v.id))}" tabindex="-1" aria-hidden="true">${wvSvg(v.shape)}</a>
 <header class="wvc__h"><span class="wvc__k">${esc(WV.kinds[v.kind])}</span>${v.price ? `<b class="wvc__p mono">${money(v.price)}</b>` : ''}</header>
 <h3 class="wvc__t"><a href="${href(wvU(v.id))}">${esc(v.name)}</a></h3>
@@ -910,11 +910,13 @@ ${similar.length ? `<h2>${t.similar}</h2><ul>${similar.map((s) => `<li><a href="
 <section class="band band--tight"><div class="wrap">${board}</div></section>
 <section class="band band--tight"><div class="wrap" data-filterable>
 <div class="trk" data-trk-group="wvars"><div class="ring"><span>0%</span></div><div class="trk__txt"><b data-trk-txt></b><small>${esc(WV.progress(WVARS.length))} · ${t.trackerNote}</small></div><button class="btn btn--ghost btn--sm" type="button" data-trk-reset="wvars">${t.resetP}</button></div>
-${filterBar({ extra: `<span class="chips" role="group" aria-label="${esc(WV.fKind)}">${KINDS.map((k) => `<button class="chip" type="button" data-f-chip="kind" data-v="${k}" aria-pressed="false" style="--c:${WVK[k]}">${esc(WV.kinds[k])} <b>${WVARS.filter((v) => v.kind === k).length}</b></button>`).join('')}</span>` })}
+${filterBar({ extra: `<span class="chips" role="group" aria-label="${esc(WV.fKind)}">${KINDS.map((k) => `<button class="chip" type="button" data-f-chip="kind" data-v="${k}" aria-pressed="false" style="--c:${WVK[k]}">${esc(WV.kinds[k])} <b>${WVARS.filter((v) => v.kind === k).length}</b></button>`).join('')}</span>`  + `<label class="wvsort">${esc(WV.sort)} <select class="finput" data-wv-sort>${Object.entries(WV.sorts).map(([k, n]) => `<option value="${k}">${esc(n)}</option>`).join('')}</select></label>` })}
 <div class="wvgrid">${WVARS.map(card).join('')}</div>
 <section class="box"><h2>${esc(WV.faqH)}</h2>${hfaq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join('')}</section>
 <p class="sf-src">${esc(WV.srcNote)}</p>${srcList(wsrc)}
 </div></section>`,
+      // řazení karet (bez knihovny, ~0,4 KB): pořadí z mapy, cena, název, oblast
+      scripts: `<script>(()=>{const s=document.querySelector('[data-wv-sort]'),g=document.querySelector('.wvgrid');if(!s||!g)return;s.addEventListener('change',()=>{const k=s.value,c=[...g.children],n=(e,a)=>e.dataset[a]||'';c.sort((a,b)=>k==='pa'||k==='pd'?((+n(a,'pr')||(k==='pa'?1e9:-1))-(+n(b,'pr')||(k==='pa'?1e9:-1)))*(k==='pd'?-1:1):k==='nm'||k==='ar'?n(a,k).localeCompare(n(b,k))||n(a,'nm').localeCompare(n(b,'nm')):n(a,'o')-n(b,'o'));c.forEach((e)=>g.appendChild(e));});})();</script>`,
     });
     addS({ y: 'page', t: WV.hubH1, s: WV.hubDesc(WVARS.length, WTOT, shop.length), c: t.dbNames.weapons, k: 'weapon variants unique weapons named guns varianty zbrani unikatni warianty broni unikatowe', u: wvU(), w: 1.3 });
     for (const v of WVARS) {

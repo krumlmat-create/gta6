@@ -1994,3 +1994,4 @@ tr.tc-flash{animation:tcFlash 1.6s ease}
 .dbc.wvc[hidden]{display:none}
 .wvm .mb3__pin .mt3__lbl{opacity:0}.wvm .mb3__pin:is(:hover,:focus-visible) .mt3__lbl{opacity:1;z-index:2}
 .mi__lnk{grid-column:2;display:flex;flex-wrap:wrap;gap:4px 12px;margin:4px 0 0;font-size:13px}.mi__lnk a{color:var(--gulf)}
+.wvsort{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--ink-2)}.wvsort select{width:auto;min-width:0;padding-right:28px}
