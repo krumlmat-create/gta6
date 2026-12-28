@@ -1992,3 +1992,4 @@ tr.tc-flash{animation:tcFlash 1.6s ease}
 @media (prefers-reduced-motion:reduce){.dbc.wvc .wvc__fig{transform:none}}
 @media (max-width:520px){.wvgrid{gap:10px}.wvc__fig{height:40px}.dbc.wvc{padding:12px 14px}}
 .dbc.wvc[hidden]{display:none}
+.wvm .mb3__pin .mt3__lbl{opacity:0}.wvm .mb3__pin:is(:hover,:focus-visible) .mt3__lbl{opacity:1;z-index:2}
