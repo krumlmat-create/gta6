@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-24",
  "articles": [
   {
    "id": "mission-ocean-beach",
@@ -4248,6 +4248,13 @@
      }
     },
     {
+     "type": "p",
+     "text": {
+      "en": "Rockstar confirmed in VGC's interview of December 22, 2026 that this is deliberate: the team considered a world after the credits but dropped it, because each ending would need its own version of Leonida. The game also signposts just one target openly – $2,000,000 in the family savings – and leaves the rest for you to work out.",
+      "cs": "Rockstar v rozhovoru pro VGC z 22. prosince 2026 potvrdil, že jde o záměr: tým zvažoval svět po titulcích, ale upustil od něj, protože by každý konec potřeboval vlastní verzi Leonidy. Hra navíc otevřeně ukazuje jen jeden cíl – $2 000 000 na rodinném spoření – a na zbytek musíš přijít sám."
+     }
+    },
+    {
      "type": "warn",
      "text": {
       "en": "Sources disagree on details: PC Gamer says the best ending also accepts Hardened profiles and that Make a Deal was unobtainable with two Professional profiles; GTABase merges Make a Deal into Méndez's Deal. Treat the exact profile cut-offs as reported, not confirmed. Make a manual save before the finale; the autosave is overwritten and missions cannot be replayed.",
@@ -4259,7 +4266,8 @@
     "gta-6-endings-explained-what-affects-them",
     "mission-protective-custody",
     "mission-the-end-of-the-road",
-    "mission-unfinished-business"
+    "mission-unfinished-business",
+    "gta-6-no-post-game-rockstar-explains-ending"
    ],
    "sources": [
     {
@@ -4277,9 +4285,13 @@
     {
      "title": "GTABase - Protective Custody",
      "url": "https://www.gtabase.com/gta-6/missions/protective-custody"
+    },
+    {
+     "title": "VGC – The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6's ending, GTA 4 influences, and more (December 22, 2026)",
+     "url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/"
     }
    ],
-   "updated": "2026-11-28"
+   "updated": "2026-12-24"
   }
  ]
 }

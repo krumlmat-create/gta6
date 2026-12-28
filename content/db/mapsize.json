@@ -1,0 +1,240 @@
+{
+  "updated": "2026-12-27",
+  "note": "Rozloha Leonidy: Rockstar žádné km² nezveřejnil, proto jen odhady s metodou a zdrojem. Města: rozloha správního území podle Wikipedie (ČSÚ, GUS, US Census). Čísla jsou v km².",
+  "official": {
+    "gta5": 2,
+    "rdr2": 3
+  },
+  "cross": {
+    "walk": "3 h 21 min",
+    "drive": 11,
+    "src": 3
+  },
+  "estimates": [
+    {
+      "id": "leak",
+      "km2": 83.2,
+      "src": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "official",
+      "km2": 93,
+      "src": [
+        3
+      ],
+      "default": true
+    },
+    {
+      "id": "derived",
+      "km2": 96.3,
+      "src": [
+        0
+      ]
+    },
+    {
+      "id": "project",
+      "km2": 125,
+      "src": [
+        0,
+        1
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "gta5land",
+      "g": "game",
+      "km2": 48.15,
+      "c": "#2EE6D6",
+      "src": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "gta5total",
+      "g": "game",
+      "km2": 75.84,
+      "c": "#5FA8FF",
+      "src": [
+        0
+      ]
+    },
+    {
+      "id": "rdr2",
+      "g": "game",
+      "km2": 55.5,
+      "min": 35.9,
+      "max": 75.1,
+      "c": "#FFB04A",
+      "src": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "sa",
+      "g": "game",
+      "km2": 31.55,
+      "c": "#FF8A3D",
+      "src": [
+        0
+      ]
+    },
+    {
+      "id": "gta4",
+      "g": "game",
+      "km2": 8.06,
+      "c": "#9AA0B4",
+      "src": [
+        0
+      ]
+    },
+    {
+      "id": "vc",
+      "g": "game",
+      "km2": 9.11,
+      "c": "#FF3E9A",
+      "src": [
+        0
+      ]
+    },
+    {
+      "id": "praha",
+      "g": "city",
+      "km2": 496.21,
+      "c": "#C9A2FF",
+      "src": [],
+      "lang": "cs",
+      "wiki": "https://en.wikipedia.org/wiki/Prague"
+    },
+    {
+      "id": "brno",
+      "g": "city",
+      "km2": 230.22,
+      "c": "#8B5CF6",
+      "src": [],
+      "lang": "cs",
+      "wiki": "https://en.wikipedia.org/wiki/Brno"
+    },
+    {
+      "id": "ostrava",
+      "g": "city",
+      "km2": 214.23,
+      "c": "#6E7BFF",
+      "src": [],
+      "lang": "cs",
+      "wiki": "https://en.wikipedia.org/wiki/Ostrava"
+    },
+    {
+      "id": "plzen",
+      "g": "city",
+      "km2": 137.67,
+      "c": "#FFD36E",
+      "src": [],
+      "lang": "cs",
+      "wiki": "https://en.wikipedia.org/wiki/Plzeň"
+    },
+    {
+      "id": "olomouc",
+      "g": "city",
+      "km2": 103.33,
+      "c": "#7CE38B",
+      "src": [],
+      "lang": "cs",
+      "wiki": "https://en.wikipedia.org/wiki/Olomouc"
+    },
+    {
+      "id": "warszawa",
+      "g": "city",
+      "km2": 517.24,
+      "c": "#FF6B6B",
+      "src": [
+        1
+      ],
+      "lang": "pl",
+      "wiki": "https://en.wikipedia.org/wiki/Warsaw"
+    },
+    {
+      "id": "krakow",
+      "g": "city",
+      "km2": 326.85,
+      "c": "#F2A0C8",
+      "src": [],
+      "lang": "pl",
+      "wiki": "https://en.wikipedia.org/wiki/Kraków"
+    },
+    {
+      "id": "wroclaw",
+      "g": "city",
+      "km2": 292.82,
+      "c": "#B4E05A",
+      "src": [],
+      "lang": "pl",
+      "wiki": "https://en.wikipedia.org/wiki/Wrocław"
+    },
+    {
+      "id": "manhattan",
+      "g": "city",
+      "km2": 58.68,
+      "c": "#E0E4F0",
+      "src": [
+        1
+      ],
+      "lang": "en",
+      "wiki": "https://en.wikipedia.org/wiki/Manhattan"
+    },
+    {
+      "id": "miami",
+      "g": "city",
+      "km2": 93.2,
+      "c": "#4FD1C5",
+      "src": [
+        1
+      ],
+      "lang": "en",
+      "wiki": "https://en.wikipedia.org/wiki/Miami"
+    }
+  ],
+  "defaults": {
+    "en": [
+      "gta5land",
+      "rdr2",
+      "manhattan",
+      "miami"
+    ],
+    "cs": [
+      "gta5land",
+      "olomouc",
+      "plzen",
+      "praha"
+    ],
+    "pl": [
+      "gta5land",
+      "rdr2",
+      "krakow",
+      "warszawa"
+    ]
+  },
+  "sources": [
+    {
+      "title": "GTA Tracker – GTA 6 map size comparison (KeWiS measurements, Rockstar quote)",
+      "url": "https://gtatracker.gg/maps/gta-6-map-comparison"
+    },
+    {
+      "title": "GameMapa – GTA 6 map size vs GTA 5, RDR2 and real cities",
+      "url": "https://gamemapa.com/en/gta-6/tools/map-size-comparison/"
+    },
+    {
+      "title": "Stevivor – GTA 6 map size: how Leonida compares to GTA 5",
+      "url": "https://stevivor.com/guides/gta-6-map/"
+    },
+    {
+      "title": "MapaGTA6.pl – GTA 6 map size (measured on the official map, Kotaku crossing times)",
+      "url": "https://mapagta6.pl/en/blog/gta-6-map-size/"
+    }
+  ]
+}
