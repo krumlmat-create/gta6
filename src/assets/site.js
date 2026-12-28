@@ -32,6 +32,7 @@
     };
     return { ok, on(fn) { if (!ok) return; if (granted) addEventListener('deviceorientation', fn, { passive: true }); else { q.push(fn); offer(); } } };
   })();
+  window.G6T = G6T; // sdílené s líně načítanými skripty (wvar.js)
   const href = (p) => S.root + p.replace(/^\//, '') + (S.preview && p.endsWith('/') ? 'index.html' : '');
 
   // ---------- motiv ----------
@@ -247,6 +248,15 @@
   const units = (el) => (el.matches('[data-trk-n]') ? [Math.min(+trk[el.dataset.trkN] || 0, +el.dataset.max), +el.dataset.max] : [el.checked ? 1 : 0, 1]);
   const trkUpdate = () => { $$('[data-trk-group]').forEach((g) => { const k = g.dataset.trkGroup; let done = 0, tot = 0; const seen = new Set(); $$(`[data-trk^="${k}:"],[data-trk-n^="${k}:"]`).forEach((el) => { const id = el.dataset.trk || el.dataset.trkN; if (seen.has(id)) return; seen.add(id); const [d, n] = units(el); done += d; tot += n; }); const ring = $('.ring', g); const p = tot ? Math.round((done / tot) * 100) : 0; if (ring) { ring.style.setProperty('--p', p); $('span', ring).textContent = p + '%'; } const txt = $('[data-trk-txt]', g); if (txt) txt.textContent = (S.progressTpl || '{a}/{b}').replace('{a}', done).replace('{b}', tot); }); };
   $$('[data-trk]').forEach((c) => { c.checked = !!trk[c.dataset.trk]; c.closest('tr')?.classList.toggle('is-done', c.checked); c.addEventListener('change', () => { if (c.checked) trk[c.dataset.trk] = 1; else delete trk[c.dataset.trk]; trkSave(); $$('[data-trk]').forEach((o) => { if (o.dataset.trk === c.dataset.trk) { o.checked = c.checked; o.closest('tr')?.classList.toggle('is-done', c.checked); } }); trkUpdate(); }); });
+  // Varianty zbraní ↔ nalezená místa mapy (hlavní profil „map:found“): místo s nalezeným špendlíkem odškrtne své varianty,
+  // odškrtnutí všech variant na místě označí špendlík na mapě jako nalezený (a zrušení ho vrátí).
+  const wvEls = $$('[data-trk^="wvars:"][data-mi]');
+  if (wvEls.length) {
+    const mf = store.get('map:found', {}) || {}; let ch = false;
+    wvEls.forEach((c) => { if (mf[c.dataset.mi] && !trk[c.dataset.trk]) { trk[c.dataset.trk] = 1; ch = true; } if (trk[c.dataset.trk]) { c.checked = true; c.closest('.wvc')?.classList.add('is-done'); } });
+    if (ch) { trkSave(); trkUpdate(); }
+    wvEls.forEach((c) => c.addEventListener('change', () => { const ids = [c.dataset.trk, ...(c.dataset.mates || '').split(' ').filter(Boolean).map((x) => 'wvars:' + x)]; const f = store.get('map:found', {}) || {}; if (ids.every((k) => trk[k])) f[c.dataset.mi] = 1; else delete f[c.dataset.mi]; store.set('map:found', f); }));
+  }
   $$('[data-trk-n]').forEach((st) => { const k = st.dataset.trkN, max = +st.dataset.max, inp = $('input', st); const put = (v) => { v = Math.max(0, Math.min(max, Math.round(+v || 0))); if (v) trk[k] = v; else delete trk[k]; trkSave(); st._paint(); trkUpdate(); }; st._paint = () => { const v = Math.min(+trk[k] || 0, max); inp.value = v; st.classList.toggle('is-full', v >= max); st.closest('tr')?.classList.toggle('is-done', v >= max); }; st._paint(); st.addEventListener('click', (e) => { const b = e.target.closest('button[data-d]'); if (b) put((+trk[k] || 0) + +b.dataset.d); }); inp.addEventListener('change', () => put(inp.value)); inp.addEventListener('focus', () => inp.select()); });
   trkUpdate();
   $$('[data-trk-reset]').forEach((b) => { let armed = false; b.addEventListener('click', () => { if (!armed) { armed = true; const o = b.textContent; b.textContent = S.t.resetConfirm || 'Confirm'; setTimeout(() => { armed = false; b.textContent = o; }, 3000); return; } const k = b.dataset.trkReset; Object.keys(trk).forEach((x) => (!k || x.startsWith(k + ':')) && delete trk[x]); trkSave(); $$('[data-trk]').forEach((c) => { if (!k || c.dataset.trk.startsWith(k + ':')) { c.checked = false; c.closest('tr')?.classList.remove('is-done'); } }); $$('[data-trk-n]').forEach((st) => st._paint && st._paint()); trkUpdate(); }); });

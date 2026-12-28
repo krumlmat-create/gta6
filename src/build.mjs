@@ -131,7 +131,7 @@ for (const lang of LANGS) {
     game: `${base}${S.game}/`, faq: `${base}${S.faq}/`, glossary: `${base}${S.glossary}/`, compare: `${base}${S.compare}/`, quiz: `${base}${S.quiz}/`, tracker: `${base}${S.tracker}/`, search: `${base}${S.search}/`,
     videos: `${base}${S.videos}/`, creators: `${base}${S.creators}/`, support: `${base}${S.support}/`, about: `${base}${S.about}/`, privacy: `${base}${S.privacy}/`,
     money: `${base}${S.money}/`, cast: `${base}${S.cast}/`, trailers: `${base}${S.trailers}/`, persona: `${base}${S.persona}/`, whatsnew: `${base}${S.whatsnew}/`,
-    mapsize: `${base}${S.mapsize}/`, standout: `${base}${S.standout}/`, fastest: `${base}${S.fastest}/`, best: `${base}${S.best}/`, clubs: `${base}${S.clubs}/`, club: (id) => `${base}${S.clubs}/${id}/`, hundred: `${base}${S.hundred}/`,
+    mapsize: `${base}${S.mapsize}/`, standout: `${base}${S.standout}/`, fastest: `${base}${S.fastest}/`, best: `${base}${S.best}/`, clubs: `${base}${S.clubs}/`, club: (id) => `${base}${S.clubs}/${id}/`, hundred: `${base}${S.hundred}/`, wvars: `${base}${S.wvars}/`,
   };
   const PL = Object.fromEntries(LANGS.map((l) => [l, l])); void PL;
   const altOf = (fn) => Object.fromEntries(LANGS.map((l) => { try { return [l, fn(l)]; } catch { return [l, null]; } }).filter(([, u]) => u));
@@ -407,7 +407,7 @@ ${list.length ? `<div class="glist">${list.map(gcard).join('')}</div>` : `<p cla
 <p class="art__meta">${badge(a.status)}<span class="badge b-kind">${esc(t.kinds[a.kind] || t.kinds.guide)}</span>${a.spoiler ? `<span class="badge b-spoil">${t.hasSpoilers}</span>` : ''}${a.difficulty ? `<span class="badge b-kind">${esc(t.difficulty[a.difficulty] || a.difficulty)}</span>` : ''}${mission ? `<span>${t.cols.chapter} ${mission.chapter}</span>${whoBadge(mission)}${mission.missable ? `<span class="badge b-spoil">${t.missable}</span>` : ''}${mission.pnr ? `<a class="badge b-pnr" href="${href(P.missions)}#pnr-h">${t.pnr}</a>` : ''}` : ''}<span>${t.readTime(mins)}</span><span>${t.updated(fmtDate(a.updated || site.updated))}</span></p></div></section>
 <section class="band band--tight"><div class="wrap art"><div>
 <div class="prose${a.spoiler ? ' spoiler-wrap' : ''}"${a.spoiler ? ` data-sp-ch="${spCh(a)}"` : ''}>${a.spoiler ? spGate(spCh(a)) : ''}${a.teaser || a._teaser ? `<p class="art__recap"><b>${esc(t.recapH)}:</b> ${esc(tx(a.summary))}</p>` : ''}${a.body.map(block).join('\n')}</div>
-${(() => { const k = { 'fastest-cars-in-gta-6-top-10': ['fastest', t.race.more], 'fastest-bikes-in-gta-6': ['fastest', t.race.more], 'best-weapons-in-gta-6-by-game-stage': ['best', t.best.link] }[a.id]; return k ? `<p class="art__tool"><a class="btn btn--hot btn--sm" href="${href(P[k[0]])}">${esc(k[1])} →</a></p>` : ''; })()}
+${(() => { const k = { 'fastest-cars-in-gta-6-top-10': ['fastest', t.race.more], 'fastest-bikes-in-gta-6': ['fastest', t.race.more], 'best-weapons-in-gta-6-by-game-stage': ['best', t.best.link], 'vid-hidden-weapon-variants-chapter-1-names': ['wvars', t.dbNames.wvars] }[a.id]; return k ? `<p class="art__tool"><a class="btn btn--hot btn--sm" href="${href(P[k[0]])}">${esc(k[1])} →</a></p>` : ''; })()}
 ${RUM_GUIDE.has(a.id) ? `<p class="art__tool"><a class="btn btn--ghost btn--sm btn--wrap" href="${href(P.rumours + '#r-' + RUM_GUIDE.get(a.id))}">${esc(t.rum.onTower)} →</a></p>` : ''}${CODE_GUIDE.has(a.id) ? `<p class="art__tool"><a class="btn btn--ghost btn--sm btn--wrap" href="${href(P.codes + '#k-' + ITEMS('codes').find((c) => c.guide === a.id).id)}">${esc(t.vk.cta)} →</a></p>` : ''}${MYS_GUIDE.has(a.id) && P.mysteries ? `<p class="art__tool"><a class="btn btn--ghost btn--sm btn--wrap" href="${href(P.mysteries + '#c-' + MYS_GUIDE.get(a.id))}">${esc(t.mb.cta)} →</a></p>` : ''}
 ${GUIDE_LAYERS[a.id] ? mapTable(GUIDE_LAYERS[a.id], a.title && a.title.en) : ''}
 ${mission ? `<p style="margin-top:28px"><label class="switch" style="font-size:16px"><input type="checkbox" class="check" data-trk="missions:${esc(mission.id)}"> ${t.done}</label></p>` : ''}
@@ -812,10 +812,43 @@ ${similar.length ? `<h2>${t.similar}</h2><ul>${similar.map((s) => `<li><a href="
   }
 
   // ================= ZBRANĚ =================
+  // ================= VARIANTY ZBRANÍ: z vrstvy mapy „weapons“ (pois.tsv), položka „A + B“ = dvě varianty na jednom místě =================
+  // Základní model podle konce názvu (ověřeno na číslech: Russo's 1922 = Duke 1922, Caminos K17 = Klose K17); bez shody = „zatím není v databázi“.
+  const WVK = { free: '#2EC4B6', shop: '#FFB347', secret: '#7C5CFF', gang: '#FF3E9A', encounter: '#5AA9FF', stash: '#9AA0B4' };
+  const WV_BASE = [['Nipper .38', 'nipper-38'], ['K17', 'klose-k17'], ['ES9', 'girardi-es9'], ['1922', 'duke-1922'], ['Kalinga .50', 'kalinga-50'], ['Mustang .357', 'duke-mustang-357'], ['H&L .38', 'hawk-little-38'], ['Akulus', 'scorpio-akulus'], ['VF5', 'vom-feuer-vf5'], ['W-10', 'wortham-w10'], ['Type 9', 'zhang-wu-type-9'], ['Moreland 850', 'moreland-850'], ['Drifter', 'shrewsbury-drifter'], ['Hobo', 'shrewsbury-hobo'], ['Comshot 12', 'goodwin-comshot-12'], ['KZ-59', 'kozlov-kz-59'], ['Hind', 'kozlov-hind'], ['Mediator', 'hawk-little-mediator'], ['M306 TMR', 'hillinger-m306-tmr'], ['Laird 350', 'laird-350'], ['SM-69', 'shrewsbury-sm-69'], ['SMS-01', 'shrewsbury-sms-01'], ['LMG 6', 'goodwin-lmg-6'], ['Bat', 'baseball-bat'], ['Combat Knife', 'combat-knife']];
+  const WV_FULL = { 'M306 TMR': 'Black Eagle Import M306 TMR' }; // holý název ve vrstvě mapy = celý název varianty (KeenGamer, Overgear)
+  const WV_REV = new Set(['nipper-38', 'duke-mustang-357', 'hawk-little-38', 'scorpio-akulus']);
+  const WVARS = MAPD.items.filter((i) => i.layer === 'weapons').flatMap((it) => {
+    const names = (typeof it.title === 'string' ? it.title : it.title.en).split(' + ').map((n) => WV_FULL[n] || n); const en = it.desc?.en || '';
+    const kind = /^Free pickup/.test(en) ? 'free' : /^Shop exclusive/.test(en) ? 'shop' : /^Secret/.test(en) ? 'secret' : /^Gang hideout/.test(en) ? 'gang' : /^Random encounter/.test(en) ? 'encounter' : 'stash';
+    const prices = kind === 'shop' ? (en.match(/\$[\d,]+/g) || []).map((p) => +p.replace(/[$,]/g, '')) : [];
+    return names.map((name, j) => {
+      const bk = WV_BASE.find(([k]) => name === k || name.endsWith(' ' + k)); const bw = bk ? ITEMS('weapons').find((w) => w.id === bk[1]) : null;
+      const shape = /Knife$/.test(name) ? 'knife' : /Bat$/.test(name) ? 'bat' : !bw ? 'crate' : WV_REV.has(bw.id) ? 'revolver' : ({ pistol: 'pistol', smg: 'smg', shotgun: 'shotgun', rifle: 'rifle', sniper: 'sniper', lmg: 'lmg', melee: 'knife' }[bw.category] || 'crate');
+      return { id: norm(name).replace(/['’]/g, '').split(/[^a-z0-9]+/).filter(Boolean).join('-'), name, it, kind, price: prices.length === names.length ? prices[j] : null, base: bw, shape, mates: names.filter((x) => x !== name) };
+    });
+  });
+  { const seen = new Set(); for (const v of WVARS) { if (seen.has(v.id)) throw new Error('Duplicitní varianta zbraně ' + v.id); seen.add(v.id); } }
+  // vlastní siluety podle typu zbraně (viewBox 120×48), žádné modely ze hry
+  const WV_SHAPES = {
+    pistol: 'M12 13h66v11H44l-3 3h-7l3 15H21l-4-15h-5z',
+    revolver: 'M48 15h38v6H48zM20 12h32v14H40l-3 3h-6l3 13H21l-5-13h-2zM44 13a7 7 0 1 1 0 14a7 7 0 1 1 0-14z',
+    smg: 'M30 14h60v12H30zM90 17h16v5H90zM58 26h7v16h-7zM34 26h8v14h-8zM8 16h22v5H8zM8 16h4v12H8z',
+    shotgun: 'M22 14h24v12H22zM46 16h66v5H46zM68 21h24v6H68zM4 16h18v6L10 32H4zM26 26h6v10h-6z',
+    rifle: 'M28 14h50v12H28zM78 17h32v4H78zM52 26h9l4 15h-9zM34 26h7v12h-7zM6 15h22v12L14 31H6zM40 9h22v5H40z',
+    sniper: 'M28 15h46v10H28zM74 18h42v3H74zM34 6h32v6H34zM38 12h4v3h-4zM58 12h4v3h-4zM50 25h7v9h-7zM34 25h6v12h-6zM4 15h24v10L12 32H4z',
+    lmg: 'M26 13h56v13H26zM82 17h30v5H82zM44 26h18v14H44zM30 26h7v12h-7zM6 15h20v11L12 30H6zM96 22l-6 18h3l6-18zM100 22l6 18h-3l-6-18z',
+    knife: 'M40 19h56l18 4l-18 5H40zM8 18h28v10H8zM34 14h6v18h-6z',
+    bat: 'M8 22L62 20Q110 14 114 24Q110 34 62 28L8 26z',
+    crate: 'M28 10h64v30H28zM34 16v18h52V16zM56 19q8-2 9 4q0 4-5 5v3h-4v-5q5-1 5-3q-1-3-5 0z',
+  };
+  const wvSvg = (sh, cls = '') => `<svg class="${cls}" viewBox="0 0 120 48" aria-hidden="true" focusable="false"><path d="${WV_SHAPES[sh] || WV_SHAPES.crate}" fill="currentColor" fill-rule="evenodd"/></svg>`;
+  const wvU = (id) => `${base}${S.wvars}/${id ? id + '/' : ''}`;
+  const wvByBase = (bid) => WVARS.filter((v) => v.base && v.base.id === bid);
   const wcats = [...new Set(ITEMS('weapons').map((w) => w.category))];
   page(P.weapons, {
     title: t.dbNames.weapons, desc: t.dbDesc.weapons, alt: altSeg('weapons'), ld: ldCrumbs([[P.weapons, t.dbNames.weapons]]),
-    body: `${pageHead(t.dbNames.weapons, `${t.items(ITEMS('weapons').length)} · ${t.dbDesc.weapons}`, [[null, t.dbNames.weapons]], `<p><a class="btn btn--ghost btn--sm" href="${href(P.best)}">${esc(t.best.link)} →</a>${(() => { const wl = MAPD.layers.find((l) => l.id === 'weapons'); return wl ? ` <a class="btn btn--ghost btn--sm" href="${href(`${base}${S.map}/${wl.slug[lang] || wl.slug.en}/`)}">${esc(t.dbNames.map)}: ${esc(tx(wl.name))} →</a>` : ''; })()}</p>`)}
+    body: `${pageHead(t.dbNames.weapons, `${t.items(ITEMS('weapons').length)} · ${t.dbDesc.weapons}`, [[null, t.dbNames.weapons]], `<p><a class="btn btn--ghost btn--sm" href="${href(P.best)}">${esc(t.best.link)} →</a>${WVARS.length ? ` <a class="btn btn--ghost btn--sm" href="${href(wvU())}">${esc(t.dbNames.wvars)} (${WVARS.length}) →</a>` : ''}${(() => { const wl = MAPD.layers.find((l) => l.id === 'weapons'); return wl ? ` <a class="btn btn--ghost btn--sm" href="${href(`${base}${S.map}/${wl.slug[lang] || wl.slug.en}/`)}">${esc(t.dbNames.map)}: ${esc(tx(wl.name))} →</a>` : ''; })()}</p>`)}
 <section class="band band--tight"><div class="wrap" data-filterable>${filterBar({ extra: wcats.map((c) => `<button class="chip" type="button" data-f-chip="cat" data-v="${esc(c)}">${esc(clsN(c))}</button>`).join('') })}
 <div class="tblwrap"><table data-sortable><thead><tr><th data-sort="txt">${t.cols.name}</th><th data-sort="txt">${t.cols.category}</th><th data-sort="num">${t.stats.damage}</th><th data-sort="num">${t.stats.accuracy}</th><th data-sort="num">${t.stats.range}</th><th data-sort="num" class="num">${t.cols.magazine}</th><th data-sort="num" class="num">${t.cols.price}</th><th></th></tr></thead><tbody>
 ${ITEMS('weapons').map((w) => `<tr data-row data-cat="${esc(w.category)}" data-text="${esc(norm(w.name + ' ' + w.category))}"><td><a href="${href(P.weapon(w.id))}">${esc(w.name)}</a></td><td>${esc(clsN(w.category))}</td>${statbar(w.damage)}${statbar(w.accuracy)}${statbar(w.range)}<td class="num" data-v="${w.magazine ?? -1}">${w.magazine ?? '–'}</td><td class="num" data-v="${w.price ?? -1}">${w.price != null ? '$' + w.price.toLocaleString('en-US') : '–'}</td><td><button class="cmpbtn" type="button" data-cmp="weapon:${esc(w.id)}">${t.compareAdd}</button></td></tr>`).join('')}
@@ -829,10 +862,79 @@ ${ITEMS('weapons').map((w) => `<tr data-row data-cat="${esc(w.category)}" data-t
       body: `${pageHead(w.name, `${clsN(w.category)}${w.slot ? ' · ' + tx(w.slot) : ''}`, [[P.weapons, t.dbNames.weapons], [null, w.name]])}
 <section class="band band--tight"><div class="wrap ent"><div class="prose"><h2>${t.where}</h2><p>${esc(tx(w.where))}</p>${w.note ? `<aside class="note"><strong>${t.tip}</strong><p>${esc(tx(w.note))}</p></aside>` : ''}
 ${classFig(w, ITEMS('weapons').filter((x) => x.category === w.category), ['damage', 'accuracy', 'range', 'fireRate'], w.category, P.weapon)}
+${wvByBase(w.id).length ? `<h2>${esc(t.wv.sameBase(w.name))}</h2><ul class="wvlist">${wvByBase(w.id).map((x) => `<li><a href="${href(wvU(x.id))}">${wvSvg(x.shape)}<span>${esc(x.name)}</span></a></li>`).join('')}</ul>` : ''}
 ${similar.length ? `<h2>${t.similar}</h2><ul>${similar.map((s) => `<li><a href="${href(P.weapon(s.id))}">${esc(s.name)}</a></li>`).join('')}</ul>` : ''}</div>
 <aside class="side"><div class="ent__card">${['damage', 'accuracy', 'range', 'fireRate'].map((k) => `<div class="statrow"><span>${t.stats[k]}</span><i style="--v:${w[k] == null ? 0 : w[k] * 10}%"></i><b>${w[k] ?? '–'}</b></div>`).join('')}<dl class="kv" style="margin-top:16px"><dt>${t.cols.category}</dt><dd>${esc(clsN(w.category))}</dd>${w.magazine ? `<dt>${t.cols.magazine}</dt><dd>${w.magazine}</dd>` : ''}${w.price != null ? `<dt>${t.cols.price}</dt><dd>$${w.price.toLocaleString('en-US')}</dd>` : ''}<dt>${t.kv.status}</dt><dd>${badge(w.status)}</dd></dl><p style="margin:16px 0 0"><button class="cmpbtn" type="button" data-cmp="weapon:${esc(w.id)}">${t.compareAdd}</button></p></div>${srcList(w.sources)}</aside></div></section>`,
     });
     addS({ y: 'weapon', t: w.name, s: tx(w.where).slice(0, 160), c: clsN(w.category), k: w.category, u: P.weapon(w.id), w: 1.05 });
+  }
+
+  // ================= VARIANTY ZBRANÍ: rozcestník s trackerem (trk wvars:<id>) a stránka každé varianty =================
+  // 2D vždy (karty, tabulka čísel); 3D: CSS mapový stůl se špendlíky (data-mt3, jako u kódů) a CSS 3D vitrína se siluetou (wvar.js, bez knihovny).
+  if (WVARS.length) {
+    const WV = t.wv; const WTOT = MAPD.layers.find((l) => l.id === 'weapons')?.total || 130; const wl = MAPD.layers.find((l) => l.id === 'weapons');
+    const wlU = `${base}${S.map}/${wl.slug[lang] || wl.slug.en}/`; const wg = GUIDES.find((a) => a.id === wl.guide);
+    const wsrc = [...wl.src.filter(Array.isArray).map(([title, url]) => ({ title, url })), { title: 'meowdb – unique weapons', url: 'https://meowdb.com/gta6/unique-weapons' }, { title: 'FinalBoss – weapons list', url: 'https://finalboss.io/gta-6-weapons-list' }];
+    const regIds = new Set(ITEMS('regions').map((r) => r.id)); const ar = (v) => MAPD.areas[v.it.area];
+    const aName = (v) => (ar(v) ? ar(v)[0] : ''); const aHtml = (v) => (ar(v) ? (regIds.has(v.it.area) ? `<a href="${href(P.region(v.it.area))}">${esc(aName(v))}</a>` : esc(aName(v))) : '');
+    const money = (n) => (lang === 'en' ? '$' + n.toLocaleString('en-US') : n.toLocaleString(lang === 'pl' ? 'pl-PL' : 'cs-CZ').replace(/\s/g, '\u00a0') + '\u00a0$');
+    const KINDS = Object.keys(WV.kinds).filter((k) => WVARS.some((v) => v.kind === k));
+    const shop = WVARS.filter((v) => v.kind === 'shop'); const cost = shop.reduce((s, v) => s + (v.price || 0), 0);
+    const card = (v) => `<article class="dbc wvc" id="v-${esc(v.id)}" data-row data-kind="${v.kind}" data-text="${esc(norm([v.name, aName(v), v.base ? v.base.name : '', tx(v.it.desc)].join(' ')))}" style="--c:${WVK[v.kind]}">
+<a class="wvc__fig" href="${href(wvU(v.id))}" tabindex="-1" aria-hidden="true">${wvSvg(v.shape)}</a>
+<header class="wvc__h"><span class="wvc__k">${esc(WV.kinds[v.kind])}</span>${v.price ? `<b class="wvc__p mono">${money(v.price)}</b>` : ''}</header>
+<h3 class="wvc__t"><a href="${href(wvU(v.id))}">${esc(v.name)}</a></h3>
+<p class="wvc__a">${aHtml(v)}${v.base ? ` · <small>${esc(v.base.name)}</small>` : ''}</p>
+<footer class="wvc__f"><label><input type="checkbox" class="check" data-trk="wvars:${esc(v.id)}" data-mi="${esc(v.it.id)}"${v.mates.length ? ` data-mates="${esc(v.mates.map((m) => WVARS.find((x) => x.name === m)?.id).filter(Boolean).join(' '))}"` : ''} aria-label="${esc(WV.got)}: ${esc(v.name)}"><span>${esc(WV.got)}</span></label><a class="btn btn--ghost btn--sm" href="${href(P.map)}#i=${esc(v.it.id)}">${esc(WV.onMap)}</a></footer></article>`;
+    const byA = {}; for (const v of WVARS) if (ar(v)) (byA[v.it.area] = byA[v.it.area] || []).push(v);
+    const pins = Object.entries(byA).flatMap(([aid, vs]) => vs.map((v, j) => { const a = MAPD.areas[aid]; const dx = (j - (vs.length - 1) / 2) * 22; return `<a class="mt3__pin mb3__pin" href="#v-${esc(v.id)}" style="--x:${((a[2] + dx) / 10).toFixed(1)}%;--y:${(a[3] / 15).toFixed(2)}%;--h:${v.kind === 'shop' ? 24 : 34}px;--c:${WVK[v.kind]}" aria-label="${esc(`${v.name} – ${aName(v)}`)}"><span class="mt3__bar" aria-hidden="true"><i></i><i></i></span><span class="mt3__lbl" aria-hidden="true"><b>${esc(v.name)}</b></span></a>`; }));
+    const board = `<section class="mt3 mb3" data-mt3 aria-labelledby="wvm-h"><div class="mt3__head"><div><h2 id="wvm-h">${esc(WV.wallH)}</h2><p class="mb3__lead">${esc(WV.wallLead)}</p></div><ul class="mb3__key">${KINDS.map((k) => `<li style="--c:${WVK[k]}">${esc(WV.kinds[k])} <b>${WVARS.filter((v) => v.kind === k).length}</b></li>`).join('')}</ul></div>
+<div class="mt3__grid"><div class="mt3__stage" data-mt3-stage tabindex="0" role="group" aria-label="${esc(WV.wallStage)}"><div class="mt3__plane">${LB_SVG()}<div class="mt3__set">${pins.join('')}</div></div>
+<div class="mt3__ctl"><button type="button" class="iconbtn" data-mt3-rot="-1" aria-label="${esc(t.mb.left)}">↺</button><button type="button" class="chip" data-mt3-flat aria-pressed="false">${esc(t.mb.flat)}</button><button type="button" class="iconbtn" data-mt3-rot="1" aria-label="${esc(t.mb.right)}">↻</button></div></div>
+<div class="mt3__side"><h3>${esc(WV.byArea)}</h3><ol class="mb3__thr">${Object.entries(byA).sort((x, y) => y[1].length - x[1].length).map(([aid, vs]) => `<li><a href="#v-${esc(vs[0].id)}"><b>${vs.length}</b> ${esc(MAPD.areas[aid][0])}</a><span>${vs.map((v) => esc(v.name)).join(' · ')}</span></li>`).join('')}</ol></div></div></section>`;
+    const loc = { cs: 'cs-CZ', pl: 'pl-PL' }[lang] || 'en-US';
+    const cnt = `<ul class="wvn" aria-label="${esc(WV.cntH)}">${[[WTOT, WV.cnt.tot], [WVARS.length, WV.cnt.known], [shop.length, WV.cnt.shop], [money(cost), WV.cnt.cost]].map(([n, l]) => `<li><b>${typeof n === 'number' ? n.toLocaleString(loc) : n}</b><span>${esc(l)}</span></li>`).join('')}</ul>`;
+    const hfaq = WV.hubFaq(WTOT, WVARS.length);
+    page(wvU(), {
+      title: WV.hubTitle(WVARS.length, WTOT), desc: WV.hubDesc(WVARS.length, WTOT, shop.length).slice(0, 160), alt: altSeg('wvars'),
+      ld: [ldCrumbs([[P.weapons, t.dbNames.weapons], [wvU(), t.dbNames.wvars]]), { '@context': 'https://schema.org', '@type': 'ItemList', name: WV.hubH1, numberOfItems: WVARS.length, itemListElement: WVARS.map((v, i) => ({ '@type': 'ListItem', position: i + 1, name: v.name, url: abs(wvU(v.id)) })) }, { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: hfaq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }],
+      body: `${pageHead(WV.hubH1, WV.hubLead(WVARS.length, WTOT), [[P.weapons, t.dbNames.weapons], [null, t.dbNames.wvars]], `${cnt}<p class="art__tool"><a class="btn btn--ghost btn--sm" href="${href(wlU)}">${esc(WV.layer)} →</a>${wg ? ` <a class="btn btn--ghost btn--sm" href="${href(P.guide(wg))}">${esc(WV.guide)} →</a>` : ''}</p>`)}
+<section class="band band--tight"><div class="wrap">${board}</div></section>
+<section class="band band--tight"><div class="wrap" data-filterable>
+<div class="trk" data-trk-group="wvars"><div class="ring"><span>0%</span></div><div class="trk__txt"><b data-trk-txt></b><small>${esc(WV.progress(WVARS.length))} · ${t.trackerNote}</small></div><button class="btn btn--ghost btn--sm" type="button" data-trk-reset="wvars">${t.resetP}</button></div>
+${filterBar({ extra: `<span class="chips" role="group" aria-label="${esc(WV.fKind)}">${KINDS.map((k) => `<button class="chip" type="button" data-f-chip="kind" data-v="${k}" aria-pressed="false" style="--c:${WVK[k]}">${esc(WV.kinds[k])} <b>${WVARS.filter((v) => v.kind === k).length}</b></button>`).join('')}</span>` })}
+<div class="wvgrid">${WVARS.map(card).join('')}</div>
+<section class="box"><h2>${esc(WV.faqH)}</h2>${hfaq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join('')}</section>
+<p class="sf-src">${esc(WV.srcNote)}</p>${srcList(wsrc)}
+</div></section>`,
+    });
+    addS({ y: 'page', t: WV.hubH1, s: WV.hubDesc(WVARS.length, WTOT, shop.length), c: t.dbNames.weapons, k: 'weapon variants unique weapons named guns varianty zbrani unikatni warianty broni unikatowe', u: wvU(), w: 1.3 });
+    for (const v of WVARS) {
+      const w = v.base; const where = tx(v.it.desc); const sameB = w ? wvByBase(w.id).filter((x) => x !== v) : []; const sameA = WVARS.filter((x) => x !== v && x.it.area === v.it.area && !sameB.includes(x)).slice(0, 8);
+      const faq = [[WV.vFaq.where(v.name), `${aName(v) ? aName(v) + ': ' : ''}${where}`], ...(v.price ? [[WV.vFaq.cost(v.name), `${money(v.price)} – ${where}`]] : []), ...(w ? [[WV.vFaq.better(v.name, w.name), WV.vFaq.betterA(v.name, w.name)]] : [])];
+      const KS = ['damage', 'accuracy', 'range'];
+      const stats = w && KS.some((k) => typeof w[k] === 'number') ? `<div class="ent__card">${KS.map((k) => `<div class="statrow"><span>${t.stats[k]}</span><i style="--v:${w[k] == null ? 0 : w[k] * 10}%"></i><b>${w[k] ?? '–'}</b></div>`).join('')}<p class="sf-src" style="margin:12px 0 0">${esc(WV.statsNote(w.name))}</p></div>` : `<p>${esc(WV.statsNone)}</p>`;
+      const showcase = `<section class="wv3" data-wv3 aria-labelledby="wv3-h" style="--c:${WVK[v.kind]}"><div class="wv3__stage" data-wv3-stage tabindex="0" role="img" aria-label="${esc(WV.caseStage(v.name))}"><div class="wv3__obj" data-wv3-obj><i class="wv3__l">${wvSvg(v.shape)}</i></div><i class="wv3__floor" aria-hidden="true"></i></div>
+<div class="wv3__txt"><h2 id="wv3-h">${esc(WV.caseH)}</h2><p>${esc(WV.caseHint)}</p><p class="wv3__ctl"><button type="button" class="iconbtn" data-wv3-rot="-1" aria-label="${esc(WV.rotL)}">↺</button><button type="button" class="iconbtn" data-wv3-rot="1" aria-label="${esc(WV.rotR)}">↻</button></p></div></section>`;
+      page(wvU(v.id), {
+        title: WV.title(v.name), desc: WV.desc(v.name, aName(v) || tx(wl.name), where).slice(0, 158), alt: altSeg('wvars', v.id),
+        ld: [ldCrumbs([[P.weapons, t.dbNames.weapons], [wvU(), t.dbNames.wvars], [wvU(v.id), v.name]]), { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }],
+        body: `${pageHead(v.name, `${WV.kinds[v.kind]}${aName(v) ? ' · ' + aName(v) : ''}${w ? ' · ' + clsN(w.category) : ''}`, [[P.weapons, t.dbNames.weapons], [wvU(), t.dbNames.wvars], [null, v.name]])}
+<section class="band band--tight"><div class="wrap ent"><div class="prose">${showcase}
+<h2>${esc(WV.where)}</h2><p>${esc(where)}</p>${v.mates.length ? `<p class="sf-src">${esc(WV.shared)}: ${v.mates.map((m) => { const o = WVARS.find((x) => x.name === m); return o ? `<a href="${href(wvU(o.id))}">${esc(m)}</a>` : esc(m); }).join(', ')}</p>` : ''}
+<p><a class="btn btn--hot btn--sm" href="${href(P.map)}#i=${esc(v.it.id)}">📍 ${esc(WV.onMap)} →</a> <a class="btn btn--ghost btn--sm" href="${href(P.map)}#i=${esc(v.it.id)}&amp;v=3d">3D</a>${wg ? ` <a class="btn btn--ghost btn--sm" href="${href(P.guide(wg))}">${esc(WV.guide)} →</a>` : ''}</p>
+<h2>${esc(WV.statsH)}</h2>${stats}
+${w ? classFig(w, ITEMS('weapons').filter((x) => x.category === w.category), ['damage', 'accuracy', 'range', 'fireRate'], w.category, P.weapon) : ''}
+${sameB.length ? `<h2>${esc(WV.sameBase(w.name))}</h2><ul>${sameB.map((x) => `<li><a href="${href(wvU(x.id))}">${esc(x.name)}</a> <small>${esc(aName(x))}</small></li>`).join('')}</ul>` : ''}
+${sameA.length ? `<h2>${esc(WV.sameArea(aName(v)))}</h2><ul>${sameA.map((x) => `<li><a href="${href(wvU(x.id))}">${esc(x.name)}</a> <small>${esc(WV.kinds[x.kind])}</small></li>`).join('')}</ul>` : ''}
+<section class="box"><h2>${esc(WV.faqH)}</h2>${faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join('')}</section>
+<p><a href="${href(wvU())}">← ${esc(WV.allLink)}</a></p></div>
+<aside class="side"><div class="ent__card" style="--c:${WVK[v.kind]}"><p class="wvside__fig">${wvSvg(v.shape)}</p><dl class="kv"><dt>${esc(WV.fKind)}</dt><dd><span class="wvc__k" style="--c:${WVK[v.kind]}">${esc(WV.kinds[v.kind])}</span></dd>${aName(v) ? `<dt>${esc(WV.area)}</dt><dd>${aHtml(v)}</dd>` : ''}<dt>${esc(WV.price)}</dt><dd>${v.price ? money(v.price) : v.kind === 'shop' ? '–' : esc(WV.priceFree)}</dd><dt>${esc(WV.base)}</dt><dd>${w ? `<a href="${href(P.weapon(w.id))}">${esc(w.name)}</a>` : esc(WV.baseNone)}</dd>${w ? `<dt>${esc(WV.cls)}</dt><dd>${esc(clsN(w.category))}</dd>` : ''}<dt>${t.kv.status}</dt><dd>${badge('confirmed')}</dd></dl>
+<p style="margin:16px 0 0"><label class="wvside__got"><input type="checkbox" class="check" data-trk="wvars:${esc(v.id)}" data-mi="${esc(v.it.id)}"${v.mates.length ? ` data-mates="${esc(v.mates.map((m) => WVARS.find((x) => x.name === m)?.id).filter(Boolean).join(' '))}"` : ''} aria-label="${esc(WV.got)}: ${esc(v.name)}"><span>${esc(WV.got)}</span></label></p></div>${srcList(wsrc)}</aside></div></section>`,
+        scripts: `<script src="${asset('/assets/wvar.js')}?v=${site.updated}" defer></script>`,
+      });
+      addS({ y: 'weapon', t: v.name, s: where.slice(0, 160), c: t.dbNames.wvars, k: `${v.kind} ${w ? w.name : ''} ${aName(v)} variant varianta wariant`, u: wvU(v.id), w: 1 });
+    }
   }
 
   // ================= POSTAVY, FRAKCE =================
@@ -1100,7 +1202,7 @@ ${srcList(COMP.sources)}</div></section>` });
   addS({ y: 'page', t: hp.title, s: hp.lead, c: t.dbNames.tracker, k: '100% checklist completion a long road', u: P.hundred, w: 1.2 });
   // Můj postup: 2D přehled kroužků (vždy), 3D „síň postupu“ (CSS 3D, progress.js, jen s pohybem a bez úspory dat) a přenos postupu odkazem / QR / souborem
   const PS = t.ps3; const PSC = ['#FF3E9A', '#FFB347', '#2EE6D6', '#A374FF', '#5FD38A', '#F2B24A', '#FF6B5A', '#6FA8FF'];
-  const psTrk = [['missions', ITEMS('missions').length, P.missions], ['strangers', ITEMS('strangers').reduce((n, q) => n + q.missions.length, 0), P.strangers], ...(ITEMS('mysteries').length ? [['mysteries', ITEMS('mysteries').length, P.mysteries]] : []), ...(ITEMS('codes').length ? [['codes', ITEMS('codes').filter((c) => c.kind !== 'unsolved').length, P.codes]] : []), ['trophies', ITEMS('trophies').length, P.trophies], ['garage', ITEMS('vehicles').length, P.vehicles], ...(ITEMS('standout').length ? [['standout', ITEMS('standout').reduce((n, c) => n + c.count, 0), P.standout]] : []), ['collectibles', ITEMS('collectibles').reduce((n, c) => n + (collN(c) || 1), 0), P.collectibles], ['wildlife', ITEMS('wildlog').reduce((n, g) => n + g.names.length, 0) || ITEMS('animals').length, P.wildlife], ['cheats', ITEMS('cheats').length, P.cheats]];
+  const psTrk = [['missions', ITEMS('missions').length, P.missions], ['strangers', ITEMS('strangers').reduce((n, q) => n + q.missions.length, 0), P.strangers], ...(ITEMS('mysteries').length ? [['mysteries', ITEMS('mysteries').length, P.mysteries]] : []), ...(ITEMS('codes').length ? [['codes', ITEMS('codes').filter((c) => c.kind !== 'unsolved').length, P.codes]] : []), ...(WVARS.length ? [['wvars', WVARS.length, wvU()]] : []), ['trophies', ITEMS('trophies').length, P.trophies], ['garage', ITEMS('vehicles').length, P.vehicles], ...(ITEMS('standout').length ? [['standout', ITEMS('standout').reduce((n, c) => n + c.count, 0), P.standout]] : []), ['collectibles', ITEMS('collectibles').reduce((n, c) => n + (collN(c) || 1), 0), P.collectibles], ['wildlife', ITEMS('wildlog').reduce((n, g) => n + g.names.length, 0) || ITEMS('animals').length, P.wildlife], ['cheats', ITEMS('cheats').length, P.cheats]];
   const psMap = MAP_GROUPS.map(([g, nm]) => { const ls = MAPD.layers.filter((l) => l.g === g).map((l) => l.id); const n = MAPD.items.filter((it) => ls.includes(it.layer)).length; return { k: 'map-' + g, kind: 'map', t: PS.mapG + ': ' + tx(nm), u: P.map + '#l=' + ls.join(','), n, ls }; }).filter((x) => x.n);
   const psTowers = [{ k: 'h100', kind: 'h100', t: t.dbNames.hundred, u: P.hundred, n: 100 }, ...psTrk.map(([k, n, u]) => ({ k, kind: 'trk', t: t.dbNames[k], u, n })), ...psMap, { k: 'explored', kind: 'explored', t: PS.explored, u: P.map, n: 100 }].map((x, i) => ({ ...x, u: href(x.u), c: PSC[i % PSC.length] }));
   const psMapN = psMap.reduce((n, x) => n + x.n, 0);

@@ -1958,3 +1958,37 @@ tr.tc-flash{animation:tcFlash 1.6s ease}
 .tiltask__on{background:linear-gradient(90deg,var(--flamingo),var(--sunset))!important;color:#fff!important}
 .tiltask__x{width:36px;padding:9px 0!important;color:var(--ink-2)!important}
 .tiltask button:focus-visible{outline:3px solid var(--gulf);outline-offset:2px}
+/* Varianty zbraní (28. 12. 2026): karty se siluetou, počítadla, CSS 3D vitrína (wvar.js) */
+.wvn{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:18px 0 6px;padding:0}
+.wvn li{display:flex;flex-direction:column;min-width:120px;padding:10px 14px;border-radius:var(--r);background:var(--card);border:1px solid var(--line)}
+.wvn b{font:600 24px/1.1 var(--mono);color:var(--ink)}.wvn span{font-size:13px;color:var(--ink-3)}
+.wvgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin:14px 0 24px}
+.dbc.wvc{flex-direction:column;align-items:stretch;gap:6px;padding:14px 16px;border-top:3px solid var(--c);border-radius:var(--r)}
+.dbc.wvc:hover{border-color:color-mix(in srgb,var(--c) 60%,transparent);border-top-color:var(--c)}
+.wvc__fig{display:block;color:var(--c);height:58px;margin:-2px 0 2px;transform:translateZ(24px)}
+.wvc__fig svg{width:100%;height:100%;filter:drop-shadow(0 6px 10px color-mix(in srgb,var(--c) 40%,transparent))}
+.wvc__h{display:flex;align-items:center;gap:8px;font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.wvc__k{color:var(--c);font-weight:800}.wvc__p{margin-left:auto;font-size:14px;color:var(--ink);letter-spacing:0}
+.dbc.wvc .wvc__t{margin:0;font-size:17px;line-height:1.3}.wvc__t a{color:var(--ink);text-decoration:none}.wvc__t a:hover{text-decoration:underline}
+.wvc__a{margin:0;font-size:14px;color:var(--ink-2)}.dbc.wvc .wvc__a small{display:inline;font-size:13px;color:var(--ink-3)}
+.wvc__f{margin-top:auto;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;font-size:14px;padding-top:6px}
+.wvc__f label,.wvside__got{display:flex;gap:6px;align-items:center;cursor:pointer}
+.wvc.is-done,.wvc:has(.check:checked){background:color-mix(in srgb,var(--c) 8%,var(--card))}
+.wvside__fig{color:var(--c);margin:0 0 12px}.wvside__fig svg{width:100%;max-height:90px}
+.wvlist{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px}
+.wvlist a{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:var(--r);background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none}
+.wvlist a:hover{border-color:var(--flamingo)}.wvlist svg{width:56px;height:22px;color:var(--gulf);flex:none}
+.wv3{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:18px;align-items:center;margin:0 0 26px;padding:16px;border-radius:var(--r-lg);border:1px solid var(--line);background:radial-gradient(120% 90% at 30% 20%,color-mix(in srgb,var(--c) 16%,transparent),transparent 60%),var(--card)}
+.wv3__txt h2{margin:0 0 6px;font-size:20px}.wv3__txt p{margin:0 0 8px;font-size:14px;color:var(--ink-2)}.wv3__ctl{display:flex;gap:8px}
+.wv3__stage{position:relative;height:190px;perspective:700px;display:grid;place-items:center;border-radius:var(--r);outline-offset:4px;touch-action:pan-y;cursor:grab;user-select:none}
+.wv3__stage:focus-visible{outline:2px solid var(--c)}.wv3__stage.is-drag{cursor:grabbing}
+.wv3__obj{position:relative;width:min(88%,330px);aspect-ratio:120/48;transform-style:preserve-3d;transform:rotateX(calc(var(--rx,8)*1deg)) rotateY(calc(var(--ry,-24)*1deg))}
+.wv3__l{position:absolute;inset:0;color:var(--c);transform:translateZ(calc(var(--z,0)*1.7px));backface-visibility:visible}
+.wv3__l svg{width:100%;height:100%;display:block}
+.wv3__l:not(:first-child){color:color-mix(in srgb,var(--c) 55%,#000)}
+.wv3__obj>.wv3__l:first-child{filter:drop-shadow(0 0 10px color-mix(in srgb,var(--c) 55%,transparent))}
+.wv3__floor{position:absolute;left:12%;right:12%;bottom:12px;height:22px;border-radius:50%;background:radial-gradient(closest-side,color-mix(in srgb,var(--c) 40%,transparent),transparent);transform:rotateX(70deg);pointer-events:none}
+@media (max-width:720px){.wv3{grid-template-columns:1fr}.wv3__stage{height:150px}}
+@media (prefers-reduced-motion:reduce){.dbc.wvc .wvc__fig{transform:none}}
+@media (max-width:520px){.wvgrid{gap:10px}.wvc__fig{height:40px}.dbc.wvc{padding:12px 14px}}
+.dbc.wvc[hidden]{display:none}
