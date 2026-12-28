@@ -27,8 +27,8 @@
   }
  ],
  "statsNote": {
-  "en": "Damage, Accuracy and Range are the in-game 0–10 ratings for the base weapon with no attachments; the game also shows a Handling rating, which is given in each note because there is no Fire Rate stat in the sources, so fireRate is null. Where two sources disagree by more than a few tenths the value is left null. Magazine sizes come from one stats table. Prices are Ammu-Nation prices where known; many weapons have no verified price yet. Throwables and melee weapons are listed by name only because no stats have been published.",
-  "cs": "Damage, Accuracy a Range jsou hodnocení 0–10 ze hry pro základní zbraň bez doplňků; hra ukazuje i hodnocení Handling, které je uvedené v poznámce u každé zbraně, protože zdroje statistiku Fire Rate nemají, a proto je fireRate null. Pokud se dva zdroje liší o víc než pár desetin, hodnota zůstává null. Velikosti zásobníků jsou z jedné tabulky. Ceny jsou ceny z Ammu-Nation, pokud jsou známé; u řady zbraní zatím ověřená cena chybí. Vrhací zbraně a zbraně na blízko jsou uvedené jen jménem, protože statistiky nejsou zveřejněné."
+  "en": "Damage, Accuracy, Range and Handling are the in-game 0–10 ratings for the base weapon with no attachments. There is no Fire Rate stat in the sources, so fireRate is null. Where two sources disagree by more than a few tenths the value is left null (for Handling the range is then given in the note). Magazine sizes come from one stats table. Prices are Ammu-Nation prices where known; many weapons have no verified price yet. Throwables and melee weapons are listed by name only because no stats have been published.",
+  "cs": "Damage, Accuracy, Range a Handling jsou hodnocení 0–10 ze hry pro základní zbraň bez doplňků. Statistiku Fire Rate zdroje nemají, proto je fireRate null. Pokud se dva zdroje liší o víc než pár desetin, hodnota zůstává null (u Handlingu je pak rozpětí uvedené v poznámce). Velikosti zásobníků jsou z jedné tabulky. Ceny jsou ceny z Ammu-Nation, pokud jsou známé; u řady zbraní zatím ověřená cena chybí. Vrhací zbraně a zbraně na blízko jsou uvedené jen jménem, protože statistiky nejsou zveřejněné."
  },
  "items": [
   {
@@ -39,6 +39,7 @@
    "fireRate": null,
    "accuracy": 3.0,
    "range": 3.0,
+   "handling": 9.0,
    "magazine": 8,
    "price": null,
    "where": {
@@ -68,6 +69,7 @@
    "fireRate": null,
    "accuracy": 4.2,
    "range": 3.8,
+   "handling": 8.5,
    "magazine": 17,
    "price": null,
    "where": {
@@ -97,6 +99,7 @@
    "fireRate": null,
    "accuracy": 5.2,
    "range": 4.4,
+   "handling": 8.4,
    "magazine": 15,
    "price": null,
    "where": {
@@ -126,6 +129,7 @@
    "fireRate": null,
    "accuracy": 4.4,
    "range": 4.8,
+   "handling": 8.2,
    "magazine": 30,
    "price": null,
    "where": {
@@ -154,6 +158,7 @@
    "fireRate": null,
    "accuracy": 4.8,
    "range": 4.6,
+   "handling": 8.0,
    "magazine": 8,
    "price": null,
    "where": {
@@ -183,6 +188,7 @@
    "fireRate": null,
    "accuracy": null,
    "range": 5.0,
+   "handling": null,
    "magazine": 7,
    "price": null,
    "where": {
@@ -212,6 +218,7 @@
    "fireRate": null,
    "accuracy": 4.5,
    "range": 5.5,
+   "handling": 8.0,
    "magazine": 6,
    "price": null,
    "where": {
@@ -240,6 +247,7 @@
    "fireRate": null,
    "accuracy": 5.0,
    "range": 4.5,
+   "handling": 8.6,
    "magazine": 6,
    "price": null,
    "where": {
@@ -268,6 +276,7 @@
    "fireRate": null,
    "accuracy": null,
    "range": null,
+   "handling": null,
    "magazine": 6,
    "price": null,
    "where": {
@@ -297,6 +306,7 @@
    "fireRate": null,
    "accuracy": 5.4,
    "range": 6.0,
+   "handling": 7.8,
    "magazine": 6,
    "price": null,
    "where": {
@@ -325,6 +335,7 @@
    "fireRate": null,
    "accuracy": 5.0,
    "range": 4.5,
+   "handling": 6.7,
    "magazine": 30,
    "price": null,
    "where": {
@@ -354,6 +365,7 @@
    "fireRate": null,
    "accuracy": 3.2,
    "range": 3.5,
+   "handling": 7.5,
    "magazine": 20,
    "price": null,
    "where": {
@@ -383,6 +395,7 @@
    "fireRate": null,
    "accuracy": 3.8,
    "range": 3.5,
+   "handling": 7.8,
    "magazine": 10,
    "price": null,
    "where": {
@@ -412,6 +425,7 @@
    "fireRate": null,
    "accuracy": 4.2,
    "range": 4.0,
+   "handling": 6.9,
    "magazine": 30,
    "price": null,
    "where": {
@@ -441,6 +455,7 @@
    "fireRate": null,
    "accuracy": 4.8,
    "range": 4.2,
+   "handling": 6.6,
    "magazine": 30,
    "price": null,
    "where": {
@@ -469,6 +484,7 @@
    "fireRate": null,
    "accuracy": 4.2,
    "range": 2.5,
+   "handling": 5.6,
    "magazine": 5,
    "price": 700,
    "where": {
@@ -499,6 +515,7 @@
    "fireRate": null,
    "accuracy": 4.1,
    "range": 2.5,
+   "handling": 5.0,
    "magazine": 2,
    "price": 1150,
    "where": {
@@ -529,6 +546,7 @@
    "fireRate": null,
    "accuracy": 3.6,
    "range": 2.0,
+   "handling": 6.4,
    "magazine": 2,
    "price": 1325,
    "where": {
@@ -558,6 +576,7 @@
    "fireRate": null,
    "accuracy": 3.9,
    "range": 2.0,
+   "handling": 6.5,
    "magazine": 5,
    "price": null,
    "where": {
@@ -587,6 +606,7 @@
    "fireRate": null,
    "accuracy": 4.2,
    "range": 2.5,
+   "handling": 4.0,
    "magazine": 7,
    "price": null,
    "where": {
@@ -616,6 +636,7 @@
    "fireRate": null,
    "accuracy": 4.5,
    "range": 2.5,
+   "handling": 5.1,
    "magazine": 8,
    "price": null,
    "where": {
@@ -645,6 +666,7 @@
    "fireRate": null,
    "accuracy": 6.0,
    "range": 6.2,
+   "handling": 5.8,
    "magazine": 30,
    "price": 1450,
    "where": {
@@ -675,6 +697,7 @@
    "fireRate": null,
    "accuracy": 5.2,
    "range": 6.5,
+   "handling": 5.2,
    "magazine": 30,
    "price": null,
    "where": {
@@ -704,6 +727,7 @@
    "fireRate": null,
    "accuracy": null,
    "range": 4.5,
+   "handling": null,
    "magazine": 30,
    "price": null,
    "where": {
@@ -733,6 +757,7 @@
    "fireRate": null,
    "accuracy": 6.2,
    "range": 6.5,
+   "handling": 5.8,
    "magazine": 30,
    "price": null,
    "where": {
@@ -762,6 +787,7 @@
    "fireRate": null,
    "accuracy": 7.5,
    "range": 7.2,
+   "handling": 5.2,
    "magazine": 20,
    "price": 1400,
    "where": {
@@ -791,6 +817,7 @@
    "fireRate": null,
    "accuracy": 7.8,
    "range": 7.0,
+   "handling": 5.6,
    "magazine": 17,
    "price": null,
    "where": {
@@ -820,6 +847,7 @@
    "fireRate": null,
    "accuracy": 7.8,
    "range": 7.5,
+   "handling": 5.5,
    "magazine": 20,
    "price": null,
    "where": {
@@ -849,6 +877,7 @@
    "fireRate": null,
    "accuracy": null,
    "range": null,
+   "handling": null,
    "magazine": 5,
    "price": 950,
    "where": {
@@ -879,6 +908,7 @@
    "fireRate": null,
    "accuracy": null,
    "range": null,
+   "handling": 3.5,
    "magazine": 5,
    "price": 3975,
    "where": {
@@ -909,6 +939,7 @@
    "fireRate": null,
    "accuracy": 7.5,
    "range": null,
+   "handling": 3.8,
    "magazine": 10,
    "price": 2950,
    "where": {
@@ -939,6 +970,7 @@
    "fireRate": null,
    "accuracy": 7.6,
    "range": 7.5,
+   "handling": 4.0,
    "magazine": 5,
    "price": 1850,
    "where": {
@@ -968,6 +1000,7 @@
    "fireRate": null,
    "accuracy": null,
    "range": null,
+   "handling": null,
    "magazine": null,
    "price": 2150,
    "where": {
@@ -997,6 +1030,7 @@
    "fireRate": null,
    "accuracy": 2.8,
    "range": 6.5,
+   "handling": 2.8,
    "magazine": 100,
    "price": null,
    "where": {
@@ -1026,6 +1060,7 @@
    "fireRate": null,
    "accuracy": 3.0,
    "range": 6.2,
+   "handling": 3.2,
    "magazine": 100,
    "price": null,
    "where": {
@@ -1055,6 +1090,7 @@
    "fireRate": null,
    "accuracy": 5.0,
    "range": 4.0,
+   "handling": 6.0,
    "magazine": 1,
    "price": 12000,
    "where": {
@@ -1085,6 +1121,7 @@
    "fireRate": null,
    "accuracy": 6.0,
    "range": 4.0,
+   "handling": 5.0,
    "magazine": 6,
    "price": 15500,
    "where": {
@@ -1115,6 +1152,7 @@
    "fireRate": null,
    "accuracy": 4.5,
    "range": 8.0,
+   "handling": 3.0,
    "magazine": 1,
    "price": 16000,
    "where": {
@@ -1145,6 +1183,7 @@
    "fireRate": null,
    "accuracy": null,
    "range": null,
+   "handling": null,
    "magazine": null,
    "price": null,
    "where": {
@@ -1173,6 +1212,7 @@
    "fireRate": null,
    "accuracy": null,
    "range": null,
+   "handling": null,
    "magazine": null,
    "price": null,
    "where": {
@@ -1201,6 +1241,7 @@
    "fireRate": null,
    "accuracy": null,
    "range": null,
+   "handling": null,
    "magazine": null,
    "price": null,
    "where": {
@@ -1229,6 +1270,7 @@
    "fireRate": null,
    "accuracy": null,
    "range": null,
+   "handling": null,
    "magazine": null,
    "price": null,
    "where": {
@@ -1257,6 +1299,7 @@
    "fireRate": null,
    "accuracy": null,
    "range": null,
+   "handling": null,
    "magazine": null,
    "price": null,
    "where": {
@@ -1285,6 +1328,7 @@
    "fireRate": null,
    "accuracy": null,
    "range": null,
+   "handling": null,
    "magazine": null,
    "price": null,
    "where": {
@@ -1314,6 +1358,7 @@
    "fireRate": null,
    "accuracy": null,
    "range": null,
+   "handling": null,
    "magazine": null,
    "price": null,
    "where": {
@@ -1343,6 +1388,7 @@
    "fireRate": null,
    "accuracy": null,
    "range": null,
+   "handling": null,
    "magazine": null,
    "price": null,
    "where": {
@@ -1372,6 +1418,7 @@
    "fireRate": null,
    "accuracy": null,
    "range": null,
+   "handling": null,
    "magazine": null,
    "price": null,
    "where": {
@@ -1401,6 +1448,7 @@
    "fireRate": null,
    "accuracy": null,
    "range": null,
+   "handling": null,
    "magazine": null,
    "price": null,
    "where": {
@@ -1430,6 +1478,7 @@
    "fireRate": null,
    "accuracy": null,
    "range": null,
+   "handling": null,
    "magazine": null,
    "price": null,
    "where": {
@@ -1459,6 +1508,7 @@
    "fireRate": null,
    "accuracy": null,
    "range": null,
+   "handling": null,
    "magazine": null,
    "price": null,
    "where": {
