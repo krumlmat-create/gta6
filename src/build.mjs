@@ -28,7 +28,7 @@ const write = writer(OUT);
 
 // ================= DATA =================
 const dbf = (n) => readJson(path.join(ROOT, 'content/db', n + '.json')) || { items: [] };
-const D = {}; for (const n of ['vehicles', 'weapons', 'characters', 'factions', 'regions', 'places', 'animals', 'missions', 'trophies', 'collectibles', 'cheats', 'radio', 'timeline', 'faq', 'glossary', 'videos', 'strangers', 'mysteries', 'rumours', 'standout', 'wildlog', 'codes', 'mapsize']) D[n] = dbf(n);
+const D = {}; for (const n of ['vehicles', 'weapons', 'characters', 'factions', 'regions', 'places', 'animals', 'missions', 'trophies', 'collectibles', 'cheats', 'radio', 'timeline', 'faq', 'glossary', 'videos', 'strangers', 'mysteries', 'rumours', 'standout', 'wildlog', 'codes', 'mapsize', 'wvmissions']) D[n] = dbf(n);
 D.game = readJson(path.join(ROOT, 'content/db/game.json')) || { facts: [], editions: [], ratings: [] };
 const MEDIA = readJson(path.join(ROOT, 'content/db/media-core.json')) || { creators: [], videos: [], communities: [] };
 const ITEMS = (n) => D[n].items || [];
@@ -814,23 +814,26 @@ ${similar.length ? `<h2>${t.similar}</h2><ul>${similar.map((s) => `<li><a href="
   // ================= ZBRANĚ =================
   // ================= VARIANTY ZBRANÍ: z vrstvy mapy „weapons“ (pois.tsv), položka „A + B“ = dvě varianty na jednom místě =================
   // Základní model podle konce názvu (ověřeno na číslech: Russo's 1922 = Duke 1922, Caminos K17 = Klose K17); bez shody = „zatím není v databázi“.
-  const WVK = { free: '#2EC4B6', shop: '#FFB347', secret: '#7C5CFF', gang: '#FF3E9A', encounter: '#5AA9FF', stash: '#9AA0B4' };
+  const WVK = { story: '#9BE15D', free: '#2EC4B6', shop: '#FFB347', secret: '#7C5CFF', gang: '#FF3E9A', encounter: '#5AA9FF', stash: '#9AA0B4' };
   const WV_BASE = [['Nipper .38', 'nipper-38'], ['K17', 'klose-k17'], ['ES9', 'girardi-es9'], ['1922', 'duke-1922'], ['Kalinga .50', 'kalinga-50'], ['Mustang .357', 'duke-mustang-357'], ['H&L .38', 'hawk-little-38'], ['Akulus', 'scorpio-akulus'], ['VF5', 'vom-feuer-vf5'], ['W-10', 'wortham-w10'], ['Type 9', 'zhang-wu-type-9'], ['Moreland 850', 'moreland-850'], ['Drifter', 'shrewsbury-drifter'], ['Hobo', 'shrewsbury-hobo'], ['Comshot 12', 'goodwin-comshot-12'], ['KZ-59', 'kozlov-kz-59'], ['Hind', 'kozlov-hind'], ['Mediator', 'hawk-little-mediator'], ['M306 TMR', 'hillinger-m306-tmr'], ['Laird 350', 'laird-350'], ['SM-69', 'shrewsbury-sm-69'], ['SMS-01', 'shrewsbury-sms-01'], ['LMG 6', 'goodwin-lmg-6'], ['Bat', 'baseball-bat'], ['Combat Knife', 'combat-knife'], ['556', 'duke-556'], ['Verro', 'girardi-verro'], ['DSG', 'deever-tech-dsg'], ['W-14', 'wortham-w14'], ['KVGA-12', 'kozlov-kvga-12'], ['Vatra', 'bzi-vatra'], ['DW-9', 'schlamm-dw-9'], ['DRX', 'schlamm-drx'], ['WCR1', 'wortham-wcr1'], ['Gorse 425', 'fortune-son-gorse-425'], ['Longshot', 'mason-keen-longshot'], ['Shortstraw', 'mason-keen-shortstraw'], ['AZ1200', 'girardi-az1200'], ['Super400', 'girardi-super400'], ['Heathen', 'hillinger-heathen'], ['FRA', 'adb-fra']];
   // základní model zatím není v weapons.json, typ (pro siluetu a štítek) ze shody KeenGamer + Overgear
   const WV_CAT = { 'W-22': 'rifle' };
   const WV_FULL = { 'M306 TMR': 'Black Eagle Import M306 TMR' }; // holý název ve vrstvě mapy = celý název varianty (KeenGamer, Overgear)
   const WV_REV = new Set(['wortham-wcr1', 'nipper-38', 'duke-mustang-357', 'hawk-little-38', 'scorpio-akulus']);
+  const wvMk = (name, it, kind, price, mates, extra = {}) => {
+    const bk = WV_BASE.find(([k]) => name === k || name.endsWith(' ' + k)); const bw = bk ? ITEMS('weapons').find((w) => w.id === bk[1]) : null;
+    const ck = !bw ? Object.keys(WV_CAT).find((k) => name.endsWith(' ' + k)) : null; const cat = bw ? bw.category : ck ? (WV_CAT[ck] === 'revolver' ? 'pistol' : WV_CAT[ck]) : null;
+    const shape = /Knife$/.test(name) ? 'knife' : /Bat$/.test(name) ? 'bat' : ck ? WV_CAT[ck] : !bw ? 'crate' : WV_REV.has(bw.id) ? 'revolver' : ({ pistol: 'pistol', smg: 'smg', shotgun: 'shotgun', rifle: 'rifle', sniper: 'sniper', lmg: 'lmg', melee: 'knife' }[bw.category] || 'crate');
+    return { id: norm(name).replace(/['’]/g, '').split(/[^a-z0-9]+/).filter(Boolean).join('-'), name, it, kind, price, base: bw, cat, shape, mates, sp: 0, ...extra };
+  };
   const WVARS = MAPD.items.filter((i) => i.layer === 'weapons').flatMap((it) => {
     const names = (typeof it.title === 'string' ? it.title : it.title.en).split(' + ').map((n) => WV_FULL[n] || n); const en = it.desc?.en || '';
     const kind = /^Free pickup/.test(en) ? 'free' : /^Shop exclusive/.test(en) ? 'shop' : /^Secret/.test(en) ? 'secret' : /^Gang hideout/.test(en) ? 'gang' : /^Random encounter/.test(en) ? 'encounter' : 'stash';
     const prices = kind === 'shop' ? (en.match(/\$[\d,]+/g) || []).map((p) => +p.replace(/[$,]/g, '')) : [];
-    return names.map((name, j) => {
-      const bk = WV_BASE.find(([k]) => name === k || name.endsWith(' ' + k)); const bw = bk ? ITEMS('weapons').find((w) => w.id === bk[1]) : null;
-      const ck = !bw ? Object.keys(WV_CAT).find((k) => name.endsWith(' ' + k)) : null; const cat = bw ? bw.category : ck ? (WV_CAT[ck] === 'revolver' ? 'pistol' : WV_CAT[ck]) : null;
-      const shape = /Knife$/.test(name) ? 'knife' : /Bat$/.test(name) ? 'bat' : ck ? WV_CAT[ck] : !bw ? 'crate' : WV_REV.has(bw.id) ? 'revolver' : ({ pistol: 'pistol', smg: 'smg', shotgun: 'shotgun', rifle: 'rifle', sniper: 'sniper', lmg: 'lmg', melee: 'knife' }[bw.category] || 'crate');
-      return { id: norm(name).replace(/['’]/g, '').split(/[^a-z0-9]+/).filter(Boolean).join('-'), name, it, kind, price: prices.length === names.length ? prices[j] : null, base: bw, cat, shape, mates: names.filter((x) => x !== name) };
-    });
+    return names.map((name, j) => wvMk(name, it, kind, prices.length === names.length ? prices[j] : null, names.filter((x) => x !== name)));
   });
+  // odměny z hlavních misí (content/db/wvmissions.json): nejsou na mapě, místo je za spoilerovým štítem podle kapitoly mise
+  for (const m of ITEMS('wvmissions')) { const mi = ITEMS('missions').find((x) => x.id === m.mission); if (!mi) throw new Error('Neznámá mise varianty ' + m.name); WVARS.push(wvMk(m.name, { id: null, area: null, desc: m.where }, 'story', null, [], { sp: mi.spoiler ? mi.chapter : 0, ch: mi.chapter, mission: mi, missable: !!m.missable, srcs: m.sources })); }
   { const seen = new Set(); for (const v of WVARS) { if (seen.has(v.id)) throw new Error('Duplicitní varianta zbraně ' + v.id); seen.add(v.id); } }
   // vlastní siluety podle typu zbraně (viewBox 120×48), žádné modely ze hry
   const WV_SHAPES = {
@@ -883,12 +886,12 @@ ${similar.length ? `<h2>${t.similar}</h2><ul>${similar.map((s) => `<li><a href="
     const money = (n) => (lang === 'en' ? '$' + n.toLocaleString('en-US') : n.toLocaleString(lang === 'pl' ? 'pl-PL' : 'cs-CZ').replace(/\s/g, '\u00a0') + '\u00a0$');
     const KINDS = Object.keys(WV.kinds).filter((k) => WVARS.some((v) => v.kind === k));
     const shop = WVARS.filter((v) => v.kind === 'shop'); const cost = shop.reduce((s, v) => s + (v.price || 0), 0);
-    const card = (v) => `<article class="dbc wvc" id="v-${esc(v.id)}" data-row data-kind="${v.kind}" data-text="${esc(norm([v.name, aName(v), v.base ? v.base.name : '', tx(v.it.desc)].join(' ')))}" style="--c:${WVK[v.kind]}">
+    const card = (v) => `<article class="dbc wvc" id="v-${esc(v.id)}" data-row data-kind="${v.kind}"${v.sp ? ` data-sp="${v.sp}"` : ''} data-text="${esc(norm([v.name, aName(v), v.base ? v.base.name : '', tx(v.it.desc)].join(' ')))}" style="--c:${WVK[v.kind]}">
 <a class="wvc__fig" href="${href(wvU(v.id))}" tabindex="-1" aria-hidden="true">${wvSvg(v.shape)}</a>
 <header class="wvc__h"><span class="wvc__k">${esc(WV.kinds[v.kind])}</span>${v.price ? `<b class="wvc__p mono">${money(v.price)}</b>` : ''}</header>
 <h3 class="wvc__t"><a href="${href(wvU(v.id))}">${esc(v.name)}</a></h3>
-<p class="wvc__a">${aHtml(v)}${v.base ? ` · <small>${esc(v.base.name)}</small>` : ''}</p>
-<footer class="wvc__f"><label><input type="checkbox" class="check" data-trk="wvars:${esc(v.id)}" data-mi="${esc(v.it.id)}"${v.mates.length ? ` data-mates="${esc(v.mates.map((m) => WVARS.find((x) => x.name === m)?.id).filter(Boolean).join(' '))}"` : ''} aria-label="${esc(WV.got)}: ${esc(v.name)}"><span>${esc(WV.got)}</span></label><a class="btn btn--ghost btn--sm" href="${href(P.map)}#i=${esc(v.it.id)}">${esc(WV.onMap)}</a></footer></article>`;
+<p class="wvc__a">${v.ch ? esc(WV.chapter(v.ch)) + (v.missable ? ' · ' + esc(WV.missable) : '') : aHtml(v)}${v.base ? ` · <small>${esc(v.base.name)}</small>` : ''}</p>
+<footer class="wvc__f"><label><input type="checkbox" class="check" data-trk="wvars:${esc(v.id)}"${v.it.id ? ` data-mi="${esc(v.it.id)}"` : ''}${v.mates.length ? ` data-mates="${esc(v.mates.map((m) => WVARS.find((x) => x.name === m)?.id).filter(Boolean).join(' '))}"` : ''} aria-label="${esc(WV.got)}: ${esc(v.name)}"><span>${esc(WV.got)}</span></label>${v.it.id ? `<a class="btn btn--ghost btn--sm" href="${href(P.map)}#i=${esc(v.it.id)}">${esc(WV.onMap)}</a>` : ''}</footer></article>`;
     const byA = {}; for (const v of WVARS) if (ar(v)) (byA[v.it.area] = byA[v.it.area] || []).push(v);
     const pins = Object.entries(byA).flatMap(([aid, vs]) => vs.map((v, j) => { const a = MAPD.areas[aid]; const dx = (j - (vs.length - 1) / 2) * 22; return `<a class="mt3__pin mb3__pin" href="#v-${esc(v.id)}" style="--x:${((a[2] + dx) / 10).toFixed(1)}%;--y:${(a[3] / 15).toFixed(2)}%;--h:${v.kind === 'shop' ? 24 : 34}px;--c:${WVK[v.kind]}" aria-label="${esc(`${v.name} – ${aName(v)}`)}"><span class="mt3__bar" aria-hidden="true"><i></i><i></i></span><span class="mt3__lbl" aria-hidden="true"><b>${esc(v.name)}</b></span></a>`; }));
     const board = `<section class="mt3 mb3 wvm" data-mt3 aria-labelledby="wvm-h"><div class="mt3__head"><div><h2 id="wvm-h">${esc(WV.wallH)}</h2><p class="mb3__lead">${esc(WV.wallLead)}</p></div><ul class="mb3__key">${KINDS.map((k) => `<li style="--c:${WVK[k]}">${esc(WV.kinds[k])} <b>${WVARS.filter((v) => v.kind === k).length}</b></li>`).join('')}</ul></div>
@@ -913,19 +916,19 @@ ${filterBar({ extra: `<span class="chips" role="group" aria-label="${esc(WV.fKin
     });
     addS({ y: 'page', t: WV.hubH1, s: WV.hubDesc(WVARS.length, WTOT, shop.length), c: t.dbNames.weapons, k: 'weapon variants unique weapons named guns varianty zbrani unikatni warianty broni unikatowe', u: wvU(), w: 1.3 });
     for (const v of WVARS) {
-      const w = v.base; const where = tx(v.it.desc); const sameB = w ? wvByBase(w.id).filter((x) => x !== v) : []; const sameA = WVARS.filter((x) => x !== v && x.it.area === v.it.area && !sameB.includes(x)).slice(0, 8);
-      const faq = [[WV.vFaq.where(v.name), `${aName(v) ? aName(v) + ': ' : ''}${where}`], ...(v.price ? [[WV.vFaq.cost(v.name), `${money(v.price)} – ${where}`]] : []), ...(w ? [[WV.vFaq.better(v.name, w.name), WV.vFaq.betterA(v.name, w.name)]] : [])];
+      const w = v.base; const where = tx(v.it.desc); const sameB = w ? wvByBase(w.id).filter((x) => x !== v) : []; const sameA = v.it.area ? WVARS.filter((x) => x !== v && x.it.area === v.it.area && !sameB.includes(x)).slice(0, 8) : [];
+      const faq = [[WV.vFaq.where(v.name), v.ch ? WV.storyA(v.ch) : `${aName(v) ? aName(v) + ': ' : ''}${where}`], ...(v.price ? [[WV.vFaq.cost(v.name), `${money(v.price)} – ${where}`]] : []), ...(w ? [[WV.vFaq.better(v.name, w.name), WV.vFaq.betterA(v.name, w.name)]] : [])];
       const KS = ['damage', 'accuracy', 'range', 'handling'];
       const stats = w && KS.some((k) => typeof w[k] === 'number') ? `<div class="ent__card">${KS.map((k) => `<div class="statrow"><span>${t.stats[k]}</span><i style="--v:${w[k] == null ? 0 : w[k] * 10}%"></i><b>${w[k] ?? '–'}</b></div>`).join('')}<p class="sf-src" style="margin:12px 0 0">${esc(WV.statsNote(w.name))}</p></div>` : `<p>${esc(WV.statsNone)}</p>`;
       const showcase = `<section class="wv3" data-wv3 aria-labelledby="wv3-h" style="--c:${WVK[v.kind]}"><div class="wv3__stage" data-wv3-stage tabindex="0" role="img" aria-label="${esc(WV.caseStage(v.name))}"><div class="wv3__obj" data-wv3-obj><i class="wv3__l">${wvSvg(v.shape)}</i></div><i class="wv3__floor" aria-hidden="true"></i></div>
 <div class="wv3__txt"><h2 id="wv3-h">${esc(WV.caseH)}</h2><p>${esc(WV.caseHint)}</p><p class="wv3__ctl"><button type="button" class="iconbtn" data-wv3-rot="-1" aria-label="${esc(WV.rotL)}">↺</button><button type="button" class="iconbtn" data-wv3-rot="1" aria-label="${esc(WV.rotR)}">↻</button></p></div></section>`;
       page(wvU(v.id), {
-        title: WV.title(v.name), desc: WV.desc(v.name, aName(v) || tx(wl.name), where).slice(0, 158), alt: altSeg('wvars', v.id),
+        title: WV.title(v.name), desc: (v.ch ? WV.storyD(v.name, v.ch) : WV.desc(v.name, aName(v) || tx(wl.name), where)).slice(0, 158), alt: altSeg('wvars', v.id),
         ld: [ldCrumbs([[P.weapons, t.dbNames.weapons], [wvU(), t.dbNames.wvars], [wvU(v.id), v.name]]), { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }],
-        body: `${pageHead(v.name, `${WV.kinds[v.kind]}${aName(v) ? ' · ' + aName(v) : ''}${v.cat ? ' · ' + clsN(v.cat) : ''}`, [[P.weapons, t.dbNames.weapons], [wvU(), t.dbNames.wvars], [null, v.name]])}
+        body: `${pageHead(v.name, `${WV.kinds[v.kind]}${v.ch ? ' · ' + WV.chapter(v.ch) : ''}${aName(v) ? ' · ' + aName(v) : ''}${v.cat ? ' · ' + clsN(v.cat) : ''}`, [[P.weapons, t.dbNames.weapons], [wvU(), t.dbNames.wvars], [null, v.name]])}
 <section class="band band--tight"><div class="wrap ent"><div class="prose">${showcase}
-<h2>${esc(WV.where)}</h2><p>${esc(where)}</p>${v.mates.length ? `<p class="sf-src">${esc(WV.shared)}: ${v.mates.map((m) => { const o = WVARS.find((x) => x.name === m); return o ? `<a href="${href(wvU(o.id))}">${esc(m)}</a>` : esc(m); }).join(', ')}</p>` : ''}
-<p><a class="btn btn--hot btn--sm" href="${href(P.map)}#i=${esc(v.it.id)}">📍 ${esc(WV.onMap)} →</a> <a class="btn btn--ghost btn--sm" href="${href(P.map)}#i=${esc(v.it.id)}&amp;v=3d">3D</a>${wg ? ` <a class="btn btn--ghost btn--sm" href="${href(P.guide(wg))}">${esc(WV.guide)} →</a>` : ''}</p>
+<h2>${esc(WV.where)}</h2>${v.missable ? `<p><span class="badge b-rep">${esc(WV.missable)}</span></p>` : ''}<div${v.sp ? ` data-sp="${v.sp}"` : ''}><p>${esc(where)}</p>${v.mission ? `<p><small><a href="${href(P.missions)}#${esc(v.mission.id)}">${esc(tx(v.mission.name))}</a></small></p>` : ''}</div>${v.mates.length ? `<p class="sf-src">${esc(WV.shared)}: ${v.mates.map((m) => { const o = WVARS.find((x) => x.name === m); return o ? `<a href="${href(wvU(o.id))}">${esc(m)}</a>` : esc(m); }).join(', ')}</p>` : ''}
+${v.it.id ? `<p><a class="btn btn--hot btn--sm" href="${href(P.map)}#i=${esc(v.it.id)}">📍 ${esc(WV.onMap)} →</a> <a class="btn btn--ghost btn--sm" href="${href(P.map)}#i=${esc(v.it.id)}&amp;v=3d">3D</a>${wg ? ` <a class="btn btn--ghost btn--sm" href="${href(P.guide(wg))}">${esc(WV.guide)} →</a>` : ''}</p>` : ''}
 <h2>${esc(WV.statsH)}</h2>${stats}
 ${w ? classFig(w, ITEMS('weapons').filter((x) => x.category === w.category), ['damage', 'accuracy', 'range', 'handling'], w.category, P.weapon) : ''}
 ${sameB.length ? `<h2>${esc(WV.sameBase(w.name))}</h2><ul>${sameB.map((x) => `<li><a href="${href(wvU(x.id))}">${esc(x.name)}</a> <small>${esc(aName(x))}</small></li>`).join('')}</ul>` : ''}
@@ -933,10 +936,10 @@ ${sameA.length ? `<h2>${esc(WV.sameArea(aName(v)))}</h2><ul>${sameA.map((x) => `
 <section class="box"><h2>${esc(WV.faqH)}</h2>${faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join('')}</section>
 <p><a href="${href(wvU())}">← ${esc(WV.allLink)}</a></p></div>
 <aside class="side"><div class="ent__card" style="--c:${WVK[v.kind]}"><p class="wvside__fig">${wvSvg(v.shape)}</p><dl class="kv"><dt>${esc(WV.fKind)}</dt><dd><span class="wvc__k" style="--c:${WVK[v.kind]}">${esc(WV.kinds[v.kind])}</span></dd>${aName(v) ? `<dt>${esc(WV.area)}</dt><dd>${aHtml(v)}</dd>` : ''}<dt>${esc(WV.price)}</dt><dd>${v.price ? money(v.price) : v.kind === 'shop' ? '–' : esc(WV.priceFree)}</dd><dt>${esc(WV.base)}</dt><dd>${w ? `<a href="${href(P.weapon(w.id))}">${esc(w.name)}</a>` : esc(WV.baseNone)}</dd>${v.cat ? `<dt>${esc(WV.cls)}</dt><dd>${esc(clsN(v.cat))}</dd>` : ''}<dt>${t.kv.status}</dt><dd>${badge('confirmed')}</dd></dl>
-<p style="margin:16px 0 0"><label class="wvside__got"><input type="checkbox" class="check" data-trk="wvars:${esc(v.id)}" data-mi="${esc(v.it.id)}"${v.mates.length ? ` data-mates="${esc(v.mates.map((m) => WVARS.find((x) => x.name === m)?.id).filter(Boolean).join(' '))}"` : ''} aria-label="${esc(WV.got)}: ${esc(v.name)}"><span>${esc(WV.got)}</span></label></p></div>${srcList(wsrc)}</aside></div></section>`,
+<p style="margin:16px 0 0"><label class="wvside__got"><input type="checkbox" class="check" data-trk="wvars:${esc(v.id)}"${v.it.id ? ` data-mi="${esc(v.it.id)}"` : ''}${v.mates.length ? ` data-mates="${esc(v.mates.map((m) => WVARS.find((x) => x.name === m)?.id).filter(Boolean).join(' '))}"` : ''} aria-label="${esc(WV.got)}: ${esc(v.name)}"><span>${esc(WV.got)}</span></label></p></div>${srcList(v.srcs ? [...v.srcs, ...wsrc.slice(-2)] : wsrc)}</aside></div></section>`,
         scripts: `<script src="${asset('/assets/wvar.js')}?v=${site.updated}" defer></script>`,
       });
-      addS({ y: 'weapon', t: v.name, s: where.slice(0, 160), c: t.dbNames.wvars, k: `${v.kind} ${w ? w.name : ''} ${aName(v)} variant varianta wariant`, u: wvU(v.id), w: 1 });
+      addS({ y: 'weapon', t: v.name, s: (v.ch ? WV.storyD(v.name, v.ch) : where).slice(0, 160), c: t.dbNames.wvars, k: `${v.kind} ${w ? w.name : ''} ${aName(v)} variant varianta wariant`, u: wvU(v.id), w: 1 });
     }
   }
 
