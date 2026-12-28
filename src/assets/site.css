@@ -521,7 +521,7 @@ tr.is-done td .name{text-decoration:line-through}
 .dbgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .dbc{display:flex;align-items:center;gap:18px;padding:18px 20px;border-radius:var(--r-lg);background:var(--card);border:1px solid var(--line);text-decoration:none;color:var(--ink);transition:border-color .15s,background .15s}
 .dbc:hover{border-color:var(--flamingo);background:var(--card-hi);color:var(--ink)}
-.dbc__n{font-family:var(--display);font-stretch:62%;font-weight:900;font-size:56px;line-height:.9;min-width:2.2ch;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;font-variant-numeric:tabular-nums}
+.dbc__n{font-family:var(--display);font-stretch:62%;font-weight:900;font-size:56px;line-height:.9;min-width:2.2ch;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;font-variant-numeric:tabular-nums;flex:none}
 .dbc b{display:block;font-size:18px;font-weight:800}
 .dbc small{display:block;color:var(--ink-2);font-size:14.5px;line-height:1.4;margin-top:2px}
 @media (max-width:900px){.dbgrid{grid-template-columns:1fr 1fr}}
