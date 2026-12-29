@@ -284,3 +284,15 @@ Zdroje: KeenGamer (28. 12.), GTA BOOM, Rare Thief, ComicBook a gta6.house (Immor
 - Hůř než konkurence: KeenGamer má u Immortal Mana a Silent Hill vložené video (`1S___gntWDA`, `xRShSWXFDFA`), GTA BOOM a Beebom vlastní obrázky. Videa nevkládáme, protože YouTube nešel automaticky přečíst a kanál není ověřený.
 - Hot dogy a splachovače: zpravodajské weby mají jen krátkou zprávu, my máme postup v návodu ke glitchům se stash bagem (třetí metoda s rozdíly mezi popisy) a tip v návodu k překupníkům.
 - Další kroky: z backlogu zbývá Mario block, Killer Karen, Domestobot a Spaceship House (u každého chybí druhý zdroj); zamčená schránka ve Starlet Motelu (Insider Gaming) má pořád jen jeden zdroj. Nově zvážit: duch Alvana Westa v dole po 3–5 herních dnech (zatím jen KeenGamer, náš návod k misím Alvana Westa ho nezmiňuje) a přezdívku „Leviathan“ u podvodního objevu Aquatic Bones (na mapě už je jako č. 28).
+
+## Aktualizace 29. 12. 2026: VGC (rozcestník průchodu), GameTrek (tier listy) a Vandal (ES/EN)
+
+Zdroje: [VGC – Grand Theft Auto 6 complete walkthrough hub](https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/) (upraveno 18. 12. 2026), [GameTrek – GTA 6 wiki](https://gmtreks.com/gta6), [Vandal – Grand Theft Auto 6 (EN)](https://vandal.elespanol.com/en/grand-theft-auto-6/). Mapgenie GTA 6 podle hledání pořád nemá (výsledky vedou na allthings.how, GTABase, GTA Boss); IGN a GameRant se ve vyhledávání k návodům GTA 6 neukázaly – zkusit příště přímou adresu.
+
+- **VGC lépe:** jeden dlouhý rozcestník s ~95 stránkami misí po kapitolách, varováním „bod bez návratu“ a 5 návody k trofejím; jasné rozdělení na „co potřebuješ vědět“, mise, vedlejší úkoly, tajemství, vozidla, kódy, trofeje.
+- **VGC hůř:** žádná mapa, databáze ani nástroj, jen angličtina; tři mise jsou v seznamu bez odkazu, dvě položky vedou na špatný článek, sekce sběratelských předmětů slibuje „všechny“ a má 3 odkazy; reklamní widgety obchodů.
+- **GameTrek lépe:** desítky malých stránek pro long-tail dotazy (stránka na každou zbraň, „Melee Weapons Tier List“, „Best Sniper Rifles Ranked“, „Best HDR Settings“, „Best Settings for PS5 Pro“, stránky postav).
+- **GameTrek hůř:** tier listy jsou statické články bez dat a bez možnosti nesouhlasit; bez mapy v textu, bez jazyků, nejednotné titulky.
+- **Vandal:** španělský a anglický web; rozcestník GTA 6 je pořád předvydáním (aktualizace 15. 8. 2026), návody slibuje „po vydání“. Ukazuje, že španělština je volná – zatím nikdo velký nemá španělský tracker s mapou.
+- **Co jsme udělali:** stránka **Tier list** (`/tier-list/`, ve 3 jazycích): 32 zbraní a 94 vozidel z našich čísel ve tierech S–D, vlastní úpravy (klepnutí, klávesy, tažení), sdílení celého seznamu odkazem, export do PNG, CSS 3D police. Interaktivní tier list s daty nemá nikdo ze sledovaných (GameTrek má statické články, ostatní jen žebříčky).
+- **Kde jsme dál pozadu:** samostatné stránky „nejlepší nastavení“ (HDR, PS5 Pro, výkon/kvalita) a stránky jednotlivých misí jako VGC (my máme průchod po kapitolách v několika návodech).

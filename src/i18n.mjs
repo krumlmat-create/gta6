@@ -927,3 +927,59 @@ T.pl.wv = {
   vFaq: { where: (n) => `Gdzie znajdę ${n} w GTA 6?`, cost: (n) => `Ile kosztuje ${n}?`, better: (n, b) => `Czy ${n} jest lepszy niż ${b}?`, betterA: (n, b) => `Ma takie same oceny bazowe jak ${b}. Wariant różni się głównie unikatowym wyglądem; niektóre mają zamontowane dodatki, które zmieniają Handling lub Accuracy o kilka dziesiątych.` },
   srcNote: 'Miejsca i ceny pochodzą z naszej warstwy mapy, gdzie każde miejsce potwierdzają dwa źródła (PowerPyx, Detonated, KeenGamer, AltChar, Overgear, The Game Haus lub nasze poradniki). Model bazowy przypisujemy według nazwy. Liczba 130 to karta Warianty w grze według meowdb i FinalBoss.',
 };
+
+// Tier list zbraní a vozidel (od 29. 12. 2026): výchozí pořadí z našich statistik, vlastní úpravy, sdílení odkazem, CSS 3D police
+SEG.en.tier = 'tier-list'; SEG.cs.tier = 'tier-list'; SEG.pl.tier = 'tier-list';
+Object.assign(T.en.dbNames, { tier: 'Tier list' }); Object.assign(T.cs.dbNames, { tier: 'Tier list' }); Object.assign(T.pl.dbNames, { tier: 'Tier lista' });
+Object.assign(T.en.dbDesc, { tier: 'Weapons and cars from S to D – start from ours, drag them into your own and share it.' }); Object.assign(T.cs.dbDesc, { tier: 'Zbraně a auta od S po D – začni od našeho pořadí, přetahej si vlastní a pošli ho dál.' }); Object.assign(T.pl.dbDesc, { tier: 'Bronie i auta od S do D – zacznij od naszej listy, przeciągnij po swojemu i udostępnij.' });
+T.en.tier = {
+  title: 'GTA 6 tier list: best weapons and cars ranked S to D',
+  desc: (w, v, sw, sv) => `GTA 6 tier list of ${w} weapons and ${v} cars and bikes, ranked from their in-game ratings. S tier: ${sw} and ${sv}. Make your own and share it.`,
+  h1: 'GTA 6 tier list', lead: (w, v) => `${w} weapons and ${v} vehicles sorted into tiers from their in-game ratings. Start from our order, move anything you disagree with and send your list to a friend.`,
+  tabs: { w: 'Weapons', v: 'Cars and bikes' }, tabsL: 'What to rank',
+  tiers: { S: 'Best of the best', A: 'Great', B: 'Solid', C: 'Situational', D: 'Skip it', U: 'Not ranked yet' },
+  edit: 'Make my own', editOn: 'Editing: tap an item, then a row', done: 'Done', reset: 'Back to our order', share: 'Copy link to my list', shared: 'Link copied', png: 'Save as image',
+  v3d: '3D shelves', v2d: 'Flat', filter: 'Type', all: 'All',
+  hint: 'Pick an item (click, tap or Enter), then pick a row. With the keyboard: S, A, B, C, D or 1–5 move the focused item, arrow keys up and down shift it by one tier. With a mouse you can also drag.',
+  moved: (n, t) => `${n} moved to tier ${t}`, picked: (n) => `${n} picked – now choose a row`, yours: 'Your list', ours: 'Our list', diff: (n) => `${n} changed from our list`, fromLink: 'You are viewing a list someone shared with you.', keepIt: 'Keep it as mine',
+  score: 'Score', how: 'How we rank', howW: 'Weapons: the average of Damage, Accuracy, Range and Handling (in-game 0–10 ratings; at least three of the four must be known). Vehicles: the average of Top speed, Acceleration and Handling.',
+  howT: 'Tiers are cut by rank, not by a fixed score: the top 8% is S, the next 20% A, then 32% B, 25% C and the rest D. A tier list is an opinion – weapons with the same score can feel very different, so make your own.',
+  stage: (k) => `Tier list of ${k} on 3D shelves. Every item is a link; in editing mode it can be moved.`,
+  faqH: 'Questions',
+  faq: (sw, sv, w0, v0) => [['What is the best weapon in GTA 6?', `In our tier list the top of S tier is the ${w0}. Other S tier weapons: ${sw}. It comes from in-game ratings, so a weapon you like to use can still be the best for you.`], ['What is the best car in GTA 6?', `By the average of top speed, acceleration and handling the ${v0} leads; the S tier also has ${sv}. For pure top speed see the fastest cars page.`], ['Can I make my own GTA 6 tier list?', 'Yes. Click “Make my own”, move items between rows and copy the link – it holds your whole list, so whoever opens it sees exactly your tiers. Your list is also kept in this browser.']],
+  related: 'Related', srcNote: 'Ratings come from our weapon and vehicle databases, where every number has a source.',
+};
+T.cs.tier = {
+  title: 'Tier list GTA 6: nejlepší zbraně a auta od S po D',
+  desc: (w, v, sw, sv) => `Tier list GTA 6: ${w} zbraní a ${v} aut a motorek seřazených podle hodnocení ze hry. Tier S: ${sw} a ${sv}. Sestav si vlastní a pošli ho dál.`,
+  h1: 'Tier list GTA 6', lead: (w, v) => `${w} zbraní a ${v} vozidel rozdělených do tierů podle hodnocení ze hry. Začni od našeho pořadí, přesuň, s čím nesouhlasíš, a pošli svůj seznam kamarádovi.`,
+  tabs: { w: 'Zbraně', v: 'Auta a motorky' }, tabsL: 'Co řadit',
+  tiers: { S: 'Absolutní špička', A: 'Výborné', B: 'Solidní', C: 'Jen někdy', D: 'Vynech', U: 'Zatím nezařazené' },
+  edit: 'Sestavit vlastní', editOn: 'Úpravy: klepni na položku, pak na řádek', done: 'Hotovo', reset: 'Zpět na naše pořadí', share: 'Zkopírovat odkaz na můj seznam', shared: 'Odkaz zkopírován', png: 'Uložit jako obrázek',
+  v3d: '3D police', v2d: 'Naplocho', filter: 'Typ', all: 'Vše',
+  hint: 'Vyber položku (kliknutím, klepnutím nebo Enterem), pak vyber řádek. Na klávesnici přesuneš položku s fokusem klávesami S, A, B, C, D nebo 1–5, šipky nahoru a dolů ji posunou o jeden tier. Myší můžeš i přetahovat.',
+  moved: (n, t) => `${n} přesunuto do tieru ${t}`, picked: (n) => `Vybráno: ${n} – teď vyber řádek`, yours: 'Tvůj seznam', ours: 'Náš seznam', diff: (n) => `Změn oproti našemu: ${n}`, fromLink: 'Prohlížíš si seznam, který ti někdo poslal.', keepIt: 'Uložit jako můj',
+  score: 'Skóre', how: 'Jak řadíme', howW: 'Zbraně: průměr hodnocení Damage, Accuracy, Range a Handling (stupnice 0–10 ze hry; známá musí být aspoň tři ze čtyř). Vozidla: průměr Top speed, Acceleration a Handling.',
+  howT: 'Tiery dělíme podle pořadí, ne podle pevného skóre: horních 8 % je S, dalších 20 % A, pak 32 % B, 25 % C a zbytek D. Tier list je názor – zbraně se stejným skóre se můžou hrát úplně jinak, tak si sestav vlastní.',
+  stage: (k) => `Tier list: ${k} na 3D policích. Každá položka je odkaz; v režimu úprav ji můžeš přesunout.`,
+  faqH: 'Otázky',
+  faq: (sw, sv, w0, v0) => [['Jaká je nejlepší zbraň v GTA 6?', `V našem tier listu vede tier S ${w0}. Další zbraně v tieru S: ${sw}. Vychází to z hodnocení ze hry, takže zbraň, se kterou se ti dobře hraje, pro tebe může být nejlepší i tak.`], ['Jaké je nejlepší auto v GTA 6?', `Podle průměru maximální rychlosti, zrychlení a ovladatelnosti vede ${v0}; v tieru S jsou i ${sv}. Čistě podle maximální rychlosti viz stránku Nejrychlejší auta.`], ['Můžu si udělat vlastní tier list GTA 6?', 'Ano. Klikni na „Sestavit vlastní“, přesouvej položky mezi řádky a zkopíruj odkaz – nese celý tvůj seznam, takže kdo ho otevře, uvidí přesně tvoje tiery. Seznam se ti uloží i v tomto prohlížeči.']],
+  related: 'Souvisí', srcNote: 'Hodnocení bereme z našich databází zbraní a vozidel, kde má každé číslo zdroj.',
+};
+T.pl.tier = {
+  title: 'Tier lista GTA 6: najlepsze bronie i auta od S do D',
+  desc: (w, v, sw, sv) => `Tier lista GTA 6: ${w} broni i ${v} aut i motocykli ułożonych według ocen z gry. Tier S: ${sw} oraz ${sv}. Ułóż własną i udostępnij.`,
+  h1: 'Tier lista GTA 6', lead: (w, v) => `${w} broni i ${v} pojazdów podzielonych na tiery według ocen z gry. Zacznij od naszej kolejności, przesuń to, z czym się nie zgadzasz, i wyślij swoją listę znajomemu.`,
+  tabs: { w: 'Bronie', v: 'Auta i motocykle' }, tabsL: 'Co oceniać',
+  tiers: { S: 'Absolutny top', A: 'Świetne', B: 'Solidne', C: 'Czasem się przydaje', D: 'Odpuść', U: 'Jeszcze nieocenione' },
+  edit: 'Ułóż własną', editOn: 'Edycja: stuknij pozycję, potem rząd', done: 'Gotowe', reset: 'Wróć do naszej kolejności', share: 'Skopiuj link do mojej listy', shared: 'Link skopiowany', png: 'Zapisz jako obraz',
+  v3d: 'Półki 3D', v2d: 'Płasko', filter: 'Typ', all: 'Wszystko',
+  hint: 'Wybierz pozycję (kliknięciem, stuknięciem lub Enterem), potem wybierz rząd. Na klawiaturze klawisze S, A, B, C, D lub 1–5 przenoszą pozycję z fokusem, strzałki w górę i w dół przesuwają ją o jeden tier. Myszą możesz też przeciągać.',
+  moved: (n, t) => `${n} przeniesiono do tieru ${t}`, picked: (n) => `Wybrano: ${n} – teraz wybierz rząd`, yours: 'Twoja lista', ours: 'Nasza lista', diff: (n) => `Zmian względem naszej: ${n}`, fromLink: 'Oglądasz listę, którą ktoś ci wysłał.', keepIt: 'Zapisz jako moją',
+  score: 'Wynik', how: 'Jak oceniamy', howW: 'Bronie: średnia ocen Damage, Accuracy, Range i Handling (skala 0–10 z gry; znane muszą być co najmniej trzy z czterech). Pojazdy: średnia Top speed, Acceleration i Handling.',
+  howT: 'Tiery dzielimy według miejsca, a nie stałego wyniku: górne 8% to S, kolejne 20% A, potem 32% B, 25% C i reszta D. Tier lista to opinia – bronie z tym samym wynikiem mogą grać się zupełnie inaczej, więc ułóż własną.',
+  stage: (k) => `Tier lista: ${k} na półkach 3D. Każda pozycja jest linkiem; w trybie edycji można ją przenieść.`,
+  faqH: 'Pytania',
+  faq: (sw, sv, w0, v0) => [['Jaka jest najlepsza broń w GTA 6?', `W naszej tier liście tier S otwiera ${w0}. Inne bronie w tierze S: ${sw}. Wynika to z ocen z gry, więc broń, którą lubisz, i tak może być dla ciebie najlepsza.`], ['Jakie jest najlepsze auto w GTA 6?', `Według średniej prędkości maksymalnej, przyspieszenia i prowadzenia prowadzi ${v0}; w tierze S są też ${sv}. Samą prędkość maksymalną znajdziesz na stronie Najszybsze auta.`], ['Czy mogę zrobić własną tier listę GTA 6?', 'Tak. Kliknij „Ułóż własną”, przenoś pozycje między rzędami i skopiuj link – zawiera całą twoją listę, więc kto go otworzy, zobaczy dokładnie twoje tiery. Lista zapisuje się też w tej przeglądarce.']],
+  related: 'Powiązane', srcNote: 'Oceny pochodzą z naszych baz broni i pojazdów, gdzie każda liczba ma źródło.',
+};
