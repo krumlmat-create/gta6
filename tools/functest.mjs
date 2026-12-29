@@ -23,7 +23,7 @@ await pg.goto(U('/vehicles/index.html')); const cmp = await pg.$$('[data-cmp]');
 out.push('tray: ' + (await pg.textContent('.cmptray')).trim().replace(/\s+/g, ' '));
 await pg.goto(U('/compare/index.html')); await pg.waitForTimeout(300); out.push('compare cards: ' + (await pg.$$eval('[data-compare] .ent__card b', (e) => e.map((x) => x.textContent).filter((x) => x.length > 3).slice(0, 3))).join(' | '));
 // tracker
-await pg.goto(U('/missions/index.html')); const chk = await pg.$$('[data-trk^="missions:"]'); for (const c of chk.slice(0, 5)) await c.check(); await pg.waitForTimeout(200);
+await pg.goto(U('/missions/index.html')); const chk = await pg.$$('[data-trk^="missions:"]:visible'); for (const c of chk.slice(0, 5)) await c.check(); await pg.waitForTimeout(200);
 out.push('missions ring: ' + (await pg.textContent('[data-trk-group="missions"] .ring span')) + ' / ' + (await pg.textContent('[data-trk-txt]')));
 await pg.goto(U('/my-progress/index.html')); await pg.waitForTimeout(200); out.push('hub: ' + (await pg.$$eval('[data-trk-summary] [data-trk-txt]', (e) => e.map((x) => x.textContent))).join(' | '));
 // filtr + řazení
