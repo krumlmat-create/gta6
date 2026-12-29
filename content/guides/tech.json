@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "articles": [
   {
    "id": "gta-6-controls-on-foot-combat-ps5-xbox",
@@ -5054,8 +5054,8 @@
         "cs": "~0,6 GB / ~1,8 GB"
        },
        {
-        "en": "13 fixes; still the latest version on Dec 28",
-        "cs": "13 oprav; k 28. 12. stále nejnovější verze"
+        "en": "13 fixes; still the latest version on Dec 29",
+        "cs": "13 oprav; k 29. 12. stále nejnovější verze"
        }
       ]
      ]
@@ -5077,8 +5077,15 @@
     {
      "type": "p",
      "text": {
-      "en": "Not yet. As of December 28, 2026, version 1.003.001 from December 8 is still the latest: we checked the Rockstar Support notes again on December 28, and they were last changed on December 8. Rockstar hasn't announced a date or notes for the next update – '1.004' is only the number fan sites expect, and Game Rant's January 4, 2027 is a guess based on earlier patches arriving on Mondays and Tuesdays. According to GamePro, the earlier patches began rolling out around 11:00 CET on weekdays, so that's the time to check. The hidden Reduce Vignetting setting that a dataminer found in the files on December 26 isn't a new update either – see our vignette guide.",
-      "cs": "Zatím ne. K 28. prosinci 2026 je nejnovější verze 1.003.001 z 8. prosince: poznámky na Rockstar Support jsme znovu zkontrolovali 28. 12. a naposledy se měnily 8. 12. Rockstar k další aktualizaci neoznámil datum ani poznámky – „1.004“ je jen číslo, které čekají fanouškovské weby, a 4. leden 2027 od Game Rant je odhad podle toho, že dosavadní patche vycházely v pondělí a v úterý. Podle GamePro se dřívější patche začínaly šířit ve všední dny kolem 11:00 středoevropského času, takže tehdy má smysl kontrolovat. Ani skryté nastavení Reduce Vignetting, které dataminer 26. prosince našel v souborech, není nová aktualizace – víc v návodu k vinětaci."
+      "en": "Not yet. As of December 29, 2026, version 1.003.001 from December 8 is still the latest: we checked the Rockstar Support notes again on December 29, and they were last changed on December 8. Rockstar hasn't announced a date or notes for the next update – '1.004' is only the number fan sites expect, and Game Rant's January 4, 2027 is a guess based on earlier patches arriving on Mondays and Tuesdays. According to GamePro, the earlier patches began rolling out around 11:00 CET on weekdays, so that's the time to check. The hidden Reduce Vignetting setting that a dataminer found in the files on December 26 isn't a new update either – see our vignette guide.",
+      "cs": "Zatím ne. K 29. prosinci 2026 je nejnovější verze 1.003.001 z 8. prosince: poznámky na Rockstar Support jsme znovu zkontrolovali 29. 12. a naposledy se měnily 8. 12. Rockstar k další aktualizaci neoznámil datum ani poznámky – „1.004“ je jen číslo, které čekají fanouškovské weby, a 4. leden 2027 od Game Rant je odhad podle toho, že dosavadní patche vycházely v pondělí a v úterý. Podle GamePro se dřívější patche začínaly šířit ve všední dny kolem 11:00 středoevropského času, takže tehdy má smysl kontrolovat. Ani skryté nastavení Reduce Vignetting, které dataminer 26. prosince našel v souborech, není nová aktualizace – víc v návodu k vinětaci."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Watch out for fakes. Since December 17, posts and doctored screenshots have been promoting a '1.003.002' patch (also called Title Update 930.087.002) that supposedly adds snow. It doesn't exist: Rockstar's notes end with 1.003.001, and the snowy clips come from modified copies of the game. A real update arrives as a download on your console and appears in Rockstar's notes.",
+      "cs": "Pozor na podvrhy. Od 17. prosince se šíří příspěvky a upravené snímky obrazovky s patchem „1.003.002“ (prý Title Update 930.087.002), který má přidat sníh. Neexistuje: poznámky Rockstaru končí verzí 1.003.001 a videa se sněhem pocházejí z upravených kopií hry. Skutečná aktualizace přijde jako stahování na konzoli a objeví se v poznámkách Rockstaru."
      }
     },
     {
@@ -5208,9 +5215,13 @@
     {
      "title": "Game Rant – GTA 6 players need to circle January 4 on their calendars (December 26, 2026)",
      "url": "https://gamerant.com/gta-6-future-updates-release-january-4-2027/"
+    },
+    {
+     "title": "RetroBroker – Is GTA 6 patch 1.003.002 real? Snow update hoax debunked (December 28, 2026)",
+     "url": "https://retrobroker.com/en-US/us/blog/gta-6-patch-1003002-snow-update-debunked"
     }
    ],
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   },
   {
    "id": "gta-6-crashing-freezing-fixes-ps5-xbox",
@@ -6662,6 +6673,13 @@
      }
     },
     {
+     "type": "p",
+     "text": {
+      "en": "A second datamine followed on December 28: dataminer nima02l says Rockstar's internal debug menu has a switch that turns off the yellow tint the game adds when the heat in Leonida is extreme. Unlike Reduce Vignetting, that one isn't hidden in the game's settings at all – it's a developer tool – and Rockstar hasn't confirmed it. Game Rant sees both as candidates for the next update, but as of December 29 there's still no patch newer than December 8.",
+      "cs": "28. prosince přišel druhý nález: dataminer nima02l tvrdí, že interní ladicí menu Rockstaru má přepínač, který vypne žlutý nádech, jímž hra zbarví obraz při extrémním horku v Leonidě. Na rozdíl od Reduce Vignetting není ani skrytý v nastavení hry – jde o nástroj vývojářů – a Rockstar ho nepotvrdil. Game Rant obojí považuje za kandidáty na příští aktualizaci, k 29. prosinci ale pořád nevyšel novější patch než ten z 8. prosince."
+     }
+    },
+    {
      "type": "tip",
      "text": {
       "en": "If it bothers you on long drives or flights, do some of them at dusk or at night, or slow down. Rockstar still hasn't promised a toggle; as soon as Reduce Vignetting appears in the menu, we'll update this guide.",
@@ -6719,9 +6737,17 @@
     {
      "title": "PlanetGTA6 – GTA 6: hidden vignette option found, unconfirmed (December 27, 2026)",
      "url": "https://www.planetgta6.com/en/news/gta-6-hidden-vignette-option-found-unconfirmed/"
+    },
+    {
+     "title": "VGTimes – GTA 6 yellow filter toggle found in debug menu, dataminer claims (December 29, 2026)",
+     "url": "https://vgtimes.com/gaming-news/178959-gta-6-dataminer-claims-debug-menu-has-yellow-filter-switch.html"
+    },
+    {
+     "title": "Game Rant – Next GTA 6 update could be the most important yet (December 28, 2026)",
+     "url": "https://gamerant.com/gta-6-update-vignette-yellow-filter-settings-options/"
     }
    ],
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "note": "Nástěnka záhad (/mysteries/). Fakta jen z našich návodů (pole guide), zdroje se berou z nich. area/trail = id oblastí ze src/mapdata.mjs (AREAS). state: solved | partial | open. threads.kind: unsolved | theory | rumor | unconfirmed.",
  "items": [
   {
@@ -204,6 +204,22 @@
    "req": { "en": "At night (best 1–4 AM), alone, in a car of your own", "cs": "V noci (nejlépe 1:00–4:00), sám, ve vlastním autě" },
    "reward": { "en": "A permanent Focus boost for shooting her free from the burning car", "cs": "Trvale vyšší Focus za to, že ji výstřelem vysvobodíš z hořícího auta" },
    "threads": [ { "kind": "unsolved", "text": { "en": "Who she is – the game never names her or tells her story; 'La Llorona' is only a fan nickname.", "cs": "Kdo to je – hra jí nedává jméno ani nevypráví její příběh; „La Llorona“ je jen přezdívka od fanoušků." } } ]
+  },
+  {
+   "id": "immortal-man", "guide": "gta-6-immortal-man-terminator-npc-key-lento-tower", "area": "key-lento", "state": "partial",
+   "name": { "en": "The Immortal Man", "cs": "Nesmrtelný muž" },
+   "hook": { "en": "Scope the wrong pedestrian from a radio tower in Key Lento and he stares back, draws a finger across his throat and comes for you – through bullets.", "cs": "Zaměříš z vysílače v Key Lento nesprávného chodce a on se ti podívá do hledáčku, přejede si prstem po krku a jde si pro tebe – i přes kulky." },
+   "req": { "en": "Chapter 1 onwards, alone, with the SM-69 from the Badger R&D tower", "cs": "Od 1. kapitoly, sám, s SM-69 z věže Badger R&D" },
+   "reward": { "en": "$2,000 on his body if you beat him; the sniper rifle is yours either way", "cs": "2 000 $ u jeho těla, když ho porazíš; odstřelovačka ti zůstane tak jako tak" },
+   "threads": [ { "kind": "unsolved", "text": { "en": "Who he is – Rockstar has never explained him; the Terminator, an alien in disguise and a self-aware NPC are fan theories.", "cs": "Kdo to je – Rockstar ho nikdy nevysvětlil; Terminátor, převlečený mimozemšťan i NPC, které si uvědomuje samo sebe, jsou teorie fanoušků." } }, { "kind": "unconfirmed", "text": { "en": "Whether he comes back after he kills you, and whether the lever inside the tower has anything to do with him – guides disagree.", "cs": "Jestli se po tvé smrti vrátí a jestli s ním souvisí páka uvnitř věže – návody se neshodnou." } } ]
+  },
+  {
+   "id": "marbelle-hotel", "guide": "gta-6-silent-hill-easter-egg-marbelle-hotel-safe-code-955214", "area": "crosstown", "state": "solved",
+   "name": { "en": "The Marbelle Hotel", "cs": "Hotel Marbelle" },
+   "hook": { "en": "A boarded-up hotel in Crosstown: mannequins in the corners, whispers on the stairs, red writing on the walls – and fog rolling over Vice City.", "cs": "Zabedněný hotel v Crosstownu: figuríny v rozích, šepot na schodech, rudé nápisy na stěnách – a mlha, která se valí přes Vice City." },
+   "req": { "en": "Any time, as Jason or Lucia; bring a flashlight", "cs": "Kdykoli, za Jasona i Lucii; hodí se baterka" },
+   "reward": { "en": "Safe code 955214: the Crowex Ambassador 'Breakfast' watch and a few hundred dollars", "cs": "Kód k trezoru 955214: hodinky Crowex Ambassador „Breakfast“ a pár stovek dolarů" },
+   "threads": [ { "kind": "unconfirmed", "text": { "en": "Whether it also unlocks The Truth Is Out There – two guides say yes, but most trophy lists tie the trophy to the UFO.", "cs": "Jestli odemyká i trofej The Truth Is Out There – dva návody tvrdí, že ano, většina seznamů trofejí ji ale spojuje s UFO." } } ]
   }
  ]
 }

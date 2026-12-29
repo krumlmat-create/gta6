@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "sources": [
   "https://www.vice.com/en/article/gta-6-pc-release-date-ps5-controller-rumor/",
   "https://www.dexerto.com/gta/gta-6-pc-speculation-picks-up-after-rockstar-test-apps-appear-on-steam-3435338/",
@@ -12,7 +12,10 @@
   "https://endgametools.com/en/gta-6/news/gta-6-christmas",
   "https://gamerant.com/gta-6-snow-update-mod",
   "https://thegta6news.com/news/gta-6-take-two-sixm-trademark",
-  "https://www.gtaboom.com/dataminer-says-gta-6-files-contain-a-hidden-reduce-vignetting-setting-2bd5"
+  "https://www.gtaboom.com/dataminer-says-gta-6-files-contain-a-hidden-reduce-vignetting-setting-2bd5",
+  "https://www.dexerto.com/gta/gta-6-players-think-airbnb-feature-was-scrapped-after-finding-clues-3439606/",
+  "https://gamerant.com/gta-6-update-vignette-yellow-filter-settings-options/",
+  "https://retrobroker.com/en-US/us/blog/gta-6-patch-1003002-snow-update-debunked"
  ],
  "items": [
   {
@@ -184,6 +187,35 @@
    "note": {"en": "Dataminer Tex2 posted it on 26 December, described as softening the vignette effects applied to the screen. It isn't in the settings menu, it would only soften the effect rather than remove it, and Tex2 thinks Rockstar can switch it on server-side. Rockstar hasn't confirmed it or given a date, and no patch notes mention it.", "cs": "Dataminer Tex2 ho zveřejnil 26. prosince s popisem, že zmírňuje vinětaci na obrazovce. V nabídce nastavení není, efekt by jen zmírnilo, neodstranilo, a podle Tex2 ho Rockstar může zapnout na serveru. Rockstar ho nepotvrdil ani neuvedl datum a žádné poznámky k patchům ho nezmiňují."},
    "guide": "gta-6-vignette-dark-screen-edges-turn-off",
    "sources": ["https://www.gtaboom.com/dataminer-says-gta-6-files-contain-a-hidden-reduce-vignetting-setting-2bd5", "https://vgtimes.com/gaming-news/178780-gta-6-dataminer-finds-hidden-setting-to-reduce-screen-vignetting.html", "https://insider-gaming.com/gta-6-vignette-effect-update-dataminer/", "https://www.planetgta6.com/en/news/gta-6-hidden-vignette-option-found-unconfirmed/"]
+  },
+  {
+   "id": "other-cribcrash-rentals",
+   "topic": "other",
+   "state": "rumour",
+   "date": "2026-12-28",
+   "claim": {"en": "GTA 6 had a CribCrash feature for renting safehouses, and Rockstar cut it", "cs": "GTA 6 mělo funkci CribCrash na pronájem úkrytů a Rockstar ji vystřihl"},
+   "note": {"en": "What's real: players found several furnished CribCrash properties – an Airbnb parody – around Leonida, one of them in Little Cuba. None can be rented, and the bed in the Little Cuba one can't be slept in. The rest is a reading of Reddit screenshots shared on 27–28 December: no datamine backs a cut feature, and Rockstar hasn't said what the properties are for. Whether they're meant for GTA Online is pure guesswork.", "cs": "Skutečné je tohle: hráči po Leonidě našli několik zařízených nemovitostí CribCrash – parodie na Airbnb –, jednu z nich v Little Cuba. Žádnou nejde pronajmout a v posteli v té z Little Cuba se vyspat nedá. Zbytek je výklad snímků z Redditu ze 27. a 28. prosince: vystřiženou funkci nepodporuje žádný nález v datech a Rockstar neřekl, k čemu ty nemovitosti jsou. Jestli jsou pro GTA Online, je čistý odhad."},
+   "sources": ["https://www.dexerto.com/gta/gta-6-players-think-airbnb-feature-was-scrapped-after-finding-clues-3439606/", "https://gamerant.com/gta-6-cut-safehouse-rental-feature/", "https://thegeek.games/2026/12/28/did-rockstar-cut-airbnb-clones-from-grand-theft-auto-vi/", "https://tech4gamers.com/gta-6-player-discovers-fully-developed-airbnb/"]
+  },
+  {
+   "id": "other-yellow-filter-switch",
+   "topic": "other",
+   "state": "leak",
+   "date": "2026-12-28",
+   "claim": {"en": "Rockstar has a switch that turns off the yellow heat filter, and it's coming to the settings", "cs": "Rockstar má přepínač, který vypne žlutý filtr při horku, a ten přijde do nastavení"},
+   "note": {"en": "Dataminer nima02l posted on 28 December that Rockstar's internal debug menu has an option to disable the yellow tint that appears when the heat is extreme. It's a developer tool, not a hidden menu setting like Reduce Vignetting: players can't reach it, and Rockstar hasn't confirmed it or promised it for an update.", "cs": "Dataminer nima02l 28. prosince napsal, že interní ladicí menu Rockstaru má volbu, která vypne žlutý nádech při extrémním horku. Jde o nástroj vývojářů, ne o skryté nastavení jako Reduce Vignetting: hráči se k němu nedostanou a Rockstar ho nepotvrdil ani neslíbil v některé aktualizaci."},
+   "guide": "gta-6-vignette-dark-screen-edges-turn-off",
+   "sources": ["https://vgtimes.com/gaming-news/178959-gta-6-dataminer-claims-debug-menu-has-yellow-filter-switch.html", "https://gamerant.com/gta-6-update-vignette-yellow-filter-settings-options/"]
+  },
+  {
+   "id": "holiday-patch-1-003-002",
+   "topic": "holiday",
+   "state": "false",
+   "date": "2026-12-28",
+   "claim": {"en": "Patch 1.003.002 (Title Update 930.087.002) is out and adds snow", "cs": "Vyšel patch 1.003.002 (Title Update 930.087.002) a přidal sníh"},
+   "note": {"en": "There's no such update. The claim surfaced on 17 December, and doctored screenshots of patch notes spread around Christmas. Rockstar's official notes still end with 1.003.001 from 8 December, and no newer version has reached consoles. The snowy Vice City clips come from modified copies of the game.", "cs": "Žádná taková aktualizace neexistuje. Tvrzení se objevilo 17. prosince a kolem Vánoc se šířily upravené snímky poznámek k patchi. Oficiální poznámky Rockstaru pořád končí verzí 1.003.001 z 8. prosince a novější verze na konzole nedorazila. Videa se zasněženým Vice City pocházejí z upravených kopií hry."},
+   "guide": "gta-6-patch-history-and-official-patch-notes",
+   "sources": ["https://retrobroker.com/en-US/us/blog/gta-6-patch-1003002-snow-update-debunked", "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s", "https://gtaplaybook.com/gta6/answers/patch-notes/"]
   }
  ]
 }

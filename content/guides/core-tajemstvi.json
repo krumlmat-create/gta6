@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "articles": [
   {
    "id": "gta-6-collectibles-and-100-completion-exactly",
@@ -7110,6 +7110,517 @@
     }
    ],
    "updated": "2026-12-28"
+  },
+  {
+   "id": "gta-6-immortal-man-terminator-npc-key-lento-tower",
+   "slug": {
+    "en": "gta-6-immortal-man-terminator-npc-key-lento-tower",
+    "cs": "nesmrtelny-muz-v-gta-6-terminator-z-vysilace-v-key-lento"
+   },
+   "chapter": "tajemstvi",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 Immortal Man: how to trigger the Terminator NPC at the Key Lento radio tower and beat him",
+    "cs": "Nesmrtelný muž (Immortal Man) v GTA 6: jak ho u vysílače v Key Lento vyvolat a jak ho porazit"
+   },
+   "summary": {
+    "en": "Scope lone pedestrians from the Badger R&D radio tower in Key Lento and one of them may stare back, draw a finger across his throat and hunt you down. Where the sniper rifle is, how to escape by parachute or beat him for $2,000, and what the guides still disagree on.",
+    "cs": "Když z vysílače Badger R&D v Key Lento zaměřuješ osamělé chodce, jeden z nich se ti může podívat přímo do hledáčku, přejet si prstem po krku a vyrazit si pro tebe. Kde leží odstřelovačka, jak uniknout na padáku nebo ho porazit a sebrat 2 000 $ a v čem se návody pořád rozcházejí."
+   },
+   "tags": [
+    "easter-egg",
+    "immortal-man",
+    "terminator-npc",
+    "key-lento",
+    "radio-tower",
+    "sniper",
+    "sm-69",
+    "parachute",
+    "chapter-1"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "medium",
+   "time": {
+    "en": "10–20 min",
+    "cs": "10–20 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "No marker, no mission, no explanation: the Immortal Man – fans also call him the Terminator NPC – is one of GTA 6's strangest secrets. An ordinary-looking pedestrian notices you watching him through a sniper scope, draws a finger across his throat and comes after you, and bullets barely slow him down. X user Volero posted it on November 25, and KeenGamer, GTA BOOM, Rare Thief and ComicBook have all written it up since. It's open from the start of free roam in Chapter 1, a short drive from Jason's house.",
+      "cs": "Bez značky, bez mise a bez vysvětlení: Immortal Man – fanoušci mu říkají i Terminátor – patří k nejpodivnějším tajemstvím GTA 6. Obyčejně vypadající chodec si všimne, že ho sleduješ hledáčkem odstřelovačky, přejede si prstem po krku a vyrazí po tobě, a kulky ho skoro nezpomalí. Na síti X ho 25. listopadu zveřejnil uživatel Volero a od té doby ho popsaly KeenGamer, GTA BOOM, Rare Thief i ComicBook. Přístupný je od začátku volného hraní v 1. kapitole, kousek od Jasonova domu."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where to go",
+      "cs": "Kam jet"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Head for the tall Badger R&D radio tower in Key Lento, Mariana County – just west of the main highway and north of the Nifty Threads Islandwear store. It's the same tower where the Vice City portal easter egg starts. Climb the chain-link fence, go through the grey door with the electrical warning signs and follow the stairs and ladders up.",
+      "cs": "Zamiř k vysokému rádiovému vysílači Badger R&D v Key Lento v Mariana County – kousek západně od hlavní silnice a severně od obchodu Nifty Threads Islandwear. Na stejné věži začíná easter egg s portálem do Vice City. Přelez drátěný plot, projdi šedými dveřmi s cedulemi varujícími před elektřinou a po schodech a žebřících stoupej nahoru."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What you need",
+      "cs": "Co budeš potřebovat"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Nothing you have to bring for the start: a Shrewsbury SM-69 sniper rifle leans against the railing of the balcony partway up, and a parachute waits on the top platform.",
+       "cs": "Na začátek si nemusíš nic nosit: na zábradlí balkonu v půlce věže je opřená odstřelovačka Shrewsbury SM-69 a na horní plošině čeká padák."
+      },
+      {
+       "en": "A shotgun or another close-range gun if you want to fight rather than run. Rare Thief used a Goodwin Comshot 12.",
+       "cs": "Brokovnici nebo jinou zbraň na blízko, pokud chceš bojovat, a ne utíkat. Rare Thief použil Goodwin Comshot 12."
+      },
+      {
+       "en": "Your money in the bank, not in your pocket: if he kills you, you lose the cash you carry.",
+       "cs": "Peníze na účtu, ne v kapse: když tě zabije, o hotovost u sebe přijdeš."
+      },
+      {
+       "en": "Come alone, as Jason or Lucia, with no wanted level. Daylight makes it easier to pick out targets, although players have met him at night too.",
+       "cs": "Přijď sám, za Jasona nebo za Lucii, a bez hledanosti. Ve dne se cíle vybírají snáz, hráči ho ale potkali i v noci."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "How to trigger him",
+      "cs": "Jak ho vyvolat"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Take the SM-69 from the balcony and find a spot with a good view of the streets below.",
+       "cs": "Seber SM-69 z balkonu a najdi místo s dobrým výhledem na ulice pod věží."
+      },
+      {
+       "en": "Scope pedestrians who walk alone with empty hands. Skip anyone on a phone, smoking or vaping, and don't be fooled by someone who just scratches their neck.",
+       "cs": "Zaměřuj chodce, kteří jdou sami a nic nedrží v rukou. Vynech každého, kdo telefonuje, kouří nebo si dává vape, a nenech se zmást někým, kdo se jen škrábe na krku."
+      },
+      {
+       "en": "Hold the crosshair on each one for a few seconds, then move on. Don't shoot people while you search – it brings the police and makes him harder to find.",
+       "cs": "Na každém podrž zaměřovač pár vteřin a pak přejdi na dalšího. Během hledání do lidí nestřílej – přivoláš policii a najít ho bude těžší."
+      },
+      {
+       "en": "When you hit the right one, an ominous sound plays. He stops, looks straight up into your scope and slowly draws a finger across his throat. KeenGamer says it can take anywhere from one to ten minutes. Early clips showed a man in a light blue shirt, but he can be any random pedestrian.",
+       "cs": "Když narazíš na toho pravého, ozve se zlověstný zvuk. Muž se zastaví, podívá se přímo do tvého hledáčku a pomalu si přejede prstem po krku. Podle KeenGamer to může trvat od jedné do deseti minut. Na prvních videích to byl muž ve světle modré košili, může jím ale být kterýkoli náhodný chodec."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What happens next",
+      "cs": "Co následuje"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Chase music starts and he sprints for the tower, faster than any normal pedestrian. He climbs ladders and shrugs off sniper rounds, headshots and even being run over, and if you lose sight of him he can appear right behind you. One punch from him kills you. GTA BOOM couldn't kill him at all; the other guides found that he can be beaten at close range.",
+      "cs": "Rozjede se hudba pronásledování a muž vyrazí k věži rychleji než kterýkoli běžný chodec. Leze po žebřících, odstřelovačka, zásah do hlavy ani přejetí autem ho nezastaví, a když ho ztratíš z očí, může se objevit přímo za tebou. Jediná jeho rána tě zabije. GTA BOOM se ho zabít vůbec nepodařilo; ostatní návody zjistily, že zblízka se porazit dá."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "How to escape or beat him",
+      "cs": "Jak mu utéct nebo ho porazit"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Escape: climb to the top platform, take the parachute, jump and glide away. Once you're far enough away, the music fades and the hunt is over (KeenGamer, GTA BOOM).",
+       "cs": "Útěk: vyšplhej na horní plošinu, vezmi padák, skoč a odplachti pryč. Jakmile jsi dost daleko, hudba utichne a hon skončí (KeenGamer, GTA BOOM)."
+      },
+      {
+       "en": "Shotgun at close range: let him climb up to you and unload a shotgun. Rare Thief fired down at him through the metal grating; KeenGamer suggests backing into a tight corner and shooting the moment he appears.",
+       "cs": "Brokovnice zblízka: nech ho, ať k tobě vyleze, a vyprázdni do něj brokovnici. Rare Thief do něj střílel shora skrz kovovou mříž; KeenGamer radí zacouvat do úzkého rohu a vystřelit ve chvíli, kdy se objeví."
+      },
+      {
+       "en": "A fall: block him on a ladder, or grab him and throw him over the railing, so that he falls to his death (KeenGamer, gta6.house). In GTA BOOM's tests the ladder trick didn't work.",
+       "cs": "Pád: zablokuj ho na žebříku, nebo ho chyť a přehoď přes zábradlí, ať se zřítí (KeenGamer, gta6.house). V testech GTA BOOM ale trik se žebříkem nevyšel."
+      },
+      {
+       "en": "Fists: put your weapon away, dodge his first swing and keep punching. KeenGamer calls this the riskiest option.",
+       "cs": "Pěsti: schovej zbraň, uhni jeho první ráně a buš do něj dál. KeenGamer to označuje za nejriskantnější možnost."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "According to KeenGamer, he only shrugs off damage while the chase music is playing – about 90 seconds in player tests – so holding out in a corner for that long is half the battle. No other guide gives a time, so treat it as a rough guide.",
+      "cs": "Podle KeenGamer je odolný jen po dobu, kdy hraje hudba pronásledování – v testech hráčů asi 90 vteřin –, takže vydržet tak dlouho v rohu je půl vítězství. Žádný jiný návod čas neuvádí, ber to proto jen orientačně."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Reward",
+      "cs": "Odměna"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Loot his body for $2,000 – KeenGamer, Rare Thief and ComicBook all found that amount, whichever way they beat him. The SM-69 is yours to keep either way. There's no trophy and no stat boost. The game still counts him as a civilian, though: Rare Thief got a three-star wanted level and a mark on the Criminal Profile for the kill.",
+      "cs": "Z jeho těla sebereš 2 000 $ – tuhle částku našli KeenGamer, Rare Thief i ComicBook, ať ho porazili jakkoli. SM-69 si necháš v každém případě. Trofej ani trvalý bonus k vlastnostem za něj nedostaneš. Hra ho ale pořád počítá jako civilistu: Rare Thief za zabití dostal tři hvězdy hledanosti a záznam v Criminal Profile."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Guides disagree on the rest. ComicBook says you can trigger him again after he kills you, while gta6.house says he stops hunting you after you respawn and probably doesn't come back. KeenGamer notes that some players only met him after pulling a lever on the wall inside the tower, but that link isn't confirmed. Rockstar has never explained who he is – a Terminator 2 nod, an alien in disguise and a 'self-aware NPC' are all fan theories.",
+      "cs": "V ostatním se návody rozcházejí. Podle ComicBook ho můžeš vyvolat znovu, když tě zabije, kdežto gta6.house píše, že po oživení tě přestane honit a nejspíš se už nevrátí. KeenGamer upozorňuje, že někteří hráči ho potkali až po přepnutí páky na zdi uvnitř věže, tahle souvislost ale potvrzená není. Rockstar nikdy nevysvětlil, kdo to je – odkaz na Terminátora 2, převlečený mimozemšťan i „NPC, které si uvědomuje samo sebe“ jsou jen teorie fanoušků."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-vice-city-portal-easter-egg-tommy-vercetti-shirt",
+    "gta-6-criminal-profile-explained-from-professional-2",
+    "how-to-lose-the-cops-in-gta-6",
+    "gta-6-old-jason-lucia-doubles-eager-beaver-ambush",
+    "gta-6-ghost-girl-haunted-car-focus-boost",
+    "gta-6-christmas-house-key-lento-rudolph-tao-festive-poodle"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer – GTA 6: How to find and beat the Immortal Man (December 28, 2026)",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-how-to-find-and-beat-the-immortal-man/"
+    },
+    {
+     "title": "GTA BOOM – GTA 6 has an unkillable NPC who hunts you through a sniper scope (updated December 20, 2026)",
+     "url": "https://www.gtaboom.com/gta-6-has-an-unkillable-npc-who-hunts-you-through-a-sniper-scope-here-is-how-to-find-him-c4de"
+    },
+    {
+     "title": "Rare Thief – GTA VI Immortal Man: find and kill the Terminator NPC (updated December 23, 2026)",
+     "url": "https://rarethief.com/gta-vi-terminator-npc-guide/"
+    },
+    {
+     "title": "ComicBook – GTA 6 has an unkillable NPC that won't stop until he's killed you (November 29, 2026)",
+     "url": "https://comicbook.com/gaming/feature/gta-6-has-an-unkillable-npc-that-wont-stop-until-hes-killed-you/"
+    },
+    {
+     "title": "gta6.house – How to find and kill the Terminator NPC in GTA 6 (December 1, 2026)",
+     "url": "https://gta6.house/guides/gta-6-terminator-npc-how-to-kill"
+    }
+   ],
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "gta-6-silent-hill-easter-egg-marbelle-hotel-safe-code-955214",
+   "slug": {
+    "en": "gta-6-silent-hill-easter-egg-marbelle-hotel-safe-code-955214",
+    "cs": "silent-hill-v-gta-6-hotel-marbelle-a-kod-k-trezoru-955214"
+   },
+   "chapter": "tajemstvi",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 Silent Hill easter egg: the Marbelle Hotel, safe code 955214 and the Crowex 'Breakfast' watch",
+    "cs": "Easter egg Silent Hill v GTA 6: hotel Marbelle, kód k trezoru 955214 a hodinky Crowex „Breakfast“"
+   },
+   "summary": {
+    "en": "An abandoned hotel in Crosstown turns into a Silent Hill tribute: the lights die, red writing covers the stairwell and fog swallows Vice City. How to get in, where the code is written, what's in the safe and the card you shouldn't miss upstairs.",
+    "cs": "Opuštěný hotel v Crosstownu se promění v poctu sérii Silent Hill: zhasnou světla, schodiště pokryjí rudé nápisy a Vice City pohltí mlha. Jak se dostat dovnitř, kde je napsaný kód, co je v trezoru a kterou kartu nahoře nepřehlédnout."
+   },
+   "tags": [
+    "easter-egg",
+    "silent-hill",
+    "marbelle-hotel",
+    "safe-code",
+    "955214",
+    "crosstown",
+    "vice-city",
+    "watch",
+    "ratface"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "10–15 min",
+    "cs": "10–15 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "The Marbelle Hotel is a boarded-up, three-storey building with a For Sale sign in southern Crosstown – and one of the most atmospheric easter eggs in Vice City. Climb to the top and the hotel turns into a nod to Silent Hill: mannequins, a steel pipe, whispers, red writing on the walls and thick fog over the city. Beebom and NoobFeed covered it in the first week after launch, and GTA BOOM, KeenGamer and Mobalytics agree on the code and the rewards. You don't need any mission for it, and it works as Jason or Lucia.",
+      "cs": "Hotel Marbelle je zabedněná třípatrová budova s cedulí For Sale na jihu Crosstownu – a jeden z nejatmosféričtějších easter eggů ve Vice City. Vyjdi nahoru a hotel se promění v poctu sérii Silent Hill: figuríny, ocelová trubka, šepot, rudé nápisy na stěnách a hustá mlha nad městem. Beebom a NoobFeed o něm psaly už první týden po vydání a GTA BOOM, KeenGamer i Mobalytics se shodnou na kódu i odměnách. Nepotřebuješ k němu žádnou misi a zvládneš ho za Jasona i za Lucii."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where the Marbelle Hotel is",
+      "cs": "Kde hotel Marbelle najdeš"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "It stands on NW 8th Street in southern Crosstown, Vice City, by the elevated highway between Crosstown and Downtown: next to a Pizza Pete, about a block east of the Pawn & Gun store and close to the Nine1Nine nightclub. The front entrance is barred, so walk down the alley along the side of the building and use the unlocked back door.",
+      "cs": "Stojí na ulici NW 8th Street na jihu Crosstownu ve Vice City u vyvýšené dálnice mezi Crosstownem a Downtownem: vedle pizzerie Pizza Pete, zhruba blok východně od obchodu Pawn & Gun a nedaleko klubu Nine1Nine. Hlavní vchod je zatarasený, takže projdi uličkou podél boku budovy a vejdi nezamčenými zadními dveřmi."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Step by step",
+      "cs": "Postup krok za krokem"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Switch on your flashlight – it's dark inside. On the ground floor, note the grey safe in the office past the stairs; you'll come back to it.",
+       "cs": "Rozsviť baterku – uvnitř je tma. V přízemí si všimni šedého trezoru v kanceláři za schodištěm; vrátíš se k němu."
+      },
+      {
+       "en": "Upstairs, find the room with a mannequin lying on the bed: the Death of Swallow card (purple, from The Legends of Ratface set) is on the wooden dresser next to the bed. Along the way you'll pass mannequins facing the corners and a steel pipe – a wink at Silent Hill's Harry Mason.",
+       "cs": "Nahoře najdi pokoj s figurínou na posteli: na dřevěné komodě vedle postele leží karta Death of Swallow (fialová, ze sady The Legends of Ratface). Cestou mineš figuríny otočené do rohů a ocelovou trubku – mrknutí na Harryho Masona ze Silent Hill."
+      },
+      {
+       "en": "Keep climbing to the top floor. A door opens by itself and leads to the stairwell up to the roof – step in and the event starts: the lights die, whispers fill the stairs and red symbols and writing appear on the walls, including 'BURN TO DUST'.",
+       "cs": "Pokračuj do nejvyššího patra. Jedny dveře se samy otevřou a vedou na schodiště ke střeše – vejdi a událost začne: zhasnou světla, schodištěm se nese šepot a na stěnách se objeví rudé symboly a nápisy, mezi nimi „BURN TO DUST“."
+      },
+      {
+       "en": "Read the six digits on the left wall next to the writing: 955214. If the roof door stays locked, go back down a floor and climb up again.",
+       "cs": "Na levé stěně vedle nápisů si přečti šest číslic: 955214. Když zůstanou dveře na střechu zamčené, sejdi o patro níž a vyjdi znovu."
+      },
+      {
+       "en": "Step out onto the roof: thick fog now covers Vice City, and an old notepad on the ground repeats the same code, circled among a realtor's notes.",
+       "cs": "Vyjdi na střechu: Vice City teď zahaluje hustá mlha a starý zápisník na zemi opakuje stejný kód, zakroužkovaný mezi poznámkami realitního makléře."
+      },
+      {
+       "en": "Go back down to the ground floor and enter 955214 on the safe's keypad.",
+       "cs": "Vrať se do přízemí a na klávesnici trezoru zadej 955214."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What's in the safe",
+      "cs": "Co je v trezoru"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "The Crowex Ambassador 'Breakfast' watch – one of 34 luxury watches in the game, according to GTA BOOM and Beebom.",
+       "cs": "Hodinky Crowex Ambassador „Breakfast“ – podle GTA BOOM a Beebom jedny z 34 luxusních hodinek ve hře."
+      },
+      {
+       "en": "A little cash, a few hundred dollars at most: GTA BOOM counted $386 in two stacks, Beebom about $350 and NoobFeed $234.",
+       "cs": "Trochu hotovosti, nanejvýš pár stovek: GTA BOOM napočítal 386 $ ve dvou balíčcích, Beebom asi 350 $ a NoobFeed 234 $."
+      },
+      {
+       "en": "Maybe a trophy: GTA BOOM and Beebom say the event unlocks the hidden trophy The Truth Is Out There if you don't have it yet. Most trophy lists tie it to the UFO abduction, so don't count on it.",
+       "cs": "Možná trofej: podle GTA BOOM a Beebom událost odemkne skrytou trofej The Truth Is Out There, pokud ji ještě nemáš. Většina seznamů trofejí ji ale spojuje s únosem UFO, takže s ní najisto nepočítej."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "You can skip the scares altogether: once you know the code, go straight to the safe and type it in (Beebom). The fog over the city usually lifts after you open the safe – if it lingers, drive far enough away.",
+      "cs": "Lekačky můžeš úplně přeskočit: když kód znáš, jdi rovnou k trezoru a zadej ho (Beebom). Mlha nad městem po otevření trezoru obvykle zmizí – když se drží, odjeď dost daleko."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "There's no monster and no fight – it's all atmosphere. If your partner comes along, they may not stay: in GTA BOOM's run Lucia vanished during the event and started texting Jason to ask where he was. NoobFeed found that a second visit didn't set the event off again, so enjoy it the first time.",
+      "cs": "Žádné monstrum ani souboj nečekej – jde čistě o atmosféru. Pokud jde parťák s tebou, nemusí u toho vydržet: GTA BOOM během události zmizela Lucia a začala Jasonovi psát, kde je. NoobFeed zjistil, že při druhé návštěvě se událost znovu nespustila, takže si ji užij napoprvé."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-safe-codes-reported-list-and-why-most-are-random",
+    "gta-6-collectible-cards-all-18-sets",
+    "gta-6-ufo-easter-egg-alien-abduction",
+    "tricky-and-hidden-gta-6-trophies",
+    "gta-6-backrooms-easter-egg-lake-tallaloko-max-stamina-mind-maze",
+    "gta-6-ghost-ship-haunted-lighthouse-cursed-knife"
+   ],
+   "sources": [
+    {
+     "title": "Beebom – GTA 6 Marbelle Hotel safe code and location (Silent Hill hotel) (November 24, 2026)",
+     "url": "https://beebom.com/gta-6-marbelle-hotel-safe-code/"
+    },
+    {
+     "title": "NoobFeed – GTA 6 Silent Hill easter egg (November 25, 2026)",
+     "url": "https://www.noobfeed.com/articles/gta-6-silent-hill-easter-egg"
+    },
+    {
+     "title": "GTA BOOM – How to trigger the GTA 6 Silent Hill easter egg at the Marbelle Hotel (updated December 9, 2026)",
+     "url": "https://www.gtaboom.com/how-to-trigger-the-gta-6-silent-hill-easter-egg-at-the-marbelle-hotel-4f21"
+    },
+    {
+     "title": "KeenGamer – GTA 6: How to find the Silent Hill easter egg at the Marbelle Hotel (November 30, 2026)",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-how-to-find-the-silent-hill-easter-egg-at-the-marbelle-hotel/"
+    },
+    {
+     "title": "Mobalytics – GTA 6 Silent Hill easter egg guide (updated December 2, 2026)",
+     "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-silent-hill-easter-egg"
+    }
+   ],
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "gta-6-merman-easter-egg-shoeless-keys-focus-boost",
+   "slug": {
+    "en": "gta-6-merman-easter-egg-shoeless-keys-focus-boost",
+    "cs": "merman-v-gta-6-ostruvek-v-shoeless-keys-a-vyssi-focus"
+   },
+   "chapter": "tajemstvi",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 Merman: where to find the influencer on the Shoeless Keys and get a permanent Focus boost",
+    "cs": "Merman v GTA 6: kde na ostrůvku v Shoeless Keys najdeš influencera a jak získat trvale vyšší Focus"
+   },
+   "summary": {
+    "en": "On a tiny island west of Key Lento, a streamer in a turquoise mermaid tail is filming himself. Help him keep his tail wet and the character who does it gets a small permanent Focus boost. How to get there, what to do and what to avoid.",
+    "cs": "Na malém ostrůvku západně od Key Lento se natáčí streamer v tyrkysovém rybím ocasu. Pomoz mu udržet ocas vlhký a postava, která to udělá, dostane malé trvalé zvýšení Focusu. Jak se tam dostat, co udělat a čemu se vyhnout."
+   },
+   "tags": [
+    "easter-egg",
+    "merman",
+    "shoeless-keys",
+    "gambit-bay",
+    "key-lento",
+    "focus",
+    "chapter-1",
+    "boat"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "10 min",
+    "cs": "10 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "The Merman – Merman Ray, according to The Click – is a random encounter rather than a mission, and one of the easiest permanent stat boosts in GTA 6. You can do it in Chapter 1, it takes a few minutes and all you need is a boat. NoobFeed, The Click and Power Up Gaming describe the same island and the same reward.",
+      "cs": "Merman – podle webu The Click se jmenuje Merman Ray – není mise, ale náhodné setkání a jeden z nejsnazších trvalých bonusů k vlastnostem v GTA 6. Zvládneš ho už v 1. kapitole, zabere pár minut a stačí ti k němu loď. NoobFeed, The Click i Power Up Gaming popisují stejný ostrov i stejnou odměnu."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where to find him",
+      "cs": "Kde ho najdeš"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "He sits on a small, lonely island in the Shoeless Keys, the scatter of islets in Gambit Bay west and northwest of Key Lento in Mariana County, near the Desert Island Piano. Take Jason's boat from the dock at his house, a jet ski or any boat you can steal. Look for a pink-and-white beach tent, a camera on a tripod and a man in a turquoise mermaid tail filming himself.",
+      "cs": "Sedí na malém osamělém ostrůvku v Shoeless Keys – skupině ostrůvků v Gambit Bay západně a severozápadně od Key Lento v Mariana County – nedaleko Desert Island Piano. Vezmi Jasonovu loď od mola u jeho domu, vodní skútr nebo jakoukoli loď, kterou ukradneš. Hledej růžovobílý plážový stan, kameru na stativu a muže v tyrkysovém rybím ocasu, který se natáčí."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What to do",
+      "cs": "Co udělat"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Walk up and talk to him – friendly or teasing, it doesn't matter much.",
+       "cs": "Přijď k němu a dej se s ním do řeči – přátelsky, nebo si z něj klidně dělej legraci, na tom moc nezáleží."
+      },
+      {
+       "en": "Keep the conversation going until he asks you to wet his tail so it doesn't dry out.",
+       "cs": "Mluv s ním, dokud tě nepožádá, abys mu navlhčil ocas, aby nevyschl."
+      },
+      {
+       "en": "Agree, pick up the spray bottle next to his filming spot and spray his tail.",
+       "cs": "Souhlas, vezmi rozprašovač vedle místa, kde natáčí, a ocas mu postříkej."
+      },
+      {
+       "en": "That's it: the character who helped him gets a permanent Focus boost. You don't need to join his photo shoot.",
+       "cs": "To je vše: postava, která mu pomohla, dostane trvale vyšší Focus. Do jeho focení se zapojovat nemusíš."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "How big is the boost? NoobFeed, The Click and gta6.house put it at 3%, while Power Up Gaming notes that some players saw 2%. The Click adds that not every player noticed the reward, so think of it as a small bonus rather than a big jump.",
+      "cs": "Jak velký je bonus? NoobFeed, The Click a gta6.house uvádějí 3 %, Power Up Gaming ale upozorňuje, že někteří hráči viděli 2 %. The Click dodává, že ne každý hráč odměnu zaznamenal, ber ji tedy jako malý bonus, ne jako velký skok."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "If you turn him down ('No thanks'), he just replies 'Your loss' and you get nothing. Don't walk in front of his camera or knock over the tripod either: according to Power Up Gaming that makes him aggressive, and killing him gets you nothing.",
+      "cs": "Když odmítneš („No thanks“), jen odpoví „Your loss“ a nedostaneš nic. Nechoď mu ani před kameru a neshazuj stativ: podle Power Up Gaming ho tím rozzuříš a když ho zabiješ, nic za to nedostaneš."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "He isn't always there. If the island is empty, come back after a mission or later in the day – nobody has pinned down a fixed hour. Do it with the character who needs Focus more, since only they get the boost. While you're there, scan his boat, the Rainbow Ripple L20S, with WAiNK: Power Up Gaming says it counts toward the Clout Chaser collection.",
+      "cs": "Není tam pořád. Když je ostrůvek prázdný, vrať se po misi nebo později během dne – pevnou hodinu zatím nikdo nezjistil. Udělej to za postavu, které se Focus hodí víc, protože bonus dostane jen ona. Když už tam budeš, naskenuj aplikací WAiNK jeho loď Rainbow Ripple L20S: podle Power Up Gaming se počítá do sbírky Clout Chaser."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-health-stamina-and-training-strength-cardio",
+    "gta-6-iguana-shooting-contest-max-focus",
+    "gta-6-ghost-girl-haunted-car-focus-boost",
+    "how-get-a-boat-gta-6",
+    "gta-6-waink-guide-scanning-locations-cars-animals",
+    "gta-6-christmas-house-key-lento-rudolph-tao-festive-poodle"
+   ],
+   "sources": [
+    {
+     "title": "NoobFeed – GTA 6 Merman easter egg (November 29, 2026)",
+     "url": "https://www.noobfeed.com/articles/gta-6-merman-easter-egg"
+    },
+    {
+     "title": "The Click – GTA 6 Merman location: Shoeless Keys encounter and Focus reward (December 10, 2026)",
+     "url": "https://www.theclick.gg/gta-6-merman-location/"
+    },
+    {
+     "title": "Power Up Gaming – GTA 6: How to find the Merman and get a permanent Focus boost (December 13, 2026)",
+     "url": "https://powerupgaming.co.uk/2026/12/13/gta-6-merman-permanent-focus-boost/"
+    },
+    {
+     "title": "gta6.house – Merman in GTA 6: island location and Focus reward (December 11, 2026)",
+     "url": "https://gta6.house/library/characters/merman"
+    }
+   ],
+   "updated": "2026-12-29"
   }
  ]
 }

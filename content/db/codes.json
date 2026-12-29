@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-29",
  "note": "Trezor kódů (/codes/). Kódy jen z našich návodů (pole guide), zdroje se berou z nich. area = id oblasti ze src/mapdata.mjs (nepovinné). kind: hideout | secret | story | property | unsolved. lock: safe | door | garage | hatch | unknown. gang: řetězec nebo {en,cs}. op = název operace ve vrstvě mapy gangops (content/map/gangops.tsv), kód se pak ukáže u špendlíku.",
  "items": [
   {
@@ -606,6 +606,22 @@
    "clue": {
     "en": "Reported code, one source",
     "cs": "Hlášený kód, jeden zdroj"
+   }
+  },
+  {
+   "id": "marbelle-safe",
+   "code": "955214",
+   "kind": "secret",
+   "lock": "safe",
+   "guide": "gta-6-silent-hill-easter-egg-marbelle-hotel-safe-code-955214",
+   "area": "crosstown",
+   "place": {
+    "en": "Ground-floor safe in the Marbelle Hotel, Crosstown",
+    "cs": "Trezor v přízemí hotelu Marbelle, Crosstown"
+   },
+   "clue": {
+    "en": "Red writing in the stairwell during the Silent Hill event, and the notepad on the roof",
+    "cs": "Rudý nápis na schodišti během události Silent Hill a zápisník na střeše"
    }
   }
  ]

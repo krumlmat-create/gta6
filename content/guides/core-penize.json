@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-29",
  "articles": [
   {
    "id": "how-money-works-in-gta-6-cash-stash",
@@ -1341,6 +1341,13 @@
      ]
     },
     {
+     "type": "tip",
+     "text": {
+      "en": "Loot doesn't only come from robberies. On December 27 and 28, TheGamer, VGTimes and IBTimes UK picked up a Reddit clip showing drugs and jewelry hidden under some toilet cistern lids: use Focus to spot the goods and lift the lid, or shoot it off – with a silenced pistol if you're in the middle of a quiet robbery. Not every toilet has something, and nobody has put a value on it yet. The same reports point to mailboxes in the Keys and the trunks of parked cars. It all goes into your bag and sells at a fence like any other loot.",
+      "cs": "Lup nemusí pocházet jen z přepadení. 27. a 28. prosince zachytily TheGamer, VGTimes a IBTimes UK klip z Redditu, na kterém jsou pod víky některých záchodových nádržek schované drogy a šperky: ve Focusu je uvidíš a víko zvedneš, nebo ho prostřelíš – uprostřed tichého přepadení raději pistolí s tlumičem. Ne v každém záchodě něco je a hodnotu zatím nikdo neuvedl. Stejné zprávy zmiňují i poštovní schránky na Keys a kufry zaparkovaných aut. Všechno jde do tašky a prodáš to u překupníka jako jakýkoli jiný lup."
+     }
+    },
+    {
      "type": "warn",
      "text": {
       "en": "If you die or get busted with a bag, you'll almost certainly lose it. The map shows whether it's still lying there.",
@@ -1364,9 +1371,21 @@
     {
      "title": "GTABase – How to make money in GTA 6",
      "url": "https://www.gtabase.com/articles/gta-6/how-to-make-money-in-gta-6-full-money-making-guide"
+    },
+    {
+     "title": "TheGamer – Turns out even the toilets in GTA 6 have loot (December 27, 2026)",
+     "url": "https://www.thegamer.com/gta-6-toilet-hidden-loot/"
+    },
+    {
+     "title": "VGTimes – GTA 6 players find drugs and jewelry hidden under toilet tank lids (December 27, 2026)",
+     "url": "https://vgtimes.com/gaming-news/178856-gta-6-players-find-drugs-and-jewelry-hidden-under-toilet-tank-lids.html"
+    },
+    {
+     "title": "IBTimes UK – GTA 6 fans spot extra loot in toilets (December 28, 2026)",
+     "url": "https://www.ibtimes.co.uk/gta-6-hidden-loot-toilet-cisterns-1841311"
     }
    ],
-   "updated": "2026-11-28",
+   "updated": "2026-12-29",
    "legacyId": "paseraci-a-tasky"
   },
   {
@@ -1967,12 +1986,12 @@
    "chapter": "penize",
    "kind": "howto",
    "title": {
-    "en": "GTA 6 ladder money glitch: how to double a stash bag after patch 1.003.001",
-    "cs": "Glitch se žebříkem v GTA 6: jak zdvojnásobit stash bag po patchi 1.003.001"
+    "en": "GTA 6 ladder and hot dog money glitches: how to multiply a stash bag after patch 1.003.001",
+    "cs": "Glitche se žebříkem a s hot dogy v GTA 6: jak znásobit stash bag po patchi 1.003.001"
    },
    "summary": {
-    "en": "A solo duplication trick that surfaced on December 17: drop a full loot bag by a ladder, pick it up and start climbing before the animation ends, and the bag's value doubles. The steps, what the bag needs, a two-character Hand Over Bag variant, where to sell it and the risks.",
-    "cs": "Sólo trik na zdvojení lupu, který se objevil 17. prosince: polož plnou tašku s kořistí u žebříku, zvedni ji a začni lézt dřív, než skončí animace – hodnota tašky se zdvojnásobí. Postup, co musí být v tašce, varianta Hand Over Bag pro dvě postavy, kde tašku prodat a jaká jsou rizika."
+    "en": "Two solo duplication tricks that work after patch 1.003.001: the ladder glitch from December 17, which doubles a loot bag every time you start climbing, and the hot dog method from December 27 at the Emerald Springs theme park. The steps, a two-character Hand Over Bag variant, where to sell the bag and the risks.",
+    "cs": "Dva sólo triky na znásobení lupu, které fungují po patchi 1.003.001: glitch se žebříkem ze 17. prosince, který tašku s kořistí zdvojí pokaždé, když začneš lézt, a metoda s hot dogy z 27. prosince v zábavním parku Emerald Springs. Postup, varianta Hand Over Bag pro dvě postavy, kde tašku prodat a jaká jsou rizika."
    },
    "tags": [
     "money",
@@ -1982,7 +2001,9 @@
     "duplication",
     "fence",
     "1.003.001",
-    "hand-over-bag"
+    "hand-over-bag",
+    "hot-dog",
+    "emerald-springs"
    ],
    "spoiler": false,
    "status": "confirmed",
@@ -2112,6 +2133,56 @@
     {
      "type": "h",
      "text": {
+      "en": "Hot dog method at Emerald Springs (since December 27)",
+      "cs": "Metoda s hot dogy v Emerald Springs (od 27. prosince)"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "A third solo method appeared on December 27, when YouTuber Bubs turned a $1,200 bag into $120,000. Power Up Gaming and VGTimes wrote it up the next day, adding a Reddit player on Xbox Series S who took a bag from $8,400 to $227,800 in about two and a half minutes, and progressbar.gg lists it among the glitches that still work. None of the three says its writer tested it. Instead of a ladder, it uses a cramped corner at the Emerald Springs theme park in Kelly County – and, oddly, two hot dogs.",
+      "cs": "Třetí sólo způsob se objevil 27. prosince, kdy youtuber Bubs proměnil tašku za $1 200 v $120 000. Power Up Gaming a VGTimes o něm napsaly hned další den a zmínily i hráče z Redditu, který na Xboxu Series S zvedl tašku z $8 400 na $227 800 zhruba za dvě a půl minuty; progressbar.gg ho řadí mezi glitche, které pořád fungují. Ani jeden z autorů nepíše, že by ho sám vyzkoušel. Místo žebříku využívá stísněný kout v zábavním parku Emerald Springs v Kelly County – a kupodivu dva hot dogy."
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Bring a stash bag with loot already in it – the glitch multiplies what's inside – and save to a spare slot.",
+       "cs": "Přijď s taškou, ve které už je lup – glitch násobí to, co v ní je – a ulož hru do volného slotu."
+      },
+      {
+       "en": "Enter Emerald Springs through the main entrance and follow the path to the left, down to the Chihuahua Hotdogs stand by the water. Buy two hot dogs (about $8 in total) and don't eat them.",
+       "cs": "Vejdi do Emerald Springs hlavním vchodem a jdi po cestě doleva až ke stánku Chihuahua Hotdogs u vody. Kup dva hot dogy (dohromady asi $8) a nesněz je."
+      },
+      {
+       "en": "Turn around, walk past the Sky Ride booth and up the wooden ramp into the small fenced triangle at the top. Stand with your back to the railing – progressbar.gg squeezes right into the boxed-in corner.",
+       "cs": "Otoč se, projdi kolem budky lanovky Sky Ride a vyjdi po dřevěné rampě do malého oploceného trojúhelníku nahoře. Postav se zády k zábradlí – progressbar.gg se vmáčkne přímo do uzavřeného rohu."
+      },
+      {
+       "en": "Drop the bag from your inventory (hold L1 / LB, switch tabs with R1 / RB and hold Circle / B on the stash bag) so that it lands behind you. progressbar.gg points the camera straight down first.",
+       "cs": "Polož tašku z inventáře (podrž L1 / LB, tlačítkem R1 / RB přepni záložku a na stash bagu podrž Kolečko / B), aby dopadla za tebe. progressbar.gg předtím namíří kameru přímo dolů."
+      },
+      {
+       "en": "Without moving your feet, swing the camera round to the bag and pick it up with Triangle / Y. If the bag goes straight onto your back without your character bending down, its value has multiplied. If they bend down, it didn't work – shuffle a little and try again.",
+       "cs": "Aniž bys pohnul nohama, otoč kameru k tašce a zvedni ji Trojúhelníkem / Y. Když ti taška skočí rovnou na záda a postava se pro ni nesehne, její hodnota se znásobila. Když se sehne, nevyšlo to – trochu se posuň a zkus to znovu."
+      },
+      {
+       "en": "Repeat until the bag stops growing, then sell it.",
+       "cs": "Opakuj, dokud taška roste, a pak ji prodej."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Don't get greedy. Power Up Gaming and VGTimes say the glitch turns erratic at high values and can wipe a bag back down, and progressbar.gg writes that since the December 8 update bags have a ceiling – go past it and the value loops back down. Sell regularly and start again with a smaller bag.",
+      "cs": "Nebuď chamtivý. Podle Power Up Gaming a VGTimes začne glitch u vysokých částek zlobit a tašku může srazit zpátky dolů, a progressbar.gg píše, že od aktualizace z 8. prosince mají tašky strop – když ho přeženeš, hodnota spadne zpátky. Prodávej průběžně a začni znovu s menší taškou."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
       "en": "Where to sell it",
       "cs": "Kde tašku prodat"
      }
@@ -2133,8 +2204,8 @@
     {
      "type": "p",
      "text": {
-      "en": "This guide reflects reports for version 1.003.001 on PS5 and Xbox Series X|S as of December 20, 2026. If Rockstar releases a new update, read its notes before you try.",
-      "cs": "Návod vychází ze zpráv k verzi 1.003.001 na PS5 a Xbox Series X|S ke 20. prosinci 2026. Pokud Rockstar vydá novou aktualizaci, před pokusem si přečti její poznámky."
+      "en": "This guide reflects reports for version 1.003.001 on PS5 and Xbox Series X|S as of December 29, 2026; progressbar.gg still listed the ladder method as working in late December. If Rockstar releases a new update, read its notes before you try.",
+      "cs": "Návod vychází ze zpráv k verzi 1.003.001 na PS5 a Xbox Series X|S ke 29. prosinci 2026; progressbar.gg ještě koncem prosince uváděl metodu se žebříkem jako funkční. Pokud Rockstar vydá novou aktualizaci, před pokusem si přečti její poznámky."
      }
     }
    ],
@@ -2181,9 +2252,21 @@
     {
      "title": "Stealthy Gaming – GTA 6 money glitch after the patch: new methods",
      "url": "https://stealthygaming.com/gta-6-money-glitch/"
+    },
+    {
+     "title": "Power Up Gaming – GTA 6 player discovers stash bag money glitch that exploits hot dogs (December 28, 2026)",
+     "url": "https://powerupgaming.co.uk/2026/12/28/gta-6-stash-bag-money-glitch-exploits-hot-dogs/"
+    },
+    {
+     "title": "VGTimes – Infinite money glitch found in GTA 6, and all it takes is two hot dogs (December 28, 2026)",
+     "url": "https://vgtimes.com/gaming-news/178936-infinite-money-glitch-found-in-gta-6-and-all-it-takes-is-two-hot-dogs.html"
+    },
+    {
+     "title": "progressbar.gg – GTA 6 money glitch: what still works after the 8 December update",
+     "url": "https://progressbar.gg/gta6/money-glitch/"
     }
    ],
-   "updated": "2026-12-20"
+   "updated": "2026-12-29"
   },
   {
    "id": "gta-6-kolt-associates-hideouts-safe-codes-la-cascara-motel",

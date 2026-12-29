@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "articles": [
   {
    "id": "how-to-save-in-gta-6-15-slots",
@@ -1742,14 +1742,29 @@
         "cs": "Od 3. kapitoly, po bunkrech"
        },
        "gta-6-president-russo-bunkers-codes-free-tank"
+      ],
+      [
+       {
+        "en": "Focus",
+        "cs": "Focus"
+       },
+       {
+        "en": "Help the Merman on his island in the Shoeless Keys by spraying his tail",
+        "cs": "Pomoz Mermanovi na ostrůvku v Shoeless Keys – postříkej mu ocas"
+       },
+       {
+        "en": "From Chapter 1; he isn't always there",
+        "cs": "Od 1. kapitoly; není tam pořád"
+       },
+       "gta-6-merman-easter-egg-shoeless-keys-focus-boost"
       ]
      ]
     },
     {
      "type": "p",
      "text": {
-      "en": "All of these come on top of what you build up in the gym, and they don't fade if you stop training. No guide gives exact amounts. MetaForge also lists Shirley's Rum – Jason's liquor store job in Key Lento, Chapter 1 only – as a Focus boost; no other guide confirms that yet.",
-      "cs": "Všechny tyhle bonusy se přičítají k tomu, co natrénuješ v posilovně, a když přestaneš trénovat, nezmizí. Přesná čísla žádný návod neuvádí. MetaForge mezi ně počítá i Shirley's Rum – Jasonovu zakázku v obchodě s alkoholem v Key Lento, jen v 1. kapitole – jako bonus k Focusu; jiný návod to zatím nepotvrzuje."
+      "en": "All of these come on top of what you build up in the gym, and they don't fade if you stop training. Guides rarely give exact amounts – the Merman's boost, reported at about 3%, is the exception. MetaForge also lists Shirley's Rum – Jason's liquor store job in Key Lento, Chapter 1 only – as a Focus boost; no other guide confirms that yet.",
+      "cs": "Všechny tyhle bonusy se přičítají k tomu, co natrénuješ v posilovně, a když přestaneš trénovat, nezmizí. Přesná čísla návody skoro neuvádějí; výjimkou je Merman, jehož bonus se udává zhruba na 3 %. MetaForge mezi ně počítá i Shirley's Rum – Jasonovu zakázku v obchodě s alkoholem v Key Lento, jen v 1. kapitole – jako bonus k Focusu; jiný návod to zatím nepotvrzuje."
      }
     },
     {
@@ -1814,9 +1829,13 @@
     {
      "title": "KeenGamer – GTA 6: Ghost Girl location and haunted car walkthrough (December 9, 2026)",
      "url": "https://www.keengamer.com/articles/guides/gta-6-ghost-girl-location-and-haunted-car-walkthrough/"
+    },
+    {
+     "title": "NoobFeed – GTA 6 Merman easter egg (November 29, 2026)",
+     "url": "https://www.noobfeed.com/articles/gta-6-merman-easter-egg"
     }
    ],
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "legacyId": "zdravi-vydrz-fitness",
    "related": [
     "gta-6-circles-of-hell-satan-easter-egg-hellspawn-comshot",
