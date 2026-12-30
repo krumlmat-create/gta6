@@ -1,41 +1,411 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-23",
  "articles": [
   {
    "id": "gta-6-safe-codes-reported-list-and-why-most-are-random",
+   "slug": {
+    "en": "gta-6-safe-codes-four-reported-combinations-why",
+    "cs": "gta-6-kody-trezorum-ctyri-hlasene-kombinace-proc"
+   },
    "chapter": "penize",
    "kind": "list",
    "title": {
-    "en": "GTA 6 safe codes: the four reported combinations and why most are random",
-    "cs": "GTA 6 kódy k trezorům: čtyři hlášené kombinace a proč je většina náhodná"
+    "en": "GTA 6 safe codes: fixed codes for gang hideouts and why store codes are random",
+    "cs": "Kódy k trezorům v GTA 6: pevné kódy úkrytů gangů a proč jsou kódy v obchodech náhodné"
    },
    "summary": {
-    "en": "Only four fixed safe codes are published, all from one outlet. Three other guides say robbery codes are random and change on every robbery.",
-    "cs": "Zveřejněné jsou jen čtyři pevné kódy a všechny pocházejí z jednoho webu. Tři další návody tvrdí, že kódy při loupežích jsou náhodné a mění se."
+    "en": "Gang hideouts and story safes use the same code in every game – here are the 17 hideout codes that three code lists agree on, from Kolt's 6969 motel to the Guardia Brothers' wall map. Store, pawn shop and bank safes roll a new code on every robbery.",
+    "cs": "Úkryty gangů a příběhové trezory mají v každé hře stejný kód – tady je 17 kódů úkrytů, na kterých se shodnou tři seznamy, od motelu Kolt s kódem 6969 po mapu na zdi Guardia Brothers. Trezory v obchodech, zastavárnách a bankách mají při každé loupeži nový kód."
    },
    "tags": [
     "safe",
     "codes",
     "robbery",
-    "combination"
+    "combination",
+    "gang-hideouts",
+    "illegal-operations"
    ],
    "spoiler": false,
-   "status": "reported",
+   "status": "confirmed",
    "difficulty": "easy",
    "time": null,
    "body": [
     {
      "type": "p",
      "text": {
-      "en": "Beebom lists four combinations. Nobody else confirms them, and it does not say what is inside each safe or how the codes were found. Treat the table as unverified and try the code before you waste time hunting for notes.",
-      "cs": "Beebom uvádí čtyři kombinace. Nikdo jiný je nepotvrzuje a web neříká, co je v kterém trezoru ani jak se k kódům přišlo. Tabulku ber jako neověřenou a kód nejdřív zkus, než začneš hledat lístky."
+      "en": "GTA 6 has two kinds of safes. Keypad safes in gang hideouts (the Illegal Operations on your map) and in story missions use a fixed code that is the same in every playthrough, so a list works. Safes in stores, pawn shops, jewelry stores and banks roll a new code each time, so that code has to be found on the spot.",
+      "cs": "V GTA 6 jsou dva druhy trezorů. Trezory s klávesnicí v úkrytech gangů (Illegal Operations na mapě) a v příběhových misích mají pevný kód, který je v každé hře stejný, takže seznam funguje. Trezory v obchodech, zastavárnách, klenotnictvích a bankách dostávají pokaždé nový kód a ten musíš najít na místě."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Gang hideouts: the same code in every game",
+      "cs": "Úkryty gangů: v každé hře stejný kód"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Every code below appears with the same location in three independent code lists (GTA Playbook, ConquestCapped and MetaForge); the three Kolt codes are also confirmed by VICE, The Click and others. Gangs are grouped the way MetaForge lists them for the Pest Control trophy.",
+      "cs": "Každý kód níže uvádějí se stejným místem tři nezávislé seznamy (GTA Playbook, ConquestCapped a MetaForge); tři kódy Kolt potvrzují i VICE, The Click a další. Gangy jsou rozdělené tak, jak je pro trofej Pest Control řadí MetaForge."
      }
     },
     {
      "type": "table",
      "head": [
       {
-       "en": "Location",
+       "en": "Gang",
+       "cs": "Gang"
+      },
+      {
+       "en": "Hideout",
+       "cs": "Úkryt"
+      },
+      {
+       "en": "Code",
+       "cs": "Kód"
+      },
+      {
+       "en": "Clue in the game",
+       "cs": "Nápověda ve hře"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Kolt & Associates",
+        "cs": "Kolt & Associates"
+       },
+       {
+        "en": "Brooks Boatworks, Port Gellhorn",
+        "cs": "Brooks Boatworks, Port Gellhorn"
+       },
+       {
+        "en": "6823",
+        "cs": "6823"
+       },
+       {
+        "en": "Wall map in the Brooks office, with all three Kolt codes",
+        "cs": "Mapa na zdi v kanceláři Brooks se všemi třemi kódy Kolt"
+       }
+      ],
+      [
+       {
+        "en": "Kolt & Associates",
+        "cs": "Kolt & Associates"
+       },
+       {
+        "en": "La Cascara Motel, Port Gellhorn",
+        "cs": "La Cascara Motel, Port Gellhorn"
+       },
+       {
+        "en": "6969",
+        "cs": "6969"
+       },
+       {
+        "en": "Same Brooks map",
+        "cs": "Stejná mapa v Brooks"
+       }
+      ],
+      [
+       {
+        "en": "Kolt & Associates",
+        "cs": "Kolt & Associates"
+       },
+       {
+        "en": "Kingpin Bowling, Port Gellhorn",
+        "cs": "Kingpin Bowling, Port Gellhorn"
+       },
+       {
+        "en": "0300",
+        "cs": "0300"
+       },
+       {
+        "en": "Same Brooks map",
+        "cs": "Stejná mapa v Brooks"
+       }
+      ],
+      [
+       {
+        "en": "M7",
+        "cs": "M7"
+       },
+       {
+        "en": "Nova Auto Junkyard, Hamlet",
+        "cs": "Nova Auto Junkyard, Hamlet"
+       },
+       {
+        "en": "7777",
+        "cs": "7777"
+       },
+       {
+        "en": "Painted on a wall by the safe",
+        "cs": "Namalovaný na zdi u trezoru"
+       }
+      ],
+      [
+       {
+        "en": "Kingfishers",
+        "cs": "Kingfishers"
+       },
+       {
+        "en": "Sunrise RV Park, Gullet Marsh (Cottonmouth Lake)",
+        "cs": "Sunrise RV Park, Gullet Marsh (Cottonmouth Lake)"
+       },
+       {
+        "en": "6769",
+        "cs": "6769"
+       },
+       {
+        "en": "A notepad nearby; guides differ on where",
+        "cs": "Blok poblíž; návody se liší, kde přesně"
+       }
+      ],
+      [
+       {
+        "en": "La Polilla Negra",
+        "cs": "La Polilla Negra"
+       },
+       {
+        "en": "Palmer Fishing Warehouse, Bobcat Key",
+        "cs": "Palmer Fishing Warehouse, Bobcat Key"
+       },
+       {
+        "en": "1886",
+        "cs": "1886"
+       },
+       {
+        "en": "On the computer on the ground floor",
+        "cs": "V počítači v přízemí"
+       }
+      ],
+      [
+       {
+        "en": "La Polilla Negra",
+        "cs": "La Polilla Negra"
+       },
+       {
+        "en": "Watson Bay Safehouse",
+        "cs": "Watson Bay Safehouse"
+       },
+       {
+        "en": "1819",
+        "cs": "1819"
+       },
+       {
+        "en": "—",
+        "cs": "—"
+       }
+      ],
+      [
+       {
+        "en": "The Guardia Brothers",
+        "cs": "The Guardia Brothers"
+       },
+       {
+        "en": "Saber Shipping Facility, Balsero",
+        "cs": "Saber Shipping Facility, Balsero"
+       },
+       {
+        "en": "1122",
+        "cs": "1122"
+       },
+       {
+        "en": "Wall map in the facility office ('1122 Oficina')",
+        "cs": "Mapa na zdi v kanceláři areálu („1122 Oficina“)"
+       }
+      ],
+      [
+       {
+        "en": "The Guardia Brothers",
+        "cs": "The Guardia Brothers"
+       },
+       {
+        "en": "Saber Shipping Yard, Little Cuba",
+        "cs": "Saber Shipping Yard, Little Cuba"
+       },
+       {
+        "en": "8046",
+        "cs": "8046"
+       },
+       {
+        "en": "Same Saber map ('8046 Botas')",
+        "cs": "Stejná mapa v Saber („8046 Botas“)"
+       }
+      ],
+      [
+       {
+        "en": "The Guardia Brothers",
+        "cs": "The Guardia Brothers"
+       },
+       {
+        "en": "Casa Guardia, Little Cuba",
+        "cs": "Casa Guardia, Little Cuba"
+       },
+       {
+        "en": "1965",
+        "cs": "1965"
+       },
+       {
+        "en": "Same Saber map ('1965 Meetup Spot')",
+        "cs": "Stejná mapa v Saber („1965 Meetup Spot“)"
+       }
+      ],
+      [
+       {
+        "en": "San4San",
+        "cs": "San4San"
+       },
+       {
+        "en": "Janjak's Garage, La Perle",
+        "cs": "Janjak's Garage, La Perle"
+       },
+       {
+        "en": "4444",
+        "cs": "4444"
+       },
+       {
+        "en": "Guides differ (a note on the fridge or a car's plate)",
+        "cs": "Návody se liší (lístek na lednici, nebo SPZ auta)"
+       }
+      ],
+      [
+       {
+        "en": "San4San",
+        "cs": "San4San"
+       },
+       {
+        "en": "Drip Drops sneaker trade, La Perle",
+        "cs": "Drip Drops (obchod s teniskami), La Perle"
+       },
+       {
+        "en": "4124",
+        "cs": "4124"
+       },
+       {
+        "en": "A note on site",
+        "cs": "Lístek přímo na místě"
+       }
+      ],
+      [
+       {
+        "en": "Final Chapter",
+        "cs": "Final Chapter"
+       },
+       {
+        "en": "Biker hideout behind The Thirsty Wolf bar",
+        "cs": "Motorkářský úkryt za barem The Thirsty Wolf"
+       },
+       {
+        "en": "1982",
+        "cs": "1982"
+       },
+       {
+        "en": "The founding year on the gang's flag",
+        "cs": "Rok založení na vlajce gangu"
+       }
+      ],
+      [
+       {
+        "en": "Final Chapter",
+        "cs": "Final Chapter"
+       },
+       {
+        "en": "Farm Fix meth lab, north Belville",
+        "cs": "Varna pervitinu Farm Fix, sever Belville"
+       },
+       {
+        "en": "2121",
+        "cs": "2121"
+       },
+       {
+        "en": "A note down in the lab",
+        "cs": "Lístek dole v laboratoři"
+       }
+      ],
+      [
+       {
+        "en": "Other criminals",
+        "cs": "Ostatní zločinci"
+       },
+       {
+        "en": "Leonida Carrier Warehouse, Balsero",
+        "cs": "Leonida Carrier Warehouse, Balsero"
+       },
+       {
+        "en": "9256",
+        "cs": "9256"
+       },
+       {
+        "en": "—",
+        "cs": "—"
+       }
+      ],
+      [
+       {
+        "en": "Other criminals",
+        "cs": "Ostatní zločinci"
+       },
+       {
+        "en": "Chatfield Storage & Logistics, Waxman Island",
+        "cs": "Chatfield Storage & Logistics, Waxman Island"
+       },
+       {
+        "en": "5800",
+        "cs": "5800"
+       },
+       {
+        "en": "—",
+        "cs": "—"
+       }
+      ],
+      [
+       {
+        "en": "Other criminals",
+        "cs": "Ostatní zločinci"
+       },
+       {
+        "en": "Cigar Import Front, La Perle (door keypad)",
+        "cs": "Cigar Import Front, La Perle (klávesnice u dveří)"
+       },
+       {
+        "en": "1426",
+        "cs": "1426"
+       },
+       {
+        "en": "—",
+        "cs": "—"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Kolt's three codes sit on one wall map at Brooks Boatworks and the three Guardia Brothers codes on one map in the Saber Shipping Facility office. At least the Kolt codes work even if you never read the map.",
+      "cs": "Tři kódy Kolt jsou na jedné mapě na zdi v Brooks Boatworks a tři kódy Guardia Brothers na mapě v kanceláři Saber Shipping Facility. Přinejmenším kódy Kolt fungují, i když mapu nikdy nepřečteš."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "What each Port Gellhorn hideout holds besides cash – including the Scrapper VF5C at the La Cascara Motel – is in our Kolt & Associates guide.",
+      "cs": "Co kromě peněz skrývá který úkryt v Port Gellhorn – včetně samopalu Scrapper VF5C v La Cascara Motel – najdeš v našem návodu ke Kolt & Associates."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Story and secret safes",
+      "cs": "Příběhové a tajné trezory"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Place",
        "cs": "Místo"
       },
       {
@@ -43,65 +413,107 @@
        "cs": "Kód"
       },
       {
-       "en": "Status",
-       "cs": "Stav"
+       "en": "Note",
+       "cs": "Poznámka"
       }
      ],
      "rows": [
       [
        {
-        "en": "Brian's Lockup",
-        "cs": "Brian's Lockup"
-       },
-       {
-        "en": "7700",
-        "cs": "7700"
-       },
-       {
-        "en": "Reported, one source",
-        "cs": "Hlášeno, jeden zdroj"
-       }
-      ],
-      [
-       {
-        "en": "Moonstone Boutique, back room",
-        "cs": "Moonstone Boutique, zadní místnost"
+        "en": "Moonstone Boutique, Key Lento – hidden lab door",
+        "cs": "Moonstone Boutique, Key Lento – skryté dveře do laboratoře"
        },
        {
         "en": "0420",
         "cs": "0420"
        },
        {
-        "en": "Reported, one source",
-        "cs": "Hlášeno, jeden zdroj"
+        "en": "Lab Fees mission (Chapter 1); the code is in the notebook you take during the mission",
+        "cs": "Mise Lab Fees (1. kapitola); kód je v zápisníku, který během mise vezmeš"
        }
       ],
       [
        {
-        "en": "Cottonmouth Lake, trailer safe",
-        "cs": "Cottonmouth Lake, trezor v přívěsu"
+        "en": "Brian's lockup – door",
+        "cs": "Brian's lockup – dveře"
+       },
+       {
+        "en": "7700",
+        "cs": "7700"
+       },
+       {
+        "en": "Lab Fees mission (Chapter 1); you get it during the mission",
+        "cs": "Mise Lab Fees (1. kapitola); kód dostaneš během mise"
+       }
+      ],
+      [
+       {
+        "en": "Trailer at Cottonmouth Lake, Grassrivers – hidden safe",
+        "cs": "Přívěs u Cottonmouth Lake, Grassrivers – skrytý trezor"
        },
        {
         "en": "44017",
         "cs": "44017"
        },
        {
-        "en": "Reported, one source",
-        "cs": "Hlášeno, jeden zdroj"
+        "en": "Holds a collectible card; the digits are hidden inside the trailer",
+        "cs": "Je v něm sběratelská karta; číslice jsou schované uvnitř přívěsu"
        }
       ],
       [
        {
-        "en": "Nova Auto Junkyard",
-        "cs": "Nova Auto Junkyard"
+        "en": "Garage near Moreau",
+        "cs": "Garáž u Moreau"
        },
        {
-        "en": "7777",
-        "cs": "7777"
+        "en": "6156",
+        "cs": "6156"
        },
        {
-        "en": "Reported, one source",
-        "cs": "Hlášeno, jeden zdroj"
+        "en": "gta-6-nancy-mystery-cell-tower-code-6156-crawler",
+        "cs": "gta-6-nancy-mystery-cell-tower-code-6156-crawler"
+       }
+      ],
+      [
+       {
+        "en": "Southside Storage garage",
+        "cs": "Garáž Southside Storage"
+       },
+       {
+        "en": "1010",
+        "cs": "1010"
+       },
+       {
+        "en": "gta-6-1010-murals-all-5-locations-1010-cheetah",
+        "cs": "gta-6-1010-murals-all-5-locations-1010-cheetah"
+       }
+      ],
+      [
+       {
+        "en": "Evergreen Cabin, Lake Tallaloko",
+        "cs": "Evergreen Cabin, Lake Tallaloko"
+       },
+       {
+        "en": "7304",
+        "cs": "7304"
+       },
+       {
+        "en": "gta-6-evergreen-cabin-code-7304-tallaloko-knife",
+        "cs": "gta-6-evergreen-cabin-code-7304-tallaloko-knife"
+       }
+      ],
+      [
+       {
+        "en": "President Russo's bunkers",
+        "cs": "Bunkry prezidenta Russa"
+       },
+       {
+        "en": "Several",
+        "cs": "Několik"
+       },
+       {
+        "en": "gta-6-president-russo-bunkers-codes-free-tank",
+        "cs": "gta-6-president-russo-bunkers-codes-free-tank"
        }
       ]
      ]
@@ -109,22 +521,15 @@
     {
      "type": "h",
      "text": {
-      "en": "Sources disagree on whether codes are fixed",
-      "cs": "Zdroje se neshodnou, zda jsou kódy pevné"
+      "en": "Stores, pawn shops and banks: a new code every time",
+      "cs": "Obchody, zastavárny a banky: pokaždé nový kód"
      }
     },
     {
      "type": "p",
      "text": {
-      "en": "PlayNews and XboxPlay say flatly that robbery codes are random and that robbing the same shop twice gives a different code. GamesFuze says the same for open-world robberies and adds that story missions use fixed codes. PC Gamer is more careful: many are fixed, some seem random. A code list from another player's game may therefore simply not work in yours.",
-      "cs": "PlayNews a XboxPlay jasně píší, že kódy při loupežích jsou náhodné a při druhé loupeži stejné prodejny dostaneš jiný. GamesFuze říká totéž o loupežích ve volném světě a dodává, že příběhové mise mají kódy pevné. PC Gamer je opatrnější: mnoho kódů je pevných, některé působí náhodně. Seznam z cizí hry proto u tebe nemusí fungovat."
-     }
-    },
-    {
-     "type": "h",
-     "text": {
-      "en": "Finding the code yourself",
-      "cs": "Jak kód najít sám"
+      "en": "PlayNews, XboxPlay and GamesFuze all say that robbing the same store twice gives you a different code, and the code lists that collect players' bank and pawn shop codes show several different values for the same branch. For these safes, find the code yourself:",
+      "cs": "PlayNews, XboxPlay i GamesFuze píší, že při druhé loupeži stejného obchodu dostaneš jiný kód, a seznamy, které sbírají kódy hráčů z bank a zastaváren, uvádějí u téže pobočky několik různých hodnot. U těchto trezorů tedy kód najdi sám:"
      }
     },
     {
@@ -160,10 +565,12 @@
     }
    ],
    "related": [
+    "gta-6-kolt-associates-hideouts-safe-codes-la-cascara-motel",
     "how-crack-a-safe-gta-6",
     "mission-safe-word",
     "gta-6-robberies-every-type-from-stores",
-    "vid-robbery-tricks-scouting-marked-bills-atms"
+    "vid-robbery-tricks-scouting-marked-bills-atms",
+    "gta-6-president-russo-bunkers-codes-free-tank"
    ],
    "sources": [
     {
@@ -185,9 +592,25 @@
     {
      "title": "GamesFuze: How to unlock safes when robbing stores",
      "url": "https://gamesfuze.com/guides/gta-6-how-to-unlock-safes-when-robbing-stores/"
+    },
+    {
+     "title": "GTA Playbook – All GTA 6 safe codes: bowling alley, motel, M7, RV and more (updated December 23, 2026)",
+     "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+    },
+    {
+     "title": "ConquestCapped – GTA 6 safe codes: every safe, door and garage code",
+     "url": "https://conquestcapped.com/guides/gta-6/safe-codes/"
+    },
+    {
+     "title": "MetaForge – GTA 6 gang hideouts: all 39 locations, safe codes and map",
+     "url": "https://metaforge.app/gta-6/gta-6-gang-hideouts-locations"
+    },
+    {
+     "title": "VICE – La Cascara Motel GTA 6 safe code and all Key Valuables locations (December 21, 2026)",
+     "url": "https://www.vice.com/en/article/la-cascara-motel-gta-6-safe-code/"
     }
    ],
-   "updated": "2026-11-29"
+   "updated": "2026-12-23"
   },
   {
    "id": "gta-6-weather-storms-and-how-to-unlock-hurricanes",

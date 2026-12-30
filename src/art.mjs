@@ -228,3 +228,12 @@ ${data.regions.map((r) => `<a class="l3d__r" href="${r.href}" data-k="${r.k}" st
 </svg>`;
   return { svg, data };
 }
+
+// Obrys Leonidy pro srovnání velikosti (stránka Velikost mapy): souš + ostrovy z vlastní schematické mapy,
+// plocha v jednotkách viewBoxu (Gaussův vzorec), ze které se počítá měřítko km/jednotku pro zvolený odhad rozlohy.
+export function leonidaShape() {
+  const polys = [LB_LAND, ...LB_ISLANDS];
+  const area = polys.reduce((s, p) => s + Math.abs(p.reduce((a, [x, y], i) => { const [x2, y2] = p[(i + 1) % p.length]; return a + x * y2 - x2 * y; }, 0)) / 2, 0);
+  const xs = polys.flat().map(([x]) => x), ys = polys.flat().map(([, y]) => y);
+  return { d: polys.map(lbPath).join(''), area, box: [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)] };
+}
