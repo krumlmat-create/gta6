@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-30",
  "articles": [
   {
    "id": "gta-6-is-out-the-key-release-facts",
@@ -384,6 +384,48 @@
       ],
       [
        {
+        "en": "Christmas week (December 22–28)",
+        "cs": "Vánoční týden (22.–28. prosince)"
+       },
+       {
+        "en": "About 2.5 million units and $203.9 million, up 67% on the week before (estimate)",
+        "cs": "Asi 2,5 mil. kusů a 203,9 mil. USD, o 67 % víc než týden předtím (odhad)"
+       },
+       {
+        "en": "Alinea Analytics (December 29)",
+        "cs": "Alinea Analytics (29. 12.)"
+       }
+      ],
+      [
+       {
+        "en": "Sold by December 28",
+        "cs": "Prodáno do 28. prosince"
+       },
+       {
+        "en": "About 65.4 million units and $5.7 billion in gross revenue (estimate)",
+        "cs": "Asi 65,4 mil. kusů a 5,7 mld. USD hrubých tržeb (odhad)"
+       },
+       {
+        "en": "Alinea Analytics (December 29)",
+        "cs": "Alinea Analytics (29. 12.)"
+       }
+      ],
+      [
+       {
+        "en": "Average daily players, December 22–28",
+        "cs": "Průměrně hráčů denně, 22.–28. prosince"
+       },
+       {
+        "en": "About 17.4 million on PS5 and 5.4 million on Xbox (estimate)",
+        "cs": "Asi 17,4 mil. na PS5 a 5,4 mil. na Xboxu (odhad)"
+       },
+       {
+        "en": "Alinea Analytics via Inven Global",
+        "cs": "Alinea Analytics podle Inven Global"
+       }
+      ],
+      [
+       {
         "en": "Data delivered by Akamai (from preloads opening on November 9 to launch on November 19)",
         "cs": "Data doručená přes Akamai (od otevření předstahování 9. 11. do vydání 19. 11.)"
        },
@@ -410,6 +452,13 @@
      "text": {
       "en": "Alinea Analytics' December 15 update puts GTA 6 at roughly 61.4 million copies and $5.4 billion in gross revenue by December 14 – about 46.8 million on PS5 and 14.6 million on Xbox. For comparison, GTA V needed 869 days to reach 60 million. Take-Two hasn't published new official figures since November 20, so these are still estimates. Alinea's 2026 year in review, which covers new releases through December 16, puts GTA 6 at about 61.8 million copies – the best-selling new game of the year.",
       "cs": "Podle aktualizace Alinea Analytics z 15. prosince se do 14. prosince prodalo zhruba 61,4 milionu kopií GTA VI s hrubými tržbami kolem 5,4 miliardy dolarů – přibližně 46,8 milionu na PS5 a 14,6 milionu na Xboxu. Pro srovnání: GTA V potřebovalo na 60 milionů 869 dní. Take-Two od 20. listopadu nová oficiální čísla nezveřejnilo, takže jde stále o odhady. Ročenka Alinea Analytics za rok 2026, která zahrnuje nové hry do 16. prosince, uvádí u GTA 6 zhruba 61,8 milionu kopií – nejprodávanější novinku roku."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Alinea's December 29 update covers Christmas week (December 22–28): about 2.5 million more copies and $203.9 million on PlayStation and Xbox, 67% more than the week before and 3.6 times the revenue of the next four holiday hits combined. December 26 alone brought 751,000 copies and $61.7 million. That takes the estimated total to 65.4 million copies and $5.7 billion in gross revenue. Alinea also puts GTA 6's average daily players that week at about 17.4 million on PS5 and 5.4 million on Xbox – almost twice Fortnite's 9.2 million on PlayStation. Take-Two still hasn't published a figure newer than November 20, so these remain estimates.",
+      "cs": "Aktualizace Alinea z 29. prosince pokrývá vánoční týden (22.–28. prosince): zhruba 2,5 milionu kopií a 203,9 milionu dolarů navíc na PlayStationu a Xboxu, o 67 % víc než týden předtím a 3,6krát víc tržeb než další čtyři sváteční hity dohromady. Jen 26. prosince přibylo 751 000 kopií a 61,7 milionu dolarů. Odhadovaný součet tak stoupl na 65,4 milionu kopií a 5,7 miliardy dolarů hrubých tržeb. Průměrný denní počet hráčů GTA 6 v tom týdnu Alinea odhaduje na zhruba 17,4 milionu na PS5 a 5,4 milionu na Xboxu – skoro dvakrát víc, než měl Fortnite na PlayStationu (9,2 milionu). Take-Two od 20. listopadu žádné novější číslo nezveřejnilo, takže jde pořád o odhady."
      }
     },
     {
@@ -471,9 +520,21 @@
     {
      "title": "Akamai – Everyone measured the GTAVI spike. Akamai helped deliver the game (December 22, 2026)",
      "url": "https://www.akamai.com/blog/edge/akamai-delivered-gtavi-launch"
+    },
+    {
+     "title": "Alinea Analytics – Who won holiday week on Xbox, PlayStation, and Steam? (December 29, 2026)",
+     "url": "https://alineaanalytics.substack.com/p/who-won-holiday-week-on-xbox-playstation"
+    },
+    {
+     "title": "Inven Global – Over 22 million a day: GTA 6 dominates Christmas week on PlayStation and Xbox, Alinea estimates (December 29, 2026)",
+     "url": "https://www.invenglobal.com/articles/30614/over-22-million-a-day-gta-6-dominates-christmas-week-on-playstation-and-xbox-alinea-estimates"
+    },
+    {
+     "title": "Wccftech – Grand Theft Auto VI reportedly sold 65.4 million copies (December 29, 2026)",
+     "url": "https://wccftech.com/grand-theft-auto-vi-sold-65-4-million-copies-outselling-3-6x-combined/"
     }
    ],
-   "updated": "2026-12-25",
+   "updated": "2026-12-30",
    "legacyId": "prodeje-a-rekordy"
   },
   {

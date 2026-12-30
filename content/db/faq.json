@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-30",
  "sources": [
   {
    "title": "Take-Two press release",
@@ -380,15 +380,16 @@
     "cs": "Jak se GTA VI prodává?"
    },
    "a": {
-    "en": "Take-Two estimates 3.79 billion dollars in retail sales on day one and 32.5 million units sold before release, and hasn't published newer figures since November 20. Alinea Analytics estimates about 61.4 million copies and 5.4 billion dollars by December 14 – unconfirmed.",
-    "cs": "Take-Two odhaduje tržby 3,79 miliardy dolarů za první den a 32,5 milionu kusů prodaných před vydáním; novější čísla od 20. listopadu nezveřejnilo. Alinea Analytics odhaduje zhruba 61,4 milionu kopií a 5,4 miliardy dolarů do 14. prosince – nepotvrzeně."
+    "en": "Take-Two estimates 3.79 billion dollars in retail sales on day one and 32.5 million units sold before release, and hasn't published newer figures since November 20. Alinea Analytics estimates about 65.4 million copies and 5.7 billion dollars by December 28, including 2.5 million over Christmas week – unconfirmed.",
+    "cs": "Take-Two odhaduje tržby 3,79 miliardy dolarů za první den a 32,5 milionu kusů prodaných před vydáním; novější čísla od 20. listopadu nezveřejnilo. Alinea Analytics odhaduje zhruba 65,4 milionu kopií a 5,7 miliardy dolarů do 28. prosince, z toho 2,5 milionu za vánoční týden – nepotvrzeně."
    },
    "topic": "money",
    "status": "confirmed",
    "sources": [
     "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records",
     "https://maketecheasier.com/alinea-analytics-gta-6-53-million-first-week/",
-    "https://www.vice.com/en/article/gta-6-sales-so-far-december-2026/"
+    "https://www.vice.com/en/article/gta-6-sales-so-far-december-2026/",
+    "https://alineaanalytics.substack.com/p/who-won-holiday-week-on-xbox-playstation"
    ]
   },
   {

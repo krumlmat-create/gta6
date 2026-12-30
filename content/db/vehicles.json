@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "sources": [
   {
    "title": "GTABase – fastest cars ranked (Speed rating)",
@@ -402,6 +402,34 @@
    "status": "reported",
    "sources": [
     "https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed"
+   ]
+  },
+  {
+   "id": "pegassi-splattered-vitello",
+   "name": "Pegassi Splattered Vitello",
+   "manufacturer": "Pegassi",
+   "class": "super",
+   "speed": null,
+   "acceleration": null,
+   "braking": null,
+   "handling": null,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Parked in the driveway of the paint-covered Splattered House on Vela Rota Drive, north-west Capri. One guide reports an alarm and an advanced tracker (Key Cloner from Chapter 3, then a Pay 'n' Spray that handles advanced trackers); registration costs $43,750.",
+    "cs": "Parkuje na příjezdové cestě barvou postříkané vily Splattered House na Vela Rota Drive na severozápadě Capri. Jeden návod hlásí alarm a advanced tracker (Key Cloner od 3. kapitoly, pak Pay 'n' Spray, které zvládne advanced trackery); registrace stojí 43 750 $."
+   },
+   "note": {
+    "en": "Paint-covered one-off of the Vitello from the Fine Art collection of Standout Vehicles.",
+    "cs": "Barvou potřísněný unikát Vitella ze sbírky Standout Vehicles Fine Art."
+   },
+   "unique": true,
+   "edition": null,
+   "status": "confirmed",
+   "sources": [
+    "https://www.playstationlifestyle.net/2026/12/28/gta-6-hidden-supercar-free-mask-location",
+    "https://leonidahub.org/en/news/gta-6-gas-mask-the-free-half-respirator-in-capri-the-paint-covered-vitello-and-the-card-at-the-same-house",
+    "https://gta6racecars.com/guides/how-to-find-splattered-vitello"
    ]
   },
   {

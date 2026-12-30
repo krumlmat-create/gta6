@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "note": "Nástěnka záhad (/mysteries/). Fakta jen z našich návodů (pole guide), zdroje se berou z nich. area/trail = id oblastí ze src/mapdata.mjs (AREAS). state: solved | partial | open. threads.kind: unsolved | theory | rumor | unconfirmed.",
  "items": [
   {
@@ -220,6 +220,14 @@
    "req": { "en": "Any time, as Jason or Lucia; bring a flashlight", "cs": "Kdykoli, za Jasona i Lucii; hodí se baterka" },
    "reward": { "en": "Safe code 955214: the Crowex Ambassador 'Breakfast' watch and a few hundred dollars", "cs": "Kód k trezoru 955214: hodinky Crowex Ambassador „Breakfast“ a pár stovek dolarů" },
    "threads": [ { "kind": "unconfirmed", "text": { "en": "Whether it also unlocks The Truth Is Out There – two guides say yes, but most trophy lists tie the trophy to the UFO.", "cs": "Jestli odemyká i trofej The Truth Is Out There – dva návody tvrdí, že ano, většina seznamů trofejí ji ale spojuje s UFO." } } ]
+  },
+  {
+   "id": "scam-call-center", "guide": "more-gta-6-easter-eggs-dexter-s-apartment", "area": "ambrosia", "state": "open",
+   "name": { "en": "The scam call center", "cs": "Podvodné call centrum" },
+   "hook": { "en": "An empty office in Ambrosia: rows of cubicles, headsets on the desks and a wall of 'Top Targets' – about 16 photos of the people being scammed.", "cs": "Prázdná kancelář v Ambrosii: řady boxů, headsety na stolech a stěna „Top Targets“ – asi 16 fotek lidí, které podvodníci obírali." },
+   "req": { "en": "No requirement reported; open to Jason and Lucia", "cs": "Žádná podmínka nehlášena; přístupné Jasonovi i Lucii" },
+   "reward": { "en": "Nothing found yet", "cs": "Zatím nic nenalezeno" },
+   "threads": [ { "kind": "unsolved", "text": { "en": "Who runs it and whether a mission lets you shut it down – nobody has found one yet.", "cs": "Kdo podnik vede a jestli ho nějaká mise umožní zavřít – zatím ji nikdo nenašel." } }, { "kind": "unconfirmed", "text": { "en": "The exact building: Dexerto and GamingBible say Ambrosia, one fan map puts it in Waning Sands.", "cs": "Přesná budova: Dexerto a GamingBible uvádějí Ambrosii, jedna fanouškovská mapa Waning Sands." } } ]
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "sources": [
   "https://www.vice.com/en/article/gta-6-pc-release-date-ps5-controller-rumor/",
   "https://www.dexerto.com/gta/gta-6-pc-speculation-picks-up-after-rockstar-test-apps-appear-on-steam-3435338/",
@@ -216,6 +216,26 @@
    "note": {"en": "There's no such update. The claim surfaced on 17 December, and doctored screenshots of patch notes spread around Christmas. Rockstar's official notes still end with 1.003.001 from 8 December, and no newer version has reached consoles. The snowy Vice City clips come from modified copies of the game.", "cs": "Žádná taková aktualizace neexistuje. Tvrzení se objevilo 17. prosince a kolem Vánoc se šířily upravené snímky poznámek k patchi. Oficiální poznámky Rockstaru pořád končí verzí 1.003.001 z 8. prosince a novější verze na konzole nedorazila. Videa se zasněženým Vice City pocházejí z upravených kopií hry."},
    "guide": "gta-6-patch-history-and-official-patch-notes",
    "sources": ["https://retrobroker.com/en-US/us/blog/gta-6-patch-1003002-snow-update-debunked", "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s", "https://gtaplaybook.com/gta6/answers/patch-notes/"]
+  },
+  {
+   "id": "holiday-new-years-event",
+   "topic": "holiday",
+   "state": "false",
+   "date": "2026-12-30",
+   "claim": {"en": "GTA 6 gets a New Year's Eve event with fireworks", "cs": "GTA 6 dostane silvestrovskou událost s ohňostrojem"},
+   "note": {"en": "Rockstar hasn't announced any New Year's content for GTA 6: the latest patch notes are from 8 December and contain only fixes, and the holiday event running until 6 January is for GTA Online. Fireworks in GTA 6 exist only as two permanent secrets – the hiker's flag on Mount Kalaga and the Ill-Eagle fireworks truck in Key Lento – and they work on any date.", "cs": "Rockstar pro GTA 6 žádný silvestrovský obsah neoznámil: poslední poznámky k aktualizaci jsou z 8. prosince a obsahují jen opravy a sváteční událost do 6. ledna běží v GTA Online. Ohňostroj v GTA 6 existuje jen jako dvě trvalá tajemství – turistova vlajka na Mount Kalaga a dodávka s pyrotechnikou Ill-Eagle v Key Lento – a funguje kterýkoli den."},
+   "guide": "gta-6-fireworks-mount-kalaga-flag-key-lento-truck-new-year",
+   "sources": ["https://www.theclick.gg/gta-6-new-years-event/", "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s", "https://gtaplaybook.com/gta6/answers/fireworks/"]
+  },
+  {
+   "id": "other-top-10-best-sellers",
+   "topic": "other",
+   "state": "report",
+   "date": "2026-12-30",
+   "claim": {"en": "GTA 6 is already one of the 10 best-selling games of all time", "cs": "GTA 6 už patří mezi 10 nejprodávanějších her všech dob"},
+   "note": {"en": "The headline rests on Alinea Analytics' estimate of 65.4 million copies by 28 December. Wolf's Gaming Blog compared that with older published totals for other games and put GTA 6 around ninth – that's the blog's own comparison, not a ranking by Alinea or Take-Two. Take-Two's latest official figures are from 20 November.", "cs": "Titulek stojí na odhadu Alinea Analytics, podle kterého se do 28. prosince prodalo 65,4 milionu kopií. Wolf's Gaming Blog ho porovnal se staršími zveřejněnými součty jiných her a zařadil GTA 6 zhruba na deváté místo – jde o vlastní srovnání blogu, ne o žebříček Alinea ani Take-Two. Poslední oficiální čísla Take-Two jsou z 20. listopadu."},
+   "guide": "gta-6-sales-and-records-3-79-billion",
+   "sources": ["https://alineaanalytics.substack.com/p/who-won-holiday-week-on-xbox-playstation", "https://wolfsgamingblog.com/2026/12/29/gta-6-has-reportedly-become-one-of-the-10-best-selling-games-of-all-time/", "https://www.invenglobal.com/articles/30614/over-22-million-a-day-gta-6-dominates-christmas-week-on-playstation-and-xbox-alinea-estimates"]
   }
  ]
 }

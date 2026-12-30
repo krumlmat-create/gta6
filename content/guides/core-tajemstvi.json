@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "articles": [
   {
    "id": "gta-6-collectibles-and-100-completion-exactly",
@@ -1481,6 +1481,13 @@
      }
     },
     {
+     "type": "p",
+     "text": {
+      "en": "The scam call center: in Ambrosia (Kelly County), Jason and Lucia can walk into an empty office full of cubicles, computers and headsets, with a wall of about 16 'Top Targets' photos – the victims the scammers were working on. Nobody is at work and no mission to shut the place down has been found yet, so for now there's nothing to do but look around. Dexerto and GamingBible both place it in Ambrosia; one fan map puts it in Waning Sands instead.",
+      "cs": "Podvodné call centrum: v Ambrosii (Kelly County) mohou Jason a Lucia vejít do prázdné kanceláře plné boxů, počítačů a headsetů se stěnou asi 16 fotek „Top Targets“ – obětí, na kterých podvodníci pracovali. Nikdo tam není a mise, která by podnik zavřela, se zatím nenašla, takže se zatím dá jen rozhlédnout. Dexerto i GamingBible ho umisťují do Ambrosie, jedna fanouškovská mapa místo toho do Waning Sands."
+     }
+    },
+    {
      "type": "tip",
      "text": {
       "en": "The hidden trophy In The Beginning… (\"cocktail with a view\" on Ocean Beach) also appears to be tied to a small easter egg – the exact trigger hasn't been verified yet.",
@@ -1560,9 +1567,17 @@
     {
      "title": "GTA Playbook – GTA 6 easter eggs: Ninja Turtles location and every secret (updated December 27, 2026)",
      "url": "https://gtaplaybook.com/gta6/answers/easter-eggs/"
+    },
+    {
+     "title": "Dexerto – GTA 6 players discover hidden scam call center & bot farm but can't get revenge (December 29, 2026)",
+     "url": "https://www.dexerto.com/gta/gta-6-players-discover-hidden-scam-call-center-bot-farm-but-cant-get-revenge-3440108/"
+    },
+    {
+     "title": "GamingBible – 13 GTA 6 secrets that will send you down a real-life conspiracy theory rabbit hole (December 28, 2026)",
+     "url": "https://www.gamingbible.com/news/gta-6-easter-eggs-real-life-conspiracy-theories-252101-20261228"
     }
    ],
-   "updated": "2026-12-27",
+   "updated": "2026-12-30",
    "legacyId": "dalsi-easter-eggy",
    "related": [
     "gta-6-pet-cemetery-ghost-cat-gomez-zombie-deer-tattoo"
@@ -7621,6 +7636,516 @@
     }
    ],
    "updated": "2026-12-29"
+  },
+  {
+   "id": "gta-6-fireworks-mount-kalaga-flag-key-lento-truck-new-year",
+   "slug": {
+    "en": "gta-6-fireworks-mount-kalaga-flag-key-lento-truck-new-year",
+    "cs": "ohnostroj-v-gta-6-vlajka-na-mount-kalaga-dodavka-v-key-lento-silvestr"
+   },
+   "chapter": "tajemstvi",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 fireworks: the flag on Mount Kalaga, the Ill-Eagle truck in Key Lento and New Year's Eve",
+    "cs": "Ohňostroj v GTA 6: vlajka na Mount Kalaga, dodávka Ill-Eagle v Key Lento a Silvestr"
+   },
+   "summary": {
+    "en": "There's no New Year's event in GTA 6 and you can't buy fireworks, but two permanent secrets light up the sky: plant a hiker's American flag on the summit of Mount Kalaga, or set the fireworks truck outside Ill-Eagle Fireworks in Key Lento on fire. Where to go, what to bring and what not to do.",
+    "cs": "GTA 6 nemá silvestrovskou událost a ohňostroj si koupit nedá, oblohu ale rozzáří dvě trvalá tajemství: zapíchni turistovu americkou vlajku na vrchol Mount Kalaga, nebo zapal dodávku s pyrotechnikou před Ill-Eagle Fireworks v Key Lento. Kam jet, co si vzít a čemu se vyhnout."
+   },
+   "tags": [
+    "fireworks",
+    "new-year",
+    "easter-egg",
+    "mount-kalaga",
+    "lummox-county",
+    "key-lento",
+    "molotov",
+    "secret"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Is there a New Year's event in GTA 6? No. As of December 30, 2026, Rockstar hasn't announced anything for New Year's Eve: the latest official patch notes (Title Update 930.087.001) end on December 8 and contain only fixes, and the holiday event running from December 17 to January 6 is for GTA Online, not GTA 6. Nothing special happens at midnight on December 31, and fireworks aren't a weapon you can buy at Ammu-Nation. What the game does have is two hidden fireworks shows that work on any day of the year.",
+      "cs": "Má GTA 6 silvestrovskou událost? Nemá. K 30. prosinci 2026 Rockstar k Silvestru nic neoznámil: poslední oficiální poznámky k aktualizaci (Title Update 930.087.001) končí 8. prosincem a obsahují jen opravy a sváteční událost od 17. prosince do 6. ledna běží v GTA Online, ne v GTA 6. O půlnoci 31. prosince se nic zvláštního nestane a ohňostroj si jako zbraň v Ammu-Nation nekoupíš. Hra ale skrývá dva ohňostroje, které fungují kterýkoli den v roce."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Method 1: plant the flag on Mount Kalaga",
+      "cs": "Způsob 1: zapíchni vlajku na Mount Kalaga"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Travel to Mount Kalaga National Park in Lummox County and walk the hiking paths around the cycling trail below the summit.",
+       "cs": "Vydej se do Mount Kalaga National Park v Lummox County a projdi turistické stezky kolem cyklostezky pod vrcholem."
+      },
+      {
+       "en": "Look for a hiker carrying a full-size American flag on a pole – joggers and cyclists without a pole don't count. He doesn't spawn every time, so walk loops and check both directions where the path bends. GTA Playbook has also seen him at the outdoor gym on the Vice City beach.",
+       "cs": "Hledej turistu, který nese velkou americkou vlajku na tyči – běžci a cyklisté bez tyče se nepočítají. Neobjeví se pokaždé, takže choď v okruzích a v zatáčkách se dívej na obě strany. GTA Playbook ho viděl i u venkovní posilovny na pláži ve Vice City."
+      },
+      {
+       "en": "Knock him down – a punch is enough, there's no need to kill him – and pick up the flag at the Flag prompt. Check that your character is actually holding it; a flag lying on the ground doesn't count.",
+       "cs": "Sraz ho k zemi – stačí rána pěstí, zabíjet ho nemusíš – a u výzvy Flag vlajku seber. Zkontroluj, že ji postava opravdu drží; vlajka ležící na zemi se nepočítá."
+      },
+      {
+       "en": "Carry it uphill to the summit. You can run with it; stick to the trail or a grassy slope and walk around the last rocky face instead of climbing it.",
+       "cs": "Vynes ji nahoru na vrchol. Běžet s ní můžeš; drž se stezky nebo travnatého svahu a poslední skalní stěnu obejdi, nelez po ní."
+      },
+      {
+       "en": "At the lookout on the cliff edge by the eagle's nest, press the button at the Place prompt (Triangle on PS5, Y on Xbox, according to GTA Playbook). If the prompt doesn't show up, take a few steps along the edge.",
+       "cs": "Na vyhlídce na okraji útesu u orlího hnízda stiskni u výzvy Place tlačítko (podle GTA Playbook Trojúhelník na PS5, Y na Xboxu). Když se výzva neukáže, popojdi pár kroků podél okraje."
+      },
+      {
+       "en": "A short cutscene follows with fireworks over Leonida – about 10 to 15 seconds.",
+       "cs": "Následuje krátká scéna s ohňostrojem nad Leonidou – zhruba 10 až 15 vteřin."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "It works in daylight, but at dusk or at night the fireworks get a dark sky. The summit also has a parachute jump, the quickest way back down.",
+      "cs": "Funguje to i ve dne, ohňostroj ale víc vynikne za soumraku nebo v noci. Na vrcholu je i seskok padákem – nejrychlejší cesta zpátky dolů."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "According to GTA Playbook, saving and reloading on the way up loses the flag, so take it straight to the top. If you drive part of the way, the flag fits in a car's trunk.",
+      "cs": "Podle GTA Playbook o vlajku přijdeš, když cestou nahoru uložíš a znovu načteš hru, takže ji nes rovnou na vrchol. Pokud část cesty jedeš autem, vlajka se vejde do kufru."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Method 2: set off the fireworks truck in Key Lento",
+      "cs": "Způsob 2: odpal dodávku s ohňostroji v Key Lento"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Drive to the north end of Key Lento on the Sunbelt Highway, to the strip of shops by Chuck's Tackle & Shot – the Ammu-Nation under the big round fish sign. A blue Ill-Eagle Fireworks banner hangs next to it, and a dark Brute Boxville box van with a firecracker painted on its side is parked out front.",
+       "cs": "Dojeď na severní konec Key Lento po Sunbelt Highway k řadě obchodů u Chuck's Tackle & Shot – Ammu-Nation pod velkou kulatou cedulí s rybou. Vedle visí modrý transparent Ill-Eagle Fireworks a před obchodem parkuje tmavá skříňová dodávka Brute Boxville s petardou namalovanou na boku."
+      },
+      {
+       "en": "Bring a Molotov, or buy a frag grenade at Chuck's (GTA Playbook lists $126).",
+       "cs": "Vezmi si Molotov, nebo si u Chucka kup tříštivý granát (GTA Playbook uvádí 126 $)."
+      },
+      {
+       "en": "Optional: smash the driver's window and drive the truck somewhere open first, such as a beach.",
+       "cs": "Nepovinné: rozbij okno u řidiče a odvez dodávku nejdřív někam do volného prostoru, třeba na pláž."
+      },
+      {
+       "en": "At the rear doors, choose Break In and move the right stick slowly until you hit the sweet spot, then hold it there until the doors open.",
+       "cs": "U zadních dveří zvol Break In a pomalu pohybuj pravou páčkou, dokud nenajdeš správné místo; tam ji podrž, dokud se dveře neotevřou."
+      },
+      {
+       "en": "Throw the Molotov among the boxes in the cargo area – it lights them straight away. A grenade works too; give the show a few seconds after the blast before you decide it failed.",
+       "cs": "Hoď Molotov mezi krabice v nákladovém prostoru – zapálí je okamžitě. Funguje i granát; po výbuchu dej ohňostroji pár vteřin, než usoudíš, že to nevyšlo."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Don't shoot the truck: bullets make it blow up like any other vehicle, without the fireworks. Witnesses will call the cops and you can get a wanted level, and the truck itself can explode during the show – keep your distance.",
+      "cs": "Do dodávky nestřílej: po kulkách vybouchne jako každé jiné auto, bez ohňostroje. Svědci zavolají policii a můžeš dostat hledanost; dodávka navíc může během ohňostroje vybuchnout, takže drž odstup."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Method",
+       "cs": "Způsob"
+      },
+      {
+       "en": "Where",
+       "cs": "Kde"
+      },
+      {
+       "en": "You need",
+       "cs": "Co potřebuješ"
+      },
+      {
+       "en": "Good to know",
+       "cs": "Dobré vědět"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Flag",
+        "cs": "Vlajka"
+       },
+       {
+        "en": "Summit of Mount Kalaga (Lummox County)",
+        "cs": "Vrchol Mount Kalaga (Lummox County)"
+       },
+       {
+        "en": "Time to find the hiker",
+        "cs": "Čas na hledání turisty"
+       },
+       {
+        "en": "A cutscene of about 10–15 seconds",
+        "cs": "Scéna asi na 10–15 vteřin"
+       }
+      ],
+      [
+       {
+        "en": "Fireworks truck",
+        "cs": "Dodávka s ohňostroji"
+       },
+       {
+        "en": "Ill-Eagle Fireworks, north Key Lento",
+        "cs": "Ill-Eagle Fireworks, sever Key Lento"
+       },
+       {
+        "en": "A Molotov or a frag grenade",
+        "cs": "Molotov nebo tříštivý granát"
+       },
+       {
+        "en": "Wanted level if anyone sees you; gunfire ruins the show",
+        "cs": "Hledanost, když tě někdo uvidí; střelba ohňostroj zkazí"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Want your own New Year countdown? Park the truck on a beach at night and throw the Molotov at midnight on the in-game clock.",
+      "cs": "Chceš vlastní silvestrovské odpočítávání? Zaparkuj dodávku v noci na pláži a Molotov hoď o půlnoci podle herních hodin."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Neither show pays out money, an item or a trophy, and no source mentions a story requirement for either. None of the guides says whether the truck or the hiker respawn after you've used them.",
+      "cs": "Ani jeden ohňostroj nedá peníze, předmět ani trofej a žádný zdroj u nich neuvádí podmínku v příběhu. Žádný návod také neříká, jestli se dodávka nebo turista po použití znovu objeví."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-christmas-house-key-lento-rudolph-tao-festive-poodle",
+    "gta-6-immortal-man-terminator-npc-key-lento-tower",
+    "gta-6-ghost-girl-haunted-car-focus-boost",
+    "how-use-a-parachute-gta-6",
+    "stunts-under-the-bridges-knife-flights-base-jumps-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "GTA Playbook – GTA 6 fireworks: truck location and the flag easter egg (updated December 26, 2026)",
+     "url": "https://gtaplaybook.com/gta6/answers/fireworks/"
+    },
+    {
+     "title": "Magic Game World – GTA 6 Mount Kalaga fireworks: where to plant the hiker's flag (December 8, 2026)",
+     "url": "https://www.magicgameworld.com/gta-6-mount-kalaga-hiker-american-flag-summit-fireworks/"
+    },
+    {
+     "title": "Magic Game World – GTA 6: how to set off the Ill-Eagle fireworks truck in Key Lento (December 27, 2026)",
+     "url": "https://www.magicgameworld.com/gta-6-how-to-set-off-the-ill-eagle-fireworks-truck-in-key-lento/"
+    },
+    {
+     "title": "Into Indie Games – Secret fireworks easter egg in GTA 6 (December 2026)",
+     "url": "https://intoindiegames.com/walkthroughs/tips-tricks/grand-theft-auto-6-gta6-secret-fireworks-easter-egg-mount-kalaga/"
+    },
+    {
+     "title": "The Click – GTA 6 New Year's event 2027: is Rockstar planning anything? (December 28, 2026)",
+     "url": "https://www.theclick.gg/gta-6-new-years-event/"
+    },
+    {
+     "title": "Rockstar Support – GTAVI Title Update 930.087.001 Notes (PS5 / Xbox Series X|S)",
+     "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+    },
+    {
+     "title": "Rockstar Newswire – Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti",
+     "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti"
+    }
+   ],
+   "updated": "2026-12-30"
+  },
+  {
+   "id": "gta-6-splattered-house-capri-splattered-vitello-half-respirator",
+   "slug": {
+    "en": "gta-6-splattered-house-capri-splattered-vitello-half-respirator",
+    "cs": "splattered-house-v-gta-6-vitello-a-maska-half-respirator-v-capri"
+   },
+   "chapter": "tajemstvi",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 Splattered House: the paint-covered Vitello and a free Half Respirator mask in Capri",
+    "cs": "Splattered House v GTA 6: Vitello potřísněné barvou a maska Half Respirator zdarma v Capri"
+   },
+   "summary": {
+    "en": "A paint-spattered villa on Vela Rota Drive in north-west Capri hides two freebies: the one-off Pegassi Splattered Vitello in the driveway and a Half Respirator mask for Lucia on the back-patio workbench. Where it is, how to get in and how to keep the car.",
+    "cs": "Barvou postříkaná vila na Vela Rota Drive na severozápadě Capri skrývá dvě věci zdarma: jedinečné Pegassi Splattered Vitello na příjezdové cestě a masku Half Respirator pro Lucii na pracovním stole na zadní terase. Kde vila je, jak se dovnitř dostat a jak si auto nechat."
+   },
+   "tags": [
+    "capri",
+    "standout-vehicle",
+    "fine-art",
+    "vitello",
+    "mask",
+    "lucia",
+    "secret",
+    "free"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "10 min",
+    "cs": "10 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "The Splattered House is a two-storey villa covered in splashes of coloured paint on Vela Rota Drive, on Capri's north shore facing the water. It has no marker on the in-game map, but the colours are hard to miss from the street. You don't need a mission, a key or a code: walk straight in along the driveway.",
+      "cs": "Splattered House je patrová vila pokrytá cákanci barev na Vela Rota Drive na severním pobřeží Capri, čelem k vodě. Na mapě ve hře značku nemá, barvy ale z ulice přehlédnout nejde. Nepotřebuješ misi, klíč ani kód: vejdi rovnou po příjezdové cestě."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "The Pegassi Splattered Vitello",
+      "cs": "Pegassi Splattered Vitello"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "In the driveway stands the Pegassi Splattered Vitello, a paint-covered take on the Vitello supercar and one of the Fine Art Standout Vehicles. One guide lists it as a fixed spawn and another says it's usually parked there, so it should be waiting when you come by. Registering it costs $43,750 – the two guides that list prices agree on that, but not on its sell value ($8,050 or $17,150).",
+      "cs": "Na příjezdové cestě stojí Pegassi Splattered Vitello, barvou potřísněná verze superauta Vitello a jedno ze Standout Vehicles ve sbírce Fine Art. Jeden návod ho uvádí jako pevné místo výskytu, jiný píše, že tam obvykle parkuje, takže by tě mělo čekat, až dorazíš. Registrace stojí 43 750 $ – na tom se oba návody s cenami shodnou, na prodejní ceně už ne (8 050 $, nebo 17 150 $)."
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Check the doors first. Leonida Hub says the car has an alarm and an advanced tracker, like the regular Vitello, so you may need the Key Cloner (unlocked in Chapter 3); GTA 6 Racecars lists no requirement.",
+       "cs": "Nejdřív zkus dveře. Podle Leonida Hub má auto alarm a advanced tracker jako běžné Vitello, takže možná budeš potřebovat Key Cloner (odemkne se ve 3. kapitole); GTA 6 Racecars žádnou podmínku neuvádí."
+      },
+      {
+       "en": "Get rid of the tracker at a Pay 'n' Spray that handles advanced trackers before you register the car.",
+       "cs": "Než auto zaregistruješ, zbav se trackeru v Pay 'n' Spray, které zvládne advanced trackery."
+      },
+      {
+       "en": "Register it for $43,750 and it becomes a personal car you can recover and mod.",
+       "cs": "Zaregistruj ho za 43 750 $ a stane se z něj osobní auto, které jde vždy získat zpět a upravit."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "The free Half Respirator mask (Lucia)",
+      "cs": "Maska Half Respirator zdarma (Lucia)"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Walk down the narrow side passage between the wall and the hedge, past a green bin, into the back yard.",
+       "cs": "Projdi úzkou boční uličkou mezi zdí a živým plotem kolem zelené popelnice na zadní dvůr."
+      },
+      {
+       "en": "Under the covered patio by the pool, a wooden workbench holds paint buckets, a canvas and the Half Respirator (Black Paint Stained).",
+       "cs": "Pod krytou terasou u bazénu stojí dřevěný pracovní stůl s kbelíky barvy, plátnem a maskou Half Respirator (Black Paint Stained)."
+      },
+      {
+       "en": "Pick it up as Lucia – it's free and isn't sold in shops. Put it on at any safehouse wardrobe under Accessories → Masks → Respirators.",
+       "cs": "Seber ji za Lucii – je zdarma a v obchodech se neprodává. Nasadíš ji u šatníku v kterémkoli úkrytu v Accessories → Masks → Respirators."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Leonida Hub also lists a collectible card on the back balcony – Amie (Purple) from the Nine1Nine Dancers set, on an outdoor bed – which you may be able to reach by climbing from the green bin onto the garage roof. Only one guide mentions it so far, so it isn't on our card map yet.",
+      "cs": "Leonida Hub uvádí na zadním balkoně i sběratelskou kartu – Amie (Purple) ze sady Nine1Nine Dancers na venkovní posteli –, na kterou se možná dostaneš ze zelené popelnice přes střechu garáže. Zatím ji zmiňuje jen jeden návod, proto ještě není na naší mapě karet."
+     }
+    }
+   ],
+   "related": [
+    "rare-and-unique-cars-in-gta-6",
+    "gta-6-trackers-and-registration-how-to-keep",
+    "how-to-steal-cars-in-gta-6-waink",
+    "masks-and-disguises-in-gta-6",
+    "gta-6-collectible-cards-all-18-sets",
+    "gta-6-by-invitation-only-capri-cops-secret-mission"
+   ],
+   "sources": [
+    {
+     "title": "PlayStation LifeStyle – GTA 6 has a rare supercar & more hidden at this secret location (December 28, 2026)",
+     "url": "https://www.playstationlifestyle.net/2026/12/28/gta-6-hidden-supercar-free-mask-location"
+    },
+    {
+     "title": "Leonida Hub – GTA 6 gas mask: the free Half Respirator in Capri, the paint-covered Vitello and the card at the same house (December 3, 2026)",
+     "url": "https://leonidahub.org/en/news/gta-6-gas-mask-the-free-half-respirator-in-capri-the-paint-covered-vitello-and-the-card-at-the-same-house"
+    },
+    {
+     "title": "GTALAB – GTA 6 Half Respirator mask in Capri",
+     "url": "https://www.gtalab.gg/en/guides/half-respirator-surgical-mask-capri"
+    },
+    {
+     "title": "GTA 6 Racecars – How to find the Pegassi Splattered Vitello in GTA 6",
+     "url": "https://gta6racecars.com/guides/how-to-find-splattered-vitello"
+    }
+   ],
+   "updated": "2026-12-30"
+  },
+  {
+   "id": "gta-6-olivia-rodrigo-easter-egg-liv-as1-blista",
+   "slug": {
+    "en": "gta-6-olivia-rodrigo-easter-egg-liv-as1-blista",
+    "cs": "easter-egg-s-olivii-rodrigo-v-gta-6-blista-liv-as1"
+   },
+   "chapter": "tajemstvi",
+   "kind": "guide",
+   "title": {
+    "en": "GTA 6 Olivia Rodrigo easter egg: where to find the LIV AS1 Blista and what's in the trunk",
+    "cs": "Easter egg s Olivií Rodrigo v GTA 6: kde najít Blistu s SPZ LIV AS1 a co je v kufru"
+   },
+   "summary": {
+    "en": "A pink-purple Dinka Blista with the plate LIV AS1 is parked by a green shed at a riverside camp in Kelly County. Its trunk holds a white guitar, purple headphones, a CD and a free pistol – a nod players link to Olivia Rodrigo. Where it is and what to know before you keep the car.",
+    "cs": "Růžovofialová Dinka Blista se SPZ LIV AS1 parkuje u zelené kůlny v táboře u řeky v Kelly County. V kufru má bílou kytaru, fialová sluchátka, CD a pistoli zdarma – odkaz, který hráči spojují s Olivií Rodrigo. Kde auto najdeš a co vědět, než si ho necháš."
+   },
+   "tags": [
+    "easter-egg",
+    "olivia-rodrigo",
+    "blista",
+    "kelly-county",
+    "camp-moonflower",
+    "license-plate",
+    "flash-fm",
+    "free-weapon"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "10 min",
+    "cs": "10 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "By a green shed in the woods of Kelly County sits a small pink-purple hatchback with two butterflies on its licence plate, which reads LIV AS1. Open the trunk and you'll find a white electric guitar, purple headphones and a CD. Players read it as a nod to singer Olivia Rodrigo, whose song 'good 4 u' plays on Flash FM according to several guides. Rockstar hasn't confirmed the reference, but the car and its trunk are there for anyone to find.",
+      "cs": "U zelené kůlny v lesích Kelly County parkuje malý růžovofialový hatchback se dvěma motýly na poznávací značce LIV AS1. V kufru najdeš bílou elektrickou kytaru, fialová sluchátka a CD. Hráči v tom vidí odkaz na zpěvačku Olivii Rodrigo, jejíž píseň „good 4 u“ podle několika návodů hraje na Flash FM. Rockstar odkaz nepotvrdil, auto i s kufrem tam ale najde každý."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where to find the LIV AS1 Blista",
+      "cs": "Kde najdeš Blistu s LIV AS1"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Head into southern Kelly County, east to north-east of Leonida State Prison, towards the Emerald River.",
+       "cs": "Zamiř do jižní části Kelly County, východně až severovýchodně od Leonida State Prison, směrem k řece Emerald River."
+      },
+      {
+       "en": "Find the wooded riverside camp with a row of red-roofed cabins – Gfinity names it Camp Moonflower, off Emerald Springs Dr.",
+       "cs": "Najdi zalesněný tábor u řeky s řadou chatek s červenými střechami – Gfinity ho uvádí jako Camp Moonflower u Emerald Springs Dr."
+      },
+      {
+       "en": "Follow the dirt track past the cabins towards the river. Where it splits near the west end of the camp, take the upper branch towards the long shed.",
+       "cs": "Jeď po prašné cestě kolem chatek k řece. Kde se u západního konce tábora rozdvojí, dej se horní větví k dlouhé kůlně."
+      },
+      {
+       "en": "The Blista is parked right in front of the green shed. Open the rear hatch to loot the trunk.",
+       "cs": "Blista stojí přímo před zelenou kůlnou. Otevři páté dveře a prohledej kufr."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What's in the trunk",
+      "cs": "Co je v kufru"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "A white electric guitar, purple headphones and a CD in a clear case – no album title is readable.",
+       "cs": "Bílá elektrická kytara, fialová sluchátka a CD v průhledném obalu – název alba přečíst nejde."
+      },
+      {
+       "en": "A pistol you can pick up for free; Gfinity identifies it as a Nipper .38.",
+       "cs": "Pistole, kterou si zdarma vezmeš; podle Gfinity jde o Nipper .38."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Keeping the car",
+      "cs": "Jak si auto nechat"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Gfinity says the Blista has no tracker, so nobody comes after you: get in with the Slim Jim or by smashing a window and hotwire it – no Key Cloner needed. Registering it costs $2,750 but swaps the LIV AS1 plate for a standard one. If you'd rather keep the plate, the car has to stay unregistered – and an unregistered stolen car is only temporary, as our guide to trackers and registration explains.",
+      "cs": "Podle Gfinity nemá Blista tracker, takže tě nikdo nehoní: dovnitř se dostaneš přes Slim Jim nebo rozbitým oknem a nastartuješ ji bez klíčku – Key Cloner nepotřebuješ. Registrace stojí 2 750 $, ale vymění SPZ LIV AS1 za běžnou. Pokud o značku stojíš, musí auto zůstat nezaregistrované – a nezaregistrované kradené auto je jen dočasné, jak vysvětluje náš návod k trackerům a registraci."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "The find goes back to creator xGarbett, who shared it on December 25; news sites picked it up between December 26 and 28.",
+      "cs": "Objev pochází od tvůrce xGarbett, který ho sdílel 25. prosince; zpravodajské weby ho převzaly mezi 26. a 28. prosincem."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-trackers-and-registration-how-to-keep",
+    "how-to-steal-cars-in-gta-6-waink",
+    "how-change-radio-station-gta-6",
+    "gta-6-splattered-house-capri-splattered-vitello-half-respirator",
+    "more-gta-6-easter-eggs-dexter-s-apartment"
+   ],
+   "sources": [
+    {
+     "title": "Khel Now – GTA 6 Olivia Rodrigo easter egg: location, hidden car and more details (December 27, 2026)",
+     "url": "https://khelnow.com/gaming/gta-6-olivia-rodrigo-easter-egg-location-202612"
+    },
+    {
+     "title": "Gfinity Esports – GTA 6: how to find the Olivia Rodrigo car (December 28, 2026)",
+     "url": "https://www.gfinityesports.com/article/gta-6-how-to-find-the-olivia-rodrigo-car"
+    },
+    {
+     "title": "GeekRadar – GTA VI's LIV AS1 plate has Olivia Rodrigo fans looking in the trunk (December 28, 2026)",
+     "url": "https://geekradar.co/article/gta-vi-liv-as1-blista-olivia-rodrigo"
+    },
+    {
+     "title": "89 A Rádio Rock – GTA 6 car could nod to Olivia Rodrigo (December 26, 2026)",
+     "url": "https://www.radiorock.com.br/en/news/gta-6-hidden-car-olivia-rodrigo-easter-egg"
+    }
+   ],
+   "updated": "2026-12-30"
   }
  ]
 }
