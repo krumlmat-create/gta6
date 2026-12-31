@@ -253,8 +253,22 @@ export default function open3d(o) {
     scene.traverse((m) => { if (m.geometry) m.geometry.dispose(); if (m.material) [].concat(m.material).forEach((x) => { x.map?.dispose(); x.dispose(); }); });
     renderer.dispose(); renderer.forceContextLoss?.(); wrap.remove(); o.onClose && o.onClose(view);
   }
+  // ---------- mlha průzkumu (stejné pravidlo jako ve 2D: kruh 300 m kolem každého nalezeného místa) ----------
+  let fogMesh = null;
+  const fog = () => {
+    const pts = o.fogPts ? o.fogPts() : null;
+    if (!pts) { if (fogMesh && fogMesh.visible) { fogMesh.visible = false; dirty = true; kick(); } return; }
+    const cw = coarse ? 640 : 1280, ch = Math.round((cw * H) / W), sx = cw / (LAND.x1 - LAND.x0), r = 300 * sx;
+    const c = document.createElement('canvas'); c.width = cw; c.height = ch; const g = c.getContext('2d');
+    g.fillStyle = 'rgba(24,12,56,.84)'; g.fillRect(0, 0, cw, ch); g.globalCompositeOperation = 'destination-out';
+    for (const [x, y] of pts) { const px = (x - LAND.x0) * sx, py = (LAND.y1 - y) * sx; const rg = g.createRadialGradient(px, py, r * 0.35, px, py, r); rg.addColorStop(0, 'rgba(0,0,0,1)'); rg.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = rg; g.beginPath(); g.arc(px, py, r, 0, 6.2832); g.fill(); }
+    const tx = new THREE.CanvasTexture(c); tx.colorSpace = THREE.SRGBColorSpace;
+    if (!fogMesh) { const fg = new THREE.PlaneGeometry(W, H); fg.rotateX(-Math.PI / 2); fg.translate(CX, 0.075, CZ); fogMesh = new THREE.Mesh(fg, new THREE.MeshBasicMaterial({ map: tx, transparent: true, depthWrite: false })); fogMesh.renderOrder = 1; scene.add(fogMesh); } else { const old = fogMesh.material.map; fogMesh.material.map = tx; fogMesh.material.needsUpdate = true; old?.dispose(); }
+    fogMesh.visible = true; dirty = true; kick();
+  };
   build(); size(); place(); host.focus({ preventScroll: true });
+  fog();
   if (o.focus) setTimeout(() => select(o.focus), 350);
   drawRoute();
-  return { close, update(list, r) { items = list; routeData = r || null; build(); drawRoute(); dirty = true; kick(); }, focus: (it) => select(it), get open() { return !dead; } };
+  return { close, update(list, r) { items = list; routeData = r || null; build(); drawRoute(); dirty = true; kick(); }, focus: (it) => select(it), fog, get open() { return !dead; } };
 }
