@@ -647,9 +647,9 @@ T.pl.rum = {
   cta: 'Plotki i fakty: PC, Online, śnieg', onTower: 'Na ile można na tym polegać? Zobacz twierdzenie na naszej wieży plotek i faktów',
 };
 // Přeložené názvy tříd vozidel a kategorií zbraní (od 23. 12. 2026; dřív se zobrazovaly anglické klíče)
-T.en.vcls = { boat: 'Boat', coupe: 'Coupe', emergency: 'Emergency', helicopter: 'Helicopter', military: 'Military', motorcycle: 'Motorcycle', muscle: 'Muscle', offroad: 'Off-road', plane: 'Plane', sedan: 'Sedan', sports: 'Sports', 'sports-classic': 'Sports classic', super: 'Super', suv: 'SUV', truck: 'Truck & pickup', van: 'Van', heavy: 'Heavy', lmg: 'LMG', melee: 'Melee', other: 'Other', pistol: 'Pistol', rifle: 'Rifle', shotgun: 'Shotgun', smg: 'SMG', sniper: 'Sniper rifle', throwable: 'Throwable' };
-T.cs.vcls = { boat: 'Loď', coupe: 'Kupé', emergency: 'Záchranka', helicopter: 'Vrtulník', military: 'Vojenské', motorcycle: 'Motorka', muscle: 'Muscle car', offroad: 'Terénní', plane: 'Letadlo', sedan: 'Sedan', sports: 'Sportovní', 'sports-classic': 'Sportovní klasika', super: 'Supersport', suv: 'SUV', truck: 'Pickup a nákladní', van: 'Dodávka', heavy: 'Těžká zbraň', lmg: 'Kulomet', melee: 'Chladná zbraň', other: 'Ostatní', pistol: 'Pistole', rifle: 'Puška', shotgun: 'Brokovnice', smg: 'Samopal', sniper: 'Odstřelovačka', throwable: 'Vrhací' };
-T.pl.vcls = { boat: 'Łódź', coupe: 'Coupé', emergency: 'Służby', helicopter: 'Helikopter', military: 'Wojskowe', motorcycle: 'Motocykl', muscle: 'Muscle car', offroad: 'Terenowe', plane: 'Samolot', sedan: 'Sedan', sports: 'Sportowe', 'sports-classic': 'Sportowy klasyk', super: 'Supersamochód', suv: 'SUV', truck: 'Pickup i ciężarówka', van: 'Van', heavy: 'Broń ciężka', lmg: 'Karabin maszynowy', melee: 'Broń biała', other: 'Inne', pistol: 'Pistolet', rifle: 'Karabin', shotgun: 'Strzelba', smg: 'Pistolet maszynowy', sniper: 'Karabin snajperski', throwable: 'Broń miotana' };
+T.en.vcls = { utility: 'Utility & industrial', transport: 'Bus & transport', boat: 'Boat', coupe: 'Coupe', emergency: 'Emergency', helicopter: 'Helicopter', military: 'Military', motorcycle: 'Motorcycle', muscle: 'Muscle', offroad: 'Off-road', plane: 'Plane', sedan: 'Sedan', sports: 'Sports', 'sports-classic': 'Sports classic', super: 'Super', suv: 'SUV', truck: 'Truck & pickup', van: 'Van', heavy: 'Heavy', lmg: 'LMG', melee: 'Melee', other: 'Other', pistol: 'Pistol', rifle: 'Rifle', shotgun: 'Shotgun', smg: 'SMG', sniper: 'Sniper rifle', throwable: 'Throwable' };
+T.cs.vcls = { utility: 'Užitkové a stroje', transport: 'Autobus a doprava', boat: 'Loď', coupe: 'Kupé', emergency: 'Záchranka', helicopter: 'Vrtulník', military: 'Vojenské', motorcycle: 'Motorka', muscle: 'Muscle car', offroad: 'Terénní', plane: 'Letadlo', sedan: 'Sedan', sports: 'Sportovní', 'sports-classic': 'Sportovní klasika', super: 'Supersport', suv: 'SUV', truck: 'Pickup a nákladní', van: 'Dodávka', heavy: 'Těžká zbraň', lmg: 'Kulomet', melee: 'Chladná zbraň', other: 'Ostatní', pistol: 'Pistole', rifle: 'Puška', shotgun: 'Brokovnice', smg: 'Samopal', sniper: 'Odstřelovačka', throwable: 'Vrhací' };
+T.pl.vcls = { utility: 'Użytkowe i maszyny', transport: 'Autobus i transport', boat: 'Łódź', coupe: 'Coupé', emergency: 'Służby', helicopter: 'Helikopter', military: 'Wojskowe', motorcycle: 'Motocykl', muscle: 'Muscle car', offroad: 'Terenowe', plane: 'Samolot', sedan: 'Sedan', sports: 'Sportowe', 'sports-classic': 'Sportowy klasyk', super: 'Supersamochód', suv: 'SUV', truck: 'Pickup i ciężarówka', van: 'Van', heavy: 'Broń ciężka', lmg: 'Karabin maszynowy', melee: 'Broń biała', other: 'Inne', pistol: 'Pistolet', rifle: 'Karabin', shotgun: 'Strzelba', smg: 'Pistolet maszynowy', sniper: 'Karabin snajperski', throwable: 'Broń miotana' };
 // Výjimečná vozidla (Standout Vehicles): 25 kolekcí s počítadlem a 3D parkovištěm (od 24. 12. 2026)
 SEG.en.standout = 'standout-vehicles'; SEG.cs.standout = 'vyjimecna-vozidla'; SEG.pl.standout = 'wyjatkowe-pojazdy';
 Object.assign(T.en.dbNames, { standout: 'Standout vehicles' }); Object.assign(T.cs.dbNames, { standout: 'Výjimečná vozidla' }); Object.assign(T.pl.dbNames, { standout: 'Wyjątkowe pojazdy' });
@@ -931,12 +931,14 @@ T.pl.wv = {
 // Tier list zbraní a vozidel (od 29. 12. 2026): výchozí pořadí z našich statistik, vlastní úpravy, sdílení odkazem, CSS 3D police
 SEG.en.tier = 'tier-list'; SEG.cs.tier = 'tier-list'; SEG.pl.tier = 'tier-list';
 Object.assign(T.en.dbNames, { tier: 'Tier list' }); Object.assign(T.cs.dbNames, { tier: 'Tier list' }); Object.assign(T.pl.dbNames, { tier: 'Tier lista' });
-Object.assign(T.en.dbDesc, { tier: 'Weapons and cars from S to D – start from ours, drag them into your own and share it.' }); Object.assign(T.cs.dbDesc, { tier: 'Zbraně a auta od S po D – začni od našeho pořadí, přetahej si vlastní a pošli ho dál.' }); Object.assign(T.pl.dbDesc, { tier: 'Bronie i auta od S do D – zacznij od naszej listy, przeciągnij po swojemu i udostępnij.' });
+Object.assign(T.en.dbDesc, { tier: 'Weapons, cars and money makers from S to D – start from ours, drag them into your own and share it.' }); Object.assign(T.cs.dbDesc, { tier: 'Zbraně, auta a výdělky od S po D – začni od našeho pořadí, přetahej si vlastní a pošli ho dál.' }); Object.assign(T.pl.dbDesc, { tier: 'Bronie, auta i zarobki od S do D – zacznij od naszej listy, przeciągnij po swojemu i udostępnij.' });
 T.en.tier = {
-  title: 'GTA 6 tier list: best weapons and cars ranked S to D',
+  title: 'GTA 6 tier list: best weapons, cars and money makers S to D',
   desc: (w, v, sw, sv) => `GTA 6 tier list of ${w} weapons and ${v} cars and bikes, ranked from their in-game ratings. S tier: ${sw} and ${sv}. Make your own and share it.`,
   h1: 'GTA 6 tier list', lead: (w, v) => `${w} weapons and ${v} vehicles sorted into tiers from their in-game ratings. Start from our order, move anything you disagree with and send your list to a friend.`,
-  tabs: { w: 'Weapons', v: 'Cars and bikes' }, tabsL: 'What to rank',
+  tabs: { w: 'Weapons', v: 'Cars and bikes', m: 'Money makers' }, tabsL: 'What to rank',
+  howM: 'Money makers: repeatable ways to earn (no one-off story payouts) ranked by estimated dollars per hour from our Money per hour database – payout divided by the time a run takes. Cooldowns are not counted in, so a method with a long wait can drop in practice.',
+  faqM: (n0, l0, sm) => ['What is the best way to make money in GTA 6?', `Among repeatable methods the ${n0} leads with about ${l0}. Other S tier money makers: ${sm}. These are estimates per run without cooldowns – the Money per hour page has the payouts, unlock conditions and risk.`],
   tiers: { S: 'Best of the best', A: 'Great', B: 'Solid', C: 'Situational', D: 'Skip it', U: 'Not ranked yet' },
   edit: 'Make my own', editOn: 'Editing: tap an item, then a row', done: 'Done', reset: 'Back to our order', share: 'Copy link to my list', shared: 'Link copied', png: 'Save as image',
   v3d: '3D shelves', v2d: 'Flat', filter: 'Type', all: 'All',
@@ -950,10 +952,12 @@ T.en.tier = {
   related: 'Related', srcNote: 'Ratings come from our weapon and vehicle databases, where every number has a source.',
 };
 T.cs.tier = {
-  title: 'Tier list GTA 6: nejlepší zbraně a auta od S po D',
+  title: 'Tier list GTA 6: nejlepší zbraně, auta a výdělky od S po D',
   desc: (w, v, sw, sv) => `Tier list GTA 6: ${w} zbraní a ${v} aut a motorek seřazených podle hodnocení ze hry. Tier S: ${sw} a ${sv}. Sestav si vlastní a pošli ho dál.`,
   h1: 'Tier list GTA 6', lead: (w, v) => `${w} zbraní a ${v} vozidel rozdělených do tierů podle hodnocení ze hry. Začni od našeho pořadí, přesuň, s čím nesouhlasíš, a pošli svůj seznam kamarádovi.`,
-  tabs: { w: 'Zbraně', v: 'Auta a motorky' }, tabsL: 'Co řadit',
+  tabs: { w: 'Zbraně', v: 'Auta a motorky', m: 'Výdělky' }, tabsL: 'Co řadit',
+  howM: 'Výdělky: opakovatelné způsoby, jak vydělat (bez jednorázových odměn z příběhu), seřazené podle odhadu dolarů za hodinu z naší databáze Peníze za hodinu – odměna dělená časem jednoho pokusu. Prodlevy mezi pokusy se nepočítají, takže způsob s dlouhým čekáním může v praxi klesnout.',
+  faqM: (n0, l0, sm) => ['Jak nejlépe vydělat peníze v GTA 6?', `Z opakovatelných způsobů vede ${n0} s přibližně ${l0}. Další výdělky v tieru S: ${sm}. Jde o odhady za jeden pokus bez prodlev – odměny, podmínky odemčení a riziko najdeš na stránce Peníze za hodinu.`],
   tiers: { S: 'Absolutní špička', A: 'Výborné', B: 'Solidní', C: 'Jen někdy', D: 'Vynech', U: 'Zatím nezařazené' },
   edit: 'Sestavit vlastní', editOn: 'Úpravy: klepni na položku, pak na řádek', done: 'Hotovo', reset: 'Zpět na naše pořadí', share: 'Zkopírovat odkaz na můj seznam', shared: 'Odkaz zkopírován', png: 'Uložit jako obrázek',
   v3d: '3D police', v2d: 'Naplocho', filter: 'Typ', all: 'Vše',
@@ -967,10 +971,12 @@ T.cs.tier = {
   related: 'Souvisí', srcNote: 'Hodnocení bereme z našich databází zbraní a vozidel, kde má každé číslo zdroj.',
 };
 T.pl.tier = {
-  title: 'Tier lista GTA 6: najlepsze bronie i auta od S do D',
+  title: 'Tier lista GTA 6: najlepsze bronie, auta i zarobki od S do D',
   desc: (w, v, sw, sv) => `Tier lista GTA 6: ${w} broni i ${v} aut i motocykli ułożonych według ocen z gry. Tier S: ${sw} oraz ${sv}. Ułóż własną i udostępnij.`,
   h1: 'Tier lista GTA 6', lead: (w, v) => `${w} broni i ${v} pojazdów podzielonych na tiery według ocen z gry. Zacznij od naszej kolejności, przesuń to, z czym się nie zgadzasz, i wyślij swoją listę znajomemu.`,
-  tabs: { w: 'Bronie', v: 'Auta i motocykle' }, tabsL: 'Co oceniać',
+  tabs: { w: 'Bronie', v: 'Auta i motocykle', m: 'Zarobki' }, tabsL: 'Co oceniać',
+  howM: 'Zarobki: powtarzalne sposoby zarabiania (bez jednorazowych nagród z fabuły) ułożone według szacunku dolarów na godzinę z naszej bazy Pieniądze na godzinę – nagroda podzielona przez czas jednej próby. Przerwy między próbami nie są wliczane, więc sposób z długim czekaniem w praktyce może spaść.',
+  faqM: (n0, l0, sm) => ['Jak najlepiej zarabiać pieniądze w GTA 6?', `Spośród powtarzalnych sposobów prowadzi ${n0} z około ${l0}. Inne zarobki w tierze S: ${sm}. To szacunki za jedną próbę bez przerw – nagrody, warunki odblokowania i ryzyko znajdziesz na stronie Pieniądze na godzinę.`],
   tiers: { S: 'Absolutny top', A: 'Świetne', B: 'Solidne', C: 'Czasem się przydaje', D: 'Odpuść', U: 'Jeszcze nieocenione' },
   edit: 'Ułóż własną', editOn: 'Edycja: stuknij pozycję, potem rząd', done: 'Gotowe', reset: 'Wróć do naszej kolejności', share: 'Skopiuj link do mojej listy', shared: 'Link skopiowany', png: 'Zapisz jako obraz',
   v3d: 'Półki 3D', v2d: 'Płasko', filter: 'Typ', all: 'Wszystko',

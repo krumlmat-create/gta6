@@ -1,6 +1,16 @@
 [
   {
     "date": "2026-12-31",
+    "en": "The vehicle database grows from 118 to 189 vehicles: 71 new sedans, SUVs, muscle cars, vans, trucks, buses and emergency vehicles, each with its own page and its Speed, Acceleration and Handling ratings. They now also appear in the comparison, the 3D stats space, the race and the tier list. The new ratings come from one database (MetaForge), which matched our two-source values for all 46 cars we already had, so they are marked as reported.",
+    "cs": "Databáze vozidel roste ze 118 na 189: 71 nových sedanů, SUV, muscle carů, dodávek, nákladních aut, autobusů a záchranářských vozidel, každé s vlastní stránkou a hodnocením Speed, Acceleration a Handling. Najdeš je i v Porovnání, ve 3D prostoru statistik, v závodě a v tier listu. Nová hodnocení pocházejí z jedné databáze (MetaForge), která se u všech 46 aut, jež jsme už měli ze dvou zdrojů, shodovala s našimi čísly, proto mají štítek „hlášeno“."
+  },
+  {
+    "date": "2026-12-31",
+    "en": "The tier list has a third board, Money makers: 27 repeatable ways to earn sorted from S to D by estimated dollars per hour, from bank vaults down to street muggings. Move them around, share your order by link or save it as an image, just like weapons and cars.",
+    "cs": "Tier list má třetí tabuli Výdělky: 27 opakovatelných způsobů, jak vydělat, seřazených od S po D podle odhadu dolarů za hodinu – od trezorů bank po přepadání na ulici. Přesouvej je, pošli své pořadí odkazem nebo ho ulož jako obrázek, stejně jako u zbraní a aut."
+  },
+  {
+    "date": "2026-12-31",
     "en": "New secret guides: the hidden weapons warehouse in Bluegrass – switch between Jason and Lucia at its blue doors for 11 free guns, grenades and body armor that restock every day – and the Undaunted, an abandoned cartel yacht west of Bobcat Key that a crashed drug plane's notebook points to, with cash and drugs on board and the Double Cross Vatra on the seabed. All three spots are on the map, and six weapons in the database now say where to get them for free.",
     "cs": "Nové návody v Tajemstvích: skrytý sklad zbraní v Bluegrass – u jeho modrých vrat přepínej mezi Jasonem a Lucií a dostaneš 11 zbraní, granáty a vesty zdarma, které se každý den doplní – a Undaunted, opuštěná jachta kartelu západně od Bobcat Key, na kterou ukazuje zápisník z havarovaného letadla s drogami; na palubě je hotovost a drogy, na dně Double Cross Vatra. Všechna tři místa jsou na mapě a u šesti zbraní v databázi teď najdeš, kde je získat zdarma."
   },

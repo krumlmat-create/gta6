@@ -2020,6 +2020,7 @@ tr.tc-flash{animation:tcFlash 1.6s ease}
 .tl__items li[hidden]{display:none}
 .tl__it{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0 10px;border-radius:var(--r-sm);background:var(--card-hi);border:1px solid var(--line-2);color:var(--ink);text-decoration:none;font-size:14px;font-weight:600;transition:transform .2s,border-color .2s,background .2s}
 .tl__it b{font-size:12px;color:var(--tc,var(--ink-3));font-weight:500}
+.tl__it{max-width:100%}.tl__it span{min-width:0;overflow-wrap:anywhere;line-height:1.2;padding:4px 0}.tl__it b{flex:none}
 .tl__row .tl__it b{color:var(--tc)}
 .tl__it:hover{border-color:var(--tc,var(--flamingo));transform:translateY(-2px)}
 .tl--edit .tl__row{cursor:pointer}

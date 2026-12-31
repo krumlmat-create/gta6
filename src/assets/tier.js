@@ -147,10 +147,10 @@
     boards[k] = { sec, shared: !!shared };
   });
 
-  // záložky (zbraně / vozidla); bez JS jsou vidět obě tabule pod sebou
+  // záložky (zbraně / vozidla / výdělky); bez JS jsou vidět obě tabule pod sebou
   const tabs = $('.tl__tabs'); if (!tabs) return;
   const show = (k) => { Object.entries(boards).forEach(([kk, b]) => (b.sec.hidden = kk !== k)); $$('[data-tl-tab]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.tlTab === k))); };
   tabs.hidden = false;
   $$('[data-tl-tab]').forEach((b) => (b.onclick = () => { show(b.dataset.tlTab); history.replaceState(null, '', location.pathname + location.search + '#tl-' + b.dataset.tlTab); }));
-  const h = hashArgs(); show(h.v || location.hash === '#tl-v' ? 'v' : 'w');
+  const h = hashArgs(), want = Object.keys(boards).find((k) => h[k] || location.hash === '#tl-' + k); show(want || 'w');
 })();

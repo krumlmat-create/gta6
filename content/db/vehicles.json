@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "sources": [
   {
    "title": "GTABase – fastest cars ranked (Speed rating)",
@@ -64,6 +64,10 @@
   {
    "title": "RankedBoost – fastest cars",
    "url": "https://rankedboost.com/gta/fastest-cars/"
+  },
+  {
+   "title": "MetaForge – GTA 6 vehicle database (ratings of 240+ vehicles)",
+   "url": "https://metaforge.app/gta-6/database/vehicles?page=2"
   }
  ],
  "statsNote": {
@@ -2937,6 +2941,1568 @@
    "sources": [
     "https://allthings.how/games/gta-6/best-cars/",
     "https://meowdb.com/gta6/best-cars"
+   ]
+  },
+  {
+   "id": "bf-greta",
+   "name": "BF Greta",
+   "manufacturer": "BF",
+   "class": "sedan",
+   "speed": 4.3,
+   "acceleration": 4.7,
+   "braking": null,
+   "handling": 4.1,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=2"
+   ]
+  },
+  {
+   "id": "willard-grouse-92",
+   "name": "'92 Willard Grouse",
+   "manufacturer": "Willard",
+   "class": "sedan",
+   "speed": 4.1,
+   "acceleration": 3.8,
+   "braking": null,
+   "handling": 3.1,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=2"
+   ]
+  },
+  {
+   "id": "declasse-impaler-80",
+   "name": "'80 Declasse Impaler",
+   "manufacturer": "Declasse",
+   "class": "sedan",
+   "speed": 4.1,
+   "acceleration": 4.0,
+   "braking": null,
+   "handling": 3.4,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=2"
+   ]
+  },
+  {
+   "id": "declasse-impaler-sz-95",
+   "name": "'95 Declasse Impaler SZ",
+   "manufacturer": "Declasse",
+   "class": "sedan",
+   "speed": 4.5,
+   "acceleration": 4.8,
+   "braking": null,
+   "handling": 3.8,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=2"
+   ]
+  },
+  {
+   "id": "vapid-lowline",
+   "name": "Vapid Lowline",
+   "manufacturer": "Vapid",
+   "class": "sedan",
+   "speed": 4.8,
+   "acceleration": 5.6,
+   "braking": null,
+   "handling": 4.5,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=2"
+   ]
+  },
+  {
+   "id": "declasse-parkland-71",
+   "name": "'71 Declasse Parkland",
+   "manufacturer": "Declasse",
+   "class": "sedan",
+   "speed": 3.5,
+   "acceleration": 3.3,
+   "braking": null,
+   "handling": 3.2,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=2"
+   ]
+  },
+  {
+   "id": "albany-primo",
+   "name": "Albany Primo",
+   "manufacturer": "Albany",
+   "class": "sedan",
+   "speed": 4.0,
+   "acceleration": 4.1,
+   "braking": null,
+   "handling": 3.0,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=2"
+   ]
+  },
+  {
+   "id": "benefactor-schafter-s",
+   "name": "Benefactor Schafter S",
+   "manufacturer": "Benefactor",
+   "class": "sedan",
+   "speed": 4.8,
+   "acceleration": 5.7,
+   "braking": null,
+   "handling": 4.4,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=2"
+   ]
+  },
+  {
+   "id": "vapid-stanier-g2",
+   "name": "Vapid Stanier G2",
+   "manufacturer": "Vapid",
+   "class": "sedan",
+   "speed": 4.5,
+   "acceleration": 4.7,
+   "braking": null,
+   "handling": 4.2,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=2"
+   ]
+  },
+  {
+   "id": "obey-tailgater-s",
+   "name": "Obey Tailgater S",
+   "manufacturer": "Obey",
+   "class": "sedan",
+   "speed": 4.8,
+   "acceleration": 5.9,
+   "braking": null,
+   "handling": 4.4,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=2"
+   ]
+  },
+  {
+   "id": "willard-transient",
+   "name": "Willard Transient",
+   "manufacturer": "Willard",
+   "class": "sedan",
+   "speed": 4.8,
+   "acceleration": 5.2,
+   "braking": null,
+   "handling": 3.9,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=2"
+   ]
+  },
+  {
+   "id": "gallivanter-baller",
+   "name": "Gallivanter Baller",
+   "manufacturer": "Gallivanter",
+   "class": "suv",
+   "speed": 5.1,
+   "acceleration": 6.2,
+   "braking": null,
+   "handling": 4.4,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=2"
+   ]
+  },
+  {
+   "id": "albany-cavalcade-xl",
+   "name": "Albany Cavalcade XL",
+   "manufacturer": "Albany",
+   "class": "suv",
+   "speed": 4.7,
+   "acceleration": 5.8,
+   "braking": null,
+   "handling": 4.2,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=2"
+   ]
+  },
+  {
+   "id": "canis-crawler-82",
+   "name": "'82 Canis Crawler",
+   "manufacturer": "Canis",
+   "class": "suv",
+   "speed": 2.7,
+   "acceleration": 3.0,
+   "braking": null,
+   "handling": 3.3,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=2"
+   ]
+  },
+  {
+   "id": "bravado-dorado",
+   "name": "Bravado Dorado",
+   "manufacturer": "Bravado",
+   "class": "suv",
+   "speed": 3.7,
+   "acceleration": 3.6,
+   "braking": null,
+   "handling": 3.1,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=2"
+   ]
+  },
+  {
+   "id": "declasse-granger-3600lx",
+   "name": "Declasse Granger 3600LX",
+   "manufacturer": "Declasse",
+   "class": "suv",
+   "speed": 4.0,
+   "acceleration": 4.5,
+   "braking": null,
+   "handling": 3.8,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=2"
+   ]
+  },
+  {
+   "id": "annis-hellion-95",
+   "name": "'95 Annis Hellion",
+   "manufacturer": "Annis",
+   "class": "suv",
+   "speed": 3.1,
+   "acceleration": 3.4,
+   "braking": null,
+   "handling": 3.0,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=2"
+   ]
+  },
+  {
+   "id": "canis-kamacho",
+   "name": "Canis Kamacho",
+   "manufacturer": "Canis",
+   "class": "suv",
+   "speed": 3.7,
+   "acceleration": 4.7,
+   "braking": null,
+   "handling": 3.4,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=2"
+   ]
+  },
+  {
+   "id": "dundreary-landstalker-xl",
+   "name": "Dundreary Landstalker XL",
+   "manufacturer": "Dundreary",
+   "class": "suv",
+   "speed": 4.4,
+   "acceleration": 5.2,
+   "braking": null,
+   "handling": 3.9,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=2"
+   ]
+  },
+  {
+   "id": "canis-mesa",
+   "name": "Canis Mesa",
+   "manufacturer": "Canis",
+   "class": "suv",
+   "speed": 4.4,
+   "acceleration": 5.4,
+   "braking": null,
+   "handling": 3.2,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=2"
+   ]
+  },
+  {
+   "id": "vapid-montagne",
+   "name": "Vapid Montagne",
+   "manufacturer": "Vapid",
+   "class": "suv",
+   "speed": 4.0,
+   "acceleration": 4.6,
+   "braking": null,
+   "handling": 4.0,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=2"
+   ]
+  },
+  {
+   "id": "vapid-montagne-xl",
+   "name": "Vapid Montagne XL",
+   "manufacturer": "Vapid",
+   "class": "suv",
+   "speed": 3.8,
+   "acceleration": 3.7,
+   "braking": null,
+   "handling": 3.5,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=2"
+   ]
+  },
+  {
+   "id": "benefactor-xls",
+   "name": "Benefactor XLS",
+   "manufacturer": "Benefactor",
+   "class": "suv",
+   "speed": 4.4,
+   "acceleration": 5.3,
+   "braking": null,
+   "handling": 4.2,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=2"
+   ]
+  },
+  {
+   "id": "declasse-burrito-98",
+   "name": "'98 Declasse Burrito",
+   "manufacturer": "Declasse",
+   "class": "van",
+   "speed": 3.4,
+   "acceleration": 3.8,
+   "braking": null,
+   "handling": 3.4,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=2"
+   ]
+  },
+  {
+   "id": "osprey-journey-78",
+   "name": "'78 Osprey Journey",
+   "manufacturer": "Osprey",
+   "class": "van",
+   "speed": 2.4,
+   "acceleration": 1.8,
+   "braking": null,
+   "handling": 2.5,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=2"
+   ]
+  },
+  {
+   "id": "willard-moocher-83",
+   "name": "'83 Willard Moocher",
+   "manufacturer": "Willard",
+   "class": "van",
+   "speed": 2.5,
+   "acceleration": 1.4,
+   "braking": null,
+   "handling": 2.8,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=4"
+   ]
+  },
+  {
+   "id": "vapid-guardian-tx2",
+   "name": "Vapid Guardian TX2",
+   "manufacturer": "Vapid",
+   "class": "truck",
+   "speed": 2.6,
+   "acceleration": 2.1,
+   "braking": null,
+   "handling": 2.6,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "A work or service vehicle: it turns up in traffic or at depots, building sites and service bases. Steal it to drive it. Heavy and service vehicles often cannot be registered, so do not count on keeping it in a garage.",
+    "cs": "Pracovní nebo služební vozidlo: potkáš ho v provozu nebo v depech, na stavbách a základnách služeb. Ukradni ho a jeď. Těžká a služební vozidla často nejde zaregistrovat, takže nepočítej s tím, že si ho necháš v garáži."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=4"
+   ]
+  },
+  {
+   "id": "cartright-hauler",
+   "name": "Cartright Hauler",
+   "manufacturer": "Cartright",
+   "class": "truck",
+   "speed": 2.1,
+   "acceleration": 1.4,
+   "braking": null,
+   "handling": 2.3,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "A work or service vehicle: it turns up in traffic or at depots, building sites and service bases. Steal it to drive it. Heavy and service vehicles often cannot be registered, so do not count on keeping it in a garage.",
+    "cs": "Pracovní nebo služební vozidlo: potkáš ho v provozu nebo v depech, na stavbách a základnách služeb. Ukradni ho a jeď. Těžká a služební vozidla často nejde zaregistrovat, takže nepočítej s tím, že si ho necháš v garáži."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=4"
+   ]
+  },
+  {
+   "id": "maibatsu-iota",
+   "name": "Maibatsu Iota",
+   "manufacturer": "Maibatsu",
+   "class": "truck",
+   "speed": 2.6,
+   "acceleration": 2.2,
+   "braking": null,
+   "handling": 2.6,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "A work or service vehicle: it turns up in traffic or at depots, building sites and service bases. Steal it to drive it. Heavy and service vehicles often cannot be registered, so do not count on keeping it in a garage.",
+    "cs": "Pracovní nebo služební vozidlo: potkáš ho v provozu nebo v depech, na stavbách a základnách služeb. Ukradni ho a jeď. Těžká a služební vozidla často nejde zaregistrovat, takže nepočítej s tím, že si ho necháš v garáži."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=4"
+   ]
+  },
+  {
+   "id": "jobuilt-mb2-10",
+   "name": "JoBuilt MB2-10",
+   "manufacturer": "JoBuilt",
+   "class": "truck",
+   "speed": 1.8,
+   "acceleration": 1.4,
+   "braking": null,
+   "handling": 2.2,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "A work or service vehicle: it turns up in traffic or at depots, building sites and service bases. Steal it to drive it. Heavy and service vehicles often cannot be registered, so do not count on keeping it in a garage.",
+    "cs": "Pracovní nebo služební vozidlo: potkáš ho v provozu nebo v depech, na stavbách a základnách služeb. Ukradni ho a jeď. Těžká a služební vozidla často nejde zaregistrovat, takže nepočítej s tím, že si ho necháš v garáži."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=4"
+   ]
+  },
+  {
+   "id": "maibatsu-mule",
+   "name": "Maibatsu Mule",
+   "manufacturer": "Maibatsu",
+   "class": "truck",
+   "speed": 2.6,
+   "acceleration": 1.9,
+   "braking": null,
+   "handling": 2.5,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "A work or service vehicle: it turns up in traffic or at depots, building sites and service bases. Steal it to drive it. Heavy and service vehicles often cannot be registered, so do not count on keeping it in a garage.",
+    "cs": "Pracovní nebo služební vozidlo: potkáš ho v provozu nebo v depech, na stavbách a základnách služeb. Ukradni ho a jeď. Těžká a služební vozidla často nejde zaregistrovat, takže nepočítej s tím, že si ho necháš v garáži."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=4"
+   ]
+  },
+  {
+   "id": "mtl-packer",
+   "name": "MTL Packer",
+   "manufacturer": "MTL",
+   "class": "truck",
+   "speed": 2.6,
+   "acceleration": 1.7,
+   "braking": null,
+   "handling": 2.2,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "A work or service vehicle: it turns up in traffic or at depots, building sites and service bases. Steal it to drive it. Heavy and service vehicles often cannot be registered, so do not count on keeping it in a garage.",
+    "cs": "Pracovní nebo služební vozidlo: potkáš ho v provozu nebo v depech, na stavbách a základnách služeb. Ukradni ho a jeď. Těžká a služební vozidla často nejde zaregistrovat, takže nepočítej s tím, že si ho necháš v garáži."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=4"
+   ]
+  },
+  {
+   "id": "jobuilt-phantom-custom-81",
+   "name": "'81 JoBuilt Phantom Custom",
+   "manufacturer": "JoBuilt",
+   "class": "truck",
+   "speed": 2.0,
+   "acceleration": 1.5,
+   "braking": null,
+   "handling": 2.2,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "A work or service vehicle: it turns up in traffic or at depots, building sites and service bases. Steal it to drive it. Heavy and service vehicles often cannot be registered, so do not count on keeping it in a garage.",
+    "cs": "Pracovní nebo služební vozidlo: potkáš ho v provozu nebo v depech, na stavbách a základnách služeb. Ukradni ho a jeď. Těžká a služební vozidla často nejde zaregistrovat, takže nepočítej s tím, že si ho necháš v garáži."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=4"
+   ]
+  },
+  {
+   "id": "interstate-yankee-80",
+   "name": "'80 Interstate Yankee",
+   "manufacturer": "Interstate",
+   "class": "utility",
+   "speed": 2.6,
+   "acceleration": 1.9,
+   "braking": null,
+   "handling": 3.1,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "A work or service vehicle: it turns up in traffic or at depots, building sites and service bases. Steal it to drive it. Heavy and service vehicles often cannot be registered, so do not count on keeping it in a garage.",
+    "cs": "Pracovní nebo služební vozidlo: potkáš ho v provozu nebo v depech, na stavbách a základnách služeb. Ukradni ho a jeď. Těžká a služební vozidla často nejde zaregistrovat, takže nepočítej s tím, že si ho necháš v garáži."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=4"
+   ]
+  },
+  {
+   "id": "hauners-brigade",
+   "name": "Hauners Brigade",
+   "manufacturer": "Hauners",
+   "class": "emergency",
+   "speed": 1.6,
+   "acceleration": 1.1,
+   "braking": null,
+   "handling": 1.9,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "A work or service vehicle: it turns up in traffic or at depots, building sites and service bases. Steal it to drive it. Heavy and service vehicles often cannot be registered, so do not count on keeping it in a garage.",
+    "cs": "Pracovní nebo služební vozidlo: potkáš ho v provozu nebo v depech, na stavbách a základnách služeb. Ukradni ho a jeď. Těžká a služební vozidla často nejde zaregistrovat, takže nepočítej s tím, že si ho necháš v garáži."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=4"
+   ]
+  },
+  {
+   "id": "brute-police-riot",
+   "name": "Brute Police Riot",
+   "manufacturer": "Brute",
+   "class": "emergency",
+   "speed": 2.4,
+   "acceleration": 2.0,
+   "braking": null,
+   "handling": 2.8,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "A work or service vehicle: it turns up in traffic or at depots, building sites and service bases. Steal it to drive it. Heavy and service vehicles often cannot be registered, so do not count on keeping it in a garage.",
+    "cs": "Pracovní nebo služební vozidlo: potkáš ho v provozu nebo v depech, na stavbách a základnách služeb. Ukradni ho a jeď. Těžká a služební vozidla často nejde zaregistrovat, takže nepočítej s tím, že si ho necháš v garáži."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=4"
+   ]
+  },
+  {
+   "id": "stanley-furrow-tc-2350",
+   "name": "Stanley Furrow TC 2350",
+   "manufacturer": "Stanley",
+   "class": "utility",
+   "speed": 1.0,
+   "acceleration": 0.3,
+   "braking": null,
+   "handling": 1.0,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "A work or service vehicle: it turns up in traffic or at depots, building sites and service bases. Steal it to drive it. Heavy and service vehicles often cannot be registered, so do not count on keeping it in a garage.",
+    "cs": "Pracovní nebo služební vozidlo: potkáš ho v provozu nebo v depech, na stavbách a základnách služeb. Ukradni ho a jeď. Těžká a služební vozidla často nejde zaregistrovat, takže nepočítej s tím, že si ho necháš v garáži."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=4"
+   ]
+  },
+  {
+   "id": "whiffler-dashound",
+   "name": "Whiffler Dashound",
+   "manufacturer": "Whiffler",
+   "class": "transport",
+   "speed": 2.0,
+   "acceleration": 1.3,
+   "braking": null,
+   "handling": 2.1,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "A work or service vehicle: it turns up in traffic or at depots, building sites and service bases. Steal it to drive it. Heavy and service vehicles often cannot be registered, so do not count on keeping it in a garage.",
+    "cs": "Pracovní nebo služební vozidlo: potkáš ho v provozu nebo v depech, na stavbách a základnách služeb. Ukradni ho a jeď. Těžká a služební vozidla často nejde zaregistrovat, takže nepočítej s tím, že si ho necháš v garáži."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=4"
+   ]
+  },
+  {
+   "id": "brute-rental-bus",
+   "name": "Brute Rental Bus",
+   "manufacturer": "Brute",
+   "class": "transport",
+   "speed": 2.7,
+   "acceleration": 2.4,
+   "braking": null,
+   "handling": 2.8,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "A work or service vehicle: it turns up in traffic or at depots, building sites and service bases. Steal it to drive it. Heavy and service vehicles often cannot be registered, so do not count on keeping it in a garage.",
+    "cs": "Pracovní nebo služební vozidlo: potkáš ho v provozu nebo v depech, na stavbách a základnách služeb. Ukradni ho a jeď. Těžká a služební vozidla často nejde zaregistrovat, takže nepočítej s tím, že si ho necháš v garáži."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=4"
+   ]
+  },
+  {
+   "id": "sirius-transgressor-67",
+   "name": "'67 Sirius Transgressor",
+   "manufacturer": "Sirius",
+   "class": "muscle",
+   "speed": 4.5,
+   "acceleration": 5.1,
+   "braking": null,
+   "handling": 3.3,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=4"
+   ]
+  },
+  {
+   "id": "vapid-riata-70",
+   "name": "'70 Vapid Riata",
+   "manufacturer": "Vapid",
+   "class": "offroad",
+   "speed": 2.8,
+   "acceleration": 2.6,
+   "braking": null,
+   "handling": 3.2,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=4"
+   ]
+  },
+  {
+   "id": "schyster-deviant-72",
+   "name": "'72 Schyster Deviant",
+   "manufacturer": "Schyster",
+   "class": "muscle",
+   "speed": 5.1,
+   "acceleration": 5.2,
+   "braking": null,
+   "handling": 3.7,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=4"
+   ]
+  },
+  {
+   "id": "pfister-growler",
+   "name": "Pfister Growler",
+   "manufacturer": "Pfister",
+   "class": "sports",
+   "speed": 5.5,
+   "acceleration": 6.3,
+   "braking": null,
+   "handling": 6.8,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=4"
+   ]
+  },
+  {
+   "id": "mtl-pumper",
+   "name": "MTL Pumper",
+   "manufacturer": "MTL",
+   "class": "emergency",
+   "speed": 2.5,
+   "acceleration": 1.8,
+   "braking": null,
+   "handling": 2.1,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "A work or service vehicle: it turns up in traffic or at depots, building sites and service bases. Steal it to drive it. Heavy and service vehicles often cannot be registered, so do not count on keeping it in a garage.",
+    "cs": "Pracovní nebo služební vozidlo: potkáš ho v provozu nebo v depech, na stavbách a základnách služeb. Ukradni ho a jeď. Těžká a služební vozidla často nejde zaregistrovat, takže nepočítej s tím, že si ho necháš v garáži."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=4"
+   ]
+  },
+  {
+   "id": "willard-trotter-95",
+   "name": "'95 Willard Trotter",
+   "manufacturer": "Willard",
+   "class": "van",
+   "speed": 2.4,
+   "acceleration": 1.6,
+   "braking": null,
+   "handling": 2.8,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=4"
+   ]
+  },
+  {
+   "id": "declasse-impaler-20",
+   "name": "'20 Declasse Impaler",
+   "manufacturer": "Declasse",
+   "class": "sedan",
+   "speed": 4.6,
+   "acceleration": 5.3,
+   "braking": null,
+   "handling": 3.9,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=4"
+   ]
+  },
+  {
+   "id": "albany-hermes-50",
+   "name": "'50 Albany Hermes",
+   "manufacturer": "Albany",
+   "class": "muscle",
+   "speed": 5.5,
+   "acceleration": 6.1,
+   "braking": null,
+   "handling": 3.8,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=4"
+   ]
+  },
+  {
+   "id": "declasse-bobcat-500-55",
+   "name": "'55 Declasse Bobcat 500",
+   "manufacturer": "Declasse",
+   "class": "muscle",
+   "speed": 3.0,
+   "acceleration": 2.6,
+   "braking": null,
+   "handling": 3.1,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=4"
+   ]
+  },
+  {
+   "id": "vapid-slamvan-56",
+   "name": "'56 Vapid Slamvan",
+   "manufacturer": "Vapid",
+   "class": "muscle",
+   "speed": 3.2,
+   "acceleration": 3.1,
+   "braking": null,
+   "handling": 3.2,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=4"
+   ]
+  },
+  {
+   "id": "albany-devanity-59",
+   "name": "'59 Albany Devanity",
+   "manufacturer": "Albany",
+   "class": "muscle",
+   "speed": 4.4,
+   "acceleration": 4.5,
+   "braking": null,
+   "handling": 3.2,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=4"
+   ]
+  },
+  {
+   "id": "sirius-sungrazer-61",
+   "name": "'61 Sirius Sungrazer",
+   "manufacturer": "Sirius",
+   "class": "sedan",
+   "speed": 3.6,
+   "acceleration": 3.6,
+   "braking": null,
+   "handling": 3.3,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=4"
+   ]
+  },
+  {
+   "id": "invetero-coquette-64",
+   "name": "'64 Invetero Coquette",
+   "manufacturer": "Invetero",
+   "class": "muscle",
+   "speed": 5.9,
+   "acceleration": 5.7,
+   "braking": null,
+   "handling": 3.3,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=4"
+   ]
+  },
+  {
+   "id": "declasse-yosemite-67",
+   "name": "'67 Declasse Yosemite",
+   "manufacturer": "Declasse",
+   "class": "muscle",
+   "speed": 3.7,
+   "acceleration": 3.5,
+   "braking": null,
+   "handling": 3.4,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=4"
+   ]
+  },
+  {
+   "id": "bravado-gauntlet-custom-69",
+   "name": "'69 Bravado Gauntlet Custom",
+   "manufacturer": "Bravado",
+   "class": "muscle",
+   "speed": 5.4,
+   "acceleration": 5.0,
+   "braking": null,
+   "handling": 3.6,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=4"
+   ]
+  },
+  {
+   "id": "karin-rebel-84",
+   "name": "'84 Karin Rebel",
+   "manufacturer": "Karin",
+   "class": "truck",
+   "speed": 3.8,
+   "acceleration": 4.4,
+   "braking": null,
+   "handling": 3.4,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=4"
+   ]
+  },
+  {
+   "id": "schyster-woodland-85",
+   "name": "'85 Schyster Woodland",
+   "manufacturer": "Schyster",
+   "class": "sedan",
+   "speed": 3.8,
+   "acceleration": 3.4,
+   "braking": null,
+   "handling": 3.3,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=4"
+   ]
+  },
+  {
+   "id": "dundreary-arcturus-93",
+   "name": "'93 Dundreary Arcturus",
+   "manufacturer": "Dundreary",
+   "class": "coupe",
+   "speed": 4.7,
+   "acceleration": 5.0,
+   "braking": null,
+   "handling": 3.6,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=4"
+   ]
+  },
+  {
+   "id": "obey-8f-drafter",
+   "name": "Obey 8F Drafter",
+   "manufacturer": "Obey",
+   "class": "coupe",
+   "speed": 5.3,
+   "acceleration": 6.6,
+   "braking": null,
+   "handling": 5.0,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=4"
+   ]
+  },
+  {
+   "id": "whiffler-airport-bus",
+   "name": "Whiffler Airport Bus",
+   "manufacturer": "Whiffler",
+   "class": "transport",
+   "speed": 2.1,
+   "acceleration": 1.4,
+   "braking": null,
+   "handling": 2.1,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "A work or service vehicle: it turns up in traffic or at depots, building sites and service bases. Steal it to drive it. Heavy and service vehicles often cannot be registered, so do not count on keeping it in a garage.",
+    "cs": "Pracovní nebo služební vozidlo: potkáš ho v provozu nebo v depech, na stavbách a základnách služeb. Ukradni ho a jeď. Těžká a služební vozidla často nejde zaregistrovat, takže nepočítej s tím, že si ho necháš v garáži."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=4"
+   ]
+  },
+  {
+   "id": "vapid-shuttle",
+   "name": "Vapid Shuttle",
+   "manufacturer": "Vapid",
+   "class": "van",
+   "speed": 2.9,
+   "acceleration": 3.1,
+   "braking": null,
+   "handling": 3.6,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=4"
+   ]
+  },
+  {
+   "id": "benefactor-spritz",
+   "name": "Benefactor Spritz",
+   "manufacturer": "Benefactor",
+   "class": "van",
+   "speed": 2.3,
+   "acceleration": 2.2,
+   "braking": null,
+   "handling": 2.8,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=5"
+   ]
+  },
+  {
+   "id": "bravado-gresley-xt",
+   "name": "Bravado Gresley XT",
+   "manufacturer": "Bravado",
+   "class": "suv",
+   "speed": 4.3,
+   "acceleration": 5.6,
+   "braking": null,
+   "handling": 4.0,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=5"
+   ]
+  },
+  {
+   "id": "karin-vivanite",
+   "name": "Karin Vivanite",
+   "manufacturer": "Karin",
+   "class": "van",
+   "speed": 4.5,
+   "acceleration": 4.2,
+   "braking": null,
+   "handling": 4.0,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=5"
+   ]
+  },
+  {
+   "id": "whiffler-bus",
+   "name": "Whiffler Bus",
+   "manufacturer": "Whiffler",
+   "class": "transport",
+   "speed": 2.1,
+   "acceleration": 1.4,
+   "braking": null,
+   "handling": 2.1,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "A work or service vehicle: it turns up in traffic or at depots, building sites and service bases. Steal it to drive it. Heavy and service vehicles often cannot be registered, so do not count on keeping it in a garage.",
+    "cs": "Pracovní nebo služební vozidlo: potkáš ho v provozu nebo v depech, na stavbách a základnách služeb. Ukradni ho a jeď. Těžká a služební vozidla často nejde zaregistrovat, takže nepočítej s tím, že si ho necháš v garáži."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=5"
+   ]
+  },
+  {
+   "id": "jobuilt-rubble",
+   "name": "JoBuilt Rubble",
+   "manufacturer": "JoBuilt",
+   "class": "truck",
+   "speed": 2.4,
+   "acceleration": 2.0,
+   "braking": null,
+   "handling": 2.9,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "A work or service vehicle: it turns up in traffic or at depots, building sites and service bases. Steal it to drive it. Heavy and service vehicles often cannot be registered, so do not count on keeping it in a garage.",
+    "cs": "Pracovní nebo služební vozidlo: potkáš ho v provozu nebo v depech, na stavbách a základnách služeb. Ukradni ho a jeď. Těžká a služební vozidla často nejde zaregistrovat, takže nepočítej s tím, že si ho necháš v garáži."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=5"
+   ]
+  },
+  {
+   "id": "interstate-ambulance",
+   "name": "Interstate Ambulance",
+   "manufacturer": "Interstate",
+   "class": "emergency",
+   "speed": 2.8,
+   "acceleration": 2.3,
+   "braking": null,
+   "handling": 3.0,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "A work or service vehicle: it turns up in traffic or at depots, building sites and service bases. Steal it to drive it. Heavy and service vehicles often cannot be registered, so do not count on keeping it in a garage.",
+    "cs": "Pracovní nebo služební vozidlo: potkáš ho v provozu nebo v depech, na stavbách a základnách služeb. Ukradni ho a jeď. Těžká a služební vozidla často nejde zaregistrovat, takže nepočítej s tím, že si ho necháš v garáži."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=5"
+   ]
+  },
+  {
+   "id": "interstate-stockade-99",
+   "name": "'99 Interstate Stockade",
+   "manufacturer": "Interstate",
+   "class": "emergency",
+   "speed": 2.4,
+   "acceleration": 1.4,
+   "braking": null,
+   "handling": 2.9,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "A work or service vehicle: it turns up in traffic or at depots, building sites and service bases. Steal it to drive it. Heavy and service vehicles often cannot be registered, so do not count on keeping it in a garage.",
+    "cs": "Pracovní nebo služební vozidlo: potkáš ho v provozu nebo v depech, na stavbách a základnách služeb. Ukradni ho a jeď. Těžká a služební vozidla často nejde zaregistrovat, takže nepočítej s tím, že si ho necháš v garáži."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=5"
+   ]
+  },
+  {
+   "id": "karin-intruder",
+   "name": "Karin Intruder",
+   "manufacturer": "Karin",
+   "class": "sedan",
+   "speed": 5.5,
+   "acceleration": 5.8,
+   "braking": null,
+   "handling": 3.8,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=5"
+   ]
+  },
+  {
+   "id": "mtl-cr5013",
+   "name": "MTL CR5013",
+   "manufacturer": "MTL",
+   "class": "utility",
+   "speed": 0.3,
+   "acceleration": 0.1,
+   "braking": null,
+   "handling": 0.4,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "A work or service vehicle: it turns up in traffic or at depots, building sites and service bases. Steal it to drive it. Heavy and service vehicles often cannot be registered, so do not count on keeping it in a garage.",
+    "cs": "Pracovní nebo služební vozidlo: potkáš ho v provozu nebo v depech, na stavbách a základnách služeb. Ukradni ho a jeď. Těžká a služební vozidla často nejde zaregistrovat, takže nepočítej s tím, že si ho necháš v garáži."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=5"
+   ]
+  },
+  {
+   "id": "vapid-marshall",
+   "name": "Vapid Marshall",
+   "manufacturer": "Vapid",
+   "class": "offroad",
+   "speed": 3.3,
+   "acceleration": 4.1,
+   "braking": null,
+   "handling": 2.7,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=6"
+   ]
+  },
+  {
+   "id": "bravado-swamp-blaster",
+   "name": "Bravado Swamp Blaster",
+   "manufacturer": "Bravado",
+   "class": "offroad",
+   "speed": 1.7,
+   "acceleration": 2.9,
+   "braking": null,
+   "handling": 2.1,
+   "seats": null,
+   "price": null,
+   "how": {
+    "en": "Steal one off the streets of Leonida (carjack the driver or take a parked car), then register it as your own. Scan it with WAiNK first to see its tracker.",
+    "cs": "Ukradni ho v ulicích Leonidy (carjack nebo zaparkované auto) a pak ho zaregistruj. Předem ho naskenuj přes WAiNK a zjisti, jaký má tracker."
+   },
+   "unique": false,
+   "edition": null,
+   "status": "reported",
+   "sources": [
+    "https://metaforge.app/gta-6/database/vehicles?page=6"
    ]
   }
  ]
