@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-31",
  "articles": [
   {
    "id": "mission-welcome-to-vice-city",
@@ -2668,6 +2668,44 @@
     {
      "type": "h",
      "text": {
+      "en": "Secret: run Gil over for a different phone call",
+      "cs": "Tajemství: přejeď Gila a telefonát dopadne jinak"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "The mission hides an optional twist most players never see. Right after Jason and Lucia rip the safe out through the wall of the mansion, the getaway starts – but you can ignore it. If you go back and kill Gil Reynolds, the phone call that wraps up the mission changes.",
+      "cs": "Mise skrývá nepovinnou odbočku, kterou většina hráčů nikdy neuvidí. Hned potom, co Jason s Lucií vytrhnou sejf zdí vily, začne útěk – ten ale můžeš ignorovat. Když se vrátíš a Gila Reynoldse zabiješ, telefonát, kterým mise končí, proběhne jinak."
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Once the safe is out of the wall, don't drive off. Back up and turn the vehicle around – Jason will urge you to get moving.",
+       "cs": "Jakmile je sejf venku ze zdi, neodjížděj. Couvni a otoč auto – Jason tě bude popohánět."
+      },
+      {
+       "en": "Drive back onto the property with the safe still in tow and run Gil over.",
+       "cs": "S připojeným sejfem vjeď zpátky na pozemek a Gila přejeď."
+      },
+      {
+       "en": "Then carry on with the mission.",
+       "cs": "Pak pokračuj v misi."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Normally Nicole has a heated call with Gil about the stolen safe. After his death she's on the line with his wife Cindy instead, learns what happened in the middle of the call, points out that Gil left other assets and signs off with a dry 'enjoy widowhood'. Dexerto and Game Rant credit the find to xGarbett (December 30); neither mentions a different reward or any penalty.",
+      "cs": "Normálně se Nicole s Gilem kvůli ukradenému sejfu po telefonu hádá. Po jeho smrti ale mluví s jeho ženou Cindy, uprostřed hovoru se dozví, co se stalo, připomene jí, že Gil zanechal i jiný majetek, a rozloučí se suchým „enjoy widowhood“ (užij si vdovství). Dexerto i Game Rant objev připisují uživateli xGarbett (30. prosince); žádný z nich nezmiňuje jinou odměnu ani postih."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
       "en": "Rewards and unlocks",
       "cs": "Odměny a odemknutí"
      }
@@ -2692,9 +2730,17 @@
     {
      "title": "KeenGamer - GTA 6 walkthrough, all chapters and story missions",
      "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    },
+    {
+     "title": "Dexerto – GTA 6 Chapter 3 has a secret character death cutscene that most players completely missed (December 30, 2026)",
+     "url": "https://www.dexerto.com/gta/gta-6-chapter-3-has-a-secret-character-death-cutscene-that-most-players-completely-missed-3440312/"
+    },
+    {
+     "title": "Game Rant – GTA 6 Chapter 3 character has a secret death cutscene that most players will never see (December 30, 2026)",
+     "url": "https://gamerant.com/gta-6-chapter-3-gil-reynolds-death-cutscene/"
     }
    ],
-   "updated": "2026-11-28"
+   "updated": "2026-12-31"
   },
   {
    "id": "mission-cooties",

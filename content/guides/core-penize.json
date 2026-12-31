@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "articles": [
   {
    "id": "how-money-works-in-gta-6-cash-stash",
@@ -1146,6 +1146,63 @@
       "en": "The mission unlocks right before the point where the story barrels toward the ending. If you want to farm before the finale, make a manual save first.",
       "cs": "Mise se odemyká těsně před bodem, odkud se příběh řítí ke konci. Pokud chceš farmit před finále, udělej si předtím ruční uložení."
      }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Shooting the Ocean Beach Fleeca vault open (glitch)",
+      "cs": "Trezor Fleeca v Ocean Beach otevřený střelbou (glitch)"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Since a clip spread on December 29, players have been opening one vault without the armored truck – and before the vault mission even unlocks. Game Rant (in two articles), Power Up Gaming and Handheld Guru describe the same trick: you shoot the vault door's handle until the door swings open. So far it only works at the Fleeca in Ocean Beach; other vaults, including bigger Fleeca branches, didn't open in Game Rant's tests.",
+      "cs": "Od 29. prosince, kdy se rozšířilo video, hráči otevírají jeden trezor bez obrněného vozu – a ještě dřív, než se mise s trezory odemkne. Game Rant (ve dvou článcích), Power Up Gaming a Handheld Guru popisují stejný trik: střílíš do kliky dveří trezoru, dokud se dveře neotevřou. Zatím funguje jen ve Fleeca v Ocean Beach; jiné trezory včetně větších poboček Fleeca se v testech Game Rantu neotevřely."
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Bring an SMG or an assault rifle with plenty of ammo – single shots and pistols don't work. Game Rant's tester also brought the Snap Gun, the Dye Pack Jammer and a suppressed long gun.",
+       "cs": "Vezmi si samopal nebo útočnou pušku s dostatkem nábojů – jednotlivé rány ani pistole nefungují. Tester Game Rantu měl s sebou i Snap Gun, Dye Pack Jammer a dlouhou zbraň s tlumičem."
+      },
+      {
+       "en": "Go in through the back door, deal with the guards nearby and make your way to the vault room.",
+       "cs": "Vejdi zadními dveřmi, poraď si se strážnými poblíž a dostaň se do místnosti s trezorem."
+      },
+      {
+       "en": "Stand in the corner right next to the vault door, so you can aim at the tip of the handle at an angle.",
+       "cs": "Postav se do rohu těsně vedle dveří trezoru, abys mohl mířit šikmo na konec kliky."
+      },
+      {
+       "en": "Hold the trigger on the tip of the handle. Each burst nudges the door a little further open.",
+       "cs": "Drž spoušť na konci kliky. Každá dávka dveře o kousek pootevře."
+      },
+      {
+       "en": "As soon as you can see the inner side of the door, shoot that to swing it fully open. Don't change your aim while it's moving, or it can close again.",
+       "cs": "Jakmile uvidíš vnitřní stranu dveří, střílej do ní, aby se otevřely úplně. Během pohybu neměň směr míření, jinak se můžou zase zavřít."
+      },
+      {
+       "en": "Grab the cash. The code for the safe inside is shown on a monitor in the security room.",
+       "cs": "Seber hotovost. Kód k sejfu uvnitř najdeš na monitoru v místnosti ostrahy."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Game Rant got about $40,000 in Chapter 2 and about $80,000 late in the game, not counting the safe. Players quoted by Power Up Gaming and Handheld Guru report $80,000 to just over $100,000 per run. Your bag can fill up, so bring your partner to carry the rest. Bank cash comes as marked bills, which you can only fence once you have the Dye Pack Jammer.",
+      "cs": "Game Rant ve 2. kapitole získal asi 40 000 $ a v pozdní fázi hry asi 80 000 $, bez sejfu. Hráči, které citují Power Up Gaming a Handheld Guru, hlásí 80 000 $ až něco přes 100 000 $ za jeden pokus. Taška se může zaplnit, tak vezmi partnera, ať odnese zbytek. Peníze z banky jsou označené bankovky (marked bills), které prodáš až s Dye Pack Jammer."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "The alarm still goes off, so expect the police once you start bagging cash and plan your escape. Reports on how reliable the trick is are mixed, the guides differ on details such as where to stand and which gun to use, and Rockstar can patch it in any update.",
+      "cs": "Alarm se pořád spustí, takže jakmile začneš brát peníze, počítej s policií a naplánuj si útěk. Zprávy o spolehlivosti triku se různí, návody se liší v detailech, jako je postoj nebo zbraň, a Rockstar ho může kterýmkoli updatem opravit."
+     }
     }
    ],
    "sources": [
@@ -1160,10 +1217,31 @@
     {
      "title": "AlcastHQ – GTA 6 Robberies",
      "url": "https://alcasthq.com/gta-6-robberies/"
+    },
+    {
+     "title": "Game Rant – How to open the Fleeca Bank vault in GTA 6 with gunfire (December 30, 2026)",
+     "url": "https://gamerant.com/gta-6-fleeca-bank-vault-glitch-how-open/"
+    },
+    {
+     "title": "Game Rant – GTA 6's new bank vault trick could unlock bigger heist payouts (December 30, 2026)",
+     "url": "https://gamerant.com/gta-6-bank-vault-no-armored-truck-trick"
+    },
+    {
+     "title": "Power Up Gaming – GTA 6 players discover glitch to get inside bank vaults (December 30, 2026)",
+     "url": "https://powerupgaming.co.uk/2026/12/30/gta-6-glitch-to-get-inside-bank-vaults/"
+    },
+    {
+     "title": "Handheld Guru – GTA 6 players crack Fleeca Bank vaults with a submachine gun (December 30, 2026)",
+     "url": "https://handheld.guru/gta-6-fleeca-bank-vault-glitch-submachine-gun-exploit/"
     }
    ],
-   "updated": "2026-11-28",
-   "legacyId": "bankovni-trezory"
+   "updated": "2026-12-31",
+   "legacyId": "bankovni-trezory",
+   "related": [
+    "gta-6-bank-locations-all-22-bank-jobs-payouts",
+    "how-launder-marked-bills-gta-6",
+    "how-fence-stolen-loot-gta-6"
+   ]
   },
   {
    "id": "gta-6-fence-locations-and-loot-bags",

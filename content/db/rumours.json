@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "sources": [
   "https://www.vice.com/en/article/gta-6-pc-release-date-ps5-controller-rumor/",
   "https://www.dexerto.com/gta/gta-6-pc-speculation-picks-up-after-rockstar-test-apps-appear-on-steam-3435338/",
@@ -236,6 +236,16 @@
    "note": {"en": "The headline rests on Alinea Analytics' estimate of 65.4 million copies by 28 December. Wolf's Gaming Blog compared that with older published totals for other games and put GTA 6 around ninth – that's the blog's own comparison, not a ranking by Alinea or Take-Two. Take-Two's latest official figures are from 20 November.", "cs": "Titulek stojí na odhadu Alinea Analytics, podle kterého se do 28. prosince prodalo 65,4 milionu kopií. Wolf's Gaming Blog ho porovnal se staršími zveřejněnými součty jiných her a zařadil GTA 6 zhruba na deváté místo – jde o vlastní srovnání blogu, ne o žebříček Alinea ani Take-Two. Poslední oficiální čísla Take-Two jsou z 20. listopadu."},
    "guide": "gta-6-sales-and-records-3-79-billion",
    "sources": ["https://alineaanalytics.substack.com/p/who-won-holiday-week-on-xbox-playstation", "https://wolfsgamingblog.com/2026/12/29/gta-6-has-reportedly-become-one-of-the-10-best-selling-games-of-all-time/", "https://www.invenglobal.com/articles/30614/over-22-million-a-day-gta-6-dominates-christmas-week-on-playstation-and-xbox-alinea-estimates"]
+  },
+  {
+   "id": "other-relationship-decay-halved",
+   "topic": "other",
+   "state": "leak",
+   "date": "2026-12-31",
+   "claim": {"en": "A recent update quietly halved how long Jason and Lucia's relationship holds before it drops", "cs": "Nedávný update potichu zkrátil na polovinu dobu, po kterou vztah Jasona a Lucie vydrží, než začne klesat"},
+   "note": {"en": "Dataminer Tex2 wrote on GTAForums on 28 December that the decay timer fell from 6 to 3 in-game hours (about 15 real minutes), that many activities give fewer points and that skipping time can cost points. Game Rant, GTA BOOM and others repeated it, but Rockstar hasn't confirmed it, no patch notes mention it and nobody has published test results yet. GTA BOOM notes that the post reads more like a player's observation than a datamine.", "cs": "Dataminer Tex2 28. prosince napsal na GTAForums, že časovač úbytku klesl ze 6 na 3 herní hodiny (asi 15 skutečných minut), že řada aktivit dává méně bodů a že přeskakování času může body ubrat. Převzaly to Game Rant, GTA BOOM a další, Rockstar to ale nepotvrdil, žádné poznámky k patchům to nezmiňují a výsledky testů zatím nikdo nezveřejnil. GTA BOOM upozorňuje, že příspěvek působí spíš jako postřeh hráče než jako datamining."},
+   "guide": "jason-and-lucia-s-relationship-in-gta-6",
+   "sources": ["https://gamerant.com/gta-6-update-secret-changes-jason-lucia-relationship/", "https://www.gtaboom.com/keeping-jason-and-lucia-happy-in-gta-6-reportedly-just-got-harder-09ba", "https://screenrant.com/gta-6-update-latest-jason-lucia-relationship-changes/", "https://www.keengamer.com/articles/news/gta-6-update-quietly-nerfs-jason-and-lucias-relationship-system-dataminer-says/"]
   }
  ]
 }

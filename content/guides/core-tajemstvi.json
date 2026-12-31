@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "articles": [
   {
    "id": "gta-6-collectibles-and-100-completion-exactly",
@@ -8146,6 +8146,457 @@
     }
    ],
    "updated": "2026-12-30"
+  },
+  {
+   "id": "gta-6-secret-weapons-warehouse-bluegrass-free-guns-armor",
+   "slug": {
+    "en": "gta-6-secret-weapons-warehouse-bluegrass-free-guns-armor",
+    "cs": "tajny-sklad-zbrani-v-gta-6-bluegrass-zbrane-a-vesty-zdarma"
+   },
+   "chapter": "tajemstvi",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 secret weapons warehouse: how to get into the Bluegrass hangar for free guns and body armor",
+    "cs": "Tajný sklad zbraní v GTA 6: jak se dostat do hangáru v Bluegrass pro zbraně a vesty zdarma"
+   },
+   "summary": {
+    "en": "A locked hangar under the railroad bridge in Bluegrass, south-west of Vice City's airport, holds 11 guns, grenades, knives and body armor that come back every in-game day. Where it is, the character-switch trick that opens it and the excavator alternative.",
+    "cs": "Zamčený hangár pod železničním mostem v Bluegrass jihozápadně od letiště Vice City skrývá 11 zbraní, granáty, nože a neprůstřelné vesty, které se každý herní den doplní. Kde je, jak ho otevře trik s přepínáním postav a co zkusit s bagrem."
+   },
+   "tags": [
+    "bluegrass",
+    "vice-dale",
+    "weapons",
+    "body-armor",
+    "glitch",
+    "character-switch",
+    "secret",
+    "free"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "10 min",
+    "cs": "10 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "In Bluegrass, in the south of Vice-Dale County, a construction site under a railroad bridge hides a hangar-like building with big blue sliding doors. They're locked and no marker or mission leads there, but a character-switch trick opens them – and inside is a free armory: eleven guns, grenades, knives and black body armor for both Jason and Lucia.",
+      "cs": "V Bluegrass na jihu okresu Vice-Dale County stojí na staveništi pod železničním mostem budova připomínající hangár s velkými modrými posuvnými vraty. Jsou zamčená a nevede k nim žádná značka ani mise, otevře je ale trik s přepínáním postav – a uvnitř čeká zbrojnice zdarma: jedenáct zbraní, granáty, nože a černé neprůstřelné vesty pro Jasona i Lucii."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where to find it",
+      "cs": "Kde sklad najdeš"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Area: Bluegrass, South Vice-Dale County – south-west of Vice City International Airport and north of Hamlet Correctional Institution.",
+       "cs": "Oblast: Bluegrass v South Vice-Dale County – jihozápadně od letiště Vice City International Airport a severně od věznice Hamlet Correctional Institution."
+      },
+      {
+       "en": "Look for the construction site directly under the railroad bridge. If you get lost, follow the tracks.",
+       "cs": "Hledej staveniště přímo pod železničním mostem. Když zabloudíš, jdi podél kolejí."
+      },
+      {
+       "en": "Landmarks: a building with 'FOR SALE' painted on its wall stands next to the site, and the warehouse itself has large blue sliding doors.",
+       "cs": "Orientační body: vedle staveniště stojí budova s nápisem „FOR SALE“ namalovaným na zdi a samotný sklad má velká modrá posuvná vrata."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "How to open the doors",
+      "cs": "Jak otevřít vrata"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "You need free switching between Jason and Lucia, which opens up in Chapter 2. Bring both of them to the warehouse.",
+       "cs": "Potřebuješ volné přepínání mezi Jasonem a Lucií, které se otevře ve 2. kapitole. Přiveď k hangáru oba."
+      },
+      {
+       "en": "Stand right against the blue sliding doors.",
+       "cs": "Postav se těsně k modrým posuvným vratům."
+      },
+      {
+       "en": "Switch to the other character (D-pad Right – some guides say to hold it together with R1 / RB), then switch back. Keep alternating.",
+       "cs": "Přepni na druhou postavu (šipka doprava – podle některých návodů ji drž spolu s R1 / RB) a pak zpátky. Střídej dál."
+      },
+      {
+       "en": "After several switches the doors slide open. There's no fixed number of tries, and once they're open they stay open.",
+       "cs": "Po několika přepnutích se vrata odsunou. Pevný počet pokusů neexistuje, a jakmile se otevřou, zůstanou otevřená."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "If switching doesn't do it, Patch Crazy and KeenGamer describe a second way in: get into the excavator parked by the road and ram the doors or the wall with its arm. Power Up Gaming says the excavator and a forklift only work for some players, and TechJuice couldn't get the forklift to work at all.",
+      "cs": "Když přepínání nezabírá, Patch Crazy a KeenGamer popisují druhou cestu: nasedni do bagru u silnice a vraž do vrat nebo do zdi jeho ramenem. Podle Power Up Gaming bagr i vidlicový vozík fungují jen některým hráčům a TechJuice se to s vozíkem vůbec nepovedlo."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What's inside",
+      "cs": "Co je uvnitř"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Type",
+       "cs": "Typ"
+      },
+      {
+       "en": "What you get",
+       "cs": "Co dostaneš"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Assault rifles",
+        "cs": "Útočné pušky"
+       },
+       {
+        "en": "Kozlov KZ-59, Duke 556, Vom Feuer VF-G1",
+        "cs": "Kozlov KZ-59, Duke 556, Vom Feuer VF-G1"
+       }
+      ],
+      [
+       {
+        "en": "Rifle",
+        "cs": "Puška"
+       },
+       {
+        "en": "Hillinger M306 TMR",
+        "cs": "Hillinger M306 TMR"
+       }
+      ],
+      [
+       {
+        "en": "SMGs",
+        "cs": "Samopaly"
+       },
+       {
+        "en": "Vom Feuer VF5, PD-90, Schlamm DW-9",
+        "cs": "Vom Feuer VF5, PD-90, Schlamm DW-9"
+       }
+      ],
+      [
+       {
+        "en": "Shotgun",
+        "cs": "Brokovnice"
+       },
+       {
+        "en": "Girardi Super 400",
+        "cs": "Girardi Super 400"
+       }
+      ],
+      [
+       {
+        "en": "Pistols",
+        "cs": "Pistole"
+       },
+       {
+        "en": "Schlamm DRX, Duke 1922, Fairview Kalinga .50",
+        "cs": "Schlamm DRX, Duke 1922, Fairview Kalinga .50"
+       }
+      ],
+      [
+       {
+        "en": "Other gear",
+        "cs": "Další výbava"
+       },
+       {
+        "en": "Knives, grenades and black body armor for both characters",
+        "cs": "Nože, granáty a černé neprůstřelné vesty pro obě postavy"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "The guns are ordinary models, not unique variants: despite the 'modded weapons' headlines, GamingHQ and Power Up Gaming point out there's nothing special to collect. The draw is the price – everything is free, and the stock comes back every in-game day, so you can return to top up grenades and armor. Power Up Gaming adds that the Hillinger M306 TMR otherwise only unlocks after 42 gold medals at the shooting ranges.",
+      "cs": "Jde o běžné modely, ne o unikátní varianty: navzdory titulkům o „upravených zbraních“ GamingHQ i Power Up Gaming upozorňují, že tu není nic zvláštního ke sbírání. Lákavá je cena – všechno je zdarma a zásoby se každý herní den obnoví, takže se můžeš vracet pro granáty a vesty. Power Up Gaming dodává, že Hillinger M306 TMR se jinak odemkne až po 42 zlatých medailích na střelnicích."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Go early. Later in the story there are stretches when you can't switch characters freely, and the trick won't work then – open the doors as soon as switching is available.",
+      "cs": "Přijď brzy. Později v příběhu jsou úseky, kdy postavy volně přepínat nejde, a trik pak nefunguje – otevři vrata, jakmile je přepínání k dispozici."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "This is an exploit, not an intended unlock, and Rockstar can close it in any update. Players found it in mid-December, after patch 1.003.001, and guides still listed it on December 29.",
+      "cs": "Jde o exploit, ne o zamýšlené odemčení, a Rockstar ho může kterýmkoli updatem zavřít. Hráči ho našli v polovině prosince, tedy po patchi 1.003.001, a návody ho uváděly ještě 29. prosince."
+     }
+    }
+   ],
+   "related": [
+    "how-switch-between-jason-and-lucia-gta-6",
+    "how-equip-body-armor-gta-6",
+    "vid-free-weapons-and-gear-chapter-1",
+    "best-weapons-in-gta-6-by-game-stage",
+    "rare-vehicles-and-unique-weapons-in-gta-6",
+    "all-24-ammu-nation-stores-gta-6-by-county"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer – GTA 6: 7 secret interiors, hidden locations and rewards (December 29, 2026)",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-7-secret-interiors-hidden-locations-and-rewards/"
+    },
+    {
+     "title": "GAMES.GG – Grand Theft Auto 6 secret warehouse location: free weapons in Bluegrass (December 19, 2026)",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-warehouse-location-free-weapons-bluegrass/"
+    },
+    {
+     "title": "Power Up Gaming – GTA 6 glitch lets you enter a warehouse full of weapons (December 19, 2026)",
+     "url": "https://powerupgaming.co.uk/2026/12/19/gta-6-glitch-enter-warehouse-full-of-weapons/"
+    },
+    {
+     "title": "Patch Crazy – Secret Bluegrass warehouse location in GTA 6 (December 21, 2026)",
+     "url": "https://patchcrazy.co.uk/secret-bluegrass-warehouse-location-in-gta-6/"
+    },
+    {
+     "title": "GamingHQ – GTA 6 hidden weapons warehouse (December 15, 2026)",
+     "url": "https://gaminghq.eu/2026/12/15/gta-6-hidden-weapons-warehouse/"
+    },
+    {
+     "title": "TechJuice – Secret warehouse in GTA 6 gives players free weapons and tactical gear (December 16, 2026)",
+     "url": "https://www.techjuice.pk/secret-warehouse-in-gta-6-gives-players-free-modded-weapons-tactical-gear/"
+    }
+   ],
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "gta-6-undaunted-yacht-crashed-drug-plane-double-cross-vatra",
+   "slug": {
+    "en": "gta-6-undaunted-yacht-crashed-drug-plane-double-cross-vatra",
+    "cs": "jachta-undaunted-v-gta-6-letadlo-s-drogami-a-double-cross-vatra"
+   },
+   "chapter": "tajemstvi",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 Undaunted yacht: the crashed drug plane's notebook, the cartel loot and the Double Cross Vatra",
+    "cs": "Jachta Undaunted v GTA 6: zápisník z havarovaného letadla, kořist kartelu a Double Cross Vatra"
+   },
+   "summary": {
+    "en": "A drug plane wrecked in the Pelican Valley swamp leaves a notebook pointing out to sea west of Bobcat Key. There the abandoned yacht Undaunted holds cash, a bag of bills and three drug packages, and a unique Vatra SMG lies on the seabed below. How to find all of it.",
+    "cs": "Letadlo s drogami havarované v bažině Pelican Valley zanechalo zápisník, který ukazuje na moře západně od Bobcat Key. Tam kotví opuštěná jachta Undaunted s hotovostí, taškou bankovek a třemi balíky drog a na dně pod ní leží unikátní samopal Vatra. Jak to všechno najít."
+   },
+   "tags": [
+    "bobcat-key",
+    "pelican-valley",
+    "grassrivers",
+    "yacht",
+    "boat",
+    "diving",
+    "vatra",
+    "weapon-variant",
+    "secret",
+    "free"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "20 min",
+    "cs": "20 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "The Undaunted is a small side mystery with no marker. A drug-run plane has crashed in the swamps of Pelican Valley, and the dead pilot's notebook lays out the rest of the trip: land at the airstrip by Bobcat Key, take a quad bike to the bay, then a boat west to the yacht Undaunted to do a deal with the Colombians. The yacht is still out there, abandoned, with bodies in the water around it and the loot still on board.",
+      "cs": "Undaunted je malá vedlejší záhada bez značky na mapě. V bažinách Pelican Valley se zřítilo letadlo s drogami a zápisník mrtvého pilota popisuje zbytek cesty: přistát na letišti u Bobcat Key, dojet na čtyřkolce k zátoce a lodí vyrazit na západ k jachtě Undaunted, kde měl proběhnout obchod s Kolumbijci. Jachta tam pořád kotví, opuštěná, kolem ní plavou těla a kořist je stále na palubě."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "The crashed plane (optional)",
+      "cs": "Havarované letadlo (nepovinné)"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Head into the Grassrivers swamp north-west of Key Lento, between Gullet Marsh and Wetman Bay. The wreck lies on the western side of Pelican Valley, and an airboat is the easiest way through.",
+       "cs": "Vydej se do bažin Grassrivers severozápadně od Key Lento, mezi Gullet Marsh a Wetman Bay. Vrak leží na západní straně Pelican Valley a nejsnáz se k němu dostaneš na airboatu."
+      },
+      {
+       "en": "Pick up the drug packages lying around the wreck – AltChar counted two bricks of cocaine.",
+       "cs": "Seber balíky drog rozházené kolem vraku – AltChar napočítal dvě cihly kokainu."
+      },
+      {
+       "en": "Read the pilot's notebook by the cockpit (Triangle / Y). Its sketch only shows a cross out at sea west of Bobcat Key, not an exact spot.",
+       "cs": "U kokpitu si přečti pilotův zápisník (trojúhelník / Y). Náčrtek ukazuje jen křížek na moři západně od Bobcat Key, ne přesné místo."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "The plane is optional: you can sail straight to the yacht, and the guides agree you don't need to read the notebook first.",
+      "cs": "Letadlo není povinné: k jachtě můžeš vyplout rovnou a návody se shodnou, že zápisník předem číst nemusíš."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "How to find the Undaunted",
+      "cs": "Jak najít Undaunted"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Go to Bobcat Key on the west coast of the Grassrivers. A small boat with a yellow canopy is moored in the cove by the little airfield – or bring your own.",
+       "cs": "Jeď na Bobcat Key na západním pobřeží Grassrivers. V zátoce u malého letiště kotví člun se žlutou stříškou – nebo připluj vlastní lodí."
+      },
+      {
+       "en": "Sail due west into the Gulf of Leonida. The yacht sits a fair way offshore, so keep going.",
+       "cs": "Pluj přímo na západ do Gulf of Leonida. Jachta kotví dost daleko od břehu, tak vytrvej."
+      },
+      {
+       "en": "On the map, look for a darker blue oval patch of sea west of the island – the yacht is in its southern half.",
+       "cs": "Na mapě hledej tmavší modrý ovál moře západně od ostrova – jachta je v jeho jižní polovině."
+      },
+      {
+       "en": "Climb aboard from the swim platform at the stern.",
+       "cs": "Na palubu vylez po koupací plošině na zádi."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "From a helicopter in daylight the black-and-white hull is easy to spot (Sortiraparis, KeenGamer). If you go by boat at night, the boat's headlight helps (AltChar).",
+      "cs": "Z vrtulníku za dne černobílý trup snadno zahlédneš (Sortiraparis, KeenGamer). Když pluješ v noci, pomůže světlomet lodi (AltChar)."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What's on board",
+      "cs": "Co je na palubě"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Cash on the tables and counters, with more below deck – the guides give no exact amount.",
+       "cs": "Hotovost na stolech a pultech a další dole v podpalubí – přesnou částku návody neuvádějí."
+      },
+      {
+       "en": "A stash bag full of bills below deck (Sortiraparis, KeenGamer).",
+       "cs": "Dole v podpalubí taška plná bankovek (Sortiraparis, KeenGamer)."
+      },
+      {
+       "en": "Three drug packages on the upper deck – every guide agrees on that.",
+       "cs": "Tři balíky drog na horní palubě – na tom se shodnou všechny návody."
+      },
+      {
+       "en": "Bodies of cartel members floating in the water around the yacht. None of the guides mentions guards or enemies.",
+       "cs": "Kolem jachty plavou ve vodě těla členů kartelu. Stráže ani nepřátele žádný návod nezmiňuje."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Drugs and bagged loot only turn into money at a fence. KeenGamer puts the yacht haul at more than $10,000 once sold. AltChar kept its five bricks (two from the plane, three from the yacht) and sold them in Chapter 4 to Tyrone in La Perle, the best buyer for narcotics, at $1,600 each – $8,000 plus the cash. The early fences near Key Lento pay much less.",
+      "cs": "Drogy a obsah tašky se v peníze promění až u překupníka. KeenGamer odhaduje kořist z jachty po prodeji na víc než 10 000 $. AltChar si svých pět cihel (dvě z letadla, tři z jachty) nechal a ve 4. kapitole je prodal Tyronovi v La Perle, který za narkotika platí nejlíp, po 1 600 $ za kus – celkem 8 000 $ plus hotovost. Raní překupníci u Key Lento platí mnohem méně."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "The Double Cross Vatra",
+      "cs": "Double Cross Vatra"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "On the seabed below the yacht lies the Double Cross Vatra, a weathered variant of the BZI Vatra SMG (GameRiv lists a 36-round magazine). GameRiv puts it straight under the three floating bodies, Sortiraparis right under the hull – either way it is a short dive down from the yacht.",
+      "cs": "Na mořském dně pod jachtou leží Double Cross Vatra, ošlehaná varianta samopalu BZI Vatra (GameRiv uvádí zásobník na 36 nábojů). GameRiv ji umisťuje přímo pod tři plovoucí těla, Sortiraparis přímo pod trup – v obou případech jde o krátký ponor kousek od jachty."
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Put on scuba gear before you jump in (our guide to Kenton's diving explains how to get it).",
+       "cs": "Než skočíš do vody, nasaď potápěčskou výstroj (jak ji získat, popisuje náš návod ke Kentonovu potápění)."
+      },
+      {
+       "en": "Dive straight down by the bodies next to the yacht and pick the gun up from the seabed.",
+       "cs": "Ponoř se kolmo dolů u těl vedle jachty a seber zbraň ze dna."
+      },
+      {
+       "en": "Free a weapon slot first if your loadout is full (Sortiraparis), and make a manual save once you have it (GameRiv).",
+       "cs": "Jestli máš plnou výbavu, uvolni si předtím místo na zbraň (Sortiraparis), a jakmile ji máš, ulož si hru ručně (GameRiv)."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Sortiraparis notes that for some players the door under the yacht's bridge stays locked.",
+      "cs": "Sortiraparis upozorňuje, že některým hráčům zůstanou dveře pod můstkem jachty zamčené."
+     }
+    }
+   ],
+   "related": [
+    "vid-hidden-weapon-variants-chapter-1-names",
+    "kenton-diving-treasure-shipwrecks-gta-6",
+    "how-get-a-boat-gta-6",
+    "gta-6-marinas-docks-and-where-to-find-boats",
+    "how-fence-stolen-loot-gta-6",
+    "gta-6-cocaine-flamingos-how-to-spot-them"
+   ],
+   "sources": [
+    {
+     "title": "KeenGamer – GTA 6: 7 secret interiors, hidden locations and rewards (December 29, 2026)",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-7-secret-interiors-hidden-locations-and-rewards/"
+    },
+    {
+     "title": "GameRiv – GTA 6: Don't miss this secret SMG beneath the Undaunted yacht (December 11, 2026)",
+     "url": "https://gameriv.com/gta-6-crashed-plane-note-double-cross-vatra-location/"
+    },
+    {
+     "title": "AltChar – Grand Theft Auto 6: how to find the crashed drug plane and its hidden cocaine yacht (December 4, 2026)",
+     "url": "https://www.altchar.com/guides/grand-theft-auto-6-how-to-find-the-crashed-drug-plane-and-its-hidden-cocaine-yacht-auOLF1R05PeV"
+    },
+    {
+     "title": "Sortiraparis – Yacht Undaunted in GTA 6: location, loot and the secret weapon beneath the hull (updated December 14, 2026)",
+     "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/gaming/articles/361214-empty-yacht-in-gta-6-where-to-find-the-undaunted-the-abandoned-yacht-west-of-bobcat-key"
+    }
+   ],
+   "updated": "2026-12-31"
   }
  ]
 }

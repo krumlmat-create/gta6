@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-31",
  "articles": [
   {
    "id": "jason-duval-and-lucia-caminos-who-are-gta",
@@ -757,6 +757,52 @@
      }
     },
     {
+     "type": "h",
+     "text": {
+      "en": "Reported change: the bond now fades twice as fast",
+      "cs": "Hlášená změna: vztah teď slábne dvakrát rychleji"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "On December 28 the dataminer Tex2 wrote on GTAForums that a recent update quietly made the relationship harder to keep up. Game Rant, GTA BOOM, ScreenRant and KeenGamer passed on his findings, but Rockstar hasn't confirmed them, the official patch notes mention nothing of the kind and no outlet has published its own test yet.",
+      "cs": "Dataminer Tex2 28. prosince napsal na GTAForums, že nedávný update potichu ztížil udržování vztahu. Jeho zjištění převzaly Game Rant, GTA BOOM, ScreenRant a KeenGamer, Rockstar je ale nepotvrdil, oficiální poznámky k patchům nic takového nezmiňují a žádný web zatím nezveřejnil vlastní test."
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "The decay timer – how long the bond holds before it starts losing points – dropped from 6 to 3 in-game hours, about 15 real minutes instead of 30.",
+       "cs": "Časovač úbytku – jak dlouho vztah vydrží, než začne ztrácet body – klesl ze 6 na 3 herní hodiny, tedy zhruba na 15 skutečných minut místo 30."
+      },
+      {
+       "en": "Many shared activities now give fewer points. Tex2 didn't say which ones or by how much.",
+       "cs": "Řada společných aktivit teď dává méně bodů. Které a o kolik, Tex2 neuvedl."
+      },
+      {
+       "en": "The timer pauses while you're at home, and a Check In resets it.",
+       "cs": "Doma se časovač zastaví a Check In ho vynuluje."
+      },
+      {
+       "en": "After the couple splits up, Check In only appears after about 15 real minutes – by then you've already lost 5 points.",
+       "cs": "Když se dvojice rozdělí, Check In se objeví až zhruba po 15 skutečných minutách – a to už přijdeš o 5 bodů."
+      },
+      {
+       "en": "Skipping time by sleeping or through missions can cost points too.",
+       "cs": "Body můžeš ztratit i tím, že čas přeskočíš spánkem nebo misemi."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "If the claims hold, Rockstar's own advice matters even more: check in as soon as the option appears and answer texts. Spend downtime at home, where the timer pauses, rather than skipping hours.",
+      "cs": "Pokud tvrzení sedí, rada Rockstaru platí o to víc: dej Check In, jakmile se nabídne, a odpovídej na zprávy. Volný čas trav doma, kde se časovač zastaví, a hodiny raději nepřeskakuj."
+     }
+    },
+    {
      "type": "warn",
      "text": {
       "en": "Your relationship level is one of the main factors that decide the ending. A poor relationship leads to worse endings.",
@@ -796,12 +842,29 @@
     {
      "title": "VGC – The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6's ending, GTA 4 influences, and more (December 22, 2026)",
      "url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/"
+    },
+    {
+     "title": "Game Rant – GTA 6 update made secret changes to Jason and Lucia relationship (December 29, 2026)",
+     "url": "https://gamerant.com/gta-6-update-secret-changes-jason-lucia-relationship/"
+    },
+    {
+     "title": "GTA BOOM – Keeping Jason and Lucia happy in GTA 6 reportedly just got harder (December 30, 2026)",
+     "url": "https://www.gtaboom.com/keeping-jason-and-lucia-happy-in-gta-6-reportedly-just-got-harder-09ba"
+    },
+    {
+     "title": "ScreenRant – GTA 6's latest update apparently made a key change Rockstar didn't tell us about (December 30, 2026)",
+     "url": "https://screenrant.com/gta-6-update-latest-jason-lucia-relationship-changes/"
+    },
+    {
+     "title": "KeenGamer – GTA 6 update quietly nerfs Jason and Lucia's relationship system, dataminer says (December 30, 2026)",
+     "url": "https://www.keengamer.com/articles/news/gta-6-update-quietly-nerfs-jason-and-lucias-relationship-system-dataminer-says/"
     }
    ],
-   "updated": "2026-12-24",
+   "updated": "2026-12-31",
    "legacyId": "vztah-jason-lucia",
    "related": [
-    "gta-6-no-post-game-rockstar-explains-ending"
+    "gta-6-no-post-game-rockstar-explains-ending",
+    "gta-6-patch-history-and-official-patch-notes"
    ]
   },
   {
