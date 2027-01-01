@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-31",
  "sources": [
   {
    "title": "MetaForge – best weapons and prices",
@@ -27,8 +27,8 @@
   }
  ],
  "statsNote": {
-  "en": "Damage, Accuracy and Range are the in-game 0–10 ratings for the base weapon with no attachments; the game also shows a Handling rating, which is given in each note because there is no Fire Rate stat in the sources, so fireRate is null. Where two sources disagree by more than a few tenths the value is left null. Magazine sizes come from one stats table. Prices are Ammu-Nation prices where known; many weapons have no verified price yet. Throwables and melee weapons are listed by name only because no stats have been published.",
-  "cs": "Damage, Accuracy a Range jsou hodnocení 0–10 ze hry pro základní zbraň bez doplňků; hra ukazuje i hodnocení Handling, které je uvedené v poznámce u každé zbraně, protože zdroje statistiku Fire Rate nemají, a proto je fireRate null. Pokud se dva zdroje liší o víc než pár desetin, hodnota zůstává null. Velikosti zásobníků jsou z jedné tabulky. Ceny jsou ceny z Ammu-Nation, pokud jsou známé; u řady zbraní zatím ověřená cena chybí. Vrhací zbraně a zbraně na blízko jsou uvedené jen jménem, protože statistiky nejsou zveřejněné."
+  "en": "Damage, Accuracy, Range and Handling are the in-game 0–10 ratings for the base weapon with no attachments. There is no Fire Rate stat in the sources, so fireRate is null. Where two sources disagree by more than a few tenths the value is left null (for Handling the range is then given in the note). Magazine sizes come from one stats table. Prices are Ammu-Nation prices where known; many weapons have no verified price yet. Throwables and melee weapons are listed by name only because no stats have been published.",
+  "cs": "Damage, Accuracy, Range a Handling jsou hodnocení 0–10 ze hry pro základní zbraň bez doplňků. Statistiku Fire Rate zdroje nemají, proto je fireRate null. Pokud se dva zdroje liší o víc než pár desetin, hodnota zůstává null (u Handlingu je pak rozpětí uvedené v poznámce). Velikosti zásobníků jsou z jedné tabulky. Ceny jsou ceny z Ammu-Nation, pokud jsou známé; u řady zbraní zatím ověřená cena chybí. Vrhací zbraně a zbraně na blízko jsou uvedené jen jménem, protože statistiky nejsou zveřejněné."
  },
  "items": [
   {
@@ -39,6 +39,7 @@
    "fireRate": null,
    "accuracy": 3.0,
    "range": 3.0,
+   "handling": 9.0,
    "magazine": 8,
    "price": null,
    "where": {
@@ -68,6 +69,7 @@
    "fireRate": null,
    "accuracy": 4.2,
    "range": 3.8,
+   "handling": 8.5,
    "magazine": 17,
    "price": null,
    "where": {
@@ -97,6 +99,7 @@
    "fireRate": null,
    "accuracy": 5.2,
    "range": 4.4,
+   "handling": 8.4,
    "magazine": 15,
    "price": null,
    "where": {
@@ -126,6 +129,7 @@
    "fireRate": null,
    "accuracy": 4.4,
    "range": 4.8,
+   "handling": 8.2,
    "magazine": 30,
    "price": null,
    "where": {
@@ -154,11 +158,12 @@
    "fireRate": null,
    "accuracy": 4.8,
    "range": 4.6,
+   "handling": 8.0,
    "magazine": 8,
    "price": null,
    "where": {
-    "en": "Not confirmed yet – we'll add it once verified.",
-    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+    "en": "Free in the secret weapons warehouse in Bluegrass (character-switch trick, restocks every in-game day); shop availability not confirmed yet.",
+    "cs": "Zdarma v tajném skladu zbraní v Bluegrass (trik s přepínáním postav, zásoby se každý herní den obnoví); dostupnost v obchodech zatím nepotvrzená."
    },
    "slot": {
     "en": "Short weapon (handgun)",
@@ -172,7 +177,10 @@
    "status": "confirmed",
    "sources": [
     "https://metaforge.app/gta-6/best-weapons-gta-6",
-    "https://playday.one/2026/11/18/all-weapons-in-gta-6/"
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-warehouse-location-free-weapons-bluegrass/",
+    "https://gaminghq.eu/2026/12/15/gta-6-hidden-weapons-warehouse/",
+    "https://www.keengamer.com/articles/guides/gta-6-7-secret-interiors-hidden-locations-and-rewards/"
    ]
   },
   {
@@ -183,11 +191,12 @@
    "fireRate": null,
    "accuracy": null,
    "range": 5.0,
+   "handling": null,
    "magazine": 7,
    "price": null,
    "where": {
-    "en": "Not confirmed yet – we'll add it once verified.",
-    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+    "en": "Free in the secret weapons warehouse in Bluegrass (character-switch trick, restocks every in-game day); shop availability not confirmed yet.",
+    "cs": "Zdarma v tajném skladu zbraní v Bluegrass (trik s přepínáním postav, zásoby se každý herní den obnoví); dostupnost v obchodech zatím nepotvrzená."
    },
    "slot": {
     "en": "Short weapon (handgun)",
@@ -201,7 +210,10 @@
    "status": "confirmed",
    "sources": [
     "https://metaforge.app/gta-6/best-weapons-gta-6",
-    "https://playday.one/2026/11/18/all-weapons-in-gta-6/"
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-warehouse-location-free-weapons-bluegrass/",
+    "https://gaminghq.eu/2026/12/15/gta-6-hidden-weapons-warehouse/",
+    "https://www.keengamer.com/articles/guides/gta-6-7-secret-interiors-hidden-locations-and-rewards/"
    ]
   },
   {
@@ -212,6 +224,7 @@
    "fireRate": null,
    "accuracy": 4.5,
    "range": 5.5,
+   "handling": 8.0,
    "magazine": 6,
    "price": null,
    "where": {
@@ -240,6 +253,7 @@
    "fireRate": null,
    "accuracy": 5.0,
    "range": 4.5,
+   "handling": 8.6,
    "magazine": 6,
    "price": null,
    "where": {
@@ -268,6 +282,7 @@
    "fireRate": null,
    "accuracy": null,
    "range": null,
+   "handling": null,
    "magazine": 6,
    "price": null,
    "where": {
@@ -297,6 +312,7 @@
    "fireRate": null,
    "accuracy": 5.4,
    "range": 6.0,
+   "handling": 7.8,
    "magazine": 6,
    "price": null,
    "where": {
@@ -318,6 +334,66 @@
    ]
   },
   {
+   "id": "schlamm-drx",
+   "name": "Schlamm DRX",
+   "category": "pistol",
+   "damage": 4.0,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "handling": null,
+   "magazine": null,
+   "price": 2100,
+   "where": {
+    "en": "Any Ammu-Nation, $2,100.",
+    "cs": "V každém Ammu-Nation, 2 100 $."
+   },
+   "slot": {
+    "en": "Short weapon (handgun)",
+    "cs": "Krátká zbraň (pistole)"
+   },
+   "note": {
+    "en": "Pistol; the most expensive standard handgun. Damage from one source; Accuracy, Range and Handling are not published by two sources yet.",
+    "cs": "Pistole; nejdražší běžná pistole. Damage z jednoho zdroje; Accuracy, Range a Handling zatím dva zdroje nezveřejnily."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+    "https://alcasthq.com/gta-6-weapons-list/"
+   ]
+  },
+  {
+   "id": "wortham-wcr1",
+   "name": "Wortham WCR1",
+   "category": "pistol",
+   "damage": 2.2,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "handling": null,
+   "magazine": null,
+   "price": 600,
+   "where": {
+    "en": "Ammu-Nation, $600, once more of the store's stock unlocks (sources differ on what unlocks it: buying a few guns or progress).",
+    "cs": "Ammu-Nation, 600 $, až se odemkne větší nabídka obchodu (zdroje se liší v tom, co ji odemkne: nákup několika zbraní, nebo postup hrou)."
+   },
+   "slot": {
+    "en": "Short weapon (handgun)",
+    "cs": "Krátká zbraň (pistole)"
+   },
+   "note": {
+    "en": "Compact revolver; the cheapest handgun. Damage from one source; Accuracy, Range and Handling are not published by two sources yet.",
+    "cs": "Kompaktní revolver; nejlevnější krátká zbraň. Damage z jednoho zdroje; Accuracy, Range a Handling zatím dva zdroje nezveřejnily."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+    "https://alcasthq.com/gta-6-weapons-list/"
+   ]
+  },
+  {
    "id": "vom-feuer-vf5",
    "name": "Vom Feuer VF5",
    "category": "smg",
@@ -325,11 +401,12 @@
    "fireRate": null,
    "accuracy": 5.0,
    "range": 4.5,
+   "handling": 6.7,
    "magazine": 30,
    "price": null,
    "where": {
-    "en": "Not confirmed yet – we'll add it once verified.",
-    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+    "en": "Free in the secret weapons warehouse in Bluegrass (character-switch trick, restocks every in-game day); shop availability not confirmed yet.",
+    "cs": "Zdarma v tajném skladu zbraní v Bluegrass (trik s přepínáním postav, zásoby se každý herní den obnoví); dostupnost v obchodech zatím nepotvrzená."
    },
    "slot": {
     "en": "Not verified",
@@ -343,7 +420,10 @@
    "status": "reported",
    "sources": [
     "https://playday.one/2026/11/18/all-weapons-in-gta-6/",
-    "https://www.dexerto.com/wikis/gta-6/weapons/"
+    "https://www.dexerto.com/wikis/gta-6/weapons/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-warehouse-location-free-weapons-bluegrass/",
+    "https://gaminghq.eu/2026/12/15/gta-6-hidden-weapons-warehouse/",
+    "https://www.keengamer.com/articles/guides/gta-6-7-secret-interiors-hidden-locations-and-rewards/"
    ]
   },
   {
@@ -354,6 +434,7 @@
    "fireRate": null,
    "accuracy": 3.2,
    "range": 3.5,
+   "handling": 7.5,
    "magazine": 20,
    "price": null,
    "where": {
@@ -383,6 +464,7 @@
    "fireRate": null,
    "accuracy": 3.8,
    "range": 3.5,
+   "handling": 7.8,
    "magazine": 10,
    "price": null,
    "where": {
@@ -412,6 +494,7 @@
    "fireRate": null,
    "accuracy": 4.2,
    "range": 4.0,
+   "handling": 6.9,
    "magazine": 30,
    "price": null,
    "where": {
@@ -441,6 +524,7 @@
    "fireRate": null,
    "accuracy": 4.8,
    "range": 4.2,
+   "handling": 6.6,
    "magazine": 30,
    "price": null,
    "where": {
@@ -462,6 +546,66 @@
    ]
   },
   {
+   "id": "bzi-vatra",
+   "name": "BZI Vatra",
+   "category": "smg",
+   "damage": 4.2,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "handling": null,
+   "magazine": null,
+   "price": 1200,
+   "where": {
+    "en": "Any Ammu-Nation, $1,200.",
+    "cs": "V každém Ammu-Nation, 1 200 $."
+   },
+   "slot": {
+    "en": "Not verified",
+    "cs": "Neověřeno"
+   },
+   "note": {
+    "en": "SMG. Damage from one source; Accuracy, Range and Handling are not published by two sources yet.",
+    "cs": "Samopal. Damage z jednoho zdroje; Accuracy, Range a Handling zatím dva zdroje nezveřejnily."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+    "https://alcasthq.com/gta-6-weapons-list/"
+   ]
+  },
+  {
+   "id": "schlamm-dw-9",
+   "name": "Schlamm DW-9",
+   "category": "smg",
+   "damage": 4.2,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "handling": null,
+   "magazine": null,
+   "price": null,
+   "where": {
+    "en": "Any Ammu-Nation (price confirmed by one source only: $1,750).",
+    "cs": "V každém Ammu-Nation (cenu potvrzuje jen jeden zdroj: 1 750 $)."
+   },
+   "slot": {
+    "en": "Not verified",
+    "cs": "Neověřeno"
+   },
+   "note": {
+    "en": "SMG. Damage from one source; Accuracy, Range and Handling are not published by two sources yet.",
+    "cs": "Samopal. Damage z jednoho zdroje; Accuracy, Range a Handling zatím dva zdroje nezveřejnily."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+    "https://alcasthq.com/gta-6-weapons-list/"
+   ]
+  },
+  {
    "id": "moreland-850",
    "name": "Fortune & Son Moreland 850",
    "category": "shotgun",
@@ -469,6 +613,7 @@
    "fireRate": null,
    "accuracy": 4.2,
    "range": 2.5,
+   "handling": 5.6,
    "magazine": 5,
    "price": 700,
    "where": {
@@ -499,6 +644,7 @@
    "fireRate": null,
    "accuracy": 4.1,
    "range": 2.5,
+   "handling": 5.0,
    "magazine": 2,
    "price": 1150,
    "where": {
@@ -529,6 +675,7 @@
    "fireRate": null,
    "accuracy": 3.6,
    "range": 2.0,
+   "handling": 6.4,
    "magazine": 2,
    "price": 1325,
    "where": {
@@ -558,6 +705,7 @@
    "fireRate": null,
    "accuracy": 3.9,
    "range": 2.0,
+   "handling": 6.5,
    "magazine": 5,
    "price": null,
    "where": {
@@ -587,6 +735,7 @@
    "fireRate": null,
    "accuracy": 4.2,
    "range": 2.5,
+   "handling": 4.0,
    "magazine": 7,
    "price": null,
    "where": {
@@ -616,6 +765,7 @@
    "fireRate": null,
    "accuracy": 4.5,
    "range": 2.5,
+   "handling": 5.1,
    "magazine": 8,
    "price": null,
    "where": {
@@ -638,6 +788,156 @@
    ]
   },
   {
+   "id": "fortune-son-gorse-425",
+   "name": "Fortune & Son Gorse 425",
+   "category": "shotgun",
+   "damage": 7.5,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "handling": null,
+   "magazine": null,
+   "price": 850,
+   "where": {
+    "en": "Any Ammu-Nation, $850.",
+    "cs": "V každém Ammu-Nation, 850 $."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "Stubby shotgun, cheap and strong up close. Damage from one source; Accuracy, Range and Handling are not published by two sources yet.",
+    "cs": "Krátká brokovnice, levná a silná na blízko. Damage z jednoho zdroje; Accuracy, Range a Handling zatím dva zdroje nezveřejnily."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+    "https://alcasthq.com/gta-6-weapons-list/"
+   ]
+  },
+  {
+   "id": "mason-keen-longshot",
+   "name": "Mason & Keen Longshot",
+   "category": "shotgun",
+   "damage": 8.0,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "handling": null,
+   "magazine": null,
+   "price": 1425,
+   "where": {
+    "en": "Any Ammu-Nation, $1,425.",
+    "cs": "V každém Ammu-Nation, 1 425 $."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "Sporting shotgun. Damage from one source; Accuracy, Range and Handling are not published by two sources yet.",
+    "cs": "Sportovní brokovnice. Damage z jednoho zdroje; Accuracy, Range a Handling zatím dva zdroje nezveřejnily."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+    "https://alcasthq.com/gta-6-weapons-list/"
+   ]
+  },
+  {
+   "id": "mason-keen-shortstraw",
+   "name": "Mason & Keen Shortstraw",
+   "category": "shotgun",
+   "damage": 8.0,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "handling": null,
+   "magazine": null,
+   "price": 1625,
+   "where": {
+    "en": "Ammu-Nation, $1,625, once more of the store's stock unlocks (sources differ on what unlocks it: buying a few guns or progress).",
+    "cs": "Ammu-Nation, 1 625 $, až se odemkne větší nabídka obchodu (zdroje se liší v tom, co ji odemkne: nákup několika zbraní, nebo postup hrou)."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "Sawed-off shotgun. Damage from one source; Accuracy, Range and Handling are not published by two sources yet.",
+    "cs": "Upilovaná brokovnice. Damage z jednoho zdroje; Accuracy, Range a Handling zatím dva zdroje nezveřejnily."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+    "https://alcasthq.com/gta-6-weapons-list/"
+   ]
+  },
+  {
+   "id": "girardi-az1200",
+   "name": "Girardi AZ1200",
+   "category": "shotgun",
+   "damage": 7.4,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "handling": null,
+   "magazine": null,
+   "price": 2300,
+   "where": {
+    "en": "Ammu-Nation, $2,300, once more of the store's stock unlocks (sources differ on what unlocks it: buying a few guns or progress).",
+    "cs": "Ammu-Nation, 2 300 $, až se odemkne větší nabídka obchodu (zdroje se liší v tom, co ji odemkne: nákup několika zbraní, nebo postup hrou)."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "Semi-auto shotgun. Damage from one source; Accuracy, Range and Handling are not published by two sources yet.",
+    "cs": "Poloautomatická brokovnice. Damage z jednoho zdroje; Accuracy, Range a Handling zatím dva zdroje nezveřejnily."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+    "https://alcasthq.com/gta-6-weapons-list/"
+   ]
+  },
+  {
+   "id": "girardi-super400",
+   "name": "Girardi Super400",
+   "category": "shotgun",
+   "damage": 7.4,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "handling": null,
+   "magazine": null,
+   "price": 2825,
+   "where": {
+    "en": "Any Ammu-Nation, $2,825.",
+    "cs": "V každém Ammu-Nation, 2 825 $."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "Heavy shotgun. Damage from one source; Accuracy, Range and Handling are not published by two sources yet.",
+    "cs": "Těžká brokovnice. Damage z jednoho zdroje; Accuracy, Range a Handling zatím dva zdroje nezveřejnily."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+    "https://alcasthq.com/gta-6-weapons-list/"
+   ]
+  },
+  {
    "id": "duke-556",
    "name": "Duke 556",
    "category": "rifle",
@@ -645,6 +945,7 @@
    "fireRate": null,
    "accuracy": 6.0,
    "range": 6.2,
+   "handling": 5.8,
    "magazine": 30,
    "price": 1450,
    "where": {
@@ -675,11 +976,12 @@
    "fireRate": null,
    "accuracy": 5.2,
    "range": 6.5,
+   "handling": 5.2,
    "magazine": 30,
    "price": null,
    "where": {
-    "en": "Not confirmed yet – we'll add it once verified.",
-    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+    "en": "Free in the secret weapons warehouse in Bluegrass (character-switch trick, restocks every in-game day); shop availability not confirmed yet.",
+    "cs": "Zdarma v tajném skladu zbraní v Bluegrass (trik s přepínáním postav, zásoby se každý herní den obnoví); dostupnost v obchodech zatím nepotvrzená."
    },
    "slot": {
     "en": "Long weapon",
@@ -693,7 +995,10 @@
    "status": "confirmed",
    "sources": [
     "https://metaforge.app/gta-6/best-weapons-gta-6",
-    "https://playday.one/2026/11/18/all-weapons-in-gta-6/"
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-warehouse-location-free-weapons-bluegrass/",
+    "https://gaminghq.eu/2026/12/15/gta-6-hidden-weapons-warehouse/",
+    "https://www.keengamer.com/articles/guides/gta-6-7-secret-interiors-hidden-locations-and-rewards/"
    ]
   },
   {
@@ -704,6 +1009,7 @@
    "fireRate": null,
    "accuracy": null,
    "range": 4.5,
+   "handling": null,
    "magazine": 30,
    "price": null,
    "where": {
@@ -733,11 +1039,12 @@
    "fireRate": null,
    "accuracy": 6.2,
    "range": 6.5,
+   "handling": 5.8,
    "magazine": 30,
    "price": null,
    "where": {
-    "en": "Not confirmed yet – we'll add it once verified.",
-    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+    "en": "Free in the secret weapons warehouse in Bluegrass (character-switch trick, restocks every in-game day); shop availability not confirmed yet.",
+    "cs": "Zdarma v tajném skladu zbraní v Bluegrass (trik s přepínáním postav, zásoby se každý herní den obnoví); dostupnost v obchodech zatím nepotvrzená."
    },
    "slot": {
     "en": "Long weapon",
@@ -751,7 +1058,10 @@
    "status": "confirmed",
    "sources": [
     "https://metaforge.app/gta-6/best-weapons-gta-6",
-    "https://playday.one/2026/11/18/all-weapons-in-gta-6/"
+    "https://playday.one/2026/11/18/all-weapons-in-gta-6/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-warehouse-location-free-weapons-bluegrass/",
+    "https://gaminghq.eu/2026/12/15/gta-6-hidden-weapons-warehouse/",
+    "https://www.keengamer.com/articles/guides/gta-6-7-secret-interiors-hidden-locations-and-rewards/"
    ]
   },
   {
@@ -762,6 +1072,7 @@
    "fireRate": null,
    "accuracy": 7.5,
    "range": 7.2,
+   "handling": 5.2,
    "magazine": 20,
    "price": 1400,
    "where": {
@@ -791,6 +1102,7 @@
    "fireRate": null,
    "accuracy": 7.8,
    "range": 7.0,
+   "handling": 5.6,
    "magazine": 17,
    "price": null,
    "where": {
@@ -820,11 +1132,12 @@
    "fireRate": null,
    "accuracy": 7.8,
    "range": 7.5,
+   "handling": 5.5,
    "magazine": 20,
    "price": null,
    "where": {
-    "en": "Not confirmed yet – we'll add it once verified.",
-    "cs": "Zatím nepotvrzeno – doplníme po ověření."
+    "en": "Free in the secret weapons warehouse in Bluegrass (character-switch trick, restocks every in-game day); shop availability not confirmed yet.",
+    "cs": "Zdarma v tajném skladu zbraní v Bluegrass (trik s přepínáním postav, zásoby se každý herní den obnoví); dostupnost v obchodech zatím nepotvrzená."
    },
    "slot": {
     "en": "Long weapon",
@@ -838,7 +1151,70 @@
    "status": "reported",
    "sources": [
     "https://playday.one/2026/11/18/all-weapons-in-gta-6/",
-    "https://www.dexerto.com/wikis/gta-6/weapons/"
+    "https://www.dexerto.com/wikis/gta-6/weapons/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-warehouse-location-free-weapons-bluegrass/",
+    "https://gaminghq.eu/2026/12/15/gta-6-hidden-weapons-warehouse/",
+    "https://www.keengamer.com/articles/guides/gta-6-7-secret-interiors-hidden-locations-and-rewards/"
+   ]
+  },
+  {
+   "id": "hillinger-heathen",
+   "name": "Hillinger Heathen",
+   "category": "rifle",
+   "damage": 5.0,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "handling": null,
+   "magazine": null,
+   "price": 2450,
+   "where": {
+    "en": "Ammu-Nation, $2,450 (one source says Expanded Ammu-Nation stores only).",
+    "cs": "Ammu-Nation, 2 450 $ (podle jednoho zdroje jen Expanded Ammu-Nation)."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "Bullpup assault rifle. Damage from one source; Accuracy, Range and Handling are not published by two sources yet.",
+    "cs": "Útočná puška typu bullpup. Damage z jednoho zdroje; Accuracy, Range a Handling zatím dva zdroje nezveřejnily."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+    "https://alcasthq.com/gta-6-weapons-list/"
+   ]
+  },
+  {
+   "id": "adb-fra",
+   "name": "ADB FRA",
+   "category": "rifle",
+   "damage": 5.8,
+   "fireRate": null,
+   "accuracy": null,
+   "range": null,
+   "handling": null,
+   "magazine": null,
+   "price": 2900,
+   "where": {
+    "en": "Ammu-Nation, $2,900, once more of the store's stock unlocks (sources differ on what unlocks it: buying a few guns or progress).",
+    "cs": "Ammu-Nation, 2 900 $, až se odemkne větší nabídka obchodu (zdroje se liší v tom, co ji odemkne: nákup několika zbraní, nebo postup hrou)."
+   },
+   "slot": {
+    "en": "Long weapon",
+    "cs": "Dlouhá zbraň"
+   },
+   "note": {
+    "en": "Battle rifle; the priciest assault rifle at Ammu-Nation. Damage from one source; Accuracy, Range and Handling are not published by two sources yet.",
+    "cs": "Bitevní puška; nejdražší útočná puška v Ammu-Nation. Damage z jednoho zdroje; Accuracy, Range a Handling zatím dva zdroje nezveřejnily."
+   },
+   "unique": false,
+   "status": "reported",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+    "https://alcasthq.com/gta-6-weapons-list/"
    ]
   },
   {
@@ -849,6 +1225,7 @@
    "fireRate": null,
    "accuracy": null,
    "range": null,
+   "handling": null,
    "magazine": 5,
    "price": 950,
    "where": {
@@ -879,6 +1256,7 @@
    "fireRate": null,
    "accuracy": null,
    "range": null,
+   "handling": 3.5,
    "magazine": 5,
    "price": 3975,
    "where": {
@@ -909,6 +1287,7 @@
    "fireRate": null,
    "accuracy": 7.5,
    "range": null,
+   "handling": 3.8,
    "magazine": 10,
    "price": 2950,
    "where": {
@@ -939,6 +1318,7 @@
    "fireRate": null,
    "accuracy": 7.6,
    "range": 7.5,
+   "handling": 4.0,
    "magazine": 5,
    "price": 1850,
    "where": {
@@ -968,6 +1348,7 @@
    "fireRate": null,
    "accuracy": null,
    "range": null,
+   "handling": null,
    "magazine": null,
    "price": 2150,
    "where": {
@@ -997,6 +1378,7 @@
    "fireRate": null,
    "accuracy": 2.8,
    "range": 6.5,
+   "handling": 2.8,
    "magazine": 100,
    "price": null,
    "where": {
@@ -1026,6 +1408,7 @@
    "fireRate": null,
    "accuracy": 3.0,
    "range": 6.2,
+   "handling": 3.2,
    "magazine": 100,
    "price": null,
    "where": {
@@ -1055,6 +1438,7 @@
    "fireRate": null,
    "accuracy": 5.0,
    "range": 4.0,
+   "handling": 6.0,
    "magazine": 1,
    "price": 12000,
    "where": {
@@ -1085,6 +1469,7 @@
    "fireRate": null,
    "accuracy": 6.0,
    "range": 4.0,
+   "handling": 5.0,
    "magazine": 6,
    "price": 15500,
    "where": {
@@ -1115,6 +1500,7 @@
    "fireRate": null,
    "accuracy": 4.5,
    "range": 8.0,
+   "handling": 3.0,
    "magazine": 1,
    "price": 16000,
    "where": {
@@ -1145,6 +1531,7 @@
    "fireRate": null,
    "accuracy": null,
    "range": null,
+   "handling": null,
    "magazine": null,
    "price": null,
    "where": {
@@ -1173,6 +1560,7 @@
    "fireRate": null,
    "accuracy": null,
    "range": null,
+   "handling": null,
    "magazine": null,
    "price": null,
    "where": {
@@ -1201,6 +1589,7 @@
    "fireRate": null,
    "accuracy": null,
    "range": null,
+   "handling": null,
    "magazine": null,
    "price": null,
    "where": {
@@ -1229,6 +1618,7 @@
    "fireRate": null,
    "accuracy": null,
    "range": null,
+   "handling": null,
    "magazine": null,
    "price": null,
    "where": {
@@ -1257,6 +1647,7 @@
    "fireRate": null,
    "accuracy": null,
    "range": null,
+   "handling": null,
    "magazine": null,
    "price": null,
    "where": {
@@ -1285,6 +1676,7 @@
    "fireRate": null,
    "accuracy": null,
    "range": null,
+   "handling": null,
    "magazine": null,
    "price": null,
    "where": {
@@ -1314,6 +1706,7 @@
    "fireRate": null,
    "accuracy": null,
    "range": null,
+   "handling": null,
    "magazine": null,
    "price": null,
    "where": {
@@ -1343,6 +1736,7 @@
    "fireRate": null,
    "accuracy": null,
    "range": null,
+   "handling": null,
    "magazine": null,
    "price": null,
    "where": {
@@ -1372,6 +1766,7 @@
    "fireRate": null,
    "accuracy": null,
    "range": null,
+   "handling": null,
    "magazine": null,
    "price": null,
    "where": {
@@ -1401,6 +1796,7 @@
    "fireRate": null,
    "accuracy": null,
    "range": null,
+   "handling": null,
    "magazine": null,
    "price": null,
    "where": {
@@ -1430,6 +1826,7 @@
    "fireRate": null,
    "accuracy": null,
    "range": null,
+   "handling": null,
    "magazine": null,
    "price": null,
    "where": {
@@ -1459,6 +1856,7 @@
    "fireRate": null,
    "accuracy": null,
    "range": null,
+   "handling": null,
    "magazine": null,
    "price": null,
    "where": {

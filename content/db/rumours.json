@@ -1,0 +1,251 @@
+{
+ "updated": "2026-12-31",
+ "sources": [
+  "https://www.vice.com/en/article/gta-6-pc-release-date-ps5-controller-rumor/",
+  "https://www.dexerto.com/gta/gta-6-pc-speculation-picks-up-after-rockstar-test-apps-appear-on-steam-3435338/",
+  "https://hypebeast.com/2026/12/take-two-confirms-grand-theft-auto-6-pc-release",
+  "https://www.vice.com/en/article/how-long-will-gta-6-online-take-to-come-out/",
+  "https://outsidergaming.com/gta-6-online-release-date/",
+  "https://www.ibtimes.sg/gta-6-christmas-update-snow-coming-vice-city-what-rockstar-has-actually-confirmed-97661",
+  "https://www.gtaboom.com/will-gta-6-get-a-christmas-update-heres-whats-in-leonida-right-now-9b5b",
+  "https://ctcnews.ca/2026/12/22/gta-6-snow-not-live-footage-explained/",
+  "https://endgametools.com/en/gta-6/news/gta-6-christmas",
+  "https://gamerant.com/gta-6-snow-update-mod",
+  "https://thegta6news.com/news/gta-6-take-two-sixm-trademark",
+  "https://www.gtaboom.com/dataminer-says-gta-6-files-contain-a-hidden-reduce-vignetting-setting-2bd5",
+  "https://www.dexerto.com/gta/gta-6-players-think-airbnb-feature-was-scrapped-after-finding-clues-3439606/",
+  "https://gamerant.com/gta-6-update-vignette-yellow-filter-settings-options/",
+  "https://retrobroker.com/en-US/us/blog/gta-6-patch-1003002-snow-update-debunked"
+ ],
+ "items": [
+  {
+   "id": "pc-not-announced",
+   "topic": "pc",
+   "state": "confirmed",
+   "date": "2026-12-20",
+   "claim": {"en": "GTA 6 is out only on PS5 and Xbox Series X|S; a PC version has no announced date", "cs": "GTA 6 vyšlo jen na PS5 a Xbox Series X|S; verze pro PC nemá oznámené datum"},
+   "note": {"en": "Rockstar and Take-Two list only the two consoles. Take-Two boss Strauss Zelnick said in May that consoles come first and gave no PC timing.", "cs": "Rockstar i Take-Two uvádějí jen obě konzole. Šéf Take-Two Strauss Zelnick v květnu řekl, že konzole mají přednost, a termín pro PC neuvedl."},
+   "guide": "gta-6-on-pc-nothing-announced-yet",
+   "sources": ["https://www.vice.com/en/article/gta-6-pc-release-date-ps5-controller-rumor/", "https://outsidergaming.com/gta-6-online-release-date/"]
+  },
+  {
+   "id": "pc-march-2027",
+   "topic": "pc",
+   "state": "report",
+   "date": "2026-12-20",
+   "claim": {"en": "GTA 6 comes to PC before the end of March 2027", "cs": "GTA 6 vyjde na PC do konce března 2027"},
+   "note": {"en": "GamesBeat reported this in October, citing four anonymous industry sources. Rockstar has never committed to it.", "cs": "V říjnu to napsal GamesBeat s odvoláním na čtyři nejmenované zdroje z oboru. Rockstar se k tomu nikdy nezavázal."},
+   "guide": "gta-6-on-pc-nothing-announced-yet",
+   "sources": ["https://www.vice.com/en/article/gta-6-pc-release-date-ps5-controller-rumor/", "https://hypebeast.com/2026/12/take-two-confirms-grand-theft-auto-6-pc-release"]
+  },
+  {
+   "id": "pc-dmca",
+   "topic": "pc",
+   "state": "rumour",
+   "date": "2026-12-09",
+   "claim": {"en": "Take-Two's takedown of unofficial PC ports confirms an official PC version", "cs": "Zásah Take-Two proti neoficiálním portům na PC potvrzuje oficiální verzi pro PC"},
+   "note": {"en": "The takedown itself is real: on 3 December GitHub removed a network of repositories with unofficial ports of a leaked console build. The notice speaks of a future “commercial release” but names no platform or date, so the PC reading is an interpretation, not an announcement.", "cs": "Samotný zásah je skutečný: 3. prosince GitHub smazal síť repozitářů s neoficiálními porty uniklé konzolové verze. Výzva mluví o budoucím „komerčním vydání“, ale nejmenuje platformu ani datum, takže výklad „PC potvrzeno“ je jen interpretace, ne oznámení."},
+   "sources": ["https://www.dexerto.com/gta/gta-6-pc-speculation-picks-up-after-rockstar-test-apps-appear-on-steam-3435338/", "https://hypebeast.com/2026/12/take-two-confirms-grand-theft-auto-6-pc-release"]
+  },
+  {
+   "id": "pc-steamdb-tga",
+   "topic": "pc",
+   "state": "false",
+   "date": "2026-12-10",
+   "claim": {"en": "New Rockstar test apps on SteamDB mean a PC reveal at The Game Awards", "cs": "Nové testovací aplikace Rockstaru na SteamDB znamenají odhalení PC verze na The Game Awards"},
+   "note": {"en": "The listings pointed to GTA 5 pages and old artwork, and no PC version was revealed at the show on 10 December.", "cs": "Záznamy vedly na stránky GTA 5 a ke starým obrázkům a na ceremoniálu 10. prosince žádná PC verze odhalená nebyla."},
+   "sources": ["https://www.dexerto.com/gta/gta-6-pc-speculation-picks-up-after-rockstar-test-apps-appear-on-steam-3435338/"]
+  },
+  {
+   "id": "pc-dualsense",
+   "topic": "pc",
+   "state": "rumour",
+   "date": "2026-12-20",
+   "claim": {"en": "A Sony DualSense campaign for PC players in early 2027 hints at the GTA 6 PC launch", "cs": "Kampaň Sony na ovladač DualSense pro hráče na PC na začátku roku 2027 naznačuje vydání GTA 6 na PC"},
+   "note": {"en": "A podcast guest heard of a DualSense push for February or March 2027. His sources never mentioned GTA 6; the link was made by fans.", "cs": "Host jednoho podcastu slyšel o kampani na DualSense v únoru nebo březnu 2027. Jeho zdroje GTA 6 vůbec nezmínily, spojitost si domysleli fanoušci."},
+   "sources": ["https://www.vice.com/en/article/gta-6-pc-release-date-ps5-controller-rumor/"]
+  },
+  {
+   "id": "online-single-player",
+   "topic": "online",
+   "state": "confirmed",
+   "date": "2026-12-18",
+   "claim": {"en": "GTA 6 launched as a single-player game; GTA Online keeps getting updates", "cs": "GTA 6 vyšlo jako hra pro jednoho hráče; GTA Online dál dostává aktualizace"},
+   "note": {"en": "Strauss Zelnick said so at the September shareholder meeting and again in November. Take-Two's November earnings list no GTA 6 online mode and no date.", "cs": "Strauss Zelnick to řekl na zářijové valné hromadě a znovu v listopadu. Listopadové výsledky Take-Two žádný online režim GTA 6 ani jeho datum neuvádějí."},
+   "guide": "gta-6-online-and-multiplayer-where-things-stand",
+   "sources": ["https://www.vice.com/en/article/how-long-will-gta-6-online-take-to-come-out/", "https://outsidergaming.com/gta-6-online-release-date/"]
+  },
+  {
+   "id": "online-2027",
+   "topic": "online",
+   "state": "report",
+   "date": "2026-12-18",
+   "claim": {"en": "GTA 6 Online arrives in 2027, possibly as a beta and later than summer", "cs": "GTA 6 Online přijde v roce 2027, možná jako beta a později než v létě"},
+   "note": {"en": "Bloomberg wrote in October that multiplayer is expected in 2027. Kotaku reported on 9 December, citing anonymous sources, that it is not ready: the plan was about six months after launch, some say later than summer 2027.", "cs": "Bloomberg v říjnu napsal, že multiplayer se čeká v roce 2027. Kotaku 9. prosince s odvoláním na nejmenované zdroje uvedl, že ještě není hotový: plán byl zhruba půl roku po vydání, podle některých to bude až po létě 2027."},
+   "guide": "gta-6-online-and-multiplayer-where-things-stand",
+   "sources": ["https://outsidergaming.com/gta-6-online-release-date/", "https://www.vice.com/en/article/how-long-will-gta-6-online-take-to-come-out/"]
+  },
+  {
+   "id": "online-dec-3",
+   "topic": "online",
+   "state": "false",
+   "date": "2026-12-15",
+   "claim": {"en": "GTA 6 Online launches on 3 December", "cs": "GTA 6 Online spustí 3. prosince"},
+   "note": {"en": "Fans worked the date out from GTA 5's history; Rockstar never named it. On 3 December Rockstar announced a holiday event for the old GTA Online instead.", "cs": "Fanoušci si datum spočítali podle historie GTA 5, Rockstar ho nikdy neuvedl. 3. prosince místo toho Rockstar oznámil vánoční událost pro staré GTA Online."},
+   "sources": ["https://outsidergaming.com/gta-6-online-release-date/"]
+  },
+  {
+   "id": "online-within-a-month",
+   "topic": "online",
+   "state": "false",
+   "date": "2026-12-21",
+   "claim": {"en": "GTA 6 Online launches within a month of the game, around Christmas", "cs": "GTA 6 Online vyjde do měsíce od hry, zhruba na Vánoce"},
+   "note": {"en": "A leaker claimed this in April. More than a month after launch there is still no online mode.", "cs": "Tvrdil to v dubnu jeden leaker. Víc než měsíc po vydání žádný online režim pořád není."},
+   "sources": ["https://www.gtaboom.com/will-gta-6-get-a-christmas-update-heres-whats-in-leonida-right-now-9b5b"]
+  },
+  {
+   "id": "holiday-gta-online-snow",
+   "topic": "holiday",
+   "state": "confirmed",
+   "date": "2026-12-18",
+   "claim": {"en": "Snow and a holiday event from 17 December to 6 January – but in GTA Online, not GTA 6", "cs": "Sníh a vánoční událost od 17. prosince do 6. ledna – ale v GTA Online, ne v GTA 6"},
+   "note": {"en": "Rockstar's 3 December announcement covers Los Santos and Blaine County in the old GTA Online. Nothing in it is for Leonida.", "cs": "Oznámení Rockstaru z 3. prosince se týká Los Santos a Blaine County ve starém GTA Online. Pro Leonidu v něm nic není."},
+   "sources": ["https://www.ibtimes.sg/gta-6-christmas-update-snow-coming-vice-city-what-rockstar-has-actually-confirmed-97661", "https://outsidergaming.com/gta-6-online-release-date/"]
+  },
+  {
+   "id": "holiday-gta6-event",
+   "topic": "holiday",
+   "state": "false",
+   "date": "2026-12-26",
+   "claim": {"en": "A winter snow event for GTA 6 starts on 22 December, first for GTA+ members", "cs": "Zimní událost se sněhem pro GTA 6 začne 22. prosince, nejdřív pro předplatitele GTA+"},
+   "note": {"en": "An unsourced social media post claimed this. 22 December came and went without any announcement, the latest patch notes contain only fixes, and Christmas passed too: by 26 December Rockstar still hadn't announced anything festive for GTA 6.", "cs": "Tvrdil to příspěvek na sociální síti bez zdroje. 22. prosinec proběhl bez jakéhokoli oznámení, poslední poznámky k aktualizaci obsahují jen opravy a minuly i Vánoce: ani do 26. prosince Rockstar pro GTA 6 nic svátečního neohlásil."},
+   "sources": ["https://ctcnews.ca/2026/12/22/gta-6-snow-not-live-footage-explained/", "https://www.ibtimes.sg/gta-6-christmas-update-snow-coming-vice-city-what-rockstar-has-actually-confirmed-97661", "https://endgametools.com/en/gta-6/news/gta-6-christmas", "https://gamerant.com/gta-6-snow-update-mod", "https://rec0ded88.com/news/rockstar-confirms-no-gta-6-christmas-update-as-modded-snow-clips-spread/", "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001"]
+  },
+  {
+   "id": "holiday-snow-files",
+   "topic": "holiday",
+   "state": "leak",
+   "date": "2026-12-18",
+   "claim": {"en": "The game files contain unused snow effects", "cs": "V souborech hry jsou nepoužité efekty sněhu"},
+   "note": {"en": "Dataminers report snow materials in the files. Unused assets do not mean an update is coming, and Rockstar has said nothing about it.", "cs": "Dataminerové hlásí v souborech materiály sněhu. Nepoužité soubory ale neznamenají, že aktualizace přijde, a Rockstar k tomu nic neřekl."},
+   "sources": ["https://www.ibtimes.sg/gta-6-christmas-update-snow-coming-vice-city-what-rockstar-has-actually-confirmed-97661"]
+  },
+  {
+   "id": "holiday-snow-videos",
+   "topic": "holiday",
+   "state": "false",
+   "date": "2026-12-24",
+   "claim": {"en": "Videos of a snowy Vice City show a live update", "cs": "Videa se zasněženým Vice City ukazují živou aktualizaci"},
+   "note": {"en": "The footage was made with a mod menu on modified files. The fan-made snow mod covered by Game Rant on 24 December doesn't run on PS5 or Xbox either. There is no snow in the game you can play.", "cs": "Záběry vznikly v mod menu s upravenými soubory. Ani fanouškovský sněhový mod, o kterém 24. prosince psal Game Rant, na PS5 ani Xboxu nefunguje. Ve hře, kterou si můžeš zahrát, sníh není."},
+   "sources": ["https://ctcnews.ca/2026/12/22/gta-6-snow-not-live-footage-explained/", "https://www.ibtimes.sg/gta-6-christmas-update-snow-coming-vice-city-what-rockstar-has-actually-confirmed-97661", "https://gamerant.com/gta-6-snow-update-mod"]
+  },
+  {
+   "id": "holiday-key-lento-house",
+   "topic": "holiday",
+   "state": "confirmed",
+   "date": "2026-12-21",
+   "claim": {"en": "There is a decorated Christmas house in Key Lento", "cs": "V Key Lento stojí vánočně vyzdobený dům"},
+   "note": {"en": "It has been in the game since launch and lights up after sunset. It is a permanent part of the map, not a seasonal event.", "cs": "Je ve hře od vydání a po západu slunce se rozsvítí. Je to stálá součást mapy, ne sezónní událost."},
+   "sources": ["https://www.gtaboom.com/will-gta-6-get-a-christmas-update-heres-whats-in-leonida-right-now-9b5b", "https://ctcnews.ca/2026/12/22/gta-6-snow-not-live-footage-explained/"]
+  },
+  {
+   "id": "goty-2026",
+   "topic": "other",
+   "state": "confirmed",
+   "date": "2026-12-15",
+   "claim": {"en": "GTA 6 won Game of the Year at The Game Awards 2026", "cs": "GTA 6 vyhrálo Hru roku na The Game Awards 2026"},
+   "note": {"en": "Announced at the ceremony on 10 December.", "cs": "Vyhlášeno na ceremoniálu 10. prosince."},
+   "guide": "gta-6-game-awards-2026-game-of-the-year",
+   "sources": ["https://outsidergaming.com/gta-6-online-release-date/"]
+  },
+  {
+   "id": "other-clones-bunker-3612",
+   "topic": "other",
+   "state": "rumour",
+   "date": "2026-12-27",
+   "claim": {"en": "Jason and Lucia are clones, and the real ones lie in a secret bunker behind the code 3612", "cs": "Jason a Lucia jsou klony a ti skuteční leží v tajném bunkru za kódem 3612"},
+   "note": {"en": "A viral social media post made the claim, and VGTimes repeated the bunker story on 25 December. No guide has found the bunker and Rockstar hasn't commented. What is real: older doubles of Jason and Lucia can ambush you near the Eager Beaver gas station in the Port Gellhorn area.", "cs": "Tvrdil to virální příspěvek na sociálních sítích a VGTimes historku o bunkru zopakoval 25. prosince. Žádný návod bunkr nenašel a Rockstar se nevyjádřil. Skutečné je tohle: u benzinky Eager Beaver v okolí Port Gellhorn tě můžou přepadnout starší dvojníci Jasona a Lucie."},
+   "guide": "gta-6-old-jason-lucia-doubles-eager-beaver-ambush",
+   "sources": ["https://vgtimes.com/gaming-news/178748-players-discover-aged-up-clones-of-jason-and-lucia-in-gta-6.html", "https://powerupgaming.co.uk/2026/12/26/gta-6-players-attacked-old-clones-jason-lucia/"]
+  },
+  {
+   "id": "online-sixm-trademark",
+   "topic": "online",
+   "state": "rumour",
+   "date": "2026-12-28",
+   "claim": {"en": "Take-Two's SixM trademark means official GTA 6 roleplay servers, a successor to FiveM", "cs": "Ochranná známka SixM od Take-Two znamená oficiální roleplay servery pro GTA 6, nástupce FiveM"},
+   "note": {"en": "The filings are real: Take-Two applied for SixM in the UK on 21 December and in the US on 23 December, covering multiplayer mod software, dedicated server hosting and a marketplace for player-made content. What it is for is interpretation – neither filing mentions GTA, and Rockstar and Take-Two haven't commented.", "cs": "Přihlášky jsou skutečné: Take-Two si SixM přihlásil 21. prosince ve Velké Británii a 23. prosince v USA a pokrývají software pro multiplayerové módy, hostování dedikovaných serverů a tržiště s obsahem od hráčů. K čemu má sloužit, je ale jen výklad – ani jedna přihláška GTA nezmiňuje a Rockstar ani Take-Two se nevyjádřili."},
+   "guide": "gta-6-online-and-multiplayer-where-things-stand",
+   "sources": ["https://thegta6news.com/news/gta-6-take-two-sixm-trademark", "https://gamebeacon.co/take-two-files-sixm-trademark-applications-uk-us/", "https://rockstarreport.com/news/take-two-sixm-trademark-gta-6-roleplay", "https://www.talkesport.com/gta-6/sixm-trademark-take-two-gta-6/"]
+  },
+  {
+   "id": "other-reduce-vignetting-setting",
+   "topic": "other",
+   "state": "leak",
+   "date": "2026-12-28",
+   "claim": {"en": "A hidden 'Reduce Vignetting' setting is in the game files and will soften the dark screen edges", "cs": "V souborech hry je skryté nastavení „Reduce Vignetting“, které zmírní tmavé okraje obrazu"},
+   "note": {"en": "Dataminer Tex2 posted it on 26 December, described as softening the vignette effects applied to the screen. It isn't in the settings menu, it would only soften the effect rather than remove it, and Tex2 thinks Rockstar can switch it on server-side. Rockstar hasn't confirmed it or given a date, and no patch notes mention it.", "cs": "Dataminer Tex2 ho zveřejnil 26. prosince s popisem, že zmírňuje vinětaci na obrazovce. V nabídce nastavení není, efekt by jen zmírnilo, neodstranilo, a podle Tex2 ho Rockstar může zapnout na serveru. Rockstar ho nepotvrdil ani neuvedl datum a žádné poznámky k patchům ho nezmiňují."},
+   "guide": "gta-6-vignette-dark-screen-edges-turn-off",
+   "sources": ["https://www.gtaboom.com/dataminer-says-gta-6-files-contain-a-hidden-reduce-vignetting-setting-2bd5", "https://vgtimes.com/gaming-news/178780-gta-6-dataminer-finds-hidden-setting-to-reduce-screen-vignetting.html", "https://insider-gaming.com/gta-6-vignette-effect-update-dataminer/", "https://www.planetgta6.com/en/news/gta-6-hidden-vignette-option-found-unconfirmed/"]
+  },
+  {
+   "id": "other-cribcrash-rentals",
+   "topic": "other",
+   "state": "rumour",
+   "date": "2026-12-28",
+   "claim": {"en": "GTA 6 had a CribCrash feature for renting safehouses, and Rockstar cut it", "cs": "GTA 6 mělo funkci CribCrash na pronájem úkrytů a Rockstar ji vystřihl"},
+   "note": {"en": "What's real: players found several furnished CribCrash properties – an Airbnb parody – around Leonida, one of them in Little Cuba. None can be rented, and the bed in the Little Cuba one can't be slept in. The rest is a reading of Reddit screenshots shared on 27–28 December: no datamine backs a cut feature, and Rockstar hasn't said what the properties are for. Whether they're meant for GTA Online is pure guesswork.", "cs": "Skutečné je tohle: hráči po Leonidě našli několik zařízených nemovitostí CribCrash – parodie na Airbnb –, jednu z nich v Little Cuba. Žádnou nejde pronajmout a v posteli v té z Little Cuba se vyspat nedá. Zbytek je výklad snímků z Redditu ze 27. a 28. prosince: vystřiženou funkci nepodporuje žádný nález v datech a Rockstar neřekl, k čemu ty nemovitosti jsou. Jestli jsou pro GTA Online, je čistý odhad."},
+   "sources": ["https://www.dexerto.com/gta/gta-6-players-think-airbnb-feature-was-scrapped-after-finding-clues-3439606/", "https://gamerant.com/gta-6-cut-safehouse-rental-feature/", "https://thegeek.games/2026/12/28/did-rockstar-cut-airbnb-clones-from-grand-theft-auto-vi/", "https://tech4gamers.com/gta-6-player-discovers-fully-developed-airbnb/"]
+  },
+  {
+   "id": "other-yellow-filter-switch",
+   "topic": "other",
+   "state": "leak",
+   "date": "2026-12-28",
+   "claim": {"en": "Rockstar has a switch that turns off the yellow heat filter, and it's coming to the settings", "cs": "Rockstar má přepínač, který vypne žlutý filtr při horku, a ten přijde do nastavení"},
+   "note": {"en": "Dataminer nima02l posted on 28 December that Rockstar's internal debug menu has an option to disable the yellow tint that appears when the heat is extreme. It's a developer tool, not a hidden menu setting like Reduce Vignetting: players can't reach it, and Rockstar hasn't confirmed it or promised it for an update.", "cs": "Dataminer nima02l 28. prosince napsal, že interní ladicí menu Rockstaru má volbu, která vypne žlutý nádech při extrémním horku. Jde o nástroj vývojářů, ne o skryté nastavení jako Reduce Vignetting: hráči se k němu nedostanou a Rockstar ho nepotvrdil ani neslíbil v některé aktualizaci."},
+   "guide": "gta-6-vignette-dark-screen-edges-turn-off",
+   "sources": ["https://vgtimes.com/gaming-news/178959-gta-6-dataminer-claims-debug-menu-has-yellow-filter-switch.html", "https://gamerant.com/gta-6-update-vignette-yellow-filter-settings-options/"]
+  },
+  {
+   "id": "holiday-patch-1-003-002",
+   "topic": "holiday",
+   "state": "false",
+   "date": "2026-12-28",
+   "claim": {"en": "Patch 1.003.002 (Title Update 930.087.002) is out and adds snow", "cs": "Vyšel patch 1.003.002 (Title Update 930.087.002) a přidal sníh"},
+   "note": {"en": "There's no such update. The claim surfaced on 17 December, and doctored screenshots of patch notes spread around Christmas. Rockstar's official notes still end with 1.003.001 from 8 December, and no newer version has reached consoles. The snowy Vice City clips come from modified copies of the game.", "cs": "Žádná taková aktualizace neexistuje. Tvrzení se objevilo 17. prosince a kolem Vánoc se šířily upravené snímky poznámek k patchi. Oficiální poznámky Rockstaru pořád končí verzí 1.003.001 z 8. prosince a novější verze na konzole nedorazila. Videa se zasněženým Vice City pocházejí z upravených kopií hry."},
+   "guide": "gta-6-patch-history-and-official-patch-notes",
+   "sources": ["https://retrobroker.com/en-US/us/blog/gta-6-patch-1003002-snow-update-debunked", "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s", "https://gtaplaybook.com/gta6/answers/patch-notes/"]
+  },
+  {
+   "id": "holiday-new-years-event",
+   "topic": "holiday",
+   "state": "false",
+   "date": "2026-12-30",
+   "claim": {"en": "GTA 6 gets a New Year's Eve event with fireworks", "cs": "GTA 6 dostane silvestrovskou událost s ohňostrojem"},
+   "note": {"en": "Rockstar hasn't announced any New Year's content for GTA 6: the latest patch notes are from 8 December and contain only fixes, and the holiday event running until 6 January is for GTA Online. Fireworks in GTA 6 exist only as two permanent secrets – the hiker's flag on Mount Kalaga and the Ill-Eagle fireworks truck in Key Lento – and they work on any date.", "cs": "Rockstar pro GTA 6 žádný silvestrovský obsah neoznámil: poslední poznámky k aktualizaci jsou z 8. prosince a obsahují jen opravy a sváteční událost do 6. ledna běží v GTA Online. Ohňostroj v GTA 6 existuje jen jako dvě trvalá tajemství – turistova vlajka na Mount Kalaga a dodávka s pyrotechnikou Ill-Eagle v Key Lento – a funguje kterýkoli den."},
+   "guide": "gta-6-fireworks-mount-kalaga-flag-key-lento-truck-new-year",
+   "sources": ["https://www.theclick.gg/gta-6-new-years-event/", "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s", "https://gtaplaybook.com/gta6/answers/fireworks/"]
+  },
+  {
+   "id": "other-top-10-best-sellers",
+   "topic": "other",
+   "state": "report",
+   "date": "2026-12-30",
+   "claim": {"en": "GTA 6 is already one of the 10 best-selling games of all time", "cs": "GTA 6 už patří mezi 10 nejprodávanějších her všech dob"},
+   "note": {"en": "The headline rests on Alinea Analytics' estimate of 65.4 million copies by 28 December. Wolf's Gaming Blog compared that with older published totals for other games and put GTA 6 around ninth – that's the blog's own comparison, not a ranking by Alinea or Take-Two. Take-Two's latest official figures are from 20 November.", "cs": "Titulek stojí na odhadu Alinea Analytics, podle kterého se do 28. prosince prodalo 65,4 milionu kopií. Wolf's Gaming Blog ho porovnal se staršími zveřejněnými součty jiných her a zařadil GTA 6 zhruba na deváté místo – jde o vlastní srovnání blogu, ne o žebříček Alinea ani Take-Two. Poslední oficiální čísla Take-Two jsou z 20. listopadu."},
+   "guide": "gta-6-sales-and-records-3-79-billion",
+   "sources": ["https://alineaanalytics.substack.com/p/who-won-holiday-week-on-xbox-playstation", "https://wolfsgamingblog.com/2026/12/29/gta-6-has-reportedly-become-one-of-the-10-best-selling-games-of-all-time/", "https://www.invenglobal.com/articles/30614/over-22-million-a-day-gta-6-dominates-christmas-week-on-playstation-and-xbox-alinea-estimates"]
+  },
+  {
+   "id": "other-relationship-decay-halved",
+   "topic": "other",
+   "state": "leak",
+   "date": "2026-12-31",
+   "claim": {"en": "A recent update quietly halved how long Jason and Lucia's relationship holds before it drops", "cs": "Nedávný update potichu zkrátil na polovinu dobu, po kterou vztah Jasona a Lucie vydrží, než začne klesat"},
+   "note": {"en": "Dataminer Tex2 wrote on GTAForums on 28 December that the decay timer fell from 6 to 3 in-game hours (about 15 real minutes), that many activities give fewer points and that skipping time can cost points. Game Rant, GTA BOOM and others repeated it, but Rockstar hasn't confirmed it, no patch notes mention it and nobody has published test results yet. GTA BOOM notes that the post reads more like a player's observation than a datamine.", "cs": "Dataminer Tex2 28. prosince napsal na GTAForums, že časovač úbytku klesl ze 6 na 3 herní hodiny (asi 15 skutečných minut), že řada aktivit dává méně bodů a že přeskakování času může body ubrat. Převzaly to Game Rant, GTA BOOM a další, Rockstar to ale nepotvrdil, žádné poznámky k patchům to nezmiňují a výsledky testů zatím nikdo nezveřejnil. GTA BOOM upozorňuje, že příspěvek působí spíš jako postřeh hráče než jako datamining."},
+   "guide": "jason-and-lucia-s-relationship-in-gta-6",
+   "sources": ["https://gamerant.com/gta-6-update-secret-changes-jason-lucia-relationship/", "https://www.gtaboom.com/keeping-jason-and-lucia-happy-in-gta-6-reportedly-just-got-harder-09ba", "https://screenrant.com/gta-6-update-latest-jason-lucia-relationship-changes/", "https://www.keengamer.com/articles/news/gta-6-update-quietly-nerfs-jason-and-lucias-relationship-system-dataminer-says/"]
+  }
+ ]
+}
