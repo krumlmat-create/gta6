@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2027-01-01",
  "articles": [
   {
    "id": "mission-prologue",
@@ -4405,6 +4405,59 @@
     {
      "type": "h",
      "text": {
+      "en": "Don't wait too long: the motel attack has two versions",
+      "cs": "Nečekej dlouho: útok na motel má dvě verze"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "How Checking Out opens depends on how long you leave it. Game Rant compared two save files: start the mission as soon as it's available and the attackers come straight for Jason without touching anyone else at the Starlet Motel; take your time and they go through the motel first – residents get beaten, Vicki is cornered and Chester is shot dead. Cut.Pro, citing the GTA Wiki, describes a hidden timer that starts when you finish Afternoon Delight, with Dunk texting you a warning when you're running late. Nobody has published how long the timer runs, and the sources differ on who sent the gunmen (Game Rant says Mattia's men, the GTA Wiki the Albanian mafia). The escape to Vice City plays out the same either way.",
+      "cs": "Jak mise Checking Out začne, záleží na tom, jak dlouho ji odkládáš. Game Rant porovnal dvě uložené hry: když misi spustíš hned, jak je k dispozici, útočníci jdou rovnou po Jasonovi a nikomu dalšímu ve Starlet Motelu neublíží; když si dáš na čas, projdou nejdřív motel – obyvatele zbijí, Vicki obklíčí a Chestera zastřelí. Cut.Pro s odkazem na GTA Wiki popisuje skrytý časovač, který se spustí po dokončení mise Afternoon Delight, a když se zdržíš, pošle ti Dunk varovnou zprávu. Jak dlouho časovač běží, zatím nikdo nezveřejnil a zdroje se rozcházejí v tom, kdo ozbrojence poslal (Game Rant píše o Mattiových lidech, GTA Wiki o albánské mafii). Útěk do Vice City je v obou verzích stejný."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What happens to the Starlet Motel residents",
+      "cs": "Co se stane s obyvateli Starlet Motelu"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Chester survives only in the quick version. Game Rant spotted a Chester in the 'Keep It PG' group chat that opens with the Gellhorn International Raceway introduction, but couldn't confirm it's the same man.",
+       "cs": "Chester přežije jen v rychlé verzi. Game Rant si všiml Chestera ve skupinovém chatu „Keep It PG“, který se otevře s úvodem na Gellhorn International Raceway, ale nedokázal potvrdit, že jde o tentýž člověk."
+      },
+      {
+       "en": "Vicki survives either way and later texts you tips about the Delights club.",
+       "cs": "Vicki přežije v obou verzích a později ti posílá tipy ohledně klubu Delights."
+      },
+      {
+       "en": "Dunk survives and stays available as a fence.",
+       "cs": "Dunk přežije a dál u něj můžeš prodávat kradené zboží."
+      },
+      {
+       "en": "Linda is gone after Chapter 2, but what she kept isn't lost: Insider Gaming found a locked box in the motel office (jump over the reception desk) with cash – Jason and Lucia joke it's their rent – and jewelry, plus Lucia's necklace if you never bought it back. Game Rant and Cut.Pro also point to the office. According to Insider Gaming, police guard the boarded-up motel for most of Chapter 3, and Dunk later tips you off to come back.",
+       "cs": "Linda po 2. kapitole zmizí, ale o to, co u sebe měla, nepřijdeš: Insider Gaming našel v kanceláři motelu (přeskoč recepční pult) zamčenou schránku s hotovostí – Jason s Lucií vtipkují, že je to jejich nájem – a šperky, a pokud sis Luciin náhrdelník nevykoupil, najdeš tam i ten. Na kancelář ukazují i Game Rant a Cut.Pro. Podle Insider Gaming hlídá zabedněný motel po většinu 3. kapitoly policie a Dunk ti později dá vědět, že se můžeš vrátit."
+      },
+      {
+       "en": "Zach's fate isn't decided here but by Alvan West's Missing Person case: if it's still unsolved when Chapter 2 ends, he later turns up as the killer's next victim (gamer.org, Game Rant).",
+       "cs": "O Zachově osudu nerozhoduje tahle mise, ale případ Missing Person Alvana Westa: pokud ho do konce 2. kapitoly nevyřešíš, stane se později další obětí vraha (gamer.org, Game Rant)."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Want everyone to make it? Checking Out needs $15,000, so save up before you finish Afternoon Delight rather than after, then make your manual save and start Checking Out as soon as its marker appears instead of doing side activities first. Completed missions can't be replayed, so that save is also the only way to see both versions.",
+      "cs": "Chceš, aby všichni přežili? Checking Out vyžaduje 15 000 $, takže si peníze našetři ještě před dokončením mise Afternoon Delight, ne až po něm. Pak si ulož hru ručně a Checking Out spusť hned, jak se objeví jeho značka, místo abys nejdřív dodělával vedlejší aktivity. Dokončené mise nejde hrát znovu, takže ta uložená hra je zároveň jediný způsob, jak vidět obě verze."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
       "en": "Rewards and unlocks",
       "cs": "Odměny a odemčení"
      }
@@ -4432,9 +4485,25 @@
     {
      "title": "GamingProMax - GTA 6 Chapter 2 Paradise Lost walkthrough",
      "url": "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/"
+    },
+    {
+     "title": "Game Rant – GTA 6's Chapter 2 has an alternate ending many players haven't seen (December 31, 2026)",
+     "url": "https://gamerant.com/gta-6-chapter-2-different-endings-chester-explained/"
+    },
+    {
+     "title": "Cut.Pro – GTA 6: the Chapter 2 alternate ending a lot of players missed (December 31, 2026)",
+     "url": "https://cut.pro/en/blog/gta-6-chapter-2-alternate-ending-chester-2026"
+    },
+    {
+     "title": "Insider Gaming – What happens to the Starlet Motel in GTA 6 after Chapter 2 (December 27, 2026)",
+     "url": "https://insider-gaming.com/starlet-motel-gta-6/"
+    },
+    {
+     "title": "gamer.org – GTA 6 reveals a grim secret ending for a Chapter 2 character (December 30, 2026)",
+     "url": "https://www.gamer.org/gta-6-zach-secret-ending-chapter-4-serial-killer/"
     }
    ],
-   "updated": "2026-11-28"
+   "updated": "2027-01-01"
   }
  ]
 }

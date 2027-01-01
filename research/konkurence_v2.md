@@ -339,3 +339,19 @@ Zdroje: [GTAMap.io podle výpisu na mcpservers.org](https://mcpservers.org/serve
 - **Co jsme udělali:** +71 vozidel (118 → 189) z MetaForge, tier list Výdělky (27 opakovatelných způsobů podle $/h). Tier list s penězi nemá žádný ze sledovaných webů.
 - **Další kroky:** vrstva veřejné dopravy (zdroj s polohami zastávek), floridské předlohy oblastí (zatím jen Vandal a PC Gamer), jednotlivá Standout vozidla z MetaForge (~100 se statistikami), Off-Road a Strength jako další statistiky.
 
+
+## Denní aktualizace 1. 1. 2027: falešný tunel, streamer v kufru a dvě verze mise Checking Out
+
+Zdroje: The Click, GTA6BUGS a GTA6.house – falešný tunel „Looney Tunes“ v Decor District (Screen Rant o něm psal znovu 31. 12., článek jsme nepřečetli); Game Rant, Power Up Gaming, ShowGamer a Gfinity (29. 12.) – streamer v kufru v Ocean Beach; Game Rant a Cut.Pro (31. 12.) – dvě verze mise Checking Out; gamer.org (30. 12.) – Zach a případ Missing Person; Insider Gaming (27. 12.) – Lindina schránka v kanceláři motelu. Odkazy jsou u jednotlivých návodů.
+
+- Oficiální zdroje: Newswire, rockstargames.com/VI, Rockstar Support a IR Take-Two nástroj dnes nenačetl (žádost o povolení nikdo nepotvrdil). GamerHeadlines a The Click (30. 12.) uvádějí, že poslední patch je z 8. 12. a že Rockstar pro GTA 6 k Silvestru nic neoznámil (sváteční akce s novoročním oblečením je pro GTA Online). Žádný sledovaný web do 31. 12. večer nehlásil nový patch ani trailer.
+- Lépe než konkurence: falešný tunel mají ostatní jako krátkou samostatnou stránku nebo položku seznamu; my spojujeme polohu (asi 160 m od Fufu, pod dálnicí), varování pro honičky a detaily malby a místo je na mapě. U streamera má každý web jiný detail (jméno Camilo, konkrétní parkoviště, počty diváků, vliv na konec) – uvádíme shodu a rozdíly pojmenujeme. U Checking Out spojujeme časovač, osudy všech obyvatel motelu, Lindinu schránku a Zacha v jednom průchodu; Game Rant a Cut.Pro mají každý jen část.
+- Hůř než konkurence: GTA6BUGS má u tunelu vložené video (Postmode, `KzBVIf9tgbI`); videa nevkládáme, dokud nejde ověřit kanál a obsah.
+- Backlog: zamčená schránka v recepci Starlet Motelu má teď tři zdroje (Insider Gaming, Game Rant, Cut.Pro) → doplněno do návodu k misi Checking Out.
+- Další kroky:
+  - Internal Affairs FF-SR (unikátní varianta Fairview FF-SR): games.gg (30. 11.) a NiaDB se shodnou na střeše výškových condos ve Washington Beach (podle games.gg Crimson Palms Condominiums, zbraň leží u těla), AltChar (28. 12.) ho váže na noční scénu se sniperem po 20:30. Do vrstvy Varianty zbraní zatím nepřidáno, protože `WV_BASE` v `src/build.mjs` nemá základní model FF-SR → úkol pro vylepšení (denní úloha kód nemění).
+  - Statistiky Fairview FF-SR: games.gg a NiaDB uvádějí Accuracy 8,3 / Handling 2,9 / Range 8,4, v `weapons.json` máme Accuracy 7,5 / Handling 3,8 (MetaForge a další) – ověřit.
+  - Breakfast Run: když se všechny loupeže nepovedou, je jiná závěrečná scéna (zatím jen GTA6.house, psaný AI, s odkazem na IGN Brasil a Polygon) – hledat druhý zdroj.
+  - Dexerto wiki: Pennywise (ověřit, jestli nejde o klauna z výtahu), obří krab a hnízdo – porovnat s tím, co máme v návodech z videí.
+  - The Tab a Game Rant: NPC s brýlemi, které hráči bijí kvůli vzácnému doplňku, a nástroj na hledání vzácných doplňků u NPC – prověřit.
+  - Mimo návody: žaloba herce kvůli Boobie Ike (BBC, 31. 12.), rozhovory s herci, neoficiální PC porty a módy a obsah pro dospělé (VGTimes, 30. 12.) – nezařazujeme.

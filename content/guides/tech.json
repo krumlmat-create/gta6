@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "articles": [
   {
    "id": "gta-6-controls-on-foot-combat-ps5-xbox",
@@ -5054,8 +5054,8 @@
         "cs": "~0,6 GB / ~1,8 GB"
        },
        {
-        "en": "13 fixes; still the latest version on Dec 31",
-        "cs": "13 oprav; k 31. 12. stále nejnovější verze"
+        "en": "13 fixes; still the latest version on Jan 1, 2027",
+        "cs": "13 oprav; k 1. 1. 2027 stále nejnovější verze"
        }
       ]
      ]
@@ -5077,8 +5077,8 @@
     {
      "type": "p",
      "text": {
-      "en": "Not yet. As of December 31, 2026, version 1.003.001 from December 8 is still the latest: we checked the Rockstar Support notes again on December 31, and they were last changed on December 8. Rockstar hasn't announced a date or notes for the next update – '1.004' is only the number fan sites expect, and Game Rant's January 4, 2027 is a guess based on earlier patches arriving on Mondays and Tuesdays. According to GamePro, the earlier patches began rolling out around 11:00 CET on weekdays, so that's the time to check. The hidden Reduce Vignetting setting that a dataminer found in the files on December 26 isn't a new update either – see our vignette guide.",
-      "cs": "Zatím ne. K 31. prosinci 2026 je nejnovější verze 1.003.001 z 8. prosince: poznámky na Rockstar Support jsme znovu zkontrolovali 31. 12. a naposledy se měnily 8. 12. Rockstar k další aktualizaci neoznámil datum ani poznámky – „1.004“ je jen číslo, které čekají fanouškovské weby, a 4. leden 2027 od Game Rant je odhad podle toho, že dosavadní patche vycházely v pondělí a v úterý. Podle GamePro se dřívější patche začínaly šířit ve všední dny kolem 11:00 středoevropského času, takže tehdy má smysl kontrolovat. Ani skryté nastavení Reduce Vignetting, které dataminer 26. prosince našel v souborech, není nová aktualizace – víc v návodu k vinětaci."
+      "en": "Not yet. As of January 1, 2027, version 1.003.001 from December 8 is still the latest: no newer update has been released or announced over New Year, news sites on December 30 and 31 still list it as the most recent patch, and when we last checked the Rockstar Support notes (December 31), they had last been changed on December 8. Rockstar hasn't announced a date or notes for the next update – '1.004' is only the number fan sites expect, and Game Rant's January 4, 2027 is a guess based on earlier patches arriving on Mondays and Tuesdays. According to GamePro, the earlier patches began rolling out around 11:00 CET on weekdays, so that's the time to check. The hidden Reduce Vignetting setting that a dataminer found in the files on December 26 isn't a new update either – see our vignette guide.",
+      "cs": "Zatím ne. K 1. lednu 2027 je nejnovější verze 1.003.001 z 8. prosince: přes Nový rok nevyšla ani nebyla oznámená žádná novější aktualizace, zpravodajské weby ji 30. a 31. prosince pořád uvádějí jako poslední patch a poznámky na Rockstar Support se při naší poslední kontrole (31. 12.) naposledy měnily 8. 12. Rockstar k další aktualizaci neoznámil datum ani poznámky – „1.004“ je jen číslo, které čekají fanouškovské weby, a 4. leden 2027 od Game Rant je odhad podle toho, že dosavadní patche vycházely v pondělí a v úterý. Podle GamePro se dřívější patche začínaly šířit ve všední dny kolem 11:00 středoevropského času, takže tehdy má smysl kontrolovat. Ani skryté nastavení Reduce Vignetting, které dataminer 26. prosince našel v souborech, není nová aktualizace – víc v návodu k vinětaci."
      }
     },
     {
@@ -5235,9 +5235,13 @@
     {
      "title": "GTA BOOM – Keeping Jason and Lucia happy in GTA 6 reportedly just got harder (December 30, 2026)",
      "url": "https://www.gtaboom.com/keeping-jason-and-lucia-happy-in-gta-6-reportedly-just-got-harder-09ba"
+    },
+    {
+     "title": "GamerHeadlines – GTA 6 New Year's event: none announced (December 30, 2026)",
+     "url": "https://gamerheadlines.com/gta-6-new-years-event/"
     }
    ],
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "gta-6-crashing-freezing-fixes-ps5-xbox",

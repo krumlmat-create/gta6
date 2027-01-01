@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2027-01-01",
  "articles": [
   {
    "id": "pilot-pete-missions-gta-6",
@@ -453,6 +453,13 @@
       "en": "Do the three body sites in daylight; landmarks are far easier to recognize.",
       "cs": "Tři místa s těly projdi ve dne; orientační body jsou tak mnohem lépe poznat."
      }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Don't leave the case for later. According to gamer.org and Game Rant, if Missing Person is still unsolved when Chapter 2 ends, the killer claims another victim: when you pick the case up again later in the story, the tip line reports a fourth body, and gamer.org says it's Zach from the Starlet Motel, found at the abandoned Gellhorn Fun Fair. Solve it while you're still living in Port Gellhorn.",
+      "cs": "Případ neodkládej. Podle gamer.org a Game Rant si vrah, pokud Missing Person do konce 2. kapitoly nevyřešíš, najde další oběť: až se k případu později v příběhu vrátíš, linka pro tipy nahlásí čtvrté tělo a podle gamer.org jde o Zacha ze Starlet Motelu, kterého najdeš v opuštěném zábavním parku Gellhorn Fun Fair. Vyřeš ho, dokud ještě bydlíš v Port Gellhorn."
+     }
     }
    ],
    "sources": [
@@ -467,9 +474,17 @@
     {
      "title": "GTABase - Strangers & Freaks missions",
      "url": "https://www.gtabase.com/gta-6/strangers-missions/"
+    },
+    {
+     "title": "gamer.org – GTA 6 reveals a grim secret ending for a Chapter 2 character (December 30, 2026)",
+     "url": "https://www.gamer.org/gta-6-zach-secret-ending-chapter-4-serial-killer/"
+    },
+    {
+     "title": "Game Rant – GTA 6's Chapter 2 has an alternate ending many players haven't seen (December 31, 2026)",
+     "url": "https://gamerant.com/gta-6-chapter-2-different-endings-chester-explained/"
     }
    ],
-   "updated": "2026-11-28"
+   "updated": "2027-01-01"
   },
   {
    "id": "yago-street-race-strand-gta-6",

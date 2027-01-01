@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "articles": [
   {
    "id": "gta-6-collectibles-and-100-completion-exactly",
@@ -8597,6 +8597,256 @@
     }
    ],
    "updated": "2026-12-31"
+  },
+  {
+   "id": "gta-6-fake-tunnel-looney-tunes-painted-wall-vice-city",
+   "slug": {
+    "en": "gta-6-fake-tunnel-looney-tunes-painted-wall-vice-city",
+    "cs": "falesny-tunel-v-gta-6-malovana-zed-jako-z-looney-tunes-ve-vice-city"
+   },
+   "chapter": "tajemstvi",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 fake tunnel: where to find the Looney Tunes painted wall in Vice City",
+    "cs": "Falešný tunel v GTA 6: kde najdeš malovanou zeď jako z Looney Tunes ve Vice City"
+   },
+   "summary": {
+    "en": "A wall in Vice City's Decor District is painted to look like the road carries on under an overpass – the Wile E. Coyote gag, GTA style. Where it is, what happens when you drive into it and why it's no escape route.",
+    "cs": "Zeď v Decor District ve Vice City je pomalovaná tak, že to vypadá, jako by silnice pokračovala pod nadjezdem – gag s kojotem Wilem E. Coyotem v podání GTA. Kde ji najdeš, co se stane, když do ní vjedeš, a proč to není úniková cesta."
+   },
+   "tags": [
+    "vice-city",
+    "decor-district",
+    "easter-egg",
+    "looney-tunes",
+    "mural",
+    "secret"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "5 min",
+    "cs": "5 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "On the south side of the Decor District in Vice City, under the raised highway, the road seems to run on into a tunnel beneath an overpass. It doesn't: the tunnel, the overpass and the road markings are all painted on a solid wall. It's a nod to the Looney Tunes cartoons in which Wile E. Coyote paints a tunnel on a rock face, the Road Runner zips straight through it and the Coyote slams into the rock – The Click and GTA6BUGS trace the gag back to the 1949 short Fast and Furry-ous. No mission or marker points to it; it's simply part of the open world.",
+      "cs": "Na jižní straně Decor District ve Vice City, pod zvýšenou dálnicí, to vypadá, že silnice pokračuje do tunelu pod nadjezdem. Nepokračuje: tunel, nadjezd i vodorovné značení jsou namalované na pevné zdi. Je to pocta kresleným Looney Tunes, kde kojot Wile E. Coyote namaluje na skálu tunel, Road Runner jím bez potíží proběhne a kojot se o skálu rozplácne – The Click a GTA6BUGS gag spojují s krátkým filmem Fast and Furry-ous z roku 1949. Nevede k ní žádná mise ani značka, je to prostě součást otevřeného světa."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where to find it",
+      "cs": "Kde zeď najdeš"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Area: Decor District in Vice City (Vice-Dale County), on the side toward Stockyard.",
+       "cs": "Oblast: Decor District ve Vice City (Vice-Dale County), na straně směrem ke Stockyard."
+      },
+      {
+       "en": "From the Fufu clothing store, head about 160 m south-east toward the nearby gas station.",
+       "cs": "Od obchodu s oblečením Fufu jdi asi 160 m na jihovýchod směrem k nedaleké benzince."
+      },
+      {
+       "en": "The wall stands under the raised highway at a three-way junction on an access road (GTA6BUGS). From a distance it looks like an ordinary underpass.",
+       "cs": "Zeď stojí pod zvýšenou dálnicí na trojcestné křižovatce u příjezdové silnice (GTA6BUGS). Zdálky vypadá jako obyčejný podjezd."
+      },
+      {
+       "en": "No requirements: GTA6BUGS says it works in any chapter, as Jason or Lucia.",
+       "cs": "Žádné podmínky: podle GTA6BUGS funguje v kterékoli kapitole, za Jasona i za Lucii."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What happens if you drive into it",
+      "cs": "Co se stane, když do ní vjedeš"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Exactly what happens to the Coyote. The wall is solid, so the car stops dead and crumples in proportion to your speed, and a hard hit can hurt Jason or Lucia too. There's no hidden passage behind it and no reward, trophy or collectible for finding it – the crash is the joke.",
+      "cs": "Přesně to, co kojotovi. Zeď je pevná, takže se auto zastaví na místě a pomačká se podle toho, jak rychle jsi jel, a při tvrdém nárazu se může zranit i Jason nebo Lucia. Za zdí není žádný tajný průjezd a za nalezení nedostaneš odměnu, trofej ani sběratelský předmět – pointou je právě ten náraz."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "For the best view, stop well short, get out and look at it head-on from the middle of the road: the illusion only works from the front. GTA6BUGS, citing the YouTuber Postmode, also points out small details in the mural – an eagle, an orange ape in a tree, a 'Leonida Man' poster and, at the foot of the wall, a hubcap with candles and flowers.",
+      "cs": "Nejlíp ji uvidíš, když zastavíš s rezervou, vystoupíš a podíváš se na ni zpříma ze středu silnice: iluze funguje jen zepředu. GTA6BUGS s odkazem na youtubera Postmode upozorňuje i na drobnosti v malbě – orla, oranžovou opici na stromě, plakát „Leonida Man“ a u paty zdi poklici se svíčkami a květinami."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Don't treat it as a shortcut in a police chase. Players fleeing the cops keep swerving into the 'tunnel' and wrecking their getaway car, and no guide reports the police falling for it – stick to real streets when you need to lose them.",
+      "cs": "Při honičce s policií ji neber jako zkratku. Hráči na útěku do „tunelu“ pořád vjíždějí a rozbíjejí si auto, a žádný návod nehlásí, že by se nachytala policie – když se jí potřebuješ zbavit, drž se skutečných ulic."
+     }
+    }
+   ],
+   "related": [
+    "vice-city-and-vice-dale-county-in-gta",
+    "how-to-lose-the-cops-in-gta-6",
+    "more-gta-6-easter-eggs-dexter-s-apartment",
+    "vid-clown-elevator-vice-city-portal-saw-trap",
+    "gta-6-vice-city-portal-easter-egg-tommy-vercetti-shirt"
+   ],
+   "sources": [
+    {
+     "title": "The Click – GTA 6 fake tunnel location: Looney Tunes painted wall easter egg (updated December 8, 2026)",
+     "url": "https://www.theclick.gg/gta-6-fake-tunnel-location/"
+    },
+    {
+     "title": "GTA6BUGS – GTA 6 painted tunnel: Looney Tunes wall location in Vice City (updated November 27, 2026)",
+     "url": "https://gta6bugs.com/easter-eggs/looney-tunes-painted-tunnel-vice-decor-district"
+    },
+    {
+     "title": "GTA6.house – Looney Tunes wall in GTA 6: the fake tunnel in Vice City (updated November 29, 2026)",
+     "url": "https://gta6.house/library/locations/looney-tunes-wall"
+    }
+   ],
+   "updated": "2027-01-01"
+  },
+  {
+   "id": "gta-6-trunk-streamer-n3on-lookalike-ocean-beach-encounter",
+   "slug": {
+    "en": "gta-6-trunk-streamer-n3on-lookalike-ocean-beach-encounter",
+    "cs": "streamer-v-kufru-v-gta-6-dvojnik-n3ona-v-ocean-beach"
+   },
+   "chapter": "tajemstvi",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 trunk streamer: how to trigger the N3on lookalike encounter in Ocean Beach",
+    "cs": "Streamer v kufru v GTA 6: jak v Ocean Beach spustit setkání s dvojníkem N3ona"
+   },
+   "summary": {
+    "en": "Steal the right parked car in Ocean Beach and a livestreamer doing a trunk challenge kicks the lid open, goes live and turns your getaway into content. How to trigger it, the one mistake that cancels it and how it ends.",
+    "cs": "Ukradni v Ocean Beach to správné zaparkované auto a streamer, který v kufru plní „trunk challenge“, vykopne víko, spustí vysílání a z tvého útěku udělá obsah pro diváky. Jak setkání spustit, jaká chyba ho zruší a jak skončí."
+   },
+   "tags": [
+    "vice-city",
+    "ocean-beach",
+    "random-encounter",
+    "streamer",
+    "easter-egg",
+    "car-theft",
+    "secret"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "15 min",
+    "cs": "15 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "One of the parked cars in Ocean Beach, Vice City, comes with a stowaway. A livestreamer is lying in its trunk for a 'trunk challenge', and when you steal the car he starts broadcasting from the back – then turns your drive into a police chase for his viewers. Every guide compares him to the real Kick streamer N3on; Rockstar hasn't said he's based on anyone, and Gfinity and Power Up Gaming give his in-game name as Camilo. It's a random encounter with no marker on the map, and it can take a few cars before you find him.",
+      "cs": "Jedno ze zaparkovaných aut v Ocean Beach ve Vice City má černého pasažéra. V kufru leží streamer, který plní „trunk challenge“, a když auto ukradneš, začne zezadu vysílat – a z tvé jízdy pak pro diváky udělá honičku s policií. Všechny návody ho přirovnávají ke skutečnému streamerovi N3onovi z Kicku; Rockstar neřekl, že by postava někoho představovala, a podle Gfinity a Power Up Gaming se ve hře jmenuje Camilo. Je to náhodné setkání bez značky na mapě a může trvat několik aut, než na něj narazíš."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "How to trigger it",
+      "cs": "Jak setkání spustit"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Go to Ocean Beach and look for parked cars with a proper trunk, such as four-door sedans and muscle cars. The guides suggest nicer, more expensive models; Power Up Gaming says that helps but isn't required.",
+       "cs": "Jeď do Ocean Beach a hledej zaparkovaná auta s klasickým kufrem, třeba čtyřdveřové sedany a muscle cary. Návody doporučují hezčí a dražší modely; podle Power Up Gaming to pomáhá, ale není to nutné."
+      },
+      {
+       "en": "Break in through the driver's door (with the Slim Jim or Key Cloner if the car needs it). Don't open the trunk first: if you check it, he catches you, calls the police and runs off, and the encounter is gone.",
+       "cs": "Dostaň se dovnitř dveřmi řidiče (se Slim Jimem nebo Key Clonerem, pokud to auto vyžaduje). Kufr předtím neotvírej: když se do něj podíváš, přistihne tě, zavolá policii a uteče – a setkání je pryč."
+      },
+      {
+       "en": "Drive off normally and listen. If he's inside, you'll soon hear thumping from the back as he works at the latch. Nothing after a short drive? Leave the car and steal another one nearby.",
+       "cs": "Normálně se rozjeď a poslouchej. Pokud je uvnitř, brzy uslyšíš zezadu bouchání, jak zápasí se zámkem. Po kratší jízdě se nic neděje? Nech auto být a ukradni jiné poblíž."
+      },
+      {
+       "en": "He kicks the trunk open and goes live. Once he realizes the car is stolen, one of his viewers calls the cops and you get a wanted level.",
+       "cs": "Vykopne víko kufru a spustí vysílání. Jakmile mu dojde, že je auto kradené, jeden z jeho diváků zavolá policii a dostaneš hledanost."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Gfinity names a spot to try first: the multi-story car park on Fig Street at the northern edge of Ocean Beach, top level, with cars like the Bravado Buffalo, Obey Tailgater S or Benefactor Schafter V12. The other guides only say parked cars around Ocean Beach. Power Up Gaming adds that you can also pull over when you hear the knocking, open the trunk yourself and accept his challenge.",
+      "cs": "Gfinity jmenuje místo, kde to zkusit nejdřív: vícepatrové parkoviště na Fig Street na severním okraji Ocean Beach, nejvyšší patro, s auty jako Bravado Buffalo, Obey Tailgater S nebo Benefactor Schafter V12. Ostatní návody uvádějí jen zaparkovaná auta kolem Ocean Beach. Power Up Gaming dodává, že když uslyšíš bouchání, můžeš i zastavit, otevřít kufr sám a jeho výzvu přijmout."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "The chase and how it ends",
+      "cs": "Honička a jak skončí"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "From here it's a show: the faster and wilder your driving and the longer the police chase through Vice City, the more people watch. Power Up Gaming saw the stream start at about 3,000 viewers and says some players pushed it past 100,000, and Gfinity says R3 (RS on Xbox) switches to his phone camera in the trunk. Sooner or later a viewer calls the whole thing fake, and to prove it's real he jumps out of the moving car.",
+      "cs": "Od téhle chvíle je to show: čím rychleji a divočeji jedeš a čím déle trvá honička s policií po Vice City, tím víc lidí se dívá. Power Up Gaming viděl začátek vysílání zhruba u 3 000 diváků a píše, že někteří hráči se dostali přes 100 000; podle Gfinity přepneš tlačítkem R3 (na Xboxu RS) na kameru jeho telefonu v kufru. Dřív nebo později někdo z diváků prohlásí, že je to celé hrané, a streamer na důkaz vyskočí z jedoucího auta."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "The ending varies. Sometimes a police car or passing traffic hits him, sometimes he gets up and runs off. Power Up Gaming thinks it's random, while Gfinity says slowing down and losing the cops first gives him a safe landing. There's no cash or item reward either way.",
+      "cs": "Konec se liší. Někdy ho srazí policejní auto nebo projíždějící provoz, jindy se zvedne a uteče. Podle Power Up Gaming je to náhoda, podle Gfinity mu pomůže, když zpomalíš a nejdřív se zbavíš policie. Peníze ani předměty za to v žádném případě nedostaneš."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "The wanted level stays after he's gone, and you're in a stolen car – lose the police before you head home or park it in your garage.",
+      "cs": "Hledanost po jeho odchodu zůstává a sedíš v kradeném autě – zbav se policie dřív, než pojedeš domů nebo auto zaparkuješ v garáži."
+     }
+    }
+   ],
+   "related": [
+    "how-to-steal-cars-in-gta-6-waink",
+    "how-to-lose-the-cops-in-gta-6",
+    "gta-6-merman-easter-egg-shoeless-keys-focus-boost",
+    "gta-6-sahara-driver-encounter-three-packages",
+    "vice-city-and-vice-dale-county-in-gta"
+   ],
+   "sources": [
+    {
+     "title": "Game Rant – You can kidnap a streamer in GTA 6 (December 4, 2026)",
+     "url": "https://gamerant.com/gta-6-n3on-streamer-trunk-challenge-location/"
+    },
+    {
+     "title": "Power Up Gaming – GTA 6: how to trigger the N3on lookalike streamer encounter (December 5, 2026)",
+     "url": "https://powerupgaming.co.uk/2026/12/05/gta-6-how-to-trigger-the-n3on-lookalike-streamer-encounter/"
+    },
+    {
+     "title": "ShowGamer – GTA 6 N3on easter egg: where to find the trunk challenge streamer (December 5, 2026)",
+     "url": "https://showgamer.com/en/guides/8921-pashalki-gta-6-gde-nayti-strimera-n3on-v-bagazhnike-mashiny"
+    },
+    {
+     "title": "Gfinity Esports – GTA 6: how to find the N3on streamer easter egg (December 29, 2026)",
+     "url": "https://www.gfinityesports.com/article/gta-6-how-to-find-the-n3on-streamer-easter-egg"
+    }
+   ],
+   "updated": "2027-01-01"
   }
  ]
 }
