@@ -2116,3 +2116,33 @@ tr.tc-flash{animation:tcFlash 1.6s ease}
 @media (max-width:900px){.sx__side{margin-right:0;padding-right:0}.sx__tv{--ry:-5deg}.sx__tv::after{inset:6px -6px -6px 6px}}
 .pv-tv{position:relative;width:64px;height:38px;border-radius:5px;border:3px solid #2b2346;background:linear-gradient(#2a1550,#ff5d8f 60%,#ffb35c);transform:perspective(200px) rotateY(-14deg);flex:none}
 .pv-tv i{position:absolute;right:12px;bottom:9px;width:12px;height:12px;border-radius:50%;background:#ffe08a}
+/* Kdo kde působí: figurky postav a frakcí na mapovém stole (sdílí .mt3 a jeho ovládání) */
+.wt3__spot{--c:var(--flamingo);position:absolute;left:var(--x);top:var(--y);width:0;height:0;transform-style:preserve-3d}
+.wt3__spot--lummox{--c:#5FD38A}.wt3__spot--kelly{--c:#F2B24A}.wt3__spot--leonard{--c:#2EE6D6}.wt3__spot--vicedale{--c:#FF3E9A}.wt3__spot--mariana{--c:#A374FF}.wt3__spot--state{--c:#FFD166}
+.wt3__spot::before{content:"";position:absolute;left:-16px;top:-13px;width:32px;height:26px;border-radius:50%;background:radial-gradient(closest-side,color-mix(in srgb,var(--c) 55%,transparent),transparent);pointer-events:none}
+.wt3__spot--state::before{left:-34px;top:-30px;width:68px;height:60px;border:1px dashed color-mix(in srgb,var(--c) 70%,transparent);background:none}
+.wt3__place{position:absolute;left:0;top:0;transform:translateZ(2px) translate(-50%,14px);white-space:nowrap;font:800 10px/1 var(--ui);letter-spacing:.04em;text-transform:uppercase;color:var(--c);text-shadow:0 1px 3px rgba(0,0,0,.9);pointer-events:none;opacity:.9}
+.wt3__place b{font-family:var(--mono)}
+.wt3__tok{position:absolute;left:0;top:0;width:0;height:0;transform-style:preserve-3d;text-decoration:none;color:#fff;transform:translate(var(--dx),var(--dy))}
+.wt3__av,.wt3__nm{position:absolute;left:0;top:0;transform:translateZ(var(--z,8px)) rotateZ(calc(var(--rz) * -1)) rotateX(calc(var(--rx) * -1)) translate(-50%,-100%);transition:transform .7s cubic-bezier(.2,.75,.2,1) calc(var(--i) * 35ms),opacity .4s calc(var(--i) * 35ms),filter .2s}
+.wt3__av{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;font:900 9px/1 var(--ui);background:linear-gradient(150deg,color-mix(in srgb,var(--c) 80%,#fff),color-mix(in srgb,var(--c) 70%,#140B2E));border:1.5px solid rgba(255,255,255,.85);box-shadow:0 6px 10px -4px rgba(0,0,0,.8);color:#140B2E}
+.wt3__tok.is-law .wt3__av{background:linear-gradient(150deg,#9CC4FF,#5B4BD6);color:#fff}
+.wt3__tok.is-giver .wt3__av::after{content:"★";position:absolute;right:-5px;top:-5px;font-size:10px;color:#FFD166;text-shadow:0 0 3px #140B2E}
+.wt3__nm{--z:34px;white-space:nowrap;font:800 12px/1 var(--ui);background:rgba(20,11,46,.9);border:1px solid color-mix(in srgb,var(--c) 60%,transparent);padding:4px 8px;border-radius:999px;opacity:0;pointer-events:none}
+.wt3__tok:is(:hover,:focus-visible){z-index:2}
+.wt3__tok:is(:hover,:focus-visible) .wt3__av{--z:14px;filter:brightness(1.2)}
+.wt3__tok:focus-visible{outline:none}.wt3__tok:focus-visible .wt3__av{outline:2px solid #fff;outline-offset:2px}
+.wt3__tok:is(:hover,:focus-visible) .wt3__nm{opacity:1}
+.mt3:not(.is-in) .wt3__av{--z:60px;opacity:0}
+.mt3.is-flat .wt3__av,.mt3.is-flat .wt3__nm{transform:translate(-50%,-50%)}.mt3.is-flat .wt3__nm{transform:translate(-50%,-160%)}
+.mt3.is-flat .wt3__place{transform:translate(-50%,16px)}
+.wt3__tok.sp-hidden .wt3__av,.wt3__tok.sp-hidden .wt3__nm,.wt3__list a.sp-hidden{filter:blur(4px)}
+.wt3__list{list-style:none;margin:10px 0 14px;padding:0;display:grid;gap:6px;max-height:330px;overflow:auto}
+.wt3__list li{display:grid;gap:4px;padding:8px 12px;border-radius:10px;background:var(--card);border:1px solid var(--line)}
+.wt3__list b{font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-3)}
+.wt3__list li>span{display:flex;flex-wrap:wrap;gap:4px 12px}
+.wt3__list a span{color:var(--sun)}
+:root[data-theme=light] .wt3__list a span{color:#B3126A}
+@media (prefers-reduced-motion:reduce){.wt3__av,.wt3__nm{transition:none}}
+@media (max-width:760px){.wt3__list{max-height:none}}
+.wt3.is-flat .mt3__plane{top:47%}

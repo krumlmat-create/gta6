@@ -355,3 +355,11 @@ Zdroje: The Click, GTA6BUGS a GTA6.house – falešný tunel „Looney Tunes“ 
   - Dexerto wiki: Pennywise (ověřit, jestli nejde o klauna z výtahu), obří krab a hnízdo – porovnat s tím, co máme v návodech z videí.
   - The Tab a Game Rant: NPC s brýlemi, které hráči bijí kvůli vzácnému doplňku, a nástroj na hledání vzácných doplňků u NPC – prověřit.
   - Mimo návody: žaloba herce kvůli Boobie Ike (BBC, 31. 12.), rozhovory s herci, neoficiální PC porty a módy a obsah pro dospělé (VGTimes, 30. 12.) – nezařazujeme.
+
+## Aktualizace 1. 1. 2027: GamesFuze a Game8 (rozcestníky GTA 6)
+Zdroje: [GamesFuze – GTA 6 Wiki, návody](https://gamesfuze.com/gta-6-wiki/guides/), [GamesFuze – mapa](https://gamesfuze.com/gta-6-wiki/map/), [Game8 – GTA 6](https://game8.co/articles/games/gta-6)
+- **GamesFuze (nový konkurent):** wiki uvádí 160 návodů a 516 hesel; v nabídce Cars 600, Weapons 211, Missions 91, Cheat Codes 61, Achievements 55, Locations 34, 100% Checklist 35, Characters 23, Radio 23, Collectibles 18, Easter Eggs 10, Fixes & Performance 7 (stav 16. 12. 2026). **Lépe:** víc vozidel (600 proti našim 189) a zbraní (211 proti 207), samostatná kategorie oprav chyb a výkonu. **Hůř:** seznam návodů je jedna dlouhá stránka bez stránkování, duplicitní položky a nesedící adresy, mapa je jen odkaz na cizí komunitní mapu (map.stateofleonida.net), žádné ukládání postupu, trackery, 3D ani jiné jazyky než angličtina. Postav mají 23, my 39.
+- **Game8 (anglická verze):** stránka GTA 6 je stále předběžný přehled (datum vydání „Fall 2025“, cena „TBD“), bez mapy, databází a nástrojů. Japonská game8.jp má vlastní rozcestník, nečetli jsme ho. **Hůř:** zastaralé a tenké; **lépe:** nic, co bychom neměli.
+- **Postavy a frakce u konkurence:** GamesFuze, GTABase i PC Gamer je mají jen jako seznam nebo kartičky. Nikdo neukazuje, kde postavy a gangy působí na mapě.
+- **Co jsme udělali:** „Kdo kde působí“ – CSS 3D mapový stůl s figurkami 39 postav a 23 frakcí na stránkách Postavy a Gangy a policie (položka 60 backlogu), gangy a policie na stránkách regionů, přeložené typy frakcí a regionů.
+- **Další kroky:** kategorie „Opravy chyb a výkon“ (GamesFuze 7 návodů) – ověřit, kolik z toho máme v návodech k nastavení a technickým problémům; vozidla dál doplňovat (položka 4).

@@ -67,6 +67,8 @@ Konkurenty ke sledování mimo seznam v zadání úkolu viz `konkurence_v2.md`, 
 | 56 | Tier list zvířat k lovu a činností podle peněz za hodinu | Navazuje na položku 52, data máme | 0,5 běhu | hotové 31. 12. 2026 pro peníze (tabule Výdělky: 27 opakovatelných způsobů podle $/h, stejný výpočet jako Peníze za hodinu, ItemList + otázka FAQ); zvířata zatím ne – v databázi nemají číselnou hodnotu (cena kůže), čeká na zdroj |
 | 57 | Vrstva veřejné dopravy (linky, zastávky) | GTAMap.io má 20 linek a 336 zastávek, my nic | 1 běh | nové (potřeba zdroj s polohami) |
 | 58 | Floridské předlohy oblastí a míst | GTAMap.io (533 míst) a GTA BOOM to mají; pro oblasti máme zatím jen Vandal a PC Gamer | 0,5–1 běh | nové |
+| 60 | „Kdo kde působí“: postavy a frakce jako figurky na 3D mapovém stole | Konkurence (GamesFuze, GTABase, PC Gamer) má postavy a gangy jen jako seznam; nikdo neukazuje, kde působí (viz `konkurence_v2.md`, 1. 1. 2027) | 0,5 běhu | hotové 1. 1. 2027 (stránky Postavy a Gangy a policie ve 3 jazycích, CSS 3D bez knihovny a bez nového JS – sdílí ovládání mapového stolu, karty Postavy / Gangy / Policie / Firmy, ★ u zadavatelů misí, spoilery rozmazané podle nastavení, seznam po oblastech jako 2D varianta, ItemList na obou stránkách, gangy a policie i na stránkách regionů, přeložené typy frakcí a regionů); dál: přesnější oblasti postav (dnes jen okres), propojení s misemi zadavatele |
+| 61 | Kategorie „Opravy chyb a výkon“ | GamesFuze má 7 samostatných návodů k chybám a výkonu | 0,5 běhu | nové |
 | 59 | Jednotlivá Standout vozidla se statistikami (MetaForge ~100) a statistiky Off-Road / Strength | Doplní položku 39 o konkrétní vozidla | 1 běh | nové |
 
 ## Hotovo
