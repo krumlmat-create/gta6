@@ -1,0 +1,1005 @@
+{
+ "updated": "2026-12-25",
+ "total": 255,
+ "sources": [
+  {
+   "title": "GTABoom – GTA 6 exploration and collections (Wildlife logbook: 255 entries in 8 groups)",
+   "url": "https://www.gtaboom.com/gta-6-exploration-collections"
+  },
+  {
+   "title": "KeenGamer – GTA 6 hunting guide: all 61 hunting animals and locations (locations, weapons, Unique rewards)",
+   "url": "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/"
+  },
+  {
+   "title": "Pindrop – GTA 6 fishing spots checklist (areas, lures, boat)",
+   "url": "https://pindrop.gg/gta-6/checklists/fishing-spots"
+  },
+  {
+   "title": "NoobFeed – GTA 6: all fishing spot locations",
+   "url": "https://www.noobfeed.com/articles/gta-6-fishing-spots"
+  },
+  {
+   "title": "Dexerto – GTA 6 hunting animals (the first 39 hunting entries match)",
+   "url": "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/"
+  },
+  {
+   "title": "GTABase – GTA 6 animals (255 entries in the animal database)",
+   "url": "https://gtabase.com/gta-6/animals"
+  },
+  {
+   "title": "Game Informer – GTA VI includes over 170 animal species",
+   "url": "https://gameinformer.com/exclusive/2026/09/29/exclusive-grand-theft-auto-vi-includes-over-170-animal-species"
+  }
+ ],
+ "items": [
+  {
+   "id": "hunting",
+   "tier": "land",
+   "names": [
+    "Albino American Alligator",
+    "American Alligator",
+    "Albino Spectacled Caiman",
+    "American Black Bear",
+    "American Crocodile",
+    "American Red Fox",
+    "Black Fox",
+    "Blue Axanthic Iguana",
+    "Box Turtle",
+    "Canada Goose",
+    "Cane Toad",
+    "Corn Snake",
+    "Eastern Coral Snake",
+    "Eastern Cottontail Rabbit",
+    "Eastern Diamondback Rattlesnake",
+    "Eastern Gray Squirrel",
+    "Eastern Spotted Skunk",
+    "Gloriana Opossum",
+    "Golden Fox",
+    "Gray Fox",
+    "Green Iguana",
+    "Gulf Coast Box Turtle",
+    "Leonida Black Bobcat",
+    "Leonida Bobcat",
+    "Leonida Black Panther",
+    "Leonida Cottonmouth",
+    "Leonida Kingsnake",
+    "Leonida Panther",
+    "Leonida Wild Turkey",
+    "Leonida Wild White Tom",
+    "Marsh Rabbit",
+    "Mosaic Mottled Duck",
+    "Mottled Duck",
+    "Nile Monitor",
+    "Nine-Banded Armadillo",
+    "North American River Otter",
+    "Northern Albino Raccoon",
+    "Northern Black Coyote",
+    "Northern Coyote",
+    "Northern Raccoon",
+    "Northern Silver Coyote",
+    "Nutria",
+    "Piebald Whitetail Buck",
+    "Round-Tailed Muskrat",
+    "Snapping Turtle",
+    "Softshell Turtle",
+    "Soot-Spotted Cottontail Rabbit",
+    "Spectacled Caiman",
+    "Spotted Wild Boar",
+    "Super Red Iguana",
+    "White River Otter",
+    "Whitetail Deer",
+    "Wild Boar",
+    "Unique Swamp Alligator",
+    "Unique Black Bear",
+    "Unique Wild Boar",
+    "Unique Coyote",
+    "Unique Crocodile",
+    "Unique Buck",
+    "Unique White Fox",
+    "Unique Panther"
+   ],
+   "info": {
+    "American Black Bear": {
+     "loc": [
+      "Mount Kalaga",
+      "Grayson"
+     ],
+     "w": "Shrewsbury SM-69"
+    },
+    "American Red Fox": {
+     "loc": [
+      "Mount Kalaga"
+     ],
+     "w": "Hawk & Little Mediator"
+    },
+    "Black Fox": {
+     "loc": [
+      "North Kelly County",
+      "Watson Bay"
+     ],
+     "w": "Hawk & Little Mediator"
+    },
+    "Eastern Cottontail Rabbit": {
+     "loc": [
+      "Watson Bay",
+      "Kelly County"
+     ],
+     "w": "Wortham W-22"
+    },
+    "Eastern Gray Squirrel": {
+     "loc": [
+      "Lummox County"
+     ],
+     "w": "Wortham W-22"
+    },
+    "Eastern Spotted Skunk": {
+     "loc": [
+      "Mount Kalaga",
+      "Adler Creek",
+      "Bonanza",
+      "~night"
+     ],
+     "w": "Wortham W-22"
+    },
+    "Gloriana Opossum": {
+     "loc": [
+      "Millport",
+      "~night"
+     ],
+     "w": "Wortham W-22"
+    },
+    "Golden Fox": {
+     "loc": [
+      "Kelly County"
+     ],
+     "w": "Hawk & Little Mediator"
+    },
+    "Gray Fox": {
+     "loc": [
+      "Bobcat Key"
+     ],
+     "w": "Hawk & Little Mediator"
+    },
+    "Leonida Black Bobcat": {
+     "loc": [
+      "Bobcat Key"
+     ],
+     "w": "Hawk & Little Mediator"
+    },
+    "Leonida Bobcat": {
+     "loc": [
+      "Bobcat Key"
+     ],
+     "w": "Hawk & Little Mediator"
+    },
+    "Leonida Black Panther": {
+     "loc": [
+      "North Kelly County"
+     ],
+     "w": "Shrewsbury SM-69"
+    },
+    "Leonida Panther": {
+     "loc": [
+      "Mount Kalaga",
+      "Emerald Springs"
+     ],
+     "w": "Shrewsbury SM-69"
+    },
+    "Marsh Rabbit": {
+     "loc": [
+      "~wet",
+      "~south"
+     ],
+     "w": "Wortham W-22"
+    },
+    "Nine-Banded Armadillo": {
+     "loc": [
+      "Mount Kalaga",
+      "Lummox County"
+     ],
+     "w": "Wortham W-22"
+    },
+    "North American River Otter": {
+     "loc": [
+      "Saputka River"
+     ],
+     "w": "Wortham W-22"
+    },
+    "Northern Albino Raccoon": {
+     "loc": [
+      "Saputka River"
+     ],
+     "w": "Wortham W-22"
+    },
+    "Northern Black Coyote": {
+     "loc": [
+      "North Kelly County",
+      "Watson Bay"
+     ],
+     "w": "Hawk & Little Mediator"
+    },
+    "Northern Coyote": {
+     "loc": [
+      "Grassrivers"
+     ],
+     "w": "Hawk & Little Mediator"
+    },
+    "Northern Raccoon": {
+     "loc": [
+      "Mount Kalaga",
+      "~night"
+     ],
+     "w": "Wortham W-22"
+    },
+    "Northern Silver Coyote": {
+     "loc": [
+      "Watson Bay",
+      "Hamlet"
+     ],
+     "w": "Hawk & Little Mediator"
+    },
+    "Nutria": {
+     "loc": [
+      "Buckskin Swamp",
+      "Pelican Valley"
+     ],
+     "w": "Wortham W-22"
+    },
+    "Piebald Whitetail Buck": {
+     "loc": [
+      "Hamlet"
+     ],
+     "w": "Shrewsbury SM-69"
+    },
+    "Round-Tailed Muskrat": {
+     "loc": [
+      "Grassrivers"
+     ],
+     "w": "Wortham W-22"
+    },
+    "Soot-Spotted Cottontail Rabbit": {
+     "loc": [
+      "Pelican River",
+      "Hamlet"
+     ],
+     "w": "Wortham W-22"
+    },
+    "Spotted Wild Boar": {
+     "loc": [
+      "~forest",
+      "~wet"
+     ],
+     "w": "Shrewsbury SM-69"
+    },
+    "White River Otter": {
+     "loc": [
+      "~wet",
+      "Foothills"
+     ],
+     "w": "Wortham W-22"
+    },
+    "Whitetail Deer": {
+     "loc": [
+      "Mount Kalaga"
+     ],
+     "w": "Shrewsbury SM-69"
+    },
+    "Wild Boar": {
+     "loc": [
+      "Mount Kalaga",
+      "Bonanza",
+      "Port Gellhorn"
+     ],
+     "w": "Shrewsbury SM-69"
+    },
+    "Albino American Alligator": {
+     "loc": [
+      "Hamlet"
+     ],
+     "w": "Shrewsbury SM-69"
+    },
+    "American Alligator": {
+     "loc": [
+      "Grassrivers"
+     ],
+     "w": "Shrewsbury SM-69"
+    },
+    "Albino Spectacled Caiman": {
+     "loc": [
+      "~swamp"
+     ],
+     "w": "Shrewsbury SM-69"
+    },
+    "American Crocodile": {
+     "loc": [
+      "Leonida Keys"
+     ],
+     "w": "Shrewsbury SM-69"
+    },
+    "Blue Axanthic Iguana": {
+     "loc": [
+      "~coast"
+     ],
+     "w": "Wortham W-22"
+    },
+    "Box Turtle": {
+     "loc": [
+      "Bobcat Key",
+      "Belpoint Island"
+     ],
+     "w": "Wortham W-22"
+    },
+    "Cane Toad": {
+     "loc": [
+      "Buckskin Swamp",
+      "Pelican Valley"
+     ],
+     "w": "Wortham W-22"
+    },
+    "Corn Snake": {
+     "loc": [
+      "Aeroplaza"
+     ],
+     "w": "Wortham W-22"
+    },
+    "Eastern Coral Snake": {
+     "loc": [
+      "Goose Key"
+     ],
+     "w": "Wortham W-22"
+    },
+    "Eastern Diamondback Rattlesnake": {
+     "loc": [
+      "Grassrivers",
+      "LTF Airfield"
+     ],
+     "w": "Wortham W-22"
+    },
+    "Green Iguana": {
+     "loc": [
+      "Millport",
+      "~south"
+     ],
+     "w": "Wortham W-22"
+    },
+    "Gulf Coast Box Turtle": {
+     "loc": [
+      "Bobcat Key"
+     ],
+     "w": "Wortham W-22"
+    },
+    "Leonida Cottonmouth": {
+     "loc": [
+      "Grassrivers"
+     ],
+     "w": "Wortham W-22"
+    },
+    "Leonida Kingsnake": {
+     "loc": [
+      "Bobcat Key"
+     ],
+     "w": "Wortham W-22"
+    },
+    "Nile Monitor": {
+     "loc": [
+      "Buckskin Swamp",
+      "Pelican Valley"
+     ],
+     "w": "Wortham W-22"
+    },
+    "Snapping Turtle": {
+     "loc": [
+      "Grassrivers"
+     ],
+     "w": "Wortham W-22"
+    },
+    "Softshell Turtle": {
+     "loc": [
+      "Watson Bay",
+      "Hamlet"
+     ],
+     "w": "Wortham W-22"
+    },
+    "Spectacled Caiman": {
+     "loc": [
+      "~swamp"
+     ],
+     "w": "Shrewsbury SM-69"
+    },
+    "Super Red Iguana": {
+     "loc": [
+      "Hamlet"
+     ],
+     "w": "Wortham W-22"
+    },
+    "Canada Goose": {
+     "loc": [
+      "Foothills"
+     ],
+     "w": "Wortham W-22"
+    },
+    "Leonida Wild Turkey": {
+     "loc": [
+      "Grassrivers",
+      "Kelly County"
+     ],
+     "w": "Wortham W-22"
+    },
+    "Leonida Wild White Tom": {
+     "loc": [
+      "Mount Kalaga",
+      "Adler Creek",
+      "Bonanza"
+     ],
+     "w": "Wortham W-22"
+    },
+    "Mosaic Mottled Duck": {
+     "loc": [
+      "Grassrivers",
+      "Kelly County"
+     ],
+     "w": "Wortham W-22"
+    },
+    "Mottled Duck": {
+     "loc": [
+      "Lummox County"
+     ],
+     "w": "Wortham W-22"
+    },
+    "Unique Buck": {
+     "loc": [
+      "Grayson",
+      "Lummox County"
+     ],
+     "w": "Shrewsbury SM-69",
+     "r": 11250
+    },
+    "Unique Black Bear": {
+     "loc": [
+      "Hamlet",
+      "Boone Speedway"
+     ],
+     "w": "Shrewsbury SM-69",
+     "r": 12000
+    },
+    "Unique Swamp Alligator": {
+     "loc": [
+      "Buckskin Swamp"
+     ],
+     "w": "Shrewsbury SM-69",
+     "r": 13750
+    },
+    "Unique Crocodile": {
+     "loc": [
+      "Wetman Bay",
+      "Cottonmouth Lake"
+     ],
+     "w": "Shrewsbury SM-69",
+     "r": 28250
+    },
+    "Unique Wild Boar": {
+     "loc": [
+      "Wild Hog Point",
+      "Port Gellhorn"
+     ],
+     "w": "Shrewsbury SM-69",
+     "r": 18250
+    },
+    "Unique Panther": {
+     "loc": [
+      "Belpoint Island",
+      "Capri"
+     ],
+     "w": "Shrewsbury SM-69",
+     "r": 15000
+    },
+    "Unique Coyote": {
+     "loc": [
+      "Belville"
+     ],
+     "w": "Hawk & Little Mediator",
+     "r": 16750
+    },
+    "Unique White Fox": {
+     "loc": [
+      "Howe Dairy",
+      "Port Gellhorn"
+     ],
+     "w": "Hawk & Little Mediator",
+     "r": 18250
+    }
+   },
+   "guide": "brets-target-decks-all-15-hunts-gta-6"
+  },
+  {
+   "id": "fishing",
+   "tier": "water",
+   "names": [
+    "American Eel",
+    "Atlantic Spadefish",
+    "Atlantic Spanish Mackerel",
+    "Atlantic Tarpon",
+    "Atlantic Thread Herring",
+    "Black Drum",
+    "Black Grouper",
+    "Bluegill",
+    "Bluestriped Grunt",
+    "Candy Fish",
+    "Channel Catfish",
+    "Cobia",
+    "Common Snook",
+    "Great Barracuda",
+    "Greater Amberjack",
+    "Green Moray Eel",
+    "Hogfish",
+    "Lake Chubsucker",
+    "Largemouth Bass",
+    "Leonida Gar",
+    "Littlehead Porgy",
+    "Mahi-Mahi",
+    "Northern Red Snapper",
+    "Permit",
+    "Red Lionfish",
+    "Redbreast Sunfish",
+    "Redfin Pickerel",
+    "Rock Sea Bass",
+    "Salt Fish",
+    "Spotted Moray Eel",
+    "Stoplight Parrotfish",
+    "Striped Bass",
+    "Tiger Grouper",
+    "Yellowfin Tuna",
+    "Yellowtail Snapper"
+   ],
+   "info": {
+    "Stoplight Parrotfish": {
+     "loc": [
+      "Gambit Bay"
+     ],
+     "lure": "ss",
+     "boat": 1
+    },
+    "Great Barracuda": {
+     "loc": [
+      "Leonida Straits"
+     ],
+     "lure": "ls",
+     "boat": 1
+    },
+    "Atlantic Spadefish": {
+     "loc": [
+      "Leonida Straits"
+     ],
+     "lure": "ms",
+     "boat": 1
+    },
+    "Atlantic Spanish Mackerel": {
+     "loc": [
+      "Leonida Straits"
+     ],
+     "lure": "ss",
+     "boat": 1
+    },
+    "Greater Amberjack": {
+     "loc": [
+      "Key Lento"
+     ],
+     "lure": "ls",
+     "boat": 1
+    },
+    "Bluegill": {
+     "loc": [
+      "Nehrling River"
+     ],
+     "lure": "sf",
+     "boat": 0
+    },
+    "Yellowfin Tuna": {
+     "loc": [
+      "Belpoint"
+     ],
+     "lure": "ls",
+     "boat": 1
+    },
+    "Mahi-Mahi": {
+     "loc": [
+      "Crude Islands"
+     ],
+     "lure": "ls",
+     "boat": 1
+    },
+    "Yellowtail Snapper": {
+     "loc": [
+      "Belpoint"
+     ],
+     "lure": "ss",
+     "boat": 1
+    },
+    "Northern Red Snapper": {
+     "loc": [
+      "Bobcat Key"
+     ],
+     "lure": "ms",
+     "boat": 1
+    },
+    "Lake Chubsucker": {
+     "loc": [
+      "Lake Tallaloko"
+     ],
+     "lure": "sf",
+     "boat": 0
+    },
+    "Green Moray Eel": {
+     "loc": [
+      "Millport Basin"
+     ],
+     "lure": "ls",
+     "boat": 1
+    },
+    "Striped Bass": {
+     "loc": [
+      "Partridge Bay"
+     ],
+     "lure": "ms",
+     "boat": 1
+    },
+    "Tiger Grouper": {
+     "loc": [
+      "Hyde Island"
+     ],
+     "lure": "ms",
+     "boat": 1
+    },
+    "Hogfish": {
+     "loc": [
+      "Millport"
+     ],
+     "lure": "ms",
+     "boat": 1
+    },
+    "Cobia": {
+     "loc": [
+      "Ocean Beach"
+     ],
+     "lure": "ls",
+     "boat": 1
+    },
+    "Atlantic Thread Herring": {
+     "loc": [
+      "Washington Beach"
+     ],
+     "lure": "ss",
+     "boat": 1
+    },
+    "Common Snook": {
+     "loc": [
+      "Washington Beach"
+     ],
+     "lure": "ms",
+     "boat": 1
+    },
+    "Redfin Pickerel": {
+     "loc": [
+      "Vice-Dale County"
+     ],
+     "lure": "sf",
+     "boat": 0
+    },
+    "Red Lionfish": {
+     "loc": [
+      "Catalan Key"
+     ],
+     "lure": "ms",
+     "boat": 1
+    },
+    "Leonida Gar": {
+     "loc": [
+      "Starfish Island"
+     ],
+     "lure": "mf",
+     "boat": 1
+    },
+    "Largemouth Bass": {
+     "loc": [
+      "Gullet Marsh"
+     ],
+     "lure": "sf",
+     "boat": 0
+    },
+    "Rock Sea Bass": {
+     "loc": [
+      "Watson Bay"
+     ],
+     "lure": "ss",
+     "boat": 1
+    },
+    "Littlehead Porgy": {
+     "loc": [
+      "Grassrivers"
+     ],
+     "lure": "ss",
+     "boat": 1
+    },
+    "Redbreast Sunfish": {
+     "loc": [
+      "Emerald River"
+     ],
+     "lure": "sf",
+     "boat": 0
+    },
+    "Channel Catfish": {
+     "loc": [
+      "Buckskin Swamp"
+     ],
+     "lure": "mf",
+     "boat": 0
+    },
+    "Black Drum": {
+     "loc": [
+      "Okchiloha Bay"
+     ],
+     "lure": "ls",
+     "boat": 1
+    },
+    "Black Grouper": {
+     "loc": [
+      "Featherstone Islands"
+     ],
+     "lure": "ms",
+     "boat": 1
+    },
+    "Candy Fish": {
+     "loc": [
+      "Lake Leonida"
+     ],
+     "lure": "cc",
+     "boat": 1
+    },
+    "Salt Fish": {
+     "loc": [
+      "Lake Leonida"
+     ],
+     "lure": "mf",
+     "boat": 1
+    },
+    "Permit": {
+     "loc": [
+      "Goose Key"
+     ],
+     "lure": "ls",
+     "boat": 1
+    },
+    "Bluestriped Grunt": {
+     "loc": [
+      "Riquezas Keys"
+     ],
+     "lure": "ss",
+     "boat": 1
+    },
+    "American Eel": {
+     "loc": [
+      "Cottonmouth Lake"
+     ],
+     "lure": "mf",
+     "boat": 0
+    },
+    "Atlantic Tarpon": {
+     "loc": [
+      "Draper Island"
+     ],
+     "lure": "ls",
+     "boat": 0
+    },
+    "Spotted Moray Eel": {
+     "loc": [
+      "Little Hardin Island"
+     ],
+     "lure": "ms",
+     "boat": 1
+    }
+   }
+  },
+  {
+   "id": "mammals",
+   "tier": "land",
+   "names": [
+    "Alpine Goat",
+    "American Quarter Horse",
+    "Bengal Tiger",
+    "Big Brown Bat",
+    "Bottlenose Dolphin",
+    "Brown Rat",
+    "Chimpanzee",
+    "Gulf Coast Sheep",
+    "Holstein Cattle",
+    "House Mouse",
+    "Humpback Whale",
+    "Leonida Manatee",
+    "Orca",
+    "American Yorkshire Pig",
+    "Rhesus Macaque",
+    "Short-Beaked Common Dolphin",
+    "Sperm Whale",
+    "White-Headed Capuchin"
+   ]
+  },
+  {
+   "id": "pets",
+   "tier": "land",
+   "names": [
+    "American Shorthair",
+    "Balinese",
+    "Bengal",
+    "Blotched Tabby",
+    "Bombay",
+    "Bullworth Longhair",
+    "Calico",
+    "Chocolate Longhair",
+    "Cream Longhair",
+    "Ginger Longhair",
+    "Ginger Tabby",
+    "Mackerel Tabby",
+    "Persian",
+    "Ragdoll",
+    "Red Tabby",
+    "Russian Blue",
+    "Striped Tabby",
+    "American Pit Bull Terrier",
+    "American Foxhound",
+    "Australian Shepherd",
+    "Belgian Malinois",
+    "Border Collie",
+    "Boxer",
+    "Catahoula Cur",
+    "Chihuahua",
+    "Doberman Pinscher",
+    "French Bulldog",
+    "German Shepherd",
+    "Gloriana Dog",
+    "Labrador Retriever",
+    "Maltese Dog",
+    "Rottweiler",
+    "Standard Poodle",
+    "Yorkshire Terrier"
+   ]
+  },
+  {
+   "id": "reptiles",
+   "tier": "land",
+   "names": [
+    "American Bullfrog",
+    "Gopher Tortoise",
+    "Green Tree Frog",
+    "Green Sea Turtle",
+    "Southern Leopard Frog",
+    "Southern Toad"
+   ]
+  },
+  {
+   "id": "birds",
+   "tier": "sky",
+   "names": [
+    "American Anhinga",
+    "American Barn Owl",
+    "American Crow",
+    "American Flamingo",
+    "American Goldfinch",
+    "American Pekin Duck",
+    "American Robin",
+    "American White Ibis",
+    "American White Pelican",
+    "Bald Eagle",
+    "Black-Capped Chickadee",
+    "Black Vulture",
+    "Blue Jay",
+    "Blue-and-Yellow Macaw",
+    "Caspian Tern",
+    "Common Loon",
+    "Crested Caracara",
+    "Cubalaya Chicken",
+    "Double-Crested Cormorant",
+    "Eastern Brown Pelican",
+    "Eastern Great Horned Owl",
+    "Glossy Ibis",
+    "Golden Eagle",
+    "Great Blue Heron",
+    "Great Egret",
+    "Herring Gull",
+    "House Finch",
+    "House Sparrow",
+    "Indian Peacock",
+    "Killdeer",
+    "Laughing Gull",
+    "Leghorn Chicken",
+    "Magnificent Frigatebird",
+    "Monk Parakeet",
+    "New World Oriole",
+    "Northern Cardinal",
+    "Northern Gannet",
+    "Northern Mockingbird",
+    "Orchard Oriole",
+    "Peregrine Falcon",
+    "Purple Gallinule",
+    "Red-Bellied Woodpecker",
+    "Red-Cockaded Woodpecker",
+    "Red-Crowned Parrot",
+    "Red-Shouldered Hawk",
+    "Red-Tailed Hawk",
+    "Rock Pigeon",
+    "Roseate Spoonbill",
+    "Sanderling",
+    "Scarlet Macaw",
+    "Scrub Jay",
+    "Spot-Breasted Oriole",
+    "Spotted Sandpiper",
+    "Tricolored Heron",
+    "Trumpeter Swan",
+    "Turkey Vulture",
+    "Western Osprey",
+    "Whooping Crane",
+    "Wood Stork",
+    "Yellow-Crested Cockatoo"
+   ]
+  },
+  {
+   "id": "aquatic",
+   "tier": "water",
+   "names": [
+    "Atlantic Bluefin Tuna",
+    "Atlantic Goliath Grouper",
+    "Atlantic Sailfish",
+    "Atlantic Stingray",
+    "Blacktip Shark",
+    "Blue Land Crab",
+    "Bull Shark",
+    "Giant Oceanic Manta Ray",
+    "Great Hammerhead Shark",
+    "Koi",
+    "Leonida Stone Crab",
+    "Moon Jellyfish",
+    "North Atlantic Swordfish",
+    "Nurse Shark",
+    "Portuguese Man O' War",
+    "Spotted Eagle Ray",
+    "Tiger Shark",
+    "Yellowtail Damselfish"
+   ]
+  },
+  {
+   "id": "other",
+   "tier": "land",
+   "names": [
+    "Patriot Cat",
+    "Ride 'em Chihuahua",
+    "Burmese Python",
+    "Alien Frenchie",
+    "Cartoon Labrador",
+    "Diva Poodle",
+    "Dodo",
+    "Rainbow Poodle",
+    "Gertrude",
+    "Karkinos",
+    "Snowbird Raccoon",
+    "Pretty Pig",
+    "Gomez",
+    "Baby Bonnet Cat",
+    "Mutated American Crocodile",
+    "Mutated Eastern Brown Pelican",
+    "Mutated American Herring Gull",
+    "Mutated Mottled Duck",
+    "Polar Bear",
+    "Festive Poodle",
+    "Police Poodle",
+    "Bob-cut Maltese",
+    "Star-Spangled Raccoon"
+   ]
+  }
+ ],
+ "guides": {
+  "Gomez": "gta-6-pet-cemetery-ghost-cat-gomez-zombie-deer-tattoo",
+  "Festive Poodle": "gta-6-christmas-house-key-lento-rudolph-tao-festive-poodle",
+  "Candy Fish": "gta-6-christmas-house-key-lento-rudolph-tao-festive-poodle",
+  "Karkinos": "brets-target-decks-all-15-hunts-gta-6",
+  "Dodo": "dodos-rising-protest-missions-gta-6"
+ }
+}
