@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-18",
  "articles": [
   {
    "id": "gta-6-map-every-leonida-county-and-region",
@@ -910,6 +910,13 @@
       "en": "Driving the tank also counts toward the hidden trophy Challenging Tank (taking out enemies from a tank).",
       "cs": "Jízda v tanku plní i skrytou trofej Challenging Tank (likvidace nepřátel z tanku)."
      }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Quieter way in: the Hauners Ridgway from President Russo's bunkers. Take the dirt road north of the Pay 'n' Spray in Southwind to the back of the base and drive slowly up to the blockade – the soldiers let it through. Stealing a vehicle once you're inside still gets you a wanted level.",
+      "cs": "Tišší cesta dovnitř: Hauners Ridgway z bunkrů prezidenta Russa. Po polní cestě severně od Pay 'n' Spray v Southwind dojeďte k zadní části základny a pomalu se přibližte k zátarasu – vojáci ho pustí. Krádež vozidla uvnitř vám ale hledanost stejně přinese."
+     }
     }
    ],
    "sources": [
@@ -924,10 +931,21 @@
     {
      "title": "Insider Gaming – Fastest 6-star wanted level",
      "url": "https://insider-gaming.com/fastest-6-star-wanted-level-gta-6-escape"
+    },
+    {
+     "title": "Game Rant – GTA 6 military base location (and how to enter without a wanted level)",
+     "url": "https://gamerant.com/gta-6-military-base-location-no-wanted-level/"
+    },
+    {
+     "title": "gta6.house – Hauners Ridgway: free tank at the IAA Black Site",
+     "url": "https://gta6.house/library/vehicles/hauners-ridgway"
     }
    ],
-   "updated": "2026-11-28",
-   "legacyId": "mile-zero-air-station"
+   "updated": "2026-12-18",
+   "legacyId": "mile-zero-air-station",
+   "related": [
+    "gta-6-president-russo-bunkers-codes-free-tank"
+   ]
   },
   {
    "id": "key-places-on-the-gta-6-map-ammu",
