@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-31",
  "articles": [
   {
    "id": "how-money-works-in-gta-6-cash-stash",
@@ -1146,6 +1146,63 @@
       "en": "The mission unlocks right before the point where the story barrels toward the ending. If you want to farm before the finale, make a manual save first.",
       "cs": "Mise se odemyká těsně před bodem, odkud se příběh řítí ke konci. Pokud chceš farmit před finále, udělej si předtím ruční uložení."
      }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Shooting the Ocean Beach Fleeca vault open (glitch)",
+      "cs": "Trezor Fleeca v Ocean Beach otevřený střelbou (glitch)"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Since a clip spread on December 29, players have been opening one vault without the armored truck – and before the vault mission even unlocks. Game Rant (in two articles), Power Up Gaming and Handheld Guru describe the same trick: you shoot the vault door's handle until the door swings open. So far it only works at the Fleeca in Ocean Beach; other vaults, including bigger Fleeca branches, didn't open in Game Rant's tests.",
+      "cs": "Od 29. prosince, kdy se rozšířilo video, hráči otevírají jeden trezor bez obrněného vozu – a ještě dřív, než se mise s trezory odemkne. Game Rant (ve dvou článcích), Power Up Gaming a Handheld Guru popisují stejný trik: střílíš do kliky dveří trezoru, dokud se dveře neotevřou. Zatím funguje jen ve Fleeca v Ocean Beach; jiné trezory včetně větších poboček Fleeca se v testech Game Rantu neotevřely."
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Bring an SMG or an assault rifle with plenty of ammo – single shots and pistols don't work. Game Rant's tester also brought the Snap Gun, the Dye Pack Jammer and a suppressed long gun.",
+       "cs": "Vezmi si samopal nebo útočnou pušku s dostatkem nábojů – jednotlivé rány ani pistole nefungují. Tester Game Rantu měl s sebou i Snap Gun, Dye Pack Jammer a dlouhou zbraň s tlumičem."
+      },
+      {
+       "en": "Go in through the back door, deal with the guards nearby and make your way to the vault room.",
+       "cs": "Vejdi zadními dveřmi, poraď si se strážnými poblíž a dostaň se do místnosti s trezorem."
+      },
+      {
+       "en": "Stand in the corner right next to the vault door, so you can aim at the tip of the handle at an angle.",
+       "cs": "Postav se do rohu těsně vedle dveří trezoru, abys mohl mířit šikmo na konec kliky."
+      },
+      {
+       "en": "Hold the trigger on the tip of the handle. Each burst nudges the door a little further open.",
+       "cs": "Drž spoušť na konci kliky. Každá dávka dveře o kousek pootevře."
+      },
+      {
+       "en": "As soon as you can see the inner side of the door, shoot that to swing it fully open. Don't change your aim while it's moving, or it can close again.",
+       "cs": "Jakmile uvidíš vnitřní stranu dveří, střílej do ní, aby se otevřely úplně. Během pohybu neměň směr míření, jinak se můžou zase zavřít."
+      },
+      {
+       "en": "Grab the cash. The code for the safe inside is shown on a monitor in the security room.",
+       "cs": "Seber hotovost. Kód k sejfu uvnitř najdeš na monitoru v místnosti ostrahy."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Game Rant got about $40,000 in Chapter 2 and about $80,000 late in the game, not counting the safe. Players quoted by Power Up Gaming and Handheld Guru report $80,000 to just over $100,000 per run. Your bag can fill up, so bring your partner to carry the rest. Bank cash comes as marked bills, which you can only fence once you have the Dye Pack Jammer.",
+      "cs": "Game Rant ve 2. kapitole získal asi 40 000 $ a v pozdní fázi hry asi 80 000 $, bez sejfu. Hráči, které citují Power Up Gaming a Handheld Guru, hlásí 80 000 $ až něco přes 100 000 $ za jeden pokus. Taška se může zaplnit, tak vezmi partnera, ať odnese zbytek. Peníze z banky jsou označené bankovky (marked bills), které prodáš až s Dye Pack Jammer."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "The alarm still goes off, so expect the police once you start bagging cash and plan your escape. Reports on how reliable the trick is are mixed, the guides differ on details such as where to stand and which gun to use, and Rockstar can patch it in any update.",
+      "cs": "Alarm se pořád spustí, takže jakmile začneš brát peníze, počítej s policií a naplánuj si útěk. Zprávy o spolehlivosti triku se různí, návody se liší v detailech, jako je postoj nebo zbraň, a Rockstar ho může kterýmkoli updatem opravit."
+     }
     }
    ],
    "sources": [
@@ -1160,10 +1217,31 @@
     {
      "title": "AlcastHQ – GTA 6 Robberies",
      "url": "https://alcasthq.com/gta-6-robberies/"
+    },
+    {
+     "title": "Game Rant – How to open the Fleeca Bank vault in GTA 6 with gunfire (December 30, 2026)",
+     "url": "https://gamerant.com/gta-6-fleeca-bank-vault-glitch-how-open/"
+    },
+    {
+     "title": "Game Rant – GTA 6's new bank vault trick could unlock bigger heist payouts (December 30, 2026)",
+     "url": "https://gamerant.com/gta-6-bank-vault-no-armored-truck-trick"
+    },
+    {
+     "title": "Power Up Gaming – GTA 6 players discover glitch to get inside bank vaults (December 30, 2026)",
+     "url": "https://powerupgaming.co.uk/2026/12/30/gta-6-glitch-to-get-inside-bank-vaults/"
+    },
+    {
+     "title": "Handheld Guru – GTA 6 players crack Fleeca Bank vaults with a submachine gun (December 30, 2026)",
+     "url": "https://handheld.guru/gta-6-fleeca-bank-vault-glitch-submachine-gun-exploit/"
     }
    ],
-   "updated": "2026-11-28",
-   "legacyId": "bankovni-trezory"
+   "updated": "2026-12-31",
+   "legacyId": "bankovni-trezory",
+   "related": [
+    "gta-6-bank-locations-all-22-bank-jobs-payouts",
+    "how-launder-marked-bills-gta-6",
+    "how-fence-stolen-loot-gta-6"
+   ]
   },
   {
    "id": "gta-6-fence-locations-and-loot-bags",
@@ -1341,6 +1419,13 @@
      ]
     },
     {
+     "type": "tip",
+     "text": {
+      "en": "Loot doesn't only come from robberies. On December 27 and 28, TheGamer, VGTimes and IBTimes UK picked up a Reddit clip showing drugs and jewelry hidden under some toilet cistern lids: use Focus to spot the goods and lift the lid, or shoot it off – with a silenced pistol if you're in the middle of a quiet robbery. Not every toilet has something, and nobody has put a value on it yet. The same reports point to mailboxes in the Keys and the trunks of parked cars. It all goes into your bag and sells at a fence like any other loot.",
+      "cs": "Lup nemusí pocházet jen z přepadení. 27. a 28. prosince zachytily TheGamer, VGTimes a IBTimes UK klip z Redditu, na kterém jsou pod víky některých záchodových nádržek schované drogy a šperky: ve Focusu je uvidíš a víko zvedneš, nebo ho prostřelíš – uprostřed tichého přepadení raději pistolí s tlumičem. Ne v každém záchodě něco je a hodnotu zatím nikdo neuvedl. Stejné zprávy zmiňují i poštovní schránky na Keys a kufry zaparkovaných aut. Všechno jde do tašky a prodáš to u překupníka jako jakýkoli jiný lup."
+     }
+    },
+    {
      "type": "warn",
      "text": {
       "en": "If you die or get busted with a bag, you'll almost certainly lose it. The map shows whether it's still lying there.",
@@ -1364,9 +1449,21 @@
     {
      "title": "GTABase – How to make money in GTA 6",
      "url": "https://www.gtabase.com/articles/gta-6/how-to-make-money-in-gta-6-full-money-making-guide"
+    },
+    {
+     "title": "TheGamer – Turns out even the toilets in GTA 6 have loot (December 27, 2026)",
+     "url": "https://www.thegamer.com/gta-6-toilet-hidden-loot/"
+    },
+    {
+     "title": "VGTimes – GTA 6 players find drugs and jewelry hidden under toilet tank lids (December 27, 2026)",
+     "url": "https://vgtimes.com/gaming-news/178856-gta-6-players-find-drugs-and-jewelry-hidden-under-toilet-tank-lids.html"
+    },
+    {
+     "title": "IBTimes UK – GTA 6 fans spot extra loot in toilets (December 28, 2026)",
+     "url": "https://www.ibtimes.co.uk/gta-6-hidden-loot-toilet-cisterns-1841311"
     }
    ],
-   "updated": "2026-11-28",
+   "updated": "2026-12-29",
    "legacyId": "paseraci-a-tasky"
   },
   {
@@ -1957,6 +2054,649 @@
    ],
    "updated": "2026-11-28",
    "legacyId": "co-se-nevyplati"
+  },
+  {
+   "id": "gta-6-ladder-money-glitch-stash-bag",
+   "slug": {
+    "en": "gta-6-ladder-money-glitch-stash-bag",
+    "cs": "glitch-se-zebrikem-v-gta-6-zdvojeni-stash-bagu"
+   },
+   "chapter": "penize",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 ladder and hot dog money glitches: how to multiply a stash bag after patch 1.003.001",
+    "cs": "Glitche se žebříkem a s hot dogy v GTA 6: jak znásobit stash bag po patchi 1.003.001"
+   },
+   "summary": {
+    "en": "Two solo duplication tricks that work after patch 1.003.001: the ladder glitch from December 17, which doubles a loot bag every time you start climbing, and the hot dog method from December 27 at the Emerald Springs theme park. The steps, a two-character Hand Over Bag variant, where to sell the bag and the risks.",
+    "cs": "Dva sólo triky na znásobení lupu, které fungují po patchi 1.003.001: glitch se žebříkem ze 17. prosince, který tašku s kořistí zdvojí pokaždé, když začneš lézt, a metoda s hot dogy z 27. prosince v zábavním parku Emerald Springs. Postup, varianta Hand Over Bag pro dvě postavy, kde tašku prodat a jaká jsou rizika."
+   },
+   "tags": [
+    "money",
+    "glitch",
+    "stash-bag",
+    "ladder",
+    "duplication",
+    "fence",
+    "1.003.001",
+    "hand-over-bag",
+    "hot-dog",
+    "emerald-springs"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "After update 1.003.001 on December 8 appeared to stop the older drop-and-pick-up stash bag trick, players found a new way to duplicate loot. X user ItsOllMS posted it on December 17, and within a day GameRant, ComicBook, Beebom and others had written it up. Beebom tested it itself – its writer says he made over $150,000 with it – and VGTimes cites a hands-on test by TheGamer. It works solo: you don't need the other protagonist, a vehicle or a save reload.",
+      "cs": "Když aktualizace 1.003.001 z 8. prosince podle všeho zastavila starší trik s položením a zvednutím stash bagu, našli hráči nový způsob, jak kořist zdvojit. Uživatel ItsOllMS ho 17. prosince zveřejnil na síti X a do druhého dne o něm psaly GameRant, ComicBook, Beebom a další weby. Beebom ho sám vyzkoušel – jeho autor píše, že s ním vydělal přes 150 000 USD – a VGTimes cituje praktický test webu TheGamer. Funguje sólo: nepotřebuješ druhou postavu, auto ani načítání uložené hry."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What you need",
+      "cs": "Co budeš potřebovat"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "A stash bag with all three kinds of loot in it: narcotics, jewelry and marked bills. Four of the five write-ups insist on the mix – for example jewelry from a Smash 'N' Grab, narcotics from a gang hideout and marked bills from a bank job, all in the same bag.",
+       "cs": "Stash bag (tašku s kořistí) se všemi třemi druhy lupu: drogami, šperky a označenými bankovkami. Čtyři z pěti návodů na téhle kombinaci trvají – třeba šperky ze Smash 'N' Grab, drogy z úkrytu gangu a označené bankovky z bankovní akce, všechno v jedné tašce."
+      },
+      {
+       "en": "A ladder. GameRant says any ladder works. Beebom had the most luck with one in northeast Crosstown, just east of Crosstown Cutz, and TheGamer used a tower with a ladder between Crosstown and Bayside.",
+       "cs": "Žebřík. Podle GameRant funguje jakýkoli. Beebomu se nejvíc dařilo u žebříku v severovýchodním Crosstownu kousek na východ od Crosstown Cutz a TheGamer použil věž se žebříkem mezi Crosstownem a Bayside."
+      },
+      {
+       "en": "A manual save in a spare slot, made before your first attempt.",
+       "cs": "Ruční uložení do volného slotu, ještě než to poprvé zkusíš."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "How to do the ladder glitch",
+      "cs": "Jak glitch se žebříkem udělat"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Climb a rung or two of the ladder and step straight off again, so you stand right at its foot.",
+       "cs": "Vylez na žebřík o jednu dvě příčky a hned zase slez, ať stojíš přímo u jeho paty."
+      },
+      {
+       "en": "Stand side-on to the ladder – most guides say facing left – without grabbing it.",
+       "cs": "Postav se k žebříku bokem – většina návodů radí čelem doleva – ale nechytej se ho."
+      },
+      {
+       "en": "Drop the bag from your inventory: hold L1 / LB, switch tabs with R1 / RB and hold Circle / B on the stash bag.",
+       "cs": "Polož tašku z inventáře: podrž L1 / LB, tlačítkem R1 / RB přepni záložku a na stash bagu podrž Kolečko / B."
+      },
+      {
+       "en": "Turn to the bag, with your back to the ladder, and pick it up with Triangle / Y.",
+       "cs": "Otoč se k tašce, zády k žebříku, a zvedni ji Trojúhelníkem / Y."
+      },
+      {
+       "en": "The moment your character grabs the bag by the handle – before it swings onto their back – push the left stick toward the ladder and start climbing. If the timing is right, the bag's value doubles.",
+       "cs": "Ve chvíli, kdy postava tašku chytí za ucho – ještě než si ji přehodí na záda – zatlač levou páčku k žebříku a začni lézt. Když trefíš načasování, hodnota tašky se zdvojnásobí."
+      },
+      {
+       "en": "Climb down and repeat. Every successful climb doubles the bag again.",
+       "cs": "Slez a opakuj. Každé úspěšné vylezení tašku znovu zdvojnásobí."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Check the bag's value after each climb to see whether it worked. Beebom noticed one quirk: if you hand the bag to your partner, it shows the original amount, but once you take it back the doubled value returns.",
+      "cs": "Jestli to vyšlo, poznáš podle hodnoty tašky po každém vylezení. Beebom si všiml jedné zvláštnosti: když tašku předáš parťákovi, ukáže původní částku, ale jakmile si ji vezmeš zpátky, zdvojená hodnota se vrátí."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Two-character variant: Hand Over Bag",
+      "cs": "Varianta pro dvě postavy: Hand Over Bag"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "If Jason and Lucia are together, there's a second method that doesn't need a ladder. Games.gg described it on December 9, the day after patch 1.003.001, and KeenGamer and Stealthy Gaming followed: you hand the bag to your partner, cancel the animation and hand it over again before the first handover finishes. It's fiddlier than the ladder – both handovers have to land within about a second.",
+      "cs": "Když jsou Jason a Lucie spolu, existuje i druhý způsob, ke kterému žebřík nepotřebuješ. Popsal ho web games.gg 9. prosince, den po patchi 1.003.001, a po něm KeenGamer a Stealthy Gaming: předáš tašku parťákovi, animaci přerušíš a tašku předáš znovu dřív, než první předání skončí. Je to piplavější než žebřík – obě předání musíš stihnout zhruba během vteřiny."
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Stand the character carrying the bag next to a car or a low wall, with the partner within arm's reach and nobody else around.",
+       "cs": "Stoupni si s taškou k autu nebo nízké zídce; parťák ať je na dosah ruky a v okolí nikdo další."
+      },
+      {
+       "en": "Hold Right on the D-pad to open the partner menu and choose Hand Over Bag (Circle / B).",
+       "cs": "Podržením šipky doprava na D-padu otevři nabídku pro parťáka a vyber Hand Over Bag (Circle / B)."
+      },
+      {
+       "en": "The moment the bag starts to slide off the shoulder, take cover with R1 / RB facing the car or wall. Some guides crouch instead of taking cover.",
+       "cs": "Ve chvíli, kdy taška začne sjíždět z ramene, se schovej do krytu (R1 / RB) čelem k autu nebo zídce. Některé návody místo krytu postavu přikrčí."
+      },
+      {
+       "en": "Straight away, open the partner menu again and choose Hand Over Bag a second time.",
+       "cs": "Hned znovu otevři nabídku pro parťáka a vyber Hand Over Bag podruhé."
+      },
+      {
+       "en": "Switch to the other character and check the bag. In games.gg's example, a $19,380 bag became $38,760 after one attempt.",
+       "cs": "Přepni na druhou postavu a zkontroluj tašku. V příkladu webu games.gg vzrostla taška z $19 380 na $38 760 po jediném pokusu."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Check the value after every attempt. Stealthy Gaming, citing GamesRadar+, warns that repeating it on one bag can stop the doubling or even lower the value – once the bag stops growing, sell it at a fence.",
+      "cs": "Hodnotu kontroluj po každém pokusu. Stealthy Gaming s odkazem na GamesRadar+ varuje, že opakováním na jedné tašce se může zdvojování zastavit nebo hodnota dokonce klesnout – jakmile taška přestane růst, prodej ji u překupníka."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Hot dog method at Emerald Springs (since December 27)",
+      "cs": "Metoda s hot dogy v Emerald Springs (od 27. prosince)"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "A third solo method appeared on December 27, when YouTuber Bubs turned a $1,200 bag into $120,000. Power Up Gaming and VGTimes wrote it up the next day, adding a Reddit player on Xbox Series S who took a bag from $8,400 to $227,800 in about two and a half minutes, and progressbar.gg lists it among the glitches that still work. None of the three says its writer tested it. Instead of a ladder, it uses a cramped corner at the Emerald Springs theme park in Kelly County – and, oddly, two hot dogs.",
+      "cs": "Třetí sólo způsob se objevil 27. prosince, kdy youtuber Bubs proměnil tašku za $1 200 v $120 000. Power Up Gaming a VGTimes o něm napsaly hned další den a zmínily i hráče z Redditu, který na Xboxu Series S zvedl tašku z $8 400 na $227 800 zhruba za dvě a půl minuty; progressbar.gg ho řadí mezi glitche, které pořád fungují. Ani jeden z autorů nepíše, že by ho sám vyzkoušel. Místo žebříku využívá stísněný kout v zábavním parku Emerald Springs v Kelly County – a kupodivu dva hot dogy."
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Bring a stash bag with loot already in it – the glitch multiplies what's inside – and save to a spare slot.",
+       "cs": "Přijď s taškou, ve které už je lup – glitch násobí to, co v ní je – a ulož hru do volného slotu."
+      },
+      {
+       "en": "Enter Emerald Springs through the main entrance and follow the path to the left, down to the Chihuahua Hotdogs stand by the water. Buy two hot dogs (about $8 in total) and don't eat them.",
+       "cs": "Vejdi do Emerald Springs hlavním vchodem a jdi po cestě doleva až ke stánku Chihuahua Hotdogs u vody. Kup dva hot dogy (dohromady asi $8) a nesněz je."
+      },
+      {
+       "en": "Turn around, walk past the Sky Ride booth and up the wooden ramp into the small fenced triangle at the top. Stand with your back to the railing – progressbar.gg squeezes right into the boxed-in corner.",
+       "cs": "Otoč se, projdi kolem budky lanovky Sky Ride a vyjdi po dřevěné rampě do malého oploceného trojúhelníku nahoře. Postav se zády k zábradlí – progressbar.gg se vmáčkne přímo do uzavřeného rohu."
+      },
+      {
+       "en": "Drop the bag from your inventory (hold L1 / LB, switch tabs with R1 / RB and hold Circle / B on the stash bag) so that it lands behind you. progressbar.gg points the camera straight down first.",
+       "cs": "Polož tašku z inventáře (podrž L1 / LB, tlačítkem R1 / RB přepni záložku a na stash bagu podrž Kolečko / B), aby dopadla za tebe. progressbar.gg předtím namíří kameru přímo dolů."
+      },
+      {
+       "en": "Without moving your feet, swing the camera round to the bag and pick it up with Triangle / Y. If the bag goes straight onto your back without your character bending down, its value has multiplied. If they bend down, it didn't work – shuffle a little and try again.",
+       "cs": "Aniž bys pohnul nohama, otoč kameru k tašce a zvedni ji Trojúhelníkem / Y. Když ti taška skočí rovnou na záda a postava se pro ni nesehne, její hodnota se znásobila. Když se sehne, nevyšlo to – trochu se posuň a zkus to znovu."
+      },
+      {
+       "en": "Repeat until the bag stops growing, then sell it.",
+       "cs": "Opakuj, dokud taška roste, a pak ji prodej."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Don't get greedy. Power Up Gaming and VGTimes say the glitch turns erratic at high values and can wipe a bag back down, and progressbar.gg writes that since the December 8 update bags have a ceiling – go past it and the value loops back down. Sell regularly and start again with a smaller bag.",
+      "cs": "Nebuď chamtivý. Podle Power Up Gaming a VGTimes začne glitch u vysokých částek zlobit a tašku může srazit zpátky dolů, a progressbar.gg píše, že od aktualizace z 8. prosince mají tašky strop – když ho přeženeš, hodnota spadne zpátky. Prodávej průběžně a začni znovu s menší taškou."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where to sell it",
+      "cs": "Kde tašku prodat"
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Sell the bag at a fence as usual. From Chapter 3, Tyrone in La Perle pays best for narcotics and Yasmani in Little Cuba for jewelry and marked bills, and both pay on the spot. ComicBook suggests letting the bag grow past $1,000,000 before you sell it. Power Up Gaming reported a player who reached about a million, but nobody has published an exact limit.",
+      "cs": "Tašku prodej u překupníka jako obvykle. Od 3. kapitoly nejlíp platí za drogy Tyrone v La Perle a za šperky a označené bankovky Yasmani v Little Cuba – oba platí hned na místě. ComicBook radí nechat tašku narůst přes 1 000 000 USD a teprve potom ji prodat. Power Up Gaming zmínil hráče, který se dostal zhruba na milion, ale přesný strop zatím nikdo nezveřejnil."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "This is an exploit, not a feature. The older stash bag trick seems to have stopped working with the December 8 update, and every write-up expects this one to go the same way in a future patch. GTA 6 is single-player and no one reports bans, but save to a spare slot first in case the bag vanishes or a save breaks.",
+      "cs": "Jde o chybu hry, ne o funkci. Starší trik se stash bagem po aktualizaci z 8. prosince podle všeho přestal fungovat a všechny weby čekají, že tenhle skončí stejně s některým dalším patchem. GTA 6 je jen pro jednoho hráče a o banech nikdo nepíše, přesto si nejdřív ulož hru do volného slotu – pro případ, že taška zmizí nebo se poškodí uložená pozice."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "This guide reflects reports for version 1.003.001 on PS5 and Xbox Series X|S as of December 29, 2026; progressbar.gg still listed the ladder method as working in late December. If Rockstar releases a new update, read its notes before you try.",
+      "cs": "Návod vychází ze zpráv k verzi 1.003.001 na PS5 a Xbox Series X|S ke 29. prosinci 2026; progressbar.gg ještě koncem prosince uváděl metodu se žebříkem jako funkční. Pokud Rockstar vydá novou aktualizaci, před pokusem si přečti její poznámky."
+     }
+    }
+   ],
+   "related": [
+    "how-fence-stolen-loot-gta-6",
+    "gta-6-fence-locations-and-loot-bags",
+    "vid-gta-6-money-glitch-claims-what-to-expect",
+    "gta-6-update-1-003-001",
+    "best-ways-to-make-money-in-gta-6"
+   ],
+   "sources": [
+    {
+     "title": "GameRant – GTA 6 players find new infinite money glitch that uses ladders",
+     "url": "https://gamerant.com/gta-6-infinite-money-glitch-ladders/"
+    },
+    {
+     "title": "ComicBook – GTA 6 has a new infinite money glitch that is the easiest yet",
+     "url": "https://comicbook.com/gaming/news/gta-6-grand-theft-auto-vi-money-glitch-ladder-explained/"
+    },
+    {
+     "title": "Beebom – We tested the new GTA 6 ladder money glitch that multiplies cash in seconds",
+     "url": "https://beebom.com/how-to-do-gta-6-ladder-money-glitch/"
+    },
+    {
+     "title": "VGTimes – New GTA 6 money glitch found involving a ladder",
+     "url": "https://vgtimes.com/gaming-news/178184-how-to-use-gta-6s-ladder-glitch-to-double-your-stash-bag.html"
+    },
+    {
+     "title": "LibertyCity – GTA 6 ladder money glitch: how to double your stash bag solo after the patch",
+     "url": "https://libertycity.net/guides/gta-6/10885-gta-6-ladder-money-glitch-how-to-double-your-stash-bag-solo-after-the-patch.html"
+    },
+    {
+     "title": "Insider Gaming – GTA 6 money glitch quietly patched by Rockstar Games, it seems",
+     "url": "https://insider-gaming.com/gta-6-glitch-quietly-patched-rockstar-games-seems/"
+    },
+    {
+     "title": "games.gg – GTA 6 new money glitch after patch 1.003.001 (Hand Over Bag)",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-new-money-glitch-after-patch-1-003-001/"
+    },
+    {
+     "title": "KeenGamer – How to do the new GTA 6 money duplication glitch after the patch (crouch method)",
+     "url": "https://www.keengamer.com/articles/guides/how-to-do-the-new-gta-6-money-duplication-glitch-after-patch-crouch-method/"
+    },
+    {
+     "title": "Stealthy Gaming – GTA 6 money glitch after the patch: new methods",
+     "url": "https://stealthygaming.com/gta-6-money-glitch/"
+    },
+    {
+     "title": "Power Up Gaming – GTA 6 player discovers stash bag money glitch that exploits hot dogs (December 28, 2026)",
+     "url": "https://powerupgaming.co.uk/2026/12/28/gta-6-stash-bag-money-glitch-exploits-hot-dogs/"
+    },
+    {
+     "title": "VGTimes – Infinite money glitch found in GTA 6, and all it takes is two hot dogs (December 28, 2026)",
+     "url": "https://vgtimes.com/gaming-news/178936-infinite-money-glitch-found-in-gta-6-and-all-it-takes-is-two-hot-dogs.html"
+    },
+    {
+     "title": "progressbar.gg – GTA 6 money glitch: what still works after the 8 December update",
+     "url": "https://progressbar.gg/gta6/money-glitch/"
+    }
+   ],
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "gta-6-kolt-associates-hideouts-safe-codes-la-cascara-motel",
+   "slug": {
+    "en": "gta-6-kolt-associates-hideouts-la-cascara-motel",
+    "cs": "ukryty-kolt-associates-v-gta-6-la-cascara-motel"
+   },
+   "chapter": "penize",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 Kolt & Associates hideouts: safe codes 6969, 6823 and 0300 and the La Cascara Motel loot",
+    "cs": "Úkryty Kolt & Associates v GTA 6: kódy 6969, 6823 a 0300 a kořist z La Cascara Motel"
+   },
+   "summary": {
+    "en": "The pill gang of Port Gellhorn runs five hideouts. One wall map at Brooks Boatworks holds the safe codes for three of them, and each hides one-off loot like the Scrapper VF5C SMG or the Firebug Dominator. Where everything is and what's worth taking.",
+    "cs": "Gang s prášky z Port Gellhorn má pět úkrytů. Jediná mapa na zdi v Brooks Boatworks prozradí kódy k trezorům ve třech z nich a v každém leží jedinečná kořist jako samopal Scrapper VF5C nebo Firebug Dominator. Kde co najdeš a co stojí za to vzít."
+   },
+   "tags": [
+    "robbery",
+    "safe-codes",
+    "kolt-and-associates",
+    "port-gellhorn",
+    "la-cascara-motel",
+    "unique-weapons",
+    "illegal-operations",
+    "pest-control"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "medium",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Kolt & Associates is the painkiller-dealing crew of Port Gellhorn in Kelly County. Its five hideouts show up on the map as Illegal Operations, each with a card that shows its security level and Key Valuables; the three biggest are open from Chapter 2. They are also the three with keypad safes, and those codes are the same in every playthrough – no need to hunt for notes or threaten anyone.",
+      "cs": "Kolt & Associates je parta z Port Gellhorn v Kelly County, která obchoduje s analgetiky. Jejích pět úkrytů se na mapě objeví jako Illegal Operations a každý má kartu s úrovní zabezpečení a seznamem Key Valuables; tři největší jsou přístupné od 2. kapitoly. Právě ty mají trezor s klávesnicí a jejich kódy jsou v každé hře stejné – nemusíš hledat lístky ani nikomu vyhrožovat."
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Hideout",
+       "cs": "Úkryt"
+      },
+      {
+       "en": "Where in Port Gellhorn",
+       "cs": "Kde v Port Gellhorn"
+      },
+      {
+       "en": "Safe",
+       "cs": "Trezor"
+      },
+      {
+       "en": "One-off loot",
+       "cs": "Jedinečná kořist"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "La Cascara Motel",
+        "cs": "La Cascara Motel"
+       },
+       {
+        "en": "Abandoned motel on the beach, west shore",
+        "cs": "Opuštěný motel na pláži, západní břeh"
+       },
+       {
+        "en": "6969, top floor",
+        "cs": "6969, nejvyšší patro"
+       },
+       {
+        "en": "Scrapper VF5C (SMG), Vapid Firebug Dominator",
+        "cs": "Scrapper VF5C (samopal), Vapid Firebug Dominator"
+       }
+      ],
+      [
+       {
+        "en": "Brooks Boatworks",
+        "cs": "Brooks Boatworks"
+       },
+       {
+        "en": "Boatyard on the north waterfront by the big bridge",
+        "cs": "Loděnice na severním nábřeží u velkého mostu"
+       },
+       {
+        "en": "6823, upstairs in the hangar; a second safe without a keypad",
+        "cs": "6823, v patře hangáru; druhý trezor bez klávesnice"
+       },
+       {
+        "en": "Clunker 556 (assault rifle), Vapid Smuggler Caracara",
+        "cs": "Clunker 556 (útočná puška), Vapid Smuggler Caracara"
+       }
+      ],
+      [
+       {
+        "en": "Kingpin Bowling",
+        "cs": "Kingpin Bowling"
+       },
+       {
+        "en": "Abandoned bowling alley in the south of town",
+        "cs": "Opuštěný bowling na jihu města"
+       },
+       {
+        "en": "0300, office",
+        "cs": "0300, kancelář"
+       },
+       {
+        "en": "Gutterball Moreland 850 (shotgun), Crowex Octane 'Orca' watch",
+        "cs": "Gutterball Moreland 850 (brokovnice), hodinky Crowex Octane „Orca“"
+       }
+      ],
+      [
+       {
+        "en": "Stash House",
+        "cs": "Stash House"
+       },
+       {
+        "en": "House near Brooks Boatworks",
+        "cs": "Dům poblíž Brooks Boatworks"
+       },
+       {
+        "en": "No keypad – break it open",
+        "cs": "Bez klávesnice – vypáčit"
+       },
+       {
+        "en": "Kolt & Associates 556 (rifle)",
+        "cs": "Kolt & Associates 556 (puška)"
+       }
+      ],
+      [
+       {
+        "en": "June Warehouse",
+        "cs": "June Warehouse"
+       },
+       {
+        "en": "Warehouse in central Port Gellhorn, north of Kingpin",
+        "cs": "Sklad uprostřed Port Gellhorn, severně od Kingpin"
+       },
+       {
+        "en": "No keypad",
+        "cs": "Bez klávesnice"
+       },
+       {
+        "en": "One unique weapon",
+        "cs": "Jedna unikátní zbraň"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Brooks Boatworks: the map with all three codes",
+      "cs": "Brooks Boatworks: mapa se všemi třemi kódy"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Drive to Brooks Boatworks, the boatyard on Port Gellhorn's northern waterfront next to the big bridge. Kolt members guard the yard, so bring a suppressed weapon.",
+       "cs": "Zajeď do Brooks Boatworks, loděnice na severním nábřeží Port Gellhorn hned u velkého mostu. Areál hlídají lidé z Kolt, tak si vezmi zbraň s tlumičem."
+      },
+      {
+       "en": "Take the outside stairs up to the office in the grey building on the east side of the compound. The map hangs on the wall next to a whiteboard. Examine it and the codes 6823, 6969 and 0300 are saved – the La Cascara card on your map then shows its code.",
+       "cs": "Po venkovních schodech vyjdi do kanceláře v šedé budově na východní straně areálu. Mapa visí na zdi vedle tabule. Prozkoumej ji a kódy 6823, 6969 a 0300 se uloží – karta La Cascara na mapě pak svůj kód ukazuje."
+      },
+      {
+       "en": "In the same office, take the Clunker 556 assault rifle from the open case by the desk. It is one of the yard's Key Valuables.",
+       "cs": "Ve stejné kanceláři vezmi z otevřeného kufru u stolu útočnou pušku Clunker 556. Patří mezi Key Valuables loděnice."
+      },
+      {
+       "en": "The keypad safe (6823) is upstairs in the big hangar, in the room with the pool table and two guards. A second safe in another building has no keypad and opens with the lock minigame. Leave in the Vapid Smuggler Caracara parked in the yard.",
+       "cs": "Trezor s klávesnicí (6823) je v patře velkého hangáru, v místnosti s kulečníkem a dvěma strážemi. Druhý trezor v jiné budově klávesnici nemá a otevře se minihrou se zámkem. Odjeď ve Vapid Smuggler Caracara, který stojí na dvoře."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "You don't strictly need the map: the codes work even if you never read it. Brooks is still worth doing first, because the boatyard is a hideout of its own.",
+      "cs": "Mapa nutně potřeba není: kódy fungují, i když ji nikdy nepřečteš. Brooks se ale vyplatí vzít jako první, protože loděnice je sama o sobě další úkryt."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "La Cascara Motel (safe 6969)",
+      "cs": "La Cascara Motel (trezor 6969)"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "The motel is the run-down building on the beach on the west side of Port Gellhorn. It holds the most loot of the five, and there are guards on every floor.",
+       "cs": "Motel je zchátralá budova na pláži na západní straně Port Gellhorn. Ze všech pěti úkrytů je v něm nejvíc kořisti a stráže hlídají v každém patře."
+      },
+      {
+       "en": "Head straight up the middle stairs or the fire escape to the top floor. The safe room is behind a mesh door next to a yellow 'KEEP OUT' wall – enter 6969.",
+       "cs": "Vyběhni prostředním schodištěm nebo po požárním schodišti rovnou do nejvyššího patra. Místnost s trezorem je za pletivovými dveřmi vedle žluté zdi s nápisem „KEEP OUT“ – zadej 6969."
+      },
+      {
+       "en": "The Scrapper VF5C, a suppressed SMG you won't find in any shop, lies in a weapon case on a crate in the room next to the safe.",
+       "cs": "Scrapper VF5C, samopal s tlumičem, který v žádném obchodě nekoupíš, leží v kufru na bedně v místnosti vedle trezoru."
+      },
+      {
+       "en": "On the way down, sweep the floors for cash, weed and pills (there is a grenade launcher on one of the lower floors too). Finish with the red-and-black Vapid Firebug Dominator parked outside. It is locked: use a Slim Jim or smash the window – breaking the glass makes the gang open fire.",
+       "cs": "Cestou dolů posbírej po patrech hotovost, trávu a prášky (v jednom z nižších pater leží i granátomet). Nakonec si vezmi červenočerný Vapid Firebug Dominator, který stojí venku. Je zamčený: použij Slim Jim, nebo rozbij okno – když sklo praskne, gang začne střílet."
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "Bring your partner. The motel's drugs and cash don't fit in one stash bag, and Jason and Lucia together carry far more. Save the Dominator for last so it's your getaway car.",
+      "cs": "Vezmi s sebou partnera. Drogy a hotovost z motelu se do jedné tašky nevejdou a Jason s Lucií toho unesou mnohem víc. Dominator si nech na konec, ať máš rovnou auto na útěk."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Kingpin Bowling (safe 0300)",
+      "cs": "Kingpin Bowling (trezor 0300)"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "The abandoned bowling alley in the south of Port Gellhorn. The safe is in the office off the storage area on the east side: type 0300, leading zero included, and ignore the crossed-out codes on the note in the office.",
+       "cs": "Opuštěný bowling na jihu Port Gellhorn. Trezor je v kanceláři vedle skladu na východní straně: zadej 0300 i s nulou na začátku a přeškrtaných kódů na lístku v kanceláři si nevšímej."
+      },
+      {
+       "en": "The Gutterball Moreland 850 shotgun lies on the green pool table at the back. The third Key Valuable is a Crowex Octane 'Orca' watch.",
+       "cs": "Brokovnice Gutterball Moreland 850 leží na zeleném kulečníkovém stole vzadu. Třetí Key Valuable jsou hodinky Crowex Octane „Orca“."
+      },
+      {
+       "en": "Taking all three and getting away is reportedly what unlocks the hidden trophy Let's Go Bowling ('Follow through at the Kolt & Associates bowling alley').",
+       "cs": "Když vezmeš všechny tři a utečeš, odemkne se podle hlášení skrytá trofej Let's Go Bowling („Follow through at the Kolt & Associates bowling alley“)."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Stash House and June Warehouse",
+      "cs": "Stash House a June Warehouse"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Stash House (near Brooks Boatworks): a Kolt & Associates 556 rifle sits on the kitchen counter. The safe in the dining-room closet has no keypad, so you break it open.",
+       "cs": "Stash House (poblíž Brooks Boatworks): na kuchyňské lince leží puška Kolt & Associates 556. Trezor ve skříni v jídelně nemá klávesnici, takže ho vypáčíš."
+      },
+      {
+       "en": "June Warehouse (central Port Gellhorn, north of Kingpin Bowling): easy to miss – according to Rare Thief it only joins your list once you've been there. It has no keypad safe, but one of its Key Valuables is a unique weapon.",
+       "cs": "June Warehouse (uprostřed Port Gellhorn, severně od Kingpin Bowling): snadno se přehlédne – podle Rare Thief se do seznamu přidá, až když tam poprvé zajedeš. Trezor s klávesnicí nemá, ale jednou z Key Valuables je unikátní zbraň."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What comes back and what doesn't",
+      "cs": "Co se vrátí a co ne"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "The unique guns, the watch and the cars are one-offs. A car you sell or register is gone for good.",
+       "cs": "Unikátní zbraně, hodinky a auta jsou jednorázové. Auto, které prodáš nebo zaregistruješ, už se znovu neobjeví."
+      },
+      {
+       "en": "Cash and drugs return once the gang restocks – after a few in-game days according to MetaForge, after 'a long wait' according to Rare Thief.",
+       "cs": "Hotovost a drogy se vrátí, až gang doplní zásoby – podle MetaForge po několika herních dnech, podle Rare Thief „po dlouhé době“."
+      },
+      {
+       "en": "Safe cash varies between playthroughs and goes up in Chapter 3. Rare Thief found about $2,600 in the La Cascara safe in Chapter 2 and about $5,200 in Chapter 3; the motel's whole haul, drugs included, came to roughly $11,600–13,600 in Chapter 2.",
+       "cs": "Obsah trezorů se mezi hrami liší a ve 3. kapitole roste. Rare Thief našel v trezoru La Cascara ve 2. kapitole asi $2,600 a ve 3. kapitole asi $5,200; celá kořist z motelu i s drogami vyšla ve 2. kapitole zhruba na $11,600–13,600."
+      }
+     ]
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Sticky bombs or grenades open the safes too, but the blast alerts the whole hideout and can bring the police. The keypad is silent.",
+      "cs": "Trezory otevřou i lepicí bomby nebo granáty, jenže výbuch zalarmuje celý úkryt a může přivolat policii. Klávesnice je tichá."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Robbing any one of the five covers Kolt & Associates for the Pest Control trophy, which asks for one Illegal Operation from each group. All 39 operations also count towards 100%.",
+      "cs": "Vykradení kteréhokoli z pěti úkrytů splní za Kolt & Associates podmínku trofeje Pest Control, která chce jednu Illegal Operation od každé skupiny. Všech 39 operací se navíc počítá do 100 %."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-safe-codes-reported-list-and-why-most-are-random",
+    "how-crack-a-safe-gta-6",
+    "gta-6-robberies-every-type-from-stores",
+    "how-fence-stolen-loot-gta-6",
+    "gta-6-fence-locations-and-loot-bags",
+    "gta-6-trackers-and-registration-how-to-keep"
+   ],
+   "sources": [
+    {
+     "title": "PC Gamer – GTA 6 La Cascara Motel safe code",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-la-cascara-motel-safe-code/"
+    },
+    {
+     "title": "VICE – La Cascara Motel GTA 6 safe code and all Key Valuables locations (December 21, 2026)",
+     "url": "https://www.vice.com/en/article/la-cascara-motel-gta-6-safe-code/"
+    },
+    {
+     "title": "VGTimes – GTA 6's abandoned motel: a safe, a rare gun and a muscle car (December 22, 2026)",
+     "url": "https://vgtimes.com/gaming-news/178442-gta-6-la-cascara-motel-safe-code-where-to-find-it-and-whats-inside.html"
+    },
+    {
+     "title": "GameBoost – How to rob La Cascara Motel in GTA 6",
+     "url": "https://gameboost.com/blog/gta-6-la-cascara-motel"
+    },
+    {
+     "title": "AllThingsHow – GTA 6 La Cascara Motel",
+     "url": "https://allthings.how/gta-6-la-cascara-motel/"
+    },
+    {
+     "title": "GTA BOOM – GTA 6 Kolt & Associates: safe codes and where the guns are",
+     "url": "https://www.gtaboom.com/gta-6-kolt-associates-illegal-businesses-guide-e882"
+    },
+    {
+     "title": "Rare Thief – GTA VI Kolt & Associates: all 5 locations, safe codes tested",
+     "url": "https://rarethief.com/gta-vi-kolt-associates-illegal-operations-guide/"
+    },
+    {
+     "title": "The Click – GTA 6 Port Gellhorn safe codes: Brooks, La Cascara and Kingpin",
+     "url": "https://www.theclick.gg/gta-6-port-gellhorn-safe-codes/"
+    },
+    {
+     "title": "MetaForge – GTA 6 gang hideouts: all 39 locations, safe codes and map",
+     "url": "https://metaforge.app/gta-6/gta-6-gang-hideouts-locations"
+    }
+   ],
+   "updated": "2026-12-23"
   }
  ]
 }
