@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-02",
  "sources": [
   "https://www.vice.com/en/article/gta-6-pc-release-date-ps5-controller-rumor/",
   "https://www.dexerto.com/gta/gta-6-pc-speculation-picks-up-after-rockstar-test-apps-appear-on-steam-3435338/",
@@ -15,7 +15,14 @@
   "https://www.gtaboom.com/dataminer-says-gta-6-files-contain-a-hidden-reduce-vignetting-setting-2bd5",
   "https://www.dexerto.com/gta/gta-6-players-think-airbnb-feature-was-scrapped-after-finding-clues-3439606/",
   "https://gamerant.com/gta-6-update-vignette-yellow-filter-settings-options/",
-  "https://retrobroker.com/en-US/us/blog/gta-6-patch-1003002-snow-update-debunked"
+  "https://retrobroker.com/en-US/us/blog/gta-6-patch-1003002-snow-update-debunked",
+  "https://www.prnewswire.com/news-releases/c-space-keynote-to-feature-strauss-zelnick-chairman-and-ceo-of-take-two-interactive-and-gaming-industry-entrepreneur-geoff-keighley-302955454.html",
+  "https://www.invenglobal.com/articles/30697/take-two-chief-zelnick-and-geoff-keighley-to-discuss-gamings-future-at-ces-2027",
+  "https://www.notebookcheck.net/Fans-hope-for-GTA-6-PC-or-Online-news-from-Take-Two-CEO-at-CES-2027-keynote.1493763.0.html",
+  "https://thetab.com/2026/12/16/is-gta-6-really-getting-more-chapters-everything-rockstar-has-confirmed",
+  "https://www.theclick.gg/gta-6-january-update-leak/",
+  "https://www.dlcompare.com/gaming-news/gta-6-rumors-claim-five-new-chapters-rockstar-hasn-t-confirmed",
+  "https://www.journaldugeek.com/2026/12/22/gta-6-un-enorme-dlc-de-5-chapitres-des-2027-ne-vous-faites-pas-avoir-par-cette-rumeur/"
  ],
  "items": [
   {
@@ -246,6 +253,25 @@
    "note": {"en": "Dataminer Tex2 wrote on GTAForums on 28 December that the decay timer fell from 6 to 3 in-game hours (about 15 real minutes), that many activities give fewer points and that skipping time can cost points. Game Rant, GTA BOOM and others repeated it, but Rockstar hasn't confirmed it, no patch notes mention it and nobody has published test results yet. GTA BOOM notes that the post reads more like a player's observation than a datamine.", "cs": "Dataminer Tex2 28. prosince napsal na GTAForums, že časovač úbytku klesl ze 6 na 3 herní hodiny (asi 15 skutečných minut), že řada aktivit dává méně bodů a že přeskakování času může body ubrat. Převzaly to Game Rant, GTA BOOM a další, Rockstar to ale nepotvrdil, žádné poznámky k patchům to nezmiňují a výsledky testů zatím nikdo nezveřejnil. GTA BOOM upozorňuje, že příspěvek působí spíš jako postřeh hráče než jako datamining."},
    "guide": "jason-and-lucia-s-relationship-in-gta-6",
    "sources": ["https://gamerant.com/gta-6-update-secret-changes-jason-lucia-relationship/", "https://www.gtaboom.com/keeping-jason-and-lucia-happy-in-gta-6-reportedly-just-got-harder-09ba", "https://screenrant.com/gta-6-update-latest-jason-lucia-relationship-changes/", "https://www.keengamer.com/articles/news/gta-6-update-quietly-nerfs-jason-and-lucias-relationship-system-dataminer-says/"]
+  },
+  {
+   "id": "pc-online-ces-2027",
+   "topic": "pc",
+   "state": "rumour",
+   "date": "2027-01-02",
+   "claim": {"en": "Take-Two will reveal GTA 6 for PC or GTA 6 Online at CES on 7 January", "cs": "Take-Two na CES 7. ledna odhalí GTA 6 pro PC nebo GTA 6 Online"},
+   "note": {"en": "The keynote is real: CES organiser CTA announced that Take-Two CEO Strauss Zelnick will talk with Geoff Keighley about 'the next era of interactive entertainment' on 7 January at 10:00 a.m. PT, and it will be streamed live. But neither CES nor Take-Two has mentioned any game announcement – the PC and Online hopes come from fans on social media.", "cs": "Vystoupení je skutečné: pořadatel CES, asociace CTA, oznámil, že šéf Take-Two Strauss Zelnick si 7. ledna v 10:00 tichomořského času bude s Geoffem Keighleym povídat o „další éře interaktivní zábavy“ a vystoupení se bude vysílat živě. CES ani Take-Two ale žádné oznámení hry nezmínily – naděje na PC verzi a online režim pocházejí od fanoušků na sociálních sítích."},
+   "guide": "gta-6-on-pc-nothing-announced-yet",
+   "sources": ["https://www.prnewswire.com/news-releases/c-space-keynote-to-feature-strauss-zelnick-chairman-and-ceo-of-take-two-interactive-and-gaming-industry-entrepreneur-geoff-keighley-302955454.html", "https://www.invenglobal.com/articles/30697/take-two-chief-zelnick-and-geoff-keighley-to-discuss-gamings-future-at-ces-2027", "https://www.notebookcheck.net/Fans-hope-for-GTA-6-PC-or-Online-news-from-Take-Two-CEO-at-CES-2027-keynote.1493763.0.html"]
+  },
+  {
+   "id": "other-five-new-chapters-january",
+   "topic": "other",
+   "state": "rumour",
+   "date": "2027-01-02",
+   "claim": {"en": "Five new story chapters arrive in January 2027 and double the story", "cs": "V lednu 2027 přibude pět nových kapitol a příběh se zdvojnásobí"},
+   "note": {"en": "Nobody has named a source: the claim spread on social media from late November or early December, and news sites picked it up around 21–22 December; some versions add Niko Bellic. Rockstar hasn't announced any story expansion or new chapters, and there are no patch notes for one. The closest thing is Bloomberg's Jason Schreier saying Rockstar told him 'side' expansions are planned – secondhand and without dates.", "cs": "Zdroj nikdo neuvedl: tvrzení se šířilo po sociálních sítích od konce listopadu nebo začátku prosince a zpravodajské weby ho převzaly kolem 21.–22. prosince; některé verze přidávají i Nika Bellice. Rockstar žádné příběhové rozšíření ani nové kapitoly neoznámil a neexistují k nim ani poznámky k aktualizaci. Nejblíž má k tomu Jason Schreier z Bloombergu, podle něhož mu Rockstar řekl, že chystá „vedlejší“ rozšíření – jde ale o informaci z druhé ruky a bez termínů."},
+   "sources": ["https://thetab.com/2026/12/16/is-gta-6-really-getting-more-chapters-everything-rockstar-has-confirmed", "https://www.theclick.gg/gta-6-january-update-leak/", "https://www.dlcompare.com/gaming-news/gta-6-rumors-claim-five-new-chapters-rockstar-hasn-t-confirmed", "https://www.journaldugeek.com/2026/12/22/gta-6-un-enorme-dlc-de-5-chapitres-des-2027-ne-vous-faites-pas-avoir-par-cette-rumeur/"]
   }
  ]
 }

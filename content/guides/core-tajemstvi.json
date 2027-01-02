@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "articles": [
   {
    "id": "gta-6-collectibles-and-100-completion-exactly",
@@ -8847,6 +8847,527 @@
     }
    ],
    "updated": "2027-01-01"
+  },
+  {
+   "id": "gta-6-belpoint-island-mystery-max-manhours-yacht-safe-731997",
+   "slug": {
+    "en": "gta-6-belpoint-island-mystery-max-manhours-yacht-safe-731997",
+    "cs": "zahada-ostrova-belpoint-v-gta-6-max-manhours-a-trezor-na-jachte-731997"
+   },
+   "chapter": "tajemstvi",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 Belpoint Island mystery: where to find Max Manhours, the yacht safe code 731997 and the meteorite",
+    "cs": "Záhada ostrova Belpoint v GTA 6: kde najít Maxe Manhourse, kód trezoru na jachtě 731997 a meteorit"
+   },
+   "summary": {
+    "en": "A party on Belpoint Island, west of Capri, went very wrong, and the only survivor won't leave his cabin. How to get there, talk to Max Manhours through his window and pick up everything on the island: the capsized yacht's safe (731997), a meteorite under the north pier, drug packages and Cocaine Flamingos.",
+    "cs": "Párty na ostrově Belpoint západně od Capri se hodně zvrtla a jediný přeživší nechce vyjít z chaty. Jak se tam dostat, promluvit si s Maxem Manhoursem přes okno a posbírat všechno, co na ostrově je: trezor na převrácené jachtě (731997), meteorit pod severním molem, balíky drog a Cocaine Flamingos."
+   },
+   "tags": [
+    "belpoint",
+    "capri",
+    "mariana",
+    "max-manhours",
+    "mystery",
+    "yacht",
+    "safe-code",
+    "meteorite",
+    "boat",
+    "secret"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": {
+    "en": "30 min",
+    "cs": "30 min"
+   },
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Belpoint is the long, narrow island off Leonida's west coast, across Capri Sound from Capri in Mariana County. There's no marker and no mission – just the aftermath of a party that ended very badly: a music stage with bodies around it, a burned-out buggy, a fire among shipping containers, and one survivor, Max Manhours, who won't come out of his cabin. Rockstar never spells out what happened, but the clues and Max's rambling story point to a drug shipment and a yacht that turned up at the worst possible moment.",
+      "cs": "Belpoint je dlouhý úzký ostrov u západního pobřeží Leonidy, přes Capri Sound naproti Capri v Mariana County. Nemá značku ani misi – jen následky párty, která skončila hodně špatně: hudební pódium s těly kolem, vyhořelou bugynu, oheň mezi kontejnery a jediného přeživšího, Maxe Manhourse, který nechce vyjít z chaty. Rockstar nikdy neřekne přímo, co se stalo, ale stopy a Maxovo zmatené vyprávění ukazují na zásilku drog a jachtu, která připlula v nejhorší možnou chvíli."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "How to get there",
+      "cs": "Jak se tam dostat"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "There's no bridge: come by boat or jet ski across Capri Sound, or land a helicopter.",
+       "cs": "Most tam nevede: připluj lodí nebo vodním skútrem přes Capri Sound, nebo přistaň s vrtulníkem."
+      },
+      {
+       "en": "No guide has reported a chapter, time or character requirement – Jason and Lucia can both go as soon as they have a boat. At night the coloured lights around the stage make the island easy to spot.",
+       "cs": "Žádný návod nehlásí podmínku kapitoly, denní doby ani postavy – vyrazit může Jason i Lucia, jakmile mají loď. V noci ostrov prozradí barevná světla kolem pódia."
+      },
+      {
+       "en": "The lighthouse stands at the southern tip and Max's cabin at the northern end, so it's easiest to land in the south and work your way north.",
+       "cs": "Na jižní špičce stojí maják a Maxova chata je na severním konci, takže nejjednodušší je přistát na jihu a postupovat na sever."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "What's on the island",
+      "cs": "Co na ostrově najdeš"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "A music stage and party area with several bodies nearby – the clearest sign of what happened.",
+       "cs": "Hudební pódium a místo párty, kolem několik těl – nejjasnější stopa toho, co se stalo."
+      },
+      {
+       "en": "A crashed, burned-out buggy in the north with another victim beside it.",
+       "cs": "Na severu havarovaná vyhořelá bugyna a u ní další oběť."
+      },
+      {
+       "en": "Shipping containers and a fire on the western beach. Step too close and the screen starts to swim and shake, like a short hallucination.",
+       "cs": "Kontejnery a oheň na západní pláži. Když se přiblížíš, obraz se začne vlnit a třást jako při krátké halucinaci."
+      },
+      {
+       "en": "Dropped phones with videos from that night, including one of a man who came ashore from the sea being attacked.",
+       "cs": "Pohozené telefony s videi z té noci, mimo jiné s napadením muže, který se dostal na břeh z moře."
+      },
+      {
+       "en": "Two white houses by the dock in the south-east that you can't go into.",
+       "cs": "Dva bílé domy u mola na jihovýchodě, do kterých se nedostaneš."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "How to talk to Max Manhours",
+      "cs": "Jak promluvit s Maxem Manhoursem"
+     }
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "en": "Go to the small cabin at the northern tip of the island. The door is locked and you can't get inside.",
+       "cs": "Dojdi k malé chatě na severní špičce ostrova. Dveře jsou zamčené a dovnitř se nedostaneš."
+      },
+      {
+       "en": "Stand by the front door and look through the window to its left – a man's head appears inside.",
+       "cs": "Postav se ke vchodovým dveřím a podívej se oknem vlevo od nich – uvnitř se objeví hlava muže."
+      },
+      {
+       "en": "Hold L2 (PS5) or LT (Xbox) and choose to ask him if he's all right.",
+       "cs": "Podrž L2 (PS5) nebo LT (Xbox) a vyber, že se ho zeptáš, jestli je v pořádku."
+      },
+      {
+       "en": "Let him talk. Max rants about discipline, business and people who steal ideas, then gives his version: first a container of drugs turned up, then a yacht, and the partygoers turned on the yacht's owner and finally on each other.",
+       "cs": "Nech ho mluvit. Max nadává na disciplínu, byznys a lidi, kteří kradou nápady, a pak vylíčí svou verzi: nejdřív se objevil kontejner s drogami, potom jachta, a hosté párty se obrátili proti jejímu majiteli a nakonec i proti sobě navzájem."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "That's the whole encounter. The game labels him 'Max Manhours Bro'; after the talk he goes quiet and doesn't come back to the window. No guide has found a reward, follow-up call or mission tied to him. VICE mentions dialogue options, while the other guides describe a single monologue.",
+      "cs": "Tím setkání končí. Hra ho označí jako „Max Manhours Bro“; po rozhovoru zmlkne a k oknu se už nevrátí. Odměnu, navazující telefonát ani misi spojenou s ním žádný návod nenašel. VICE zmiňuje možnosti v rozhovoru, ostatní návody popisují jediný monolog."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Loot on Belpoint",
+      "cs": "Kořist na Belpointu"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "What",
+       "cs": "Co"
+      },
+      {
+       "en": "Where",
+       "cs": "Kde"
+      },
+      {
+       "en": "Notes",
+       "cs": "Poznámka"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Yacht safe – code 731997",
+        "cs": "Trezor na jachtě – kód 731997"
+       },
+       {
+        "en": "Capsized white yacht in the shallow lagoon by the southern shore; climb in through the gap in the middle of the hull to reach the flooded cabin",
+        "cs": "Převrácená bílá jachta v mělké laguně u jižního pobřeží; do zatopené kajuty vlez otvorem uprostřed trupu"
+       },
+       {
+        "en": "Cash (GTA Scoop got about $153) and a B&G Ark Royal Ashore luxury watch",
+        "cs": "Hotovost (GTA Scoop získal asi 153 $) a luxusní hodinky B&G Ark Royal Ashore"
+       }
+      ],
+      [
+       {
+        "en": "Meteorite",
+        "cs": "Meteorit"
+       },
+       {
+        "en": "Under the wooden pier at the northern end, next to a small statue – most guides say a Santa figure, The Tab and VICE a garden gnome. It glows at night.",
+        "cs": "Pod dřevěným molem na severním konci vedle malé sošky – podle většiny návodů Santa Claus, podle The Tab a VICE zahradní trpaslík. V noci září."
+       },
+       {
+        "en": "Kenton texts you about selling it; meteorites sell for $50 each",
+        "cs": "Kenton ti napíše, jak ho prodat; meteority se prodávají po 50 $"
+       }
+      ],
+      [
+       {
+        "en": "Drug package",
+        "cs": "Balík drog"
+       },
+       {
+        "en": "Inside the flamingo statue on top of the lighthouse – climb the ladder and smash it",
+        "cs": "V soše plameňáka na vrcholu majáku – vylez po žebříku a rozbij ji"
+       },
+       {
+        "en": "Sell it to a fence",
+        "cs": "Prodej ho překupníkovi"
+       }
+      ],
+      [
+       {
+        "en": "More drugs",
+        "cs": "Další drogy"
+       },
+       {
+        "en": "In the trunk of the red truck near the southern shore",
+        "cs": "V kufru červeného auta u jižního pobřeží"
+       },
+       {
+        "en": "Sell them to a fence",
+        "cs": "Prodej je překupníkovi"
+       }
+      ],
+      [
+       {
+        "en": "Cocaine Flamingos",
+        "cs": "Cocaine Flamingos"
+       },
+       {
+        "en": "Around the white houses and the dock in the south-east, by the container fire and on top of the lighthouse",
+        "cs": "Kolem bílých domů a mola na jihovýchodě, u ohně s kontejnery a na vrcholu majáku"
+       },
+       {
+        "en": "Guides count six on the island; our map layer lists nine possible spots",
+        "cs": "Návody jich na ostrově počítají šest, naše vrstva mapy uvádí devět možných míst"
+       }
+      ],
+      [
+       {
+        "en": "WAiNK scan",
+        "cs": "Sken WAiNK"
+       },
+       {
+        "en": "Belpoint Lighthouse",
+        "cs": "Maják Belpoint Lighthouse"
+       },
+       {
+        "en": "Landmarks set, no. 17",
+        "cs": "Sada Landmarks, č. 17"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "The watch is a collectible, not cash: according to FandomWire it can't be sold to fences or pawn shops, so ignore the '$2 million' value some posts put on it. FandomWire also says the code is written behind a painting in the cabin, but four guides give the same 731997, so you can type it straight away.",
+      "cs": "Hodinky jsou sběratelský předmět, ne peníze: podle FandomWire je nevykoupí překupník ani zastavárna, takže „dvoumilionovou“ hodnotu z některých příspěvků pusť z hlavy. Podle FandomWire je kód napsaný za obrazem v kajutě, ale čtyři návody uvádějí stejných 731997, takže ho můžeš zadat rovnou."
+     }
+    },
+    {
+     "type": "tip",
+     "text": {
+      "en": "The meteorite is worth only $50, but it makes a good first one: more glowing chunks are scattered around Leonida and on the seabed – see our meteorite guide.",
+      "cs": "Meteorit má cenu jen 50 $, ale je to dobrý první kus: další zářící úlomky jsou rozeseté po Leonidě i na mořském dně – víc v návodu k meteoritům."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Don't expect a payoff for 'solving' Belpoint: no guide has found an ending, trophy or reward, and each one pieces the night together a little differently from Max's story and the phone videos. It's a story told through the scenery.",
+      "cs": "Za „vyřešení“ Belpointu nic nečekej: konec, trofej ani odměnu žádný návod nenašel a každý si tu noc z Maxova vyprávění a videí v telefonech skládá trochu jinak. Je to příběh vyprávěný prostředím."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-meteorites-where-to-find-and-sell",
+    "gta-6-cocaine-flamingos-how-to-spot-them",
+    "gta-6-waink-guide-scanning-locations-cars-animals",
+    "gta-6-safe-codes-reported-list-and-why-most-are-random",
+    "how-get-a-boat-gta-6",
+    "how-fence-stolen-loot-gta-6",
+    "gta-6-undaunted-yacht-crashed-drug-plane-double-cross-vatra"
+   ],
+   "sources": [
+    {
+     "title": "Gfinity Esports – GTA 6: Max Manhours Bro location & Belpoint Island mystery explained (December 30, 2026)",
+     "url": "https://www.gfinityesports.com/article/gta-6-max-manhours-bro-location-belpoint-island-mystery-explained"
+    },
+    {
+     "title": "games.gg – GTA 6 Belpoint Island: loot and massacre clues (December 17, 2026)",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-belpoint-island-loot-massacre-clues/"
+    },
+    {
+     "title": "The Tab – What happened on Belpoint Island in GTA 6 and how to solve the creepy mystery (December 9, 2026)",
+     "url": "https://thetab.com/2026/12/09/what-happened-on-belpoint-island-in-gta-6-and-how-to-solve-the-creepy-mystery"
+    },
+    {
+     "title": "FandomWire – GTA 6: where to find the $2 million watch on the secret yacht (December 5, 2026)",
+     "url": "https://fandomwire.com/gta-6-where-to-find-2-million-watch-on-secret-yacht/"
+    },
+    {
+     "title": "ShowGamer – GTA 6 Max Manhours location: Belpoint Island mystery guide (updated December 8, 2026)",
+     "url": "https://showgamer.com/en/guides/8122-gde-nayti-maksa-menhauersa-v-gta-6-tayna-ostrova-belpoynt"
+    },
+    {
+     "title": "GTA Scoop – GTA 6 Max Manhours: Belpoint Island massacre explained (updated December 7, 2026)",
+     "url": "https://gtascoop.com/guides/gta-6-max-manhours-belpoint-island/"
+    },
+    {
+     "title": "VICE via NewsBreak – Max Manhours Bro GTA 6 location: what do you get from him (December 9, 2026)",
+     "url": "https://www.newsbreak.com/vice-512785/5058060583315-max-manhours-bro-gta-6-location-what-do-you-get-from-him"
+    }
+   ],
+   "updated": "2027-01-02"
+  },
+  {
+   "id": "gta-6-meteorites-where-to-find-and-sell",
+   "slug": {
+    "en": "gta-6-meteorites-where-to-find-and-sell",
+    "cs": "meteority-v-gta-6-kde-je-najit-a-komu-je-prodat"
+   },
+   "chapter": "tajemstvi",
+   "kind": "howto",
+   "title": {
+    "en": "GTA 6 meteorites: where to find them, who buys them and whether they're worth it",
+    "cs": "Meteority v GTA 6: kde je najít, kdo je vykoupí a jestli se vyplatí"
+   },
+   "summary": {
+    "en": "Glowing meteorite chunks lie all over Leonida and its seabed. Kenton and any pawn shop pay $50 apiece; they don't count towards 100% and have no trophy. How to spot them and where the easy ones are.",
+    "cs": "Zářící úlomky meteoritů leží po celé Leonidě i na mořském dně. Kenton i kterákoli zastavárna za ně dají 50 $ za kus; do 100 % se nepočítají a trofej nemají. Jak je poznat a kde jsou ty snadné."
+   },
+   "tags": [
+    "meteorite",
+    "collectible",
+    "kenton",
+    "pawn-shop",
+    "diving",
+    "key-lento",
+    "belpoint",
+    "money"
+   ],
+   "spoiler": false,
+   "status": "confirmed",
+   "difficulty": "easy",
+   "time": null,
+   "body": [
+    {
+     "type": "p",
+     "text": {
+      "en": "Meteorites are a low-key extra: no checklist entry and no trophy, just small chunks of space rock that glow pink-purple after dark. Grab one whenever you pass it – at $50 each they're pocket money, not a money method.",
+      "cs": "Meteority jsou nenápadný bonus: žádná položka v checklistu ani trofej, jen malé kousky vesmírného kamene, které po setmění září růžovofialově. Seber je, kdykoli kolem nějakého půjdeš – za 50 $ za kus jsou to drobné, ne způsob výdělku."
+     }
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "How to find and pick them up",
+      "cs": "Jak je najít a sebrat"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Look after dark: the pink-purple glow shows from roughly 30 m away, while in daylight the chunks are easy to walk past.",
+       "cs": "Hledej po setmění: růžovofialová záře je vidět zhruba ze 30 m, kdežto ve dne se kolem úlomků snadno projde."
+      },
+      {
+       "en": "Walk up until a rock icon appears and press Triangle (PS5) / Y (Xbox) at the Meteorite prompt; '+ Meteorite' confirms the pickup.",
+       "cs": "Dojdi k němu, až se objeví ikona kamene, a u nápovědy Meteorite stiskni trojúhelník (PS5) / Y (Xbox); sebrání potvrdí „+ Meteorite“."
+      },
+      {
+       "en": "Focus mode makes them stand out, and underwater the metal detector that comes with Kenton's scuba gear helps with half-buried ones.",
+       "cs": "Režim Focus je zvýrazní a pod vodou s napůl zahrabanými pomůže detektor kovů, který dostaneš s Kentonovou potápěčskou výstrojí."
+      },
+      {
+       "en": "According to games.gg they stay with the character who picked them up, so sell them as that character.",
+       "cs": "Podle games.gg zůstávají postavě, která je sebrala, takže je prodávej za ni."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Who buys them",
+      "cs": "Kdo je vykoupí"
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Kenton Rees at Island Dreams Boat Charters in Key Lento pays $50 per meteorite. He's available after the Chapter 1 mission Island Dreams (he's away for part of Chapter 2) and may text you to keep an eye out for meteorite pieces.",
+       "cs": "Kenton Rees v Island Dreams Boat Charters v Key Lento platí 50 $ za meteorit. Dostupný je po misi Island Dreams z 1. kapitoly (během části 2. kapitoly je pryč) a může ti napsat, ať se po kouscích meteoritu díváš."
+      },
+      {
+       "en": "Pawn shops pay the same $50: hold L2 / LT on the clerk, choose Sell Collectibles and switch tabs with L1/R1 (LB/RB on Xbox) to Collectible Items.",
+       "cs": "Zastavárny platí stejných 50 $: podrž u prodavače L2 / LT, vyber Sell Collectibles a tlačítky L1/R1 (na Xboxu LB/RB) přepni na záložku Collectible Items."
+      },
+      {
+       "en": "The price doesn't change with quantity: ten meteorites make $500, fifty make $2,500.",
+       "cs": "Cena se s množstvím nemění: deset meteoritů vynese 500 $, padesát 2 500 $."
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": {
+      "en": "Where to find the easy ones",
+      "cs": "Kde najdeš ty snadné"
+     }
+    },
+    {
+     "type": "table",
+     "head": [
+      {
+       "en": "Area",
+       "cs": "Oblast"
+      },
+      {
+       "en": "Where to look",
+       "cs": "Kde hledat"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "Key Lento",
+        "cs": "Key Lento"
+       },
+       {
+        "en": "On the islet opposite Kenton's shop, under a tree above the beach – handy for a quick first sale. More lie around the wrecks off Key Lento.",
+        "cs": "Na ostrůvku naproti Kentonovu obchodu pod stromem nad pláží – hodí se na rychlý první prodej. Další leží kolem vraků u Key Lento."
+       }
+      ],
+      [
+       {
+        "en": "Belpoint",
+        "cs": "Belpoint"
+       },
+       {
+        "en": "Under the wooden pier at the northern end of the island, next to a small statue – see our Belpoint guide.",
+        "cs": "Pod dřevěným molem na severním konci ostrova vedle malé sošky – viz náš návod k Belpointu."
+       }
+      ],
+      [
+       {
+        "en": "Grayson Cairns",
+        "cs": "Grayson Cairns"
+       },
+       {
+        "en": "Around the stone cairns, a short walk from the nearest dirt track.",
+        "cs": "Kolem kamenných mohyl, kousek pěšky od nejbližší polní cesty."
+       }
+      ],
+      [
+       {
+        "en": "Carcasses on the Keys",
+        "cs": "Mršiny na Keys"
+       },
+       {
+        "en": "The beached carcasses that WAiNK lists as Curiosities often have a chunk close by, for example on the shores of Goose Key and Abismo Key.",
+        "cs": "U vyplavených mršin, které WAiNK vede jako Curiosities, často nějaký úlomek leží, třeba na pobřeží Goose Key a Abismo Key."
+       }
+      ],
+      [
+       {
+        "en": "Selkie Hole (Emerald Springs)",
+        "cs": "Selkie Hole (Emerald Springs)"
+       },
+       {
+        "en": "Five chunks in the flooded tunnels: three along the first route and the last two deeper down, past the second descent – don't turn back after three (games.gg).",
+        "cs": "Pět úlomků v zatopených tunelech: tři na první trase a poslední dva hlouběji za druhým sestupem – po třech se nevracej (games.gg)."
+       }
+      ],
+      [
+       {
+        "en": "Dawson Dam",
+        "cs": "Dawson Dam"
+       },
+       {
+        "en": "The area with the most spots on land on the AllThingsHow map (20).",
+        "cs": "Oblast s nejvíc místy na souši na mapě AllThingsHow (20)."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Nobody has an exact total yet. Community maps show roughly 290 possible spots (286 on AllThingsHow, 292 on LibertyCity), but AllThingsHow itself warns that not every spot holds a meteorite, and most of its spots are underwater around the Keys, Belpoint and the Sandbars. Diving for them only pays off while you're already working through Kenton's dive sites.",
+      "cs": "Přesný počet zatím nikdo nemá. Komunitní mapy ukazují zhruba 290 možných míst (AllThingsHow 286, LibertyCity 292), samo AllThingsHow ale upozorňuje, že ne na každém místě meteorit leží, a většina jeho míst je pod vodou kolem Keys, Belpointu a Sandbars. Potápět se kvůli nim vyplatí jen tehdy, když už stejně procházíš Kentonova místa k potápění."
+     }
+    },
+    {
+     "type": "warn",
+     "text": {
+      "en": "Claims that meteorites sell for more than $50 somewhere else haven't been verified – every guide that sold them got $50, at Kenton's and at pawn shops alike. No guide has found a reward for collecting them all either.",
+      "cs": "Tvrzení, že se meteority dají jinde prodat dráž než za 50 $, se nepotvrdila – každý návod, který je prodával, dostal 50 $, u Kentona i v zastavárně. Odměnu za sebrání všech zatím žádný návod nenašel."
+     }
+    }
+   ],
+   "related": [
+    "gta-6-belpoint-island-mystery-max-manhours-yacht-safe-731997",
+    "kenton-diving-treasure-shipwrecks-gta-6",
+    "pawn-shops-jewelry-stores-and-payday-loans-gta-6-payouts",
+    "gta-6-collectibles-and-100-completion-exactly",
+    "gta-6-waink-guide-scanning-locations-cars-animals"
+   ],
+   "sources": [
+    {
+     "title": "games.gg – GTA 6 meteorites: where to find and sell them (December 17, 2026)",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-meteorites-where-to-find-and-sell/"
+    },
+    {
+     "title": "AllThingsHow – GTA 6 meteorite locations (updated December 30, 2026)",
+     "url": "https://allthings.how/gta-6-meteorite-locations/"
+    },
+    {
+     "title": "Timesaver – GTA 6 meteorites (December 18, 2026)",
+     "url": "https://timesaver.gg/blog/gta-6-meteorites"
+    },
+    {
+     "title": "LibertyCity – GTA 6 interactive map: meteorite chunks",
+     "url": "https://libertycity.net/map/gta6/meteorite-chunks/"
+    }
+   ],
+   "updated": "2027-01-02"
   }
  ]
 }

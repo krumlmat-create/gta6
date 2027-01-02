@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2027-01-02",
  "articles": [
   {
    "id": "gta-6-safe-codes-reported-list-and-why-most-are-random",
@@ -158,8 +158,8 @@
         "cs": "6769"
        },
        {
-        "en": "A notepad nearby; guides differ on where",
-        "cs": "Blok poblíž; návody se liší, kde přesně"
+        "en": "A notepad in the main office, next to the front-desk safe",
+        "cs": "Blok v hlavní kanceláři vedle trezoru za recepcí"
        }
       ],
       [
@@ -395,6 +395,13 @@
      }
     },
     {
+     "type": "tip",
+     "text": {
+      "en": "Sunrise RV Park (Kingfishers) opens in Chapter 2 – you first pass through it in Gone Fishing – and has three Key Valuables: the office safe behind the front desk (no code needed), the Kingfishers Akulus revolver in an open case on the bed of the orange-and-white RV just north of the dock, and the 6769 safe at the back of the big dock building by the yellow LIVE BAIT & TACKLE sign. Expect guard dogs, and a sticky bomb on the safe alerts everyone nearby.",
+      "cs": "Sunrise RV Park (Kingfishers) se otevře ve 2. kapitole – poprvé jím projdeš v misi Gone Fishing – a má tři Key Valuables: trezor za recepcí v kanceláři (bez kódu), revolver Kingfishers Akulus v otevřeném kufříku na posteli v oranžovobílém obytném voze kousek severně od mola a trezor s kódem 6769 vzadu ve velké budově na molu u žluté cedule LIVE BAIT & TACKLE. Počítej se psy a lepicí bomba na trezoru zburcuje všechny v okolí."
+     }
+    },
+    {
      "type": "h",
      "text": {
       "en": "Story and secret safes",
@@ -515,6 +522,20 @@
         "en": "gta-6-president-russo-bunkers-codes-free-tank",
         "cs": "gta-6-president-russo-bunkers-codes-free-tank"
        }
+      ],
+      [
+       {
+        "en": "Capsized yacht off Belpoint Island – safe in the flooded cabin",
+        "cs": "Převrácená jachta u ostrova Belpoint – trezor v zatopené kajutě"
+       },
+       {
+        "en": "731997",
+        "cs": "731997"
+       },
+       {
+        "en": "gta-6-belpoint-island-mystery-max-manhours-yacht-safe-731997",
+        "cs": "gta-6-belpoint-island-mystery-max-manhours-yacht-safe-731997"
+       }
       ]
      ]
     },
@@ -608,9 +629,25 @@
     {
      "title": "VICE – La Cascara Motel GTA 6 safe code and all Key Valuables locations (December 21, 2026)",
      "url": "https://www.vice.com/en/article/la-cascara-motel-gta-6-safe-code/"
+    },
+    {
+     "title": "VICE – GTA 6 Sunrise RV Park Key Valuables (January 1, 2027)",
+     "url": "https://www.vice.com/en/article/gta-6-sunrise-rv-park-key-valuables/"
+    },
+    {
+     "title": "games.gg – GTA 6 Sunrise RV Park and La Cascara Motel safe codes (updated December 24, 2026)",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-sunrise-rv-park-la-cascara-motel-safe-codes/"
+    },
+    {
+     "title": "GTA Playbook – Sunrise RV Park: safe code 6769 and where the safe is (updated December 29, 2026)",
+     "url": "https://gtaplaybook.com/gta6/answers/sunrise-rv-park/"
+    },
+    {
+     "title": "Item Level – GTA 6: how to clear Sunrise RV Park, all Key Valuables locations",
+     "url": "https://itemlevel.net/gta-6-how-to-clear-sunrise-rv-park-all-key-valuables-locations/"
     }
    ],
-   "updated": "2026-12-23"
+   "updated": "2027-01-02"
   },
   {
    "id": "gta-6-weather-storms-and-how-to-unlock-hurricanes",

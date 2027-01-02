@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2027-01-02",
  "note": "Trezor kódů (/codes/). Kódy jen z našich návodů (pole guide), zdroje se berou z nich. area = id oblasti ze src/mapdata.mjs (nepovinné). kind: hideout | secret | story | property | unsolved. lock: safe | door | garage | hatch | unknown. gang: řetězec nebo {en,cs}. op = název operace ve vrstvě mapy gangops (content/map/gangops.tsv), kód se pak ukáže u špendlíku.",
  "items": [
   {
@@ -86,8 +86,8 @@
     "cs": "Sunrise RV Park, Gullet Marsh"
    },
    "clue": {
-    "en": "A notepad nearby; guides differ on where",
-    "cs": "Blok poblíž; návody se liší, kde přesně"
+    "en": "A notepad in the main office, next to the front-desk safe; the coded safe is in the dock building",
+    "cs": "Blok v hlavní kanceláři vedle trezoru za recepcí; trezor s kódem je v budově na molu"
    },
    "op": "Sunrise RV Park"
   },
@@ -622,6 +622,22 @@
    "clue": {
     "en": "Red writing in the stairwell during the Silent Hill event, and the notepad on the roof",
     "cs": "Rudý nápis na schodišti během události Silent Hill a zápisník na střeše"
+   }
+  },
+  {
+   "id": "belpoint-yacht",
+   "code": "731997",
+   "kind": "secret",
+   "lock": "safe",
+   "guide": "gta-6-belpoint-island-mystery-max-manhours-yacht-safe-731997",
+   "area": "belpoint",
+   "place": {
+    "en": "Safe in the flooded cabin of the capsized yacht, Belpoint Island",
+    "cs": "Trezor v zatopené kajutě převrácené jachty, ostrov Belpoint"
+   },
+   "clue": {
+    "en": "Written behind a painting in the cabin, according to FandomWire",
+    "cs": "Podle FandomWire napsaný za obrazem v kajutě"
    }
   }
  ]

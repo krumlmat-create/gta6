@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2027-01-02",
  "articles": [
   {
    "id": "gta-6-is-out-the-key-release-facts",
@@ -1087,8 +1087,8 @@
     {
      "type": "p",
      "text": {
-      "en": "GTA 6 launched without online multiplayer. Rockstar describes the game as a single-player experience and, as of December 28, 2026, still hasn't officially announced a date or window for an online mode – there was no news about it at The Game Awards on December 10 either.",
-      "cs": "GTA VI vyšlo bez online multiplayeru. Rockstar hru popisuje jako zážitek pro jednoho hráče a k 28. prosinci 2026 stále oficiálně neoznámil datum ani období online režimu – žádná zpráva o něm nepřišla ani na The Game Awards 10. prosince."
+      "en": "GTA 6 launched without online multiplayer. Rockstar describes the game as a single-player experience and, as of January 2, 2027, still hasn't officially announced a date or window for an online mode – there was no news about it at The Game Awards on December 10 either.",
+      "cs": "GTA VI vyšlo bez online multiplayeru. Rockstar hru popisuje jako zážitek pro jednoho hráče a ke 2. lednu 2027 stále oficiálně neoznámil datum ani období online režimu – žádná zpráva o něm nepřišla ani na The Game Awards 10. prosince."
      }
     },
     {
@@ -1110,6 +1110,13 @@
      "text": {
       "en": "Take-Two CEO Strauss Zelnick confirmed that the existing GTA Online (from GTA V) will continue to be supported after GTA 6's release and will stay on sale.",
       "cs": "Šéf Take-Two Strauss Zelnick potvrdil, že dosavadní GTA Online (z GTA V) bude i po vydání GTA VI dál podporováno a zůstane v prodeji."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "The next possible moment is CES 2027: Take-Two CEO Strauss Zelnick talks with Geoff Keighley about 'the next era of interactive entertainment' in a C Space keynote in Las Vegas on Thursday, January 7, at 10:00 a.m. PT (7:00 p.m. CET), and CES will stream it live. Nothing announced so far says GTA 6 Online will be part of it – hoping for news there is speculation.",
+      "cs": "Další možná příležitost je CES 2027: šéf Take-Two Strauss Zelnick si ve čtvrtek 7. ledna v 10:00 tichomořského času (19:00 SEČ) v Las Vegas na C Space keynote povídá s Geoffem Keighleym o „další éře interaktivní zábavy“ a CES ho bude vysílat živě. Nic z dosud oznámeného ale neříká, že by přišla řeč na GTA 6 Online – doufat tam ve zprávy je zatím spekulace."
      }
     },
     {
@@ -1171,9 +1178,21 @@
     {
      "title": "TalkEsport – Take-Two files SixM trademark, a name GTA 6 fans used first (December 26, 2026)",
      "url": "https://www.talkesport.com/gta-6/sixm-trademark-take-two-gta-6/"
+    },
+    {
+     "title": "PR Newswire (CTA) – C Space Keynote to feature Strauss Zelnick, Chairman and CEO of Take-Two Interactive, and Geoff Keighley (December 2, 2026)",
+     "url": "https://www.prnewswire.com/news-releases/c-space-keynote-to-feature-strauss-zelnick-chairman-and-ceo-of-take-two-interactive-and-gaming-industry-entrepreneur-geoff-keighley-302955454.html"
+    },
+    {
+     "title": "Inven Global – Take-Two chief Zelnick and Geoff Keighley to discuss gaming's future at CES 2027 (January 1, 2027)",
+     "url": "https://www.invenglobal.com/articles/30697/take-two-chief-zelnick-and-geoff-keighley-to-discuss-gamings-future-at-ces-2027"
+    },
+    {
+     "title": "Notebookcheck – As GTA 6 PC and Online rumors swirl, Take-Two CEO will join CES 2027 keynote (January 1, 2027)",
+     "url": "https://www.notebookcheck.net/Fans-hope-for-GTA-6-PC-or-Online-news-from-Take-Two-CEO-at-CES-2027-keynote.1493763.0.html"
     }
    ],
-   "updated": "2026-12-28",
+   "updated": "2027-01-02",
    "legacyId": "gta-online-stav",
    "related": [
     "gta-6-game-awards-2026-game-of-the-year"
@@ -1207,8 +1226,8 @@
     {
      "type": "p",
      "text": {
-      "en": "Rockstar lists only PS5 and Xbox Series X|S as GTA 6 platforms. As of December 23, 2026, a PC version hasn't been officially announced and has no date – Rockstar didn't mention one at The Game Awards on December 10 either.",
-      "cs": "Rockstar uvádí jako platformy GTA VI pouze PS5 a Xbox Series X|S. PC verze nebyla ke 23. prosinci 2026 oficiálně oznámena a nemá žádné datum – Rockstar se o ní nezmínil ani na The Game Awards 10. prosince."
+      "en": "Rockstar lists only PS5 and Xbox Series X|S as GTA 6 platforms. As of January 2, 2027, a PC version hasn't been officially announced and has no date – Rockstar didn't mention one at The Game Awards on December 10 either.",
+      "cs": "Rockstar uvádí jako platformy GTA VI pouze PS5 a Xbox Series X|S. PC verze nebyla ke 2. lednu 2027 oficiálně oznámena a nemá žádné datum – Rockstar se o ní nezmínil ani na The Game Awards 10. prosince."
      }
     },
     {
@@ -1230,6 +1249,13 @@
      "text": {
       "en": "Take-Two has kept up the pressure since. According to IBTimes, another GitHub notice dated December 15 lists nine more port projects, and on December 19 several outlets reported that the publisher had moved on to cease-and-desist letters: two developers of one of the best-known unofficial ports reportedly received them and left the project. On December 22, GitHub processed another notice that took down the most popular unofficial port together with its whole network of 2,441 repositories, according to Notebookcheck, TalkEsport and VGTimes; like the earlier ones, it says the ports are built from PS5 and Xbox builds that leaked around November 20. Neither Take-Two nor Rockstar has commented, the letters haven't been published, and none of this says anything about an official PC release date.",
       "cs": "Take-Two od té doby tlak nepolevuje. Podle IBTimes uvádí další oznámení na GitHubu z 15. prosince devět dalších projektů portu a 19. prosince několik webů napsalo, že vydavatel přešel k výzvám k zastavení činnosti (cease-and-desist): dva vývojáři jednoho z nejznámějších neoficiálních portů je prý dostali a z projektu odešli. 22. prosince GitHub vyřídil další oznámení, které podle Notebookchecku, TalkEsportu a VGTimes stáhlo nejoblíbenější neoficiální port i s celou sítí 2 441 repozitářů; stejně jako dřívější tvrdí, že porty vznikají z verzí pro PS5 a Xbox, které unikly kolem 20. listopadu. Take-Two ani Rockstar se nevyjádřili, dopisy nebyly zveřejněny a o datu oficiální PC verze z toho nic nevyplývá."
+     }
+    },
+    {
+     "type": "p",
+     "text": {
+      "en": "Next date to watch: Take-Two CEO Strauss Zelnick has a C Space keynote at CES 2027 in Las Vegas on Thursday, January 7, at 10:00 a.m. PT (7:00 p.m. CET), in conversation with The Game Awards host Geoff Keighley about 'the next era of interactive entertainment'. The session is on the CES livestream schedule. Neither CES nor Take-Two has said GTA 6 will come up, so a PC announcement there is fans' hope, not a plan.",
+      "cs": "Další datum, které stojí za sledování: šéf Take-Two Strauss Zelnick vystoupí na veletrhu CES 2027 v Las Vegas ve čtvrtek 7. ledna v 10:00 tichomořského času (19:00 SEČ) na C Space keynote, kde si s moderátorem The Game Awards Geoffem Keighleym bude povídat o „další éře interaktivní zábavy“. Vystoupení je v programu živých přenosů CES. CES ani Take-Two ale neuvedly, že by došlo na GTA 6, takže oznámení PC verze je tam jen přáním fanoušků, ne plánem."
      }
     },
     {
@@ -1288,9 +1314,21 @@
     {
      "title": "VGTimes – GTA 6 fan port and 2,440 related repositories removed from GitHub (December 22, 2026)",
      "url": "https://vgtimes.com/gaming-news/178507-gta-6-fan-port-vodka-and-2440-related-repositories-removed-from-github.html"
+    },
+    {
+     "title": "PR Newswire (CTA) – C Space Keynote to feature Strauss Zelnick, Chairman and CEO of Take-Two Interactive, and Geoff Keighley (December 2, 2026)",
+     "url": "https://www.prnewswire.com/news-releases/c-space-keynote-to-feature-strauss-zelnick-chairman-and-ceo-of-take-two-interactive-and-gaming-industry-entrepreneur-geoff-keighley-302955454.html"
+    },
+    {
+     "title": "Inven Global – Take-Two chief Zelnick and Geoff Keighley to discuss gaming's future at CES 2027 (January 1, 2027)",
+     "url": "https://www.invenglobal.com/articles/30697/take-two-chief-zelnick-and-geoff-keighley-to-discuss-gamings-future-at-ces-2027"
+    },
+    {
+     "title": "Notebookcheck – As GTA 6 PC and Online rumors swirl, Take-Two CEO will join CES 2027 keynote (January 1, 2027)",
+     "url": "https://www.notebookcheck.net/Fans-hope-for-GTA-6-PC-or-Online-news-from-Take-Two-CEO-at-CES-2027-keynote.1493763.0.html"
     }
    ],
-   "updated": "2026-12-23",
+   "updated": "2027-01-02",
    "legacyId": "pc-verze-stav",
    "related": [
     "gta-6-game-awards-2026-game-of-the-year"

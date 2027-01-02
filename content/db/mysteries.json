@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2027-01-02",
  "note": "Nástěnka záhad (/mysteries/). Fakta jen z našich návodů (pole guide), zdroje se berou z nich. area/trail = id oblastí ze src/mapdata.mjs (AREAS). state: solved | partial | open. threads.kind: unsolved | theory | rumor | unconfirmed.",
  "items": [
   {
@@ -228,6 +228,14 @@
    "req": { "en": "No requirement reported; open to Jason and Lucia", "cs": "Žádná podmínka nehlášena; přístupné Jasonovi i Lucii" },
    "reward": { "en": "Nothing found yet", "cs": "Zatím nic nenalezeno" },
    "threads": [ { "kind": "unsolved", "text": { "en": "Who runs it and whether a mission lets you shut it down – nobody has found one yet.", "cs": "Kdo podnik vede a jestli ho nějaká mise umožní zavřít – zatím ji nikdo nenašel." } }, { "kind": "unconfirmed", "text": { "en": "The exact building: Dexerto and GamingBible say Ambrosia, one fan map puts it in Waning Sands.", "cs": "Přesná budova: Dexerto a GamingBible uvádějí Ambrosii, jedna fanouškovská mapa Waning Sands." } } ]
+  },
+  {
+   "id": "belpoint", "guide": "gta-6-belpoint-island-mystery-max-manhours-yacht-safe-731997", "area": "belpoint", "state": "partial",
+   "name": { "en": "What happened on Belpoint Island", "cs": "Co se stalo na ostrově Belpoint" },
+   "hook": { "en": "A wrecked party on an island west of Capri: a music stage surrounded by bodies, a burned-out buggy, a container fire that makes your vision swim – and one survivor who will only talk through his cabin window.", "cs": "Zničená párty na ostrově západně od Capri: hudební pódium obklopené těly, vyhořelá bugyna, oheň u kontejnerů, ze kterého se ti zatočí hlava – a jediný přeživší, který mluví jen přes okno své chaty." },
+   "req": { "en": "A boat, jet ski or helicopter; no chapter requirement reported", "cs": "Loď, vodní skútr nebo vrtulník; podmínka kapitoly nehlášena" },
+   "reward": { "en": "Nothing from Max himself; the island holds the yacht safe 731997 (cash and a luxury watch), a meteorite and drug packages", "cs": "Od Maxe samotného nic; na ostrově je trezor na jachtě 731997 (hotovost a luxusní hodinky), meteorit a balíky drog" },
+   "threads": [ { "kind": "unsolved", "text": { "en": "What exactly happened – the guides piece the night together differently from Max's story and the phone videos, and Rockstar never explains it.", "cs": "Co se přesně stalo – návody si tu noc z Maxova vyprávění a videí v telefonech skládají každý jinak a Rockstar to nikdy nevysvětlí." } }, { "kind": "unconfirmed", "text": { "en": "Dialogue choices with Max: VICE mentions them, the other guides describe a single monologue.", "cs": "Volby v rozhovoru s Maxem: zmiňuje je VICE, ostatní návody popisují jediný monolog." } } ]
   }
  ]
 }
