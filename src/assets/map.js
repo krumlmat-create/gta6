@@ -442,6 +442,8 @@
   };
   addEventListener('hashchange', () => { if (!D) return; const id = new URLSearchParams(location.hash.slice(1)).get('i'); if (id && goItem(id)) root.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); });
 
+  // #pl=x,y (stránka Skutečné předlohy): přiblíží pojmenované místo a otevře jeho kartu se skutečnou předlohou
+  const showPlace = () => { const v = new URLSearchParams(location.hash.slice(1)).get('pl'); if (!v || !PLACES) return; const [x, y] = v.split(',').map(Number); if (!Number.isFinite(x) || !Number.isFinite(y)) return; const p = PLACES.find((r) => Math.abs(r[3] - x) < 0.6 && Math.abs(r[4] - y) < 0.6); map.setView(ll(x, y), 6, { animate: false }); L.popup({ className: 'mpop mpop--place', maxWidth: 260 }).setLatLng(ll(x, y)).setContent(p ? placeHTML(p) : '').openOn(map); root.scrollIntoView({ block: 'start' }); };
   const unpackMan = (m) => { if (!m) return null; for (const k of Object.keys(m.z)) { const z = m.z[k]; z.bits = Uint8Array.from(atob(z.b), (c) => c.charCodeAt(0)); } return m; };
   Promise.all([fetch(cfg.data).then((r) => r.json()), cfg.tiles ? fetch(cfg.tiles).then((r) => r.json()).catch(() => null) : null]).then(([data, man]) => {
     MAN = unpackMan(man); D = data; D.byLayer = D.layers.map(() => []); D.byId = new Map(); D.layers.forEach((l, i) => { l.i = i; });
@@ -456,6 +458,6 @@
     if (rInit) { const ri = rInit; rInit = null; rScope = ri.sc; if (ri.c) map.setView(ll(ri.c[0], ri.c[1]), Math.max(map.getZoom(), 3), { animate: false }); setRoute(true); }
     root.classList.add('is-ready');
     if (new URLSearchParams(location.hash.slice(1)).get('v') === '3d' && can3d()) toggle3d();
-    if (cfg.places) fetch(cfg.places).then((r) => r.json()).then((pl) => { PLACES = pl.items; NAMED = prepPlaces(PLACES); D.placesCount = PLACES.length; const b = $('[data-names] small', elLayers); if (b) b.textContent = PLACES.length; drawNames(); if (q) renderList(); }).catch(() => {});
+    if (cfg.places) fetch(cfg.places).then((r) => r.json()).then((pl) => { PLACES = pl.items; NAMED = prepPlaces(PLACES); D.placesCount = PLACES.length; const b = $('[data-names] small', elLayers); if (b) b.textContent = PLACES.length; drawNames(); if (q) renderList(); showPlace(); }).catch(() => {});
   }).catch(() => { elList.innerHTML = `<p>${esc(T.error)}</p>`; });
 })();

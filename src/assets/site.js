@@ -619,6 +619,16 @@
     });
   }
 
+  // ---------- Skutečné předlohy: otočné karty (3D jen bez reduced-motion; jinak zůstanou obě strany pod sebou) ----------
+  $$('[data-rl]').forEach((root) => {
+    if (!RM) root.classList.add('is-3d');
+    const flip = (c) => c && root.classList.contains('is-3d') && c.classList.toggle('is-flip');
+    root.addEventListener('click', (e) => { if (!e.target.closest('a') && !matchMedia('(hover: hover)').matches) flip(e.target.closest('.rl')); });
+    root.addEventListener('keydown', (e) => { if (e.key === 'Enter' && e.target.classList.contains('rl')) { const a = $('.rl__map', e.target); if (a) a.focus(); } });
+    const sel = $('[data-f="area"]', root);
+    const ha = new URLSearchParams(location.hash.slice(1)).get('a'); if (sel && ha && [...sel.options].some((o) => o.value === ha)) { sel.value = ha; setTimeout(() => sel.dispatchEvent(new Event('change')), 0); }
+    $$('[data-rl-area]').forEach((a) => a.addEventListener('click', (e) => { if (!sel) return; e.preventDefault(); sel.value = a.dataset.rlArea; sel.dispatchEvent(new Event('change')); root.scrollIntoView({ behavior: RM ? 'auto' : 'smooth', block: 'start' }); }));
+  });
   // ---------- PWA ----------
   if ('serviceWorker' in navigator && !S.preview && location.protocol === 'https:') addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
   addEventListener('offline', () => toast(S.offline || 'Offline'));

@@ -377,3 +377,20 @@ Zdroje: Gfinity Esports (30. 12., na NewsNow 1. 1.), games.gg (17. 12.), The Tab
   - Jen jeden zdroj (zatím ne): plovoucí nedokončená puška na střeše benzinky v Rockridge (Game Rant 31. 12.; VGTimes 1. 1. jsme nepřečetli), trezor ve vraku u Belpointu s kódem 4242 (GTA Scoop s odkazem na Game Rant), meditační místo a telefony s videi na Belpointu (Leonida Lore, gta6zoom).
   - Z dřívějška zbývá: Internal Affairs FF-SR (chybí základní model ve `WV_BASE`), statistiky Fairview FF-SR, jiný konec Breakfast Run, Pennywise, NPC s brýlemi a vzácné doplňky.
   - Mimo návody: neoficiální PC porty a módy, glitch s nahotou Lucie (VGTimes 31. 12., obsah pro dospělé), reklamy myčky Big Joe's, žaloba herce a komentáře herců – nezařazujeme.
+
+## Aktualizace 2. 1. 2027: řešení potíží – PC Guide, games.gg, GameNGuide, DTG Reviews, XboxPlay a Dexerto; Red Bull CZ/PL
+
+Dnes jsme prošli, jak konkurence řeší pády, zamrzání a chybové kódy GTA 6 (dotazy „GTA 6 crashing“, „CE-108255-1“ patří mezi nejhledanější technické).
+
+- **PC Guide** (20. 11., upraveno v prosinci): jeden článek s obsahem po skupinách kódů – 12 kódů PS5 (CE-108255-1, CE-100095-5, CE-107622-8, CE-107928-7, CE-106487-8, NW-102216-2, NW-102417-5, CE-105799-1, CE-109245-1, NP-104291-7, CE-105638-3) a obecné kroky. Lépe než my: víc kódů (my jsme měli 5 + 3 hlášky Xboxu). Hůř: žádné pořadí podle rizika, u většiny kódů jen skupina bez významu, žádný nástroj.
+- **games.gg** (12. 11., upraveno 18. 11., před vydáním): číslovaný postup pro PS5 s tabulkou příznak → cesta, Safe Mode a „kdy kontaktovat podporu“. Lépe: jasné varování „nevybírej Reset PS5“. Hůř: jen PS5, žádné kódy, psáno před vydáním.
+- **GameNGuide** (23. 11.) a **Dexerto** (20. 11.): zpravodajské články o CE-108255-1. GameNGuide správně píše, že jde o obecnou chybu PS5; Dexerto cituje hráče, kterým nepomohl ani tovární reset (převzali jsme jako poznámku u posledního kroku). Žádný postup od Dexerta.
+- **DTG Reviews** (19. 11., upraveno 25. 11.): nejpodrobnější pro Xbox – 60 Hz místo 120 Hz, vypnutí VRR, nižší rozlišení, HDR, odpojení na 2 minuty, aktualizace 1.0.2.2. Lépe: tip 60 Hz/VRR (jinde jsme ho nenašli, u nás proto štítek „hlášeno“). Hůř: blogový text bez zdrojů, sám přiznává, že jde o neoficiální rady.
+- **XboxPlay** (15. 11., před vydáním): potíže po příznacích, FAQ, videa; obecné rady, úložiště (USB nejde).
+- **Red Bull CZ** („Prvních 60 minut od spuštění“) a **Red Bull PL** („Poradnik na start“): nástroj obsah nenačetl (stránka se vykresluje JavaScriptem), obsah jsme neposoudili.
+
+Co máme teď lépe (po dnešní změně): **Oprava chyb** (`/fix-finder/`, `/cs/oprava-chyb/`, `/pl/naprawa-bledow/`) – interaktivní poradce, který nikdo z konkurence nemá: konzole + 8 potíží → kroky seřazené od rychlých a bezpečných po poslední možnost (32 kroků, u každého úroveň rizika, shoda zdrojů a jména zdrojů), zadání kódu nebo hlášky sám vybere konzoli i potíž (15 kódů a hlášek), odškrtávání „zkoušel jsem“ s uložením, CSS 3D schodiště postupu, sdílení odkazem a hotová anglická zpráva pro podporu Rockstaru s verzí hry a vyzkoušenými kroky. Česky a polsky to nemá nikdo.
+
+Kde jsme pořád pozadu: GamesFuze má 7 samostatných návodů k výkonu a chybám a PC Guide víc vysvětlení u jednotlivých kódů; kódy Xboxu v hexadecimálním tvaru (0x…) zatím nikdo neuvádí. Oficiální seznam kódů GTA 6 od Rockstaru neexistuje.
+
+Další kroky: doplňovat kódy, jakmile je potvrdí druhý zdroj; po každé nové aktualizaci změnit verzi v `content/db/fixes.json` (`version` a kroky `upd-*`); sledovat, jestli Rockstar nezveřejní známé problémy.

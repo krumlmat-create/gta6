@@ -28,7 +28,7 @@ const write = writer(OUT);
 
 // ================= DATA =================
 const dbf = (n) => readJson(path.join(ROOT, 'content/db', n + '.json')) || { items: [] };
-const D = {}; for (const n of ['vehicles', 'weapons', 'characters', 'factions', 'regions', 'places', 'animals', 'missions', 'trophies', 'collectibles', 'cheats', 'radio', 'timeline', 'faq', 'glossary', 'videos', 'strangers', 'mysteries', 'rumours', 'standout', 'wildlog', 'codes', 'mapsize', 'wvmissions', 'settings']) D[n] = dbf(n);
+const D = {}; for (const n of ['vehicles', 'weapons', 'characters', 'factions', 'regions', 'places', 'animals', 'missions', 'trophies', 'collectibles', 'cheats', 'radio', 'timeline', 'faq', 'glossary', 'videos', 'strangers', 'mysteries', 'rumours', 'standout', 'wildlog', 'codes', 'mapsize', 'wvmissions', 'settings', 'fixes']) D[n] = dbf(n);
 D.game = readJson(path.join(ROOT, 'content/db/game.json')) || { facts: [], editions: [], ratings: [] };
 const MEDIA = readJson(path.join(ROOT, 'content/db/media-core.json')) || { creators: [], videos: [], communities: [] };
 const ITEMS = (n) => D[n].items || [];
@@ -72,6 +72,7 @@ GUIDES.sort((a, b) => CHAPTERS.indexOf(a.chapter) - CHAPTERS.indexOf(b.chapter) 
 const MAPD = loadMap();
 const RUM_GUIDE = new Map(); for (const x of ITEMS('rumours')) if (x.guide && !RUM_GUIDE.has(x.guide)) RUM_GUIDE.set(x.guide, x.id); // návod → první tvrzení na stránce Fámy a fakta
 const SETX_GUIDE = new Set([...ITEMS('settings').map((i) => i.guide).filter(Boolean), 'gta-6-settings-menu-guide-every-tab', 'best-gta-6-settings-to-change-right-away', 'best-aim-settings-in-gta-6-targeting-modes', 'vid-settings-checklist-from-three-videos', 'gta-6-ps5-vs-ps5-pro-vs-xbox-series-x-vs-series-s']); // návody o nastavení → tlačítko na poradce nastavení
+const FIX_GUIDE = new Set([...(D.fixes.symptoms || []).map((x) => x.guide), 'gta-6-error-codes-ps5-xbox-what-they-mean', 'gta-6-patch-history-and-official-patch-notes']); // návody o potížích → tlačítko na poradce při potížích
 const CODE_GUIDE = new Set(ITEMS('codes').map((c) => c.guide)); // návody s kódem → odkaz na trezor kódů
 const MYS_GUIDE = new Map(); for (const m of ITEMS('mysteries')) if (!MYS_GUIDE.has(m.guide)) MYS_GUIDE.set(m.guide, m.id); // návod → první případ na nástěnce záhad
 const TILEV = '1'; // verze dlaždic oficiální mapy (static/tiles); změnit při nové sadě dlaždic
@@ -106,6 +107,8 @@ Object.assign(ICONS, {
 });
 const TOOL_ICO = { tier: '<svg viewBox="0 0 24 24"><path d="M3 4h4v4H3zM9 5h12v2H9zM3 10h4v4H3zM9 11h9v2H9zM3 16h4v4H3zM9 17h6v2H9z" fill="currentColor"/></svg>', wvars: '<svg viewBox="0 0 24 24"><path d="M2 8h15v4H11l-1 1H8l1 5H4l-1-5H2zM17 9h5v2h-5z" fill="currentColor"/></svg>', hundred: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M8 12.5l2.6 2.6L16.5 9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>', compare: '<svg viewBox="0 0 24 24"><path d="M4 18V9M10 18V5M16 18v-7M22 18H2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"/></svg>', tracker: ICONS.check, quiz: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"/></svg>', map: '<svg viewBox="0 0 24 24"><path d="M9 4l-5 2v14l5-2 6 2 5-2V4l-5 2z M9 4v14M15 6v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>', search: ICONS.search, chat: ICONS.chat };
 Object.assign(TOOL_ICO, {
+  reallife: '<svg viewBox="0 0 24 24"><rect x="3" y="5" width="13" height="10" rx="1.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 19h12V9" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M6 12l3-3 2 2 2-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>',
+  fixes: '<svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.2L3.5 17.3a1.8 1.8 0 0 0 2.5 2.5l5.8-5.8a4 4 0 0 0 5.2-5.4l-2.6 2.6-2.3-.5-.5-2.3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>',
   setx: '<svg viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="12.5" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 20.5h8M12 16.5v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M6.5 13V9.5M10 13V7.5M13.5 13v-2M17 13V8.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',
   best: '<svg viewBox="0 0 24 24"><path d="M2 21h20M4 21v-6h5v6M9 21V10h6v11M15 21v-8h5v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 3l1.2 2.4 2.6.4-1.9 1.8.5 2.6L12 9l-2.4 1.2.5-2.6-1.9-1.8 2.6-.4z" fill="currentColor"/></svg>',
   race: '<svg viewBox="0 0 24 24"><path d="M4 21V4M4 4h14l-2.5 4L18 12H4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M8 4v8M12 4v8" stroke="currentColor" stroke-width="1.4" opacity=".6"/></svg>',
@@ -133,7 +136,7 @@ for (const lang of LANGS) {
     game: `${base}${S.game}/`, faq: `${base}${S.faq}/`, glossary: `${base}${S.glossary}/`, compare: `${base}${S.compare}/`, quiz: `${base}${S.quiz}/`, tracker: `${base}${S.tracker}/`, search: `${base}${S.search}/`,
     videos: `${base}${S.videos}/`, creators: `${base}${S.creators}/`, support: `${base}${S.support}/`, about: `${base}${S.about}/`, privacy: `${base}${S.privacy}/`,
     money: `${base}${S.money}/`, cast: `${base}${S.cast}/`, trailers: `${base}${S.trailers}/`, persona: `${base}${S.persona}/`, whatsnew: `${base}${S.whatsnew}/`,
-    mapsize: `${base}${S.mapsize}/`, standout: `${base}${S.standout}/`, fastest: `${base}${S.fastest}/`, best: `${base}${S.best}/`, tier: `${base}${S.tier}/`, setx: `${base}${S.setx}/`, clubs: `${base}${S.clubs}/`, club: (id) => `${base}${S.clubs}/${id}/`, hundred: `${base}${S.hundred}/`, wvars: `${base}${S.wvars}/`,
+    mapsize: `${base}${S.mapsize}/`, standout: `${base}${S.standout}/`, fastest: `${base}${S.fastest}/`, best: `${base}${S.best}/`, tier: `${base}${S.tier}/`, setx: `${base}${S.setx}/`, fixes: `${base}${S.fixes}/`, reallife: `${base}${S.reallife}/`, clubs: `${base}${S.clubs}/`, club: (id) => `${base}${S.clubs}/${id}/`, hundred: `${base}${S.hundred}/`, wvars: `${base}${S.wvars}/`,
   };
   const PL = Object.fromEntries(LANGS.map((l) => [l, l])); void PL;
   const altOf = (fn) => Object.fromEntries(LANGS.map((l) => { try { return [l, fn(l)]; } catch { return [l, null]; } }).filter(([, u]) => u));
@@ -236,7 +239,7 @@ for (const lang of LANGS) {
   // ---------- layout ----------
   const navGuides = CHAPTERS.map((id) => `<a href="${href(P.chapter(id))}">${motif(id)}<span><b>${esc(C[id][0])}</b><small>${esc(C[id][1])}</small></span></a>`).join('');
   const dbLinks = [['missions', P.missions], ['strangers', P.strangers], ...(ITEMS('mysteries').length ? [['mysteries', P.mysteries]] : []), ...(ITEMS('codes').length ? [['codes', P.codes]] : []), ['vehicles', P.vehicles], ...(ITEMS('standout').length ? [['standout', P.standout]] : []), ['weapons', P.weapons], ['wvars', P.wvars], ['characters', P.characters], ['factions', P.factions], ['map', P.map], ['trophies', P.trophies], ['collectibles', P.collectibles], ['cheats', P.cheats], ['radio', P.radio], ['wildlife', P.wildlife], ['clubs', P.clubs]];
-  const toolLinks = [['tracker', P.tracker], ['hundred', P.hundred], ['compare', P.compare], ...(MONEY.length ? [['money', P.money]] : []), ['race', P.fastest], ['best', P.best], ['tier', P.tier], ...(ITEMS('settings').length ? [['setx', P.setx]] : []), ['quiz', P.quiz], ['persona', P.persona], ['map', P.map], ...(ITEMS('mapsize').length ? [['mapsize', P.mapsize]] : []), ['search', P.search]];
+  const toolLinks = [['tracker', P.tracker], ['hundred', P.hundred], ['compare', P.compare], ...(MONEY.length ? [['money', P.money]] : []), ['race', P.fastest], ['best', P.best], ['tier', P.tier], ...(ITEMS('settings').length ? [['setx', P.setx]] : []), ...((D.fixes.symptoms || []).length ? [['fixes', P.fixes]] : []), ['quiz', P.quiz], ['persona', P.persona], ['map', P.map], ...(ITEMS('mapsize').length ? [['mapsize', P.mapsize]] : []), ['reallife', P.reallife], ['search', P.search]];
   const gameLinks = [['game', P.game], ['trailers', P.trailers], ['timeline', P.timeline], ['cast', P.cast], ['faq', P.faq], ['glossary', P.glossary], ['videos', P.videos], ['creators', P.creators], ['whatsnew', P.whatsnew], ...(ITEMS('rumours').length ? [['rumours', P.rumours]] : [])];
   const WV_N = MAPD.items.filter((i) => i.layer === 'weapons').reduce((n, i) => n + String(typeof i.title === 'string' ? i.title : i.title.en).split(' + ').length, 0) + ITEMS('wvmissions').length; // počet variant zbraní (dlaždice na titulní stránce)
   const megaItem = ([k, u]) => `<a href="${href(u)}">${TOOL_ICO[k] || ICONS.book}<span><b>${esc(t.dbNames[k])}</b><small>${esc(t.dbDesc[k] || '')}</small></span></a>`;
@@ -432,7 +435,7 @@ ${list.length ? `<div class="glist">${list.map(gcard).join('')}</div>` : `<p cla
 <section class="band band--tight"><div class="wrap art"><div>
 <div class="prose${a.spoiler ? ' spoiler-wrap' : ''}"${a.spoiler ? ` data-sp-ch="${spCh(a)}"` : ''}>${a.spoiler ? spGate(spCh(a)) : ''}${a.teaser || a._teaser ? `<p class="art__recap"><b>${esc(t.recapH)}:</b> ${esc(tx(a.summary))}</p>` : ''}${a.body.map(block).join('\n')}</div>
 ${(() => { const k = { 'fastest-cars-in-gta-6-top-10': ['fastest', t.race.more], 'fastest-bikes-in-gta-6': ['fastest', t.race.more], 'best-weapons-in-gta-6-by-game-stage': ['best', t.best.link], 'vid-hidden-weapon-variants-chapter-1-names': ['wvars', t.dbNames.wvars] }[a.id]; return k ? `<p class="art__tool"><a class="btn btn--hot btn--sm" href="${href(P[k[0]])}">${esc(k[1])} →</a></p>` : ''; })()}
-${RUM_GUIDE.has(a.id) ? `<p class="art__tool"><a class="btn btn--ghost btn--sm btn--wrap" href="${href(P.rumours + '#r-' + RUM_GUIDE.get(a.id))}">${esc(t.rum.onTower)} →</a></p>` : ''}${SETX_GUIDE.has(a.id) && P.setx && ITEMS('settings').length ? `<p class="art__tool"><a class="btn btn--hot btn--sm btn--wrap" href="${href(P.setx)}">${esc(t.dbNames.setx)}: ${esc(t.dbDesc.setx)} →</a></p>` : ''}${CODE_GUIDE.has(a.id) ? `<p class="art__tool"><a class="btn btn--ghost btn--sm btn--wrap" href="${href(P.codes + '#k-' + ITEMS('codes').find((c) => c.guide === a.id).id)}">${esc(t.vk.cta)} →</a></p>` : ''}${MYS_GUIDE.has(a.id) && P.mysteries ? `<p class="art__tool"><a class="btn btn--ghost btn--sm btn--wrap" href="${href(P.mysteries + '#c-' + MYS_GUIDE.get(a.id))}">${esc(t.mb.cta)} →</a></p>` : ''}
+${RUM_GUIDE.has(a.id) ? `<p class="art__tool"><a class="btn btn--ghost btn--sm btn--wrap" href="${href(P.rumours + '#r-' + RUM_GUIDE.get(a.id))}">${esc(t.rum.onTower)} →</a></p>` : ''}${SETX_GUIDE.has(a.id) && P.setx && ITEMS('settings').length ? `<p class="art__tool"><a class="btn btn--hot btn--sm btn--wrap" href="${href(P.setx)}">${esc(t.dbNames.setx)}: ${esc(t.dbDesc.setx)} →</a></p>` : ''}${FIX_GUIDE.has(a.id) && (D.fixes.symptoms || []).length ? `<p class="art__tool"><a class="btn btn--hot btn--sm btn--wrap" href="${href(P.fixes)}">${esc(t.dbNames.fixes)}: ${esc(t.dbDesc.fixes)} →</a></p>` : ''}${CODE_GUIDE.has(a.id) ? `<p class="art__tool"><a class="btn btn--ghost btn--sm btn--wrap" href="${href(P.codes + '#k-' + ITEMS('codes').find((c) => c.guide === a.id).id)}">${esc(t.vk.cta)} →</a></p>` : ''}${MYS_GUIDE.has(a.id) && P.mysteries ? `<p class="art__tool"><a class="btn btn--ghost btn--sm btn--wrap" href="${href(P.mysteries + '#c-' + MYS_GUIDE.get(a.id))}">${esc(t.mb.cta)} →</a></p>` : ''}
 ${GUIDE_LAYERS[a.id] ? mapTable(GUIDE_LAYERS[a.id], a.title && a.title.en) : ''}
 ${mission ? `<p style="margin-top:28px"><label class="switch" style="font-size:16px"><input type="checkbox" class="check" data-trk="missions:${esc(mission.id)}"> ${t.done}</label></p>` : ''}
 ${prev || next ? `<nav class="prevnext">${prev ? `<a href="${href(P.guide(prev))}"><small>← ${t.prev}</small><b>${esc(tx(prev.title))}</b></a>` : '<span></span>'}${next ? `<a href="${href(P.guide(next))}"><small>${t.next} →</small><b>${esc(tx(next.title))}</b></a>` : ''}</nav>` : ''}
@@ -906,6 +909,106 @@ ${MENUS.map((m) => `<h2 class="h-sec sx__mh" id="m-${m}">${esc(SX.menus[m])}</h2
     });
     addS({ y: 'page', t: SX.h1, s: t.dbDesc.setx, c: C.technika[0], k: 'best settings hdr motion blur aim assist ps5 pro xbox nastaveni ustawienia ' + norm(SX.title), u: P.setx, w: 1.4 });
   }
+  // ================= PORADCE PŘI POTÍŽÍCH (od 2. 1. 2027): content/db/fixes.json, volba konzole / potíže / kódu chyby ve fix.js, CSS 3D schodiště kroků =================
+  if ((D.fixes.symptoms || []).length) {
+    const FX = t.fix, FD = D.fixes, SYM = FD.symptoms, STEP = Object.fromEntries((FD.steps || []).map((x) => [x.id, x])), CODES = FD.codes || [];
+    const SRC = Object.fromEntries((FD.sources || []).map((s) => [s.k, s]));
+    const srcName = (k) => (SRC[k] ? SRC[k].title.split(' – ')[0] : k);
+    const PLAT = [['ps5', 'PS5'], ['xbox', 'Xbox Series X|S']];
+    const gLink = (id) => { const g = GUIDES.find((a) => a.id === id); return g ? href(P.guide(g)) : null; };
+    const nSteps = Object.keys(STEP).length;
+    const stepLi = (sym, pl, id, i) => { const x = STEP[id]; if (!x) return ''; return `<li class="fx__st fx__st--l${x.lvl}" data-fx-step="${esc(id)}" id="f-${sym.id}-${pl}-${i + 1}">
+<span class="fx__n mono" aria-hidden="true">${i + 1}</span><div class="fx__body"><p class="fx__t">${esc(tx(x.t))}</p>${x.n ? `<p class="fx__note">${esc(tx(x.n))}</p>` : ''}<p class="fx__meta"><span class="badge fx__lvl">${esc(FX.lvl[x.lvl])}</span> <span class="badge sx__st sx__st--${x.state}" title="${esc(FX.stateT[x.state])}">${esc(FX.state[x.state])}</span> <small>${(x.src || []).map(srcName).map(esc).join(', ')}</small></p></div>
+<label class="fx__tried"><input type="checkbox" data-fx-tried="${esc(id)}"> ${esc(FX.tried)}</label></li>`; };
+    const symSec = (sym) => `<section class="fx__sym" id="s-${esc(sym.id)}" data-fx-sym="${esc(sym.id)}"><h2 class="h-sec"><span aria-hidden="true">${sym.ico}</span> ${esc(tx(sym.name))}</h2><p class="fx__hint">${esc(tx(sym.hint))}${sym.guide && gLink(sym.guide) ? ` · <a href="${gLink(sym.guide)}">${esc(FX.guide)} →</a>` : ''}</p>
+<div class="fx__plats">${PLAT.map(([pl, pn]) => `<div class="fx__plat" data-fx-plat="${pl}"><h3>${esc(pn)}</h3><ol class="fx__list">${(sym[pl] || []).map((id, i) => stepLi(sym, pl, id, i)).join('')}</ol></div>`).join('')}</div></section>`;
+    const codeRow = (c) => { const sym = SYM.find((x) => x.id === c.s); return `<tr data-fx-code="${esc(c.code.toLowerCase())}" data-p="${c.p}" data-s="${esc(c.s)}"><td class="mono"><b>${esc(c.code)}</b></td><td>${c.p === 'ps5' ? 'PS5' : 'Xbox'}</td><td>${esc(tx(c.m))} <span class="badge sx__st sx__st--${c.state}">${esc(FX.state[c.state])}</span></td><td>${sym ? `<a href="#s-${esc(sym.id)}" data-fx-go="${c.p}:${esc(sym.id)}">${esc(tx(sym.name))}</a>` : ''}</td></tr>`; };
+    const faq = FX.faq(CODES.length, FD.version);
+    const crash = SYM.find((x) => x.id === 'crash');
+    page(P.fixes, {
+      title: FX.title, desc: FX.desc(SYM.length, CODES.length).slice(0, 158), alt: altSeg('fixes'), lastmod: FD.updated,
+      ld: [ldCrumbs([[P.chapter('technika'), C.technika[0]], [P.fixes, FX.h1]]),
+        ...(crash ? [{ '@context': 'https://schema.org', '@type': 'HowTo', name: FX.howto, description: tx(crash.hint), step: crash.ps5.filter((id) => STEP[id]).map((id, i) => ({ '@type': 'HowToStep', position: i + 1, text: tx(STEP[id].t) })) }] : []),
+        { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }],
+      body: `${pageHead(FX.h1, FX.lead(SYM.length, nSteps), [[P.chapter('technika'), C.technika[0]], [null, FX.h1]])}
+<section class="band band--tight"><div class="wrap fx" data-fix>
+<form class="sx__form fx__form" data-fx-form onsubmit="return false">
+<fieldset><legend>${esc(FX.plat)}</legend><div class="sx__opts">${PLAT.map(([v, l], i) => `<label class="sx__opt"><input type="radio" name="fxp" value="${v}"${i ? '' : ' checked'}><span><b>${esc(l)}</b></span></label>`).join('')}</div></fieldset>
+<fieldset><legend>${esc(FX.sym)}</legend><div class="fx__syms">${SYM.map((x, i) => `<label class="sx__opt fx__so"><input type="radio" name="fxs" value="${esc(x.id)}"${i ? '' : ' checked'}><span><b><i aria-hidden="true">${x.ico}</i> ${esc(tx(x.name))}</b><small>${esc(tx(x.hint))}</small></span></label>`).join('')}</div></fieldset>
+<fieldset><legend>${esc(FX.code)}</legend><label class="fx__codein"><span class="sr">${esc(FX.code)}</span><input type="search" list="fx-codes" data-fx-codein placeholder="${esc(FX.codePh)}" autocomplete="off" spellcheck="false"></label><datalist id="fx-codes">${CODES.map((c) => `<option value="${esc(c.code)}">`).join('')}</datalist><p class="fx__codeout" data-fx-codeout aria-live="polite"></p></fieldset>
+</form>
+<div class="fx__side"><figure class="fx__stage" data-fx-stage hidden><div class="fx__stairs" data-fx-stairs></div><figcaption>${esc(FX.stairs)}</figcaption></figure>
+<div class="fx__now" data-fx-now hidden><p class="fx__nowk" data-fx-nowk></p><p class="fx__nowt" data-fx-nowt></p><div class="fx__acts"><button class="btn btn--hot btn--sm" type="button" data-fx-next>${esc(FX.next)}</button><button class="btn btn--ghost btn--sm" type="button" data-fx-ok>✓ ${esc(FX.fixed)}</button><button class="chip" type="button" data-fx-share>🔗 ${esc(FX.share)}</button></div><p class="fx__done" data-fx-done hidden>${esc(FX.fixedMsg)}</p></div></div>
+</div></section>
+<section class="band band--tight"><div class="wrap" data-fx-all>
+<p class="fx__legend">${[1, 2, 3, 4].map((l) => `<span class="badge fx__lvl fx__st--l${l}">${esc(FX.lvl[l])}</span>`).join(' ')} <small>${esc(FX.lvlNote)}</small></p>
+${SYM.map(symSec).join('')}
+<p class="sx__live" aria-live="polite" data-fx-live></p>
+</div></section>
+<section class="band band--tight"><div class="wrap narrow"><div class="box fx__rep" id="report"><h2>${esc(FX.repH)}</h2><p>${esc(FX.repLead)}</p>
+<label class="fx__vers"><span>${esc(FX.repVer)}</span><input type="text" data-fx-ver value="${esc(FD.version)}" class="mono"></label><label class="fx__vers"><span>${esc(FX.repWhat)}</span><input type="text" data-fx-what placeholder="${esc(FX.repWhatPh)}"></label>
+<textarea class="fx__out mono" rows="9" readonly data-fx-rep aria-label="${esc(FX.repH)}">${esc(FX.repNoJs)}</textarea><p class="fx__acts"><button class="btn btn--ghost btn--sm" type="button" data-fx-copy hidden>${esc(FX.copy)}</button> <a class="btn btn--ghost btn--sm" href="https://support.rockstargames.com/VI" rel="noopener" target="_blank">Rockstar Support →</a></p></div></div></section>
+<section class="band band--tight"><div class="wrap"><h2 class="h-sec" id="codes">${esc(FX.codesH)}</h2><div class="tblwrap"><table class="fx__codes"><thead><tr>${FX.codesCols.map((c) => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${CODES.map(codeRow).join('')}</tbody></table></div><p style="color:var(--ink-3);font-size:14px">${esc(FX.codesNote)}</p></div></section>
+<section class="band band--tight"><div class="wrap narrow"><h2 class="h-sec">${esc(FX.faqH)}</h2><div class="faq">${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>
+<p class="art__tool">${['gta-6-error-codes-ps5-xbox-what-they-mean', 'gta-6-patch-history-and-official-patch-notes'].map((id) => { const g = GUIDES.find((a) => a.id === id); return g ? `<a class="btn btn--ghost btn--sm btn--wrap" href="${href(P.guide(g))}">${esc(tx(g.title))} →</a> ` : ''; }).join('')}${P.setx && ITEMS('settings').length ? `<a class="btn btn--ghost btn--sm btn--wrap" href="${href(P.setx)}">${esc(t.dbNames.setx)} →</a>` : ''}</p>
+<p style="color:var(--ink-3);font-size:14px">${esc(FX.srcNote)}</p>${srcList(FD.sources)}</div></section>
+<script>window.FXCFG=${json({ copied: FX.copied, lvl: FX.lvl, step: FX.stepOf, allTried: FX.allTried, rep: FX.rep, codeHit: FX.codeHit, codeMiss: FX.codeMiss, plats: Object.fromEntries(PLAT), syms: Object.fromEntries(SYM.map((x) => [x.id, tx(x.name)])), en: { syms: Object.fromEntries(SYM.map((x) => [x.id, x.name.en])), steps: Object.fromEntries(Object.values(STEP).map((x) => [x.id, x.t.en])) }, codes: CODES.map((c) => [c.code, c.p, c.s, tx(c.m)]) })};</script><script src="${asset('/assets/fix.js')}?v=${site.updated}" defer></script>`,
+    });
+    addS({ y: 'page', t: FX.h1, s: t.dbDesc.fixes, c: C.technika[0], k: 'crash fix error code freeze loading padlock ce-108255-1 ce-100095-5 nw-102417-5 troubleshooting pada chyba oprava naprawa blad ' + norm(FX.title), u: P.fixes, w: 1.4 });
+  }
+  let RLS_ALL = []; // pro stránky regionů
+  // ================= SKUTEČNÉ PŘEDLOHY (od 2. 1. 2027): místa Leonidy a jejich floridské předlohy z dat komunity gtadb (CC BY 4.0), otočné karty + mapový stůl =================
+  {
+    const RL = t.rl, A = MAPD.areas;
+    const PC = /[A-Z0-9]{4}\+[A-Z0-9]{2,3}/; const seen = new Set();
+    const CAT = { hotel: 'hotel', residential: 'home', transportation: 'move', bus: 'move', metromover: 'move', train: 'move', airport: 'move', airbase: 'move', blimp: 'move', marina: 'move', industrial: 'civic', utilities: 'civic', office: 'civic', government: 'civic', police: 'civic', jail: 'civic', hospital: 'civic', public: 'civic', leisure: 'fun', events: 'fun', racetrack: 'fun', tennis: 'fun', golf: 'fun', ferriswheel: 'fun', landmark: 'fun', natural: 'fun', retail: 'shop', restaurant: 'shop', bar: 'shop', nightclub: 'shop', supermarket: 'shop', gas: 'shop', hair: 'shop', drinks: 'shop', electronics: 'shop', fence: 'shop' };
+    const NCAT = (n) => (/hotel|motel|\binn\b|resort|suites/i.test(n) ? 'hotel' : /stadium|arena|park|beach|golf|museum|theat|casino|club|zoo|garden/i.test(n) ? 'fun' : /station|hospital|medical|clinic|school|college|university|police|fire|court|prison|plant|tower|center|centre|church/i.test(n) ? 'civic' : /bridge|port|airport|airfield|terminal|marina|pier|ferry|rail/i.test(n) ? 'move' : /store|shop|mall|market|diner|restaurant|cafe|bar\b|grill|pizza|burger|dealership|tires|motors/i.test(n) ? 'shop' : /apartment|condo|residence|towers|estate|homes|house|villa/i.test(n) ? 'home' : 'other');
+    const GEN = /^(office building|warehouse|bridge|radio mast|parking lot|parking garage|fence|guard booth|lighthouse|marina|boardwalk|airfield|welcome sign|casino|building|house|apartments?|water tower|sugar mill)( \(\w+\))?$/i;
+    const byName = new Map(Object.entries(A).map(([id, a]) => [a[0].toLowerCase(), id]));
+    const areaOf = (d, pl) => byName.get((d || '').toLowerCase()) || byName.get((pl || '').toLowerCase()) || (pl === 'Vice City' ? 'downtown' : null);
+    const RLS = MAPD.landmarks.filter((r) => r[7] && !PC.test(r[7])).filter((r) => { const k = r[1] + '|' + r[7]; if (seen.has(k)) return false; seen.add(k); return true; })
+      .map(([id, name, dist, place, x, y, kind, real]) => ({ id, name, dist, place, x, y, kind, real, cat: CAT[kind] || NCAT(name), city: real.includes(', ') ? real.split(', ').pop() : '', area: areaOf(dist, place), gen: GEN.test(name) ? 1 : 0 }));
+    const PN = {}; for (const r of RLS) PN[r.place] = (PN[r.place] || 0) + 1;
+    RLS.sort((a, b) => (PN[b.place] - PN[a.place]) || a.place.localeCompare(b.place) || a.gen - b.gen || a.name.localeCompare(b.name));
+    RLS_ALL = RLS;
+    if (RLS.length) {
+      const cnt = (arr, f) => { const m = new Map(); for (const x of arr) { const k = f(x); if (k) m.set(k, (m.get(k) || 0) + 1); } return [...m].sort((a, b) => b[1] - a[1]); };
+      const cities = cnt(RLS, (r) => r.city), places = cnt(RLS, (r) => r.place);
+      const topCity = (pl) => { const c = cnt(RLS.filter((r) => r.place === pl), (r) => r.city); return c[0] || null; };
+      const cats = ['hotel', 'home', 'move', 'civic', 'fun', 'shop', 'other'].filter((c) => RLS.some((r) => r.cat === c));
+      const by = {}; for (const r of RLS) if (r.area) by[r.area] = (by[r.area] || 0) + 1;
+      const max = Math.max(...Object.values(by));
+      const pins = Object.entries(by).sort((a, b) => A[a[0]][3] - A[b[0]][3]).map(([id, n]) => { const a = A[id]; const h = Math.round(14 + Math.sqrt(n / Math.max(max, 8)) * 112); return `<a class="mt3__pin mt3__pin--${a[1]}${a[4] === 1 ? ' is-county' : ''}${n >= 12 ? ' is-top' : ''}" href="${href(P.map + '#a=' + id)}" data-rl-area="${id}" style="--x:${(a[2] / 10).toFixed(1)}%;--y:${(a[3] / 15).toFixed(2)}%;--h:${h}px" aria-label="${esc(RL.pin(a[0], n))}"><span class="mt3__bar" aria-hidden="true"><i></i><i></i></span><span class="mt3__lbl" aria-hidden="true"><b>${n}</b><span> ${esc(a[0])}</span></span></a>`; }).join('');
+      const L3 = t.mt3;
+      const table = `<section class="mt3" data-mt3 aria-labelledby="rl3-h"><div class="mt3__head"><h2 id="rl3-h">${esc(RL.tableH)}</h2></div>
+<div class="mt3__grid"><div class="mt3__stage" data-mt3-stage tabindex="0" role="group" aria-label="${esc(RL.stage)}"><div class="mt3__plane">${LB_SVG()}<div class="mt3__set" data-mt3-set="0">${pins}</div></div>
+<div class="mt3__ctl"><button type="button" class="iconbtn" data-mt3-rot="-1" aria-label="${esc(L3.left)}">↺</button><button type="button" class="chip" data-mt3-flat aria-pressed="false">${esc(L3.flat)}</button><button type="button" class="iconbtn" data-mt3-rot="1" aria-label="${esc(L3.right)}">↻</button></div></div>
+<div class="mt3__side"><p class="mt3__sum">${esc(RL.sum(RLS.length, Object.keys(by).length))}</p><h3>${esc(RL.topH)}</h3><ol class="mt3__top">${cities.slice(0, 6).map(([c, n]) => `<li><span>${esc(c)}</span><b>${n}</b></li>`).join('')}</ol><p class="mt3__hint">${esc(RL.hint)}</p></div></div></section>`;
+      const areaRows = places.filter(([pl]) => pl !== 'Leonida').map(([pl, n]) => { const tc = topCity(pl); const id = areaOf('', pl); return `<tr><td>${id ? `<a href="${href(P.map + '#a=' + id)}">${esc(pl)}</a>` : esc(pl)}</td><td>${tc ? `${esc(tc[0])} <small>(${tc[1]}×)</small>` : '–'}</td><td class="num">${n}</td></tr>`; }).join('');
+      const card = (r) => `<article class="rl" data-row data-cat="${r.cat}" data-area="${esc(r.area || '')}" data-text="${esc(norm([r.name, r.dist, r.place, r.real].join(' ')))}" tabindex="0" aria-label="${esc(RL.cardA(r.name, r.real))}"><div class="rl__in">
+<div class="rl__f"><small class="rl__k">${esc(RL.cats[r.cat])}</small><b class="rl__n">${esc(r.name)}</b><span class="rl__w">${esc([r.dist, r.place].filter(Boolean).join(', '))}</span><span class="rl__flip" aria-hidden="true">↻</span></div>
+<div class="rl__b"><small class="rl__k">${esc(RL.real)}</small><b class="rl__n">${esc(r.real)}</b><a class="rl__map" href="${href(P.map + '#pl=' + r.x + ',' + r.y)}">${esc(RL.onMap)} →</a></div></div></article>`;
+      const areaOpts = [...new Set(RLS.map((r) => r.area).filter(Boolean))].sort((a, b) => A[a][0].localeCompare(A[b][0])).map((id) => `<option value="${id}">${esc(A[id][0])}</option>`).join('');
+      const vb = topCity('Vice Beach'), vc = topCity('Vice City'), pg = topCity('Port Gellhorn');
+      const faq = RL.faq(RLS.length, vc ? vc[0] : 'Miami', vb ? vb[0] : 'Miami Beach', pg ? pg[0] : '', cities.length);
+      page(P.reallife, {
+        title: RL.title(RLS.length), desc: RL.desc(RLS.length, cities.length).slice(0, 158), alt: altSeg('reallife'), lastmod: '2027-01-02',
+        ld: [ldCrumbs([[P.map, t.dbNames.map], [P.reallife, RL.h1]]),
+          { '@context': 'https://schema.org', '@type': 'ItemList', name: RL.h1, numberOfItems: RLS.length, itemListElement: RLS.slice(0, 100).map((r, i) => ({ '@type': 'ListItem', position: i + 1, name: `${r.name} → ${r.real}` })) },
+          { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }],
+        body: `${pageHead(RL.h1, RL.lead(RLS.length, cities.length), [[P.map, t.dbNames.map], [null, RL.h1]], `<p class="art__tool"><a class="btn btn--ghost btn--sm" href="${href(P.map)}">${esc(t.dbNames.map)} →</a>${ITEMS('mapsize').length ? ` <a class="btn btn--ghost btn--sm" href="${href(P.mapsize)}">📐 ${esc(t.ms.mapCta)} →</a>` : ''}</p>`)}
+<section class="band band--tight"><div class="wrap">${table}</div></section>
+<section class="band band--tight"><div class="wrap" data-filterable data-rl>
+${filterBar({ extra: `<select class="finput" data-f="area" aria-label="${esc(RL.area)}"><option value="">${esc(RL.allAreas)}</option>${areaOpts}</select>${cats.map((c) => `<button class="chip" type="button" data-f-chip="cat" data-v="${c}">${esc(RL.cats[c])} <small>${RLS.filter((r) => r.cat === c).length}</small></button>`).join('')}` })}
+<p class="rl__note">${esc(RL.note)}</p>
+<div class="rl__grid">${RLS.map(card).join('')}</div></div></section>
+<section class="band band--tight"><div class="wrap narrow"><h2 class="h-sec">${esc(RL.areasH)}</h2><div class="tblwrap"><table><thead><tr><th>${esc(RL.cols[0])}</th><th>${esc(RL.cols[1])}</th><th class="num">${esc(RL.cols[2])}</th></tr></thead><tbody>${areaRows}</tbody></table></div>
+<h2 class="h-sec" style="margin-top:32px">${esc(RL.faqH)}</h2><div class="faq">${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>
+<p style="color:var(--ink-3);font-size:14px">${RL.credit}</p>${srcList([{ title: 'GTA VI Landmarks Data – map.gtadb.org (CC BY 4.0)', url: 'https://map.gtadb.org' }, { title: 'Creative Commons Attribution 4.0', url: 'https://creativecommons.org/licenses/by/4.0/' }])}</div></section>`,
+      });
+      addS({ y: 'page', t: RL.h1, s: t.dbDesc.reallife, c: t.dbNames.map, k: 'real life locations florida miami counterpart vice city based on predloha skutecna odpowiednik ' + norm(RL.h1), u: P.reallife, w: 1.3 });
+    }
+  }
   // 3D srovnání se třídou na stránce vozidla/zbraně (CSS 3D, bez knihovny; bez JS se sloupce ukážou rovnou)
   const classFig = (it, peers, keys, grp, url) => {
     const cc = t.classCmp; const ks = keys.filter((k) => it[k] != null);
@@ -1120,7 +1223,7 @@ ${given.length ? `<h2>${t.dbNames.missions}</h2><ul>${given.map((m) => `<li>${WA
   page(P.map, {
     title: mt.title, desc: mt.desc.replace('%N', MAPD.items.length), alt: altSeg('map'), ld: ldCrumbs([[P.map, t.dbNames.map]]),
     scripts: mapScripts(null), head: mapHead,
-    body: `${pageHead(mt.h1, mt.lead, [[null, t.dbNames.map]], ITEMS('mapsize').length ? `<p class="art__tool"><a class="btn btn--ghost btn--sm" href="${href(P.mapsize)}">📐 ${esc(t.ms.mapCta)} →</a></p>` : '')}
+    body: `${pageHead(mt.h1, mt.lead, [[null, t.dbNames.map]], `<p class="art__tool">${ITEMS('mapsize').length ? `<a class="btn btn--ghost btn--sm" href="${href(P.mapsize)}">📐 ${esc(t.ms.mapCta)} →</a> ` : ''}<a class="btn btn--ghost btn--sm" href="${href(P.reallife)}">🌴 ${esc(t.dbNames.reallife)} →</a></p>`)}
 <section class="band band--tight"><div class="wrap">${imap()}</div></section>
 <section class="band band--tight"><div class="wrap">${mapTable(['cards', 'flamingos', 'waink', 'stuntjumps', 'gas', 'stores', 'liquor'].map((id) => ML.find((l) => l.id === id)).filter(Boolean), '', t.mt3.hub)}</div></section>
 <section class="band band--tight"><div class="wrap"><h2 class="h-sec">${esc(mt.layersAll)}</h2><div class="chips">${MAPD.groups.map(([g]) => ML.filter((l) => l.g === g).map((l) => `<a class="chip" href="${href(layerUrl(l))}">${esc(tx(l.name))} <small>${l.known}${l.total && l.total !== l.known ? '/' + l.total : ''}</small></a>`).join('')).join('')}</div></div></section>
@@ -1166,7 +1269,7 @@ ${mapTable(per.slice(0, 6).map((x) => x.l), '', t.mt3.hereMap, set)}</div></sect
 ${pl.length ? `<h2>${esc(t.searchUi.types.place)}</h2><ul>${pl.map((p) => `<li><b>${esc(p.name)}</b> – ${esc(tx(p.desc))}</li>`).join('')}</ul>` : ''}
 ${chars.length ? `<h2>${t.dbNames.characters}</h2><ul>${chars.map((c) => `<li${c.spoiler ? ' data-sp="6"' : ''}><a href="${href(P.character(c.id))}">${esc(c.name)}</a></li>`).join('')}</ul>` : ''}
 ${facs.length ? `<h2>${t.dbNames.factions}</h2><ul>${facs.map((f) => `<li><a href="${href(P.factions + '#' + f.id)}">${esc(f.name)}</a> <small>(${esc(t.who3.types[f.type] || f.type)})</small></li>`).join('')}</ul>` : ''}
-${chars.length || facs.length ? `<p><a class="chip" href="${href(P.characters + '#wt3-h')}">${esc(t.who3.h)} →</a></p>` : ''}</div>
+${chars.length || facs.length ? `<p><a class="chip" href="${href(P.characters + '#wt3-h')}">${esc(t.who3.h)} →</a></p>` : ''}${(() => { const set = regAreas(r); const rl = RLS_ALL.filter((x) => x.area && set.has(x.area)); if (!rl.length) return ''; const one = set.size === 1 ? [...set][0] : (rl.find((x) => x.area === r.id) || rl[0]).area; return `<h2>${esc(t.rl.here)}</h2><ul>${rl.filter((x) => !x.gen).slice(0, 8).map((x) => `<li><b>${esc(x.name)}</b> → ${esc(x.real)}</li>`).join('')}</ul><p><a class="chip" href="${href(P.reallife + (set.size === 1 ? '#a=' + one : ''))}">${esc(t.rl.hereAll(rl.length))} →</a></p>`; })()}</div>
 <aside class="side">${l3dMini(r)}<div class="ent__card"><dl class="kv"><dt>${t.kv.type}</dt><dd>${esc(t.who3.rtype[r.type] || r.type)}</dd>${parent ? `<dt>${t.kv.region}</dt><dd><a href="${href(P.region(parent.id))}">${esc(parent.name)}</a></dd>` : ''}<dt>${t.kv.status}</dt><dd>${badge(r.status)}</dd></dl>${kids.length ? `<p style="margin:14px 0 0">${kids.map((k) => `<a class="chip" href="${href(P.region(k.id))}" style="margin:0 6px 6px 0">${esc(k.name)}</a>`).join('')}</p>` : ''}<p style="margin:14px 0 0"><a class="btn btn--ghost btn--sm" href="${href(P.map + (counties.includes(r) ? '#' + r.id : ''))}">${esc(t.dbNames.map)}</a></p></div>${srcList(r.sources)}</aside></div></section>
 ${regMap(r)}`,
     });
